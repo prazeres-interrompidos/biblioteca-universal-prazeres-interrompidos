@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "book": "um-poeta-lirico",
+  "checks": {
+    "originalFilesUnchanged": true,
+    "paragraphs": 61,
+    "italicSegments": 51,
+    "pdfTextMatchesOriginalEdition": true,
+    "backCoverHasNoText": true,
+    "epubcheck": "passed",
+    "pdfPages": 19
+  },
+  "files": [
+    {
+      "path": "classicos/books/um-poeta-lirico/data.json",
+      "bytes": 26789,
+      "sha256": "b727d92032bc5d888777de6a61dbae53d01e6bbf78f92a08ef6bcf75b6ffc4c5"
+    },
+    {
+      "path": "classicos/books/um-poeta-lirico/cover.jpg",
+      "bytes": 498574,
+      "sha256": "09e212fb0dfc4f2ca7002f9e95893bdcbf3430d3ffc4abb02d9fce1205276bc9"
+    },
+    {
+      "path": "classicos/books/um-poeta-lirico/back.jpg",
+      "bytes": 482192,
+      "sha256": "5f407e0c2374e0df6bdfb147529efacbcad3385cd432d2e225f48daeaa8c6f9f"
+    },
+    {
+      "path": "classicos/books/um-poeta-lirico/thumb.jpg",
+      "bytes": 61288,
+      "sha256": "a1b716fcd6bf748c5a737cf272f97e84a0804ca51c48b63f84ac62e789990a76"
+    },
+    {
+      "path": "classicos/assets/og-um-poeta-lirico.jpg",
+      "bytes": 83929,
+      "sha256": "3b740abafa8fd7292529a3c44ef7c5726000193db9edf116989691a24aa55ac2"
+    },
+    {
+      "path": "classicos/assets/og-library.jpg",
+      "bytes": 86572,
+      "sha256": "2372945cb623c1feb36bfc8b6fa8239ff2e318361d714223ed2b5a32be81ff8c"
+    },
+    {
+      "path": "release-assets/Um_poeta_lirico_colecao_contos.pdf",
+      "bytes": 729129,
+      "sha256": "8f815d691ae0c216daba404691207ef0b81a0015defae42e43b44a139fbd1cbc"
+    },
+    {
+      "path": "release-assets/Um_poeta_lirico_colecao_contos.epub",
+      "bytes": 982827,
+      "sha256": "effa0a4972619d621925ee82678a0aed3b117f6d0278a44753aec9ea64418576"
+    }
+  ],
+  "illustrationMaster": {
+    "textHtmlSha256": "e8f41e7543e2e256da763d3ad7ef42f88cbf04c197d1efdb7e299e2ed5a4daed",
+    "textTxtSha256": "8113c78eba0f736f579e00879a29c5c85abf66f75b1dbabf73312d8e648355de",
+    "illustrationMasterFile": "exec-a1042a06-f708-4c33-b06d-da55166b7dc0.png",
+    "illustrationMasterSha256": "5830e237b76dfbcaa262f5d38df9495228fde41ada6fd23c595d803ca9b1e4c9",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "textPolicy": "Texto integral; preservam-se grafia, pontuação, parágrafos e itálicos da transcrição utilizada.",
+    "backCoverText": null
+  }
+}

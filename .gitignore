@@ -1,0 +1,7 @@
+dist/
+.content-work/
+/release-assets/
+node_modules/
+.openai/
+__pycache__/
+*.pyc

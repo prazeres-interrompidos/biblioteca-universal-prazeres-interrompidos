@@ -1,0 +1,21 @@
+[
+  {
+    "id": "um-poeta-lirico",
+    "title": "Um poeta lírico",
+    "author": "Eça de Queiroz",
+    "collection": "Contos",
+    "pdfPages": 19,
+    "downloads": {
+      "pdf": {
+        "filename": "Um_poeta_lirico_colecao_contos.pdf",
+        "bytes": 729129,
+        "sha256": "8f815d691ae0c216daba404691207ef0b81a0015defae42e43b44a139fbd1cbc"
+      },
+      "epub": {
+        "filename": "Um_poeta_lirico_colecao_contos.epub",
+        "bytes": 982827,
+        "sha256": "effa0a4972619d621925ee82678a0aed3b117f6d0278a44753aec9ea64418576"
+      }
+    }
+  }
+]

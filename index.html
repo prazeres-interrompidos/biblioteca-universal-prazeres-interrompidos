@@ -321,6 +321,12 @@
       .filters{width:100%}
       .filter{flex:1 1 auto}
     }
+
+    .our-books{display:flex;align-items:center;gap:26px;margin:0 auto 30px;padding:24px 30px;border:1px solid rgba(224,195,130,.4);border-radius:16px;background:rgba(15,21,21,.88);text-align:left}
+    .our-books img{display:block;width:110px;height:auto;box-shadow:0 6px 18px #0005}
+    .our-books h2{font:400 clamp(27px,4vw,36px)/1.2 Georgia,serif;color:#f4dfac;margin:0 0 10px}
+    .our-books p{margin:0 0 14px;color:#f3eee1;line-height:1.55}.our-books a.our-books-button{display:inline-block;padding:10px 18px;border:1px solid #e0c382;border-radius:8px;color:#f9edcf;text-decoration:none;font-weight:600}.our-books a.our-books-button:hover{background:#e0c382;color:#1c211d}
+    @media(max-width:600px){.our-books{padding:20px;gap:17px}.our-books img{width:85px}.our-books p{font-size:13px}.our-books a.our-books-button{font-size:13px;padding:9px 12px}}
   </style>
 </head>
 
@@ -335,6 +341,11 @@
       </p>
       <div class="intro">O mundo dos livros em domínio público reunido num só espaço!!!<br>Centenas de milhares de livros. Em muitas línguas.<br>Uma biblioteca digital ao alcance de todos.</div>
     </header>
+
+    <section class="our-books" aria-labelledby="our-books-title">
+      <a href="classicos/livros/um-poeta-lirico/" aria-label="Ler Um poeta lírico, de Eça de Queiroz"><img src="classicos/books/um-poeta-lirico/thumb.jpg" width="110" height="156" alt="Capa de Um poeta lírico"></a>
+      <div><h2 id="our-books-title">Os Nossos Livros</h2><p>Clássicos em edições próprias, gratuitos para ler e guardar.<br>Começamos com <em>Um poeta lírico</em>, de Eça de Queiroz.</p><a class="our-books-button" href="classicos/">Descobrir os livros</a></div>
+    </section>
 
     <section class="library-panel" aria-label="Recursos de livros gratuitos">
       <div class="toolbar">
