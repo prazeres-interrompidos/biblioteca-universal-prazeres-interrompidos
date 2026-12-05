@@ -29,3 +29,19 @@ dialog{border:1px solid #d8dcd1;border-radius:10px;padding:0;color:var(--ink);ba
 .text-reader [id]{scroll-margin-top:100px}
 .text-reader article h1,.text-reader article h3,.text-reader article h4,.text-reader article h5{font:600 24px/1.4 var(--serif);color:var(--green)}
 @media(max-width:600px){.episode-player{margin-left:6px;margin-right:6px;padding:14px}.episode-title{font-size:16px}.episode-player-compact{margin:20px 0 0}}
+
+/* Partilha do livro: a própria capa, sem texto de apresentação. */
+.share-book-preview{background:transparent;border:0;text-align:center}
+.share-book-preview img{width:auto;max-width:100%;max-height:300px;height:auto;margin:auto;object-fit:contain;box-shadow:2px 4px 12px #17251f22}
+/* Setas sempre junto às páginas, fora da área do texto. */
+.book-frame{display:grid;grid-template-columns:36px minmax(0,1fr) 36px;gap:6px;align-items:center;width:100%}
+.page-side{width:36px;height:52px;padding:4px;display:flex;align-items:center;justify-content:center;border:1px solid #c6ccbf;border-radius:20px;background:#fff;color:var(--green);cursor:pointer}
+.page-side svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8}
+.page-side:hover{background:#f9faf5;border-color:#8f9c87}.page-side:disabled{opacity:.3;cursor:default}
+/* A nova página abre logo com o leitor a ocupar toda a janela. */
+.reading-window{overflow:hidden}
+.reading-window .site-header,.reading-window .site-footer,.reading-window .reader-top,.reading-window .episode-player,.reading-window .reader-links,.reading-window .reader-hint,.reading-window .resume-banner{display:none!important}
+.reading-window .reader-wrap{max-width:none;width:100%;height:100dvh;padding:0;margin:0}
+.reading-window .reader-surface{width:100%;height:100dvh;display:flex;flex-direction:column;justify-content:center;padding:8px;border:0;border-radius:0}
+.reading-window #reader-ui{width:100%;min-height:0}.reading-window .reader-controls{margin-top:8px}
+@media(max-width:600px){.book-frame{grid-template-columns:26px minmax(0,1fr) 26px;gap:2px}.page-side{width:26px;height:44px;padding:1px}.page-side svg{width:21px;height:21px}.share-book-preview img{max-height:260px}}

@@ -10,7 +10,9 @@
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const asset = s => new URL(s, appBase).href;
   const embed = new URLSearchParams(location.search).get('embed') === '1';
+  let readingWindow = new URLSearchParams(location.search).get('ecra') === 'inteiro';
   if (embed) document.body.classList.add('embed-mode');
+  if (readingWindow) document.body.classList.add('reading-window');
   const icons = {
     book:'<path d="M3 4c4-1 6 0 9 2 3-2 5-3 9-2v15c-4-1-6 0-9 2-3-2-5-3-9-2z"/><path d="M12 6v15"/>',
     download:'<path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/>',
@@ -81,11 +83,15 @@
   function share(b) {
     sharedBook = b;
     $('#share-title').textContent = b ? 'Partilhar este livro' : 'Partilhar Os Nossos Livros';
-    $('#share-preview-image').src = asset(`assets/${b ? `og-${b.id}` : 'og-library'}.jpg`);
+    $('#share-preview-image').src = asset(b ? `books/${b.id}/cover.jpg` : 'assets/og-library.jpg');
+    $('#share-preview-image').removeAttribute('width');$('#share-preview-image').removeAttribute('height');
+    $('#share-preview-image').parentElement.classList.toggle('share-book-preview',Boolean(b));
+    $('#share-preview-title').parentElement.hidden=Boolean(b);
     $('#share-preview-image').alt = b ? `${b.title} — ${b.author}` : 'Os Nossos Livros — Biblioteca Universal';
     $('#share-preview-title').textContent = b ? `${b.title} · ${b.author}` : 'Os Nossos Livros';
     $('#share-card-download').href = $('#share-preview-image').src;
-    $('#share-card-download').download = `${b ? b.id : 'os-nossos-livros'}-partilha.jpg`;
+    $('#share-card-download').download = `${b ? b.id+'-capa' : 'os-nossos-livros-partilha'}.jpg`;
+    $('#share-card-download').textContent = b ? 'Guardar capa' : 'Guardar imagem de partilha';
     $('#share-position-wrap').hidden = !(b && book && b.id === book.id && pageFlip);
     $('#share-position').checked = false;
     $('#share-native').hidden = typeof navigator.share !== 'function';
@@ -94,14 +100,13 @@
   function updateShare() {
     const b = sharedBook;
     const url = canonical(b) + ($('#share-position').checked ? `?pagina=${currentPage + 1}` : '');
-    const text = b ? `${b.title}, de ${b.author} — leitura gratuita na Biblioteca Universal de Prazeres Interrompidos.` : 'Os Nossos Livros — clássicos para ler e guardar gratuitamente. Biblioteca Universal de Prazeres Interrompidos.';
     const links = {
-      WhatsApp:`https://wa.me/?text=${encodeURIComponent(`${text}\n${url}`)}`,
+      WhatsApp:`https://wa.me/?text=${encodeURIComponent(url)}`,
       Facebook:`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`,
-      Telegram:`https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`,
-      X:`https://twitter.com/intent/tweet?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`,
+      Telegram:`https://t.me/share/url?url=${encodeURIComponent(url)}`,
+      X:`https://twitter.com/intent/tweet?url=${encodeURIComponent(url)}`,
       LinkedIn:`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`,
-      Email:`mailto:?subject=${encodeURIComponent(b ? `${b.title} — ${b.author}` : 'Os Nossos Livros')}&body=${encodeURIComponent(`${text}\n\n${url}`)}`
+      Email:`mailto:?subject=${encodeURIComponent(b ? `${b.title} — ${b.author}` : 'Os Nossos Livros')}&body=${encodeURIComponent(url)}`
     };
     $('#share-choices').innerHTML = Object.entries(links).map(([name,href]) => `<a class="button" href="${esc(href)}"${name === 'Email' ? '' : ' target="_blank" rel="noopener noreferrer"'}>${name === 'Email' ? 'E-mail' : name}</a>`).join('');
     $('#share-url').value = url;
@@ -113,7 +118,7 @@
     catch { input.focus(); input.select(); try { if (document.execCommand('copy')) {toast('Ligação copiada.'); return;} } catch {} toast('A ligação está selecionada. Copie-a com o menu do dispositivo.'); }
   });
   $('#share-native').addEventListener('click', async () => {
-    try { await navigator.share({title:sharedBook ? `${sharedBook.title} — ${sharedBook.author}` : 'Os Nossos Livros', text:'Biblioteca Universal · Prazeres Interrompidos', url:$('#share-url').value}); }
+    try { await navigator.share({url:$('#share-url').value}); }
     catch (error) { if (error.name !== 'AbortError') toast('Escolha uma das opções de partilha ou copie a ligação.'); }
   });
   function safeMarkup(html) {
@@ -235,8 +240,9 @@
       const width = viewport.clientWidth;
       const desiredPortrait = width < 670;
       const naturalWidth = desiredPortrait ? 420 : 840;
-      let scale = Math.min(1.25,width / naturalWidth);
-      if (document.fullscreenElement) scale = Math.min(scale,(window.innerHeight - 170) / 594);
+      const expanded=readingWindow || Boolean(document.fullscreenElement);
+      let scale = expanded ? width / naturalWidth : Math.min(1.25,width / naturalWidth);
+      if (expanded) scale = Math.min(scale,(window.innerHeight - $('.reader-controls').getBoundingClientRect().height - 50) / 594);
       stage.style.width = `${naturalWidth}px`;stage.style.transform = `scale(${scale})`;stage.style.left = `${Math.max(0,(width - naturalWidth * scale) / 2)}px`;viewport.style.height = `${594 * scale}px`;
       if (pageFlip && portrait !== desiredPortrait) {
         const index = currentPage; pageFlip.destroy();
@@ -255,7 +261,8 @@
     function updatePage(index) {
       currentPage = Math.max(0,Math.min(pageCount - 1,index));
       $('#page-number').value = currentPage + 1;$('#page-number').max = pageCount;$('#page-total').textContent = pageCount;
-      $('#previous-page').disabled = currentPage === 0;$('#next-page').disabled = currentPage >= pageCount - 1;
+      ['#previous-page','#previous-page-side'].forEach(id => {if ($(id)) $(id).disabled = currentPage === 0;});
+      ['#next-page','#next-page-side'].forEach(id => {if ($(id)) $(id).disabled = currentPage >= pageCount - 1;});
       $('#page-announcement').textContent = `Página ${currentPage + 1} de ${pageCount}`;
       if (!initial) {try {localStorage.setItem(`pi-book-${book.id}`,String(currentPage));} catch {}}
       const params = new URLSearchParams(location.search); if (currentPage > 0) params.set('pagina',currentPage + 1);else params.delete('pagina');
@@ -263,6 +270,7 @@
     }
     setScale(); startFlip(holder,portrait,initialPage); initial=false;
     new ResizeObserver(setScale).observe(viewport);
+    window.addEventListener('resize',() => requestAnimationFrame(setScale));
     document.addEventListener('fullscreenchange', () => requestAnimationFrame(setScale));
     const jump = index => {pageFlip.turnToPage(Math.max(0,Math.min(pageCount - 1,index)));};
     function highlight(target) {
@@ -272,12 +280,28 @@
       setTimeout(() => visible.classList.remove('note-highlight'),3000);
     }
     stage.addEventListener('click', event => {const a=event.target.closest('a[href^="#"]');if (!a) return;const id=a.getAttribute('href').slice(1),index=pages.anchors[id];if (index!==undefined) {event.preventDefault();event.stopPropagation();jump(index);highlight(stage.querySelector(`[id="${id}"]`));}},true);
-    $('#previous-page').addEventListener('click', () => pageFlip.flipPrev());$('#next-page').addEventListener('click', () => pageFlip.flipNext());
+    ['#previous-page','#previous-page-side'].forEach(id => $(id)?.addEventListener('click', () => pageFlip.flipPrev()));
+    ['#next-page','#next-page-side'].forEach(id => $(id)?.addEventListener('click', () => pageFlip.flipNext()));
     $('#page-form').addEventListener('submit', event => {event.preventDefault();jump((Number($('#page-number').value) || 1) - 1);});
     $('#page-number').addEventListener('change', () => jump((Number($('#page-number').value) || 1) - 1));
     document.addEventListener('keydown', event => {if ($('dialog[open]') || /INPUT|SELECT|TEXTAREA|AUDIO/.test(event.target.tagName) || event.altKey || event.ctrlKey || event.metaKey) return;if (event.key === 'ArrowRight') {event.preventDefault();pageFlip.flipNext();}if (event.key === 'ArrowLeft') {event.preventDefault();pageFlip.flipPrev();}});
     if (savedPage > 0 && savedPage < pageCount && !requested) {$('#resume-banner').hidden=false;$('#resume-label').textContent = `Continuar a leitura na página ${savedPage + 1}?`;$('#resume-reading').addEventListener('click', () => {jump(savedPage);$('#resume-banner').hidden=true;});$('#dismiss-resume').addEventListener('click', () => {$('#resume-banner').hidden=true;});}
-    $('#fullscreen').addEventListener('click', async () => {try {if (document.fullscreenElement) await document.exitFullscreen();else await $('#reader-surface').requestFullscreen();}catch {toast('Para ampliar o leitor, use «Abrir página».');}});
+    $('#fullscreen').addEventListener('click', async () => {
+      if (!readingWindow) {
+        const url=new URL(`livros/${book.id}/`,appBase);url.searchParams.set('ecra','inteiro');url.searchParams.set('pagina',currentPage+1);
+        window.open(url.href,'_blank','noopener');return;
+      }
+      try {if (document.fullscreenElement) await document.exitFullscreen();else await $('#reader-surface').requestFullscreen({navigationUI:'hide'});}
+      catch {toast('O leitor já ocupa toda a janela.');}
+    });
+    if (readingWindow) {
+      const normal=document.createElement('button');normal.className='button small';normal.textContent='Vista normal';
+      normal.addEventListener('click',async () => {if (document.fullscreenElement) await document.exitFullscreen();readingWindow=false;document.body.classList.remove('reading-window');normal.remove();const params=new URLSearchParams(location.search);params.delete('ecra');history.replaceState(null,'',`${location.pathname}${params.size?'?'+params:''}`);setScale();});
+      $('.reader-tools').append(normal);setScale();
+      // Fullscreen is gated by a gesture in this window; use it automatically
+      // only if the browser preserved activation when opening the reader.
+      if (navigator.userActivation?.isActive && document.fullscreenEnabled) $('#reader-surface').requestFullscreen({navigationUI:'hide'}).catch(() => {});
+    }
     const text = $('#text-content');text.replaceChildren();const heading=document.createElement('h2');heading.textContent=book.title;text.append(heading);book.paragraphs.forEach((html,index) => {const fragment=safeMarkup(html);(book.paragraphMeta?.[index]?.anchors || []).forEach(id => {const target=document.createElement('span');target.id=id;fragment.prepend(target);});text.append(fragment);});
     text.addEventListener('click',event => {const a=event.target.closest('a[href^="#"]');if (!a) return;const target=text.querySelector(`[id="${a.getAttribute('href').slice(1)}"]`);if (target) {event.preventDefault();target.scrollIntoView({block:'start'});highlight(target);}});
     $('#text-mode').addEventListener('click', () => openDialog($('#text-dialog')));
