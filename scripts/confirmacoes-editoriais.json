@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "confirmationSource": "Mensagem do responsável pelo projeto nesta conversa",
+  "confirmationText": "Confirmados: L023; L024; L027; L028; L029; L030: L031; L032; L034; L035; L036; L037; L038; L039; L045; L046; L047; L050; L051; L052; L053; L054; L055; L056; L059; L061; L062",
+  "sourceIndex": "Indice_editorial_82_livros.pdf",
+  "confirmedCases": [
+    {
+      "id": "L023",
+      "title": "Feria d’agosto",
+      "author": "Cesare Pavese",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending",
+      "pendingSourceCheck": "Conferir os direitos no território do alojamento da edição de Feria d’agosto."
+    },
+    {
+      "id": "L024",
+      "title": "Le Petit Prince",
+      "author": "Antoine de Saint-Exupéry",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending",
+      "pendingSourceCheck": "Conferir o território de alojamento e distribuição da edição de Le Petit Prince."
+    },
+    {
+      "id": "L027",
+      "title": "The Tao Teh King",
+      "author": "Lao Tse",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L028",
+      "title": "Mrs. Dalloway",
+      "author": "Virginia Woolf",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L029",
+      "title": "Les Fleurs du Mal",
+      "author": "Charles Baudelaire",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L030",
+      "title": "The Secret Agent",
+      "author": "Joseph Conrad",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L031",
+      "title": "Animal Farm",
+      "author": "George Orwell",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending",
+      "pendingSourceCheck": "Conferir os direitos no território do alojamento e as condições da fonte de Animal Farm."
+    },
+    {
+      "id": "L032",
+      "title": "Candide, ou l’optimisme",
+      "author": "Voltaire",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L034",
+      "title": "Le Bouquiniste Mendel",
+      "author": "Stefan Zweig",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending",
+      "pendingSourceCheck": "Conferir a situação da edição francesa de 1935 no território de alojamento."
+    },
+    {
+      "id": "L035",
+      "title": "The Travels of Marco Polo",
+      "author": "Marco Polo",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L036",
+      "title": "The Annals",
+      "author": "Tácito",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending",
+      "pendingSourceCheck": "Conferir as condições de distribuição educativa da fonte MIT."
+    },
+    {
+      "id": "L037",
+      "title": "Nineteen Eighty-Four",
+      "author": "George Orwell",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending",
+      "pendingSourceCheck": "Conferir os direitos no território do alojamento e as condições da fonte de Nineteen Eighty-Four."
+    },
+    {
+      "id": "L038",
+      "title": "Niels Lyhne",
+      "author": "Jens Peter Jacobsen",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L039",
+      "title": "Point de lendemain",
+      "author": "Vivant Denon",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L045",
+      "title": "Sur la lecture",
+      "author": "Marcel Proust",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L046",
+      "title": "Traité sur la tolérance",
+      "author": "Voltaire",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L047",
+      "title": "Sermão de Santo António aos Peixes",
+      "author": "Padre António Vieira",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L050",
+      "title": "On the Shortness of Life",
+      "author": "Séneca",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L051",
+      "title": "The Steppe",
+      "author": "Anton Tchékhov",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L052",
+      "title": "The Invisible Man",
+      "author": "H. G. Wells",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L053",
+      "title": "How the Two Ivans Quarrelled",
+      "author": "Nikolai Gogol",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L054",
+      "title": "Helena",
+      "author": "Eurípides",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L055",
+      "title": "Poor Folk",
+      "author": "Fiódor Dostoiévski",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L056",
+      "title": "The Economic Consequences of the Peace",
+      "author": "John Maynard Keynes",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L059",
+      "title": "Little Women",
+      "author": "Louisa May Alcott",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L061",
+      "title": "My Own Story",
+      "author": "Emmeline Pankhurst",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    },
+    {
+      "id": "L062",
+      "title": "The Importance of Being Earnest",
+      "author": "Oscar Wilde",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "pending"
+    }
+  ]
+}
