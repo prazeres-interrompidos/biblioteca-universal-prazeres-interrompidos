@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L081",
+  "slug": "white-nights",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 73,
+  "paragraphs": 381,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L081_White_Nights_Fiodor_Dostoievski.pdf",
+      "bytes": 822795,
+      "sha256": "06a7eba39fc518bda559a730a104c644aa5c1ea43dd06a59d1b6ef28e14799a7"
+    },
+    "epub": {
+      "filename": "L081_White_Nights_Fiodor_Dostoievski.epub",
+      "bytes": 707687,
+      "sha256": "0433262d17404dee9b2ed70b0ccc36753fb11052c8fa9259bc878e3189b98f8f"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "0433262d17404dee9b2ed70b0ccc36753fb11052c8fa9259bc878e3189b98f8f",
+    "bodyTextSha256": "9b22e27967ed61e675c16af9a74b3ff540a2260613cfe88aa147c196e7e7020f",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "02",
+    "title": "Episódio 02 - As Escolhas de Sivaldo Venerando: Noites Brancas, Fiódor Dostoiévski (Editora Alma dos Livros)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-02---As-Escolhas-de-Sivaldo-Venerando-Noites-Brancas--Fidor-Dostoivski-Editora-Alma-dos-Livros-e3l9h8q",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/121995994/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-26%2F426860050-44100-2-6953b8b5d94e2.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 113,
+    "guid": "ee74522c-c243-449f-a541-a6f698b759e4",
+    "publishedDate": "Fri, 26 Jun 2026 05:05:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

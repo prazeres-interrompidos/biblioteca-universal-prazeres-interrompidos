@@ -1,0 +1,1627 @@
+{
+  "schemaVersion": 2,
+  "id": "prometheus-bound",
+  "editorialCaseId": "L069",
+  "approved": true,
+  "approvalDate": "2026-12-05",
+  "releaseTag": "classicos-prometheus-bound-v1",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-prometheus-bound-v1/",
+  "title": "Prometheus Bound",
+  "originalTitle": "Prometheus Bound",
+  "author": "Ésquilo",
+  "collection": "Teatro",
+  "library": "Biblioteca Universal",
+  "language": "en",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "publishedDate": "2026-12-05",
+  "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "27458",
+    "url": "https://www.gutenberg.org/ebooks/27458",
+    "edition": "Tradução inglesa de Theodore Alois Buckley, 1849, incluindo as notas históricas.",
+    "lawUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475"
+  },
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "titlePage": {
+    "title": "Prometheus Bound",
+    "author": "Ésquilo",
+    "collection": "Teatro",
+    "library": "Biblioteca Universal",
+    "genre": "Teatro",
+    "publisher": "Prazeres Interrompidos",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "technical": [
+    "<i xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\">Prometheus Bound</i> · Ésquilo",
+    "Edição digital: Prazeres Interrompidos, 2026.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/>Biblioteca Universal · Teatro.",
+    "Tradução: Theodore Alois Buckley.",
+    "Texto de <i xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\">Aeschylus' Prometheus Bound and the Seven Against Thebes</i>.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/>Fonte: Project Gutenberg, eBook n.º 27458.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/><a xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" href=\"https://www.gutenberg.org/ebooks/27458\">www.gutenberg.org/ebooks/27458</a>",
+    "Transcrição e preparação da fonte: Produced by Suzanne Lybarger, Turgut Dincer, Brian Janes, and the Online Distributed Proofreading Team at https://www.pgdp.net..",
+    "Grafia da fonte preservada. Edição de texto; ilustrações da edição de origem não reproduzidas.",
+    "Texto em domínio público em Portugal, segundo os prazos aplicáveis ao autor e ao tradutor (<a xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" href=\"https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475\">artigos 31.º e 38.º do CDADC</a>).",
+    "Capa e contracapa: ilustração criada com inteligência artificial.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/>Distribuição gratuita e sem fins comerciais."
+  ],
+  "paragraphs": [
+    "<h2 id=\"texto_001-bu_h_0_0\">PROMETHEUS CHAINED.</h2>",
+    "<p class=\"two\">Prometheus having, by his attention to the wants of\nmen, provoked the anger of Jove, is bound down in a cleft of a rock\nin a distant desert of Scythia. Here he not only relates the\nwanderings, but foretells the future lot of Io, and likewise\nalludes to the fall of Jove's dynasty. Disdaining to explain his\nmeaning to Mercury, he is swept into the abyss amid terrific\nhurricane and earthquake.</p>",
+    "<h4 id=\"texto_001-bu_h_0_1\">PERSONS REPRESENTED.</h4>",
+    "<p><span class=\"smcap\">Strength.<br/>\nForce.</span></p>",
+    "<p class=\"three\"><span class=\"smcap\">Chorus of Nymphs, daughters of\nOcean.</span></p>",
+    "<p><span class=\"smcap\">Vulcan.</span></p>",
+    "<p class=\"three\"><span class=\"smcap\">Io, daughter of\nInachus</span></p>",
+    "<p><span class=\"smcap\">Prometheus.</span></p>",
+    "<p class=\"three\"><span class=\"smcap\">Mercury.</span></p>",
+    "<p><span class=\"smcap\">Strength, Force, Vulcan,\nPrometheus.</span></p>",
+    "<p><span class=\"smcap\">Strength.</span> <a id=\"texto_001-FNanchor_1\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_1\">1</a>We are\ncome to a plain, the distant boundary of the earth, to the\nScythian track, to an untrodden<a id=\"texto_001-FNanchor_2\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_2\">2</a>\ndesert. Vulcan, it behooves thee that the mandates, which thy Sire\nimposed, be thy concern—to bind this daring wretch<a id=\"texto_001-FNanchor_3\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_3\">3</a> to the lofty-cragged rocks, in fetters of\nadamantine chains that can not be broken; for he stole and gave to\nmortals thy honor, the brilliancy of fire [that aids] all arts.<a id=\"texto_001-FNanchor_4\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_4\">4</a> Hence for such a trespass he must needs give\nretribution to the gods, that he may be taught to submit to the\nsovereignty of Jupiter, and to cease from his philanthropic\ndisposition.</p>",
+    "<p><span class=\"smcap\">Vulcan.</span> Strength and Force, as far as\nyou are concerned, the mandate of Jupiter has now<a id=\"texto_001-FNanchor_5\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_5\">5</a> its consummation, and there is no farther\nobstacle. But I have not the courage to bind perforce a kindred god\nto this weather-beaten ravine. Yet in every way it is necessary for\nme to take courage for this task; for a dreadful thing it is to\ndisregard<a id=\"texto_001-FNanchor_6\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_6\">6</a> the directions of the Sire.<a id=\"texto_001-FNanchor_7\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_7\">7</a> Lofty-scheming son of right-counseling Themis,\nunwilling shall I rivet thee unwilling in indissoluble shackles to\nthis solitary rock, where nor voice nor form of any one of mortals\nshalt thou see;<a id=\"texto_001-FNanchor_8\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_8\">8</a> but slowly scorched by the\nbright blaze of the sun thou shalt lose the bloom of thy\ncomplexion; and to thee joyous shall night in spangled robe<a id=\"texto_001-FNanchor_9\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_9\">9</a> veil the light; and the sun again disperse the\nhoar-frost of the morn; and evermore shall the pain of the present\nevil waste thee; for no one yet born shall release thee. Such\nfruits hast thou reaped from thy friendly disposition to mankind.\nFor thou, a god, not crouching beneath the wrath of the gods, hast\nimparted to mortals honors beyond what was right. In requital\nwhereof thou shalt keep sentinel on this cheerless rock, standing\nerect, sleepless, not bending a knee:<a id=\"texto_001-FNanchor_10\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_10\">10</a>\nand many laments and unavailing groans shalt thou utter; for the\nheart of Jupiter is hard to be entreated; and every one that has\nnewly-acquired power is stern.</p>",
+    "<p><span class=\"smcap\">St.</span> Well, well! Why art thou delaying\nand vainly commiserating? Why loathest thou not the god that is\nmost hateful to the gods, who has betrayed thy prerogative to\nmortals?</p>",
+    "<p><span class=\"smcap\">Vul.</span> Relationship and intimacy are of\ngreat power.</p>",
+    "<p><span class=\"smcap\">St.</span> I grant it—but how is it\npossible to disobey the Sire's word? Dreadest thou not this the\nrather?</p>",
+    "<p><span class=\"smcap\">Vul.</span> Ay truly thou art ever pitiless\nand full of boldness.</p>",
+    "<p><span class=\"smcap\">St.</span> For to deplore this wretch is no\ncure [for him]. But concern not thou thyself vainly with matters\nthat are of no advantage.</p>",
+    "<p><span class=\"smcap\">Vul.</span> O much detested handicraft!</p>",
+    "<p><span class=\"smcap\">St.</span> Wherefore loathest thou it! for\nwith the ills now present thy craft in good truth is not at all\nchargeable.</p>",
+    "<p><span class=\"smcap\">Vul.</span> For all that, I would that some\nother had obtained this.</p>",
+    "<p><span class=\"smcap\">St.</span> Every thing has been achieved\nexcept for the gods to rule; for no one is free save Jupiter.<a id=\"texto_001-FNanchor_11\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_11\">11</a></p>",
+    "<p><span class=\"smcap\">Vul.</span> I know it—and I have\nnothing to say against it.<a id=\"texto_001-FNanchor_12\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_12\">12</a></p>",
+    "<p><span class=\"smcap\">St.</span> Wilt thou not then bestir thyself\nto cast fetters about this wretch, that the Sire may not espy thee\nloitering?</p>",
+    "<p><span class=\"smcap\">Vul.</span> Ay, and in truth you may see the\nmanacles ready.</p>",
+    "<p><span class=\"smcap\">St.</span> Take them, and with mighty force\nclench them with the mallet about his hands: rivet him close to the\ncrags.</p>",
+    "<p><span class=\"smcap\">Vul.</span> This work of ours is speeding to\nits consummation and loiters not.</p>",
+    "<p><span class=\"smcap\">St.</span> Smite harder, tighten, slacken at\nno point, for he hath cunning to find outlets even from\nimpracticable difficulties.</p>",
+    "<p><span class=\"smcap\">Vul.</span> This arm at all events is\nfastened inextricably.</p>",
+    "<p><span class=\"smcap\">St.</span> And now clasp this securely, that\nhe may perceive himself to be a duller contriver than Jupiter.</p>",
+    "<p><span class=\"smcap\">Vul.</span> Save this [sufferer], no one\ncould with reason find fault with me.</p>",
+    "<p><span class=\"smcap\">St.</span> Now by main force rivet the\nruthless fang of an adamantine wedge right through his breast.<a id=\"texto_001-FNanchor_13\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_13\">13</a></p>",
+    "<p><span class=\"smcap\">Vul.</span> Alas! alas! Prometheus, I sigh\nover thy sufferings.</p>",
+    "<p><span class=\"smcap\">St.</span> Again thou art hanging back, and\nsighest thou over the enemies of Jupiter? Look to it, that thou\nhast not at some time to mourn for thyself.</p>",
+    "<p><span class=\"smcap\">Vul.</span> Thou beholdest a spectacle\nill-sighted to the eye.</p>",
+    "<p><span class=\"smcap\">St.</span> I behold this wretch receiving\nhis deserts. But fling thou these girths round his sides.</p>",
+    "<p><span class=\"smcap\">Vul.</span> I must needs do this; urge me\nnot very much.</p>",
+    "<p><span class=\"smcap\">St.</span> Ay, but I will urge thee, and set\nthee on too. Move downward, and strongly link his legs.</p>",
+    "<p><span class=\"smcap\">Vul.</span> And in truth the task is done\nwith no long toil.</p>",
+    "<p><span class=\"smcap\">St.</span> With main force now smite the\ngalling fetters, since stern indeed is the inspector of this\nwork.</p>",
+    "<p><span class=\"smcap\">Vul.</span> Thy tongue sounds in accordance\nwith thy form.</p>",
+    "<p><span class=\"smcap\">St.</span> Yield thou to softness, but taunt\nnot me with ruthlessness and harshness of temper.</p>",
+    "<p><span class=\"smcap\">Vul.</span> Let us go; since he hath the\nshackles about his limbs.</p>",
+    "<p><span class=\"smcap\">St.</span> There now be insolent; and after\npillaging the prerogatives of the gods, confer them on creatures of\na day. In what will mortals be able to alleviate these agonies of\nthine? By no true title do the divinities call thee Prometheus; for\nthou thyself hast need of a Prometheus, by means of which you will\nslip out of this fate.<a id=\"texto_001-FNanchor_14\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_14\">14</a></p>",
+    "<p class=\"four\">[<i>Exeunt</i> <span class=\"smcap\">Strength</span>\n<i>and</i> <span class=\"smcap\">Force</span>.</p>",
+    "<p><span class=\"smcap\">Prometheus.</span> O divine æther, and\nye swift-winged breezes, and ye fountains of rivers, and countless\ndimpling<a id=\"texto_001-FNanchor_15\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_15\">15</a> of the waves of the deep,\nand thou earth, mother of all—and to the all-seeing orb of\nthe Sun I appeal; look upon me, what treatment I, a god, am\nenduring at the hand of the gods! Behold with what indignities\nmangled I shall have to wrestle through time of years innumerable.\nSuch an ignominious bondage hath the new ruler of the immortals\ndevised against me. Alas! alas! I sigh over the present suffering,\nand that which is coming on. How, where must a termination of these\ntoils arise? And yet what is it I am saying? I know beforehand all\nfuturity exactly, and no suffering will come upon me unlooked-for.\nBut I needs must bear my doom as easily as may be, knowing as I do,\nthat the might of Necessity can not be resisted.</p>",
+    "<p>But yet it is not possible for me either to hold my peace, or\nnot to hold my peace touching these my fortunes. For having\nbestowed boons upon mortals, I am enthralled unhappy in these\nhardships. And I am he that searched out the source of fire, by\nstealth borne-off inclosed in a fennel-rod,<a id=\"texto_001-FNanchor_16\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_16\">16</a>\nwhich has shown itself a teacher of every art to mortals, and a\ngreat resource. Such then as this is the vengeance that I endure\nfor my trespasses, being riveted in fetters beneath the naked\nsky.</p>",
+    "<p>Hah! what sound, what ineffable odor<a id=\"texto_001-FNanchor_17\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_17\">17</a>\nhath been wafted to me, emanating from a god, or from mortal, or of\nsome intermediate nature? Has there come anyone to the remote rock\nas a spectator of my sufferings, or with what intent!<a id=\"texto_001-FNanchor_18\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_18\">18</a> Behold me an ill-fated god in durance, the foe of\nJupiter, him that hath incurred the detestation of all the gods who\nfrequent the court of Jupiter, by reason of my excessive\nfriendliness to mortals. Alas! alas! what can this hasty motion of\nbirds be which I again hear hard by me? The air too is whistling\nfaintly with the whirrings of pinions. Every thing that approaches\nis to me an object of dread.</p>",
+    "<p><span class=\"smcap\">Chorus.</span> Dread thou nothing; for this\nis a friendly band that has come with the fleet rivalry of their\npinions to this rock, after prevailing with difficulty on\nthe mind of our father. And the swiftly-wafting breezes escorted\nme; for the echo of the clang of steel pierced to the recess of our\ngrots, and banished my demure-looking reserve; and I sped without\nmy sandals in my winged chariot.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Alas! alas! ye offspring of\nprolific Thetys, and daughters of Ocean your sire, who rolls around\nthe whole earth in his unslumbering stream; look upon me, see\nclasped in what bonds I shall keep an unenviable watch on the\ntopmost crags of this ravine.</p>",
+    "<p><span class=\"smcap\">Ch.</span> I see, Prometheus: and a fearful\nmist full of tears darts over mine eyes, as I looked on thy frame\nwithering on the rocks<a id=\"texto_001-FNanchor_19\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_19\">19</a> in these galling\nadamantine fetters: for new pilots are the masters of Olympus; and\nJove, contrary to right, lords it with new laws, and things\naforetime had in reverence he is obliterating.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Oh would that he had sent me\nbeneath the earth, and below into the boundless Tartarus of Hades\nthat receives the dead, after savagely securing me in indissoluble\nbonds, so that no god at any time, nor any other being, had exulted\nin this my doom. Whereas now, hapless one, I, the sport of the\nwinds, suffer pangs that gladden my foes.</p>",
+    "<p><span class=\"smcap\">Ch.</span> Who of the gods is so\nhard-hearted as that these things should be grateful to him? Who is\nthere that sympathizes not with thy sufferings, Jove excepted? He,\nindeed, in his wrath, assuming an inflexible temper, is evermore\noppressing the celestial race! nor will he cease before that either\nhe shall have sated his heart, or some one by some stratagem shall\nhave seized upon his sovereignity that will be no easy prize.</p>",
+    "<p><span class=\"smcap\">Pr.</span> In truth hereafter the president\nof the immortals<a id=\"texto_001-FNanchor_20\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_20\">20</a> shall have need of me,\nalbeit that I am ignominiously suffering in stubborn shackles, to\ndiscover to him the new plot by which he is to be despoiled of his\nsceptre and his honors. But neither shall he win me by the\nhoney-tongued charms of persuasion; nor will I at any time,\ncrouching beneath his stern threats, divulge this matter, before he\nshall have released me from my cruel bonds, and shall be willing to\nyield me retribution for this outrage.</p>",
+    "<p><span class=\"smcap\">Ch.</span> Thou indeed both art bold, and\nyieldest nought to thy bitter calamities, but art over free in thy\nlanguage. But piercing terror is worrying my soul; for I fear for\nthy fortunes. How, when will it be thy destiny to make the haven\nand see the end of these thy sufferings? for the son of Saturn has\nmanners that supplication cannot reach, and an inexorable\nheart.</p>",
+    "<p><span class=\"smcap\">Pr.</span> I know that Jupiter is harsh, and\nkeeps justice to himself; but for all that he shall hereafter be\nsoftened in purpose, when he shall be crushed in this way; and,\nafter calming his unyielding temper with eagerness will he\nhereafter come into league and friendship with me that will eagerly\n[welcome him].</p>",
+    "<p><span class=\"smcap\">Ch.</span> Unfold and speak out to us the\nwhole story, from what accusation has Jupiter seized thee, and is\nthus disgracefully and bitterly tormenting thee. Inform us, if thou\nbe in no respect hurt by the recital.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Painful indeed are these things\nfor me to tell, and painful too for me to hold my peace, and in\nevery way grievous. As soon as the divinities began discord, and a\nfeud was stirred up among them with one another—one party<a id=\"texto_001-FNanchor_21\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_21\">21</a> wishing to eject Saturn from his throne, in\norder forsooth that Jupiter might be king, and others expediting\nthe reverse, that Jupiter might at no time rule over the gods: then\nI, when I gave the best advice, was not able to prevail upon the\nTitans, children of Uranus and Terra; but they, contemning in their\nstout spirits wily schemes, fancied that without any trouble, and\nby dint of main force, they were to win the sovereignty. But it was\nnot once only that my mother Themis, and Terra, a single person\nwith many titles, had forewarned me of the way in which the future\nwould be accomplished; how it was destined, that, not by main\nforce, nor by the strong hand, but by craft the victors should\nprevail. When, however, I explained such points in discourse, they\ndeigned not to pay me any regard at all. Of the plans which then\npresented themselves to me, the best appeared that I should take my\nmother and promptly side with Jupiter, who was right willing [to\nreceive us]. And 'tis by means of my counsels that the murky abyss\nof Tartarus overwhelms the antique Saturn, allies and all. After\nthus being assisted by me, the tyrant of the gods hath recompensed\nme with this foul recompense. For somehow this malady attaches to\ntyranny, not to put confidence in its friends. But for your\ninquiries upon what charge is it that he outrages me, this I will\nmake clear. As soon as he has established himself on his father's\nthrone, he assigns forthwith to the different divinities each his\nhonors, and he was marshaling in order his empire; but of\nwoe-begone mortals he made no account, but wished, after having\nannihilated the entire race, to plant another new one. And these\nschemes no one opposed except myself: But I dared: I ransomed\nmortals from being utterly destroyed, and going down to Hades. 'Tis\nfor this, in truth, that I am bent by sufferings such as these,\nagonizing to endure, and piteous to look upon. I that had\ncompassion for mortals, have myself been deemed unworthy to obtain\nthis, but mercilessly am thus coerced to order, a spectacle\ninglorious to Jupiter.</p>",
+    "<p><span class=\"smcap\">Ch.</span> Iron-hearted and formed of rock\ntoo, Prometheus, is he, who condoles not with thy toils: for I\ncould have wished never to have beheld them, and now, when I behold\nthem, I am pained in my heart.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Ay, in very deed I am a piteous\nobject for friends to behold.</p>",
+    "<p><span class=\"smcap\">Ch.</span> And didst thou chance to advance\neven beyond this?</p>",
+    "<p><span class=\"smcap\">Pr.</span> Yes! I prevented mortals from\nforeseeing their doom.</p>",
+    "<p><span class=\"smcap\">Ch.</span> By finding what remedy for this\nmalady?</p>",
+    "<p><span class=\"smcap\">Pr.</span> I caused blind hopes to dwell\nwithin them.</p>",
+    "<p><span class=\"smcap\">Ch.</span> In this thou gavest a mighty\nbenefit to mortals.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Over and above these boons,\nhowever, I imparted fire to them.</p>",
+    "<p><span class=\"smcap\">Ch.</span> And do the creatures of a day now\npossess bright fire?</p>",
+    "<p><span class=\"smcap\">Pr.</span> Yes—from which they will\nmoreover learn thoroughly many arts.</p>",
+    "<p><span class=\"smcap\">Ch. Is</span> it indeed on charges such as\nthese that Jupiter is both visiting thee with indignities, and in\nno wise grants thee a respite from thy pains? And is no period to\nthy toils set before thee?</p>",
+    "<p><span class=\"smcap\">Pr.</span> None other assuredly, but when it\nmay please him.</p>",
+    "<p><span class=\"smcap\">Ch.</span> And how shall it be his good\npleasure? What hope is there? Seest thou not that thou didst err?\nbut how thou didst err, I can not relate with pleasure,\nand it would be a pain to you. But let us leave these points, and\nsearch thou for some escape from thine agony.</p>",
+    "<p><span class=\"smcap\">Pr.</span> 'Tis easy, for any one that hath\nhis foot unentangled by sufferings, both to exhort and to admonish\nhim that is in evil plight. But I knew all these things willingly,\nwillingly I erred, I will not gainsay it; and in doing service to\nmortals I brought upon myself sufferings. Yet not at all did I\nimagine, that, in such a punishment as this, I was to wither away\nupon lofty rocks, meeting with this desolate solitary crag. And yet\nwail ye not over my present sorrows, but after alighting on the\nground, list ye to the fortune that is coming on, that ye may learn\nthe whole throughout. Yield to me, yield ye, take ye a share in the\nwoes of him that is now suffering. Hence in the same way doth\ncalamity, roaming to and fro, settle down on different\nindividuals.</p>",
+    "<p><span class=\"smcap\">Ch.</span> Upon those who are nothing loth\nhast thou urged this, Prometheus: and now having with light step\nquitted my rapidly-wafted chariot-seat, and the pure æther,\nhighway of the feathered race, I will draw near to this rugged\nground: and I long to hear the whole tale of thy sufferings.</p>",
+    "<p class=\"center\"><i>Enter</i> <span class=\"smcap\">Ocean</span>.</p>",
+    "<p>I am arrived at the end of a long journey,<a id=\"texto_001-FNanchor_22\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_22\">22</a> having passed over [it] to thee, Prometheus,\nguiding this winged steed of mine, swift of pinion, by my will,\nwithout a bit; and, rest assured, I sorrow with thy misfortunes.\nFor both the tie of kindred thus constrains me, and, relationship\napart, there is no one on whom I would bestow a larger share [of my\nregard] than to thyself. And thou shalt know that these words are\nsincere, and that it is not in me vainly to do lip-service; for\ncome, signify to me in what it is necessary for me to assist\nthee; for at no time shalt thou say that thou hast a stancher\nfriend than Oceanus.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Hah! what means this? and hast\nthou too come to be a witness of my pangs? How hast thou ventured,\nafter quitting both the stream that bears thy name, and the\nrock-roofed self-wrought<a id=\"texto_001-FNanchor_23\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_23\">23</a>\ngrots, to come into the iron teeming land? Is it that you may\ncontemplate my misfortunes, and as sympathizing with my woes that\nthou hast come? Behold a spectacle, me here the friend of Jupiter,\nthat helped to establish his sovereignty, with what pains I am bent\nby him.</p>",
+    "<p><span class=\"smcap\">Oc.</span> I see, Prometheus, and to thee,\nsubtle as thou art, I wish to give the best counsel. Know thyself,\nand assume to thyself new manners; for among the gods too there is\na new monarch. But if thou wilt utter words thus harsh and whetted,\nJupiter mayhap, though seated far aloft, will hear thee, so that\nthe present bitterness of sufferings will seem to thee to be\nchild's play. But, O hapless one! dismiss the passion which thou\nfeelest, and search for a deliverance from these sufferings of\nthine. Old-fashioned maxims these, it may be, I appear to thee to\nutter; yet such becomes the wages of the tongue that talks too\nproudly. But not even yet art thou humble, nor submittest to ills;\nand in addition to those that already beset thee, thou art willing\nto bring others upon thee. Yet not, if at least thou takest me for\nthy instructor, wilt thou stretch out thy leg against the\npricks; as thou seest that a harsh monarch, and one that is not\nsubject to control, is lording it. And now I for my part will go,\nand will essay, if I be able, to disinthrall thee from these thy\npangs. But be thou still, nor be over impetuous in thy language.\nWhat! knowest thou not exactly, extremely intelligent as thou art,\nthat punishment is inflicted on a froward tongue?</p>",
+    "<p><span class=\"smcap\">Pr.</span> I give thee joy, because that\nthou hast escaped censure, after taking part in and venturing along\nwith me in all things. And now leave him alone, and let it not\nconcern thee. For in no wise wilt thou persuade him; for he is not\nopen to persuasion. And look thou well to it that thou take not\nharm thyself by the journey.</p>",
+    "<p><span class=\"smcap\">Oc.</span> Thou art far better calculated by\nnature to instruct thy neighbors than thyself: I draw my conclusion\nfrom fact, and not from word. But think not for a moment to divert\nme from the attempt. For I am confident, yea, I am confident, that\nJupiter will grant me this boon, so as to release thee from these\npangs of thine.</p>",
+    "<p><span class=\"smcap\">Pr.</span> In part I commend thee, and will\nby no means at any time cease to do so. For in zeal to serve me\nthou lackest nothing. But trouble thyself not; for in vain, without\nbeing of any service to me,<a id=\"texto_001-FNanchor_24\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_24\">24</a>\nwilt thou labor, if in any respect thou art willing to labor. But\nhold thou thy peace, and keep thyself out of harm's way; for I,\nthough I be in misfortune, would not on this account be willing\nthat sufferings should befall as many as possible. No,\nindeed, since also the disasters of my brother Atlas gall my heart,\nwho is stationed in the western regions, sustaining on his\nshoulders the pillar of heaven and of earth, a burden not of easy\ngrasp. I commiserated too when I beheld the earth-born inmate of\nthe Cilician caverns, a tremendous prodigy, the hundred-headed\nimpetuous Typhon, overpowered by force, who withstood all the gods,\nhissing slaughter from his hungry jaws; and from his eyes there\nflashed a hideous glare, as though he would perforce overthrow the\nsovereignty of Jove. But the sleepless shaft of Jupiter came upon\nhim, the descending thunderbolt breathing forth flame, which scared\nhim out of his presumptuous bravadoes; for having been smitten to\nhis very soul he was crumbled to a cinder, and thunder-blasted in\nhis prowess. And now, a helpless and paralyzed form is he lying\nhard by a narrow frith, pressed down beneath the roots of\nÆtna.<a id=\"texto_001-FNanchor_25\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_25\">25</a> And, seated on the topmost\npeaks, Vulcan forges the molten masses, whence there shall\none day burst forth floods devouring with fell jaws the level\nfields of fruitful Sicily: with rage such as this shall Typhon boil\nover in hot artillery of a never-glutted fire-breathing storm;\nalbeit he hath been reduced to ashes by the thunder-bolt of\nJupiter. But thou art no novice, nor needest thou me for thine\ninstructor. Save thyself as best thou knowest how; but I will\nexhaust my present fate until such time as the spirit of Jupiter\nshall abate its wrath.</p>",
+    "<p><span class=\"smcap\">Oc.</span> Knowest thou not this then,\nPrometheus, that words are the physicians of a distempered\nfeeling?<a id=\"texto_001-FNanchor_26\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_26\">26</a></p>",
+    "<p><span class=\"smcap\">Pr.</span> True, if one seasonably soften\ndown the heart, and do not with rude violence reduce a swelling\nspirit.</p>",
+    "<p><span class=\"smcap\">Oc.</span> Ay, but in foresight along with\nboldness<a id=\"texto_001-FNanchor_27\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_27\">27</a> what mischief is there that\nthou seest to be inherent? inform me.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Superfluous trouble and trifling\nfolly.</p>",
+    "<p><span class=\"smcap\">Oc.</span> Suffer me to sicken in this said\nsickness, since 'tis of the highest advantage for one that is wise\nnot to seem to be wise.</p>",
+    "<p><span class=\"smcap\">Pr.</span> (Not so, for) this trespass will\nseem to be mine.</p>",
+    "<p><span class=\"smcap\">Oc.</span> Thy language is plainly sending\nme back to my home.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Lest thy lamentation over me\nbring thee into ill-will.</p>",
+    "<p><span class=\"smcap\">Oc.</span> What with him who hath lately\nseated himself on the throne that ruleth over all?</p>",
+    "<p><span class=\"smcap\">Pr.</span> Beware of him lest at any time\nhis heart be moved to wrath.</p>",
+    "<p><span class=\"smcap\">Oc.</span> Thy disaster, Prometheus, is my\nmonitor.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Away! withdraw thee, keep thy\npresent determination.</p>",
+    "<p><span class=\"smcap\">Oc.</span> On me, hastening to start, hast\nthou urged this injunction; for my winged quadruped flaps with his\npinions the smooth track of æther; and blithely would he\nrecline his limbs in his stalls at home.</p>",
+    "<p class=\"four\">[<i>Exit</i> <span class=\"smcap\">Ocean.</span></p>",
+    "<p><span class=\"smcap\">Ch.</span> I bewail thee for thy lost fate,\nPrometheus. A flood of trickling tears from my yielding eyes has\nbedewed my cheek with its humid gushings; for Jupiter commanding\nthis thine unenviable doom by laws of his own, displays his spear\nappearing superior o'er the gods of old.<a id=\"texto_001-FNanchor_28\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_28\">28</a>\nAnd now the whole land echoes with wailing—they wail thy\nstately and time-graced honors, and those of thy brethren; and all\nthey of mortal race that occupy a dwelling neighboring on hallowed\nAsia<a id=\"texto_001-FNanchor_29\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_29\">29</a> mourn with thy\ndeeply-deplorable sufferings: the virgins that dwell in the land of\nColchis too, fearless of the fight, and the Scythian horde who\npossess the most remote regions of earth around lake Mæotis;\nand the war-like flower of Arabia,<a id=\"texto_001-FNanchor_30\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_30\">30</a>\nwho occupy a fortress on the craggy heights in the neighborhood of\nCaucasus, a warrior-host, clamoring amid sharply-barbed spears.</p>",
+    "<p>One other god only, indeed, have I heretofore beheld in\nmiseries, the Titan Atlas, subdued by the galling of adamantine<a id=\"texto_001-FNanchor_31\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_31\">31</a> bonds, who evermore in his back is groaning\nbeneath<a id=\"texto_001-FNanchor_32\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_32\">32</a> the excessive mighty mass of\nthe pole of heaven. And the billow of the deep roars as it falls in\ncadence, the depth moans, and the murky vault of Hades rumbles\nbeneath the earth, and the fountains of the pure streaming rivers\nwail for his piteous pains.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Do not, I pray you, suppose that\nI am holding my peace from pride or self-will; but by reflection am\nI gnawed to the heart, seeing myself thus ignominiously\nentreated.<a id=\"texto_001-FNanchor_33\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_33\">33</a> And yet who but myself\ndefined completely the prerogative for these same new gods? But on\nthese matters I say nothing, for I should speak to you already\nacquainted with these things. But for the misfortunes that existed\namong mortals, hear how I made them, that aforetime lived as\ninfants, rational and possessed of intellect.<a id=\"texto_001-FNanchor_34\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_34\">34</a>\nAnd I will tell you, having no complaint against mankind, as\ndetailing the kindness of the boons which I bestowed upon them:\nthey who at first seeing saw in vain, hearing they heard not. But,\nlike to the forms of dreams, for a long time they used to huddle\ntogether all things at random, and naught knew they about\nbrick-built<a id=\"texto_001-FNanchor_35\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_35\">35</a> and sun-ward houses, nor\ncarpentry; but they dwelt in the excavated earth like tiny emmets\nin the sunless depths of caverns. And they had no sure sign either\nof winter, or of flowery spring, or of fruitful summer; but they\nused to do every thing without judgment, until indeed I showed to\nthem the risings of the stars and their settings,<a id=\"texto_001-FNanchor_36\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_36\">36</a> hard to be discerned.</p>",
+    "<p>And verily I discover for them Numbers, the surpassing all\ninventions,<a id=\"texto_001-FNanchor_37\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_37\">37</a> the combinations too of\nletters, and Memory, effective mother-nurse of all arts. I also\nfirst bound with yokes beasts submissive to the collars; and in\norder that with their bodies they might become to mortals\nsubstitutes for their severest toils, I brought steeds under cars\nobedient to the rein,<a id=\"texto_001-FNanchor_38\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_38\">38</a> a glory to pompous\nluxury. And none other than I invented the canvas-winged chariots\nof mariners that roam over the ocean. After discovering for mortals\nsuch inventions, wretch that I am, I myself have no device whereby\nI may escape from my present misery.</p>",
+    "<p><span class=\"smcap\">Ch.</span> Thou hast suffered unseemly ills,\nbaulked in thy discretion thou art erring; and like a bad\nphysician, having fallen into a distemper thou art faint-hearted,\nand, in reference to thyself, thou canst not discover by what\nmanner of medicines thou mayest be cured.</p>",
+    "<p><span class=\"smcap\">Pr.</span> When thou hearest the rest of my\ntale, thou wilt wonder still more what arts and resources I\ncontrived. For the greatest—if that any one fell into a\ndistemper, there was no remedy, neither in the way of diet, nor of\nliniment, nor of potion, but for lack of medicines they used to\npine away to skeletons, before that I pointed out to them the\ncomposition<a id=\"texto_001-FNanchor_39\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_39\">39</a> of mild remedies, wherewith\nthey ward off all their maladies. Many modes too of the divining\nart did I classify, and was the first that discriminated among\ndreams those which are destined to be a true vision; obscure vocal\nomens<a id=\"texto_001-FNanchor_40\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_40\">40</a> too I made known to\nthem; tokens also incidental on the road, and the flight of birds\nof crooked talons I clearly defined, both those that are in their\nnature auspicious, and the ill-omened, and what the kind of life\nthat each leads, and what are their feuds and endearments<a id=\"texto_001-FNanchor_41\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_41\">41</a> and intercourse one with another: the smoothness\ntoo of the entrails, and what hue they must have to be acceptable\nto the gods, the various happy formations of the gall and liver,\nand the limbs enveloped in fat: and having roasted the long chine I\npointed out to mortals the way into an abstruse art; and I brought\nto light the fiery symbols<a id=\"texto_001-FNanchor_42\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_42\">42</a>\nthat were aforetime wrapt in darkness. Such indeed were these\nboons; and the gains to mankind that were hidden under ground,\nbrass, iron, silver, and gold—who could assert that he had\ndiscovered before me? No one, I well know, who does not mean to\nidly babble. And in one brief sentence learn the whole at\nonce—All arts among the human race are from Prometheus.</p>",
+    "<p><span class=\"smcap\">Ch.</span> Do not now serve the human race\nbeyond what is profitable, nor disregard thyself in thy distress:\nsince I have good hopes that thou shalt yet be liberated from these\nshackles, and be not one whit less powerful than Jove.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Not at all in this way is Fate,\nthat brings events to their consummation ordained to accomplish\nthese things: but after having been bent by countless\nsufferings and calamities, thus am I to escape from my shackles.\nAnd art is far less powerful than necessity.</p>",
+    "<p><span class=\"smcap\">Ch.</span> Who then is the pilot of\nnecessity?</p>",
+    "<p><span class=\"smcap\">Pr.</span> The triform Fates and the\nremembering Furies.</p>",
+    "<p><span class=\"smcap\">Ch.</span> Is Jupiter then less powerful\nthan these?</p>",
+    "<p><span class=\"smcap\">Pr.</span> Most certainly he can not at any\nrate escape his doom.<a id=\"texto_001-FNanchor_43\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_43\">43</a></p>",
+    "<p><span class=\"smcap\">Ch.</span> Why, what is doomed for Jupiter\nbut to reign for evermore?</p>",
+    "<p><span class=\"smcap\">Pr.</span> This thou mayest not yet learn,\nand do not press it.</p>",
+    "<p><span class=\"smcap\">Ch.</span> 'Tis surely some solemn mystery\nthat thou veilest.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Make mention of some other\nmatter; it is by no means seasonable to proclaim this; but it must\nbe shrouded in deepest concealment; for it is by keeping this\nsecret that I am to escape from my ignominious shackles and\nmiseries.</p>",
+    "<p><span class=\"smcap\">Ch.</span> Never may Jupiter, who directs\nall things, set his might in opposition to my purpose: nor may I be\nbackward in attending upon the gods at their hallowed banquets, at\nwhich oxen are sacrificed, beside the restless stream of my sire\nOcean; and may I not trespass in my words; but may this feeling\nabide by me and never melt away. Sweet it is to pass through a long\nlife in confident hopes, making the spirits swell with bright\nmerriment; but I shudder as I behold thee harrowed by agonies\nincalculable.... For not standing in awe of Jupiter, thou,\nPrometheus, in thy self-will honorest mortals to excess. Come, my\nfriend, own how boonless was the boon; say where is any aid? What\nrelief can come from the creatures of a day? Sawest thou not the\npowerless weakness, nought better than a dream, in which the\nblind race of men is entangled? Never shall at any time the schemes\nof mortals evade the harmonious system of Jupiter. This I learned\nby witnessing thy destructive fate, Prometheus. And far different\nis this strain that now flits toward me from the hymenæal\nchant which I raised around the baths and thy couch with the\nconsent<a id=\"texto_001-FNanchor_44\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_44\">44</a> of nuptials, when, after\nhaving won Hesione with thy love-tokens, thou didst conduct her our\nsister to be thy bride, the sharer of thy bed.</p>",
+    "<p class=\"center\"><i>Enter</i> <span class=\"smcap\">Io</span>.<a id=\"texto_001-FNanchor_45\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_45\">45</a></p>",
+    "<p>What land is this? what race? whom shall I say I here behold\nstorm-tossed in rocky fetters? Of what trespass is the retribution\ndestroying thee? Declare to me into what part of earth I forlorn\nhave roamed. Ah me! alas! alas! again the hornet<a id=\"texto_001-FNanchor_46\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_46\">46</a> stings me miserable: O earth avert<a id=\"texto_001-FNanchor_47\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_47\">47</a> the goblin of earth-born Argus:<a id=\"texto_001-FNanchor_48\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_48\">48</a> I am terrified at the sight of the neatherd of\nthousand eyes, for he is journeying on, keeping a cunning glance,\nwhom not even after death does earth conceal; but issuing forth\nfrom among the departed he chases me miserable, and he makes me to\nwander famished along the shingled strand, while the sounding\nwax-compacted pipe drones on a sleepy strain. Oh! oh! ye powers!\nOh! powers! whither do my far-roaming wanderings convey me? In\nwhat, in what, O son of Saturn, hast thou, having found me\ntransgressing, shackled me in these pangs? Ah! ah! and art thus\nwearing out a timorous wretch frenzied with sting-driven fear. Burn\nme with fire, or bury me in earth, or give me for food to the\nmonsters of the deep, and grudge me not these prayers, O king!\nAmply have my much-traversed wanderings harassed me; nor can I\ndiscover how I may avoid pain. Hearest thou the address of the\nox-horned maiden?</p>",
+    "<p><span class=\"smcap\">Pr.</span> How can I fail to hear the damsel\nthat is frenzy-driven by the hornet, the daughter of Inachus, who\nwarms the heart of Jupiter with love, and now,\nabhorred of Juno, is driven perforce courses of exceeding\nlength?</p>",
+    "<p><span class=\"smcap\">Io.</span> From whence utterest thou the\nname of my father? Tell me, the woe-begone, who thou art, who, I\nsay, O hapless one, that hast thus correctly accosted me miserable,\nand hast named the heaven-inflicted disorder which wastes me,\nfretting with its maddening stings? Ah! ah! violently driven by the\nfamishing tortures of my boundings have I come a victim to the\nwrathful counsels of Juno. And of the ill-fated who are there, ah\nme! that endure woes such as mine? But do thou clearly define to me\nwhat remains for me to suffer, what salve:<a id=\"texto_001-FNanchor_49\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_49\">49</a>\nwhat remedy there is for my malady, discover to me, if at all thou\nknowest: speak, tell it to the wretched roaming damsel.</p>",
+    "<p><span class=\"smcap\">Pr.</span> I will tell thee clearly every\nthing which thou desirest to learn, not interweaving riddles, but\nin plain language, as it is right to open the mouth to friends.\nThou seest him that bestowed fire on mortals, Prometheus.</p>",
+    "<p><span class=\"smcap\">Io.</span> O thou that didst dawn a common\nbenefit upon mortals, wretched Prometheus, as penance for what\noffense art thou thus suffering?</p>",
+    "<p><span class=\"smcap\">Pr.</span> I have just ceased lamenting my\nown pangs.</p>",
+    "<p><span class=\"smcap\">Io.</span> Wilt thou not then accord to me\nthis boon?</p>",
+    "<p><span class=\"smcap\">Pr.</span> Say what it is that thou art\nasking, for thou mightest learn everything from me.</p>",
+    "<p><span class=\"smcap\">Io.</span> Say who it was that bound thee\nfast in this cleft?</p>",
+    "<p><span class=\"smcap\">Pr.</span> The decree of Jupiter, but the\nhand of Vulcan.</p>",
+    "<p><span class=\"smcap\">Io.</span> And for what offenses art thou\npaying the penalty?</p>",
+    "<p><span class=\"smcap\">Pr.</span> Thus much alone is all that I can\nclearly explain to thee.</p>",
+    "<p><span class=\"smcap\">Io.</span> At least, in\naddition to this, discover what time shall be to me woe-worn the\nlimit of my wanderings.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Not to learn this is better for\nthee than to learn it.</p>",
+    "<p><span class=\"smcap\">Io.</span> Yet conceal not from me what I am\nto endure.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Nay, I grudge thee not this\ngift.</p>",
+    "<p><span class=\"smcap\">Io.</span> Why then delayest thou to utter\nthe whole?</p>",
+    "<p><span class=\"smcap\">Pr.</span> 'Tis not reluctance, but I am\nloth to shock thy feelings.</p>",
+    "<p><span class=\"smcap\">Io.</span> Do not be more anxious on my\naccount than is agreeable to me.<a id=\"texto_001-FNanchor_50\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_50\">50</a></p>",
+    "<p><span class=\"smcap\">Pr.</span> Since thou art eager, I must\nneeds tell thee: attend thou.</p>",
+    "<p><span class=\"smcap\">Ch.</span> Not yet, however; but grant me\nalso a share of the pleasure. Let us first learn the malady of this\nmaiden, from her own tale of her destructive<a id=\"texto_001-FNanchor_51\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_51\">51</a>\nfortunes; but, for the sequel of her afflictions let her be\ninformed by thee.</p>",
+    "<p><span class=\"smcap\">Pr.</span> It is thy part, Io, to minister\nto the gratification of these now before thee, both for all other\nreasons, and that they are the sisters of thy father. Since to weep\nand lament over misfortunes, when one is sure to win a tear from\nthe listeners, is well worth the while.</p>",
+    "<p><span class=\"smcap\">Io.</span> I know not how I should disobey\nyou; and in a plain tale ye shall learn everything that ye desire;\nand yet I am pained even to speak of the tempest that hath been\nsent upon me from heaven, and the utter marring of my person,\nwhence it suddenly came upon me, a wretched creature! For nightly\nvisions thronging to my maiden chamber, would entice me with\nsmooth words: \"O damsel, greatly fortunate, why dost thou live long\ntime in maidenhood, when it is in thy power to achieve a match the\nvery noblest? for Jupiter is fired by thy charms with the shaft of\npassion, and longs with thee to share in love. But do not, my\nchild, spurn away from thee the couch of Jupiter; but go forth to\nLerna's fertile mead, to the folds and ox-stalls of thy father,\nthat the eye of Jove may have respite from its longing.\" By dreams\nsuch as these was I unhappy beset every night, until at length I\nmade bold to tell my sire of the dreams that haunted me by night.\nAnd he dispatched both to Pytho and Dodona<a id=\"texto_001-FNanchor_52\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_52\">52</a>\nmany a messenger to consult the oracles, that he might learn what\nit behooved him to do or say, so as to perform what was\nwell-pleasing to the divinities. And they came bringing a report\nback of oracles ambiguously worded, indistinct, and obscurely\ndelivered. But at last a clear response came to Inachus, plainly\ncharging and directing him to thrust me forth both from my home and\nmy country, to stray an outcast to earth's remotest limits; and\nthat, if he would not, a fiery-visaged thunder-bolt would come from\nJupiter, and utterly blot out his whole race. Overcome by oracles\nof Loxias such as these, unwilling did me expel and exclude me\nunwilling from his dwelling: but the bit of Jupiter<a id=\"texto_001-FNanchor_53\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_53\">53</a> perforce constrained him to do this. And\nstraightway my person and my mind were distorted, and horned, as ye\nsee, stung by the keenly-biting fly, I rushed with maniac boundings\nto the sweet stream of Cerchneia, and the fountain<a id=\"texto_001-FNanchor_54\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_54\">54</a> of Lerna; and the earth-born neatherd Argus of\nuntempered fierceness, kept dogging me,\npeering after my footsteps with thick-set eyes. Him, however, an\nunlooked-for sudden fate bereaved of life; but I hornet-stricken am\ndriven by the scourge divine from land to land. Thou hearest what\nhas taken place, and if thou art able to say what pangs there\nremain for me, declare them; and do not, compassionating me, warm\nme with false tales, for I pronounce fabricated statements to be a\nmost foul malady.</p>",
+    "<p><span class=\"smcap\">Ch.</span> Ah! ah! forbear! Alas! Never,\nnever did I expect that a tale [so] strange would come to my ears,\nor that sufferings thus horrible to witness and horrible to endure,\noutrages, terrors with their two-edged goad, would chill my spirit.\nAlas! alas! O Fate! Fate! I shudder as I behold the condition of\nIo.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Prematurely, however, are thou\nsighing, and art full of terror. Hold, until thou shalt also have\nheard the residue.</p>",
+    "<p><span class=\"smcap\">Ch.</span> Say on; inform me fully: to the\nsick indeed it is sweet to get a clear knowledge beforehand of the\nsequel of their sorrows.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Your former desire at any rate ye\ngained from me easily; for first of all ye desired to be informed\nby her recital of the affliction<a id=\"texto_001-FNanchor_55\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_55\">55</a>\nthat attaches to herself. Now give ear to the rest, what sort of\nsufferings it is the fate of this young damsel before you to\nundergo at the hand of Juno: thou too, seed of Inachus, lay to\nheart my words, that thou mayest be fully informed of the\ntermination of thy journey. In the first place, after turning\nthyself from this spot toward the rising of the sun, traverse\nunplowed fields; and thou wilt reach the wandering Scythians, who,\nraised from off the around, inhabit wicker dwellings on\nwell-wheeled cars, equipped with distant-shooting bows; to whom\nthou must not draw near, but pass on out of their land, bringing\nthy feet to approach the rugged roaring shores. And on thy left\nhand dwell the Chalybes, workers of iron, of whom thou must needs\nbeware, for they are barbarous, and not accessible to strangers.\nAnd thou wilt come to the river Hybristes,<a id=\"texto_001-FNanchor_56\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_56\">56</a>\nnot falsely so called, which do not thou cross, for it is not easy\nto ford, until thou shalt have come to Caucasus itself, loftiest of\nmountains, where from its very brow the river spouts forth its\nmight. And surmounting its peaks that neighbor on the stars, thou\nmust go into a southward track, where thou wilt come to the\nman-detesting host of Amazons, who hereafter shall make a\nsettlement, Themiscyra, on the banks of Thermodon, where lies the\nrugged Salmydessian sea-gorge, a host by mariners hated, a\nstep-dame to ships; and they will conduct thee on thy way, and that\nright willingly. Thou shalt come too to the Cimmerian isthmus, hard\nby the very portals of a lake, with narrow passage, which thou\nundauntedly must leave, and cross the Mæotic frith; and there\nshall exist for evermore among mortals a famous legend concerning\nthy passage, and after thy name it shall be called the Bosphorus;\nand after having quitted European ground, thou shalt come to the\nAsiatic continent. Does not then the sovereign of the gods seem to\nyou to be violent alike toward all things? for he a god lusting to\nenjoy the charms of this mortal fair one, hath cast upon her\nthese wanderings. And a bitter wooer, maiden, hast thou found for\nthy hand; for think that the words which thou hast now heard are\nnot even for a prelude.</p>",
+    "<p><span class=\"smcap\">Io.</span> Woe is me! ah! ah!</p>",
+    "<p><span class=\"smcap\">Pr.</span> Thou too in thy turn<a id=\"texto_001-FNanchor_57\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_57\">57</a> art crying out and moaning: what wilt thou do\nthen, when thou learnest the residue of thy ills?</p>",
+    "<p><span class=\"smcap\">Ch.</span> What! hast thou aught of\nsuffering left to tell to her?</p>",
+    "<p><span class=\"smcap\">Pr.</span> Ay, a tempestuous sea of baleful\ncalamities.</p>",
+    "<p><span class=\"smcap\">Io.</span> What gain then is it for me to\nlive? but why did I not quickly fling myself from this rough\nprecipice, that dashing on the plain I had rid myself of all my\npangs? for better is it once to die, than all one's days to suffer\nill.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Verily thou wouldst hardly bear\nthe agonies of me to whom it is not doomed to die. For this would\nbe an escape from sufferings. But now there is no limit set to my\nhardships, until Jove shall have been deposed from his tyranny.</p>",
+    "<p><span class=\"smcap\">Io.</span> What! is it possible that Jupiter\nshould ever fall from his power?</p>",
+    "<p><span class=\"smcap\">Pr.</span> Glad wouldst thou be, I ween, to\nwitness this event.</p>",
+    "<p><span class=\"smcap\">Io.</span> And how not so, I, who through\nJupiter am suffering ill?</p>",
+    "<p><span class=\"smcap\">Pr.</span> Well, then, thou mayest assure\nthyself of these things that they are so.</p>",
+    "<p><span class=\"smcap\">Io.</span> By whom is he to be despoiled of\nhis sceptre of tyranny.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Himself, by his own senseless\ncounsels.</p>",
+    "<p><span class=\"smcap\">Io.</span> In what manner? Specify it, if\nthere be no harm.</p>",
+    "<p><span class=\"smcap\">Pr.</span> He will make such a match as he\nshall one day rue.<a id=\"texto_001-FNanchor_58\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_58\">58</a></p>",
+    "<p><span class=\"smcap\">Io.</span> Celestial or mortal? If it may be\nspoken, tell me.</p>",
+    "<p><span class=\"smcap\">Pr.</span> But why ask its nature? for it is\nnot a matter that I can communicate to you.</p>",
+    "<p><span class=\"smcap\">Io.</span> Is it by a consort that he is to\nbe ejected from his throne?</p>",
+    "<p><span class=\"smcap\">Pr.</span> Yes, surely, one that shall give\nbirth to a son mightier than the father.<a id=\"texto_001-FNanchor_59\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_59\">59</a></p>",
+    "<p><span class=\"smcap\">Io.</span> And has he no refuge from this\nmisfortune?</p>",
+    "<p><span class=\"smcap\">Pr.</span> Not he, indeed, before at any\nrate I after being liberated from my shackles—</p>",
+    "<p><span class=\"smcap\">Io.</span> Who, then, is he that shall\nliberate thee in despite of Jupiter?</p>",
+    "<p><span class=\"smcap\">Pr.</span> It is ordained that it shall be\none of thine own descendants.</p>",
+    "<p><span class=\"smcap\">Io.</span> How sayest thou? Shall child of\nmine release thee from thy ills?</p>",
+    "<p><span class=\"smcap\">Pr.</span> Yes, the third of thy lineage in\naddition to ten other generations.<a id=\"texto_001-FNanchor_60\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_60\">60</a></p>",
+    "<p><span class=\"smcap\">Io.</span> This prophecy of thine is no\nlonger easy for me to form a guess upon.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Nor seek thou to know over well\nthine own pangs.</p>",
+    "<p><span class=\"smcap\">Io.</span> Do not, after proffering me a\nbenefit, withhold it from me.</p>",
+    "<p><span class=\"smcap\">Pr.</span> I will freely grant thee one of\ntwo disclosures.</p>",
+    "<p><span class=\"smcap\">Io.</span> Explain to me first of what sort\nthey are, and allow me my choice.</p>",
+    "<p><span class=\"smcap\">Pr.</span> I allow it thee; for choose\nwhether I shall clearly tell to thee the residue of thy troubles,\nor who it is that is to be my deliverer.</p>",
+    "<p><span class=\"smcap\">Ch.</span> Of these twain do thou vouchsafe\nto bestow the one boon on this damsel, and the other on me, and\ndisdain thou not my request. To her tell the rest of her\nwanderings, and to me him that is to deliver thee; for this I long\n[to hear].</p>",
+    "<p><span class=\"smcap\">Pr.</span> Seeing that ye are eagerly bent\nupon it, I will not oppose your wishes, so as not to utter every\nthing as much as ye desire. To thee in the first place, Io, will I\ndescribe thy mazy wanderings, which do thou engrave on the\nrecording tablets of thy mind.</p>",
+    "<p>When thou shalt have crossed the stream that is the boundary of\nthe Continents, to the ruddy realms of morn where walks the sun<a id=\"texto_001-FNanchor_61\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_61\">61</a> ... having passed over the roaring swell of\nthe sea, until thou shalt reach the Gorgonian plains of Cisthene,\nwhere dwell the Phorcides, three swan-like aged damsels, that\npossess one eye in common, that have but a single tooth, on whom\nne'er doth the sun glance with his rays, nor the nightly moon. And\nhard by are three winged sisters of these, the\nsnake-tressed Gorgons, abhorred of mortals, whom none of human race\ncan look upon and retain the breath of life.<a id=\"texto_001-FNanchor_62\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_62\">62</a>\nSuch is this caution<a id=\"texto_001-FNanchor_63\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_63\">63</a> which I mention to\nthee. Now lend an ear to another hideous spectacle; for be on thy\nguard against the keen-fanged hounds of Jupiter that never bark,\nthe gryphons, and the cavalry host of one-eyed Arimaspians, who\ndwell on the banks of the gold-gushing fount, the stream of Pluto:\ngo not thou nigh to these. And thou wilt reach a far-distant land,\na dark tribe, who dwell close upon the fountains of the sun, where\nis the river Æthiops. Along the banks of this wend thy way,\nuntil thou shalt have reached the cataract where from the Bybline\nmountains the Nile pours forth his hallowed, grateful stream. This\nwill guide thee to the triangular land of the Nile; where at\nlength, Io, it is ordained for thee and thy children after thee to\nfound the distant colony. And if aught of this is obscurely\nuttered, and hard to be understood, question me anew, and learn it\nthoroughly and clearly: as for leisure, I have more than I\ndesire.</p>",
+    "<p><span class=\"smcap\">Ch.</span> If indeed thou hast aught to tell\nof her baleful wanderings, that still remains or hath been omitted,\nsay on; but if thou hast told the whole, give to us in our turn the\nfavor which we ask, and you, perchance, remember.</p>",
+    "<p><span class=\"smcap\">Pr.</span> She hath heard the full term of\nher journeying. And that she may know that she hath not been\nlistening to me in vain, I will relate what hardships she endured\nbefore she came hither, giving her this as a sure proof of my\nstatements. The very great multitude indeed of\nwords I shall omit, and I will proceed to the termination itself of\nthine aberrations. For after that thou hadst come to the Molossian\nplains, and about the lofty ridge of Dodona, where is the oracular\nseat of Thesprotian Jove, and a portent passing belief, the\nspeaking oaks, by which thou wast clearly and without any ambiguity\nsaluted illustrious spouse of Jove that art to be; if aught of this\nhath any charms for thee.<a id=\"texto_001-FNanchor_64\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_64\">64</a>\nThence madly rushing along the seaside track, thou didst dart away\nto the vast bay of Rhea, from which thou art tempest-driven in\nretrograde courses: and in time to come, know well that the gulf of\nthe deep shall be called IO-nian, a memorial of thy passage to all\nmortals. These hast thou as tokens of my intelligence, how that it\nperceives somewhat beyond what appears.</p>",
+    "<p>The rest I shall tell both to you and to her in common, after\nreaching the very identical track of my former narrative. There is\non the land's utmost verge a city Canopus, hard by the Nile's very\nmouth and alluvial dike; on this spot Jupiter at length makes thee\nsane by merely soothing and touching thee with his unalarming hand.\nAnd named after the progeniture of Jupiter<a id=\"texto_001-FNanchor_65\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_65\">65</a>\nthou shalt give birth to swarthy Epaphus, who shall reap the\nharvest of all the land which the wide-streaming Nile waters. But\nfifth in descent from him a generation of fifty virgins shall\nagain come to Argos, not of their own accord, fleeing from\nincestuous wedlock with their cousins; and these with fluttering\nhearts, like falcons left not far behind by doves, shall come\npursuing marriage such as should not be pursued, but heaven shall\nbe jealous over their persons;<a id=\"texto_001-FNanchor_66\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_66\">66</a>\nand Pelasgia shall receive them after being crushed by a deed of\nnight-fenced daring, wrought by woman's hand; for each bride shall\nbereave her respective husband of life, having dyed in their\nthroats<a id=\"texto_001-FNanchor_67\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_67\">67</a> a sword of twin sharp edge.\nWould that in guise like this Venus might visit my foes! But\ntenderness shall soften one<a id=\"texto_001-FNanchor_68\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_68\">68</a> of\nthe maidens, so that she shall not slay the partner of her couch,\nbut shall be blunt in her resolve; and of the two alternatives she\nshall choose the former, to be called a coward rather than a\nmurderess. She in Argos shall give birth to a race of kings. There\nneeds a long discourse to detail these things distinctly; but from\nthis seed be sure shall spring a dauntless warrior renowned in\narchery, who shall set me free from these toils. Such predictions\ndid my aged mother the Titaness Themis rehearse to me; but how\nand when—to tell this requires a long detail, and thou in\nknowing it all wouldst be in nought a gainer.</p>",
+    "<p><span class=\"smcap\">Io.</span> Eleleu! Eleleu! Once more the\nspasm<a id=\"texto_001-FNanchor_69\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_69\">69</a> and maddening frenzies\ninflame me—and the sting of the hornet, wrought by no fire,<a id=\"texto_001-FNanchor_70\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_70\">70</a> envenoms me; and with panic my heart throbs\nviolently against my breast. My eyes, too, are rolling in a mazy\nwhirl, and I am carried out of my course by the raging blast of\nmadness, having no control of tongue, but my troubled words dash\nidly against the surges of loathsome calamity.</p>",
+    "<p class=\"four\">[<i>Exit</i> <span class=\"smcap\">Io.</span></p>",
+    "<p><span class=\"smcap\">Ch.</span> Wise was the man, ay, wise\nindeed, who first weighed well this maxim, and with his tongue\npublished it abroad, that to match in one's own degree is best by\nfar;<a id=\"texto_001-FNanchor_71\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_71\">71</a> and that one who lives by\nlabor should woo the hand neither of any that have waxed wanton in\nopulence, nor of such as pride themselves on nobility of birth.\nNever, O Destines,<a id=\"texto_001-FNanchor_72\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_72\">72</a> never ... may ye behold\nme approaching as a partner the couch of Jupiter: nor may I be<a id=\"texto_001-FNanchor_73\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_73\">73</a> brought to the arms of any bridegroom from\namong the sons of heaven: for I am in dread when I behold the\nmaiden Io, contented with no mortal lover, greatly marred by\nwearisome wanderings at the hand of Juno. For myself,\nindeed—inasmuch as wedlock on one's own level is free from\napprehension—I feel no alarm.<a id=\"texto_001-FNanchor_74\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_74\">74</a>\nAnd oh! never may the love of the mightier gods cast on me a glance\nthat none can elude. This at least is a war without a conflict,\naccomplishing things impossible:<a id=\"texto_001-FNanchor_75\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_75\">75</a>\nnor know I what might become of me, for I see not how I could evade\nthe counsel of Jove.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Yet truly shall Jove, albeit he\nis self-willed in his temper, be lowly, in such<a id=\"texto_001-FNanchor_76\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_76\">76</a> wedlock is he prepared to wed, as shall hurl him\nout of his sovereignty and off his throne a forgotten thing; and\nthe curse of his father Saturn shall then at length find entire\nconsummation, which he imprecated when he was deposed from his\nancient throne. From disasters such as these there is no one of the\ngods besides myself that can clearly disclose to him a way of\nescape. I know this, and by what means. Wherefore let him rest on\nin his presumption, putting confidence in his thunders aloft,\nbrandishing in his hand a fire-breathing bolt. For not one jot\nshall these suffice to save him from falling dishonored in a\ndownfall beyond endurance; such an antagonist is he now with his\nown hands preparing against himself, a portent that shall baffle\nall resistance; who shall invent a flame more potent than the\nlightning, and a mighty din that shall surpass the thunder; and\nshall shiver the ocean trident, that earth-convulsing pest, the\nspear of Neptune. And when he hath stumbled upon this mischief, he\nshall be taught how great is the difference between sovereignty and\nslavery.</p>",
+    "<p><span class=\"smcap\">Ch.</span> Thou forsooth art boding against\nJupiter the things thou wishest.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Things that shall come to pass,\nand that I desire to boot.</p>",
+    "<p><span class=\"smcap\">Ch.</span> And are we to expect that any one\nwill get the mastery of Jove?</p>",
+    "<p><span class=\"smcap\">Pr.</span> Ay, and pangs too yet harder to\nbear than these [of mine] shall he sustain.</p>",
+    "<p><span class=\"smcap\">Ch.</span> And how is it that thou art not\ndismayed blurting out words such as these?</p>",
+    "<p><span class=\"smcap\">Pr.</span> Why at what should I be terrified\nto whom it is not destined to die?</p>",
+    "<p><span class=\"smcap\">Ch.</span> Yet perchance he will provide for\nthee affliction more grievous than even this.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Let him do it then, all is\nforeseen by me.</p>",
+    "<p><span class=\"smcap\">Ch.</span> They that do homage to Adrasteia\nare wise.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Do homage, make thy prayer,\ncringe to each ruler of the day. I care for Jove less than nothing;\nlet him do, let him lord it for this brief span, e'en as he list,\nfor not long shall he rule over the gods. But no more, for I descry\nJove's courier close at hand, the menial of the new monarch: beyond\nall [doubt] he has come to announce to us some news.</p>",
+    "<p class=\"center\"><i>Enter</i> <span class=\"smcap\">Mercury</span>.</p>",
+    "<p>Thee, the contriver, thee full of gall and bitterness, who\nsinned against the gods by bestowing their honors on creatures of a\nday, the thief of fire, I address. The Sire commands thee to\ndivulge of what nuptials it is that thou art vaunting, by means of\nwhich he is to be put down from his power. And these things,\nmoreover, without any kind of mystery, but each exactly as it is,\ndo thou tell out; and entail not upon me, Prometheus, a double\njourney; and thou perceivest that by such conduct Jove is not\nsoftened.</p>",
+    "<p><span class=\"smcap\">Pr.</span> High sounding, i'faith, and full\nof haughtiness is thy speech, as beseems a lackey of the gods.\nYoung in years, ye are young in power;<a id=\"texto_001-FNanchor_77\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_77\">77</a>\nand ye fancy forsooth that ye dwell in a citadel impregnable\nagainst sorrow. Have I not known two monarchs<a id=\"texto_001-FNanchor_78\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_78\">78</a>\ndethroned from it? And the third that now is ruler I shall also see\nexpelled most foully and most quickly. Seem I to thee in aught to\nbe dismayed at, and to crouch beneath the new gods? Widely, ay\naltogether, do I come short [of such feelings]. But do thou hie\nthee back the way by which thou camest: for not one tittle shalt\nthou learn of the matter on which thou questionest me.</p>",
+    "<p><span class=\"smcap\">Mer.</span> Yet truly 'twas by such\nself-will even before now that thou didst bring thyself to such a\ncalamitous mooring.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Be well assured that I would not\nbarter my wretched plight for thy drudgery; for better do I deem it\nto be a lackey to this rock, than to be born the confidential\ncourier of father Jove. Thus is it meet to repay insult in\nkind.</p>",
+    "<p><span class=\"smcap\">Mer.</span> Thou seemest to revel in thy\npresent state.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Revel! Would that I might see my\nfoes thus reveling, and among these I reckon thee.</p>",
+    "<p><span class=\"smcap\">Mer.</span> What dost thou impute to me also\nany blame for thy mischances?</p>",
+    "<p><span class=\"smcap\">Pr.</span> In plain truth, I detest all the\ngods, as many of them as, after having received benefits at my\nhands, are iniquitously visiting me with evils.</p>",
+    "<p><span class=\"smcap\">Mer.</span> I hear thee raving with no\nslight disorder.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Disordered I would be, if\ndisorder it be to loathe one's foes.</p>",
+    "<p><span class=\"smcap\">Mer.</span> Thou wouldst be beyond\nendurance, wert thou in prosperity.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Woe's me!</p>",
+    "<p><span class=\"smcap\">Mer.</span> This word of thine Jove knows\nnot.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Ay, but Time as he grows old\nteaches all things.</p>",
+    "<p><span class=\"smcap\">Mer.</span> And yet verily thou knowest not\nyet how to be discreet.</p>",
+    "<p><span class=\"smcap\">Pr.</span> No i'faith, or I should not have\nheld parley with thee, menial as thou art.</p>",
+    "<p><span class=\"smcap\">Mer.</span> Thou seemest disposed to tell\nnought of the things which the Sire desires.</p>",
+    "<p><span class=\"smcap\">Pr.</span> In sooth, being under obligation\nas I am to him, I am bound to return his favor.</p>",
+    "<p><span class=\"smcap\">Mer.</span> Thou floutest me, forsooth, as\nif I were a boy.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Why, art thou not a boy, and yet\nsillier than one, if thou lookest to obtain any information from\nme? There is no outrage nor artifice by which Jupiter shall bring\nme to utter this, before my torturing shackles shall have been\nloosened. Wherefore let his glowing lightning be hurled, and with\nthe white feathered shower of snow, and thunderings beneath the\nearth let him confound and embroil the universe; for nought of\nthese things shall bend me so much as even to say by whom it is\ndoomed that he shall be put down from his sovereignty.</p>",
+    "<p><span class=\"smcap\">Mer.</span> Consider now whether this\ndetermination seems availing.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Long since has this been\nconsidered and resolved.</p>",
+    "<p><span class=\"smcap\">Mer.</span> Resolve, O vain one, resolve at\nlength in consideration of thy present sufferings to come to thy\nright senses.</p>",
+    "<p><span class=\"smcap\">Pr.</span> Thou troublest me with thine\nadmonitions as vainly as [thou mightest] a billow.<a id=\"texto_001-FNanchor_79\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_79\">79</a> Never let it enter your thoughts that I,\naffrighted by the purpose of Jupiter, shall become womanish, and\nshall importune the object whom I greatly loathe, with effeminate\nupliftings of my hands, to release me from these shackles: I want\nmuch of that.</p>",
+    "<p><span class=\"smcap\">Mer.</span> With all that I have said I seem\nto be speaking to no purpose; for not one whit art thou melted or\nsoftened in thy heart by entreaties, but art champing the bit like\na colt fresh yoked, and struggling against the reins. But on the\nstrength of an impotent scheme art thou thus violent; for obstinacy\nin one not soundly wise, itself by itself availeth less than\nnothing. And mark, if thou art not persuaded by my words, what a\ntempest and three-fold surge of ills, from which there is no\nescape, will come upon thee. For in the first place the Sire will\nshiver this craggy cleft with thunder and the blaze of his bolt,\nand will overwhelm thy body, and a clasping arm of rock shall bear\nthee up. And after thou shalt have passed through to its close, a\nlong space of time, thou shalt come back into the light; and a\nwinged hound of Jupiter, a blood-thirsting eagle, shall ravenously\nmangle thy huge lacerated frame, stealing upon thee an unbidden\nguest, and [tarrying] all the live-long day, and shall banquet his\nfill on the black viands<a id=\"texto_001-FNanchor_80\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_80\">80</a> of\nthy liver. To such labors look thou for no termination, until\nsome god shall appear as a substitute in thy pangs, and shall be\nwilling to go both to gloomy Hades, and to the murky depths around\nTartarus. Wherefore advise thee, since this is no fictitious vaunt,\nbut uttered in great earnestness; for the divine mouth knows not\nhow to utter falsehood, but will bring every word to pass. But do\nthou look around and reflect, and never for a moment deem\npertinacity better than discretion.</p>",
+    "<p><span class=\"smcap\">Ch.</span> To us, indeed, Mercury seems to\npropose no unseasonable counsel; for he bids thee to abandon thy\nrecklessness, and seek out wise consideration. Be persuaded; for to\na wise man 'tis disgraceful to err.</p>",
+    "<p><span class=\"smcap\">Pr.</span> To me already well aware of it\nhath this fellow urged his message; but for a foe to suffer\nhorribly at the hands of foes is no indignity. Wherefore let the\ndoubly-pointed wreath of his fire be hurled at me, and ether be\ntorn piecemeal by thunder, and spasm of savage blasts; and let the\nwind rock earth from her base, roots and all, and with stormy surge\nmingle in rough tide the billow of the deep and the paths of the\nstars; and fling my body into black Tartarus, with a whirl, in the\nstern eddies of necessity. Yet by no possible means shall he visit\nme with death.</p>",
+    "<p><span class=\"smcap\">Mer.</span> Resolutions and expressions, in\ntruth, such as these of thine, one may hear from maniacs. For in\nwhat point doth his fate fall short of insanity?<a id=\"texto_001-FNanchor_81\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_81\">81</a> What doth it abate from ravings? But do ye then\nat any rate, that sympathize with him in his sufferings, withdraw\nhence speedily some-whither from this spot, lest the harsh\nbellowing of the thunder smite you with idiotcy.</p>",
+    "<p><span class=\"smcap\">Ch.</span> Utter and advise me to something\nelse, in which too thou mayest prevail upon me; for in this, be\nsure, thou hast intruded a proposal not to be borne.\nHow is it that thou urgest me to practice baseness? Along with him\nhere I am willing to endure what is destined, for I have learned to\nabhor traitors; and there is no evil which I hold in greater\nabomination.</p>",
+    "<p><span class=\"smcap\">Mer.</span> Well, then, bear in mind the\nthings of which I forewarn you: and do not, when ye have been\ncaught in the snares of Atè, throw the blame on fortune, nor\never at any time say that Jove cast you into unforeseen calamity:\nno indeed, but ye your ownselves: for well aware, and not on a\nsudden, nor in ignorance, will ye be entangled by your\nsenselessness in an impervious net of Atè.</p>",
+    "<p class=\"four\">[<i>Exit</i> <span class=\"smcap\">Mercury</span>.</p>",
+    "<p><span class=\"smcap\">Pr.</span> And verily in deed and no longer\nin word doth the earth heave, and the roaring echo of thunder rolls\nbellowing by us; and deep blazing wreaths of lightning are glaring,\nand hurricanes whirl the dust; and blasts of all the winds are\nleaping forth, showing one against the other a strife of conflict\ngusts; and the firmament is embroiled with the deep.<a id=\"texto_001-FNanchor_82\"/><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_82\">82</a> Such is this onslaught that is clearly coming\nupon me from Jove, a cause for terror. O dread majesty of my mother\nEarth, O ether that diffusest thy common light, thou beholdest the\nwrongs I suffer.</p>",
+    "<h2 id=\"texto_001-bu_h_0_2\">Notas da edição de origem</h2>",
+    "<p><a id=\"texto_001-Footnote_1\"/><a href=\"#texto_001-FNanchor_1\" class=\"pginternal\"><span class=\"label\">1</span></a> Lucian, in his\ndialogue entitled \"Prometheus,\" or \"Caucasus,\" has given occasional\nimitations of passages in this play, not, however, sufficient to\namount to a paraphrase, as Dr. Blomfield asserted. Besides, as\nLucian lays the scene at Caucasus, he would rather seem to have had\nthe \"Prometheus solutus\" in mind. (See Schutz, Argum.) But the\nancients commonly made Caucasus the seat of the punishment of\nPrometheus, and, as Æschylus is not over particular in his\ngeography, it is possible that he may be not altogether consistent\nwith himself. Lucian makes no mention of Strength and Force, but\nbrings in Mercury at the beginning of the dialogue. Moreover,\nMercury is represented in an excellent humor, and rallies\nPrometheus good-naturedly upon his tortures. Thus, §6, he\nsays, εὖ ἔχει.\nκαταπτήσεται\nδὲ ἤδη καὶ ὁ\nἀετὸς\nἀποκερῶν τὸ\nἧπαρ, ὡς\nπάντα ἔχοις\nἀντὶ τῆς\nκαλῆς καὶ\nεὐμηχάνου\nπλαστικῆς. In\nregard to the place where Prometheus was bound, the scene doubtless\nrepresented a ravine between two precipices rent from each other,\nwith a distant prospect of some of the places mentioned in the\nwanderings of Io. (See Schutz, <i>ibid.</i>) But as the whole\nmention of Scythia is an anachronism, the less said on this point\nthe better. Compare, however, the following remarks of Humboldt,\nCosmos, vol. ii. p. 140, \"The legend of Prometheus, and the\nunbinding of the chains of the fire-bringing Titan on the Caucasus\nby Hercules in journeying eastward—the ascent of Io from the\nvalley of the Hybrites—[See Griffiths' note on v. 717, on\nὑβριστὴς\nποταμὸς, which <i>must</i> be\na proper name]—toward the Caucasus; and the myth of Phryxus\nand Helle—all point to the same path on which Phœnician\nnavigators had earlier adventured.\"</p>",
+    "<p><a id=\"texto_001-Footnote_2\"/><a href=\"#texto_001-FNanchor_2\" class=\"pginternal\"><span class=\"label\">2</span></a> Dindorf, in his\nnote, rightly approves the elegant reading\nἄβροτον\n(=ἀπάνθρωπον) in\nlieu of the frigid ἄβατον. See\nBlomf. and Burges. As far as this play is concerned, the tract was\nnot actually <i>impassable</i>, but it was so to\n<i>mortals</i>.</p>",
+    "<p><a id=\"texto_001-Footnote_3\"/><a href=\"#texto_001-FNanchor_3\" class=\"pginternal\"><span class=\"label\">3</span></a>\nλεωργός=ῥᾳδιουργός,\nπανοῦργος,\nκακοῦργος.\nCf. Liddell and Linwood, s. v. The interpretation and derivation of\nthe etym. magn. ὁ τῶν\nἀνθρώπων\nπλαστής, is justly rejected\nby Dindorf, who remarks that Æschylus paid no attention to\nthe fable respecting Prometheus being the maker of mankind.</p>",
+    "<p><a id=\"texto_001-Footnote_4\"/><a href=\"#texto_001-FNanchor_4\" class=\"pginternal\"><span class=\"label\">4</span></a> The epithet\nπαντέχνου, which might\nperhaps be rendered \"art-full,\" is explained by v. 110 and 254.</p>",
+    "<p><a id=\"texto_001-Footnote_5\"/><a href=\"#texto_001-FNanchor_5\" class=\"pginternal\"><span class=\"label\">5</span></a> See Jelf. Gk. Gr.\n§720, 2d.</p>",
+    "<p><a id=\"texto_001-Footnote_6\"/><a href=\"#texto_001-FNanchor_6\" class=\"pginternal\"><span class=\"label\">6</span></a> There seems little\ndoubt that\nεὐωριάζειν\nis the right reading. Its ironical force answers to Terence's\n\"probe curasti.\"</p>",
+    "<p><a id=\"texto_001-Footnote_7\"/><a href=\"#texto_001-FNanchor_7\" class=\"pginternal\"><span class=\"label\">7</span></a> I have spelled Sire\nin all places with a capital letter, as Jove is evidently meant.\nSee my note on v. 49.</p>",
+    "<p><a id=\"texto_001-Footnote_8\"/><a href=\"#texto_001-FNanchor_8\" class=\"pginternal\"><span class=\"label\">8</span></a> This is not a mere\nzeugma, but is derived from the supposition that sight was the\nchief of the senses, and in a manner included the rest. (Cf. Plato\nTim. p. 533, C. D.) See the examples adduced by the commentators.\nSchrader on Musæus 5, and Boyes, Illustrations to Sept. c.\nTh. 98. Shakespeare has burlesqued this idea in his exquisite\nbuffoonery, Midsummer Night's Dream, Act v. sc. 1.</p>",
+    "<p><a id=\"texto_001-Footnote_9\"/><a href=\"#texto_001-FNanchor_9\" class=\"pginternal\"><span class=\"label\">9</span></a> Claudian de rapt.\nPros. II. 363. \"Stellantes nox picta sinus.\" See on Soph. Trach.\n94.</p>",
+    "<p><a id=\"texto_001-Footnote_10\"/><a href=\"#texto_001-FNanchor_10\" class=\"pginternal\"><span class=\"label\">10</span></a> <i>I.e.</i>,\nhaving no rest. Soph. Œd. Col. 19.\nκῶλα κάμψον\nτοῦδ᾽ ἐπ᾽\nἀξέστου\nπέτρου.</p>",
+    "<p><a id=\"texto_001-Footnote_11\"/><a href=\"#texto_001-FNanchor_11\" class=\"pginternal\"><span class=\"label\">11</span></a> The difficulties\nof this passage have been increased by no one of the commentators\nperceiving the evident opposition between\nΘεοὶ and\nΖεύς. As in the formula ὦ\nΖεῦ καὶ\nΘεοὶ (cf. Plato Protag. p. 193, E.;\nAristoph. Plut. I. with Bergler's note; Julian Cæs. p. 51,\n59, 76; Dionys. Hal. A. R. II. p. 80, 32-81, 20, ed. Sylb.) so,\nfrom the time of Homer downward, we find\nΖεὺς constantly mentioned apart from the\nother gods (cf. Il. I. 423, 494), and so also with his epithet\nπατὴρ, as in v. 4, 17, 20, etc. (Eustath,\non Il. T. I., p. 111, 30, ὅτι\nΖεὺς\nἀλλαχοῦ μὲν\nἁπλῶς πατὴρ\nἐλέχθη). There is evidently,\ntherefore, the opposition expressed in the text: \"'Tis not for the\nother gods (<i>i.e.</i> τοῖς\nἄλλοις\nθεοῖς) to rule, but for Jove\nalone.\" This view was approved, but not confirmed, by Paley.</p>",
+    "<p><a id=\"texto_001-Footnote_12\"/><a href=\"#texto_001-FNanchor_12\" class=\"pginternal\"><span class=\"label\">12</span></a> See Dindorf.</p>",
+    "<p><a id=\"texto_001-Footnote_13\"/><a href=\"#texto_001-FNanchor_13\" class=\"pginternal\"><span class=\"label\">13</span></a> Paley well\nobserves that there is no objection to this interpretation, for if\nPrometheus could endure the daily gnawing of his entrails by the\nvulture, the rivets wouldn't put him to much trouble. Lucian,\n§ 6, is content with fastening his hands to the two sides of\nthe chasm.</p>",
+    "<p><a id=\"texto_001-Footnote_14\"/><a href=\"#texto_001-FNanchor_14\" class=\"pginternal\"><span class=\"label\">14</span></a>\nτύχης is retained by Dindorf, but\nτέχνης is defended by Griffiths and\nPaley. I think, with Burges, that it is a gloss upon\nΠρομηθέως.</p>",
+    "<p><a id=\"texto_001-Footnote_15\"/><a href=\"#texto_001-FNanchor_15\" class=\"pginternal\"><span class=\"label\">15</span></a> So Milton, P. L.\niv. 165.</p>",
+    "<p><a id=\"texto_001-Footnote_16\"/><a href=\"#texto_001-FNanchor_16\" class=\"pginternal\"><span class=\"label\">16</span></a> Literally \"filling\na rod,\" πλήρωτος here\nbeing active. Cf. Agam. 361, ἄτης\nπαναλώτου.\nChoeph. 296, παμφθάρτῳ\nμόρῳ. Pers. 105,\nπολέμους\nπυργοδαΐκτους.\nSee also Blomfield, and Porson on Hes. 1117,\nνάρθηξ is \"ferula\" or \"fennel-giant,\" the\npith of which makes excellent fuel. Blomfield quotes Proclus on\nHesiod, Op. 1, 52, \"the νάρθηξ preserves\nflame excellently, having a soft pith inside, that nourishes, but\ncan not extinguish the flame.\" For a strange fable connected with\nthis theft, see Ælian Hist. An. VI. 51.</p>",
+    "<p><a id=\"texto_001-Footnote_17\"/><a href=\"#texto_001-FNanchor_17\" class=\"pginternal\"><span class=\"label\">17</span></a> On the\npreternatural scent supposed to attend the presence of a deity, cf\nEur. Hippol. 1391, with Monk's note, Virg. Æn. I. 403, and La\nCerda. See also Boyes's Illustrations.</p>",
+    "<p><a id=\"texto_001-Footnote_18\"/><a href=\"#texto_001-FNanchor_18\" class=\"pginternal\"><span class=\"label\">18</span></a> On δὴ\ncf. Jelf, Gk. Gr. § 723, 2.</p>",
+    "<p><a id=\"texto_001-Footnote_19\"/><a href=\"#texto_001-FNanchor_19\" class=\"pginternal\"><span class=\"label\">19</span></a> Elmsley's reading,\nπέτρᾳ ... τᾷδε, is\npreferred by Dindorf, and seems more suitable to the passage. But\nif we read ταῖσδε, it will come\nto the same thing, retaining\nπέτραις.</p>",
+    "<p><a id=\"texto_001-Footnote_20\"/><a href=\"#texto_001-FNanchor_20\" class=\"pginternal\"><span class=\"label\">20</span></a> Surely we should\nread this sentence interrogatively, as in v. 99, πῇ\nποτε μόχθων\nΧρὴ τέρματα\nτῶνδ᾽\nἐπιτεῖλαι;\nalthough the editions do not agree as to that passage. So\nBurges.</p>",
+    "<p><a id=\"texto_001-Footnote_21\"/><a href=\"#texto_001-FNanchor_21\" class=\"pginternal\"><span class=\"label\">21</span></a> Nominativus\nPendens. Soph, Antig. 259, λόγοι\nδ᾽ ἐν\nἀλλήλοισιν\nἐρρόθουν\nκακοί,\nφύλαξ\nἐλέγχων\nφύλακα, where see Wunder, and\nElmsley on Eur. Heracl. 40. But it is probably only the\nσχῆμα καθ᾽\nὅλον καὶ\nμέρος, on which see Jelf, Gk. Gr.\n§ 478, and the same thing takes place with the accusative, as\nin Antig. 21, sq. 561. See Erfurdt on 21.</p>",
+    "<p><a id=\"texto_001-Footnote_22\"/><a href=\"#texto_001-FNanchor_22\" class=\"pginternal\"><span class=\"label\">22</span></a> See Linwood's\nLexicon, s. v. ἀμείβω, whose\nconstruing I have followed.</p>",
+    "<p><a id=\"texto_001-Footnote_23\"/><a href=\"#texto_001-FNanchor_23\" class=\"pginternal\"><span class=\"label\">23</span></a> Cf. Virg.\nÆn. I. 167, \"Intus aquæ dulces, vivoque sedilia\nsaxo.\"</p>",
+    "<p><a id=\"texto_001-Footnote_24\"/><a href=\"#texto_001-FNanchor_24\" class=\"pginternal\"><span class=\"label\">24</span></a> Although Dindorf\nhas left ΩΚΕΑΝΟΣ before\nthe lines beginning with οὐ\nδῆτα, yet as he in his notes, p. 54, approves\nof the opinion of Elmsley (to which the majority of critics\nassent), I have continued them to Prometheus. Dindorf (after\nBurges) remarks that the particles οὐ\nδῆτα deceived the copyists, who thought that\nthey pointed to the commencement of a new speaker's address. He\nquotes Soph. Œd. C. 433; Eur. Alcest. 555; Heracl. 507, sqq.,\nwhere it is used as a continuation of a previous argument, as in\nthe present passage.</p>",
+    "<p><a id=\"texto_001-Footnote_25\"/><a href=\"#texto_001-FNanchor_25\" class=\"pginternal\"><span class=\"label\">25</span></a> It has been\nremarked that Æschylus had Pindar in mind, see Pyth. I. 31,\nand VIII. 20. On this fate of Enceladus cf. Philostrat. de V.\nApoll. V. 6; Apollodorus I.; Hygin. Fab. 152; and for poetical\ndescriptions, Cornel. Severus Ætna, 70, \"Gurgite Trinacrio\nmorientem Jupiter Ætna Obruit Enceladum, vasti qui pondere\nmontis Æstuat, et patulis exspirat faucibus ignes.\" Virg.\nÆn. III. 578; Valer. Flacc. II. 24; Ovid. Met. V. Fab. V. 6;\nClaudian, de raptu Pros. I. 155; Orph. Arg. 1256. Strabo, I. p. 42,\nmakes Hesiod acquainted with these eruptions. (See Goettling on\nTheog. 821.) But Prometheus here utters a prophecy concerning an\neruption that really took place during the life of Æschylus,\nOl. 75, 2, B.C. 479. Cf. Thucydides III. 116; Cluver, Sicil. Antig.\np. 104, and Dindorf's clear and learned note. There can be little\ndoubt but Enceladus and Typhon are only different names for the\nsame monster. Burges has well remarked the resemblance between the\nEgyptian Typho and the Grecian, and considers them both as \"two\noutward forms of one internal idea, representing the destructive\nprinciple of matter opposed to the creative.\" I shall refer the\nreader to Plutarch's entertaining treatise on Isis and Osiris; but\nto quote authorities from Herodotus down to the Apologetic Fathers,\nwould be endless.</p>",
+    "<p><a id=\"texto_001-Footnote_26\"/><a href=\"#texto_001-FNanchor_26\" class=\"pginternal\"><span class=\"label\">26</span></a> I think,\nnotwithstanding the arguments of Dindorf, that\nὀργῆς\nνοσούσης means \"a\nmind distempered,\" and that λόγοι\nmean \"arguments, reasonings.\" Boyes, who always shows a\n<i>poetical</i> appreciation of his author, aptly quotes Spenser's\nFairy Queen, b. 2, c. 8, st. 26.</p>",
+    "<p><a id=\"texto_001-Footnote_27\"/><a href=\"#texto_001-FNanchor_27\" class=\"pginternal\"><span class=\"label\">27</span></a> Intellige\n<i>audaciam prudentiâ conjunctam</i>.—Blomfield.</p>",
+    "<p><a id=\"texto_001-Footnote_28\"/><a href=\"#texto_001-FNanchor_28\" class=\"pginternal\"><span class=\"label\">28</span></a>\nαἰχμὰ is rendered \"indoles\" by Paley (see\non Ag. 467). Linwood by \"authority,\" which is much nearer the\ntruth, as the spear was anciently used for the sceptre. Mr. Burges\nopportunely suggests Pindar's ἔγχος\nζάκοτον, which he gives to\nJupiter, Nem. vi. 90.</p>",
+    "<p><a id=\"texto_001-Footnote_29\"/><a href=\"#texto_001-FNanchor_29\" class=\"pginternal\"><span class=\"label\">29</span></a> Asia is here\npersonified.</p>",
+    "<p><a id=\"texto_001-Footnote_30\"/><a href=\"#texto_001-FNanchor_30\" class=\"pginternal\"><span class=\"label\">30</span></a> All commentators,\nfrom the scholiast downward, are naturally surprised at this\nmention of Arabia, when Prometheus is occupied in describing the\ncountries bordering on the Euxine. Burges conjectures\n᾽Αβάριος, which he\nsupports with considerable learning. But although the name\n᾽Αβάριδες\n(mentioned by Suidas) might well be given to those who dwelt in\nunknown parts of the earth, from the legendary travels of Abaris\nwith his arrow, yet the epithet\nἄρειον\nἄνθος seems to point to some really\nexisting nation, while\n᾽Αβάριες would\nrather seem proverbial. Till, then, we are more certain,\nÆschylus must still stand chargeable with geographical\ninconsistency.</p>",
+    "<p><a id=\"texto_001-Footnote_31\"/><a href=\"#texto_001-FNanchor_31\" class=\"pginternal\"><span class=\"label\">31</span></a> I have followed\nBurges and Dindorf, although the latter retains\nἀκαμαντοδέτοις\nin his text.</p>",
+    "<p><a id=\"texto_001-Footnote_32\"/><a href=\"#texto_001-FNanchor_32\" class=\"pginternal\"><span class=\"label\">32</span></a> Why Dindorf should\nhave adopted Hermann's frigid\nὑποστεγάζει,\nis not easily seen. The reader will, however, find Griffiths'\nfoot-note well deserving of inspection.</p>",
+    "<p><a id=\"texto_001-Footnote_33\"/><a href=\"#texto_001-FNanchor_33\" class=\"pginternal\"><span class=\"label\">33</span></a> On\nπρουσελούμενον,\nsee Dindorf.</p>",
+    "<p><a id=\"texto_001-Footnote_34\"/><a href=\"#texto_001-FNanchor_34\" class=\"pginternal\"><span class=\"label\">34</span></a> Among the\nmythographi discovered by Maii, and subsequently edited by Bode,\nthe reader will find some allegorical explanations of these\nbenefits given by Prometheus. See Myth. primus I. 1, and tertius 3,\n10, 9. They are, however, little else than compilations from the\ncommentary of Servius on Virgil, and the silly, but amusing,\nmythology of Fulgentius. On the endowment of speech and reason to\nmen by Prometheus, cf. Themist. Or. xxxvi. p. 323, C. D. and xxvi.\np. 338, C. ed. Hard.; and for general illustrations, the notes of\nWasse on Sallust, Cat. sub init.</p>",
+    "<p><a id=\"texto_001-Footnote_35\"/><a href=\"#texto_001-FNanchor_35\" class=\"pginternal\"><span class=\"label\">35</span></a> Brick-building is\nfirst ascribed to Euryalus and Hyperbius, two brothers at Athens,\nby Pliny, H. N. vii. 56, quoted by Stanley. After caves, huts of\nbeams, filled in with turf-clods, were probably the first dwellings\nof men. See Mallet's Northern Antiquities, p. 217, ed. Bohn. This\nwhole passage has been imitated by Moschion apud Stob. Ecl. Phys.\nI. 11, while the early reformation of men has ever been a favorite\ntheme for poets. Cf. Eurip. Suppl. 200 sqq.; Manilius I. 41, sqq.;\nand Bronkhus, on Tibull. I. 3, 35.</p>",
+    "<p><a id=\"texto_001-Footnote_36\"/><a href=\"#texto_001-FNanchor_36\" class=\"pginternal\"><span class=\"label\">36</span></a> Cf. Apul de Deo\nSocr. § II. ed. meæ, \"quos probe callet, qui signorum\nortus et obitus comprehendit,\" Catullus (in a poem imitated from\nCallimachus) carm. 67, 1. \"Omnia qui magni dispexit lumina mundi,\nQui stellarum ortus comperit atque obitus.\" See on Agam. 7.</p>",
+    "<p><a id=\"texto_001-Footnote_37\"/><a href=\"#texto_001-FNanchor_37\" class=\"pginternal\"><span class=\"label\">37</span></a> On the following\ndiscoveries consult the learned and entertaining notes of\nStanley.</p>",
+    "<p><a id=\"texto_001-Footnote_38\"/><a href=\"#texto_001-FNanchor_38\" class=\"pginternal\"><span class=\"label\">38</span></a>\nἤγαγον\nφιληνίους, i.e.\nὥστε\nφιληνίους\nεἶναι.</p>",
+    "<p><a id=\"texto_001-Footnote_39\"/><a href=\"#texto_001-FNanchor_39\" class=\"pginternal\"><span class=\"label\">39</span></a> See the elaborate\nnotes of Blomfield and Burges, from whence all the other\ncommentators have derived their information.\nΚρᾶσις is what Scribonius Largus\ncalls \"compositio.\" Cf. Rhodii Lexicon Scribon, p. 364-5; Serenus\nSammonicus \"synthesis.\" The former writer observes in his preface,\np. 2, \"est enim hæc pars (compositio, scilicet)\nmedicinæ ut maxime necessaria, ita certe antiquissima, et ob\nhoc primum celebrata atque illustrata. Siquidem verum est, antiquos\nherbis ac radicibus earum corporis vitia curasse.\"</p>",
+    "<p><a id=\"texto_001-Footnote_40\"/><a href=\"#texto_001-FNanchor_40\" class=\"pginternal\"><span class=\"label\">40</span></a> Apul. de Deo Socr.\n§ 20, ed. meæ, \"ut videmus plerisque usu venire, qui\nnimia ominum superstitione, non suopte corde, sed alterius verbo,\nreguntur: et per angiporta reptantes, consilia ex alienis vocibus\ncolligunt.\" Such was the voice that appeared to Socrates. See Plato\nTheog. p. 11. A. Xenoph. Apol. 12; Proclus in Alcib. Prim. 13, p.\n41. Creuz. See also Stanley's note.</p>",
+    "<p><a id=\"texto_001-Footnote_41\"/><a href=\"#texto_001-FNanchor_41\" class=\"pginternal\"><span class=\"label\">41</span></a> On these augurial\nterms see Abresch.</p>",
+    "<p><a id=\"texto_001-Footnote_42\"/><a href=\"#texto_001-FNanchor_42\" class=\"pginternal\"><span class=\"label\">42</span></a> Although the\nVatican mythologist above quoted observes of Prometheus,\n\"deprehendit præterea rationem fulminum, et hominibus\nindicavit—\" I should nevertheless follow Stanley and\nBlomfield, in understanding these words to apply to the omens\nderived from the flame and smoke ascending from the sacrifices.</p>",
+    "<p><a id=\"texto_001-Footnote_43\"/><a href=\"#texto_001-FNanchor_43\" class=\"pginternal\"><span class=\"label\">43</span></a> Cf. Herodot. I.\n91, quoted by Blomfield: τὴν\nπεπρωμένην\nμοίρην\nἀδύνατά\nἐστι\nἀποφυγέειν\nκαὶ τῷ θεῷ. On this\nPythagorean notion of Æschylus see Stanley.</p>",
+    "<p><a id=\"texto_001-Footnote_44\"/><a href=\"#texto_001-FNanchor_44\" class=\"pginternal\"><span class=\"label\">44</span></a> Or, \"in pleasure\nat the nuptials.\" See Linwood. Burges: \"for the one-ness of\nmarriage.\"</p>",
+    "<p><a id=\"texto_001-Footnote_45\"/><a href=\"#texto_001-FNanchor_45\" class=\"pginternal\"><span class=\"label\">45</span></a> No clew is given\nas to the form in which Io was represented on the stage. In v. 848,\nthe promise ἐνταῦθα\nδή σε Ζεὺς\nτίθησιν\nἔμφρονα does not imply any bodily\nchange, but that Io labored under a mental delusion. Still the\nmythologists are against us, who agree in making her transformation\ncomplete. Perhaps she was represented with horns, like the Egyptian\nfigures of Isis, but in other respects as a virgin, which is\nsomewhat confirmed by v. 592,\nκλύεις\nφθέγμα τᾶς\nβούκερω\nπαρθένου.</p>",
+    "<p><a id=\"texto_001-Footnote_46\"/><a href=\"#texto_001-FNanchor_46\" class=\"pginternal\"><span class=\"label\">46</span></a> \"Gad-fly\" or\n\"brize.\" See the commentators.</p>",
+    "<p><a id=\"texto_001-Footnote_47\"/><a href=\"#texto_001-FNanchor_47\" class=\"pginternal\"><span class=\"label\">47</span></a> On the\ndiscrepancies of reading, see Dind. With the whole passage compare\nNonnus, Dionys. III. p. 62,2.</p>",
+    "<p><a id=\"texto_001-Footnote_48\"/><a href=\"#texto_001-FNanchor_48\" class=\"pginternal\"><span class=\"label\">48</span></a> The ghost of Argus\nwas doubtless whimsically represented, but probably without the\nwaste of flour that is peculiar to modern stage spectres. Perhaps,\nas Burges describes, \"a mute in a dress resembling a peacock's tail\nexpanded, and with a Pan's pipe slung to his side, which ever and\nanon he seems to sound; and with a goad in his hand, mounted at one\nend with a representation of a hornet or gad-fly.\" But this\nphantom, like Macbeth's dagger, is supposed to be in the mind only.\nWith a similar idea Apuleius, Apol. p. 315, ed. Elm. invokes upon\nÆmilianus in the following mild terms: \"At ... semper obvias\nspecies mortuorum, quidquid umbrarum est usquam, quidquid lemurum,\nquidquid manium, quidquid larvarum oculis tuis oggerat: omnia\nnoctium occursacula, omnia bustorum formidamina, omnia sepulchrorum\nterriculamenta, a quibus tamen ævo emerito haud longe\nabes.\"</p>",
+    "<p><a id=\"texto_001-Footnote_49\"/><a href=\"#texto_001-FNanchor_49\" class=\"pginternal\"><span class=\"label\">49</span></a> I have followed\nDindorf's elegant emendation. See his note, and Blomf. on Ag.\n1.</p>",
+    "<p><a id=\"texto_001-Footnote_50\"/><a href=\"#texto_001-FNanchor_50\" class=\"pginternal\"><span class=\"label\">50</span></a> After the remarks\nof Dindorf and Paley, it seems that the above must be the sense,\nwhether we read ὧν with Hermann, or take ὡς\nfor ἢ ὡς with the above mentioned editor.</p>",
+    "<p><a id=\"texto_001-Footnote_51\"/><a href=\"#texto_001-FNanchor_51\" class=\"pginternal\"><span class=\"label\">51</span></a> Paley remarks that\nτὰς πολ.\nτύχας is used in the same manner as in\nPers. 453,\nφθαρέντες=\"shipwrecked\"\n(see his note), or \"wandering.\" He renders the present passage \"the\nadventures of her long wanderings.\"</p>",
+    "<p><a id=\"texto_001-Footnote_52\"/><a href=\"#texto_001-FNanchor_52\" class=\"pginternal\"><span class=\"label\">52</span></a> With the earlier\ncircumstances of this narrative compare the beautiful story of\nPsyche in Apuleius, Met. IV. p. 157, sqq. Elm.</p>",
+    "<p><a id=\"texto_001-Footnote_53\"/><a href=\"#texto_001-FNanchor_53\" class=\"pginternal\"><span class=\"label\">53</span></a> Cf Ag. 217,\nἐπεὶ δ᾽\nἀνάγκας\nἔδυ\nλέπαδνον</p>",
+    "<p><a id=\"texto_001-Footnote_54\"/><a href=\"#texto_001-FNanchor_54\" class=\"pginternal\"><span class=\"label\">54</span></a>\nκρήνην is the elegant conjecture of\nCanter, approved by Dindorf. In addition to the remarks of the\ncommentators, the tradition preserved by Pausanias II. 15, greatly\nconfirms this emendation. He remarks,\nθέρους δὲ αὖα\nσφίσιν ἐστὶ\nτὰ ῥεύματα\nπλὴν τῶν ἐν\nΛέρνῃ. It was probably somewhat\nproverbial.</p>",
+    "<p><a id=\"texto_001-Footnote_55\"/><a href=\"#texto_001-FNanchor_55\" class=\"pginternal\"><span class=\"label\">55</span></a> I shall not\nattempt to enter into the much-disputed geography of Io's\nwanderings. So much has been said, and to so little purpose, on\nthis perplexing subject, that to write additional notes would be\nonly to furnish more reasons for doubting.</p>",
+    "<p><a id=\"texto_001-Footnote_56\"/><a href=\"#texto_001-FNanchor_56\" class=\"pginternal\"><span class=\"label\">56</span></a> Probably the\nKurban. Schutz well observes that the words οὐ\nψευδώνυμον\ncould not be applied to an epithet of the poet's own creation.\nSuch, too, was Humboldt's idea. See my first note on this play.</p>",
+    "<p><a id=\"texto_001-Footnote_57\"/><a href=\"#texto_001-FNanchor_57\" class=\"pginternal\"><span class=\"label\">57</span></a> See Schutz and\nGriffiths.</p>",
+    "<p><a id=\"texto_001-Footnote_58\"/><a href=\"#texto_001-FNanchor_58\" class=\"pginternal\"><span class=\"label\">58</span></a> Wrapped in mystery\nas the liberation of Prometheus is in this drama, it may be amusing\nto compare the following extracts from the Short Chronicle prefixed\nto Sir I. Newton's Chronology.</p>",
+    "<p><a id=\"texto_001-Footnote_59\"/><a href=\"#texto_001-FNanchor_59\" class=\"pginternal\"><span class=\"label\">59</span></a> Stanley compares\nPindar, Isth. vii. 33.</p>",
+    "<p><a id=\"texto_001-Footnote_60\"/><a href=\"#texto_001-FNanchor_60\" class=\"pginternal\"><span class=\"label\">60</span></a> \"These were; 1.\nEpaphus; 2. Lybia; 3. Belus; 4. Danaus; 5. Hypermnestra; 6. Abas;\n7. Prœtus; 8. Acrisius; 9. Danae; 10. Perseus; 11. Electryon;\n12. Alcmena; 13. Hercules.\"—Blomfield.</p>",
+    "<p><a id=\"texto_001-Footnote_61\"/><a href=\"#texto_001-FNanchor_61\" class=\"pginternal\"><span class=\"label\">61</span></a> For two ways of\nsupplying the lacuna in this description of Io's travels, see\nDindorf and Paley.</p>",
+    "<p><a id=\"texto_001-Footnote_62\"/><a href=\"#texto_001-FNanchor_62\" class=\"pginternal\"><span class=\"label\">62</span></a> Being turned into\nstone. Such was the punishment of the fire-worshipers in the story\nof the first Lady of Baghdad. See Arabian Nights, Vol. I., p. 198.\nThe mythico-geographical allusions in the following lines have been\nso fully and so learnedly illustrated, that I shall content myself\nwith referring to the commentators.</p>",
+    "<p><a id=\"texto_001-Footnote_63\"/><a href=\"#texto_001-FNanchor_63\" class=\"pginternal\"><span class=\"label\">63</span></a> See Linwood's\nLexicon and Griffiths' note.</p>",
+    "<p><a id=\"texto_001-Footnote_64\"/><a href=\"#texto_001-FNanchor_64\" class=\"pginternal\"><span class=\"label\">64</span></a> There is still\nmuch doubt about the elision\nἔσεσθ᾽, εἰ.\nOthers read the passage interrogatively. See Griffiths and\nDindorf.</p>",
+    "<p><a id=\"texto_001-Footnote_65\"/><a href=\"#texto_001-FNanchor_65\" class=\"pginternal\"><span class=\"label\">65</span></a> This pun upon the\nname of Epaphus is preserved by Moschus II. 50.</p>",
+    "<p><a id=\"texto_001-Footnote_66\"/><a href=\"#texto_001-FNanchor_66\" class=\"pginternal\"><span class=\"label\">66</span></a> There is much\ndifficulty in this passage. Dindorf understands\nἐκείνων\n(Ã†gypti filiorum), and so Paley, referring to his\nnotes on Ag. 938, Suppl. 437. Mr. Jelf, Gk. Gr., § 696, Obs.\n3, appears to take the same view. There does not, therefore, seem\nany need of alteration. On the other interpretation sometimes given\nto φθόνον ἵξει\nσωμάτων, see Linwood, v.\nφθόνος.</p>",
+    "<p><a id=\"texto_001-Footnote_67\"/><a href=\"#texto_001-FNanchor_67\" class=\"pginternal\"><span class=\"label\">67</span></a>\nσφαγαῖσι is rightly\nrendered \"in jugulo\" by Blomfield, after Ruhnk. Ep. Crit. I. p. 71.\nTo the examples quoted add Apul. Met. I. p. 108, \"per jugulum\nsinistrum capulotenus gladium totum ei demergit,\" and p. 110,\n\"jugulo ejus vulnus dehiscit in patorem,\" The expression\nνυκτιφρουρήτῳ\nθράσει is well illustrated by\nthe words of Nonnus, l. c. p. 64, 17.</p>",
+    "<p><a id=\"texto_001-Footnote_68\"/><a href=\"#texto_001-FNanchor_68\" class=\"pginternal\"><span class=\"label\">68</span></a> See Nonnus I. c.\nOvid, ep. xiv. 51, sqq.</p>",
+    "<p><a id=\"texto_001-Footnote_69\"/><a href=\"#texto_001-FNanchor_69\" class=\"pginternal\"><span class=\"label\">69</span></a> On\nσφάκελος see\nRuhnk. Tim. p. 123, and Blomfield.</p>",
+    "<p><a id=\"texto_001-Footnote_70\"/><a href=\"#texto_001-FNanchor_70\" class=\"pginternal\"><span class=\"label\">70</span></a> See Paley. α\nis never intensive.</p>",
+    "<p><a id=\"texto_001-Footnote_71\"/><a href=\"#texto_001-FNanchor_71\" class=\"pginternal\"><span class=\"label\">71</span></a> On this\nadmonition, generally attributed to Pittacus, see Griffiths, and\nfor a modern illustration in the miseries of Sir John Anvil (or\nEnville), Knt., the Spectator, No. 299.</p>",
+    "<p><a id=\"texto_001-Footnote_72\"/><a href=\"#texto_001-FNanchor_72\" class=\"pginternal\"><span class=\"label\">72</span></a> Paley would supply\nπότνιαι to complete the metre.</p>",
+    "<p><a id=\"texto_001-Footnote_73\"/><a href=\"#texto_001-FNanchor_73\" class=\"pginternal\"><span class=\"label\">73</span></a> I have followed\nGriffiths.</p>",
+    "<p><a id=\"texto_001-Footnote_74\"/><a href=\"#texto_001-FNanchor_74\" class=\"pginternal\"><span class=\"label\">74</span></a> Dindorf would\nthrow out ἄφοβος, Paley\nοὐ δέδια, remarking that\nthe sense appears to require ὅτε.</p>",
+    "<p><a id=\"texto_001-Footnote_75\"/><a href=\"#texto_001-FNanchor_75\" class=\"pginternal\"><span class=\"label\">75</span></a> <i>I.e.</i>\npossessing resources even among impossibilities. Cf. Antig. 360.\nἄπορος ἐπ᾽\nοὐδὲν\nἔρχεται, and for the\nconstruction, Jelf, Gk. Gr. § 581, 2. obs.</p>",
+    "<p><a id=\"texto_001-Footnote_76\"/><a href=\"#texto_001-FNanchor_76\" class=\"pginternal\"><span class=\"label\">76</span></a> I think Elmsley\nhas settled the question in favor of\nτοῖον for\nοἷον.</p>",
+    "<p><a id=\"texto_001-Footnote_77\"/><a href=\"#texto_001-FNanchor_77\" class=\"pginternal\"><span class=\"label\">77</span></a> \"In Æschylus\nwe seem to read the vehement language of an old servant of exploded\nTitanism: with him Jupiter and the Olympians are but a new dynasty,\nfresh and exulting, insolent and capricious, the victory just\ngained and yet but imperfectly secured over the mysterious and\nvenerable beings who had preceded, TIME, HEAVEN, OCEAN, EARTH and\nher gigantic progeny: Jupiter is still but half the monarch of the\nworld; his future fall is not obscurely predicted, and even while\nhe reigns, a gloomy irresistible destiny controls his\npower.\"—Quart. Rev. xxviii, 416.</p>",
+    "<p><a id=\"texto_001-Footnote_78\"/><a href=\"#texto_001-FNanchor_78\" class=\"pginternal\"><span class=\"label\">78</span></a> Uranus and Saturn.\nCf. Agam. 167 sqq.</p>",
+    "<p><a id=\"texto_001-Footnote_79\"/><a href=\"#texto_001-FNanchor_79\" class=\"pginternal\"><span class=\"label\">79</span></a> Milton, Samson\nAgon.</p>",
+    "<p><a id=\"texto_001-Footnote_80\"/><a href=\"#texto_001-FNanchor_80\" class=\"pginternal\"><span class=\"label\">80</span></a> See Linwood's\nLexicon. Cf. Nonnus, Dionys. II. p. 45, 22.</p>",
+    "<p><a id=\"texto_001-Footnote_81\"/><a href=\"#texto_001-FNanchor_81\" class=\"pginternal\"><span class=\"label\">81</span></a> I have adopted\nDindorf's emendation. See his note.</p>",
+    "<p><a id=\"texto_001-Footnote_82\"/><a href=\"#texto_001-FNanchor_82\" class=\"pginternal\"><span class=\"label\">82</span></a> How the cosmoramic\neffects here described were represented on the stage, it is\ndifficult to say, but such descriptions are by no means rare in the\npoets. Compare Musæus, 314, sqq. Lucan, I. 75 sqq. and a\nmultitude in the notes of La Cerda on Virgil, Æn. I. 107, and\nBarthius on Claudian. Gigant. 31, sqq. Nonnus, Dionys. I. p.\n12.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "PROMETHEUS CHAINED."
+    },
+    {
+      "paragraph": 2,
+      "title": "PERSONS REPRESENTED."
+    },
+    {
+      "paragraph": 221,
+      "title": "Notas da edição de origem"
+    }
+  ],
+  "paragraphCount": 304,
+  "wordCount": 13396,
+  "pdfPages": 55,
+  "downloads": {
+    "pdf": {
+      "filename": "L069_Prometheus_Bound_Esquilo.pdf",
+      "bytes": 723810,
+      "sha256": "db409606bd57dba7d29bc10f0dd051346428269645b7801e79095b93cc7e43b5"
+    },
+    "epub": {
+      "filename": "L069_Prometheus_Bound_Esquilo.epub",
+      "bytes": 631669,
+      "sha256": "2ce1c3f21a7cb0e10c1b6bdf3acc991291b5e941034df05faf2da7118f67fa10"
+    }
+  },
+  "podcastEpisode": {
+    "number": "61",
+    "title": "Episódio 61 - Prometheus Bound, Aeschylus",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-61---Prometheus-Bound--Aeschylus-e1ohpec",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/58303372/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297679892-44100-2-a20f3e8fb8fb1.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 80,
+    "guid": "dac272eb-551f-4d9c-81e3-97198c5d308a",
+    "publishedDate": "Sun, 02 Oct 2022 07:01:59 GMT"
+  },
+  "provenance": {
+    "approvedEpubSha256": "2ce1c3f21a7cb0e10c1b6bdf3acc991291b5e941034df05faf2da7118f67fa10",
+    "bodyTextSha256": "c210d963f193ed2ccdf1ed90000aa586a8d73f5a0299154ee8efe22441ffe720",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "audioTheme": {
+    "accent": "#683826",
+    "background": "#faf0ec",
+    "text": "#3b302c",
+    "muted": "#634f48",
+    "border": "#cfbdb6",
+    "track": "#d4b5a9"
+  }
+}

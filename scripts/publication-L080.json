@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L080",
+  "slug": "genie-du-christianisme",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 871,
+  "paragraphs": 3733,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L080_Genie_du_christianisme_Francois_Rene_de_Chateaubriand.pdf",
+      "bytes": 2627620,
+      "sha256": "0e70b772b503bc41f8b4207e74e668232f46ab8e395199c347ee0ec99bd16204"
+    },
+    "epub": {
+      "filename": "L080_Genie_du_christianisme_Francois_Rene_de_Chateaubriand.epub",
+      "bytes": 1362413,
+      "sha256": "b566a4bc4086af682bec17db91a1a5a5a2e7ea42a5ec66d3b4f451e8fb083718"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "b566a4bc4086af682bec17db91a1a5a5a2e7ea42a5ec66d3b4f451e8fb083718",
+    "bodyTextSha256": "c900f757377804c45c6e25fc4253fd6ee9c0462135741854e6e0ddcb9c7f33ec",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "03",
+    "title": "Episódio 03 - As Escolhas de Sivaldo Venerando: O Génio do Cristianismo, François-René de Chateaubriand (Trad. Camilo Castelo Branco) - (Editora Danúbio – Brasil).",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-03---As-Escolhas-de-Sivaldo-Venerando-O-Gnio-do-Cristianismo--Franois-Ren-de-Chateaubriand-Trad--Camilo-Castelo-Branco---Editora-Danbio--Brasil-e3mp2m5",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/123553925/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-30%2F428932188-44100-2-01be2c5341cbf.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 122,
+    "guid": "26f5183b-b880-4a3b-af9d-1575d6d41f27",
+    "publishedDate": "Fri, 31 Jul 2026 05:05:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 2,
+  "id": "the-oval-portrait",
+  "editorialCaseId": "L067",
+  "approved": true,
+  "approvalDate": "2026-12-05",
+  "releaseTag": "classicos-the-oval-portrait-v1",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-oval-portrait-v1/",
+  "title": "The Oval Portrait",
+  "originalTitle": "The Oval Portrait",
+  "author": "Edgar Allan Poe",
+  "collection": "Contos",
+  "library": "Biblioteca Universal",
+  "language": "en",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "publishedDate": "2026-12-05",
+  "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "2147",
+    "url": "https://www.gutenberg.org/ebooks/2147",
+    "edition": "Conto em inglês, na versão histórica publicada sob este título.",
+    "lawUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475"
+  },
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "titlePage": {
+    "title": "The Oval Portrait",
+    "author": "Edgar Allan Poe",
+    "collection": "Contos",
+    "library": "Biblioteca Universal",
+    "genre": "Contos",
+    "publisher": "Prazeres Interrompidos",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "technical": [
+    "<i xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\">The Oval Portrait</i> · Edgar Allan Poe",
+    "Edição digital: Prazeres Interrompidos, 2026.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/>Biblioteca Universal · Contos.",
+    "Texto de <i xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\">The Works of Edgar Allan Poe — Volume 1</i>.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/>Fonte: Project Gutenberg, eBook n.º 2147.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/><a xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" href=\"https://www.gutenberg.org/ebooks/2147\">www.gutenberg.org/ebooks/2147</a>",
+    "Transcrição e preparação da fonte: David Widger and Carlo Traverso.",
+    "Grafia da fonte preservada. Edição de texto; ilustrações da edição de origem não reproduzidas.",
+    "Texto em domínio público em Portugal, segundo os prazos aplicáveis ao autor e ao tradutor (<a xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" href=\"https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475\">artigos 31.º e 38.º do CDADC</a>).",
+    "Capa e contracapa: ilustração criada com inteligência artificial.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/>Distribuição gratuita e sem fins comerciais."
+  ],
+  "paragraphs": [
+    "<h2 id=\"texto_001-bu_h_0_0\"><a id=\"texto_001-chap11\"/>THE OVAL PORTRAIT</h2>",
+    "<p>\n      The château into which my valet had ventured to make forcible entrance,\n      rather than permit me, in my desperately wounded condition, to pass a\n      night in the open air, was one of those piles of commingled gloom and\n      grandeur which have so long frowned among the Appennines, not less in fact\n      than in the fancy of Mrs. Radcliffe. To all appearance it had been\n      temporarily and very lately abandoned. We established ourselves in one of\n      the smallest and least sumptuously furnished apartments. It lay in a\n      remote turret of the building. Its decorations were rich, yet tattered and\n      antique. Its walls were hung with tapestry and bedecked with manifold and\n      multiform armorial trophies, together with an unusually great number of\n      very spirited modern paintings in frames of rich golden arabesque. In\n      these paintings, which depended from the walls not only in their main\n      surfaces, but in very many nooks which the bizarre architecture of the\n      château rendered necessary—in these paintings my incipient delirium,\n      perhaps, had caused me to take deep interest; so that I bade Pedro to\n      close the heavy shutters of the room—since it was already night—to\n      light the tongues of a tall candelabrum which stood by the head of my bed, and\n      to throw open far and wide the fringed curtains of black velvet which\n      enveloped the bed itself. I wished all this done that I might resign\n      myself, if not to sleep, at least alternately to the contemplation of\n      these pictures, and the perusal of a small volume which had been found\n      upon the pillow, and which purported to criticise and describe them.\n    </p>",
+    "<p>\n      Long, long I read—and devoutly, devotedly I gazed. Rapidly and\n      gloriously the hours flew by and the deep midnight came. The position of\n      the candelabrum displeased me, and outreaching my hand with difficulty,\n      rather than disturb my slumbering valet, I placed it so as to throw its\n      rays more fully upon the book.\n    </p>",
+    "<p>\n      But the action produced an effect altogether unanticipated. The rays of\n      the numerous candles (for there were many) now fell within a niche of the\n      room which had hitherto been thrown into deep shade by one of the\n      bed-posts. I thus saw in vivid light a picture all unnoticed before. It\n      was the portrait of a young girl just ripening into womanhood. I glanced\n      at the painting hurriedly, and then closed my eyes. Why I did this was not\n      at first apparent even to my own perception. But while my lids remained\n      thus shut, I ran over in my mind my reason for so shutting them. It was an\n      impulsive movement to gain time for thought—to make sure that my\n      vision had not deceived me—to calm and subdue my fancy for a more\n      sober and more certain gaze. In a very few moments I again looked fixedly\n      at the painting.\n    </p>",
+    "<p>\n      That I now saw aright I could not and would not doubt; for the first\n      flashing of the candles upon that canvas had seemed to dissipate the\n      dreamy stupor which was stealing over my senses, and to startle me at once\n      into waking life.\n    </p>",
+    "<p>\n      The portrait, I have already said, was that of a young girl. It was a mere\n      head and shoulders, done in what is technically termed a vignette manner;\n      much in the style of the favorite heads of Sully. The arms, the bosom, and\n      even the ends of the radiant hair melted imperceptibly into the vague yet\n      deep shadow which formed the back-ground of the whole. The frame was oval,\n      richly gilded and filigreed in Moresque. As a thing of art nothing could\n      be more admirable than the painting itself. But it could have been neither\n      the execution of the work, nor the immortal beauty of the countenance,\n      which had so suddenly and so vehemently moved me. Least of all, could it\n      have been that my fancy, shaken from its half slumber, had mistaken the\n      head for that of a living person. I saw at once that the peculiarities of\n      the design, of the vignetting, and of the frame, must have instantly\n      dispelled such idea—must have prevented even its momentary\n      entertainment. Thinking earnestly upon these points, I remained, for an\n      hour perhaps, half sitting, half reclining, with my vision riveted upon\n      the portrait. At length, satisfied with the true secret of its effect, I\n      fell back within the bed. I had found the spell of the picture in an\n      absolute life-likeliness of expression, which, at first startling, finally\n      confounded, subdued, and appalled me. With deep and reverent awe I\n      replaced the candelabrum in its former position. The cause of my deep\n      agitation being thus shut from view, I sought eagerly the volume which\n      discussed the paintings and their histories. Turning to the number which\n      designated the oval portrait, I there read the vague and quaint words\n      which follow:\n    </p>",
+    "<p>\n      “She was a maiden of rarest beauty, and not more lovely than full of glee.\n      And evil was the hour when she saw, and loved, and wedded the painter. He,\n      passionate, studious, austere, and having already a bride in his Art; she\n      a maiden of rarest beauty, and not more lovely than full of glee; all\n      light and smiles, and frolicsome as the young fawn; loving and cherishing\n      all things; hating only the Art which was her rival; dreading only the\n      pallet and brushes and other untoward instruments which deprived her of\n      the countenance of her lover. It was thus a terrible thing for this lady\n      to hear the painter speak of his desire to portray even his young bride.\n      But she was humble and obedient, and sat meekly for many weeks in the\n      dark, high turret-chamber where the light dripped upon the pale canvas\n      only from overhead. But he, the painter, took glory in his work, which\n      went on from hour to hour, and from day to day. And he was a passionate,\n      and wild, and moody man, who became lost in reveries; so that he would not\n      see that the light which fell so ghastly in that lone turret withered the\n      health and the spirits of his bride, who pined visibly to all but him. Yet\n      she smiled on and still on, uncomplainingly, because she saw that the\n      painter (who had high renown) took a fervid and burning pleasure in his\n      task, and wrought day and night to depict her who so loved him, yet who\n      grew daily more dispirited and weak. And in sooth some who beheld the\n      portrait spoke of its resemblance in low words, as of a mighty marvel, and\n      a proof not less of the power of the painter than of his deep love for her\n      whom he depicted so surpassingly well. But at length, as the labor drew\n      nearer to its conclusion, there were admitted none into the turret; for\n      the painter had grown wild with the ardor of his work, and turned his eyes\n      from canvas merely, even to regard the countenance of his wife. And he\n      would not see that the tints which he spread upon the canvas were drawn\n      from the cheeks of her who sate beside him. And when many weeks had\n      passed, and but little remained to do, save one brush upon the mouth and\n      one tint upon the eye, the spirit of the lady again flickered up as the\n      flame within the socket of the lamp. And then the brush was given, and\n      then the tint was placed; and, for one moment, the painter stood entranced\n      before the work which he had wrought; but in the next, while he yet gazed,\n      he grew tremulous and very pallid, and aghast, and crying with a loud\n      voice, ‘This is indeed Life itself!’ turned suddenly to regard his\n      beloved:—She was dead!”\n     </p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "THE OVAL PORTRAIT"
+    }
+  ],
+  "paragraphCount": 7,
+  "wordCount": 1284,
+  "pdfPages": 9,
+  "downloads": {
+    "pdf": {
+      "filename": "L067_The_Oval_Portrait_Edgar_Allan_Poe.pdf",
+      "bytes": 647903,
+      "sha256": "ffb57678a37e28b7f94775168d326e9e148143a2f52c9538e1378cbaefa46cfd"
+    },
+    "epub": {
+      "filename": "L067_The_Oval_Portrait_Edgar_Allan_Poe.epub",
+      "bytes": 642663,
+      "sha256": "fdfd1973f852c6ae3820884c2281bfac55a1ba5003f9fbd143664ec8f3822e9d"
+    }
+  },
+  "podcastEpisode": {
+    "number": "66",
+    "title": "Episódio 66 - The Oval Portrait, Edgar Allan Poe",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-66---The-Oval-Portrait--Edgar-Allan-Poe-e1oseg7",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/58652615/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297683047-44100-2-286d35e64f744.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 69,
+    "guid": "86a15ec9-fd6c-46ce-92ba-b3bed396ee57",
+    "publishedDate": "Sun, 09 Oct 2022 07:00:27 GMT"
+  },
+  "provenance": {
+    "approvedEpubSha256": "fdfd1973f852c6ae3820884c2281bfac55a1ba5003f9fbd143664ec8f3822e9d",
+    "bodyTextSha256": "3bf4252549966be30d56e6016f3ee211259d5c5438317163cfb64c1a4c47fecc",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "audioTheme": {
+    "accent": "#805129",
+    "background": "#faf2ec",
+    "text": "#3b332c",
+    "muted": "#635448",
+    "border": "#cfc1b6",
+    "track": "#d4bda9"
+  }
+}

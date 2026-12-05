@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 2,
+  "id": "three-sundays-in-a-week",
+  "editorialCaseId": "L068",
+  "approved": true,
+  "approvalDate": "2026-12-05",
+  "releaseTag": "classicos-three-sundays-in-a-week-v1",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-three-sundays-in-a-week-v1/",
+  "title": "Three Sundays in a Week",
+  "originalTitle": "Three Sundays in a Week",
+  "author": "Edgar Allan Poe",
+  "collection": "Contos",
+  "library": "Biblioteca Universal",
+  "language": "en",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "publishedDate": "2026-12-05",
+  "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "2149",
+    "url": "https://www.gutenberg.org/ebooks/2149",
+    "edition": "Conto em inglês, na versão histórica publicada sob este título.",
+    "lawUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475"
+  },
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "titlePage": {
+    "title": "Three Sundays in a Week",
+    "author": "Edgar Allan Poe",
+    "collection": "Contos",
+    "library": "Biblioteca Universal",
+    "genre": "Contos",
+    "publisher": "Prazeres Interrompidos",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "technical": [
+    "<i xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\">Three Sundays in a Week</i> · Edgar Allan Poe",
+    "Edição digital: Prazeres Interrompidos, 2026.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/>Biblioteca Universal · Contos.",
+    "Texto de <i xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\">The Works of Edgar Allan Poe — Volume 3</i>.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/>Fonte: Project Gutenberg, eBook n.º 2149.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/><a xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" href=\"https://www.gutenberg.org/ebooks/2149\">www.gutenberg.org/ebooks/2149</a>",
+    "Transcrição e preparação da fonte: Produced by David Widger.",
+    "Grafia da fonte preservada. Edição de texto; ilustrações da edição de origem não reproduzidas.",
+    "Texto em domínio público em Portugal, segundo os prazos aplicáveis ao autor e ao tradutor (<a xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" href=\"https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475\">artigos 31.º e 38.º do CDADC</a>).",
+    "Capa e contracapa: ilustração criada com inteligência artificial.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/>Distribuição gratuita e sem fins comerciais."
+  ],
+  "paragraphs": [
+    "<h2 id=\"texto_001-bu_h_0_0\"><a id=\"texto_001-chap3.33\"/>THREE SUNDAYS IN A WEEK</h2>",
+    "<p>\n      “You hard-headed, dunder-headed, obstinate, rusty, crusty, musty, fusty,\n      old savage!” said I, in fancy, one afternoon, to my grand uncle Rumgudgeon—shaking\n      my fist at him in imagination.\n    </p>",
+    "<p>\n      Only in imagination. The fact is, some trivial discrepancy <i>did</i> exist, just\n      then, between what I said and what I had not the courage to say—between\n      what I did and what I had half a mind to do.\n    </p>",
+    "<p>\n      The old porpoise, as I opened the drawing-room door, was sitting with his\n      feet upon the mantel-piece, and a bumper of port in his paw, making\n      strenuous efforts to accomplish the ditty.\n    </p>",
+    "<p class=\"poem\">\n      Remplis ton verre vide!<br/>\n      Vide ton verre plein!\n    </p>",
+    "<p>\n      “My <i>dear</i> uncle,” said I, closing the door gently, and approaching him with\n      the blandest of smiles, “you are always so very kind and considerate, and\n      have evinced your benevolence in so many—so very many ways—that—that\n      I feel I have only to suggest this little point to you once more to make\n      sure of your full acquiescence.”\n     </p>",
+    "<p>\n      “Hem!” said he, “good boy! go on!”\n     </p>",
+    "<p>\n      “I am sure, my dearest uncle (you confounded old rascal!), that you have\n      no design really, seriously, to oppose my union with Kate. This is merely\n      a joke of yours, I know—ha! ha! ha!—how very pleasant you are\n      at times.”\n     </p>",
+    "<p>\n      “Ha! ha! ha!” said he, “curse you! yes!”\n     </p>",
+    "<p>\n      “To be sure—of course! I knew you were jesting. Now, uncle,\n      all that Kate and myself wish at present, is that you would oblige us\n      with your advice as—as regards the time—you know,\n      uncle—in short, when will it be most convenient for yourself, that\n      the wedding shall—shall—come off, you know?”\n     </p>",
+    "<p>\n      “Come off, you scoundrel!—what do you mean by that?—Better\n      wait till it goes on.”\n     </p>",
+    "<p>\n      “Ha! ha! ha!—he! he! he!—hi! hi! hi!—ho! ho! ho!—hu!\n      hu! hu!—oh, that’s good!—oh, that’s capital—<i>such</i> a wit! But\n      all we want just <i>now</i>, you know, uncle, is that you would indicate the time\n      precisely.”\n     </p>",
+    "<p>\n      “Ah!—precisely?”\n     </p>",
+    "<p>\n      “Yes, uncle—that is, if it would be quite agreeable to yourself.”\n     </p>",
+    "<p>\n      “Wouldn’t it answer, Bobby, if I were to leave it at random—some\n      time within a year or so, for example?—<i>must</i> I say precisely?”\n     </p>",
+    "<p>\n      “<i>If</i> you please, uncle—precisely.”\n     </p>",
+    "<p>\n      “Well, then, Bobby, my boy—you’re a fine fellow, aren’t you?—since\n      you <i>will</i> have the exact time I’ll—why I’ll oblige you for once.”\n     </p>",
+    "<p>\n      “Dear uncle!”\n     </p>",
+    "<p>\n      “Hush, sir!” (drowning my voice)—“I’ll oblige you for once. You\n      shall have my consent—and the <i>plum</i>, we mus’n’t forget the plum—let\n      me see! when shall it be? To-day’s Sunday—isn’t it? Well, then, you\n      shall be married precisely—<i>precisely</i>, now mind!—<i>when three\n      Sundays come together in a week!</i> Do you hear me, sir! <i>What</i> are you gaping\n      at? I say, you shall have Kate and her plum when three Sundays come\n      together in a week—but not <i>till</i> then—you young scapegrace—not\n      <i>till</i> then, if I die for it. You know me—<i>I’m a man of my word</i>—now\n      be off!” Here he swallowed his bumper of port, while I rushed from the\n      room in despair.\n    </p>",
+    "<p>\n      A very “fine old English gentleman,” was my grand-uncle Rumgudgeon, but\n      unlike him of the song, he had his weak points. He was a little, pursy,\n      pompous, passionate semicircular somebody, with a red nose, a thick skull,\n      a long purse, and a strong sense of his own consequence. With the\n      best heart in the world, he contrived, through a predominant whim of\n      contradiction, to earn for himself, among those who only knew him\n      superficially, the character of a curmudgeon. Like many excellent people,\n      he seemed possessed with a spirit of tantalization, which might easily, at\n      a casual glance, have been mistaken for malevolence. To every request, a\n      positive “No!” was his immediate answer; but in the end—in the long,\n      long end—there were exceedingly few requests which he refused.\n      Against all attacks upon his purse he made the most sturdy defence; but\n      the amount extorted from him, at last, was generally in direct ratio with\n      the length of the siege and the stubbornness of the resistance. In charity\n      no one gave more liberally or with a worse grace.\n    </p>",
+    "<p>\n      For the fine arts, and especially for the belles-lettres, he entertained a\n      profound contempt. With this he had been inspired by Casimir Perier, whose\n      pert little query “A quoi un poete est il bon?” he was in the habit of\n      quoting, with a very droll pronunciation, as the ne plus ultra of logical\n      wit. Thus my own inkling for the Muses had excited his entire displeasure.\n      He assured me one day, when I asked him for a new copy of Horace, that the\n      translation of “Poeta nascitur non fit” was “a nasty poet for nothing fit”—a\n      remark which I took in high dudgeon. His repugnance to “the humanities”\n       had, also, much increased of late, by an accidental bias in favor of what\n      he supposed to be natural science. Somebody had accosted him in the\n      street, mistaking him for no less a personage than Doctor Dubble L. Dee,\n      the lecturer upon quack physics. This set him off at a tangent; and just\n      at the epoch of this story—for story it is getting to be after all—my\n      grand-uncle Rumgudgeon was accessible and pacific only upon points which\n      happened to chime in with the caprioles of the hobby he was riding. For\n      the rest, he laughed with his arms and legs, and his politics were\n      stubborn and easily understood. He thought, with Horsley, that “the people\n      have nothing to do with the laws but to obey them.”\n     </p>",
+    "<p>\n      I had lived with the old gentleman all my life. My parents, in dying, had\n      bequeathed me to him as a rich legacy. I believe the old villain loved me\n      as his own child—nearly if not quite as well as he loved Kate—but\n      it was a dog’s existence that he led me, after all. From my first year\n      until my fifth, he obliged me with very regular floggings. From five to\n      fifteen, he threatened me, hourly, with the House of Correction. From\n      fifteen to twenty, not a day passed in which he did not promise to cut me\n      off with a shilling. I was a sad dog, it is true—but then it was a\n      part of my nature—a point of my faith. In Kate, however, I had a\n      firm friend, and I knew it. She was a good girl, and told me very sweetly\n      that I might have her (plum and all) whenever I could badger my\n      grand-uncle Rumgudgeon, into the necessary consent. Poor girl!—she\n      was barely fifteen, and without this consent, her little amount in the\n      funds was not come-at-able until five immeasurable summers had “dragged\n      their slow length along.” What, then, to do? At fifteen, or even at\n      twenty-one (for I had now passed my fifth olympiad) five years in prospect\n      are very much the same as five hundred. In vain we besieged the old\n      gentleman with importunities. Here was a piece de resistance (as Messieurs\n      Ude and Careme would say) which suited his perverse fancy to a T. It would\n      have stiffed the indignation of Job himself, to see how much like an old\n      mouser he behaved to us two poor wretched little mice. In his heart he\n      wished for nothing more ardently than our union. He had made up his mind\n      to this all along. In fact, he would have given ten thousand pounds from\n      his own pocket (Kate’s plum was her own) if he could have invented any\n      thing like an excuse for complying with our very natural wishes. But then\n      we had been so imprudent as to broach the subject ourselves. Not to oppose\n      it under such circumstances, I sincerely believe, was not in his power.\n    </p>",
+    "<p>\n      I have said already that he had his weak points; but in speaking of these,\n      I must not be understood as referring to his obstinacy: which was one of\n      his strong points—“assurement ce n’ etait pas sa foible.” When I\n      mention his weakness I have allusion to a bizarre old-womanish\n      superstition which beset him. He was great in dreams, portents, et id\n      genus omne of rigmarole. He was excessively punctilious, too, upon small\n      points of honor, and, after his own fashion, was a man of his word, beyond\n      doubt. This was, in fact, one of his hobbies. The spirit of his vows he\n      made no scruple of setting at naught, but the letter was a bond\n      inviolable. Now it was this latter peculiarity in his disposition, of\n      which Kate’s ingenuity enabled us one fine day, not long after our\n      interview in the dining-room, to take a very unexpected advantage, and,\n      having thus, in the fashion of all modern bards and orators, exhausted in\n      prolegomena, all the time at my command, and nearly all the room at my\n      disposal, I will sum up in a few words what constitutes the whole pith of\n      the story.\n    </p>",
+    "<p>\n      It happened then—so the Fates ordered it—that among the naval\n      acquaintances of my betrothed, were two gentlemen who had just set foot\n      upon the shores of England, after a year’s absence, each, in foreign\n      travel. In company with these gentlemen, my cousin and I, preconcertedly\n      paid uncle Rumgudgeon a visit on the afternoon of Sunday, October the\n      tenth,—just three weeks after the memorable decision which had so\n      cruelly defeated our hopes. For about half an hour the conversation ran\n      upon ordinary topics, but at last, we contrived, quite naturally, to give\n      it the following turn:\n    </p>",
+    "<p>\n      CAPT. PRATT. “Well I have been absent just one year.—Just one year\n      to-day, as I live—let me see! yes!—this is October the tenth.\n      You remember, Mr. Rumgudgeon, I called, this day year to bid you good-bye.\n      And by the way, it does seem something like a coincidence, does it not—that\n      our friend, Captain Smitherton, here, has been absent exactly a year also—a\n      year to-day!”\n     </p>",
+    "<p>\n      SMITHERTON. “Yes! just one year to a fraction. You will remember, Mr.\n      Rumgudgeon, that I called with Capt. Pratol on this very day, last year,\n      to pay my parting respects.”\n     </p>",
+    "<p>\n      UNCLE. “Yes, yes, yes—I remember it very well—very queer\n      indeed! Both of you gone just one year. A very strange coincidence,\n      indeed! Just what Doctor Dubble L. Dee would denominate an extraordinary\n      concurrence of events. Doctor Dub—”\n     </p>",
+    "<p>\n      KATE. (Interrupting.) “To be sure, papa, it is something strange; but then\n      Captain Pratt and Captain Smitherton didn’t go altogether the same route,\n      and that makes a difference, you know.”\n     </p>",
+    "<p>\n      UNCLE. “I don’t know any such thing, you huzzy! How should I? I think it\n      only makes the matter more remarkable, Doctor Dubble L. Dee—”\n     </p>",
+    "<p>\n      KATE. “Why, papa, Captain Pratt went round Cape Horn, and Captain\n      Smitherton doubled the Cape of Good Hope.”\n     </p>",
+    "<p>\n      UNCLE. “Precisely!—the one went east and the other went west, you\n      jade, and they both have gone quite round the world. By the by, Doctor\n      Dubble L. Dee—”\n     </p>",
+    "<p>\n      MYSELF. (Hurriedly.) “Captain Pratt, you must come and spend the evening\n      with us to-morrow—you and Smitherton—you can tell us all about\n      your voyage, and we’ll have a game of whist and—”\n     </p>",
+    "<p>\n      PRATT. “Wist, my dear fellow—you forget. To-morrow will be Sunday.\n      Some other evening—”\n     </p>",
+    "<p>\n      KATE. “Oh, no, fie!—Robert’s not quite so bad as that. To-day’s\n      Sunday.”\n     </p>",
+    "<p>\n      PRATT. “I beg both your pardons—but I can’t be so much mistaken. I\n      know to-morrow’s Sunday, because-”\n     </p>",
+    "<p>\n      SMITHERTON. (Much surprised.) “What are you all thinking about? Wasn’t\n      yesterday, Sunday, I should like to know?”\n     </p>",
+    "<p>\n      ALL. “Yesterday indeed! you are out!”\n     </p>",
+    "<p>\n      UNCLE. “To-day’s Sunday, I say—don’t I know?”\n     </p>",
+    "<p>\n      PRATT. “Oh no!—to-morrow’s Sunday.”\n     </p>",
+    "<p>\n      SMITHERTON. “You are all mad—every one of you. I am as positive that\n      yesterday was Sunday as I am that I sit upon this chair.”\n     </p>",
+    "<p>\n      KATE. (Jumping up eagerly.) “I see it—I see it all. Papa, this is a\n      judgment upon you, about—about you know what. Let me alone, and I’ll\n      explain it all in a minute. It’s a very simple thing, indeed. Captain\n      Smitherton says that yesterday was Sunday: so it was; he is right. Cousin\n      Bobby, and uncle and I say that to-day is Sunday: so it is; we are right.\n      Captain Pratt maintains that to-morrow will be Sunday: so it will; he is\n      right, too. The fact is, we are all right, and thus three Sundays have\n      come together in a week.”\n     </p>",
+    "<p>\n      SMITHERTON. (After a pause.) “By the by, Pratt, Kate has us completely.\n      What fools we two are! Mr. Rumgudgeon, the matter stands thus: the earth,\n      you know, is twenty-four thousand miles in circumference. Now this globe\n      of the earth turns upon its own axis—revolves—spins round—these\n      twenty-four thousand miles of extent, going from west to east, in\n      precisely twenty-four hours. Do you understand, Mr. Rumgudgeon?—”\n     </p>",
+    "<p>\n      UNCLE. “To be sure—to be sure—Doctor Dub—”\n     </p>",
+    "<p>\n      SMITHERTON. (Drowning his voice.) “Well, sir; that is at the rate of one\n      thousand miles per hour. Now, suppose that I sail from this position a\n      thousand miles east. Of course I anticipate the rising of the sun here at\n      London by just one hour. I see the sun rise one hour before you do.\n      Proceeding, in the same direction, yet another thousand miles, I\n      anticipate the rising by two hours—another thousand, and I\n      anticipate it by three hours, and so on, until I go entirely round the\n      globe, and back to this spot, when, having gone twenty-four thousand miles\n      east, I anticipate the rising of the London sun by no less than\n      twenty-four hours; that is to say, I am a day in advance of your time.\n      Understand, eh?”\n     </p>",
+    "<p>\n      UNCLE. “But Double L. Dee—”\n     </p>",
+    "<p>\n      SMITHERTON. (Speaking very loud.) “Captain Pratt, on the contrary, when he\n      had sailed a thousand miles west of this position, was an hour, and when\n      he had sailed twenty-four thousand miles west, was twenty-four hours, or\n      one day, behind the time at London. Thus, with me, yesterday was Sunday—thus,\n      with you, to-day is Sunday—and thus, with Pratt, to-morrow will be\n      Sunday. And what is more, Mr. Rumgudgeon, it is positively clear that we\n      are all right; for there can be no philosophical reason assigned why the\n      idea of one of us should have preference over that of the other.”\n     </p>",
+    "<p>\n      UNCLE. “My eyes!—well, Kate—well, Bobby!—this is a\n      judgment upon me, as you say. But I am a man of my word—mark that!\n      you shall have her, boy, (plum and all), when you please. Done up, by\n      Jove! Three Sundays all in a row! I’ll go, and take Dubble L. Dee’s\n      opinion upon that.”\n     </p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "THREE SUNDAYS IN A WEEK"
+    }
+  ],
+  "paragraphCount": 47,
+  "wordCount": 2377,
+  "pdfPages": 13,
+  "downloads": {
+    "pdf": {
+      "filename": "L068_Three_Sundays_in_a_Week_Edgar_Allan_Poe.pdf",
+      "bytes": 819652,
+      "sha256": "9f554781000d84ad563003de879992321fa7897f9d8632a3a258e76ddd2d11b1"
+    },
+    "epub": {
+      "filename": "L068_Three_Sundays_in_a_Week_Edgar_Allan_Poe.epub",
+      "bytes": 810827,
+      "sha256": "447bf38bd4e5b3f57775e6fc869d528b80a44bbfaf375ba6dd4bebc6c89a2cba"
+    }
+  },
+  "podcastEpisode": {
+    "number": "65",
+    "title": "Episódio 65 - Three Sundays in a Week, Edgar Allan Poe",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-65---Three-Sundays-in-a-Week--Edgar-Allan-Poe-e1oseev",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/58652575/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297682995-44100-2-6338804da97ec.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 60,
+    "guid": "5adefa2d-5203-4128-8778-fc48d0728846",
+    "publishedDate": "Sat, 08 Oct 2022 07:02:04 GMT"
+  },
+  "provenance": {
+    "approvedEpubSha256": "447bf38bd4e5b3f57775e6fc869d528b80a44bbfaf375ba6dd4bebc6c89a2cba",
+    "bodyTextSha256": "e4847da659046dc5673023dd99a60f0355032570d4dddf928d606afddb540557",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "audioTheme": {
+    "accent": "#805534",
+    "background": "#faf2ec",
+    "text": "#3b322c",
+    "muted": "#635448",
+    "border": "#cfc1b6",
+    "track": "#d4bca9"
+  }
+}

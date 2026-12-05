@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L068",
+  "slug": "three-sundays-in-a-week",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 13,
+  "paragraphs": 47,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L068_Three_Sundays_in_a_Week_Edgar_Allan_Poe.pdf",
+      "bytes": 819652,
+      "sha256": "9f554781000d84ad563003de879992321fa7897f9d8632a3a258e76ddd2d11b1"
+    },
+    "epub": {
+      "filename": "L068_Three_Sundays_in_a_Week_Edgar_Allan_Poe.epub",
+      "bytes": 810827,
+      "sha256": "447bf38bd4e5b3f57775e6fc869d528b80a44bbfaf375ba6dd4bebc6c89a2cba"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "447bf38bd4e5b3f57775e6fc869d528b80a44bbfaf375ba6dd4bebc6c89a2cba",
+    "bodyTextSha256": "e4847da659046dc5673023dd99a60f0355032570d4dddf928d606afddb540557",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "65",
+    "title": "Episódio 65 - Three Sundays in a Week, Edgar Allan Poe",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-65---Three-Sundays-in-a-Week--Edgar-Allan-Poe-e1oseev",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/58652575/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297682995-44100-2-6338804da97ec.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 60,
+    "guid": "5adefa2d-5203-4128-8778-fc48d0728846",
+    "publishedDate": "Sat, 08 Oct 2022 07:02:04 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

@@ -230,6 +230,125 @@
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
       "publicationStatus": "published"
+    },
+    {
+      "id": "L065",
+      "title": "The Poems of Sappho",
+      "author": "Safo",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "published"
+    },
+    {
+      "id": "L067",
+      "title": "The Oval Portrait",
+      "author": "Edgar Allan Poe",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "published"
+    },
+    {
+      "id": "L068",
+      "title": "Three Sundays in a Week",
+      "author": "Edgar Allan Poe",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "published"
+    },
+    {
+      "id": "L069",
+      "title": "Prometheus Bound",
+      "author": "Ésquilo",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "published"
+    },
+    {
+      "id": "L070",
+      "title": "Contes du jour et de la nuit",
+      "author": "Guy de Maupassant",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "published"
+    },
+    {
+      "id": "L072",
+      "title": "The Virgin and the Gipsy",
+      "author": "D. H. Lawrence",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "published"
+    },
+    {
+      "id": "L073",
+      "title": "The Ring of Thoth",
+      "author": "Arthur Conan Doyle",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "published"
+    },
+    {
+      "id": "L074",
+      "title": "The Kreutzer Sonata",
+      "author": "Lev Tolstói",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "published"
+    },
+    {
+      "id": "L079",
+      "title": "O Cortiço",
+      "author": "Aluísio Azevedo",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "published"
+    },
+    {
+      "id": "L080",
+      "title": "Génie du christianisme",
+      "author": "François-René de Chateaubriand",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "published"
+    },
+    {
+      "id": "L081",
+      "title": "White Nights",
+      "author": "Fiódor Dostoiévski",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationStatus": "published"
+    }
+  ],
+  "subsequentConfirmationBatches": [
+    {
+      "approvalDate": "2026-12-05",
+      "editorialCaseIds": [
+        "L065",
+        "L067",
+        "L068",
+        "L069",
+        "L070",
+        "L072",
+        "L073",
+        "L074",
+        "L079",
+        "L080",
+        "L081"
+      ],
+      "publicationAuthorizedCaseIds": [
+        "L065",
+        "L067",
+        "L068",
+        "L069",
+        "L070",
+        "L072",
+        "L073",
+        "L074",
+        "L079",
+        "L080",
+        "L081"
+      ]
     }
   ]
 }

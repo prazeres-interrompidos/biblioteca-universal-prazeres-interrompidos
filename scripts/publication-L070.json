@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L070",
+  "slug": "contes-du-jour-et-de-la-nuit",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 195,
+  "paragraphs": 1642,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L070_Contes_du_jour_et_de_la_nuit_Guy_de_Maupassant.pdf",
+      "bytes": 1164911,
+      "sha256": "9ffb647608d790507f066800998d1a4f281c54f61c71df14cbfacc0eb3176708"
+    },
+    "epub": {
+      "filename": "L070_Contes_du_jour_et_de_la_nuit_Guy_de_Maupassant.epub",
+      "bytes": 898897,
+      "sha256": "0b74606a508f44823ce5ca9cffc4cccec4f790db60fa16448d460d788d748fbf"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "0b74606a508f44823ce5ca9cffc4cccec4f790db60fa16448d460d788d748fbf",
+    "bodyTextSha256": "4cd8d33dd4896d60c94bd8b55cc4bb3b123c0a12283f0482f51c5764e95369be",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "58",
+    "title": "Episódio 58 - Contos Escolhidos, Guy de Maupassant",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-58---Contos-Escolhidos--Guy-de-Maupassant-e1ohpba",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/58303274/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297679190-44100-2-0ac9962721493.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 58,
+    "guid": "a745ed20-97f6-4559-9237-f9867d408df4",
+    "publishedDate": "Sat, 01 Oct 2022 07:01:40 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

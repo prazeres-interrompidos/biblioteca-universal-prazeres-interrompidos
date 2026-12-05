@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L074",
+  "slug": "the-kreutzer-sonata",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 135,
+  "paragraphs": 529,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L074_The_Kreutzer_Sonata_Lev_Tolstoi.pdf",
+      "bytes": 856390,
+      "sha256": "e4f53251bd3f03447e16dbb5993c001bd0814d91214155df4f701ba4c60b48b2"
+    },
+    "epub": {
+      "filename": "L074_The_Kreutzer_Sonata_Lev_Tolstoi.epub",
+      "bytes": 633345,
+      "sha256": "72bf312bb698fb8383e3768705690afa3a7635418aea52aa47e19cbfa8347dd8"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "72bf312bb698fb8383e3768705690afa3a7635418aea52aa47e19cbfa8347dd8",
+    "bodyTextSha256": "3f439a1407a608bec9f491bb554199b7d008a73416db03c36902b4710616cc4a",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "26",
+    "title": "Episódio 26 - The Kreutzer Sonata, Leo Tolstoy",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-26---The-Kreutzer-Sonata--Leo-Tolstoy-e1mk8je",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/56287278/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297675670-44100-2-3f4fe30c2a3ee.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 67,
+    "guid": "b4ec5baf-70a1-4e35-8210-fcfbd831c2ac",
+    "publishedDate": "Sun, 21 Aug 2022 07:02:45 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

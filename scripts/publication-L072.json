@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L072",
+  "slug": "the-virgin-and-the-gipsy",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 129,
+  "paragraphs": 962,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L072_The_Virgin_and_the_Gipsy_D_H_Lawrence.pdf",
+      "bytes": 1087374,
+      "sha256": "52d8c1f579663df4a652d8e78ce0f6e1ffb8af41c77863469200b5aa24053b69"
+    },
+    "epub": {
+      "filename": "L072_The_Virgin_and_the_Gipsy_D_H_Lawrence.epub",
+      "bytes": 859532,
+      "sha256": "55f5811db87c4f0498fb1d64f622bcd615845cbf5731beb6e0290735bb097207"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "55f5811db87c4f0498fb1d64f622bcd615845cbf5731beb6e0290735bb097207",
+    "bodyTextSha256": "ced9727c02b5776586a05312ff25a8f4712cdcebdeed7a0e1bbea502013dfac8",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "39",
+    "title": "Episódio 39 - The Virgin and the Gypsy, D.H. Lawrence",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-39---The-Virgin-and-the-Gypsy--D-H--Lawrence-e1n01ml",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/56673429/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297676414-44100-2-5da7663006cd8.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 58,
+    "guid": "1bad5321-27bf-43cf-b4d2-ed6cca597454",
+    "publishedDate": "Sat, 10 Sep 2022 07:00:27 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

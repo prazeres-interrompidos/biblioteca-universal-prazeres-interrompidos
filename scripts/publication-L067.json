@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L067",
+  "slug": "the-oval-portrait",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 9,
+  "paragraphs": 7,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L067_The_Oval_Portrait_Edgar_Allan_Poe.pdf",
+      "bytes": 647903,
+      "sha256": "ffb57678a37e28b7f94775168d326e9e148143a2f52c9538e1378cbaefa46cfd"
+    },
+    "epub": {
+      "filename": "L067_The_Oval_Portrait_Edgar_Allan_Poe.epub",
+      "bytes": 642663,
+      "sha256": "fdfd1973f852c6ae3820884c2281bfac55a1ba5003f9fbd143664ec8f3822e9d"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "fdfd1973f852c6ae3820884c2281bfac55a1ba5003f9fbd143664ec8f3822e9d",
+    "bodyTextSha256": "3bf4252549966be30d56e6016f3ee211259d5c5438317163cfb64c1a4c47fecc",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "66",
+    "title": "Episódio 66 - The Oval Portrait, Edgar Allan Poe",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-66---The-Oval-Portrait--Edgar-Allan-Poe-e1oseg7",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/58652615/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297683047-44100-2-286d35e64f744.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 69,
+    "guid": "86a15ec9-fd6c-46ce-92ba-b3bed396ee57",
+    "publishedDate": "Sun, 09 Oct 2022 07:00:27 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

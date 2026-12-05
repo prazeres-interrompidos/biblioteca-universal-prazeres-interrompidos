@@ -328,6 +328,47 @@
     }
   },
   {
+    "id": "contes-du-jour-et-de-la-nuit",
+    "title": "Contes du jour et de la nuit",
+    "author": "Guy de Maupassant",
+    "collection": "Contos",
+    "pdfPages": 195,
+    "downloads": {
+      "pdf": {
+        "filename": "L070_Contes_du_jour_et_de_la_nuit_Guy_de_Maupassant.pdf",
+        "bytes": 1164911,
+        "sha256": "9ffb647608d790507f066800998d1a4f281c54f61c71df14cbfacc0eb3176708"
+      },
+      "epub": {
+        "filename": "L070_Contes_du_jour_et_de_la_nuit_Guy_de_Maupassant.epub",
+        "bytes": 898897,
+        "sha256": "0b74606a508f44823ce5ca9cffc4cccec4f790db60fa16448d460d788d748fbf"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-contes-du-jour-et-de-la-nuit-v1/",
+    "language": "fr",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "Contos Escolhidos",
+    "podcastEpisode": {
+      "number": "58",
+      "title": "Episódio 58 - Contos Escolhidos, Guy de Maupassant",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-58---Contos-Escolhidos--Guy-de-Maupassant-e1ohpba",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/58303274/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297679190-44100-2-0ac9962721493.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 58,
+      "guid": "a745ed20-97f6-4559-9237-f9867d408df4",
+      "publishedDate": "Sat, 01 Oct 2022 07:01:40 GMT"
+    },
+    "audioTheme": {
+      "accent": "#533c28",
+      "background": "#faf3ec",
+      "text": "#3b332c",
+      "muted": "#635548",
+      "border": "#cfc1b6",
+      "track": "#d4bda9"
+    }
+  },
+  {
     "id": "dafnis-e-cloe",
     "title": "Daphnis et Chloé",
     "author": "Longo",
@@ -448,6 +489,47 @@
       "muted": "#634e48",
       "border": "#cfbbb6",
       "track": "#d4b3a9"
+    }
+  },
+  {
+    "id": "genie-du-christianisme",
+    "title": "Génie du christianisme",
+    "author": "François-René de Chateaubriand",
+    "collection": "Ensaios",
+    "pdfPages": 871,
+    "downloads": {
+      "pdf": {
+        "filename": "L080_Genie_du_christianisme_Francois_Rene_de_Chateaubriand.pdf",
+        "bytes": 2627620,
+        "sha256": "0e70b772b503bc41f8b4207e74e668232f46ab8e395199c347ee0ec99bd16204"
+      },
+      "epub": {
+        "filename": "L080_Genie_du_christianisme_Francois_Rene_de_Chateaubriand.epub",
+        "bytes": 1362413,
+        "sha256": "b566a4bc4086af682bec17db91a1a5a5a2e7ea42a5ec66d3b4f451e8fb083718"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-genie-du-christianisme-v1/",
+    "language": "fr",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "O Génio do Cristianismo",
+    "podcastEpisode": {
+      "number": "03",
+      "title": "Episódio 03 - As Escolhas de Sivaldo Venerando: O Génio do Cristianismo, François-René de Chateaubriand (Trad. Camilo Castelo Branco) - (Editora Danúbio – Brasil).",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-03---As-Escolhas-de-Sivaldo-Venerando-O-Gnio-do-Cristianismo--Franois-Ren-de-Chateaubriand-Trad--Camilo-Castelo-Branco---Editora-Danbio--Brasil-e3mp2m5",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/123553925/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-30%2F428932188-44100-2-01be2c5341cbf.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 122,
+      "guid": "26f5183b-b880-4a3b-af9d-1575d6d41f27",
+      "publishedDate": "Fri, 31 Jul 2026 05:05:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#4b431f",
+      "background": "#faf7ec",
+      "text": "#3b382c",
+      "muted": "#635e48",
+      "border": "#cfcab6",
+      "track": "#d4cca9"
     }
   },
   {
@@ -612,6 +694,47 @@
       "muted": "#635648",
       "border": "#cfc3b6",
       "track": "#d4c0a9"
+    }
+  },
+  {
+    "id": "o-cortico",
+    "title": "O Cortiço",
+    "author": "Aluísio Azevedo",
+    "collection": "Romances",
+    "pdfPages": 357,
+    "downloads": {
+      "pdf": {
+        "filename": "L079_O_Cortico_Aluisio_Azevedo.pdf",
+        "bytes": 1562859,
+        "sha256": "60e25df89b84470525caf65b334c54ff79f925f13cc28be47f6b827c9cdb7c94"
+      },
+      "epub": {
+        "filename": "L079_O_Cortico_Aluisio_Azevedo.epub",
+        "bytes": 1004150,
+        "sha256": "26c235866181eda9d529c3130792939c08bd67b03ef70b443a8ba7bd358d30a2"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-cortico-v1/",
+    "language": "pt",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "O Cortiço",
+    "podcastEpisode": {
+      "number": "03",
+      "title": "Episódio 03 - As Escolhas de Luís Dill: O Cortiço, Aluísio Azevedo (Editora Melhoramentos)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-03---As-Escolhas-de-Lus-Dill-O-Cortio--Alusio-Azevedo-Editora-Melhoramentos-e3p1oh0",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/125935584/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-18%2F432165930-44100-2-93b43657289a9.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 122,
+      "guid": "4b0c6398-0a6d-4078-90b8-1d8569b32639",
+      "publishedDate": "Fri, 25 Sep 2026 05:00:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#804225",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b7a9"
     }
   },
   {
@@ -858,6 +981,47 @@
       "muted": "#635248",
       "border": "#cfbfb6",
       "track": "#d4b9a9"
+    }
+  },
+  {
+    "id": "prometheus-bound",
+    "title": "Prometheus Bound",
+    "author": "Ésquilo",
+    "collection": "Teatro",
+    "pdfPages": 55,
+    "downloads": {
+      "pdf": {
+        "filename": "L069_Prometheus_Bound_Esquilo.pdf",
+        "bytes": 723810,
+        "sha256": "db409606bd57dba7d29bc10f0dd051346428269645b7801e79095b93cc7e43b5"
+      },
+      "epub": {
+        "filename": "L069_Prometheus_Bound_Esquilo.epub",
+        "bytes": 631669,
+        "sha256": "2ce1c3f21a7cb0e10c1b6bdf3acc991291b5e941034df05faf2da7118f67fa10"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-prometheus-bound-v1/",
+    "language": "en",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "Prometheus Bound",
+    "podcastEpisode": {
+      "number": "61",
+      "title": "Episódio 61 - Prometheus Bound, Aeschylus",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-61---Prometheus-Bound--Aeschylus-e1ohpec",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/58303372/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297679892-44100-2-a20f3e8fb8fb1.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 80,
+      "guid": "dac272eb-551f-4d9c-81e3-97198c5d308a",
+      "publishedDate": "Sun, 02 Oct 2022 07:01:59 GMT"
+    },
+    "audioTheme": {
+      "accent": "#683826",
+      "background": "#faf0ec",
+      "text": "#3b302c",
+      "muted": "#634f48",
+      "border": "#cfbdb6",
+      "track": "#d4b5a9"
     }
   },
   {
@@ -1271,6 +1435,252 @@
     }
   },
   {
+    "id": "the-kreutzer-sonata",
+    "title": "The Kreutzer Sonata",
+    "author": "Lev Tolstói",
+    "collection": "Contos",
+    "pdfPages": 135,
+    "downloads": {
+      "pdf": {
+        "filename": "L074_The_Kreutzer_Sonata_Lev_Tolstoi.pdf",
+        "bytes": 856390,
+        "sha256": "e4f53251bd3f03447e16dbb5993c001bd0814d91214155df4f701ba4c60b48b2"
+      },
+      "epub": {
+        "filename": "L074_The_Kreutzer_Sonata_Lev_Tolstoi.epub",
+        "bytes": 633345,
+        "sha256": "72bf312bb698fb8383e3768705690afa3a7635418aea52aa47e19cbfa8347dd8"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-kreutzer-sonata-v1/",
+    "language": "en",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "The Kreutzer Sonata",
+    "podcastEpisode": {
+      "number": "26",
+      "title": "Episódio 26 - The Kreutzer Sonata, Leo Tolstoy",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-26---The-Kreutzer-Sonata--Leo-Tolstoy-e1mk8je",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/56287278/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297675670-44100-2-3f4fe30c2a3ee.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 67,
+      "guid": "b4ec5baf-70a1-4e35-8210-fcfbd831c2ac",
+      "publishedDate": "Sun, 21 Aug 2022 07:02:45 GMT"
+    },
+    "audioTheme": {
+      "accent": "#503026",
+      "background": "#faefec",
+      "text": "#3b2f2c",
+      "muted": "#634e48",
+      "border": "#cfbcb6",
+      "track": "#d4b3a9"
+    }
+  },
+  {
+    "id": "the-oval-portrait",
+    "title": "The Oval Portrait",
+    "author": "Edgar Allan Poe",
+    "collection": "Contos",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "L067_The_Oval_Portrait_Edgar_Allan_Poe.pdf",
+        "bytes": 647903,
+        "sha256": "ffb57678a37e28b7f94775168d326e9e148143a2f52c9538e1378cbaefa46cfd"
+      },
+      "epub": {
+        "filename": "L067_The_Oval_Portrait_Edgar_Allan_Poe.epub",
+        "bytes": 642663,
+        "sha256": "fdfd1973f852c6ae3820884c2281bfac55a1ba5003f9fbd143664ec8f3822e9d"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-oval-portrait-v1/",
+    "language": "en",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "The Oval Portrait",
+    "podcastEpisode": {
+      "number": "66",
+      "title": "Episódio 66 - The Oval Portrait, Edgar Allan Poe",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-66---The-Oval-Portrait--Edgar-Allan-Poe-e1oseg7",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/58652615/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297683047-44100-2-286d35e64f744.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 69,
+      "guid": "86a15ec9-fd6c-46ce-92ba-b3bed396ee57",
+      "publishedDate": "Sun, 09 Oct 2022 07:00:27 GMT"
+    },
+    "audioTheme": {
+      "accent": "#805129",
+      "background": "#faf2ec",
+      "text": "#3b332c",
+      "muted": "#635448",
+      "border": "#cfc1b6",
+      "track": "#d4bda9"
+    }
+  },
+  {
+    "id": "the-poems-of-sappho",
+    "title": "The Poems of Sappho",
+    "author": "Safo",
+    "collection": "Poesia",
+    "pdfPages": 87,
+    "downloads": {
+      "pdf": {
+        "filename": "L065_The_Poems_of_Sappho_Safo.pdf",
+        "bytes": 835434,
+        "sha256": "94446a2bad18691b7e879e8dbe9d80b0c44ffa4dbddbee6d16d29502bbd53c78"
+      },
+      "epub": {
+        "filename": "L065_The_Poems_of_Sappho_Safo.epub",
+        "bytes": 773815,
+        "sha256": "428054c7cea9bd32974e126fd00854c8cd93efbddea70c4945defb70bea05255"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-poems-of-sappho-v1/",
+    "language": "en",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "The Poetry of Sappho",
+    "podcastEpisode": {
+      "number": "86",
+      "title": "Episódio 86 - The Poetry of Sappho by Sappho, Jim Powell (Translator)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-86---The-Poetry-of-Sappho-by-Sappho--Jim-Powell-Translator-e1pr9aj",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/59663123/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297684489-44100-2-f970284282818.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 70,
+      "guid": "3939f8f0-c4c4-43cc-8727-ce9c9e843c14",
+      "publishedDate": "Sun, 30 Oct 2022 08:02:30 GMT"
+    },
+    "audioTheme": {
+      "accent": "#80553f",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "the-ring-of-thoth",
+    "title": "The Ring of Thoth",
+    "author": "Arthur Conan Doyle",
+    "collection": "Contos",
+    "pdfPages": 28,
+    "downloads": {
+      "pdf": {
+        "filename": "L073_The_Ring_of_Thoth_Arthur_Conan_Doyle.pdf",
+        "bytes": 724185,
+        "sha256": "2c0b47374f4cbc1af484282f6dc1f033d18a06816a3048330fa4ffa40b06c200"
+      },
+      "epub": {
+        "filename": "L073_The_Ring_of_Thoth_Arthur_Conan_Doyle.epub",
+        "bytes": 695975,
+        "sha256": "6262d78a27371a7b7077019aec549c1a8beb40f25a496834ceea5cfb46908777"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-ring-of-thoth-v1/",
+    "language": "en",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "O Anel de Thoth",
+    "podcastEpisode": {
+      "number": "38",
+      "title": "Episódio 38 - O Anel de Thoth, Arthur Conan Doyle",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-38---O-Anel-de-Thoth--Arthur-Conan-Doyle-e1n01lf",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/56673391/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297676375-44100-2-d85a362176078.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 63,
+      "guid": "6c7dac31-67bc-49b3-bd5f-60dbe0c862e5",
+      "publishedDate": "Sun, 04 Sep 2022 07:02:43 GMT"
+    },
+    "audioTheme": {
+      "accent": "#804f32",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4b9a9"
+    }
+  },
+  {
+    "id": "the-virgin-and-the-gipsy",
+    "title": "The Virgin and the Gipsy",
+    "author": "D. H. Lawrence",
+    "collection": "Contos",
+    "pdfPages": 129,
+    "downloads": {
+      "pdf": {
+        "filename": "L072_The_Virgin_and_the_Gipsy_D_H_Lawrence.pdf",
+        "bytes": 1087374,
+        "sha256": "52d8c1f579663df4a652d8e78ce0f6e1ffb8af41c77863469200b5aa24053b69"
+      },
+      "epub": {
+        "filename": "L072_The_Virgin_and_the_Gipsy_D_H_Lawrence.epub",
+        "bytes": 859532,
+        "sha256": "55f5811db87c4f0498fb1d64f622bcd615845cbf5731beb6e0290735bb097207"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-virgin-and-the-gipsy-v1/",
+    "language": "en",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "The Virgin and the Gypsy",
+    "podcastEpisode": {
+      "number": "39",
+      "title": "Episódio 39 - The Virgin and the Gypsy, D.H. Lawrence",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-39---The-Virgin-and-the-Gypsy--D-H--Lawrence-e1n01ml",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/56673429/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297676414-44100-2-5da7663006cd8.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 58,
+      "guid": "1bad5321-27bf-43cf-b4d2-ed6cca597454",
+      "publishedDate": "Sat, 10 Sep 2022 07:00:27 GMT"
+    },
+    "audioTheme": {
+      "accent": "#483020",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4baa9"
+    }
+  },
+  {
+    "id": "three-sundays-in-a-week",
+    "title": "Three Sundays in a Week",
+    "author": "Edgar Allan Poe",
+    "collection": "Contos",
+    "pdfPages": 13,
+    "downloads": {
+      "pdf": {
+        "filename": "L068_Three_Sundays_in_a_Week_Edgar_Allan_Poe.pdf",
+        "bytes": 819652,
+        "sha256": "9f554781000d84ad563003de879992321fa7897f9d8632a3a258e76ddd2d11b1"
+      },
+      "epub": {
+        "filename": "L068_Three_Sundays_in_a_Week_Edgar_Allan_Poe.epub",
+        "bytes": 810827,
+        "sha256": "447bf38bd4e5b3f57775e6fc869d528b80a44bbfaf375ba6dd4bebc6c89a2cba"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-three-sundays-in-a-week-v1/",
+    "language": "en",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "Three Sundays in a Week",
+    "podcastEpisode": {
+      "number": "65",
+      "title": "Episódio 65 - Three Sundays in a Week, Edgar Allan Poe",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-65---Three-Sundays-in-a-Week--Edgar-Allan-Poe-e1oseev",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/58652575/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297682995-44100-2-6338804da97ec.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 60,
+      "guid": "5adefa2d-5203-4128-8778-fc48d0728846",
+      "publishedDate": "Sat, 08 Oct 2022 07:02:04 GMT"
+    },
+    "audioTheme": {
+      "accent": "#805534",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635448",
+      "border": "#cfc1b6",
+      "track": "#d4bca9"
+    }
+  },
+  {
     "id": "um-poeta-lirico",
     "title": "Um poeta lírico",
     "author": "Eça de Queiroz",
@@ -1338,6 +1748,47 @@
       "muted": "#635148",
       "border": "#cfbfb6",
       "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "white-nights",
+    "title": "White Nights",
+    "author": "Fiódor Dostoiévski",
+    "collection": "Contos",
+    "pdfPages": 73,
+    "downloads": {
+      "pdf": {
+        "filename": "L081_White_Nights_Fiodor_Dostoievski.pdf",
+        "bytes": 822795,
+        "sha256": "06a7eba39fc518bda559a730a104c644aa5c1ea43dd06a59d1b6ef28e14799a7"
+      },
+      "epub": {
+        "filename": "L081_White_Nights_Fiodor_Dostoievski.epub",
+        "bytes": 707687,
+        "sha256": "0433262d17404dee9b2ed70b0ccc36753fb11052c8fa9259bc878e3189b98f8f"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-white-nights-v1/",
+    "language": "en",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "Noites Brancas",
+    "podcastEpisode": {
+      "number": "02",
+      "title": "Episódio 02 - As Escolhas de Sivaldo Venerando: Noites Brancas, Fiódor Dostoiévski (Editora Alma dos Livros)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-02---As-Escolhas-de-Sivaldo-Venerando-Noites-Brancas--Fidor-Dostoivski-Editora-Alma-dos-Livros-e3l9h8q",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/121995994/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-26%2F426860050-44100-2-6953b8b5d94e2.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 113,
+      "guid": "ee74522c-c243-449f-a541-a6f698b759e4",
+      "publishedDate": "Fri, 26 Jun 2026 05:05:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#805d4f",
+      "background": "#faf0ec",
+      "text": "#3b302c",
+      "muted": "#635048",
+      "border": "#cfbdb6",
+      "track": "#d4b6a9"
     }
   }
 ]

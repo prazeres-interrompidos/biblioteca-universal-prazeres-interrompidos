@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L065",
+  "slug": "the-poems-of-sappho",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 87,
+  "paragraphs": 99,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L065_The_Poems_of_Sappho_Safo.pdf",
+      "bytes": 835434,
+      "sha256": "94446a2bad18691b7e879e8dbe9d80b0c44ffa4dbddbee6d16d29502bbd53c78"
+    },
+    "epub": {
+      "filename": "L065_The_Poems_of_Sappho_Safo.epub",
+      "bytes": 773815,
+      "sha256": "428054c7cea9bd32974e126fd00854c8cd93efbddea70c4945defb70bea05255"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "428054c7cea9bd32974e126fd00854c8cd93efbddea70c4945defb70bea05255",
+    "bodyTextSha256": "fa57815eb00ea617db4be568fa54732e16d2db490d8870c776843730c337008f",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "86",
+    "title": "Episódio 86 - The Poetry of Sappho by Sappho, Jim Powell (Translator)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-86---The-Poetry-of-Sappho-by-Sappho--Jim-Powell-Translator-e1pr9aj",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/59663123/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297684489-44100-2-f970284282818.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 70,
+    "guid": "3939f8f0-c4c4-43cc-8727-ce9c9e843c14",
+    "publishedDate": "Sun, 30 Oct 2022 08:02:30 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L073",
+  "slug": "the-ring-of-thoth",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 28,
+  "paragraphs": 98,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L073_The_Ring_of_Thoth_Arthur_Conan_Doyle.pdf",
+      "bytes": 724185,
+      "sha256": "2c0b47374f4cbc1af484282f6dc1f033d18a06816a3048330fa4ffa40b06c200"
+    },
+    "epub": {
+      "filename": "L073_The_Ring_of_Thoth_Arthur_Conan_Doyle.epub",
+      "bytes": 695975,
+      "sha256": "6262d78a27371a7b7077019aec549c1a8beb40f25a496834ceea5cfb46908777"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "6262d78a27371a7b7077019aec549c1a8beb40f25a496834ceea5cfb46908777",
+    "bodyTextSha256": "9bbada411a2329a6b92d3a16b035fe7e5274da2723e93714ff70a5fa3f019151",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "38",
+    "title": "Episódio 38 - O Anel de Thoth, Arthur Conan Doyle",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-38---O-Anel-de-Thoth--Arthur-Conan-Doyle-e1n01lf",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/56673391/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297676375-44100-2-d85a362176078.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 63,
+    "guid": "6c7dac31-67bc-49b3-bd5f-60dbe0c862e5",
+    "publishedDate": "Sun, 04 Sep 2022 07:02:43 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

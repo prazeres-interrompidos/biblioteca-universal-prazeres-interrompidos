@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L079",
+  "slug": "o-cortico",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 357,
+  "paragraphs": 2269,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L079_O_Cortico_Aluisio_Azevedo.pdf",
+      "bytes": 1562859,
+      "sha256": "60e25df89b84470525caf65b334c54ff79f925f13cc28be47f6b827c9cdb7c94"
+    },
+    "epub": {
+      "filename": "L079_O_Cortico_Aluisio_Azevedo.epub",
+      "bytes": 1004150,
+      "sha256": "26c235866181eda9d529c3130792939c08bd67b03ef70b443a8ba7bd358d30a2"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "26c235866181eda9d529c3130792939c08bd67b03ef70b443a8ba7bd358d30a2",
+    "bodyTextSha256": "3bca5634de24bb9128146b510e29db72e41f9890442fb8cca26d978876a7f0aa",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "03",
+    "title": "Episódio 03 - As Escolhas de Luís Dill: O Cortiço, Aluísio Azevedo (Editora Melhoramentos)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-03---As-Escolhas-de-Lus-Dill-O-Cortio--Alusio-Azevedo-Editora-Melhoramentos-e3p1oh0",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/125935584/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-18%2F432165930-44100-2-93b43657289a9.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 122,
+    "guid": "4b0c6398-0a6d-4078-90b8-1d8569b32639",
+    "publishedDate": "Fri, 25 Sep 2026 05:00:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

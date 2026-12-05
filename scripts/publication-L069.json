@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L069",
+  "slug": "prometheus-bound",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 55,
+  "paragraphs": 304,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L069_Prometheus_Bound_Esquilo.pdf",
+      "bytes": 723810,
+      "sha256": "db409606bd57dba7d29bc10f0dd051346428269645b7801e79095b93cc7e43b5"
+    },
+    "epub": {
+      "filename": "L069_Prometheus_Bound_Esquilo.epub",
+      "bytes": 631669,
+      "sha256": "2ce1c3f21a7cb0e10c1b6bdf3acc991291b5e941034df05faf2da7118f67fa10"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "2ce1c3f21a7cb0e10c1b6bdf3acc991291b5e941034df05faf2da7118f67fa10",
+    "bodyTextSha256": "c210d963f193ed2ccdf1ed90000aa586a8d73f5a0299154ee8efe22441ffe720",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "61",
+    "title": "Episódio 61 - Prometheus Bound, Aeschylus",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-61---Prometheus-Bound--Aeschylus-e1ohpec",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/58303372/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297679892-44100-2-a20f3e8fb8fb1.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 80,
+    "guid": "dac272eb-551f-4d9c-81e3-97198c5d308a",
+    "publishedDate": "Sun, 02 Oct 2022 07:01:59 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}
