@@ -28,7 +28,8 @@
   };
   const icon = name => `<svg viewBox="0 0 24 24" aria-hidden="true">${icons[name] || ''}</svg>`;
   $$('[data-icon]').forEach(el => {el.innerHTML = icon(el.dataset.icon);});
-  const canonical = book => book ? `${canonicalBase}livros/${book.id}/` : canonicalBase;
+  const home = root.dataset.view === 'home';
+  const canonical = book => book ? `${canonicalBase}livros/${book.id}/` : (home ? new URL('../', canonicalBase).href : canonicalBase);
   const readerUrl = book => asset(`livros/${book.id}/${embed ? '?embed=1' : ''}`);
   const downloadUrl = (book, type) => (book.releaseBase || releaseBase) + book.downloads[type].filename;
   const size = n => `${(n / 1e6).toFixed(2).replace('.', ',')} MB`;
@@ -44,7 +45,7 @@
     dialog.addEventListener('click', e => { if (e.target === dialog) { const r = dialog.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dialog.close(); } });
   });
   async function getJSON(path) {
-    const response = await fetch(asset(path));
+    const response = await fetch(asset(path), {cache:'no-cache'});
     if (!response.ok) throw new Error(`Não foi possível carregar ${path}`);
     return response.json();
   }
@@ -92,19 +93,24 @@
   async function catalog() {
     const books = await getJSON('catalogo.json');
     const list = $('#book-list');
+    if (home) {
+      const collections = [...new Set(books.map(b => b.collection))].sort((a, b) => a.localeCompare(b, 'pt'));
+      $('#collection').innerHTML = '<option value="">Todas</option>' + collections.map(name => `<option value="${esc(name)}">${esc(name)}</option>`).join('');
+    }
+    const heading = home ? 'h3' : 'h2';
     const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
     function render() {
       const query = normalize($('#search').value.trim());
       const collection = $('#collection').value;
       const found = books.filter(b => normalize(`${b.title} ${b.originalTitle || ''} ${b.author} ${b.collection}`).includes(query) && (!collection || b.collection === collection));
       $$('audio',list).forEach(audio => audio.pause());
-      list.innerHTML = found.map(b => `<article class="book-card">
-        <a class="cover-link" href="${esc(readerUrl(b))}" aria-label="Ler ${esc(b.title)}, de ${esc(b.author)}"><img src="${asset(`books/${b.id}/thumb.jpg`)}" width="420" height="594" alt="Capa de ${esc(b.title)}" fetchpriority="high"></a>
-        <div><div class="eyebrow">Coleção ${esc(b.collection)}</div><h2><a href="${esc(readerUrl(b))}">${esc(b.title)}</a></h2><p class="author">${esc(b.author)}</p>
-        <p class="book-description">${esc(b.description || 'Texto integral, com a grafia da edição de origem preservada.')}</p>
-        <p class="book-facts"><span>${esc(({en:'Edição em inglês',fr:'Edição em francês',es:'Edição em espanhol',it:'Edição em italiano'})[b.language] || 'Em português')}</span><span>${b.pdfPages} páginas em PDF</span><span>Distribuição gratuita</span></p>
-        <div class="actions"><a class="button primary" href="${esc(readerUrl(b))}">${icon('book')}Ler o livro</a>${downloadButtons(b)}<button class="button quiet" data-share-book="${b.id}">${icon('share')}Partilhar</button></div>
-        <p class="downloads-note">PDF · ${size(b.downloads.pdf.bytes)} &nbsp; / &nbsp; EPUB · ${size(b.downloads.epub.bytes)}</p>${episodeMarkup(b)}</div></article>`).join('') || '<div class="empty-state">Não encontrámos livros para esta pesquisa. Experimente outro título ou autor.</div>';
+      list.innerHTML = found.map((b, index) => `<article class="book-card">
+        <a class="cover-link" href="${esc(readerUrl(b))}" aria-label="Ler ${esc(b.title)}, de ${esc(b.author)}"><img src="${asset(`books/${b.id}/thumb.jpg`)}" width="420" height="594" alt="Capa de ${esc(b.title)}" ${home && index >= 4 ? 'loading="lazy"' : 'fetchpriority="high"'}></a>
+        <div><div class="eyebrow">Coleção ${esc(b.collection)}</div><${heading}><a href="${esc(readerUrl(b))}">${esc(b.title)}</a></${heading}><p class="author">${esc(b.author)}</p>
+        ${home ? '' : `<p class="book-description">${esc(b.description || 'Texto integral, com a grafia da edição de origem preservada.')}</p>
+        <p class="book-facts"><span>${esc(({en:'Edição em inglês',fr:'Edição em francês',es:'Edição em espanhol',it:'Edição em italiano'})[b.language] || 'Em português')}</span><span>${b.pdfPages} páginas em PDF</span><span>Distribuição gratuita</span></p>`}
+        <div class="actions"><a class="button primary" href="${esc(readerUrl(b))}">${icon('book')}${home ? 'Ler' : 'Ler o livro'}</a>${downloadButtons(b)}<button class="button quiet" data-share-book="${b.id}">${icon('share')}Partilhar</button></div>
+        ${home ? '<p class="book-language">' + esc(({en:'Em inglês',fr:'Em francês',es:'Em espanhol',it:'Em italiano'})[b.language] || 'Em português') + '</p>' : `<p class="downloads-note">PDF · ${size(b.downloads.pdf.bytes)} &nbsp; / &nbsp; EPUB · ${size(b.downloads.epub.bytes)}</p>${episodeMarkup(b)}`}</div></article>`).join('') || '<div class="empty-state">Não encontrámos livros para esta pesquisa. Experimente outro título ou autor.</div>';
       $$('[data-share-book]', list).forEach(button => button.addEventListener('click', () => share(books.find(b => b.id === button.dataset.shareBook))));
       enhanceAudioPlayers(list);
       $('#result-count').textContent = `${found.length} ${found.length === 1 ? 'livro' : 'livros'}`;
