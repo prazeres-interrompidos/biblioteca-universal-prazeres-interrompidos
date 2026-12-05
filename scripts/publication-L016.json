@@ -1,0 +1,40 @@
+{
+  "editorialCaseId": "L016",
+  "slug": "quincas-borba",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 433,
+  "paragraphs": 2037,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "Machado_de_Assis_Quincas_Borba.pdf",
+      "bytes": 1504132,
+      "sha256": "867b9e45afbdcba72ec515fb70ae68e01af2e2ed6fef3fcba369a774a11f8ecb"
+    },
+    "epub": {
+      "filename": "Machado_de_Assis_Quincas_Borba.epub",
+      "bytes": 881949,
+      "sha256": "fb6dd042909e1cc787440d1134565a9d3b61a31ecfcd526371d916c3b581b64e"
+    }
+  },
+  "sourceSha256": {
+    "bodyTextSha256": "966f0afd4dd3a5f8918a6a05a64fafb349a4c4fc84c9453eb8b0e96c6c7ed572",
+    "bodyHtmlSha256": "6e72d435067b60dde87e4fa0d858dd3bddd3594257874ee91349abbd78cae99c",
+    "illustrationMasterSha256": "d4a0d005c07f65af6fa54e621e24ae67baca7e32072d52e96e4fcc988d9c1fc2",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "454",
+    "title": "Episódio 454 (participação da leitora residente Sara Cardoso) - Quincas Borba, Machado de Assis (Editora Tinta-da-China)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-454-participao-da-leitora-residente-Sara-Cardoso---Quincas-Borba--Machado-de-Assis-Editora-Tinta-da-China-e3baams",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/111536284/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-22%2F412942884-44100-2-c9466f44baa68.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 103,
+    "guid": "b0ab63a4-2a7b-4641-ace7-3c9d305e65d7",
+    "publishedDate": "Sat, 22 Nov 2025 09:00:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

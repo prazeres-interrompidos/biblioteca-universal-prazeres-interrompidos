@@ -1,0 +1,40 @@
+{
+  "editorialCaseId": "L017",
+  "slug": "dom-casmurro",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 503,
+  "paragraphs": 1879,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "Machado_de_Assis_Dom_Casmurro.pdf",
+      "bytes": 1383253,
+      "sha256": "319e66664c7d88283c1881c44d4af70e3e723635475336b40b8db9c503c038a7"
+    },
+    "epub": {
+      "filename": "Machado_de_Assis_Dom_Casmurro.epub",
+      "bytes": 745188,
+      "sha256": "6d7027954ecc9a3acc788ecd8ae8a9a053ca477586615195bc8eb80d70d8f032"
+    }
+  },
+  "sourceSha256": {
+    "bodyTextSha256": "807aba2edec1d18b99c4ad9eb63db01ceca8c1b6fe693169788b330f0d488b9c",
+    "bodyHtmlSha256": "f0c881bf12682515158abcec145321e86a0db7497c9697871b925cc6b6981a66",
+    "illustrationMasterSha256": "33322620dd604c9a1a5f001578afe3238d1bbdeaa2ce4addc0194edbdd809660",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "448",
+    "title": "Episódio 448 (participação da leitora residente Marta Ferreira) - Dom Casmurro, Machado de Assis (Editora Penguin)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-448-participao-da-leitora-residente-Marta-Ferreira---Dom-Casmurro--Machado-de-Assis-Editora-Penguin-e3abgm7",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/110526599/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-1%2F410382599-44100-2-23ce6d619a5e4.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 116,
+    "guid": "73fb8ba6-b19a-4d1e-bceb-b38666bec89b",
+    "publishedDate": "Sat, 01 Nov 2025 09:12:50 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

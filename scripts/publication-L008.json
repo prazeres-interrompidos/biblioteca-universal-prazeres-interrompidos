@@ -1,0 +1,40 @@
+{
+  "editorialCaseId": "L008",
+  "slug": "o-duelo",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 165,
+  "paragraphs": 1001,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "Anton_Tchekhov_O_Duelo.pdf",
+      "bytes": 962408,
+      "sha256": "51a0a655f8f67feef9587ac53dabaf447979e0b4699e8536bfd195e37a0ee60a"
+    },
+    "epub": {
+      "filename": "Anton_Tchekhov_O_Duelo.epub",
+      "bytes": 673476,
+      "sha256": "d7de332c98ec74f7c34c2bfd1cd8fca6fe12c97f9a01e5e07b976e92b99c3df1"
+    }
+  },
+  "sourceSha256": {
+    "bodyTextSha256": "57798106d7dafe635d130c944e2b54e41d311b05902aeeed998a3c0e4a09c484",
+    "bodyHtmlSha256": "dcb7b3e4b914eb88ec7f3ea17dcc3016d99a6687ee3660aaa01e630ce5e64736",
+    "illustrationMasterSha256": "6cbcb43f405d8fd68881616aa758e98bc9e25cb12cc161fdbb90cd7f9bf9bdc9",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "502",
+    "title": "Episódio 502 (voz de João Matias) – O Duelo, Anton Tchékhov (Editora Relógio D’Água)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-502-voz-de-Joo-Matias--O-Duelo--Anton-Tchkhov-Editora-Relgio-Dgua-e3j3n0d",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/119708109/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-8%2F423775942-44100-2-d883dfcd8181d.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 103,
+    "guid": "6243659a-404b-42a4-bd4b-af25114a01c0",
+    "publishedDate": "Sat, 09 May 2026 05:10:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

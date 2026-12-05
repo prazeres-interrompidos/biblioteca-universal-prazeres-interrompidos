@@ -1,0 +1,40 @@
+{
+  "editorialCaseId": "L006",
+  "slug": "o-misterio-da-estrada-de-sintra",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 322,
+  "paragraphs": 2055,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "Eca_Ramalho_Misterio_Estrada_Sintra.pdf",
+      "bytes": 1363181,
+      "sha256": "42ba2b7f8ee8570920d7d8b8c9f47bcb77064dcb00a8b98d19c101ebc11fcec9"
+    },
+    "epub": {
+      "filename": "Eca_Ramalho_Misterio_Estrada_Sintra.epub",
+      "bytes": 849179,
+      "sha256": "04c11604e0cee926bf0be0a69541a10e4a1065aa357cc7c009553176bb0b5308"
+    }
+  },
+  "sourceSha256": {
+    "bodyTextSha256": "ddd74be214a963f667c833111980a94100a88e62e646849241311e2b63f02da8",
+    "bodyHtmlSha256": "4448ccbe7122861b807d842ad71c4ab96f6811524a98d505af5b707a76928b47",
+    "illustrationMasterSha256": "57346aad560388fa1d0b4cc809f8dd6985f8089cb51651437dd2234d0b361262",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "506",
+    "title": "Episódio 506 (voz de Regina Garcia) – O Mistério da Estrada de Sintra, Eça de Queiroz em colaboração com Ramalho Ortigão (Editora Livros do Brasil)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-506-voz-de-Regina-Garcia--O-Mistrio-da-Estrada-de-Sintra--Ea-de-Queiroz-em-colaborao-com-Ramalho-Ortigo-Editora-Livros-do-Brasil-e3jp11h",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/120406513/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-22%2F424712106-44100-2-46bac11411a89.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 122,
+    "guid": "0a0c3892-f402-48cb-944b-d9461487b19e",
+    "publishedDate": "Sat, 23 May 2026 05:05:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

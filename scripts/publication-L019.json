@@ -1,0 +1,40 @@
+{
+  "editorialCaseId": "L019",
+  "slug": "o-estranho-caso-de-benjamin-button",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 46,
+  "paragraphs": 258,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "F_Scott_Fitzgerald_Benjamin_Button.pdf",
+      "bytes": 867994,
+      "sha256": "95e5993280a6a68066f2e5a0b9a517fb779ae5df3d835f4223e157925ce2ded1"
+    },
+    "epub": {
+      "filename": "F_Scott_Fitzgerald_Benjamin_Button.epub",
+      "bytes": 800739,
+      "sha256": "5a53b1a1f033ff1f30b52e841da0aabc8143e8433dbd1704d04a9fb595726891"
+    }
+  },
+  "sourceSha256": {
+    "bodyTextSha256": "6a98911cc868614c6055fd47b2846584e3e294c6fb71752bf486e8da07bcd2bf",
+    "bodyHtmlSha256": "96f003f9a7398b5c23b3f09b8842adb0a40c86256b7b5ea0af329cd02a43f493",
+    "illustrationMasterSha256": "35f6e1a39105e2c2ac21b7ced2957281b21efc852e9256a35456f7066e9c80cc",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "443",
+    "title": "Episódio 443 - O Estranho Caso de Benjamin Button, F. Scott Fitzgerald (Editorial Presença)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-443---O-Estranho-Caso-de-Benjamin-Button--F--Scott-Fitzgerald-Editorial-Presena-e39dkc1",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/109547329/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-12%2F409099207-44100-2-f3b29b130d4ad.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 121,
+    "guid": "4795f5ab-7e93-4a0e-99b8-960f678403da",
+    "publishedDate": "Sun, 12 Oct 2025 08:00:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

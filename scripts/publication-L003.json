@@ -1,0 +1,40 @@
+{
+  "editorialCaseId": "L003",
+  "slug": "o-tesouro",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 113,
+  "paragraphs": 615,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "Selma_Lagerlof_O_Tesouro.pdf",
+      "bytes": 910428,
+      "sha256": "917861f821766023ac727f6031b5d26cf358bf2e552234783a3fc55848356f2e"
+    },
+    "epub": {
+      "filename": "Selma_Lagerlof_O_Tesouro.epub",
+      "bytes": 727425,
+      "sha256": "83802d8b2b7b78cfe2f107fb7d8c4b6181861ab16b27db553647281bd440fe49"
+    }
+  },
+  "sourceSha256": {
+    "bodyTextSha256": "2d15b85b61dd4cf544555bc422c721b13d793f8464f13379e66eb55ec3ede735",
+    "bodyHtmlSha256": "835eb21d84a42f4ab318a2608a1af17e188e3e7fb3b928f2cd1beb3448796cc9",
+    "illustrationMasterSha256": "57186906a5a5a9f162e39f1c3b4cc093c6114b8b21ff53c7b6ccbb1a7a78a90a",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "539",
+    "title": "Episódio 539 (voz de Isabel Costa) – O Tesouro, Selma Lagerlöf (Editora Cavalo de Ferro)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-539-voz-de-Isabel-Costa--O-Tesouro--Selma-Lagerlf-Editora-Cavalo-de-Ferro-e3oliii",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/125536274/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-11%2F431725329-44100-2-157ac7a5bae6e.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 127,
+    "guid": "78029927-4137-4945-bbed-e92db0f0d1ea",
+    "publishedDate": "Sat, 12 Sep 2026 05:00:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

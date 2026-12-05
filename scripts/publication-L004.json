@@ -1,0 +1,40 @@
+{
+  "editorialCaseId": "L004",
+  "slug": "sobre-a-amizade",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 66,
+  "paragraphs": 75,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "Cicero_Sobre_a_Amizade.pdf",
+      "bytes": 884512,
+      "sha256": "faf8d20c2553bd04bb4cdfa47f7309bae8adc52f4c616e5fa3d55cddbd27227f"
+    },
+    "epub": {
+      "filename": "Cicero_Sobre_a_Amizade.epub",
+      "bytes": 747080,
+      "sha256": "6bc3054a3ad4e9c17a5d55fb3286af86fde3fb910e0c79509a65d7742439377d"
+    }
+  },
+  "sourceSha256": {
+    "bodyTextSha256": "0ab193a99d2045ed301d78f4ff7675849ef6ac89ae023d3db84fbfbc912f748e",
+    "bodyHtmlSha256": "009234140438ff43ac43ce453fa755dc8e7df603d423a030dc37ed6c2f1150fa",
+    "illustrationMasterSha256": "b27f371ff88a94a844d45ecad4e41cb5c0ef588626c72313354baf032e17997f",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "522",
+    "title": "Episódio 522 (voz de Fátima Moniz) – Sobre a Amizade, Marco Túlio Cícero (Editora Gradiva)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-522-voz-de-Ftima-Moniz--Sobre-a-Amizade--Marco-Tlio-Ccero-Editora-Gradiva-e3m7jc5",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/122981189/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-17%2F428156979-44100-2-7612aa1509cb4.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 125,
+    "guid": "c8c124ca-4cce-4cac-84af-6f64ddf7925d",
+    "publishedDate": "Sat, 18 Jul 2026 05:00:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

@@ -1,0 +1,40 @@
+{
+  "editorialCaseId": "L014",
+  "slug": "a-falencia",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 359,
+  "paragraphs": 3119,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "Julia_Lopes_de_Almeida_A_Falencia.pdf",
+      "bytes": 1493171,
+      "sha256": "c21f008c6d13d9b2b8532bf9aacef4e1519924d03d51ab6e42485747486017de"
+    },
+    "epub": {
+      "filename": "Julia_Lopes_de_Almeida_A_Falencia.epub",
+      "bytes": 935393,
+      "sha256": "26054b44e166bd098d2494917ae0dca55d7732a54ab0de8ac1c28b432bce8d72"
+    }
+  },
+  "sourceSha256": {
+    "bodyTextSha256": "a289aae7c6b593d144f55f21687d821e814aed68ab9415c2104f8386acf01723",
+    "bodyHtmlSha256": "d4abbc643a475e386e671f39cc3ef04a28b1ebdb75af2a33bbedb149e1cc1abc",
+    "illustrationMasterSha256": "18304e647e9e059540188f631bfdc8f3f2406bf4415227e39211414e01883d40",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "460",
+    "title": "Episódio 460 (participação da leitora residente Isabel Costa) – A Falência, Júlia Lopes de Almeida (Editora Penguin)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-460-participao-da-leitora-residente-Isabel-Costa--A-Falncia--Jlia-Lopes-de-Almeida-Editora-Penguin-e3ca0ln",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/112574583/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-13%2F414309419-44100-2-e303d77586b22.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 120,
+    "guid": "30df5f5c-a69b-4d4b-aae3-ec7890863962",
+    "publishedDate": "Sat, 13 Dec 2025 08:46:19 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

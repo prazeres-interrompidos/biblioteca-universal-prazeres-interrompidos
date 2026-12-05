@@ -1,0 +1,40 @@
+{
+  "editorialCaseId": "L020",
+  "slug": "o-grande-gatsby",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 211,
+  "paragraphs": 1653,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "F_Scott_Fitzgerald_O_Grande_Gatsby.pdf",
+      "bytes": 1094410,
+      "sha256": "dbac628694b89065a08b54418b06592da0fe93f8b4577c995da06318e199ccc6"
+    },
+    "epub": {
+      "filename": "F_Scott_Fitzgerald_O_Grande_Gatsby.epub",
+      "bytes": 819147,
+      "sha256": "4951b472b80d43b9af333f2dd32fac75fd6be40837988de1c8203bfdf5bf63cf"
+    }
+  },
+  "sourceSha256": {
+    "bodyTextSha256": "da8a49fdf5786ec8bdc055af4a1aa3e87282b0cb1401611dfaf915d78ab680c4",
+    "bodyHtmlSha256": "b8626385e99cf879038df8e655d8af235214afd708b5b9d4e7b3de8851cc8ee8",
+    "illustrationMasterSha256": "f8268dfec3f64e19ed35e0317d7fe463ee0d955b3a76d4bd2e0529264090f8e2",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "440",
+    "title": "Episódio 440 (participação da leitora residente Manuela Freire) O Grande Gatsby, F. Scott Fitzgerald (Editorial Presença)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-440-participao-da-leitora-residente-Manuela-Freire-O-Grande-Gatsby--F--Scott-Fitzgerald-Editorial-Presena-e392lu4",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/109188484/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-3%2F408631317-44100-2-b957e3aad4149.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 117,
+    "guid": "0850fb61-9966-4543-8666-88a81400e441",
+    "publishedDate": "Sat, 04 Oct 2025 08:00:01 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

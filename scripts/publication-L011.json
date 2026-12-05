@@ -1,0 +1,40 @@
+{
+  "editorialCaseId": "L011",
+  "slug": "a-ilha-do-tesouro",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 278,
+  "paragraphs": 1471,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "Robert_Louis_Stevenson_A_Ilha_do_Tesouro.pdf",
+      "bytes": 1425751,
+      "sha256": "fcb5d8e86ba297029d6e7b5aed000df2f74c8c8a73ae462784d2dc2dc095bf8b"
+    },
+    "epub": {
+      "filename": "Robert_Louis_Stevenson_A_Ilha_do_Tesouro.epub",
+      "bytes": 918133,
+      "sha256": "45f15444db4107264ccda286398b6146da5327034b44e4afe2e5843c72cc8ff8"
+    }
+  },
+  "sourceSha256": {
+    "bodyTextSha256": "0e1b21976d6311d550e76b619fe5fbb82a3d0284285e06a71d6977faa1dfbb7f",
+    "bodyHtmlSha256": "05397d5657f124f4aa830981c4cb7c4fbbf152a7f8c44787db901bdab76c82d5",
+    "illustrationMasterSha256": "5c0c6d79e08dd3e11804d857d0bea8a8548127e2e24b6815b750c42bd691754d",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "484",
+    "title": "Episódio 484 - (participação do leitor residente Miguel Pinho) A Ilha do Tesouro, Robert Louis Stevenson (Bertrand Editora)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-484---participao-do-leitor-residente-Miguel-Pinho-A-Ilha-do-Tesouro--Robert-Louis-Stevenson-Bertrand-Editora-e3g2571",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/116511393/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-6%2F419452173-44100-2-0023f269984ab.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 113,
+    "guid": "bab15356-2b8a-49fc-b1b6-c3c2c0d137e3",
+    "publishedDate": "Sat, 07 Mar 2026 06:00:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

@@ -1,0 +1,40 @@
+{
+  "editorialCaseId": "L018",
+  "slug": "alice-no-pais-das-maravilhas",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 118,
+  "paragraphs": 815,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "Lewis_Carroll_Alice_no_Pais_das_Maravilhas.pdf",
+      "bytes": 1007544,
+      "sha256": "f96386ada7bbb730afcd22688cec6275ce0dce1b404f93465525665ab27e2f5b"
+    },
+    "epub": {
+      "filename": "Lewis_Carroll_Alice_no_Pais_das_Maravilhas.epub",
+      "bytes": 831778,
+      "sha256": "fb5a7ac3d522eff15ec0a279d52ff36c09de1107d5e64a7128bdf84f78b5e2c3"
+    }
+  },
+  "sourceSha256": {
+    "bodyTextSha256": "ff6fbf5dd1c064ef8c09dbfcb10dd2b110c4b3cf44d44c57d06450dbebb05d79",
+    "bodyHtmlSha256": "65bb5be09e4ed4f163bfe844b79412bdb3c26d239e9e85213c107e76b35b9edf",
+    "illustrationMasterSha256": "e12c8c8f7b3754862cbff0a6025556329373abf8c93b3537ece6e07c5ddad660",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "444",
+    "title": "Episódio 444 - (participação da leitora residente Regina Garcia) Alice no País das Maravilhas, Lewis Carroll (Editora Fábula)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-444---participao-da-leitora-residente-Regina-Garcia-Alice-no-Pas-das-Maravilhas--Lewis-Carroll-Editora-Fbula-e39m6hm",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/109828086/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-17%2F409466022-44100-2-b67c1cfc46b33.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 130,
+    "guid": "69bdb9a0-f227-41d7-81ed-7de689aa8db8",
+    "publishedDate": "Sat, 18 Oct 2025 08:00:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

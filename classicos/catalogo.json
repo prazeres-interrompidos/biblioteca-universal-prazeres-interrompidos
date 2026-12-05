@@ -1,5 +1,104 @@
 [
   {
+    "id": "a-falencia",
+    "title": "A fallencia",
+    "author": "Júlia Lopes de Almeida",
+    "collection": "Romances",
+    "pdfPages": 359,
+    "downloads": {
+      "pdf": {
+        "filename": "Julia_Lopes_de_Almeida_A_Falencia.pdf",
+        "bytes": 1493171,
+        "sha256": "c21f008c6d13d9b2b8532bf9aacef4e1519924d03d51ab6e42485747486017de"
+      },
+      "epub": {
+        "filename": "Julia_Lopes_de_Almeida_A_Falencia.epub",
+        "bytes": 935393,
+        "sha256": "26054b44e166bd098d2494917ae0dca55d7732a54ab0de8ac1c28b432bce8d72"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-falencia-v1/",
+    "language": "pt",
+    "description": "A Falência, de Júlia Lopes de Almeida. Texto original em português. Grafia da fonte preservada.",
+    "originalTitle": "A Falência",
+    "podcastEpisode": {
+      "number": "460",
+      "title": "Episódio 460 (participação da leitora residente Isabel Costa) – A Falência, Júlia Lopes de Almeida (Editora Penguin)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-460-participao-da-leitora-residente-Isabel-Costa--A-Falncia--Jlia-Lopes-de-Almeida-Editora-Penguin-e3ca0ln",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/112574583/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-13%2F414309419-44100-2-e303d77586b22.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 120,
+      "guid": "30df5f5c-a69b-4d4b-aae3-ec7890863962",
+      "publishedDate": "Sat, 13 Dec 2025 08:46:19 GMT"
+    }
+  },
+  {
+    "id": "a-ilha-do-tesouro",
+    "title": "Treasure Island",
+    "author": "Robert Louis Stevenson",
+    "collection": "Romances",
+    "pdfPages": 278,
+    "downloads": {
+      "pdf": {
+        "filename": "Robert_Louis_Stevenson_A_Ilha_do_Tesouro.pdf",
+        "bytes": 1425751,
+        "sha256": "fcb5d8e86ba297029d6e7b5aed000df2f74c8c8a73ae462784d2dc2dc095bf8b"
+      },
+      "epub": {
+        "filename": "Robert_Louis_Stevenson_A_Ilha_do_Tesouro.epub",
+        "bytes": 918133,
+        "sha256": "45f15444db4107264ccda286398b6146da5327034b44e4afe2e5843c72cc8ff8"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-ilha-do-tesouro-v1/",
+    "language": "en",
+    "description": "A Ilha do Tesouro, de Robert Louis Stevenson. Texto original em inglês. Grafia da fonte preservada.",
+    "originalTitle": "A Ilha do Tesouro",
+    "podcastEpisode": {
+      "number": "484",
+      "title": "Episódio 484 - (participação do leitor residente Miguel Pinho) A Ilha do Tesouro, Robert Louis Stevenson (Bertrand Editora)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-484---participao-do-leitor-residente-Miguel-Pinho-A-Ilha-do-Tesouro--Robert-Louis-Stevenson-Bertrand-Editora-e3g2571",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/116511393/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-6%2F419452173-44100-2-0023f269984ab.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 113,
+      "guid": "bab15356-2b8a-49fc-b1b6-c3c2c0d137e3",
+      "publishedDate": "Sat, 07 Mar 2026 06:00:00 GMT"
+    }
+  },
+  {
+    "id": "alice-no-pais-das-maravilhas",
+    "title": "Alice’s Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "collection": "Romances",
+    "pdfPages": 118,
+    "downloads": {
+      "pdf": {
+        "filename": "Lewis_Carroll_Alice_no_Pais_das_Maravilhas.pdf",
+        "bytes": 1007544,
+        "sha256": "f96386ada7bbb730afcd22688cec6275ce0dce1b404f93465525665ab27e2f5b"
+      },
+      "epub": {
+        "filename": "Lewis_Carroll_Alice_no_Pais_das_Maravilhas.epub",
+        "bytes": 831778,
+        "sha256": "fb5a7ac3d522eff15ec0a279d52ff36c09de1107d5e64a7128bdf84f78b5e2c3"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-alice-no-pais-das-maravilhas-v1/",
+    "language": "en",
+    "description": "Alice no País das Maravilhas, de Lewis Carroll. Texto original em inglês. Grafia da fonte preservada.",
+    "originalTitle": "Alice no País das Maravilhas",
+    "podcastEpisode": {
+      "number": "444",
+      "title": "Episódio 444 - (participação da leitora residente Regina Garcia) Alice no País das Maravilhas, Lewis Carroll (Editora Fábula)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-444---participao-da-leitora-residente-Regina-Garcia-Alice-no-Pas-das-Maravilhas--Lewis-Carroll-Editora-Fbula-e39m6hm",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/109828086/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-17%2F409466022-44100-2-b67c1cfc46b33.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 130,
+      "guid": "69bdb9a0-f227-41d7-81ed-7de689aa8db8",
+      "publishedDate": "Sat, 18 Oct 2025 08:00:00 GMT"
+    }
+  },
+  {
     "id": "arte-de-amar",
     "title": "Ars Amatoria; or, The Art of Love",
     "author": "Ovídio",
@@ -30,6 +129,468 @@
       "durationSeconds": 122,
       "guid": "09e888cb-f6af-4c77-8e95-ec64bfb675c1",
       "publishedDate": "Sun, 18 Oct 2026 05:00:00 GMT"
+    }
+  },
+  {
+    "id": "canto-de-mim-mesmo",
+    "title": "Song of Myself",
+    "author": "Walt Whitman",
+    "collection": "Poesia",
+    "pdfPages": 96,
+    "downloads": {
+      "pdf": {
+        "filename": "Walt_Whitman_Canto_de_Mim_Mesmo.pdf",
+        "bytes": 876923,
+        "sha256": "243108ad798ecc77181b4cc1dfaa89e017deedcc050d94ad055f2e355a9a31a7"
+      },
+      "epub": {
+        "filename": "Walt_Whitman_Canto_de_Mim_Mesmo.epub",
+        "bytes": 799172,
+        "sha256": "18fc14903fe29ce34b1bfdd47dc95ecf553382848ee5e63d8980f5cba1606bf7"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-canto-de-mim-mesmo-v1/",
+    "language": "en",
+    "description": "Canto de Mim Mesmo, de Walt Whitman. Texto original em inglês. Grafia da fonte preservada.",
+    "originalTitle": "Canto de Mim Mesmo",
+    "podcastEpisode": {
+      "number": "482",
+      "title": "Episódio 482 - (participação do leitor residente João Matias) Canto de Mim Mesmo, Walt Whitman (Editora Assírio & Alvim)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-482---participao-do-leitor-residente-Joo-Matias-Canto-de-Mim-Mesmo--Walt-Whitman-Editora-Assrio--Alvim-e3fnpu1",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/116172161/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-28%2F418992521-44100-2-3ef73a7b9988.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 123,
+      "guid": "c2558919-46bf-4a5c-82fa-82fb79e11516",
+      "publishedDate": "Sat, 28 Feb 2026 06:33:04 GMT"
+    }
+  },
+  {
+    "id": "dafnis-e-cloe",
+    "title": "Daphnis et Chloé",
+    "author": "Longo",
+    "collection": "Romances",
+    "pdfPages": 130,
+    "downloads": {
+      "pdf": {
+        "filename": "Longo_Dafnis_e_Cloe.pdf",
+        "bytes": 1084735,
+        "sha256": "24f6c29e5afce8adf7591e3113d780425a11cc639e1f31cd45ce506c33910ff7"
+      },
+      "epub": {
+        "filename": "Longo_Dafnis_e_Cloe.epub",
+        "bytes": 913757,
+        "sha256": "4837dedeffb2d5d602fcc43e28587224bafbaa573b1d490c71dfab448971fbd5"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-dafnis-e-cloe-v1/",
+    "language": "fr",
+    "description": "Dáfnis e Cloé, de Longo. Tradução francesa de Jacques Amyot e Paul-Louis Courier. Grafia da fonte preservada.",
+    "originalTitle": "Dáfnis e Cloé",
+    "podcastEpisode": {
+      "number": "518",
+      "title": "Episódio 518 (voz de Manuela Bailão) – Dáfnis e Cloé, Longo (Editora Assírio & Alvim)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-518-voz-de-Manuela-Bailo--Dfnis-e-Clo--Longo-Editora-Assrio--Alvim-e3lkpfp",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/122364857/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-4%2F427327115-44100-2-9922207dace7d.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 129,
+      "guid": "91c2f964-d22d-4a09-90be-f17a408e9f24",
+      "publishedDate": "Sat, 04 Jul 2026 05:00:01 GMT"
+    }
+  },
+  {
+    "id": "dom-casmurro",
+    "title": "Dom Casmurro",
+    "author": "Machado de Assis",
+    "collection": "Romances",
+    "pdfPages": 503,
+    "downloads": {
+      "pdf": {
+        "filename": "Machado_de_Assis_Dom_Casmurro.pdf",
+        "bytes": 1383253,
+        "sha256": "319e66664c7d88283c1881c44d4af70e3e723635475336b40b8db9c503c038a7"
+      },
+      "epub": {
+        "filename": "Machado_de_Assis_Dom_Casmurro.epub",
+        "bytes": 745188,
+        "sha256": "6d7027954ecc9a3acc788ecd8ae8a9a053ca477586615195bc8eb80d70d8f032"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-dom-casmurro-v1/",
+    "language": "pt",
+    "description": "Dom Casmurro, de Machado de Assis. Texto original em português. Grafia da fonte preservada.",
+    "originalTitle": "Dom Casmurro",
+    "podcastEpisode": {
+      "number": "448",
+      "title": "Episódio 448 (participação da leitora residente Marta Ferreira) - Dom Casmurro, Machado de Assis (Editora Penguin)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-448-participao-da-leitora-residente-Marta-Ferreira---Dom-Casmurro--Machado-de-Assis-Editora-Penguin-e3abgm7",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/110526599/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-1%2F410382599-44100-2-23ce6d619a5e4.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 116,
+      "guid": "73fb8ba6-b19a-4d1e-bceb-b38666bec89b",
+      "publishedDate": "Sat, 01 Nov 2025 09:12:50 GMT"
+    }
+  },
+  {
+    "id": "elogio-da-loucura",
+    "title": "The Praise of Folly",
+    "author": "Erasmo de Roterdão",
+    "collection": "Ensaios",
+    "pdfPages": 118,
+    "downloads": {
+      "pdf": {
+        "filename": "Erasmo_Elogio_da_Loucura.pdf",
+        "bytes": 1021434,
+        "sha256": "0903bec157561222c867ccc0842ee5f99355b7cea9e1719e0cad70088b05098a"
+      },
+      "epub": {
+        "filename": "Erasmo_Elogio_da_Loucura.epub",
+        "bytes": 795150,
+        "sha256": "3b531af09a271e5c23aa87e8da6fc070aac2e46756be2f7f7ebf3e59f8cc31b4"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-elogio-da-loucura-v1/",
+    "language": "en",
+    "description": "Elogio da Loucura, de Erasmo de Roterdão. Tradução inglesa de John Wilson. Grafia da fonte preservada.",
+    "originalTitle": "Elogio da Loucura",
+    "podcastEpisode": {
+      "number": "456",
+      "title": "Episódio 456 (participação da leitora residente Sara Cardoso) - Elogio da Loucura, Erasmo de Roterdão (Edições 70) ",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-456-participao-da-leitora-residente-Sara-Cardoso---Elogio-da-Loucura--Erasmo-de-Roterdo-Edies-70-e3bk9ud",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/111863181/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-28%2F413389230-44100-2-07ba504e4b22c.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 101,
+      "guid": "7c07d44f-ab99-46dc-a850-a2453c52a064",
+      "publishedDate": "Sat, 29 Nov 2025 07:05:00 GMT"
+    }
+  },
+  {
+    "id": "o-duelo",
+    "title": "The Duel",
+    "author": "Anton Tchékhov",
+    "collection": "Contos",
+    "pdfPages": 165,
+    "downloads": {
+      "pdf": {
+        "filename": "Anton_Tchekhov_O_Duelo.pdf",
+        "bytes": 962408,
+        "sha256": "51a0a655f8f67feef9587ac53dabaf447979e0b4699e8536bfd195e37a0ee60a"
+      },
+      "epub": {
+        "filename": "Anton_Tchekhov_O_Duelo.epub",
+        "bytes": 673476,
+        "sha256": "d7de332c98ec74f7c34c2bfd1cd8fca6fe12c97f9a01e5e07b976e92b99c3df1"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-duelo-v1/",
+    "language": "en",
+    "description": "O Duelo, de Anton Tchékhov. Tradução inglesa de Constance Garnett. Grafia da fonte preservada.",
+    "originalTitle": "O Duelo",
+    "podcastEpisode": {
+      "number": "502",
+      "title": "Episódio 502 (voz de João Matias) – O Duelo, Anton Tchékhov (Editora Relógio D’Água)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-502-voz-de-Joo-Matias--O-Duelo--Anton-Tchkhov-Editora-Relgio-Dgua-e3j3n0d",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/119708109/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-8%2F423775942-44100-2-d883dfcd8181d.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 103,
+      "guid": "6243659a-404b-42a4-bd4b-af25114a01c0",
+      "publishedDate": "Sat, 09 May 2026 05:10:00 GMT"
+    }
+  },
+  {
+    "id": "o-estranho-caso-de-benjamin-button",
+    "title": "The Curious Case of Benjamin Button",
+    "author": "F. Scott Fitzgerald",
+    "collection": "Contos",
+    "pdfPages": 46,
+    "downloads": {
+      "pdf": {
+        "filename": "F_Scott_Fitzgerald_Benjamin_Button.pdf",
+        "bytes": 867994,
+        "sha256": "95e5993280a6a68066f2e5a0b9a517fb779ae5df3d835f4223e157925ce2ded1"
+      },
+      "epub": {
+        "filename": "F_Scott_Fitzgerald_Benjamin_Button.epub",
+        "bytes": 800739,
+        "sha256": "5a53b1a1f033ff1f30b52e841da0aabc8143e8433dbd1704d04a9fb595726891"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-estranho-caso-de-benjamin-button-v1/",
+    "language": "en",
+    "description": "O Estranho Caso de Benjamin Button, de F. Scott Fitzgerald. Texto original em inglês. Grafia da fonte preservada.",
+    "originalTitle": "O Estranho Caso de Benjamin Button",
+    "podcastEpisode": {
+      "number": "443",
+      "title": "Episódio 443 - O Estranho Caso de Benjamin Button, F. Scott Fitzgerald (Editorial Presença)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-443---O-Estranho-Caso-de-Benjamin-Button--F--Scott-Fitzgerald-Editorial-Presena-e39dkc1",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/109547329/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-12%2F409099207-44100-2-f3b29b130d4ad.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 121,
+      "guid": "4795f5ab-7e93-4a0e-99b8-960f678403da",
+      "publishedDate": "Sun, 12 Oct 2025 08:00:00 GMT"
+    }
+  },
+  {
+    "id": "o-grande-gatsby",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "collection": "Romances",
+    "pdfPages": 211,
+    "downloads": {
+      "pdf": {
+        "filename": "F_Scott_Fitzgerald_O_Grande_Gatsby.pdf",
+        "bytes": 1094410,
+        "sha256": "dbac628694b89065a08b54418b06592da0fe93f8b4577c995da06318e199ccc6"
+      },
+      "epub": {
+        "filename": "F_Scott_Fitzgerald_O_Grande_Gatsby.epub",
+        "bytes": 819147,
+        "sha256": "4951b472b80d43b9af333f2dd32fac75fd6be40837988de1c8203bfdf5bf63cf"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-grande-gatsby-v1/",
+    "language": "en",
+    "description": "O Grande Gatsby, de F. Scott Fitzgerald. Texto original em inglês. Grafia da fonte preservada.",
+    "originalTitle": "O Grande Gatsby",
+    "podcastEpisode": {
+      "number": "440",
+      "title": "Episódio 440 (participação da leitora residente Manuela Freire) O Grande Gatsby, F. Scott Fitzgerald (Editorial Presença)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-440-participao-da-leitora-residente-Manuela-Freire-O-Grande-Gatsby--F--Scott-Fitzgerald-Editorial-Presena-e392lu4",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/109188484/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-3%2F408631317-44100-2-b957e3aad4149.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 117,
+      "guid": "0850fb61-9966-4543-8666-88a81400e441",
+      "publishedDate": "Sat, 04 Oct 2025 08:00:01 GMT"
+    }
+  },
+  {
+    "id": "o-misterio-da-estrada-de-sintra",
+    "title": "O Mysterio da Estrada de Cintra",
+    "author": "Eça de Queiroz e Ramalho Ortigão",
+    "collection": "Romances",
+    "pdfPages": 322,
+    "downloads": {
+      "pdf": {
+        "filename": "Eca_Ramalho_Misterio_Estrada_Sintra.pdf",
+        "bytes": 1363181,
+        "sha256": "42ba2b7f8ee8570920d7d8b8c9f47bcb77064dcb00a8b98d19c101ebc11fcec9"
+      },
+      "epub": {
+        "filename": "Eca_Ramalho_Misterio_Estrada_Sintra.epub",
+        "bytes": 849179,
+        "sha256": "04c11604e0cee926bf0be0a69541a10e4a1065aa357cc7c009553176bb0b5308"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-misterio-da-estrada-de-sintra-v1/",
+    "language": "pt",
+    "description": "O Mistério da Estrada de Sintra, de Eça de Queiroz e Ramalho Ortigão. Texto original em português. Grafia da fonte preservada.",
+    "originalTitle": "O Mistério da Estrada de Sintra",
+    "podcastEpisode": {
+      "number": "506",
+      "title": "Episódio 506 (voz de Regina Garcia) – O Mistério da Estrada de Sintra, Eça de Queiroz em colaboração com Ramalho Ortigão (Editora Livros do Brasil)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-506-voz-de-Regina-Garcia--O-Mistrio-da-Estrada-de-Sintra--Ea-de-Queiroz-em-colaborao-com-Ramalho-Ortigo-Editora-Livros-do-Brasil-e3jp11h",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/120406513/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-22%2F424712106-44100-2-46bac11411a89.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 122,
+      "guid": "0a0c3892-f402-48cb-944b-d9461487b19e",
+      "publishedDate": "Sat, 23 May 2026 05:05:00 GMT"
+    }
+  },
+  {
+    "id": "o-tesouro",
+    "title": "The Treasure",
+    "author": "Selma Lagerlöf",
+    "collection": "Romances",
+    "pdfPages": 113,
+    "downloads": {
+      "pdf": {
+        "filename": "Selma_Lagerlof_O_Tesouro.pdf",
+        "bytes": 910428,
+        "sha256": "917861f821766023ac727f6031b5d26cf358bf2e552234783a3fc55848356f2e"
+      },
+      "epub": {
+        "filename": "Selma_Lagerlof_O_Tesouro.epub",
+        "bytes": 727425,
+        "sha256": "83802d8b2b7b78cfe2f107fb7d8c4b6181861ab16b27db553647281bd440fe49"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-tesouro-v1/",
+    "language": "en",
+    "description": "O Tesouro, de Selma Lagerlöf. Tradução inglesa de Arthur G. Chater. Grafia da fonte preservada.",
+    "originalTitle": "O Tesouro",
+    "podcastEpisode": {
+      "number": "539",
+      "title": "Episódio 539 (voz de Isabel Costa) – O Tesouro, Selma Lagerlöf (Editora Cavalo de Ferro)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-539-voz-de-Isabel-Costa--O-Tesouro--Selma-Lagerlf-Editora-Cavalo-de-Ferro-e3oliii",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/125536274/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-11%2F431725329-44100-2-157ac7a5bae6e.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 127,
+      "guid": "78029927-4137-4945-bbed-e92db0f0d1ea",
+      "publishedDate": "Sat, 12 Sep 2026 05:00:00 GMT"
+    }
+  },
+  {
+    "id": "quincas-borba",
+    "title": "Quincas Borba",
+    "author": "Machado de Assis",
+    "collection": "Romances",
+    "pdfPages": 433,
+    "downloads": {
+      "pdf": {
+        "filename": "Machado_de_Assis_Quincas_Borba.pdf",
+        "bytes": 1504132,
+        "sha256": "867b9e45afbdcba72ec515fb70ae68e01af2e2ed6fef3fcba369a774a11f8ecb"
+      },
+      "epub": {
+        "filename": "Machado_de_Assis_Quincas_Borba.epub",
+        "bytes": 881949,
+        "sha256": "fb6dd042909e1cc787440d1134565a9d3b61a31ecfcd526371d916c3b581b64e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-quincas-borba-v1/",
+    "language": "pt",
+    "description": "Quincas Borba, de Machado de Assis. Texto original em português. Grafia da fonte preservada.",
+    "originalTitle": "Quincas Borba",
+    "podcastEpisode": {
+      "number": "454",
+      "title": "Episódio 454 (participação da leitora residente Sara Cardoso) - Quincas Borba, Machado de Assis (Editora Tinta-da-China)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-454-participao-da-leitora-residente-Sara-Cardoso---Quincas-Borba--Machado-de-Assis-Editora-Tinta-da-China-e3baams",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/111536284/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-22%2F412942884-44100-2-c9466f44baa68.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 103,
+      "guid": "b0ab63a4-2a7b-4641-ace7-3c9d305e65d7",
+      "publishedDate": "Sat, 22 Nov 2025 09:00:00 GMT"
+    }
+  },
+  {
+    "id": "rei-artur-e-os-seus-cavaleiros",
+    "title": "The Story of King Arthur and His Knights",
+    "author": "Howard Pyle",
+    "collection": "Romances",
+    "pdfPages": 415,
+    "downloads": {
+      "pdf": {
+        "filename": "Howard_Pyle_Rei_Artur.pdf",
+        "bytes": 1614809,
+        "sha256": "cd81a99ccf05662da9a0012a1076fb02c373149b7d7860abdc55a922c5a44c79"
+      },
+      "epub": {
+        "filename": "Howard_Pyle_Rei_Artur.epub",
+        "bytes": 901957,
+        "sha256": "013d065013f0b925e9038b62ab0de296566d517fdf7a5ae160dfadc64888f668"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-rei-artur-e-os-seus-cavaleiros-v1/",
+    "language": "en",
+    "description": "A História do Rei Artur e dos Seus Cavaleiros, de Howard Pyle. Texto original em inglês. Grafia da fonte preservada.",
+    "originalTitle": "A História do Rei Artur e dos Seus Cavaleiros",
+    "podcastEpisode": {
+      "number": "544",
+      "title": "Episódio 544 (voz de Rodrigo Alves) – A História do Rei Artur e dos Seus Cavaleiros, Howard Pyle (Sextante Editora)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-544-voz-de-Rodrigo-Alves--A-Histria-do-Rei-Artur-e-dos-Seus-Cavaleiros--Howard-Pyle-Sextante-Editora-e3p0b6a",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/125889162/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-17%2F432105549-44100-2-7455b8b5ba776.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 117,
+      "guid": "3d0a40a1-eca6-42d2-b42e-b7f3bc159827",
+      "publishedDate": "Sun, 27 Sep 2026 05:00:00 GMT"
+    }
+  },
+  {
+    "id": "robin-dos-bosques",
+    "title": "The Merry Adventures of Robin Hood",
+    "author": "Howard Pyle",
+    "collection": "Romances",
+    "pdfPages": 402,
+    "downloads": {
+      "pdf": {
+        "filename": "Howard_Pyle_Robin_dos_Bosques.pdf",
+        "bytes": 1605399,
+        "sha256": "b7ced84e97a8b3c3ae688d6b6f8fca12054d4ead81ba8888ff5835e22638c0a6"
+      },
+      "epub": {
+        "filename": "Howard_Pyle_Robin_dos_Bosques.epub",
+        "bytes": 1073084,
+        "sha256": "9aef9f637078a97516c4e6b9b890c5d7f7c2231787c4261a8eceda7f22cf384e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-robin-dos-bosques-v1/",
+    "language": "en",
+    "description": "As Aventuras de Robin dos Bosques, de Howard Pyle. Texto original em inglês. Grafia da fonte preservada.",
+    "originalTitle": "As Aventuras de Robin dos Bosques",
+    "podcastEpisode": {
+      "number": "500",
+      "title": "Episódio 500 (voz de Isabel Solendo) - As Aventuras de Robin dos Bosques, Howard Pyle (Sextante Editora) ",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-500-voz-de-Isabel-Solendo---As-Aventuras-de-Robin-dos-Bosques--Howard-Pyle-Sextante-Editora-e3iov58",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/119356008/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-1%2F423294081-44100-2-be6344b75fd07.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 131,
+      "guid": "14f8ff99-0200-4998-90ec-df757a012777",
+      "publishedDate": "Sat, 02 May 2026 05:05:00 GMT"
+    }
+  },
+  {
+    "id": "romeu-e-julieta",
+    "title": "Romeo and Juliet",
+    "author": "William Shakespeare",
+    "collection": "Teatro",
+    "pdfPages": 178,
+    "downloads": {
+      "pdf": {
+        "filename": "William_Shakespeare_Romeu_e_Julieta.pdf",
+        "bytes": 994934,
+        "sha256": "4fbfad1fc3c2ed0a6422769951dcfdac65bfbde83aa5d0e10bb6fa633457a0cd"
+      },
+      "epub": {
+        "filename": "William_Shakespeare_Romeu_e_Julieta.epub",
+        "bytes": 751018,
+        "sha256": "8502cacdb0d8ff1f0ad59048706bf8f15d6b68df140fb314ea8bcfc75985bc4c"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-romeu-e-julieta-v1/",
+    "language": "en",
+    "description": "Romeu e Julieta, de William Shakespeare. Texto original em inglês. Grafia da fonte preservada.",
+    "originalTitle": "Romeu e Julieta",
+    "podcastEpisode": {
+      "number": "486",
+      "title": "Episódio 486 - (participação da leitora residente Diana Santos) Romeu e Julieta, William Shakespeare (Editora Bons Ventos) ",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-486---participao-da-leitora-residente-Diana-Santos-Romeu-e-Julieta--William-Shakespeare-Editora-Bons-Ventos-e3gdht6",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/116884838/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-13%2F419963149-44100-2-c1ac094272ea.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 104,
+      "guid": "a303720b-901d-4e9e-8230-7c5f637d31eb",
+      "publishedDate": "Sat, 14 Mar 2026 06:00:00 GMT"
+    }
+  },
+  {
+    "id": "sobre-a-amizade",
+    "title": "De Amicitia",
+    "author": "Marco Túlio Cícero",
+    "collection": "Ensaios",
+    "pdfPages": 66,
+    "downloads": {
+      "pdf": {
+        "filename": "Cicero_Sobre_a_Amizade.pdf",
+        "bytes": 884512,
+        "sha256": "faf8d20c2553bd04bb4cdfa47f7309bae8adc52f4c616e5fa3d55cddbd27227f"
+      },
+      "epub": {
+        "filename": "Cicero_Sobre_a_Amizade.epub",
+        "bytes": 747080,
+        "sha256": "6bc3054a3ad4e9c17a5d55fb3286af86fde3fb910e0c79509a65d7742439377d"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sobre-a-amizade-v1/",
+    "language": "en",
+    "description": "Sobre a Amizade, de Marco Túlio Cícero. Tradução inglesa de Andrew P. Peabody. Grafia da fonte preservada.",
+    "originalTitle": "Sobre a Amizade",
+    "podcastEpisode": {
+      "number": "522",
+      "title": "Episódio 522 (voz de Fátima Moniz) – Sobre a Amizade, Marco Túlio Cícero (Editora Gradiva)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-522-voz-de-Ftima-Moniz--Sobre-a-Amizade--Marco-Tlio-Ccero-Editora-Gradiva-e3m7jc5",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/122981189/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-17%2F428156979-44100-2-7612aa1509cb4.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 125,
+      "guid": "c8c124ca-4cce-4cac-84af-6f64ddf7925d",
+      "publishedDate": "Sat, 18 Jul 2026 05:00:00 GMT"
     }
   },
   {

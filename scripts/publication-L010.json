@@ -1,0 +1,40 @@
+{
+  "editorialCaseId": "L010",
+  "slug": "romeu-e-julieta",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 178,
+  "paragraphs": 1125,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "William_Shakespeare_Romeu_e_Julieta.pdf",
+      "bytes": 994934,
+      "sha256": "4fbfad1fc3c2ed0a6422769951dcfdac65bfbde83aa5d0e10bb6fa633457a0cd"
+    },
+    "epub": {
+      "filename": "William_Shakespeare_Romeu_e_Julieta.epub",
+      "bytes": 751018,
+      "sha256": "8502cacdb0d8ff1f0ad59048706bf8f15d6b68df140fb314ea8bcfc75985bc4c"
+    }
+  },
+  "sourceSha256": {
+    "bodyTextSha256": "94d7a399cb7ad59bd74509abd3c010df7d567fba15969f7b3a5faff7f870397e",
+    "bodyHtmlSha256": "4dc37bcf402dfba6841c8d0a27d123e78bdbe005ca17d172ed09b7526d57de83",
+    "illustrationMasterSha256": "3f75c0bd27f584b91b7bda1d7bd5dd3dcf1c5c420d2454372f24030494d277c8",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "486",
+    "title": "Episódio 486 - (participação da leitora residente Diana Santos) Romeu e Julieta, William Shakespeare (Editora Bons Ventos) ",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-486---participao-da-leitora-residente-Diana-Santos-Romeu-e-Julieta--William-Shakespeare-Editora-Bons-Ventos-e3gdht6",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/116884838/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-13%2F419963149-44100-2-c1ac094272ea.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 104,
+    "guid": "a303720b-901d-4e9e-8230-7c5f637d31eb",
+    "publishedDate": "Sat, 14 Mar 2026 06:00:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

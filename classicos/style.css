@@ -45,3 +45,7 @@ dialog{border:1px solid #d8dcd1;border-radius:10px;padding:0;color:var(--ink);ba
 .reading-window .reader-surface{width:100%;height:100dvh;display:flex;flex-direction:column;justify-content:center;padding:8px;border:0;border-radius:0}
 .reading-window #reader-ui{width:100%;min-height:0}.reading-window .reader-controls{margin-top:8px}
 @media(max-width:600px){.book-frame{grid-template-columns:26px minmax(0,1fr) 26px;gap:2px}.page-side{width:26px;height:44px;padding:1px}.page-side svg{width:21px;height:21px}.share-book-preview img{max-height:260px}}
+
+/* Preservar a disposição dos versos e as quebras de linha da fonte. */
+.page-prose .reading-verse,.text-reader .reading-verse,.text-reader .reading-verse p{text-align:left;text-indent:0}
+.page-prose .reading-preformatted,.text-reader .reading-preformatted,.text-reader .reading-preformatted p{white-space:pre-wrap}

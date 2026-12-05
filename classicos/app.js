@@ -156,6 +156,8 @@
     const p = document.createElement(meta.kind === 'heading' ? 'h2' : 'p'); if (continued) p.classList.add('continued'); if (first) p.classList.add('start-paragraph');
     if (meta.kind === 'heading') p.classList.add('reading-heading');
     if (meta.kind === 'footnote') p.classList.add('reading-footnote');
+    if (meta.kind === 'verse') p.classList.add('reading-verse');
+    if (meta.preserveWhitespace) p.classList.add('reading-preformatted');
     if (!continued) (meta.anchors || []).forEach(id => {const target=document.createElement('span');target.id=id;p.append(target);});
     let active = p, signature = '';
     tokens.forEach(token => {
@@ -302,7 +304,7 @@
       // only if the browser preserved activation when opening the reader.
       if (navigator.userActivation?.isActive && document.fullscreenEnabled) $('#reader-surface').requestFullscreen({navigationUI:'hide'}).catch(() => {});
     }
-    const text = $('#text-content');text.replaceChildren();const heading=document.createElement('h2');heading.textContent=book.title;text.append(heading);book.paragraphs.forEach((html,index) => {const fragment=safeMarkup(html);(book.paragraphMeta?.[index]?.anchors || []).forEach(id => {const target=document.createElement('span');target.id=id;fragment.prepend(target);});text.append(fragment);});
+    const text = $('#text-content');text.replaceChildren();const heading=document.createElement('h2');heading.textContent=book.title;text.append(heading);book.paragraphs.forEach((html,index) => {const fragment=safeMarkup(html);(book.paragraphMeta?.[index]?.anchors || []).forEach(id => {const target=document.createElement('span');target.id=id;fragment.prepend(target);});if (book.paragraphMeta?.[index]?.kind==='verse') {const verse=document.createElement('div');verse.className='reading-verse'+(book.paragraphMeta[index].preserveWhitespace?' reading-preformatted':'');verse.append(fragment);text.append(verse);} else text.append(fragment);});
     text.addEventListener('click',event => {const a=event.target.closest('a[href^="#"]');if (!a) return;const target=text.querySelector(`[id="${a.getAttribute('href').slice(1)}"]`);if (target) {event.preventDefault();target.scrollIntoView({block:'start'});highlight(target);}});
     $('#text-mode').addEventListener('click', () => openDialog($('#text-dialog')));
     let fontSize = 20;$('#font-smaller').addEventListener('click', () => {fontSize=Math.max(16,fontSize-2);text.style.fontSize=fontSize+'px';});$('#font-larger').addEventListener('click', () => {fontSize=Math.min(32,fontSize+2);text.style.fontSize=fontSize+'px';});

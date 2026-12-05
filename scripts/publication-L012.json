@@ -1,0 +1,40 @@
+{
+  "editorialCaseId": "L012",
+  "slug": "canto-de-mim-mesmo",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 96,
+  "paragraphs": 5,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "Walt_Whitman_Canto_de_Mim_Mesmo.pdf",
+      "bytes": 876923,
+      "sha256": "243108ad798ecc77181b4cc1dfaa89e017deedcc050d94ad055f2e355a9a31a7"
+    },
+    "epub": {
+      "filename": "Walt_Whitman_Canto_de_Mim_Mesmo.epub",
+      "bytes": 799172,
+      "sha256": "18fc14903fe29ce34b1bfdd47dc95ecf553382848ee5e63d8980f5cba1606bf7"
+    }
+  },
+  "sourceSha256": {
+    "bodyTextSha256": "041cb54430286a75fb49fdae8fa1e8389aa925a9993ad48e64ef3436beb5043d",
+    "bodyHtmlSha256": "ed587ffdbebd69e6c60f7b93840d6b064a1e12fb5ad8b6ede967f27a77400df0",
+    "illustrationMasterSha256": "aa4b6d16af5e72f8f55babfdcfbc15397a3fe1234c82a45fce593eac8107018d",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "482",
+    "title": "Episódio 482 - (participação do leitor residente João Matias) Canto de Mim Mesmo, Walt Whitman (Editora Assírio & Alvim)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-482---participao-do-leitor-residente-Joo-Matias-Canto-de-Mim-Mesmo--Walt-Whitman-Editora-Assrio--Alvim-e3fnpu1",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/116172161/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-28%2F418992521-44100-2-3ef73a7b9988.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 123,
+    "guid": "c2558919-46bf-4a5c-82fa-82fb79e11516",
+    "publishedDate": "Sat, 28 Feb 2026 06:33:04 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

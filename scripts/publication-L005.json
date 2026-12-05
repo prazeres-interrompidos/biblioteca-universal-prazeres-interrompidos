@@ -1,0 +1,40 @@
+{
+  "editorialCaseId": "L005",
+  "slug": "dafnis-e-cloe",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 130,
+  "paragraphs": 404,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "Longo_Dafnis_e_Cloe.pdf",
+      "bytes": 1084735,
+      "sha256": "24f6c29e5afce8adf7591e3113d780425a11cc639e1f31cd45ce506c33910ff7"
+    },
+    "epub": {
+      "filename": "Longo_Dafnis_e_Cloe.epub",
+      "bytes": 913757,
+      "sha256": "4837dedeffb2d5d602fcc43e28587224bafbaa573b1d490c71dfab448971fbd5"
+    }
+  },
+  "sourceSha256": {
+    "bodyTextSha256": "fd2b305b6d5e159eeeb6d5adf85534956c396dab39b31aa0d44cf38e048c5ab9",
+    "bodyHtmlSha256": "53de6a29824da811542b2a98a893dbec2a8997ecc57d56d501fe10549a20d9ec",
+    "illustrationMasterSha256": "8f711282be2c740c6127125c754c72ad64546942a9ed735dd6a1fb05806ef8d8",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "518",
+    "title": "Episódio 518 (voz de Manuela Bailão) – Dáfnis e Cloé, Longo (Editora Assírio & Alvim)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-518-voz-de-Manuela-Bailo--Dfnis-e-Clo--Longo-Editora-Assrio--Alvim-e3lkpfp",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/122364857/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-4%2F427327115-44100-2-9922207dace7d.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 129,
+    "guid": "91c2f964-d22d-4a09-90be-f17a408e9f24",
+    "publishedDate": "Sat, 04 Jul 2026 05:00:01 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

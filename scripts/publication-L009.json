@@ -1,0 +1,40 @@
+{
+  "editorialCaseId": "L009",
+  "slug": "robin-dos-bosques",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 402,
+  "paragraphs": 1668,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "Howard_Pyle_Robin_dos_Bosques.pdf",
+      "bytes": 1605399,
+      "sha256": "b7ced84e97a8b3c3ae688d6b6f8fca12054d4ead81ba8888ff5835e22638c0a6"
+    },
+    "epub": {
+      "filename": "Howard_Pyle_Robin_dos_Bosques.epub",
+      "bytes": 1073084,
+      "sha256": "9aef9f637078a97516c4e6b9b890c5d7f7c2231787c4261a8eceda7f22cf384e"
+    }
+  },
+  "sourceSha256": {
+    "bodyTextSha256": "562d1ee0d78c65246e3c833e6297accda49504e69a63e5a2908fcf23f3d6ceb6",
+    "bodyHtmlSha256": "115c549245f3c4091d5f8907a4952042f016f2414f95ef3c5083f59d0e8a82b9",
+    "illustrationMasterSha256": "259fb0310a4bf2d21cb4e00f1e75bdd06708ca31b281471607888ddc3aa6dd1e",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "500",
+    "title": "Episódio 500 (voz de Isabel Solendo) - As Aventuras de Robin dos Bosques, Howard Pyle (Sextante Editora) ",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-500-voz-de-Isabel-Solendo---As-Aventuras-de-Robin-dos-Bosques--Howard-Pyle-Sextante-Editora-e3iov58",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/119356008/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-1%2F423294081-44100-2-be6344b75fd07.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 131,
+    "guid": "14f8ff99-0200-4998-90ec-df757a012777",
+    "publishedDate": "Sat, 02 May 2026 05:05:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

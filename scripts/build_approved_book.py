@@ -23,31 +23,33 @@ def canonical(s):
  return ''.join(c for c in unicodedata.normalize('NFKC',s) if c.isalnum()).lower()
 def paragraph_blocks(markup):
  root=html.fragment_fromstring(markup,create_parent='div');blocks=[];metas=[];pending=[]
- def emit(node,in_note=False):
+ def emit(node,in_note=False,in_verse=False,preserve_whitespace=False):
   nonlocal pending
   if not node.text_content().strip():
    pending.extend(e.get('id') for e in node.iter() if e.get('id'));return
-  kind='heading' if node.tag in ['h1','h2','h3','h4','h5','h6'] else 'footnote' if in_note or 'foot' in node.get('class','').split() else 'paragraph'
+  kind='heading' if node.tag in ['h1','h2','h3','h4','h5','h6'] else 'footnote' if in_note or 'foot' in node.get('class','').split() else 'verse' if in_verse else 'paragraph'
   # Inline anchors belong to their exact token, including on continued pages.
   anchors=pending;pending=[]
   blocks.append(etree.tostring(node,encoding='unicode',method='xml',with_tail=False))
-  metas.append({'kind':kind,'anchors':anchors})
- def walk(node,in_note=False):
+  metas.append({'kind':kind,'anchors':anchors,**({'preserveWhitespace':True} if preserve_whitespace else {})})
+ def walk(node,in_note=False,in_verse=False,preserve_whitespace=False):
   nonlocal pending
   if not isinstance(node.tag,str):return
   in_note=in_note or node.tag=='small'
+  in_verse=in_verse or node.tag=='pre' or bool(set(node.get('class','').split()) & {'poem','poetry','stanza','verse','bu-pre','drama'})
+  preserve_whitespace=preserve_whitespace or node.tag=='pre' or 'bu-pre' in node.get('class','').split()
   if node.tag in ['p','h1','h2','h3','h4','h5','h6','pre']:
-   emit(node,in_note);return
+   emit(node,in_note,in_verse,preserve_whitespace);return
   if node.get('id'):pending.append(node.get('id'))
-  buffer=node.text or ''
+  buffer=stdhtml.escape(node.text or '')
   def flush():
    nonlocal buffer
-   if buffer.strip():emit(html.fragment_fromstring('<p>'+buffer+'</p>'),in_note)
+   if buffer.strip():emit(html.fragment_fromstring('<p>'+buffer+'</p>'),in_note,in_verse,preserve_whitespace)
    buffer=''
   for ch in node:
    if not isinstance(ch.tag,str):continue
-   if ch.tag in ['div','section','article','body','blockquote','small','p','h1','h2','h3','h4','h5','h6','pre']:
-    flush();walk(ch,in_note);buffer=stdhtml.escape(ch.tail or '')
+   if ch.tag in ['div','section','article','body','blockquote','small','p','h1','h2','h3','h4','h5','h6','pre','table','thead','tbody','tfoot','tr','td','th','ul','ol','li','dl','dt','dd','figure','figcaption']:
+    flush();walk(ch,in_note,in_verse,preserve_whitespace);buffer=stdhtml.escape(ch.tail or '')
    elif ch.tag=='hr':flush();buffer=stdhtml.escape(ch.tail or '')
    else:buffer+=etree.tostring(ch,encoding='unicode',method='xml',with_tail=True)
   flush()
@@ -94,8 +96,8 @@ def main():
  for number,name in [(0,'cover.jpg'),(len(doc)-1,'back.jpg')]:
   pix=doc[number].get_pixmap(dpi=180,alpha=False);im=Image.frombytes('RGB',(pix.width,pix.height),pix.samples);im.save(book/name,'JPEG',quality=92,optimize=True,progressive=True)
  thumb=Image.open(book/'cover.jpg');thumb.thumbnail((400,570));thumb.save(book/'thumb.jpg','JPEG',quality=89,optimize=True,progressive=True)
- blocks,metas=paragraph_blocks(edition.note_markup((source/'textos'/case['id']/'body.xhtml').read_text()))
- contents=[{'paragraph':i,'title':' '.join(html.fragment_fromstring(b,create_parent='div').text_content().split())} for i,(b,m) in enumerate(zip(blocks,metas)) if m['kind']=='heading' and re.match(r'^(BOOK THE|FOOTNOTES)',html.fragment_fromstring(b,create_parent='div').text_content().strip())]
+ blocks,metas=paragraph_blocks(edition.flow_markup(edition.note_markup((source/'textos'/case['id']/'body.xhtml').read_text())))
+ contents=[{'paragraph':i,'title':' '.join(html.fragment_fromstring(b,create_parent='div').text_content().split())} for i,(b,m) in enumerate(zip(blocks,metas)) if m['kind']=='heading' and html.fragment_fromstring(b,create_parent='div').text_content().strip()]
  ep=case['podcastEpisode'];assert ep['enclosure']['url'].startswith('https://')
  episode={'number':case['original']['Episódio'],'title':ep['title'],'url':ep['link'],'audioUrl':ep['enclosure']['url'],'mimeType':ep['enclosure']['type'],'durationSeconds':ep.get('durationSeconds'),'guid':ep['guid'],'publishedDate':ep['date']}
  tag='classicos-'+slug+'-v1'
@@ -106,7 +108,7 @@ def main():
  'paragraphs':blocks,'paragraphMeta':metas,'contents':contents,'paragraphCount':len(blocks),'wordCount':len((source/'textos'/case['id']/'body.txt').read_text().split()),'pdfPages':len(doc),'downloads':downloads,'podcastEpisode':episode,
  'provenance':{'bodyTextSha256':sha(source/'textos'/case['id']/'body.txt'),'bodyHtmlSha256':sha(source/'textos'/case['id']/'body.xhtml'),'illustrationMasterSha256':case['artSha256'],'illustrationCredit':'Ilustração criada com inteligência artificial para esta edição.','backCoverText':None}}
  (book/'data.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
- social(book/'cover.jpg',ROOT/'classicos/assets'/('og-'+slug+'.jpg'),case['title'],case['author'],case['collection'],work)
+ # Sharing uses the approved front cover directly, without a promotional card.
  (release/'NOTAS.md').write_text('# '+case['title']+' — '+case['author']+'\n\nEdição aprovada da Biblioteca Universal de Prazeres Interrompidos. '+data['description']+' Grafia preservada, capa própria e contracapa sem texto. Distribuição gratuita, sem fins comerciais.\n\nFonte: '+data['source']['url']+'\n\nLeitura online e episódio do podcast: '+CANON+'livros/'+slug+'/\n')
  manifest={'editorialCaseId':case['id'],'slug':slug,'approvedDate':case['approvalDate'],'pdfPages':len(doc),'paragraphs':len(blocks),'onlineTextMatchesSource':True,'backCoverHasNoText':True,'downloads':downloads,'sourceSha256':data['provenance'],'podcastEpisode':episode}
  (ROOT/'scripts'/('publication-'+case['id']+'.json')).write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')

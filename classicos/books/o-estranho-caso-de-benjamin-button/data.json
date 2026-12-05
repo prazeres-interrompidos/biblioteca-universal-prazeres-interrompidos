@@ -1,0 +1,1426 @@
+{
+  "schemaVersion": 2,
+  "id": "o-estranho-caso-de-benjamin-button",
+  "editorialCaseId": "L019",
+  "approved": true,
+  "approvalDate": "2026-12-05",
+  "releaseTag": "classicos-o-estranho-caso-de-benjamin-button-v1",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-estranho-caso-de-benjamin-button-v1/",
+  "title": "The Curious Case of Benjamin Button",
+  "originalTitle": "O Estranho Caso de Benjamin Button",
+  "author": "F. Scott Fitzgerald",
+  "collection": "Contos",
+  "library": "Biblioteca Universal",
+  "language": "en",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "publishedDate": "2026-12-05",
+  "description": "O Estranho Caso de Benjamin Button, de F. Scott Fitzgerald. Texto original em inglês. Grafia da fonte preservada.",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "6695",
+    "url": "https://www.gutenberg.org/ebooks/6695",
+    "edition": "Tales of the Jazz Age",
+    "transcriptionCredits": "Steve Schulze, Charles Franks, the Online Distributed Proofreading Team and Henry Flower",
+    "lawUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475"
+  },
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "titlePage": {
+    "title": "The Curious Case of Benjamin Button",
+    "author": "F. Scott Fitzgerald",
+    "collection": "Contos",
+    "library": "Biblioteca Universal",
+    "genre": "Conto",
+    "publisher": "Prazeres Interrompidos",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "technical": [
+    "<i>The Curious Case of Benjamin Button</i> · F. Scott Fitzgerald",
+    "Edição digital: Prazeres Interrompidos, 2026.<br/>Biblioteca Universal · Contos.",
+    "Texto de <i>Tales of the Jazz Age</i>.<br/>Fonte: Project Gutenberg, eBook n.º 6695.<br/><a href=\"https://www.gutenberg.org/ebooks/6695\">www.gutenberg.org/ebooks/6695</a>",
+    "Transcrição e preparação da fonte: Steve Schulze, Charles Franks, the Online Distributed Proofreading Team and Henry Flower.",
+    "Grafia da fonte preservada. Edição de texto; ilustrações da edição de origem não reproduzidas.",
+    "Texto em domínio público em Portugal, segundo o prazo aplicável ao autor (<a href=\"https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475\">artigos 31.º e 38.º do CDADC</a>).",
+    "Capa e contracapa: ilustração criada com inteligência artificial.<br/>Distribuição gratuita e sem fins comerciais."
+  ],
+  "paragraphs": [
+    "<h3 class=\"nobreak\" id=\"THE_CURIOUS_CASE_OF_BENJAMIN_BUTTON\">THE CURIOUS CASE OF BENJAMIN BUTTON</h3>",
+    "<h4>I</h4>",
+    "<p>As long ago as 1860 it was the proper thing to be born at home. At\npresent, so I am told, the high gods of medicine have decreed that the\nfirst cries of the young shall be uttered upon the anaesthetic air of\na hospital, preferably a fashionable one. So young Mr. and Mrs. Roger\nButton were fifty years ahead of style when they decided, one day in\nthe summer of 1860, that their first baby should be born in a\nhospital. Whether this anachronism had any bearing upon the\nastonishing history I am about to set down will never be known.</p>",
+    "<p>I shall tell you what occurred, and let you judge for yourself.</p>",
+    "<p>The Roger Buttons held an enviable position, both social and\nfinancial, in ante-bellum Baltimore. They were related to the This\nFamily and the That Family, which, as every Southerner knew, entitled\nthem to membership in that enormous peerage which largely populated\nthe Confederacy. This was their first experience with the charming old\ncustom of having babies—Mr. Button was naturally nervous. He hoped it\nwould be a boy so that he could be sent to Yale College in\nConnecticut, at which institution Mr. Button himself had been known\nfor four years by the somewhat obvious nickname of “Cuff.”</p>",
+    "<p>On the September morning consecrated to the enormous event he arose\nnervously at six o’clock, dressed himself, adjusted an impeccable\nstock, and hurried forth through the streets of Baltimore to the\nhospital, to determine whether the darkness of the night had borne in\nnew life upon its bosom.</p>",
+    "<p>When he was approximately a hundred yards from the Maryland Private\nHospital for Ladies and Gentlemen he saw Doctor Keene, the family\nphysician, descending the front steps, rubbing his hands together with\na washing movement—as all doctors are required to do by the unwritten\nethics of their profession.</p>",
+    "<p>Mr. Roger Button, the president of Roger Button &amp; Co., Wholesale\nHardware, began to run toward Doctor Keene with much less dignity than\nwas expected from a Southern gentleman of that picturesque period.\n“Doctor Keene!” he called. “Oh, Doctor Keene!”</p>",
+    "<p>The doctor heard him, faced around, and stood waiting, a curious\nexpression settling on his harsh, medicinal face as Mr. Button drew\nnear.</p>",
+    "<p>“What happened?” demanded Mr. Button, as he came up in a gasping rush.\n“What was it? How is she? A boy? Who is it? What—”</p>",
+    "<p>“Talk sense!” said Doctor Keene sharply. He appeared somewhat\nirritated.</p>",
+    "<p>“Is the child born?” begged Mr. Button.</p>",
+    "<p>Doctor Keene frowned. “Why, yes, I suppose so—after a fashion.” Again\nhe threw a curious glance at Mr. Button.</p>",
+    "<p>“Is my wife all right?”</p>",
+    "<p>“Yes.”</p>",
+    "<p>“Is it a boy or a girl?”</p>",
+    "<p>“Here now!” cried Doctor Keene in a perfect passion of irritation,\n“I’ll ask you to go and see for yourself. Outrageous!” He snapped the\nlast word out in almost one syllable, then he turned away muttering:\n“Do you imagine a case like this will help my professional reputation?\nOne more would ruin me—ruin anybody.”</p>",
+    "<p>“What’s the matter?” demanded Mr. Button appalled. “Triplets?”</p>",
+    "<p>“No, not triplets!” answered the doctor cuttingly. “What’s more, you\ncan go and see for yourself. And get another doctor. I brought you\ninto the world, young man, and I’ve been physician to your family for\nforty years, but I’m through with you! I don’t want to see you or any\nof your relatives ever again! Good-bye!”</p>",
+    "<p>Then he turned sharply, and without another word climbed into his\nphaeton, which was waiting at the curbstone, and drove severely away.</p>",
+    "<p>Mr. Button stood there upon the sidewalk, stupefied and trembling from\nhead to foot. What horrible mishap had occurred? He had suddenly lost\nall desire to go into the Maryland Private Hospital for Ladies and\nGentlemen—it was with the greatest difficulty that, a moment later,\nhe forced himself to mount the steps and enter the front door.</p>",
+    "<p>A nurse was sitting behind a desk in the opaque gloom of the hall.\nSwallowing his shame, Mr. Button approached her.</p>",
+    "<p>“Good-morning,” she remarked, looking up at him pleasantly.</p>",
+    "<p>“Good-morning. I—I am Mr. Button.”</p>",
+    "<p>At this a look of utter terror spread itself over the girl’s face. She\nrose to her feet and seemed about to fly from the hall, restraining\nherself only with the most apparent difficulty.</p>",
+    "<p>“I want to see my child,” said Mr. Button.</p>",
+    "<p>The nurse gave a little scream. “Oh—of course!” she cried\nhysterically. “Upstairs. Right upstairs. Go—<i>up!</i>”</p>",
+    "<p>She pointed the direction, and Mr. Button, bathed in cool\nperspiration, turned falteringly, and began to mount to the second\nfloor. In the upper hall he addressed another nurse who approached\nhim, basin in hand. “I’m Mr. Button,” he managed to articulate. “I\nwant to see my——”</p>",
+    "<p>Clank! The basin clattered to the floor and rolled in the direction of\nthe stairs. Clank! Clank! It began a methodical descent as if sharing\nin the general terror which this gentleman provoked.</p>",
+    "<p>“I want to see my child!” Mr. Button almost shrieked. He was on the\nverge of collapse.</p>",
+    "<p>Clank! The basin reached the first floor. The nurse regained control\nof herself, and threw Mr. Button a look of hearty contempt.</p>",
+    "<p>“All <i>right</i>, Mr. Button,” she agreed in a hushed voice. “Very\n<i>well!</i> But if you <i>knew</i> what a state it’s put us all in this\nmorning! It’s perfectly outrageous! The hospital will never have\na ghost of a reputation after——”</p>",
+    "<p>“Hurry!” he cried hoarsely. “I can’t stand this!”</p>",
+    "<p>“Come this way, then, Mr. Button.”</p>",
+    "<p>He dragged himself after her. At the end of a long hall they reached a\nroom from which proceeded a variety of howls—indeed, a room which, in\nlater parlance, would have been known as the “crying-room.” They\nentered.</p>",
+    "<p>“Well,” gasped Mr. Button, “which is mine?”</p>",
+    "<p>“There!” said the nurse.</p>",
+    "<p>Mr. Button’s eyes followed her pointing finger, and this is what he\nsaw. Wrapped in a voluminous white blanket, and partly crammed into\none of the cribs, there sat an old man apparently about seventy years\nof age. His sparse hair was almost white, and from his chin dripped a\nlong smoke-coloured beard, which waved absurdly back and forth, fanned\nby the breeze coming in at the window. He looked up at Mr. Button with\ndim, faded eyes in which lurked a puzzled question.</p>",
+    "<p>“Am I mad?” thundered Mr. Button, his terror resolving into rage. “Is\nthis some ghastly hospital joke?</p>",
+    "<p>“It doesn’t seem like a joke to us,” replied the nurse severely. “And\nI don’t know whether you’re mad or not—but that is most certainly\nyour child.”</p>",
+    "<p>The cool perspiration redoubled on Mr. Button’s forehead. He closed\nhis eyes, and then, opening them, looked again. There was no\nmistake—he was gazing at a man of threescore and ten—a <i>baby</i>\nof threescore and ten, a baby whose feet hung over the sides of the\ncrib in which it was reposing.</p>",
+    "<p>The old man looked placidly from one to the other for a moment, and\nthen suddenly spoke in a cracked and ancient voice. “Are you my\nfather?” he demanded.</p>",
+    "<p>Mr. Button and the nurse started violently.</p>",
+    "<p>“Because if you are,” went on the old man querulously, “I wish you’d\nget me out of this place—or, at least, get them to put a comfortable\nrocker in here.”</p>",
+    "<p>“Where in God’s name did you come from? Who are you?” burst out Mr.\nButton frantically.</p>",
+    "<p>“I can’t tell you <i>exactly</i> who I am,” replied the querulous\nwhine, “because I’ve only been born a few hours—but my last name is\ncertainly Button.”</p>",
+    "<p>“You lie! You’re an impostor!”</p>",
+    "<p>The old man turned wearily to the nurse. “Nice way to welcome a\nnew-born child,” he complained in a weak voice. “Tell him he’s wrong,\nwhy don’t you?”</p>",
+    "<p>“You’re wrong, Mr. Button,” said the nurse severely. “This is your\nchild, and you’ll have to make the best of it. We’re going to ask you\nto take him home with you as soon as possible—some time to-day.”</p>",
+    "<p>“Home?” repeated Mr. Button incredulously.</p>",
+    "<p>“Yes, we can’t have him here. We really can’t, you know?”</p>",
+    "<p>“I’m right glad of it,” whined the old man. “This is a fine place to\nkeep a youngster of quiet tastes. With all this yelling and howling, I\nhaven’t been able to get a wink of sleep. I asked for something to\neat”—here his voice rose to a shrill note of protest—“and they\nbrought me a bottle of milk!”</p>",
+    "<p>Mr. Button, sank down upon a chair near his son and concealed his face\nin his hands. “My heavens!” he murmured, in an ecstasy of horror.\n“What will people say? What must I do?”</p>",
+    "<p>“You’ll have to take him home,” insisted the nurse—“immediately!”</p>",
+    "<p>A grotesque picture formed itself with dreadful clarity before the\neyes of the tortured man—a picture of himself walking through the\ncrowded streets of the city with this appalling apparition stalking by\nhis side.</p>",
+    "<p>“I can’t. I can’t,” he moaned.</p>",
+    "<p>People would stop to speak to him, and what was he going to say? He\nwould have to introduce this—this septuagenarian: “This is my son,\nborn early this morning.” And then the old man would gather his\nblanket around him and they would plod on, past the bustling stores,\nthe slave market—for a dark instant Mr. Button wished passionately\nthat his son was black—past the luxurious houses of the residential\ndistrict, past the home for the aged....</p>",
+    "<p>“Come! Pull yourself together,” commanded the nurse.</p>",
+    "<p>“See here,” the old man announced suddenly, “if you think I’m going to\nwalk home in this blanket, you’re entirely mistaken.”</p>",
+    "<p>“Babies always have blankets.”</p>",
+    "<p>With a malicious crackle the old man held up a small white swaddling\ngarment. “Look!” he quavered. “<i>This</i> is what they had ready for\nme.”</p>",
+    "<p>“Babies always wear those,” said the nurse primly.</p>",
+    "<p>“Well,” said the old man, “this baby’s not going to wear anything in\nabout two minutes. This blanket itches. They might at least have given\nme a sheet.”</p>",
+    "<p>“Keep it on! Keep it on!” said Mr. Button hurriedly. He turned to the\nnurse. “What’ll I do?”</p>",
+    "<p>“Go down town and buy your son some clothes.”</p>",
+    "<p>Mr. Button’s son’s voice followed him down into the hall: “And a\ncane, father. I want to have a cane.”</p>",
+    "<p>Mr. Button banged the outer door savagely....</p>",
+    "<h4>II</h4>",
+    "<p>“Good-morning,” Mr. Button said nervously, to the clerk in the\nChesapeake Dry Goods Company. “I want to buy some clothes for my\nchild.”</p>",
+    "<p>“How old is your child, sir?”</p>",
+    "<p>“About six hours,” answered Mr. Button, without due consideration.</p>",
+    "<p>“Babies’ supply department in the rear.”</p>",
+    "<p>“Why, I don’t think—I’m not sure that’s what I want. It’s—he’s an\nunusually large-size child. Exceptionally—ah large.”</p>",
+    "<p>“They have the largest child’s sizes.”</p>",
+    "<p>“Where is the boys’ department?” inquired Mr. Button, shifting his\nground desperately. He felt that the clerk must surely scent his\nshameful secret.</p>",
+    "<p>“Right here.”</p>",
+    "<p>“Well——” He hesitated. The notion of dressing his son in men’s\nclothes was repugnant to him. If, say, he could only find a very large\nboy’s suit, he might cut off that long and awful beard, dye the white\nhair brown, and thus manage to conceal the worst, and to retain\nsomething of his own self-respect—not to mention his position in\nBaltimore society.</p>",
+    "<p>But a frantic inspection of the boys’ department revealed no suits to\nfit the new-born Button. He blamed the store, of course—in such\ncases it is the thing to blame the store.</p>",
+    "<p>“How old did you say that boy of yours was?” demanded the clerk\ncuriously.</p>",
+    "<p>“He’s—sixteen.”</p>",
+    "<p>“Oh, I beg your pardon. I thought you said six <i>hours</i>. You’ll\nfind the youths’ department in the next aisle.”</p>",
+    "<p>Mr. Button turned miserably away. Then he stopped, brightened, and\npointed his finger toward a dressed dummy in the window display.\n“There!” he exclaimed. “I’ll take that suit, out there on the dummy.”</p>",
+    "<p>The clerk stared. “Why,” he protested, “that’s not a child’s suit. At\nleast it <i>is</i>, but it’s for fancy dress. You could wear it\nyourself!”</p>",
+    "<p>“Wrap it up,” insisted his customer nervously. “That’s what I want.”</p>",
+    "<p>The astonished clerk obeyed.</p>",
+    "<p>Back at the hospital Mr. Button entered the nursery and almost threw\nthe package at his son. “Here’s your clothes,” he snapped out.</p>",
+    "<p>The old man untied the package and viewed the contents with a\nquizzical eye.</p>",
+    "<p>“They look sort of funny to me,” he complained, “I don’t want to be\nmade a monkey of—”</p>",
+    "<p>“You’ve made a monkey of me!” retorted Mr. Button fiercely. “Never you\nmind how funny you look. Put them on—or I’ll—or I’ll <i>spank</i>\nyou.” He swallowed uneasily at the penultimate word, feeling\nnevertheless that it was the proper thing to say.</p>",
+    "<p>“All right, father”—this with a grotesque simulation of filial\nrespect—“you’ve lived longer; you know best. Just as you say.”</p>",
+    "<p>As before, the sound of the word “father” caused Mr. Button to start\nviolently.</p>",
+    "<p>“And hurry.”</p>",
+    "<p>“I’m hurrying, father.”</p>",
+    "<p>When his son was dressed Mr. Button regarded him with depression. The\ncostume consisted of dotted socks, pink pants, and a belted blouse\nwith a wide white collar. Over the latter waved the long whitish\nbeard, drooping almost to the waist. The effect was not good.</p>",
+    "<p>“Wait!”</p>",
+    "<p>Mr. Button seized a hospital shears and with three quick snaps\namputated a large section of the beard. But even with this improvement\nthe ensemble fell far short of perfection. The remaining brush of\nscraggly hair, the watery eyes, the ancient teeth, seemed oddly out of\ntone with the gaiety of the costume. Mr. Button, however, was\nobdurate—he held out his hand. “Come along!” he said sternly.</p>",
+    "<p>His son took the hand trustingly. “What are you going to call me,\ndad?” he quavered as they walked from the nursery—“just ‘baby’ for a\nwhile? till you think of a better name?”</p>",
+    "<p>Mr. Button grunted. “I don’t know,” he answered harshly. “I think\nwe’ll call you Methuselah.”</p>",
+    "<h4>III</h4>",
+    "<p>Even after the new addition to the Button family had had his hair cut\nshort and then dyed to a sparse unnatural black, had had his face\nshaved so close that it glistened, and had been attired in small-boy\nclothes made to order by a flabbergasted tailor, it was impossible for\nButton to ignore the fact that his son was a poor excuse for a first\nfamily baby. Despite his aged stoop, Benjamin Button—for it was by\nthis name they called him instead of by the appropriate but invidious\nMethuselah—was five feet eight inches tall. His clothes did not\nconceal this, nor did the clipping and dyeing of his eyebrows disguise\nthe fact that the eyes underneath were faded and watery and tired. In\nfact, the baby-nurse who had been engaged in advance left the house\nafter one look, in a state of considerable indignation.</p>",
+    "<p>But Mr. Button persisted in his unwavering purpose. Benjamin was a\nbaby, and a baby he should remain. At first he declared that if\nBenjamin didn’t like warm milk he could go without food altogether,\nbut he was finally prevailed upon to allow his son bread and butter,\nand even oatmeal by way of a compromise. One day he brought home a\nrattle and, giving it to Benjamin, insisted in no uncertain terms that\nhe should “play with it,” whereupon the old man took it with a weary\nexpression and could be heard jingling it obediently at intervals\nthroughout the day.</p>",
+    "<p>There can be no doubt, though, that the rattle bored him, and that he\nfound other and more soothing amusements when he was left alone. For\ninstance, Mr. Button discovered one day that during the preceding week\nhe had smoked more cigars than ever before—a phenomenon, which was\nexplained a few days later when, entering the nursery unexpectedly, he\nfound the room full of faint blue haze and Benjamin, with a guilty\nexpression on his face, trying to conceal the butt of a dark Havana.\nThis, of course, called for a severe spanking, but Mr. Button found\nthat he could not bring himself to administer it. He merely warned his\nson that he would “stunt his growth.”</p>",
+    "<p>Nevertheless he persisted in his attitude. He brought home lead\nsoldiers, he brought toy trains, he brought large pleasant animals\nmade of cotton, and, to perfect the illusion which he was\ncreating—for himself at least—he passionately demanded of the clerk\nin the toy-store whether “the paint would come off the pink duck if\nthe baby put it in his mouth.” But, despite all his father’s efforts,\nBenjamin refused to be interested. He would steal down the back stairs\nand return to the nursery with a volume of the Encyclopedia\nBritannica, over which he would pore through an afternoon, while his\ncotton cows and his Noah’s ark were left neglected on the floor.\nAgainst such a stubbornness Mr. Button’s efforts were of little avail.</p>",
+    "<p>The sensation created in Baltimore was, at first, prodigious. What the\nmishap would have cost the Buttons and their kinsfolk socially cannot\nbe determined, for the outbreak of the Civil War drew the city’s\nattention to other things. A few people who were unfailingly polite\nracked their brains for compliments to give to the parents—and\nfinally hit upon the ingenious device of declaring that the baby\nresembled his grandfather, a fact which, due to the standard state of\ndecay common to all men of seventy, could not be denied. Mr. and Mrs.\nRoger Button were not pleased, and Benjamin’s grandfather was\nfuriously insulted.</p>",
+    "<p>Benjamin, once he left the hospital, took life as he found it. Several\nsmall boys were brought to see him, and he spent a stiff-jointed\nafternoon trying to work up an interest in tops and marbles—he even\nmanaged, quite accidentally, to break a kitchen window with a stone\nfrom a sling shot, a feat which secretly delighted his father.</p>",
+    "<p>Thereafter Benjamin contrived to break something every day, but he did\nthese things only because they were expected of him, and because he\nwas by nature obliging.</p>",
+    "<p>When his grandfather’s initial antagonism wore off, Benjamin and that\ngentleman took enormous pleasure in one another’s company. They would\nsit for hours, these two, so far apart in age and experience, and,\nlike old cronies, discuss with tireless monotony the slow events of\nthe day. Benjamin felt more at ease in his grandfather’s presence than\nin his parents’—they seemed always somewhat in awe of him and,\ndespite the dictatorial authority they exercised over him, frequently\naddressed him as “Mr.”</p>",
+    "<p>He was as puzzled as any one else at the apparently advanced age of\nhis mind and body at birth. He read up on it in the medical journal,\nbut found that no such case had been previously recorded. At his\nfather’s urging he made an honest attempt to play with other boys, and\nfrequently he joined in the milder games—football shook him up too\nmuch, and he feared that in case of a fracture his ancient bones would\nrefuse to knit.</p>",
+    "<p>When he was five he was sent to kindergarten, where he was initiated into\nthe art of pasting green paper on orange paper, of weaving coloured\nmaps and manufacturing eternal cardboard necklaces. He was inclined to\ndrowse off to sleep in the middle of these tasks, a habit which both\nirritated and frightened his young teacher. To his relief she\ncomplained to his parents, and he was removed from the school. The\nRoger Buttons told their friends that they felt he was too young.</p>",
+    "<p>By the time he was twelve years old his parents had grown used to him.\nIndeed, so strong is the force of custom that they no longer felt that\nhe was different from any other child—except when some curious\nanomaly reminded them of the fact. But one day a few weeks after his\ntwelfth birthday, while looking in the mirror, Benjamin made, or\nthought he made, an astonishing discovery. Did his eyes deceive him,\nor had his hair turned in the dozen years of his life from white to\niron-gray under its concealing dye? Was the network of wrinkles on his\nface becoming less pronounced? Was his skin healthier and firmer, with\neven a touch of ruddy winter colour? He could not tell. He knew that\nhe no longer stooped, and that his physical condition had improved\nsince the early days of his life.</p>",
+    "<p>“Can it be——?” he thought to himself, or, rather, scarcely dared to\nthink.</p>",
+    "<p>He went to his father. “I am grown,” he announced determinedly. “I\nwant to put on long trousers.”</p>",
+    "<p>His father hesitated. “Well,” he said finally, “I don’t know. Fourteen\nis the age for putting on long trousers—and you are only twelve.”</p>",
+    "<p>“But you’ll have to admit,” protested Benjamin, “that I’m big for my\nage.”</p>",
+    "<p>His father looked at him with illusory speculation. “Oh, I’m not so\nsure of that,” he said. “I was as big as you when I was twelve.”</p>",
+    "<p>This was not true—it was all part of Roger Button’s silent agreement\nwith himself to believe in his son’s normality.</p>",
+    "<p>Finally a compromise was reached. Benjamin was to continue to dye his\nhair. He was to make a better attempt to play with boys of his own\nage. He was not to wear his spectacles or carry a cane in the street.\nIn return for these concessions he was allowed his first suit of long\ntrousers....</p>",
+    "<h4>IV</h4>",
+    "<p>Of the life of Benjamin Button between his twelfth and twenty-first\nyear I intend to say little. Suffice to record that they were years of\nnormal ungrowth. When Benjamin was eighteen he was erect as a man of\nfifty; he had more hair and it was of a dark gray; his step was firm,\nhis voice had lost its cracked quaver and descended to a healthy\nbaritone. So his father sent him up to Connecticut to take\nexaminations for entrance to Yale College. Benjamin passed his\nexamination and became a member of the freshman class.</p>",
+    "<p>On the third day following his matriculation he received a\nnotification from Mr. Hart, the college registrar, to call at his\noffice and arrange his schedule. Benjamin, glancing in the mirror,\ndecided that his hair needed a new application of its brown dye, but\nan anxious inspection of his bureau drawer disclosed that the dye\nbottle was not there. Then he remembered—he had emptied it the day\nbefore and thrown it away.</p>",
+    "<p>He was in a dilemma. He was due at the registrar’s in five minutes.\nThere seemed to be no help for it—he must go as he was. He did.</p>",
+    "<p>“Good-morning,” said the registrar politely. “You’ve come to inquire\nabout your son.”</p>",
+    "<p>“Why, as a matter of fact, my name’s Button——” began Benjamin, but\nMr. Hart cut him off.</p>",
+    "<p>“I’m very glad to meet you, Mr. Button. I’m expecting your son here\nany minute.”</p>",
+    "<p>“That’s me!” burst out Benjamin. “I’m a freshman.”</p>",
+    "<p>“What!”</p>",
+    "<p>“I’m a freshman.”</p>",
+    "<p>“Surely you’re joking.”</p>",
+    "<p>“Not at all.”</p>",
+    "<p>The registrar frowned and glanced at a card before him. “Why, I have\nMr. Benjamin Button’s age down here as eighteen.”</p>",
+    "<p>“That’s my age,” asserted Benjamin, flushing slightly.</p>",
+    "<p>The registrar eyed him wearily. “Now surely, Mr. Button, you don’t\nexpect me to believe that.”</p>",
+    "<p>Benjamin smiled wearily. “I am eighteen,” he repeated.</p>",
+    "<p>The registrar pointed sternly to the door. “Get out,” he said. “Get\nout of college and get out of town. You are a dangerous lunatic.”</p>",
+    "<p>“I am eighteen.”</p>",
+    "<p>Mr. Hart opened the door. “The idea!” he shouted. “A man of your age\ntrying to enter here as a freshman. Eighteen years old, are you? Well,\nI’ll give you eighteen minutes to get out of town.”</p>",
+    "<p>Benjamin Button walked with dignity from the room, and half a dozen\nundergraduates, who were waiting in the hall, followed him curiously\nwith their eyes. When he had gone a little way he turned around, faced\nthe infuriated registrar, who was still standing in the door-way, and\nrepeated in a firm voice: “I am eighteen years old.”</p>",
+    "<p>To a chorus of titters which went up from the group of undergraduates,\nBenjamin walked away.</p>",
+    "<p>But he was not fated to escape so easily. On his melancholy walk to\nthe railroad station he found that he was being followed by a group,\nthen by a swarm, and finally by a dense mass of undergraduates. The\nword had gone around that a lunatic had passed the entrance\nexaminations for Yale and attempted to palm himself off as a youth of\neighteen. A fever of excitement permeated the college. Men ran hatless\nout of classes, the football team abandoned its practice and joined\nthe mob, professors’ wives with bonnets awry and bustles out of\nposition, ran shouting after the procession, from which proceeded a\ncontinual succession of remarks aimed at the tender sensibilities of\nBenjamin Button.</p>",
+    "<p>“He must be the wandering Jew!”</p>",
+    "<p>“He ought to go to prep school at his age!”</p>",
+    "<p>“Look at the infant prodigy!”</p>",
+    "<p>“He thought this was the old men’s home.”</p>",
+    "<p>“Go up to Harvard!”</p>",
+    "<p>Benjamin increased his gait, and soon he was running. He would show\nthem! He <i>would</i> go to Harvard, and then they would regret these\nill-considered taunts!</p>",
+    "<p>Safely on board the train for Baltimore, he put his head from the\nwindow. “You’ll regret this!” he shouted.</p>",
+    "<p>“Ha-ha!” the undergraduates laughed. “Ha-ha-ha!” It was the biggest\nmistake that Yale College had ever made....</p>",
+    "<h4>V</h4>",
+    "<p>In 1880 Benjamin Button was twenty years old, and he signalised his\nbirthday by going to work for his father in Roger Button &amp; Co.,\nWholesale Hardware. It was in that same year that he began “going out\nsocially”—that is, his father insisted on taking him to several\nfashionable dances. Roger Button was now fifty, and he and his son\nwere more and more companionable—in fact, since Benjamin had ceased\nto dye his hair (which was still grayish) they appeared about the same\nage, and could have passed for brothers.</p>",
+    "<p>One night in August they got into the phaeton attired in their\nfull-dress suits and drove out to a dance at the Shevlins’ country\nhouse, situated just outside of Baltimore. It was a gorgeous evening.\nA full moon drenched the road to the lustreless colour of platinum,\nand late-blooming harvest flowers breathed into the motionless air\naromas that were like low, half-heard laughter. The open country,\ncarpeted for rods around with bright wheat, was translucent as in the\nday. It was almost impossible not to be affected by the sheer beauty\nof the sky—almost.</p>",
+    "<p>“There’s a great future in the dry-goods business,” Roger Button was\nsaying. He was not a spiritual man—his aesthetic sense was\nrudimentary.</p>",
+    "<p>“Old fellows like me can’t learn new tricks,” he observed profoundly.\n“It’s you youngsters with energy and vitality that have the great\nfuture before you.”</p>",
+    "<p>Far up the road the lights of the Shevlins’ country house drifted into\nview, and presently there was a sighing sound that crept persistently\ntoward them—it might have been the fine plaint of violins or the\nrustle of the silver wheat under the moon.</p>",
+    "<p>They pulled up behind a handsome brougham whose passengers were\ndisembarking at the door. A lady got out, then an elderly gentleman,\nthen another young lady, beautiful as sin. Benjamin started; an almost\nchemical change seemed to dissolve and recompose the very elements of\nhis body. A rigour passed over him, blood rose into his cheeks, his\nforehead, and there was a steady thumping in his ears. It was first\nlove.</p>",
+    "<p>The girl was slender and frail, with hair that was ashen under the\nmoon and honey-coloured under the sputtering gas-lamps of the porch.\nOver her shoulders was thrown a Spanish mantilla of softest yellow,\nbutterflied in black; her feet were glittering buttons at the hem of\nher bustled dress.</p>",
+    "<p>Roger Button leaned over to his son. “That,” he said, “is young\nHildegarde Moncrief, the daughter of General Moncrief.”</p>",
+    "<p>Benjamin nodded coldly. “Pretty little thing,” he said indifferently.\nBut when the negro boy had led the buggy away, he added: “Dad, you\nmight introduce me to her.”</p>",
+    "<p>They approached a group, of which Miss Moncrief was the centre. Reared\nin the old tradition, she curtsied low before Benjamin. Yes, he might\nhave a dance. He thanked her and walked away—staggered away.</p>",
+    "<p>The interval until the time for his turn should arrive dragged itself\nout interminably. He stood close to the wall, silent, inscrutable,\nwatching with murderous eyes the young bloods of Baltimore as they\neddied around Hildegarde Moncrief, passionate admiration in their\nfaces. How obnoxious they seemed to Benjamin; how intolerably rosy!\nTheir curling brown whiskers aroused in him a feeling equivalent to\nindigestion.</p>",
+    "<p>But when his own time came, and he drifted with her out upon the\nchanging floor to the music of the latest waltz from Paris, his\njealousies and anxieties melted from him like a mantle of snow. Blind\nwith enchantment, he felt that life was just beginning.</p>",
+    "<p>“You and your brother got here just as we did, didn’t you?” asked\nHildegarde, looking up at him with eyes that were like bright blue\nenamel.</p>",
+    "<p>Benjamin hesitated. If she took him for his father’s brother, would it\nbe best to enlighten her? He remembered his experience at Yale, so he\ndecided against it. It would be rude to contradict a lady; it would be\ncriminal to mar this exquisite occasion with the grotesque story of\nhis origin. Later, perhaps. So he nodded, smiled, listened, was happy.</p>",
+    "<p>“I like men of your age,” Hildegarde told him. “Young boys are so\nidiotic. They tell me how much champagne they drink at college, and\nhow much money they lose playing cards. Men of your age know how to\nappreciate women.”</p>",
+    "<p>Benjamin felt himself on the verge of a proposal—with an effort he\nchoked back the impulse. “You’re just the romantic age,” she\ncontinued—“fifty. Twenty-five is too worldly-wise; thirty is apt to be\npale from overwork; forty is the age of long stories that take a whole\ncigar to tell; sixty is—oh, sixty is too near seventy; but fifty is\nthe mellow age. I love fifty.”</p>",
+    "<p>Fifty seemed to Benjamin a glorious age. He longed passionately to be\nfifty.</p>",
+    "<p>“I’ve always said,” went on Hildegarde, “that I’d rather marry a man\nof fifty and be taken care of than marry a man of thirty and take care\nof <i>him</i>.”</p>",
+    "<p>For Benjamin the rest of the evening was bathed in a honey-coloured\nmist. Hildegarde gave him two more dances, and they discovered that\nthey were marvellously in accord on all the questions of the day. She\nwas to go driving with him on the following Sunday, and then they\nwould discuss all these questions further.</p>",
+    "<p>Going home in the phaeton just before the crack of dawn, when the\nfirst bees were humming and the fading moon glimmered in the cool dew,\nBenjamin knew vaguely that his father was discussing wholesale\nhardware.</p>",
+    "<p>“.... And what do you think should merit our biggest attention after\nhammers and nails?” the elder Button was saying.</p>",
+    "<p>“Love,” replied Benjamin absent-mindedly.</p>",
+    "<p>“Lugs?” exclaimed Roger Button, “Why, I’ve just covered the question\nof lugs.”</p>",
+    "<p>Benjamin regarded him with dazed eyes just as the eastern sky was\nsuddenly cracked with light, and an oriole yawned piercingly in the\nquickening trees...</p>",
+    "<h4>VI</h4>",
+    "<p>When, six months later, the engagement of Miss Hildegarde Moncrief to\nMr. Benjamin Button was made known (I say “made known,” for General\nMoncrief declared he would rather fall upon his sword than announce\nit), the excitement in Baltimore society reached a feverish pitch. The\nalmost forgotten story of Benjamin’s birth was remembered and sent out\nupon the winds of scandal in picaresque and incredible forms. It was\nsaid that Benjamin was really the father of Roger Button, that he was\nhis brother who had been in prison for forty years, that he was John\nWilkes Booth in disguise—and, finally, that he had two small conical\nhorns sprouting from his head.</p>",
+    "<p>The Sunday supplements of the New York papers played up the case with\nfascinating sketches which showed the head of Benjamin Button attached\nto a fish, to a snake, and, finally, to a body of solid brass. He\nbecame known, journalistically, as the Mystery Man of Maryland. But\nthe true story, as is usually the case, had a very small circulation.</p>",
+    "<p>However, every one agreed with General Moncrief that it was “criminal”\nfor a lovely girl who could have married any beau in Baltimore to\nthrow herself into the arms of a man who was assuredly fifty. In vain\nMr. Roger Button published his son’s birth certificate in large type in\nthe Baltimore <i>Blaze</i>. No one believed it. You had only to look\nat Benjamin and see.</p>",
+    "<p>On the part of the two people most concerned there was no wavering. So\nmany of the stories about her fiancé were false that Hildegarde\nrefused stubbornly to believe even the true one. In vain General\nMoncrief pointed out to her the high mortality among men of fifty—or,\nat least, among men who looked fifty; in vain he told her of the\ninstability of the wholesale hardware business. Hildegarde had chosen\nto marry for mellowness, and marry she did....</p>",
+    "<h4>VII</h4>",
+    "<p>In one particular, at least, the friends of Hildegarde Moncrief were\nmistaken. The wholesale hardware business prospered amazingly. In the\nfifteen years between Benjamin Button’s marriage in 1880 and his\nfather’s retirement in 1895, the family fortune was doubled—and this\nwas due largely to the younger member of the firm.</p>",
+    "<p>Needless to say, Baltimore eventually received the couple to its\nbosom. Even old General Moncrief became reconciled to his son-in-law\nwhen Benjamin gave him the money to bring out his <i>History of the\nCivil War</i> in twenty volumes, which had been refused by nine\nprominent publishers.</p>",
+    "<p>In Benjamin himself fifteen years had wrought many changes. It seemed\nto him that the blood flowed with new vigour through his veins. It\nbegan to be a pleasure to rise in the morning, to walk with an active\nstep along the busy, sunny street, to work untiringly with his\nshipments of hammers and his cargoes of nails. It was in 1890 that he\nexecuted his famous business coup: he brought up the suggestion that\n<i>all nails used in nailing up the boxes in which nails are shipped\nare the property of the shippee</i>, a proposal which became a\nstatute, was approved by Chief Justice Fossile, and saved Roger Button\nand Company, Wholesale Hardware, more than <i>six hundred nails every\nyear</i>.</p>",
+    "<p>In addition, Benjamin discovered that he was becoming more and more\nattracted by the gay side of life. It was typical of his growing\nenthusiasm for pleasure that he was the first man in the city of\nBaltimore to own and run an automobile. Meeting him on the street, his\ncontemporaries would stare enviously at the picture he made of health\nand vitality.</p>",
+    "<p>“He seems to grow younger every year,” they would remark. And if old\nRoger Button, now sixty-five years old, had failed at first to give a\nproper welcome to his son he atoned at last by bestowing on him what\namounted to adulation.</p>",
+    "<p>And here we come to an unpleasant subject which it will be well to\npass over as quickly as possible. There was only one thing that\nworried Benjamin Button; his wife had ceased to attract him.</p>",
+    "<p>At that time Hildegarde was a woman of thirty-five, with a son,\nRoscoe, fourteen years old. In the early days of their marriage\nBenjamin had worshipped her. But, as the years passed, her\nhoney-coloured hair became an unexciting brown, the blue enamel of her\neyes assumed the aspect of cheap crockery—moreover, and, most of all,\nshe had become too settled in her ways, too placid, too content, too\nanaemic in her excitements, and too sober in her taste. As a bride it\nhad been she who had “dragged” Benjamin to dances and dinners—now\nconditions were reversed. She went out socially with him, but without\nenthusiasm, devoured already by that eternal inertia which comes to\nlive with each of us one day and stays with us to the end.</p>",
+    "<p>Benjamin’s discontent waxed stronger. At the outbreak of the\nSpanish-American War in 1898 his home had for him so little charm that\nhe decided to join the army. With his business influence he obtained a\ncommission as captain, and proved so adaptable to the work that he was\nmade a major, and finally a lieutenant-colonel just in time to\nparticipate in the celebrated charge up San Juan Hill. He was slightly\nwounded, and received a medal.</p>",
+    "<p>Benjamin had become so attached to the activity and excitement of\narmy life that he regretted to give it up, but his business required\nattention, so he resigned his commission and came home. He was met at\nthe station by a brass band and escorted to his house.</p>",
+    "<h4>VIII</h4>",
+    "<p>Hildegarde, waving a large silk flag, greeted him on the porch, and\neven as he kissed her he felt with a sinking of the heart that these\nthree years had taken their toll. She was a woman of forty now, with a\nfaint skirmish line of gray hairs in her head. The sight depressed\nhim.</p>",
+    "<p>Up in his room he saw his reflection in the familiar mirror—he went\ncloser and examined his own face with anxiety, comparing it after a\nmoment with a photograph of himself in uniform taken just before the\nwar.</p>",
+    "<p>“Good Lord!” he said aloud. The process was continuing. There was no\ndoubt of it—he looked now like a man of thirty. Instead of being\ndelighted, he was uneasy—he was growing younger. He had hitherto\nhoped that once he reached a bodily age equivalent to his age in\nyears, the grotesque phenomenon which had marked his birth would cease\nto function. He shuddered. His destiny seemed to him awful,\nincredible.</p>",
+    "<p>When he came downstairs Hildegarde was waiting for him. She appeared\nannoyed, and he wondered if she had at last discovered that there was\nsomething amiss. It was with an effort to relieve the tension between\nthem that he broached the matter at dinner in what he considered a\ndelicate way.</p>",
+    "<p>“Well,” he remarked lightly, “everybody says I look younger than\never.”</p>",
+    "<p>Hildegarde regarded him with scorn. She sniffed. “Do you think it’s\nanything to boast about?”</p>",
+    "<p>“I’m not boasting,” he asserted uncomfortably. She sniffed again. “The\nidea,” she said, and after a moment: “I should think you’d have enough\npride to stop it.”</p>",
+    "<p>“How can I?” he demanded.</p>",
+    "<p>“I’m not going to argue with you,” she retorted. “But there’s a right\nway of doing things and a wrong way. If you’ve made up your mind to be\ndifferent from everybody else, I don’t suppose I can stop you, but I\nreally don’t think it’s very considerate.”</p>",
+    "<p>“But, Hildegarde, I can’t help it.”</p>",
+    "<p>“You can too. You’re simply stubborn. You think you don’t want to be\nlike any one else. You always have been that way, and you always will\nbe. But just think how it would be if every one else looked at things\nas you do—what would the world be like?”</p>",
+    "<p>As this was an inane and unanswerable argument Benjamin made no reply,\nand from that time on a chasm began to widen between them. He wondered\nwhat possible fascination she had ever exercised over him.</p>",
+    "<p>To add to the breach, he found, as the new century gathered headway,\nthat his thirst for gaiety grew stronger. Never a party of any kind in\nthe city of Baltimore but he was there, dancing with the prettiest of\nthe young married women, chatting with the most popular of the\ndébutantes, and finding their company charming, while his wife, a\ndowager of evil omen, sat among the chaperons, now in haughty\ndisapproval, and now following him with solemn, puzzled, and\nreproachful eyes.</p>",
+    "<p>“Look!” people would remark. “What a pity! A young fellow that age\ntied to a woman of forty-five. He must be twenty years younger than\nhis wife.” They had forgotten—as people inevitably forget—that back\nin 1880 their mammas and papas had also remarked about this same\nill-matched pair.</p>",
+    "<p>Benjamin’s growing unhappiness at home was compensated for by his many\nnew interests. He took up golf and made a great success of it. He went\nin for dancing: in 1906 he was an expert at “The Boston,” and in 1908\nhe was considered proficient at the “Maxine,” while in 1909 his\n“Castle Walk” was the envy of every young man in town.</p>",
+    "<p>His social activities, of course, interfered to some extent with his\nbusiness, but then he had worked hard at wholesale hardware for\ntwenty-five years and felt that he could soon hand it on to his son,\nRoscoe, who had recently graduated from Harvard.</p>",
+    "<p>He and his son were, in fact, often mistaken for each other. This\npleased Benjamin—he soon forgot the insidious fear which had come\nover him on his return from the Spanish-American War, and grew to take\na naïve pleasure in his appearance. There was only one fly in the\ndelicious ointment—he hated to appear in public with his wife.\nHildegarde was almost fifty, and the sight of her made him feel\nabsurd....</p>",
+    "<h4>IX</h4>",
+    "<p>One September day in 1910—a few years after Roger Button &amp; Co.,\nWholesale Hardware, had been handed over to young Roscoe Button—a\nman, apparently about twenty years old, entered himself as a freshman\nat Harvard University in Cambridge. He did not make the mistake of\nannouncing that he would never see fifty again, nor did he mention the\nfact that his son had been graduated from the same institution ten\nyears before.</p>",
+    "<p>He was admitted, and almost immediately attained a prominent position\nin the class, partly because he seemed a little older than the other\nfreshmen, whose average age was about eighteen.</p>",
+    "<p>But his success was largely due to the fact that in the football game\nwith Yale he played so brilliantly, with so much dash and with such a\ncold, remorseless anger that he scored seven touchdowns and fourteen\nfield goals for Harvard, and caused one entire eleven of Yale men to\nbe carried singly from the field, unconscious. He was the most\ncelebrated man in college.</p>",
+    "<p>Strange to say, in his third or junior year he was scarcely able to\n“make” the team. The coaches said that he had lost weight, and it\nseemed to the more observant among them that he was not quite as tall\nas before. He made no touchdowns—indeed, he was retained on the team\nchiefly in hope that his enormous reputation would bring terror and\ndisorganisation to the Yale team.</p>",
+    "<p>In his senior year he did not make the team at all. He had grown so\nslight and frail that one day he was taken by some sophomores for a\nfreshman, an incident which humiliated him terribly. He became known\nas something of a prodigy—a senior who was surely no more than\nsixteen—and he was often shocked at the worldliness of some of his\nclassmates. His studies seemed harder to him—he felt that they were\ntoo advanced. He had heard his classmates speak of St. Midas’s, the\nfamous preparatory school, at which so many of them had prepared for\ncollege, and he determined after his graduation to enter himself at\nSt. Midas’s, where the sheltered life among boys his own size would be\nmore congenial to him.</p>",
+    "<p>Upon his graduation in 1914 he went home to Baltimore with his Harvard\ndiploma in his pocket. Hildegarde was now residing in Italy, so\nBenjamin went to live with his son, Roscoe. But though he was welcomed\nin a general way there was obviously no heartiness in Roscoe’s feeling\ntoward him—there was even perceptible a tendency on his son’s part to\nthink that Benjamin, as he moped about the house in adolescent\nmooniness, was somewhat in the way. Roscoe was married now and\nprominent in Baltimore life, and he wanted no scandal to creep out in\nconnection with his family.</p>",
+    "<p>Benjamin, no longer <i>persona grata</i> with the débutantes and\nyounger college set, found himself left much alone, except for the\ncompanionship of three or four fifteen-year-old boys in the\nneighbourhood. His idea of going to St. Midas’s school recurred to\nhim.</p>",
+    "<p>“Say,” he said to Roscoe one day, “I’ve told you over and over that I\nwant to go to prep school.”</p>",
+    "<p>“Well, go, then,” replied Roscoe shortly. The matter was distasteful\nto him, and he wished to avoid a discussion.</p>",
+    "<p>“I can’t go alone,” said Benjamin helplessly. “You’ll have to enter me\nand take me up there.”</p>",
+    "<p>“I haven’t got time,” declared Roscoe abruptly. His eyes narrowed and\nhe looked uneasily at his father. “As a matter of fact,” he added,\n“you’d better not go on with this business much longer. You better\npull up short. You better—you better”—he paused and his face\ncrimsoned as he sought for words—“you better turn right around and\nstart back the other way. This has gone too far to be a joke. It isn’t\nfunny any longer. You—you behave yourself!”</p>",
+    "<p>Benjamin looked at him, on the verge of tears.</p>",
+    "<p>“And another thing,” continued Roscoe, “when visitors are in the house\nI want you to call me ‘Uncle’—not ‘Roscoe,’ but ‘Uncle,’ do you\nunderstand? It looks absurd for a boy of fifteen to call me by my\nfirst name. Perhaps you’d better call me ‘Uncle’ <i>all</i> the time,\nso you’ll get used to it.”</p>",
+    "<p>With a harsh look at his father, Roscoe turned away....</p>",
+    "<h4>X</h4>",
+    "<p>At the termination of this interview, Benjamin wandered dismally\nupstairs and stared at himself in the mirror. He had not shaved for\nthree months, but he could find nothing on his face but a faint white\ndown with which it seemed unnecessary to meddle. When he had first\ncome home from Harvard, Roscoe had approached him with the proposition\nthat he should wear eye-glasses and imitation whiskers glued to his\ncheeks, and it had seemed for a moment that the farce of his early\nyears was to be repeated. But whiskers had itched and made him\nashamed. He wept and Roscoe had reluctantly relented.</p>",
+    "<p>Benjamin opened a book of boys’ stories, <i>The Boy Scouts in Bimini\nBay</i>, and began to read. But he found himself thinking persistently\nabout the war. America had joined the Allied cause during the\npreceding month, and Benjamin wanted to enlist, but, alas, sixteen was\nthe minimum age, and he did not look that old. His true age, which was\nfifty-seven, would have disqualified him, anyway.</p>",
+    "<p>There was a knock at his door, and the butler appeared with a letter\nbearing a large official legend in the corner and addressed to Mr.\nBenjamin Button. Benjamin tore it open eagerly, and read the enclosure\nwith delight. It informed him that many reserve officers who had\nserved in the Spanish-American War were being called back into service\nwith a higher rank, and it enclosed his commission as brigadier-general\nin the United States army with orders to report immediately.</p>",
+    "<p>Benjamin jumped to his feet fairly quivering with enthusiasm. This was\nwhat he had wanted. He seized his cap, and ten minutes later he had\nentered a large tailoring establishment on Charles Street, and asked\nin his uncertain treble to be measured for a uniform.</p>",
+    "<p>“Want to play soldier, sonny?” demanded a clerk casually.</p>",
+    "<p>Benjamin flushed. “Say! Never mind what I want!” he retorted angrily.\n“My name’s Button and I live on Mt. Vernon Place, so you know I’m good\nfor it.”</p>",
+    "<p>“Well,” admitted the clerk hesitantly, “if you’re not, I guess your\ndaddy is, all right.”</p>",
+    "<p>Benjamin was measured, and a week later his uniform was completed. He\nhad difficulty in obtaining the proper general’s insignia because the\ndealer kept insisting to Benjamin that a nice V.W.C.A. badge would\nlook just as well and be much more fun to play with.</p>",
+    "<p>Saying nothing to Roscoe, he left the house one night and proceeded by\ntrain to Camp Mosby, in South Carolina, where he was to command an\ninfantry brigade. On a sultry April day he approached the entrance to\nthe camp, paid off the taxicab which had brought him from the station,\nand turned to the sentry on guard.</p>",
+    "<p>“Get some one to handle my luggage!” he said briskly.</p>",
+    "<p>The sentry eyed him reproachfully. “Say,” he remarked, “where you\ngoin’ with the general’s duds, sonny?”</p>",
+    "<p>Benjamin, veteran of the Spanish-American War, whirled upon him with\nfire in his eye, but with, alas, a changing treble voice.</p>",
+    "<p>“Come to attention!” he tried to thunder; he paused for breath—then\nsuddenly he saw the sentry snap his heels together and bring his rifle\nto the present. Benjamin concealed a smile of gratification, but when\nhe glanced around his smile faded. It was not he who had inspired\nobedience, but an imposing artillery colonel who was approaching on\nhorseback.</p>",
+    "<p>“Colonel!” called Benjamin shrilly.</p>",
+    "<p>The colonel came up, drew rein, and looked coolly down at him with a\ntwinkle in his eyes. “Whose little boy are you?” he demanded kindly.</p>",
+    "<p>“I’ll soon darn well show you whose little boy I am!” retorted\nBenjamin in a ferocious voice. “Get down off that horse!”</p>",
+    "<p>The colonel roared with laughter.</p>",
+    "<p>“You want him, eh, general?”</p>",
+    "<p>“Here!” cried Benjamin desperately. “Read this.” And he thrust his\ncommission toward the colonel.</p>",
+    "<p>The colonel read it, his eyes popping from their sockets.</p>",
+    "<p>“Where’d you get this?” he demanded, slipping the\ndocument into his own pocket.</p>",
+    "<p>“I got it from the Government, as you’ll\nsoon find out!”</p>",
+    "<p>“You come along with me,” said the colonel with a\npeculiar look. “We’ll go up to headquarters and talk this over. Come\nalong.”</p>",
+    "<p>The colonel turned and began walking his horse in the\ndirection of headquarters. There was nothing for Benjamin to do but\nfollow with as much dignity as possible—meanwhile promising himself a\nstern revenge.</p>",
+    "<p>But this revenge did not materialise. Two days later,\nhowever, his son Roscoe materialised from Baltimore, hot and cross\nfrom a hasty trip, and escorted the weeping general, <i>sans</i>\nuniform, back to his home.</p>",
+    "<h4>XI</h4>",
+    "<p>In 1920 Roscoe Button’s first child was born. During the attendant\nfestivities, however, no one thought it “the thing” to mention, that\nthe little grubby boy, apparently about ten years of age who played\naround the house with lead soldiers and a miniature circus, was the\nnew baby’s own grandfather.</p>",
+    "<p>No one disliked the little boy whose fresh, cheerful face was crossed\nwith just a hint of sadness, but to Roscoe Button his presence was a\nsource of torment. In the idiom of his generation Roscoe did not\nconsider the matter “efficient.” It seemed to him that his father, in\nrefusing to look sixty, had not behaved like a “red-blooded\nhe-man”—this was Roscoe’s favourite expression—but in a curious and\nperverse manner. Indeed, to think about the matter for as much as a\nhalf an hour drove him to the edge of insanity. Roscoe believed that\n“live wires” should keep young, but carrying it out on such a scale\nwas—was—was inefficient. And there Roscoe rested.</p>",
+    "<p>Five years later Roscoe’s little boy had grown old enough to play\nchildish games with little Benjamin under the supervision of the same\nnurse. Roscoe took them both to kindergarten on the same day, and\nBenjamin found that playing with little strips of coloured paper,\nmaking mats and chains and curious and beautiful designs, was the most\nfascinating game in the world. Once he was bad and had to stand in the\ncorner—then he cried—but for the most part there were gay hours in\nthe cheerful room, with the sunlight coming in the windows and Miss\nBailey’s kind hand resting for a moment now and then in his tousled\nhair.</p>",
+    "<p>Roscoe’s son moved up into the first grade after a year, but Benjamin\nstayed on in the kindergarten. He was very happy. Sometimes when other\ntots talked about what they would do when they grew up a shadow would\ncross his little face as if in a dim, childish way he realised that\nthose were things in which he was never to share.</p>",
+    "<p>The days flowed on in monotonous content. He went back a third year to\nthe kindergarten, but he was too little now to understand what the\nbright shining strips of paper were for. He cried because the other\nboys were bigger than he, and he was afraid of them. The teacher\ntalked to him, but though he tried to understand he could not\nunderstand at all.</p>",
+    "<p>He was taken from the kindergarten. His nurse, Nana, in her starched\ngingham dress, became the centre of his tiny world. On bright days\nthey walked in the park; Nana would point at a great gray monster and\nsay “elephant,” and Benjamin would say it after her, and when he was\nbeing undressed for bed that night he would say it over and over aloud\nto her: “Elyphant, elyphant, elyphant.” Sometimes Nana let him jump on\nthe bed, which was fun, because if you sat down exactly right it would\nbounce you up on your feet again, and if you said “Ah” for a long time\nwhile you jumped you got a very pleasing broken vocal effect.</p>",
+    "<p>He loved to take a big cane from the hat-rack and go around hitting\nchairs and tables with it and saying: “Fight, fight, fight.” When\nthere were people there the old ladies would cluck at him, which\ninterested him, and the young ladies would try to kiss him, which he\nsubmitted to with mild boredom. And when the long day was done at five\no’clock he would go upstairs with Nana and be fed on oatmeal and nice\nsoft mushy foods with a spoon.</p>",
+    "<p>There were no troublesome memories in his childish sleep; no token\ncame to him of his brave days at college, of the glittering years when\nhe flustered the hearts of many girls. There were only the white, safe\nwalls of his crib and Nana and a man who came to see him sometimes,\nand a great big orange ball that Nana pointed at just before his\ntwilight bed hour and called “sun.” When the sun went his eyes were\nsleepy—there were no dreams, no dreams to haunt him.</p>",
+    "<p>The past—the wild charge at the head of his men up San Juan Hill; the\nfirst years of his marriage when he worked late into the summer dusk\ndown in the busy city for young Hildegarde whom he loved; the days\nbefore that when he sat smoking far into the night in the gloomy old\nButton house on Monroe Street with his grandfather-all these had faded\nlike unsubstantial dreams from his mind as though they had never been.\nHe did not remember.</p>",
+    "<p>He did not remember clearly whether the milk was warm or cool at his\nlast feeding or how the days passed—there was only his crib and\nNana’s familiar presence. And then he remembered nothing. When he was\nhungry he cried—that was all. Through the noons and nights he\nbreathed and over him there were soft mumblings and murmurings that he\nscarcely heard, and faintly differentiated smells, and light and\ndarkness.</p>",
+    "<p>Then it was all dark, and his white crib and the dim faces that moved\nabove him, and the warm sweet aroma of the milk, faded out altogether\nfrom his mind.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "THE CURIOUS CASE OF BENJAMIN BUTTON"
+    },
+    {
+      "paragraph": 1,
+      "title": "I"
+    },
+    {
+      "paragraph": 67,
+      "title": "II"
+    },
+    {
+      "paragraph": 98,
+      "title": "III"
+    },
+    {
+      "paragraph": 117,
+      "title": "IV"
+    },
+    {
+      "paragraph": 147,
+      "title": "V"
+    },
+    {
+      "paragraph": 172,
+      "title": "VI"
+    },
+    {
+      "paragraph": 177,
+      "title": "VII"
+    },
+    {
+      "paragraph": 187,
+      "title": "VIII"
+    },
+    {
+      "paragraph": 205,
+      "title": "IX"
+    },
+    {
+      "paragraph": 220,
+      "title": "X"
+    },
+    {
+      "paragraph": 246,
+      "title": "XI"
+    }
+  ],
+  "paragraphCount": 258,
+  "wordCount": 9168,
+  "pdfPages": 46,
+  "downloads": {
+    "pdf": {
+      "filename": "F_Scott_Fitzgerald_Benjamin_Button.pdf",
+      "bytes": 867994,
+      "sha256": "95e5993280a6a68066f2e5a0b9a517fb779ae5df3d835f4223e157925ce2ded1"
+    },
+    "epub": {
+      "filename": "F_Scott_Fitzgerald_Benjamin_Button.epub",
+      "bytes": 800739,
+      "sha256": "5a53b1a1f033ff1f30b52e841da0aabc8143e8433dbd1704d04a9fb595726891"
+    }
+  },
+  "podcastEpisode": {
+    "number": "443",
+    "title": "Episódio 443 - O Estranho Caso de Benjamin Button, F. Scott Fitzgerald (Editorial Presença)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-443---O-Estranho-Caso-de-Benjamin-Button--F--Scott-Fitzgerald-Editorial-Presena-e39dkc1",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/109547329/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-12%2F409099207-44100-2-f3b29b130d4ad.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 121,
+    "guid": "4795f5ab-7e93-4a0e-99b8-960f678403da",
+    "publishedDate": "Sun, 12 Oct 2025 08:00:00 GMT"
+  },
+  "provenance": {
+    "bodyTextSha256": "6a98911cc868614c6055fd47b2846584e3e294c6fb71752bf486e8da07bcd2bf",
+    "bodyHtmlSha256": "96f003f9a7398b5c23b3f09b8842adb0a40c86256b7b5ea0af329cd02a43f493",
+    "illustrationMasterSha256": "35f6e1a39105e2c2ac21b7ced2957281b21efc852e9256a35456f7066e9c80cc",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  }
+}

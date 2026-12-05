@@ -1,0 +1,40 @@
+{
+  "editorialCaseId": "L015",
+  "slug": "elogio-da-loucura",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 118,
+  "paragraphs": 128,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "Erasmo_Elogio_da_Loucura.pdf",
+      "bytes": 1021434,
+      "sha256": "0903bec157561222c867ccc0842ee5f99355b7cea9e1719e0cad70088b05098a"
+    },
+    "epub": {
+      "filename": "Erasmo_Elogio_da_Loucura.epub",
+      "bytes": 795150,
+      "sha256": "3b531af09a271e5c23aa87e8da6fc070aac2e46756be2f7f7ebf3e59f8cc31b4"
+    }
+  },
+  "sourceSha256": {
+    "bodyTextSha256": "2263580c68a09383b51700c37c93fa0459262d8f7ca8357b7d0a5ca174bc9d0d",
+    "bodyHtmlSha256": "751c560e954aba6535db014a344eb3657d06f40339da61da1c6f9c797bd63816",
+    "illustrationMasterSha256": "b7e8d7706c6ca97985fc6a461b9078a828ee63416c087a84ea566580f3b635b1",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "456",
+    "title": "Episódio 456 (participação da leitora residente Sara Cardoso) - Elogio da Loucura, Erasmo de Roterdão (Edições 70) ",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-456-participao-da-leitora-residente-Sara-Cardoso---Elogio-da-Loucura--Erasmo-de-Roterdo-Edies-70-e3bk9ud",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/111863181/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-28%2F413389230-44100-2-07ba504e4b22c.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 101,
+    "guid": "7c07d44f-ab99-46dc-a850-a2453c52a064",
+    "publishedDate": "Sat, 29 Nov 2025 07:05:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

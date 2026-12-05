@@ -1,0 +1,40 @@
+{
+  "editorialCaseId": "L002",
+  "slug": "rei-artur-e-os-seus-cavaleiros",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 415,
+  "paragraphs": 1833,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "Howard_Pyle_Rei_Artur.pdf",
+      "bytes": 1614809,
+      "sha256": "cd81a99ccf05662da9a0012a1076fb02c373149b7d7860abdc55a922c5a44c79"
+    },
+    "epub": {
+      "filename": "Howard_Pyle_Rei_Artur.epub",
+      "bytes": 901957,
+      "sha256": "013d065013f0b925e9038b62ab0de296566d517fdf7a5ae160dfadc64888f668"
+    }
+  },
+  "sourceSha256": {
+    "bodyTextSha256": "3ce21e41ab76e59915be848f48ab8a759111ae8a6097cc4edc9717d2ea1841c0",
+    "bodyHtmlSha256": "9edfbc596584047055f94c811e619d995244b94124c5940eeec3dd8899ec0ecc",
+    "illustrationMasterSha256": "ee45da7e12498b603c9451db25f2a8dbe48fae41d1a7bfc5579279bb7646a1bb",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "544",
+    "title": "Episódio 544 (voz de Rodrigo Alves) – A História do Rei Artur e dos Seus Cavaleiros, Howard Pyle (Sextante Editora)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-544-voz-de-Rodrigo-Alves--A-Histria-do-Rei-Artur-e-dos-Seus-Cavaleiros--Howard-Pyle-Sextante-Editora-e3p0b6a",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/125889162/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-17%2F432105549-44100-2-7455b8b5ba776.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 117,
+    "guid": "3d0a40a1-eca6-42d2-b42e-b7f3bc159827",
+    "publishedDate": "Sun, 27 Sep 2026 05:00:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}
