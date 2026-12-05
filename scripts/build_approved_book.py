@@ -107,6 +107,8 @@ def main():
  'images':{'cover':'cover.jpg','back':'back.jpg','thumbnail':'thumb.jpg'},'titlePage':{'title':case['title'],'author':case['author'],'collection':case['collection'],'library':'Biblioteca Universal','genre':case.get('publicGenre',case['collection']),'publisher':'Prazeres Interrompidos','dateLabel':'Dezembro de 2026'},'technical':edition.tech_sections(case),
  'paragraphs':blocks,'paragraphMeta':metas,'contents':contents,'paragraphCount':len(blocks),'wordCount':len((source/'textos'/case['id']/'body.txt').read_text().split()),'pdfPages':len(doc),'downloads':downloads,'podcastEpisode':episode,
  'provenance':{'bodyTextSha256':sha(source/'textos'/case['id']/'body.txt'),'bodyHtmlSha256':sha(source/'textos'/case['id']/'body.xhtml'),'illustrationMasterSha256':case['artSha256'],'illustrationCredit':'Ilustração criada com inteligência artificial para esta edição.','backCoverText':None}}
+ from audio_theme import cover_theme
+ data['audioTheme']=cover_theme(book/'cover.jpg')
  (book/'data.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
  # Sharing uses the approved front cover directly, without a promotional card.
  (release/'NOTAS.md').write_text('# '+case['title']+' — '+case['author']+'\n\nEdição aprovada da Biblioteca Universal de Prazeres Interrompidos. '+data['description']+' Grafia preservada, capa própria e contracapa sem texto. Distribuição gratuita, sem fins comerciais.\n\nFonte: '+data['source']['url']+'\n\nLeitura online e episódio do podcast: '+CANON+'livros/'+slug+'/\n')

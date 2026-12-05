@@ -49,3 +49,35 @@ dialog{border:1px solid #d8dcd1;border-radius:10px;padding:0;color:var(--ink);ba
 /* Preservar a disposição dos versos e as quebras de linha da fonte. */
 .page-prose .reading-verse,.text-reader .reading-verse,.text-reader .reading-verse p{text-align:left;text-indent:0}
 .page-prose .reading-preformatted,.text-reader .reading-preformatted,.text-reader .reading-preformatted p{white-space:pre-wrap}
+
+/* A paginação e o índice são recalculados para o tamanho escolhido. */
+.story-page .page-inner{font-size:var(--reader-font-size,16.5px)}
+.page-prose .reading-footnote{font-size:.85em}
+.page-prose .reading-heading{font-size:1.1em}
+.reader-font-controls{display:flex;align-items:center;gap:3px}
+.reader-font-controls output{font:12px var(--sans);min-width:38px;text-align:center;color:var(--muted)}
+.reader-font-controls .button{min-width:38px;font-size:16px;padding:7px}
+.reader-surface[aria-busy="true"] .book-frame{pointer-events:none;opacity:.65}
+.reader-surface[aria-busy="true"] .reader-font-controls{cursor:progress}
+
+/* Cada leitor de áudio usa uma paleta retirada da respetiva capa. */
+.episode-player{--audio-accent:#532b35;--audio-background:#faf4f5;--audio-text:#30262a;--audio-muted:#625359;--audio-border:#d0bdc4;--audio-track:#d9c4cc;background:var(--audio-background);border-color:var(--audio-border);color:var(--audio-text)}
+.episode-player .episode-label{color:var(--audio-accent)}
+.episode-player .episode-title{color:var(--audio-text)}
+.audio-enhanced audio{display:none}
+.audio-controls{display:flex;align-items:center;gap:14px;max-width:740px}
+.audio-play,.audio-mute{width:44px;height:44px;flex-shrink:0;border:0;border-radius:50%;display:flex;align-items:center;justify-content:center;padding:11px}
+.audio-play{background:var(--audio-accent);color:#fff}
+.audio-play:hover{filter:brightness(.9)}
+.audio-mute{background:transparent;color:var(--audio-accent)}
+.audio-mute:hover{background:#ffffff80}
+.audio-play svg,.audio-mute svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.audio-play svg:has(path[d^="m8"]){fill:currentColor;stroke-width:1}
+.audio-timeline{flex:1;min-width:0;padding-top:8px}
+.audio-seek{display:block;width:100%;margin:0;height:6px;appearance:none;-webkit-appearance:none;border:0;border-radius:10px;background:linear-gradient(to right,var(--audio-accent) var(--played,0%),var(--audio-track) var(--played,0%));cursor:pointer;accent-color:var(--audio-accent)}
+.audio-seek::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:14px;height:14px;border:0;border-radius:50%;background:var(--audio-accent)}
+.audio-seek::-moz-range-thumb{width:14px;height:14px;border:0;border-radius:50%;background:var(--audio-accent)}
+.audio-seek:disabled{cursor:default;opacity:.65}
+.audio-time{display:flex;justify-content:space-between;margin-top:8px;font:11px/1.2 var(--sans);font-variant-numeric:tabular-nums;color:var(--audio-muted)}
+.episode-player button:focus-visible,.episode-player input:focus-visible{outline-color:var(--audio-accent)}
+@media(max-width:600px){.audio-controls{gap:9px}.audio-mute{width:36px;height:36px;padding:7px}.reader-font-controls{gap:2px}.reader-font-controls output{min-width:34px}}

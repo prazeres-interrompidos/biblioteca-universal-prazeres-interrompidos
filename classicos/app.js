@@ -21,7 +21,10 @@
     expand:'<path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/>',
     list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.1M3 12h.1M3 18h.1"/>',
     search:'<circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>',
-    external:'<path d="M14 3h7v7m0-7L10 14M10 3H3v18h18v-7"/>'
+    external:'<path d="M14 3h7v7m0-7L10 14M10 3H3v18h18v-7"/>',
+    play:'<path d="m8 4 12 8-12 8z"/>',pause:'<path d="M8 5v14M16 5v14"/>',
+    volume:'<path d="m11 5-6 4H2v6h3l6 4zM15 8c3 2 3 6 0 8m3-11c5 4 5 10 0 14"/>',
+    muted:'<path d="m11 5-6 4H2v6h3l6 4zM16 9l6 6m0-6-6 6"/>'
   };
   const icon = name => `<svg viewBox="0 0 24 24" aria-hidden="true">${icons[name] || ''}</svg>`;
   $$('[data-icon]').forEach(el => {el.innerHTML = icon(el.dataset.icon);});
@@ -51,7 +54,37 @@
   function episodeMarkup(b) {
     const episode = b.podcastEpisode;
     if (!episode) return '';
-    return `<section class="episode-player episode-player-compact" aria-label="Episódio do podcast"><p class="episode-label">Ouvir o episódio</p><p class="episode-title"><a href="${esc(episode.url)}" target="_blank" rel="noopener">${esc(episode.title)}</a></p><audio controls preload="none" aria-label="${esc(episode.title)}"><source src="${esc(episode.audioUrl)}" type="${esc(episode.mimeType || 'audio/mpeg')}">Pode <a href="${esc(episode.url)}">ouvir o episódio na página do podcast</a>.</audio></section>`;
+    const theme=Object.entries(b.audioTheme || {}).filter(([key,value]) => ['accent','background','text','muted','border','track'].includes(key) && /^#[0-9a-f]{6}$/i.test(value)).map(([key,value]) => `--audio-${key}:${value}`).join(';');
+    return `<section class="episode-player episode-player-compact" style="${theme}" data-audio-duration="${Number(episode.durationSeconds) || 0}" aria-label="Episódio do podcast"><p class="episode-label">Ouvir o episódio</p><p class="episode-title"><a href="${esc(episode.url)}" target="_blank" rel="noopener">${esc(episode.title)}</a></p><audio controls preload="none" aria-label="${esc(episode.title)}"><source src="${esc(episode.audioUrl)}" type="${esc(episode.mimeType || 'audio/mpeg')}">Pode <a href="${esc(episode.url)}">ouvir o episódio na página do podcast</a>.</audio></section>`;
+  }
+  function enhanceAudioPlayers(scope=document) {
+    const clock=seconds => {seconds=Math.max(0,Math.floor(seconds || 0));return `${Math.floor(seconds/60)}:${String(seconds%60).padStart(2,'0')}`;};
+    $$('.episode-player',scope).forEach(section => {
+      const audio=$('audio',section);if (!audio || section.classList.contains('audio-enhanced')) return;
+      const controls=document.createElement('div');controls.className='audio-controls';
+      controls.innerHTML=`<button class="audio-play" type="button" aria-label="Reproduzir episódio">${icon('play')}</button><div class="audio-timeline"><input class="audio-seek" type="range" min="0" max="100" value="0" step="0.1" disabled aria-label="Posição no episódio"><div class="audio-time" aria-hidden="true"><span class="audio-elapsed">0:00</span><span class="audio-duration"></span></div></div><button class="audio-mute" type="button" aria-label="Silenciar" aria-pressed="false">${icon('volume')}</button><span class="audio-status sr-only" role="status"></span>`;
+      const play=$('.audio-play',controls),seek=$('.audio-seek',controls),mute=$('.audio-mute',controls),status=$('.audio-status',controls);
+      const duration=() => Number.isFinite(audio.duration) && audio.duration>0 ? audio.duration : Number(section.dataset.audioDuration) || 0;
+      function update() {
+        const total=duration(),elapsed=audio.currentTime || 0;
+        play.innerHTML=icon(audio.paused ? 'play' : 'pause');play.setAttribute('aria-label',audio.paused ? 'Reproduzir episódio' : 'Pausar episódio');
+        seek.max=total || 100;seek.value=elapsed;seek.disabled=!(Number.isFinite(audio.duration) && audio.duration>0);
+        seek.style.setProperty('--played',`${total ? elapsed/total*100 : 0}%`);
+        seek.setAttribute('aria-valuetext',`${clock(elapsed)} de ${clock(total)}`);
+        $('.audio-elapsed',controls).textContent=clock(elapsed);$('.audio-duration',controls).textContent=clock(total);
+        mute.innerHTML=icon(audio.muted ? 'muted' : 'volume');mute.setAttribute('aria-pressed',String(audio.muted));mute.setAttribute('aria-label',audio.muted ? 'Ativar som' : 'Silenciar');
+      }
+      play.addEventListener('click',() => {
+        status.textContent='';
+        if (audio.paused) {status.textContent='A carregar o episódio…';audio.play().then(() => {status.textContent='';}).catch(() => {status.textContent='Não foi possível iniciar o áudio. Use a ligação no título do episódio.';});}
+        else audio.pause();
+      });
+      seek.addEventListener('input',() => {if (!seek.disabled) {audio.currentTime=Number(seek.value);update();}});
+      mute.addEventListener('click',() => {audio.muted=!audio.muted;update();});
+      ['loadedmetadata','durationchange','timeupdate','play','pause','ended','volumechange'].forEach(event => audio.addEventListener(event,update));
+      audio.addEventListener('error',() => {status.textContent='O áudio está indisponível. Use a ligação no título do episódio.';audio.controls=true;section.classList.remove('audio-enhanced');controls.hidden=true;});
+      section.append(controls);audio.controls=false;section.classList.add('audio-enhanced');update();
+    });
   }
   document.addEventListener('play', event => {
     if (event.target.tagName === 'AUDIO') $$('audio').forEach(audio => {if (audio !== event.target) audio.pause();});
@@ -64,6 +97,7 @@
       const query = normalize($('#search').value.trim());
       const collection = $('#collection').value;
       const found = books.filter(b => normalize(`${b.title} ${b.originalTitle || ''} ${b.author} ${b.collection}`).includes(query) && (!collection || b.collection === collection));
+      $$('audio',list).forEach(audio => audio.pause());
       list.innerHTML = found.map(b => `<article class="book-card">
         <a class="cover-link" href="${esc(readerUrl(b))}" aria-label="Ler ${esc(b.title)}, de ${esc(b.author)}"><img src="${asset(`books/${b.id}/thumb.jpg`)}" width="420" height="594" alt="Capa de ${esc(b.title)}" fetchpriority="high"></a>
         <div><div class="eyebrow">Coleção ${esc(b.collection)}</div><h2><a href="${esc(readerUrl(b))}">${esc(b.title)}</a></h2><p class="author">${esc(b.author)}</p>
@@ -72,6 +106,7 @@
         <div class="actions"><a class="button primary" href="${esc(readerUrl(b))}">${icon('book')}Ler o livro</a>${downloadButtons(b)}<button class="button quiet" data-share-book="${b.id}">${icon('share')}Partilhar</button></div>
         <p class="downloads-note">PDF · ${size(b.downloads.pdf.bytes)} &nbsp; / &nbsp; EPUB · ${size(b.downloads.epub.bytes)}</p>${episodeMarkup(b)}</div></article>`).join('') || '<div class="empty-state">Não encontrámos livros para esta pesquisa. Experimente outro título ou autor.</div>';
       $$('[data-share-book]', list).forEach(button => button.addEventListener('click', () => share(books.find(b => b.id === button.dataset.shareBook))));
+      enhanceAudioPlayers(list);
       $('#result-count').textContent = `${found.length} ${found.length === 1 ? 'livro' : 'livros'}`;
     }
     $('#search').addEventListener('input', render);
@@ -154,6 +189,7 @@
   }
   function paragraph(tokens, continued, first, meta={}) {
     const p = document.createElement(meta.kind === 'heading' ? 'h2' : 'p'); if (continued) p.classList.add('continued'); if (first) p.classList.add('start-paragraph');
+    if (meta.sourceParagraph !== undefined) {p.dataset.sourceParagraph=meta.sourceParagraph;p.dataset.tokenOffset=meta.tokenOffset || 0;}
     if (meta.kind === 'heading') p.classList.add('reading-heading');
     if (meta.kind === 'footnote') p.classList.add('reading-footnote');
     if (meta.kind === 'verse') p.classList.add('reading-verse');
@@ -178,8 +214,8 @@
     const page = document.createElement('div'); page.className = `page ${kind}`;
     const inner = document.createElement('div'); inner.className = 'page-inner'; page.append(inner); return page;
   }
-  async function paginate(b) {
-    await Promise.all([document.fonts.load('16.5px "Biblioteca Serif"'),document.fonts.load('italic 16.5px "Biblioteca Serif"'),document.fonts.ready]);
+  async function paginate(b, fontSize=16.5) {
+    await Promise.all([document.fonts.load(`${fontSize}px "Biblioteca Serif"`),document.fonts.load(`italic ${fontSize}px "Biblioteca Serif"`),document.fonts.ready]);
     const pages = []; pages.contents=[];pages.anchors={};
     function cover(filename, label) {const p = document.createElement('div');p.className = 'page cover-page';p.dataset.density = 'hard';p.innerHTML = `<img src="${asset(`books/${b.id}/${filename}`)}" alt="${label}">`;pages.push(p);}
     cover('cover.jpg',`Capa de ${esc(b.title)}`);
@@ -189,49 +225,58 @@
     let active, prose, inner;
     function newPage(first = false) {
       active = makePage('story-page'); inner = $('.page-inner',active);
+      active.style.setProperty('--reader-font-size',`${fontSize}px`);
       inner.innerHTML = `<div class="running-title">${esc(b.author)} · ${esc(b.title)}</div>${first ? `<h2 class="story-heading">${esc(b.title)}</h2>` : ''}<div class="page-prose"></div><span class="folio">${pages.length + 1}</span>`;
       prose = $('.page-prose',active); prose.lang=b.language || 'pt-PT'; measure.replaceChildren(active); pages.push(active);
     }
     const fits = () => prose.getBoundingClientRect().bottom <= inner.getBoundingClientRect().top + 555;
     newPage(true);
-    b.paragraphs.forEach((html,index) => {
-      const meta=b.paragraphMeta?.[index] || {};
+    try { for (let index=0;index<b.paragraphs.length;index++) {
+      const html=b.paragraphs[index], meta={...b.paragraphMeta?.[index],sourceParagraph:index};
+      if (index && index % 80 === 0) await new Promise(resolve => requestAnimationFrame(resolve));
       if (meta.kind === 'heading' && prose.childElementCount && inner.getBoundingClientRect().top + 555 - prose.getBoundingClientRect().bottom < 100) newPage();
       const tokens = tokensFrom(html); let from = 0;
       while (from < tokens.length) {
-        const p = paragraph(tokens.slice(from),from > 0,index === 0 && from === 0,meta);prose.append(p);
-        if (!from) {
-          const entry=b.contents?.find(entry => entry.paragraph===index);if (entry) pages.contents.push([entry.title,pages.length-1]);
+        meta.tokenOffset=from;
+        // Bound the fit search before constructing long verse blocks. Rendering
+        // the whole remainder on every page made repagination unnecessarily slow.
+        const remaining=tokens.length-from;
+        let low=1,high=Math.min(128,remaining),best=0;
+        while (true) {
+          const candidate=paragraph(tokens.slice(from,from+high),from>0,index===0 && from===0,meta);prose.append(candidate);
+          const fit=fits();candidate.remove();
+          if (!fit) {high--;break;}
+          best=high;if (best===remaining) {low=high+1;break;}
+          low=high+1;high=Math.min(remaining,high*2);
         }
-        if (fits()) break;
-        p.remove();
-        const available = inner.getBoundingClientRect().top + 555 - prose.getBoundingClientRect().bottom;
-        if (prose.childElementCount && available < 50) {newPage();continue;}
-        let low = 1, high = tokens.length - from, best = 0;
         while (low <= high) {const n = Math.floor((low + high) / 2);const candidate = paragraph(tokens.slice(from,from + n),from > 0,index === 0 && from === 0,meta);prose.append(candidate);if (fits()) {best=n;low=n+1;}else high=n-1;candidate.remove();}
-        if (!best) throw new Error('O texto não cabe na página.');
+        if (!best) {if (prose.childElementCount) {newPage();continue;}throw new Error('O texto não cabe na página.');}
         // Keep spaces with the preceding page, retaining every source character.
         while (from + best < tokens.length && /^\s+$/.test(tokens[from + best].text)) best++;
         prose.append(paragraph(tokens.slice(from,from + best),from > 0,index === 0 && from === 0,meta));
-        from += best; if (from < tokens.length) newPage();
+        from += best; if (from < tokens.length) {newPage();if (pages.length % 16 === 0) await new Promise(resolve => requestAnimationFrame(resolve));}
       }
-    });
+    }} finally {measure.remove();}
     // Replacing a measured page detaches it; the array retains the full sequence.
-    measure.remove();
     // Index the finished pages, since a reference can occur halfway through a
     // paragraph that continues over several pages.
     pages.forEach((page,index) => page.querySelectorAll('[id]').forEach(target => {pages.anchors[target.id]=index;}));
+    pages.locations=pages.map(page => $$('[data-source-paragraph]',page).map(p => ({paragraph:Number(p.dataset.sourceParagraph),offset:Number(p.dataset.tokenOffset)})));
+    pages.contents=(b.contents || []).map(entry => [entry.title,pages.locations.findIndex(blocks => blocks.some(block => block.paragraph===entry.paragraph && block.offset===0))]).filter(([,index]) => index>=0);
     cover('back.jpg','Contracapa ilustrada');
     return pages;
   }
   async function reader() {
     book = await getJSON(`books/${root.dataset.book}/data.json`);
+    enhanceAudioPlayers();
     $('#reader-title').textContent = book.title; $('#reader-author').textContent = book.author;
     $('#reader-downloads').innerHTML = downloadButtons(book);
     $('#share-book').addEventListener('click', () => share(book));
     $$('[data-catalog-link]').forEach(a => {a.href = asset(embed ? '?embed=1' : './');});
     $$('[data-open-book]').forEach(a => {a.href = canonical(book);});
-    const pages = await paginate(book);pageCount = pages.length;
+    let readerFontSize=16.5, changingFont=false;
+    try {const saved=Number(localStorage.getItem(`pi-book-font-${book.id}`));if (saved>=13.5 && saved<=24) readerFontSize=saved;} catch {}
+    let pages = await paginate(book,readerFontSize);pageCount = pages.length;
     const holder = $('#book'); holder.replaceChildren(...pages); $('#reader-loading').hidden = true; $('#reader-ui').hidden = false;
     const viewport = $('#book-viewport'), stage = $('#book-stage');
     let portrait = false, savedPage = 0, initial = true;
@@ -308,12 +353,42 @@
     text.addEventListener('click',event => {const a=event.target.closest('a[href^="#"]');if (!a) return;const target=text.querySelector(`[id="${a.getAttribute('href').slice(1)}"]`);if (target) {event.preventDefault();target.scrollIntoView({block:'start'});highlight(target);}});
     $('#text-mode').addEventListener('click', () => openDialog($('#text-dialog')));
     let fontSize = 20;$('#font-smaller').addEventListener('click', () => {fontSize=Math.max(16,fontSize-2);text.style.fontSize=fontSize+'px';});$('#font-larger').addEventListener('click', () => {fontSize=Math.min(32,fontSize+2);text.style.fontSize=fontSize+'px';});
-    const entries = [['Capa',0],['Folha de rosto',1],['Ficha técnica',2],[book.title,3],...pages.contents,['Contracapa',pageCount - 1]];
-    $('#contents-list').innerHTML = entries.map(([name,index]) => `<button data-page="${index}"><span>${esc(name)}</span><span>${index + 1}</span></button>`).join('');
-    $$('#contents-list button').forEach(button => button.addEventListener('click', () => {jump(Number(button.dataset.page));$('#contents-dialog').close();}));
+    function refreshContents() {
+      const entries = [['Capa',0],['Folha de rosto',1],['Ficha técnica',2],[book.title,3],...pages.contents,['Contracapa',pageCount - 1]];
+      $('#contents-list').innerHTML = entries.map(([name,index]) => `<button data-page="${index}"><span>${esc(name)}</span><span>${index + 1}</span></button>`).join('');
+      $$('#contents-list button').forEach(button => button.addEventListener('click', () => {jump(Number(button.dataset.page));$('#contents-dialog').close();}));
+    }
+    function fontControls() {
+      $('#reader-font-smaller').disabled=changingFont || readerFontSize<=13.5;
+      $('#reader-font-larger').disabled=changingFont || readerFontSize>=24;
+      $('#reader-font-value').textContent=`${Math.round(readerFontSize/16.5*100)}%`;
+    }
+    async function changeFont(delta) {
+      if (changingFont) return;
+      const next=Math.max(13.5,Math.min(24,readerFontSize+delta));if (next===readerFontSize) return;
+      const previousIndex=currentPage, location=pages.locations[currentPage]?.[0], atBack=currentPage===pageCount-1;
+      changingFont=true;fontControls();$('#reader-surface').setAttribute('aria-busy','true');
+      $('#reader-font-status').textContent='A ajustar a letra e o índice…';
+      try {
+        const updated=await paginate(book,next);
+        let destination=atBack ? updated.length-1 : Math.min(previousIndex,updated.length-1);
+        if (location) {for (let index=3;index<updated.locations.length;index++) {if (updated.locations[index].some(block => block.paragraph===location.paragraph && block.offset<=location.offset)) destination=index;}}
+        pageFlip.destroy();pageFlip=null;
+        pages=updated;pageCount=pages.length;readerFontSize=next;
+        const replacement=document.createElement('div');replacement.id='book';replacement.className='book';replacement.append(...pages);stage.replaceChildren(replacement);
+        setScale();startFlip(replacement,portrait,destination);refreshContents();
+        $('#resume-banner').hidden=true;
+        try {localStorage.setItem(`pi-book-font-${book.id}`,String(readerFontSize));} catch {}
+        $('#reader-font-status').textContent=`Letra a ${Math.round(readerFontSize/16.5*100)}%. Índice atualizado: ${pageCount} páginas.`;
+      } catch (error) {console.error(error);toast('Não foi possível ajustar a letra. A leitura foi mantida.');$('#reader-font-status').textContent='Não foi possível ajustar a letra.';}
+      finally {changingFont=false;fontControls();$('#reader-surface').removeAttribute('aria-busy');}
+    }
+    refreshContents();fontControls();
+    $('#reader-font-smaller').addEventListener('click',() => changeFont(-1.5));
+    $('#reader-font-larger').addEventListener('click',() => changeFont(1.5));
     $('#contents').addEventListener('click', () => openDialog($('#contents-dialog')));
     // Non-sensitive diagnostics for editorial checks; no visitor data is transmitted.
-    window.bibliotecaReader = {book, pages, get currentPage(){return currentPage;}, jump, pageCount};
+    window.bibliotecaReader = {book, get pages(){return pages;}, get currentPage(){return currentPage;}, jump, get pageCount(){return pageCount;}};
   }
   const run = root.dataset.view === 'reader' ? reader : catalog;
   run().catch(error => {

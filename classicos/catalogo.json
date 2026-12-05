@@ -30,6 +30,14 @@
       "durationSeconds": 120,
       "guid": "30df5f5c-a69b-4d4b-aae3-ec7890863962",
       "publishedDate": "Sat, 13 Dec 2025 08:46:19 GMT"
+    },
+    "audioTheme": {
+      "accent": "#23120e",
+      "background": "#faefec",
+      "text": "#3b2f2c",
+      "muted": "#634d48",
+      "border": "#cfbab6",
+      "track": "#d4b1a9"
     }
   },
   {
@@ -63,6 +71,14 @@
       "durationSeconds": 113,
       "guid": "bab15356-2b8a-49fc-b1b6-c3c2c0d137e3",
       "publishedDate": "Sat, 07 Mar 2026 06:00:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#634126",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635448",
+      "border": "#cfc1b6",
+      "track": "#d4bca9"
     }
   },
   {
@@ -96,6 +112,14 @@
       "durationSeconds": 130,
       "guid": "69bdb9a0-f227-41d7-81ed-7de689aa8db8",
       "publishedDate": "Sat, 18 Oct 2025 08:00:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#654c28",
+      "background": "#faf4ec",
+      "text": "#3b352c",
+      "muted": "#635848",
+      "border": "#cfc4b6",
+      "track": "#d4c2a9"
     }
   },
   {
@@ -129,6 +153,14 @@
       "durationSeconds": 122,
       "guid": "09e888cb-f6af-4c77-8e95-ec64bfb675c1",
       "publishedDate": "Sun, 18 Oct 2026 05:00:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#803d20",
+      "background": "#faf0ec",
+      "text": "#3b302c",
+      "muted": "#635048",
+      "border": "#cfbdb6",
+      "track": "#d4b6a9"
     }
   },
   {
@@ -162,6 +194,14 @@
       "durationSeconds": 123,
       "guid": "c2558919-46bf-4a5c-82fa-82fb79e11516",
       "publishedDate": "Sat, 28 Feb 2026 06:33:04 GMT"
+    },
+    "audioTheme": {
+      "accent": "#807437",
+      "background": "#faf8ec",
+      "text": "#3b382c",
+      "muted": "#635f48",
+      "border": "#cfcbb6",
+      "track": "#d4cda9"
     }
   },
   {
@@ -195,6 +235,14 @@
       "durationSeconds": 129,
       "guid": "91c2f964-d22d-4a09-90be-f17a408e9f24",
       "publishedDate": "Sat, 04 Jul 2026 05:00:01 GMT"
+    },
+    "audioTheme": {
+      "accent": "#805939",
+      "background": "#faf2ec",
+      "text": "#3b332c",
+      "muted": "#635448",
+      "border": "#cfc1b6",
+      "track": "#d4bca9"
     }
   },
   {
@@ -228,6 +276,14 @@
       "durationSeconds": 116,
       "guid": "73fb8ba6-b19a-4d1e-bceb-b38666bec89b",
       "publishedDate": "Sat, 01 Nov 2025 09:12:50 GMT"
+    },
+    "audioTheme": {
+      "accent": "#5e402c",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4baa9"
     }
   },
   {
@@ -261,6 +317,14 @@
       "durationSeconds": 101,
       "guid": "7c07d44f-ab99-46dc-a850-a2453c52a064",
       "publishedDate": "Sat, 29 Nov 2025 07:05:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#532b1f",
+      "background": "#faefec",
+      "text": "#3b2f2c",
+      "muted": "#634e48",
+      "border": "#cfbbb6",
+      "track": "#d4b3a9"
     }
   },
   {
@@ -294,6 +358,14 @@
       "durationSeconds": 103,
       "guid": "6243659a-404b-42a4-bd4b-af25114a01c0",
       "publishedDate": "Sat, 09 May 2026 05:10:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#67604b",
+      "background": "#faf6ec",
+      "text": "#3b372c",
+      "muted": "#635c48",
+      "border": "#cfc8b6",
+      "track": "#d4c9a9"
     }
   },
   {
@@ -327,6 +399,14 @@
       "durationSeconds": 121,
       "guid": "4795f5ab-7e93-4a0e-99b8-960f678403da",
       "publishedDate": "Sun, 12 Oct 2025 08:00:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#6f461c",
+      "background": "#faf3ec",
+      "text": "#3b332c",
+      "muted": "#635648",
+      "border": "#cfc2b6",
+      "track": "#d4bfa9"
     }
   },
   {
@@ -360,6 +440,14 @@
       "durationSeconds": 117,
       "guid": "0850fb61-9966-4543-8666-88a81400e441",
       "publishedDate": "Sat, 04 Oct 2025 08:00:01 GMT"
+    },
+    "audioTheme": {
+      "accent": "#0a2328",
+      "background": "#ecf8fa",
+      "text": "#2c383b",
+      "muted": "#485f63",
+      "border": "#b6cbcf",
+      "track": "#a9cdd4"
     }
   },
   {
@@ -393,6 +481,14 @@
       "durationSeconds": 122,
       "guid": "0a0c3892-f402-48cb-944b-d9461487b19e",
       "publishedDate": "Sat, 23 May 2026 05:05:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#312b22",
+      "background": "#faf4ec",
+      "text": "#3b352c",
+      "muted": "#635848",
+      "border": "#cfc5b6",
+      "track": "#d4c3a9"
     }
   },
   {
@@ -426,6 +522,14 @@
       "durationSeconds": 127,
       "guid": "78029927-4137-4945-bbed-e92db0f0d1ea",
       "publishedDate": "Sat, 12 Sep 2026 05:00:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#5d3d2b",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4b9a9"
     }
   },
   {
@@ -459,6 +563,14 @@
       "durationSeconds": 103,
       "guid": "b0ab63a4-2a7b-4641-ace7-3c9d305e65d7",
       "publishedDate": "Sat, 22 Nov 2025 09:00:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#3c2d1f",
+      "background": "#faf3ec",
+      "text": "#3b332c",
+      "muted": "#635548",
+      "border": "#cfc2b6",
+      "track": "#d4bea9"
     }
   },
   {
@@ -492,6 +604,14 @@
       "durationSeconds": 117,
       "guid": "3d0a40a1-eca6-42d2-b42e-b7f3bc159827",
       "publishedDate": "Sun, 27 Sep 2026 05:00:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#7f462e",
+      "background": "#faf0ec",
+      "text": "#3b302c",
+      "muted": "#635048",
+      "border": "#cfbdb6",
+      "track": "#d4b6a9"
     }
   },
   {
@@ -525,6 +645,14 @@
       "durationSeconds": 131,
       "guid": "14f8ff99-0200-4998-90ec-df757a012777",
       "publishedDate": "Sat, 02 May 2026 05:05:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#563a18",
+      "background": "#faf4ec",
+      "text": "#3b342c",
+      "muted": "#635748",
+      "border": "#cfc3b6",
+      "track": "#d4c1a9"
     }
   },
   {
@@ -558,6 +686,14 @@
       "durationSeconds": 104,
       "guid": "a303720b-901d-4e9e-8230-7c5f637d31eb",
       "publishedDate": "Sat, 14 Mar 2026 06:00:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#472621",
+      "background": "#faeeec",
+      "text": "#3b2e2c",
+      "muted": "#634b48",
+      "border": "#cfb9b6",
+      "track": "#d4afa9"
     }
   },
   {
@@ -591,6 +727,14 @@
       "durationSeconds": 125,
       "guid": "c8c124ca-4cce-4cac-84af-6f64ddf7925d",
       "publishedDate": "Sat, 18 Jul 2026 05:00:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#804a22",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635448",
+      "border": "#cfc0b6",
+      "track": "#d4bca9"
     }
   },
   {
@@ -612,6 +756,14 @@
       }
     },
     "language": "pt-PT",
-    "description": "Texto integral de um conto de Eça de Queiroz, com a grafia da transcrição de origem preservada. Coleção Contos da Biblioteca Universal de Prazeres Interrompidos."
+    "description": "Texto integral de um conto de Eça de Queiroz, com a grafia da transcrição de origem preservada. Coleção Contos da Biblioteca Universal de Prazeres Interrompidos.",
+    "audioTheme": {
+      "accent": "#786955",
+      "background": "#faf4ec",
+      "text": "#3b342c",
+      "muted": "#635848",
+      "border": "#cfc4b6",
+      "track": "#d4c2a9"
+    }
   }
 ]

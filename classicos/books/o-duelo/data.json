@@ -5179,5 +5179,13 @@
     "illustrationMasterSha256": "6cbcb43f405d8fd68881616aa758e98bc9e25cb12cc161fdbb90cd7f9bf9bdc9",
     "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
     "backCoverText": null
+  },
+  "audioTheme": {
+    "accent": "#67604b",
+    "background": "#faf6ec",
+    "text": "#3b372c",
+    "muted": "#635c48",
+    "border": "#cfc8b6",
+    "track": "#d4c9a9"
   }
 }

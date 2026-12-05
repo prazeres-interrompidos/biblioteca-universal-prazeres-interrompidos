@@ -126,5 +126,13 @@
     "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
     "textPolicy": "Texto integral; preservam-se grafia, pontuação, parágrafos e itálicos da transcrição utilizada.",
     "backCoverText": null
+  },
+  "audioTheme": {
+    "accent": "#786955",
+    "background": "#faf4ec",
+    "text": "#3b342c",
+    "muted": "#635848",
+    "border": "#cfc4b6",
+    "track": "#d4c2a9"
   }
 }
