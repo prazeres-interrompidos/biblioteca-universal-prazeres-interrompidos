@@ -1,0 +1,46 @@
+{
+  "editorialCaseId": "L001",
+  "slug": "arte-de-amar",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 222,
+  "paragraphs": 591,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "Ovidio_Ars_Amatoria.pdf",
+      "bytes": 1433218,
+      "sha256": "c17d10cba9a48ef57c9fdb30f9df9225971464e0db5874aaa4e7eb000f0f939b"
+    },
+    "epub": {
+      "filename": "Ovidio_Ars_Amatoria.epub",
+      "bytes": 914753,
+      "sha256": "7bacfe00f71e08f3b8543dc177c3c5d50bb954eccd4c32276c0b4472c9c6329c"
+    }
+  },
+  "sourceSha256": {
+    "bodyTextSha256": "da37329d9900af3c7994662a3dc8005b3b0757e7674b2d7ade8437d912f33d9d",
+    "bodyHtmlSha256": "a57b75ac2f05bda6cd1a06889d1fdb1f8cfd12256d4ad9ad448c4cbb958982e1",
+    "illustrationMasterSha256": "2a300584c605a7fa10f21c8875fddd5f79dd1b075dc48ab97c1981ac584e1737",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "550",
+    "title": "Episódio 550 (voz de Manuela Bailão) – Arte de Amar, Ovídio (Editora Presença)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-550-voz-de-Manuela-Bailo--Arte-de-Amar--Ovdio-Editora-Presena-e3olmih",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/125540369/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-10%2F431628166-44100-2-ad29cf830594b.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 122,
+    "guid": "09e888cb-f6af-4c77-8e95-ec64bfb675c1",
+    "publishedDate": "Sun, 18 Oct 2026 05:00:00 GMT"
+  },
+  "publicationApproved": true,
+  "notes": {
+    "references": 333,
+    "color": "#175b91",
+    "pdfDestinationsVerified": 666,
+    "epubInternalLinksVerified": 1015,
+    "onlineUnresolvedTargets": 0
+  }
+}

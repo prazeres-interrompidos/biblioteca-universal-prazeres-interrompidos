@@ -22,3 +22,5 @@ A página foi concebida para funcionar em computador, tablet e telemóvel.
 A secção de edições próprias está em [`classicos/`](classicos/). A capa abre a página individual do leitor, com leitura em páginas, texto ampliado, downloads PDF/EPUB e partilha com imagem.
 
 Consulte [as instruções de incorporação e manutenção](classicos/LEIA-ME.md). Para regenerar catálogo e páginas individuais: `python3 scripts/build_site.py`.
+
+A edição aprovada L001, **Ars Amatoria; or, The Art of Love**, de Ovídio, tem leitor online, PDF, EPUB e o episódio 550 do podcast, apresentado com o seu título completo. As edições só entram no catálogo depois de aprovadas.

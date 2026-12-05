@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/release-assets/**'
       - '.github/workflows/publicar-livros.yml'
+      - 'scripts/validate_downloads.py'
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,24 +17,26 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Validar os ficheiros da edição
-        run: |
-          python3 - <<'PY'
-          import hashlib, json
-          from pathlib import Path
-          data = json.loads(Path('classicos/books/um-poeta-lirico/data.json').read_text())
-          for item in data['downloads'].values():
-              path = Path('.github/release-assets/um-poeta-lirico') / item['filename']
-              assert path.stat().st_size == item['bytes'], str(path)
-              assert hashlib.sha256(path.read_bytes()).hexdigest() == item['sha256'], str(path)
-          print('PDF e EPUB validados.')
-          PY
+      - name: Validar os ficheiros das edições aprovadas
+        run: python3 scripts/validate_downloads.py
       - name: Publicar PDF e EPUB em GitHub Releases
         env:
           GH_TOKEN: ${{ github.token }}
+        shell: bash
         run: |
-          tag=classicos-um-poeta-lirico-v1
-          if ! gh release view "$tag" >/dev/null 2>&1; then
-            gh release create "$tag" --title 'Um poeta lírico — Eça de Queiroz' --notes-file .github/release-assets/um-poeta-lirico/NOTAS.md --target "$GITHUB_SHA"
-          fi
-          gh release upload "$tag" .github/release-assets/um-poeta-lirico/*.pdf .github/release-assets/um-poeta-lirico/*.epub --clobber
+          python3 - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          for file in sorted(Path('classicos/books').glob('*/data.json')):
+              book = json.loads(file.read_text())
+              slug = book['id']
+              if slug != 'um-poeta-lirico':
+                  assert book.get('approved') is True and book.get('approvalDate'), slug
+              tag = book.get('releaseTag', 'classicos-' + slug + '-v1')
+              folder = Path('.github/release-assets') / slug
+              result = subprocess.run(['gh', 'release', 'view', tag], capture_output=True)
+              if result.returncode:
+                  subprocess.run(['gh', 'release', 'create', tag, '--title', book['title'] + ' — ' + book['author'], '--notes-file', str(folder / 'NOTAS.md'), '--target', __import__('os').environ['GITHUB_SHA']], check=True)
+              assets = [str(folder / item['filename']) for item in book['downloads'].values()]
+              subprocess.run(['gh', 'release', 'upload', tag, *assets, '--clobber'], check=True)
+          PY

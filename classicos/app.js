@@ -46,6 +46,14 @@
   function downloadButtons(b) {
     return ['pdf','epub'].map(type => `<a class="button" href="${esc(downloadUrl(b,type))}" aria-label="Descarregar ${type.toUpperCase()} (${size(b.downloads[type].bytes)})">${icon('download')}${type.toUpperCase()}</a>`).join('');
   }
+  function episodeMarkup(b) {
+    const episode = b.podcastEpisode;
+    if (!episode) return '';
+    return `<section class="episode-player episode-player-compact" aria-label="Episódio do podcast"><p class="episode-label">Ouvir o episódio</p><p class="episode-title"><a href="${esc(episode.url)}" target="_blank" rel="noopener">${esc(episode.title)}</a></p><audio controls preload="none" aria-label="${esc(episode.title)}"><source src="${esc(episode.audioUrl)}" type="${esc(episode.mimeType || 'audio/mpeg')}">Pode <a href="${esc(episode.url)}">ouvir o episódio na página do podcast</a>.</audio></section>`;
+  }
+  document.addEventListener('play', event => {
+    if (event.target.tagName === 'AUDIO') $$('audio').forEach(audio => {if (audio !== event.target) audio.pause();});
+  }, true);
   async function catalog() {
     const books = await getJSON('catalogo.json');
     const list = $('#book-list');
@@ -53,14 +61,14 @@
     function render() {
       const query = normalize($('#search').value.trim());
       const collection = $('#collection').value;
-      const found = books.filter(b => normalize(`${b.title} ${b.author} ${b.collection}`).includes(query) && (!collection || b.collection === collection));
+      const found = books.filter(b => normalize(`${b.title} ${b.originalTitle || ''} ${b.author} ${b.collection}`).includes(query) && (!collection || b.collection === collection));
       list.innerHTML = found.map(b => `<article class="book-card">
         <a class="cover-link" href="${esc(readerUrl(b))}" aria-label="Ler ${esc(b.title)}, de ${esc(b.author)}"><img src="${asset(`books/${b.id}/thumb.jpg`)}" width="420" height="594" alt="Capa de ${esc(b.title)}" fetchpriority="high"></a>
         <div><div class="eyebrow">Coleção ${esc(b.collection)}</div><h2><a href="${esc(readerUrl(b))}">${esc(b.title)}</a></h2><p class="author">${esc(b.author)}</p>
-        <p class="book-description">Um conto para ler e guardar. Texto integral, com a grafia da edição de origem preservada.</p>
-        <p class="book-facts"><span>Em português</span><span>${b.pdfPages} páginas em PDF</span><span>Distribuição gratuita</span></p>
+        <p class="book-description">${esc(b.description || 'Texto integral, com a grafia da edição de origem preservada.')}</p>
+        <p class="book-facts"><span>${esc(({en:'Edição em inglês',fr:'Edição em francês',es:'Edição em espanhol',it:'Edição em italiano'})[b.language] || 'Em português')}</span><span>${b.pdfPages} páginas em PDF</span><span>Distribuição gratuita</span></p>
         <div class="actions"><a class="button primary" href="${esc(readerUrl(b))}">${icon('book')}Ler o livro</a>${downloadButtons(b)}<button class="button quiet" data-share-book="${b.id}">${icon('share')}Partilhar</button></div>
-        <p class="downloads-note">PDF · ${size(b.downloads.pdf.bytes)} &nbsp; / &nbsp; EPUB · ${size(b.downloads.epub.bytes)}</p></div></article>`).join('') || '<div class="empty-state">Não encontrámos livros para esta pesquisa. Experimente outro título ou autor.</div>';
+        <p class="downloads-note">PDF · ${size(b.downloads.pdf.bytes)} &nbsp; / &nbsp; EPUB · ${size(b.downloads.epub.bytes)}</p>${episodeMarkup(b)}</div></article>`).join('') || '<div class="empty-state">Não encontrámos livros para esta pesquisa. Experimente outro título ou autor.</div>';
       $$('[data-share-book]', list).forEach(button => button.addEventListener('click', () => share(books.find(b => b.id === button.dataset.shareBook))));
       $('#result-count').textContent = `${found.length} ${found.length === 1 ? 'livro' : 'livros'}`;
     }
@@ -113,25 +121,50 @@
     function clean(node) {
       if (node.nodeType === Node.TEXT_NODE) return document.createTextNode(node.textContent);
       if (node.nodeType !== Node.ELEMENT_NODE) return document.createTextNode('');
-      const allowed = ['P','EM','I','STRONG','B','BR','A'];
+      const allowed = ['P','H1','H2','H3','H4','H5','H6','EM','I','STRONG','B','BR','A','SUP','SUB','SMALL','SPAN'];
       const el = document.createElement(allowed.includes(node.tagName) ? node.tagName.toLowerCase() : 'span');
-      if (node.tagName === 'A') {const href = node.getAttribute('href') || ''; if (/^https:\/\//.test(href)) {el.href = href; el.target = '_blank'; el.rel = 'noopener noreferrer';}}
+      const id = node.getAttribute('id'); if (id && /^[\w.:-]+$/.test(id)) el.id=id;
+      if (node.tagName === 'A') {const href = node.getAttribute('href') || ''; if (/^https:\/\//.test(href)) {el.href = href; el.target = '_blank'; el.rel = 'noopener noreferrer';} else if (/^#[\w.:-]+$/.test(href)) el.setAttribute('href',href);noteLink(el,href);}
       node.childNodes.forEach(child => el.append(clean(child))); return el;
     }
     const fragment = document.createDocumentFragment(); template.content.childNodes.forEach(node => fragment.append(clean(node))); return fragment;
   }
+  function noteLink(link,href) {
+    if (href.startsWith('#linknote-')) {link.setAttribute('role','doc-noteref');link.setAttribute('aria-label',`Ler a nota ${href.slice(10)}`);}
+    if (href.startsWith('#linknoteref-')) {link.setAttribute('role','doc-backlink');link.setAttribute('aria-label',`Regressar ao texto da nota ${href.slice(13)}`);}
+  }
   function tokensFrom(html) {
     const holder = document.createElement('div'); holder.append(safeMarkup(html)); const tokens = [];
-    function visit(node, italic) {
-      if (node.nodeType === Node.TEXT_NODE) (node.textContent.match(/\s+|\S+/g) || []).forEach(text => tokens.push({text,italic}));
-      else node.childNodes.forEach(child => visit(child,italic || node.nodeName === 'EM' || node.nodeName === 'I'));
+    function visit(node, italic, bold=false, href='') {
+      const start=tokens.length;
+      if (node.nodeType === Node.TEXT_NODE) (node.textContent.match(/\s+|\S+/g) || []).forEach(text => tokens.push({text,italic,bold,href}));
+      else if (node.nodeName === 'BR') tokens.push({text:'\n',br:true,italic,bold,href});
+      else node.childNodes.forEach(child => visit(child,italic || node.nodeName === 'EM' || node.nodeName === 'I',bold || node.nodeName === 'STRONG' || node.nodeName === 'B',node.nodeName === 'A' ? (node.getAttribute('href') || href) : href));
+      if (node.nodeType === Node.ELEMENT_NODE && node.id) {
+        if (tokens.length === start) tokens.push({text:'',italic,bold,href});
+        tokens[start].anchors=[...(tokens[start].anchors || []),node.id];
+      }
     }
     visit(holder,false); return tokens;
   }
-  function paragraph(tokens, continued, first) {
-    const p = document.createElement('p'); if (continued) p.classList.add('continued'); if (first) p.classList.add('start-paragraph');
-    let active = p, italic = false;
-    tokens.forEach(token => {if (token.italic !== italic) {italic = token.italic; active = italic ? p.appendChild(document.createElement('em')) : p;} active.append(document.createTextNode(token.text));});
+  function paragraph(tokens, continued, first, meta={}) {
+    const p = document.createElement(meta.kind === 'heading' ? 'h2' : 'p'); if (continued) p.classList.add('continued'); if (first) p.classList.add('start-paragraph');
+    if (meta.kind === 'heading') p.classList.add('reading-heading');
+    if (meta.kind === 'footnote') p.classList.add('reading-footnote');
+    if (!continued) (meta.anchors || []).forEach(id => {const target=document.createElement('span');target.id=id;p.append(target);});
+    let active = p, signature = '';
+    tokens.forEach(token => {
+      if (token.anchors?.length) {token.anchors.forEach(id => {const target=document.createElement('span');target.id=id;p.append(target);});signature='';}
+      if (token.br) {p.append(document.createElement('br'));signature='';return;}
+      const next = `${token.italic}|${token.bold}|${token.href}`;
+      if (next !== signature) {
+        active=p;signature=next;
+        if (token.href) {const a=document.createElement('a');a.setAttribute('href',token.href);noteLink(a,token.href);if (token.href.startsWith('https://')) {a.target='_blank';a.rel='noopener noreferrer';}active=active.appendChild(a);}
+        if (token.bold) active=active.appendChild(document.createElement('strong'));
+        if (token.italic) active=active.appendChild(document.createElement('em'));
+      }
+      if (active.lastChild?.nodeType === Node.TEXT_NODE) active.lastChild.data+=token.text;else active.append(document.createTextNode(token.text));
+    });
     return p;
   }
   function makePage(kind) {
@@ -140,39 +173,47 @@
   }
   async function paginate(b) {
     await Promise.all([document.fonts.load('16.5px "Biblioteca Serif"'),document.fonts.load('italic 16.5px "Biblioteca Serif"'),document.fonts.ready]);
-    const pages = [];
+    const pages = []; pages.contents=[];pages.anchors={};
     function cover(filename, label) {const p = document.createElement('div');p.className = 'page cover-page';p.dataset.density = 'hard';p.innerHTML = `<img src="${asset(`books/${b.id}/${filename}`)}" alt="${label}">`;pages.push(p);}
     cover('cover.jpg',`Capa de ${esc(b.title)}`);
-    const title = makePage('title-page'); $('.page-inner', title).innerHTML = `<div class="library-label">Biblioteca Universal</div><div class="series-label">Coleção ${esc(b.collection)}</div><div class="book-author">${esc(b.author)}</div><h2 class="book-title">${esc(b.title)}</h2><div class="book-genre">Conto</div><div class="title-imprint">Prazeres Interrompidos<br>${esc(b.titlePage.dateLabel)}</div>`;pages.push(title);
-    const technical = makePage('technical-page'); const ti = $('.page-inner',technical); ti.innerHTML = '<h2>Ficha técnica</h2>';b.technical.forEach(html => {const p = document.createElement('p');p.append(safeMarkup(html));ti.append(p);});pages.push(technical);
+    const title = makePage('title-page'); $('.page-inner', title).innerHTML = `<div class="library-label">Biblioteca Universal</div><div class="series-label">Coleção ${esc(b.collection)}</div><div class="book-author">${esc(b.author)}</div><h2 class="book-title">${esc(b.title)}</h2><div class="book-genre">${esc(b.titlePage.genre || 'Conto')}</div><div class="title-imprint">Prazeres Interrompidos<br>${esc(b.titlePage.dateLabel)}</div>`;pages.push(title);
+    const technical = makePage('technical-page'); if (b.technical.join('').length>700) technical.classList.add('technical-page-long'); const ti = $('.page-inner',technical); ti.innerHTML = '<h2>Ficha técnica</h2>';b.technical.forEach(html => {const p = document.createElement('p');p.append(safeMarkup(html));ti.append(p);});pages.push(technical);
     const measure = document.createElement('div'); measure.className = 'book'; measure.style.cssText = 'position:fixed;left:-10000px;top:0;width:420px;visibility:hidden;pointer-events:none';document.body.append(measure);
     let active, prose, inner;
     function newPage(first = false) {
       active = makePage('story-page'); inner = $('.page-inner',active);
       inner.innerHTML = `<div class="running-title">${esc(b.author)} · ${esc(b.title)}</div>${first ? `<h2 class="story-heading">${esc(b.title)}</h2>` : ''}<div class="page-prose"></div><span class="folio">${pages.length + 1}</span>`;
-      prose = $('.page-prose',active); measure.replaceChildren(active); pages.push(active);
+      prose = $('.page-prose',active); prose.lang=b.language || 'pt-PT'; measure.replaceChildren(active); pages.push(active);
     }
     const fits = () => prose.getBoundingClientRect().bottom <= inner.getBoundingClientRect().top + 555;
     newPage(true);
     b.paragraphs.forEach((html,index) => {
+      const meta=b.paragraphMeta?.[index] || {};
+      if (meta.kind === 'heading' && prose.childElementCount && inner.getBoundingClientRect().top + 555 - prose.getBoundingClientRect().bottom < 100) newPage();
       const tokens = tokensFrom(html); let from = 0;
       while (from < tokens.length) {
-        const p = paragraph(tokens.slice(from),from > 0,index === 0 && from === 0);prose.append(p);
+        const p = paragraph(tokens.slice(from),from > 0,index === 0 && from === 0,meta);prose.append(p);
+        if (!from) {
+          const entry=b.contents?.find(entry => entry.paragraph===index);if (entry) pages.contents.push([entry.title,pages.length-1]);
+        }
         if (fits()) break;
         p.remove();
         const available = inner.getBoundingClientRect().top + 555 - prose.getBoundingClientRect().bottom;
         if (prose.childElementCount && available < 50) {newPage();continue;}
         let low = 1, high = tokens.length - from, best = 0;
-        while (low <= high) {const n = Math.floor((low + high) / 2);const candidate = paragraph(tokens.slice(from,from + n),from > 0,index === 0 && from === 0);prose.append(candidate);if (fits()) {best=n;low=n+1;}else high=n-1;candidate.remove();}
+        while (low <= high) {const n = Math.floor((low + high) / 2);const candidate = paragraph(tokens.slice(from,from + n),from > 0,index === 0 && from === 0,meta);prose.append(candidate);if (fits()) {best=n;low=n+1;}else high=n-1;candidate.remove();}
         if (!best) throw new Error('O texto não cabe na página.');
         // Keep spaces with the preceding page, retaining every source character.
         while (from + best < tokens.length && /^\s+$/.test(tokens[from + best].text)) best++;
-        prose.append(paragraph(tokens.slice(from,from + best),from > 0,index === 0 && from === 0));
+        prose.append(paragraph(tokens.slice(from,from + best),from > 0,index === 0 && from === 0,meta));
         from += best; if (from < tokens.length) newPage();
       }
     });
     // Replacing a measured page detaches it; the array retains the full sequence.
     measure.remove();
+    // Index the finished pages, since a reference can occur halfway through a
+    // paragraph that continues over several pages.
+    pages.forEach((page,index) => page.querySelectorAll('[id]').forEach(target => {pages.anchors[target.id]=index;}));
     cover('back.jpg','Contracapa ilustrada');
     return pages;
   }
@@ -224,16 +265,24 @@
     new ResizeObserver(setScale).observe(viewport);
     document.addEventListener('fullscreenchange', () => requestAnimationFrame(setScale));
     const jump = index => {pageFlip.turnToPage(Math.max(0,Math.min(pageCount - 1,index)));};
+    function highlight(target) {
+      if (!target) return;
+      const visible=target.matches('span:empty') ? target.nextElementSibling || target.parentElement : target;
+      visible.classList.add('note-highlight');visible.setAttribute('tabindex','-1');visible.focus({preventScroll:true});
+      setTimeout(() => visible.classList.remove('note-highlight'),3000);
+    }
+    stage.addEventListener('click', event => {const a=event.target.closest('a[href^="#"]');if (!a) return;const id=a.getAttribute('href').slice(1),index=pages.anchors[id];if (index!==undefined) {event.preventDefault();event.stopPropagation();jump(index);highlight(stage.querySelector(`[id="${id}"]`));}},true);
     $('#previous-page').addEventListener('click', () => pageFlip.flipPrev());$('#next-page').addEventListener('click', () => pageFlip.flipNext());
     $('#page-form').addEventListener('submit', event => {event.preventDefault();jump((Number($('#page-number').value) || 1) - 1);});
     $('#page-number').addEventListener('change', () => jump((Number($('#page-number').value) || 1) - 1));
-    document.addEventListener('keydown', event => {if ($('dialog[open]') || /INPUT|SELECT|TEXTAREA/.test(event.target.tagName) || event.altKey || event.ctrlKey || event.metaKey) return;if (event.key === 'ArrowRight') {event.preventDefault();pageFlip.flipNext();}if (event.key === 'ArrowLeft') {event.preventDefault();pageFlip.flipPrev();}});
+    document.addEventListener('keydown', event => {if ($('dialog[open]') || /INPUT|SELECT|TEXTAREA|AUDIO/.test(event.target.tagName) || event.altKey || event.ctrlKey || event.metaKey) return;if (event.key === 'ArrowRight') {event.preventDefault();pageFlip.flipNext();}if (event.key === 'ArrowLeft') {event.preventDefault();pageFlip.flipPrev();}});
     if (savedPage > 0 && savedPage < pageCount && !requested) {$('#resume-banner').hidden=false;$('#resume-label').textContent = `Continuar a leitura na página ${savedPage + 1}?`;$('#resume-reading').addEventListener('click', () => {jump(savedPage);$('#resume-banner').hidden=true;});$('#dismiss-resume').addEventListener('click', () => {$('#resume-banner').hidden=true;});}
     $('#fullscreen').addEventListener('click', async () => {try {if (document.fullscreenElement) await document.exitFullscreen();else await $('#reader-surface').requestFullscreen();}catch {toast('Para ampliar o leitor, use «Abrir página».');}});
-    const text = $('#text-content');text.replaceChildren();const heading=document.createElement('h2');heading.textContent=book.title;text.append(heading);book.paragraphs.forEach(html => text.append(safeMarkup(html)));
+    const text = $('#text-content');text.replaceChildren();const heading=document.createElement('h2');heading.textContent=book.title;text.append(heading);book.paragraphs.forEach((html,index) => {const fragment=safeMarkup(html);(book.paragraphMeta?.[index]?.anchors || []).forEach(id => {const target=document.createElement('span');target.id=id;fragment.prepend(target);});text.append(fragment);});
+    text.addEventListener('click',event => {const a=event.target.closest('a[href^="#"]');if (!a) return;const target=text.querySelector(`[id="${a.getAttribute('href').slice(1)}"]`);if (target) {event.preventDefault();target.scrollIntoView({block:'start'});highlight(target);}});
     $('#text-mode').addEventListener('click', () => openDialog($('#text-dialog')));
     let fontSize = 20;$('#font-smaller').addEventListener('click', () => {fontSize=Math.max(16,fontSize-2);text.style.fontSize=fontSize+'px';});$('#font-larger').addEventListener('click', () => {fontSize=Math.min(32,fontSize+2);text.style.fontSize=fontSize+'px';});
-    const entries = [['Capa',0],['Folha de rosto',1],['Ficha técnica',2],[book.title,3],['Contracapa',pageCount - 1]];
+    const entries = [['Capa',0],['Folha de rosto',1],['Ficha técnica',2],[book.title,3],...pages.contents,['Contracapa',pageCount - 1]];
     $('#contents-list').innerHTML = entries.map(([name,index]) => `<button data-page="${index}"><span>${esc(name)}</span><span>${index + 1}</span></button>`).join('');
     $$('#contents-list button').forEach(button => button.addEventListener('click', () => {jump(Number(button.dataset.page));$('#contents-dialog').close();}));
     $('#contents').addEventListener('click', () => openDialog($('#contents-dialog')));

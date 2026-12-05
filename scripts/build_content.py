@@ -96,7 +96,7 @@ def social_preview(cover: Path, target: Path, work: Path, library=False):
         c.drawString(x, 359, "Universal")
         c.setFont("SocialSerif", 23)
         c.drawString(x, 278, "Clássicos para ler e partilhar.")
-        draw_tracking(c, "COLEÇÃO CONTOS", x, 220, 14, 1.2)
+        draw_tracking(c, "OS NOSSOS LIVROS", x, 220, 14, 1.2)
     else:
         draw_tracking(c, "BIBLIOTECA UNIVERSAL · CONTOS", x, 499, 14, 1.05)
         c.setFillColor(cream)

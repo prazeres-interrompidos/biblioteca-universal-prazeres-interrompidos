@@ -31,3 +31,11 @@ O leitor pagina o texto com letra de tamanho fixo antes de redimensionar a apres
 Os downloads públicos são servidos por GitHub Releases. O workflow `publicar-livros.yml` valida tamanho e SHA-256 e publica os ficheiros da edição. Os ficheiros de entrada do workflow ficam em `.github/release-assets/`, que não integra o site publicado pelo Jekyll. As imagens e o texto necessários à leitura online ficam no GitHub Pages.
 
 Para preparar uma futura edição editorial, `scripts/build_content.py` requer uma cópia do pacote editorial original e as dependências Python PyMuPDF, lxml, Pillow e ReportLab. As instruções constam do próprio script. Os dados já publicados não dependem desse pacote para funcionar.
+
+## Edições aprovadas e episódios
+
+O importador `scripts/build_approved_book.py --editorial ../lote_82 --case L001` exige aprovação expressa, ausência de reservas de publicação e validação EPUBCheck. Importa apenas o caso indicado. Os registos publicados identificam o caso editorial, a aprovação e os hashes da fonte e dos downloads.
+
+Cada livro pode ter `podcastEpisode`, com o título completo e a ligação áudio do feed oficial. O título é apresentado integralmente, sem separar ou reescrever os créditos. O áudio usa o alojamento original do podcast, com `preload="none"`, sem reprodução automática e sem guardar uma cópia MP3 neste repositório. O leitor aparece no catálogo e na página individual, incluindo o modo de incorporação.
+
+Catálogo, língua, coleção, fonte e endereço dos downloads são específicos de cada edição. O leitor inclui títulos de secção e notas da edição inglesa de Ovídio; a pesquisa também reconhece «Arte de Amar». O workflow valida e publica os anexos das edições aprovadas em releases separados, preservando a edição anterior de «Um poeta lírico».
