@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L052",
+  "slug": "o-homem-invisivel",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 203,
+  "paragraphs": 1172,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L052_The_Invisible_Man_H_G_Wells.pdf",
+      "bytes": 1175506,
+      "sha256": "4bbb8badea5450d2bb73785f5b44618b2acfd1ebacda3ecc0ed8e5c5917928f2"
+    },
+    "epub": {
+      "filename": "L052_The_Invisible_Man_H_G_Wells.epub",
+      "bytes": 824716,
+      "sha256": "c9f3b4f3c51dead82e505dbc1f9aab94acdbf460daada13c32e137f79ad47930"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "c9f3b4f3c51dead82e505dbc1f9aab94acdbf460daada13c32e137f79ad47930",
+    "bodyTextSha256": "2040890de1331d22dc07f8c041a289bc35de5da11b78b25b5a882b3fd3bdd2df",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "177",
+    "title": "Episódio 177 - O Homem Invisível, H. G. Wells",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-177---O-Homem-Invisvel--H--G--Wells-e25gmk7",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/71899207/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-5-9%2F334285946-44100-2-c89736c8cf806.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 111,
+    "guid": "d8c8775a-1a42-473d-86af-219b6b265e7a",
+    "publishedDate": "Sat, 10 Jun 2023 07:00:15 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

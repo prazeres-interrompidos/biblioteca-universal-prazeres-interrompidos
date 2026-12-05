@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L056",
+  "slug": "consequencias-economicas-da-paz",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 327,
+  "paragraphs": 1840,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L056_The_Economic_Consequences_of_the_Peace_John_Maynard_Keynes.pdf",
+      "bytes": 1285025,
+      "sha256": "f4b45816893c2908447656367614ccbeb60050bc8387262f18c1cc596df0b859"
+    },
+    "epub": {
+      "filename": "L056_The_Economic_Consequences_of_the_Peace_John_Maynard_Keynes.epub",
+      "bytes": 849006,
+      "sha256": "bb7393c1e92146fa5464bec04d710f9e0e2c027e37896ded8531a8814b92a841"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "bb7393c1e92146fa5464bec04d710f9e0e2c027e37896ded8531a8814b92a841",
+    "bodyTextSha256": "3f4cfb89d0e82dc5203b7a75d46bcb95a552ed8446674fa1abcca22108e53b1f",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "148",
+    "title": "Episódio 148 - The Economic Consequences of the Peace, John Maynard Keynes",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-148---The-Economic-Consequences-of-the-Peace--John-Maynard-Keynes-e1ve2mj",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/65521811/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-1-23%2F314423043-44100-2-313303e4cbd84.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 98,
+    "guid": "68434209-4304-4589-b230-a740d11408f2",
+    "publishedDate": "Sun, 26 Feb 2023 08:00:26 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L027",
+  "slug": "tao-teh-king",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 53,
+  "paragraphs": 291,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L027_The_Tao_Teh_King_Lao_Tse.pdf",
+      "bytes": 784547,
+      "sha256": "433eb9603ea5213f7276ab55e41641ed18828b0fa8f1e6af1f552821ee89a288"
+    },
+    "epub": {
+      "filename": "L027_The_Tao_Teh_King_Lao_Tse.epub",
+      "bytes": 629453,
+      "sha256": "4a7ab18b92da99f6f07012eca7c250db0b9cf2ade729192e3e082e308a8d9b38"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "4a7ab18b92da99f6f07012eca7c250db0b9cf2ade729192e3e082e308a8d9b38",
+    "bodyTextSha256": "101e0a2b2834d4ed75b6be674b1e57b25bf7cf1da487fbea9502fa432a82dd93",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "410",
+    "title": "Episódio 410 - O Livro das Cinco Mil Palavras, Lao Tse (Editora Assírio & Alvim)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-410---O-Livro-das-Cinco-Mil-Palavras--Lao-Tse-Editora-Assrio--Alvim-e34qlsa",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/104731978/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-28%2F402953292-44100-2-ad64e88b43c.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 116,
+    "guid": "223b9e38-65b2-418e-8243-178ccd463678",
+    "publishedDate": "Sun, 29 Jun 2025 08:00:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

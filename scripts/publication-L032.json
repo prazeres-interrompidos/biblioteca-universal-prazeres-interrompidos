@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L032",
+  "slug": "candide",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 167,
+  "paragraphs": 415,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L032_Candide_ou_loptimisme_Voltaire.pdf",
+      "bytes": 1131251,
+      "sha256": "7866d26e74d21dcfd26b41c182bfe50c6f7e0925fe9452d956919ecfa0193bae"
+    },
+    "epub": {
+      "filename": "L032_Candide_ou_loptimisme_Voltaire.epub",
+      "bytes": 882405,
+      "sha256": "bf239c5b1f48a802a93cc7fb9c550c0f5682d2cabb3286d51d5002a430ce2ca4"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "bf239c5b1f48a802a93cc7fb9c550c0f5682d2cabb3286d51d5002a430ce2ca4",
+    "bodyTextSha256": "c8872597ddddc8f68fd020bfb19571ac1d5d730ece77c6a7ddf4130e6e61e7c1",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "351",
+    "title": "Episódio 351 - Cândido ou O Otimismo, Voltaire (Editora Relógio D’Água)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-351---Cndido-ou-O-Otimismo--Voltaire-Editora-Relgio-Dgua-e2srgbl",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/96370485/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-29%2F392232266-44100-2-51c6ddb6e6de6.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 121,
+    "guid": "9ef3e3a7-272d-4838-81c7-0cc8f8a4aa37",
+    "publishedDate": "Sun, 29 Dec 2024 10:48:46 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

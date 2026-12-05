@@ -1,0 +1,636 @@
+{
+  "schemaVersion": 2,
+  "id": "sem-amanha",
+  "editorialCaseId": "L039",
+  "approved": true,
+  "approvalDate": "2026-12-05",
+  "releaseTag": "classicos-sem-amanha-v1",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sem-amanha-v1/",
+  "title": "Point de lendemain",
+  "originalTitle": "Sem Amanhã",
+  "author": "Vivant Denon",
+  "collection": "Contos",
+  "library": "Biblioteca Universal",
+  "language": "fr",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "publishedDate": "2026-12-05",
+  "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "27018",
+    "url": "https://www.gutenberg.org/ebooks/27018",
+    "edition": "Reimpressão de Estrasburgo, 1861, da edição de 1812",
+    "lawUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475"
+  },
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "titlePage": {
+    "title": "Point de lendemain",
+    "author": "Vivant Denon",
+    "collection": "Contos",
+    "library": "Biblioteca Universal",
+    "genre": "Contos",
+    "publisher": "Prazeres Interrompidos",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "technical": [
+    "<i xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\">Point de lendemain</i> · Vivant Denon",
+    "Edição digital: Prazeres Interrompidos, 2026.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/>Biblioteca Universal · Contos.",
+    "Texto de <i xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\">Point de lendemain</i>.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/>Fonte: Project Gutenberg, eBook n.º 27018.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/><a xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" href=\"https://www.gutenberg.org/ebooks/27018\">www.gutenberg.org/ebooks/27018</a>",
+    "Transcrição e preparação da fonte: Produced by Laurent Vogel (This book was produced from scanned images of public domain material from the Google Print project.).",
+    "Grafia da fonte preservada. Edição de texto; ilustrações da edição de origem não reproduzidas.",
+    "Texto em domínio público em Portugal, segundo os prazos aplicáveis ao autor e ao tradutor (<a xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" href=\"https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475\">artigos 31.º e 38.º do CDADC</a>).",
+    "Capa e contracapa: ilustração criada com inteligência artificial.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/>Distribuição gratuita e sem fins comerciais."
+  ],
+  "paragraphs": [
+    "<h1 id=\"texto_001-bu_h_0_0\">POINT<br/>\n<span class=\"large\">DE LENDEMAIN</span></h1>",
+    "<p class=\"t2\"><span class=\"sc\">Conte</span></p>",
+    "<p class=\"c\"><i>«La lettre tue et l'esprit vivifie.»<br/>\n(H. D. S. P.)</i></p>",
+    "<p class=\"c\">STRASBOURG</p>",
+    "<p class=\"c\"><span class=\"small\"><b>M. D. CCC. LXI</b></span></p>",
+    "<p class=\"c top4em\">Réimpression de l'édition de 1812,<br/>\ntirée à très-petit nombre.</p>",
+    "<p class=\"r small\">Strasbourg, Imprimerie de Veuve Berger-Levrault.</p>",
+    "<p>«Une femme d'esprit est un diable en intrigue;</p>",
+    "<p>Et, dès que son caprice a prononcé tout bas</p>",
+    "<p>L'arrêt de notre honneur, il faut passer le pas.»<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_1\" id=\"texto_001-FNanchor_1\">[1]</a></p>",
+    "<p>Cette pensée est justifiée\npar le petit conte <i>Point de\nLendemain</i>, une des intrigues\nles plus piquantes qur le spirituel\n<i>Causeur du Lundi</i> ait\nsignalées à la curiosité de ses\nnombreux lecteurs dans un\narticle sur Charles Nodier.<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_2\" id=\"texto_001-FNanchor_2\">[2]</a></p>",
+    "<p>«<i>Le dernier chapitre de mon\nroman<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_3\" id=\"texto_001-FNanchor_3\">[3]</a></i> écrivait M. Sainte-Beuve\nen 1840, est une réminiscence\ntrès-égayée d'une\ngénération légère, qui avait\neu, comme Nodier l'a très-bien\ndit, <i>Faublas</i> pour <i>Télémaque</i>.\nJ'aime peu à tous\négards ce <i>dernier chapitre</i>,\nsi spirituel qu'il soit, il rappelle\ntrop son modèle par\ndes côtés non-seulement scabreux,\nmais un peu vulgaires.\nJe ne sais en ce genre\nde vraiment délicat que le\npetit conte <i>Point de Lendemain</i>\nde Denon, qu'on peut\nciter sans danger, puisqu'on\nne trouvera nulle part à le\nlire.»</p>",
+    "<p>Si M. Sainte-Beuve ne s'était\noccupé que du <i>dernier\nchapitre de mon roman</i>, il\nn'aurait pas, d'abord excité la\ncuriosité en citant un livre\ndont la lecture paraît à son\navis offrir des dangers, puis\ncommis une erreur, car, tout\nle monde peut trouver à lire\nce conte, et enfin, ce qui est\nplus sérieux, fait naître dans\nl'esprit de ses lecteurs l'idée,\nque lui-même a lu d'une manière\nbien superficielle certains\nouvrages auxquels il a\ncependant consacré des articles\nde critique.</p>",
+    "<p>Il y a même lieu de s'étonner\nque M. Sainte-Beuve n'ait\npas remarqué dans la <i>Physiologie\ndu mariage</i>, dont il avait\ncependant déjà parlé en 1834,\nce petit conte «<i>vraiment délicat</i>»\nintercalé presqu'en entier\npar Balzac dans «<i>cette\nmacédoine de saveur mordante\net graveleuse qui annonce\nun compatriote bien\nappris de Rabelais, ou du\nmoins de Béroalde de Verville.</i>»<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_4\" id=\"texto_001-FNanchor_4\">[4]</a></p>",
+    "<p>On pourrait encore ne pas\nêtre de l'avis de M. Sainte-Beuve\nau sujet de <i>Point de\nLendemain</i>, car un conte n'est\n«<i>vraiment délicat</i>» qu'autant\nque le cœur y joue un rôle, et\ndans celui-ci le cœur est remplacé\npar l'esprit. Mais n'ergotons\npas à ce sujet, et remercions\nplutôt M. Sainte-Beuve\nqui est une autorité en matière\nde critique, d'avoir appelé\nl'attention de maint bibliomane\nsur la petite édition de\nDenon aujourd'hui une rareté\nbibliographique.</p>",
+    "<p>Le bibliophile Jacob<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_5\" id=\"texto_001-FNanchor_5\">[5]</a> va\nmaintenant nous faire connaître\ncomment Balzac a été\namené à commettre <i>une intercalation</i>.</p>",
+    "<p>«En 1830<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_6\" id=\"texto_001-FNanchor_6\">[6]</a> un exemplaire\nde ce conte fut communiqué\nà Balzac, par le baron Dubois,\nchirurgien de l'empereur,\net Balzac enchanté de\nla conquête de cet opuscule,\nqu'on lui donnait comme entièrement\ninconnu, ne se fit\npas scrupule de l'admettre\ndans le second volume de la\n<i>Physiologie du mariage</i> en y\nfaisant quelques retouches\net sans dire la source de son\nheureux larcin.»</p>",
+    "<p>On trouve dans la <i>Physiologie\ndu mariage</i><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_7\" id=\"texto_001-FNanchor_7\">[7]</a> les circonstances\nqui ont amené la publication\nde cet opuscule par\nDenon.</p>",
+    "<p>«Un jour, à la fin d'un repas\ndonné à quelques intimes\npar le prince Lebrun, les\nconvives, échauffés par le\nchampagne, en étaient sur\nle chapitre intarissable des\nruses féminines. La récente\naventure arrivée à M<sup>me</sup> la\ncomtesse R. S. D. J. D. A.<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_8\" id=\"texto_001-FNanchor_8\">[8]</a>\nà propos d'un collier, avait\nété le principe de cette conversation.\nUn artiste aimable,\nun savant aimé de l'empereur,\nsoutenait vigoureusement\nl'opinion peu virile,\nsuivant laquelle il serait interdit\nà l'homme de résister\navec succès aux trames ourdies\npar la femme. J'ai heureusement\néprouvé, disait-il,\nque rien n'est sacré pour\nelles……</p>",
+    "<p>«Les dames se récrièrent.—Mais\nje puis citer un fait.—C'est\nune exception!—</p>",
+    "<p>«Écoutons l'histoire!… dit\nune jeune dame.</p>",
+    "<p>«Oh, racontez-nous-la! s'écrièrent\ntous les convives.</p>",
+    "<p>«Le prudent vieillard jeta\nles yeux autour de lui, et\naprès avoir vérifié l'âge des\ndames, il sourit en disant:\nPuisque nous avons tous expérimenté\nla vie, je consens\nà vous narrer l'aventure. Il\nse fit un grand silence, et le\nconteur commença.</p>",
+    "<p>«Plus d'une fois les dames,\nprivées de leurs éventails,\nrougirent des aveux un peu\ntrop sincères faits par l'aimable\nvieillard, dont l'élocution\nprestigieuse obtint\ngrâce pour certains détails\nde ses amours éphémères,\ndétails que nous avons supprimés\ncomme trop érotiques\npour l'époque actuelle. Cependant,\nil est à croire que\nchaque dame le complimenta\nparticulièrement; car quelques\ntemps après il leur offrit\nà toutes, ainsi qu'aux convives\nmasculins, un exemplaire\nde son récit imprimé\nà vingt-cinq exemplaires par\nPierre Didot. C'est sur le\nn<sup>o</sup> 24<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_9\" id=\"texto_001-FNanchor_9\">[9]</a> que nous avons pris\nles éléments de cette narration.»</p>",
+    "<p>Le bruit courut alors qu'une\nprincesse impériale avait fourni\nles principaux traits du tableau,\net que Denon était un peintre\nindiscret. On n'ignore\npas que Denon connut beaucoup\npar sa liaison avec Dorat,\ncette femme, aussi gracieuse\nqu'aimable,<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_10\" id=\"texto_001-FNanchor_10\">[10]</a> dont le poëte\nLebrun a dit:</p>",
+    "<p>Chloé belle et poëte a deux petits travers</p>",
+    "<p>Elle fait son visage et ne fait pas ses vers.</p>",
+    "<p>A la suite de ces bruits,\nplusieurs exemplaires de ce\nconte auraient été détruits.</p>",
+    "<p>Dans les premières éditions\nde la <i>Physiologie du mariage</i>,\nBalzac n'indique aucun nom\nd'auteur; ce n'est que dans\nune des dernières de cet ouvrage\nqu'il fit connaître que\n<i>Point de lendemain</i> ne lui appartenait\nqu'en qualité d'éditeur,\npuis mieux renseigné à\nl'égard du conte et du conteur,\nil remplaça le nom de\nDenon par celui de Dorat dans\nl'édition de la <i>Comédie humaine</i>.</p>",
+    "<p class=\"top4em\">La plupart des bibliographes\nne mentionnent que\nla petite édition que le baron\nVivant-Denon, alors directeur\ngénéral des musées de l'empereur,\nfit imprimer, en 1812,\nchez Pierre Didot sans nom\nd'auteur. Ils ignoraient sans\ndoute l'existence de <i>Point de\nlendemain</i> dans les œuvres de\nDorat. Cependant M. Brunet,\ndans sa dernière édition du\n<i>Manuel de l'amateur de livres<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_11\" id=\"texto_001-FNanchor_11\">[11]</a>,\ntome II, 1<sup>re</sup> partie</i>, indique\nque le conte parut pour la\npremière fois dans les œuvres\nde Dorat. M. Paul Chéron,\nde la bibliothèque impériale,\ndans son <i>Catalogue général de\nla librairie française au XIX<sup>e</sup>\nsiècle</i><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_12\" id=\"texto_001-FNanchor_12\">[12]</a>, signale également ce\nconte, et l'attribue à Dorat.\nIl dit qu'il a été tiré à 300\nexemplaires, c'est évidemment\nune erreur, car cette\npetite plaquette n'a été tout\nau plus tirée qu'à 30; elle est\ntrès-rare aujourd'hui et ne se\ntrouve que dans quelques bibliothèques\nd'amateurs.<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_13\" id=\"texto_001-FNanchor_13\">[13]</a></p>",
+    "<p>Il nous reste maintenant à\nexaminer si Denon n'a pas été\nplagiaire.</p>",
+    "<p>Denon écrivait élégamment;\nil contait surtout fort\nbien, et sa conversation spirituelle\net toujours fertile en\nanecdotes amusait beaucoup\nLouis XV et Madame de\nPompadour.</p>",
+    "<p>Il n'est donc pas probable\nqu'il se soit attribué un conte\nqui avait été imprimé<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_14\" id=\"texto_001-FNanchor_14\">[14]</a> déjà\nen 1780; aussi avons-nous la\ncertitude morale que Dorat\nest l'auteur de <i>Point de lendemain</i>,\ncar les changements\napportés à l'édition publiée\npar Denon trente ans plus\ntard sont presque insignifiants\net ne consistent guère qu'en\nquelques corrections de style.</p>",
+    "<p>Si le champ des suppositions\nest ouvert, et il doit l'être\nquand il s'agit de disculper\nun auteur accusé de plagiat,\non pourrait être porté à croire,\nen voyant tout l'intérêt de\nDenon pour ce petit conte,\nqu'il en a été le héros et que\nDorat n'a fait que mettre en\n<i>lumière</i> les confidences de\nl'artiste.</p>",
+    "<p>M<sup>me</sup> la comtesse Isabella\nAlbrizzi, dans ses <i>Ritrati</i><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_15\" id=\"texto_001-FNanchor_15\">[15]</a>,\nparle avec enthousiasme des\nsuccès galants de Denon et\nl'on sait qu'amoureux de toutes\nles actrices et afin d'avoir le\nprivilége de les voir plus fréquemment,\nil donna <i>aux Français</i>\nune comédie, <i>Le bon Père</i>,\nqui eut un succès médiocre.</p>",
+    "<p>On peut donc lui attribuer\nl'aventure, et il serait assez\npiquant que le <i>marquis minautorisé\ntout en minautorisant</i>,\nfut Dorat lui-même avec qui\nDenon était très lié.</p>",
+    "<p>Il existe encore un petit\nvolume intitulé: <i>La Nuit Merveilleuse\nou le nec plus ultra\ndu plaisir</i><a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_16\" id=\"texto_001-FNanchor_16\">[16]</a>, c'est le conte\n<i>Point de lendemain</i> amplifié\npar des détails trop licencieux.\nCe livre de la fin du siècle\ndernier, imprimé bien certainement\ndans un moment où\nla discorde avait substitué la\nlicence à la liberté de la presse,\nn'était pas inconnu à Denon.\nBien que pour nous il n'en soit\npas l'auteur, ce volume lui a\nau moins servi quand il a publié\nsa petite édition.</p>",
+    "<p>Nous trouvons, en effet,\npour appuyer notre assertion,\nle passage suivant dans le\nconte de Dorat page 235:</p>",
+    "<p>«<i>Il en est des baisers comme\ndes confidences, ils s'attirent.\nEn effet, etc.</i>» Dans <i>la Nuit\nMerveilleuse</i> il y a: «<i>Il en est\ndes baisers comme des confidences,\nils s'attirent, ils s'accélèrent\net s'échauffent les uns\npar les autres.</i>»</p>",
+    "<p>Cette dernière phrase est\nidentique dans l'édition de\nDenon.</p>",
+    "<p>Depuis, maint auteur dramatique<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_17\" id=\"texto_001-FNanchor_17\">[17]</a>\na pillé le sujet du\nconte <i>Point de lendemain</i> qui\nest sans contredit une des plus\ncharmantes productions du\ngenre galant; on y admire un\nesprit vif, des détails aussi\ningénieux que gracieux et\nune peinture assez vraie des\ntravers aimables qui caractérisaient\nsi bien la nation française\nau dix-huitième siècle.\nC'est une fourberie des plus\nséduisantes ourdie par la\nfemme pour satisfaire un caprice.\nQuant à sa morale…,\nBalzac l'a définie; «cette anecdote»,\ndit-il, «a le mérite de\nprésenter à la fois de hautes\ninstructions aux maris, et\naux célibataires la peinture\ndes mœurs du siècle dernier.»</p>",
+    "<p class=\"s\">* *</p>",
+    "<h2 class=\"nobreak\" id=\"texto_001-bu_h_0_1\">Notes</h2>",
+    "<p>\n<a id=\"texto_001-Footnote_1\"/>\n<a href=\"#texto_001-FNanchor_1\" class=\"pginternal\">\n<span class=\"label\">[1]</span></a> Molière. <i>L'école des femmes</i>, acte III,\nsc. III.</p>",
+    "<p>\n<a id=\"texto_001-Footnote_2\"/>\n<a href=\"#texto_001-FNanchor_2\" class=\"pginternal\">\n<span class=\"label\">[2]</span></a> Portraits littéraire. <i>Paris, Didier,\n1852, tome 1<sup>er</sup>, p. 451-452.</i></p>",
+    "<p>\n<a id=\"texto_001-Footnote_3\"/>\n<a href=\"#texto_001-FNanchor_3\" class=\"pginternal\">\n<span class=\"label\">[3]</span></a> Nouvelle de Charles Nodier, publiée\nen 1803.</p>",
+    "<p>\n<a id=\"texto_001-Footnote_4\"/>\n<a href=\"#texto_001-FNanchor_4\" class=\"pginternal\">\n<span class=\"label\">[4]</span></a> Sainte-Beuve. Portraits contemporains.\n<i>Didier, 1846, p. 452, article Balzac.</i></p>",
+    "<p>\n<a id=\"texto_001-Footnote_5\"/>\n<a href=\"#texto_001-FNanchor_5\" class=\"pginternal\">\n<span class=\"label\">[5]</span></a> Bulletin du Bouquiniste. <i>A. Aubry à\nParis; 1<sup>re</sup> année, 1857, N<sup>o</sup> 7, p. 153.</i></p>",
+    "<p>\n<a id=\"texto_001-Footnote_6\"/>\n<a href=\"#texto_001-FNanchor_6\" class=\"pginternal\">\n<span class=\"label\">[6]</span></a> En 1828 ou 1829, car c'est dans le\ncourant de cette dernière année, que\nparut alors sans nom d'auteur <i>la Physiologie\ndu mariage</i> (catalogue A. Dutacq.\n<i>Paris, Téchener, 1857</i>).</p>",
+    "<p>\n<a id=\"texto_001-Footnote_7\"/>\n<a href=\"#texto_001-FNanchor_7\" class=\"pginternal\">\n<span class=\"label\">[7]</span></a> 2<sup>e</sup> édition. <i>Paris, Olivier, 1834,\ntome 2<sup>e</sup>, p. 170</i> et suivantes.</p>",
+    "<p>\n<a id=\"texto_001-Footnote_8\"/>\n<a href=\"#texto_001-FNanchor_8\" class=\"pginternal\">\n<span class=\"label\">[8]</span></a> Regnault de Saint-Jean-d'Angely.</p>",
+    "<p>\n<a id=\"texto_001-Footnote_9\"/>\n<a href=\"#texto_001-FNanchor_9\" class=\"pginternal\">\n<span class=\"label\">[9]</span></a> Les exemplaires ne sont pas numérotés.</p>",
+    "<p>\n<a id=\"texto_001-Footnote_10\"/>\n<a href=\"#texto_001-FNanchor_10\" class=\"pginternal\">\n<span class=\"label\">[10]</span></a> M<sup>me</sup> Moulard, auteur de plusieurs\nouvrages en prose et en vers, aujourd'hui\noubliés, qui épousa M. le comte de Beauharnais,\nl'oncle d'Alexandre de Beauharnais,\npremier mari de l'impératrice\nJoséphine.</p>",
+    "<p>\n<a id=\"texto_001-Footnote_11\"/>\n<a href=\"#texto_001-FNanchor_11\" class=\"pginternal\">\n<span class=\"label\">[11]</span></a> <i>Point de Lendemain</i>, 1812; in-18,\n52 p., papier vélin. Opuscule tiré à petit\nnombre, n'a point été mis dans le commerce;\nil y a un exemplaire sur peau\nvélin: vendu 25 fr. 60 c. <i>Chateaugiron</i>,\nvendu 20 fr. br., en mars 1824.</p>",
+    "<p>\n<a id=\"texto_001-Footnote_12\"/>\n<a href=\"#texto_001-FNanchor_12\" class=\"pginternal\">\n<span class=\"label\">[12]</span></a> Répertoire très-utile, édité par M.\nJanet, mais qui malheureusement est loin\nd'être achevé; prime de l'ancien <i>Courrier\nde la librairie</i>.</p>",
+    "<p>\n<a id=\"texto_001-Footnote_13\"/>\n<a href=\"#texto_001-FNanchor_13\" class=\"pginternal\">\n<span class=\"label\">[13]</span></a> L'édition de 1812 de ce conte ne se\ntrouverait même plus à la bibliothèque impériale.\nElle figurait cependant dans\nles catalogues des bibliothèques de MM.\nde Pixerécourt, baron de Montaran, A.\nRenouard, catalogue T…. (Tripier) 1854.\nCatalogue à prix marqués de M. Potier\n1861, et dans celui de M. de Cigongne.</p>",
+    "<p>Voir aussi la <i>Bibliographie des principaux\nouvrages relatifs à l'amour, aux\nfemmes, au mariage</i>, par M. le C. D'I***.\nParis, Gay, 1861; p. 81, et la <i>Trésor des\nlivres rares et curieux</i>, par Grœsse; 2<sup>e</sup> vol.,\nouvrage actuellement en cours de publication\nà Leipzig.</p>",
+    "<p>\n<a id=\"texto_001-Footnote_14\"/>\n<a href=\"#texto_001-FNanchor_14\" class=\"pginternal\">\n<span class=\"label\">[14]</span></a> <i>Coup d'œil sur la littérature ou collection\nd'ouvrages tant en prose qu'en vers\npar M. Dorat pour faire suivre à ses œuvres</i>.\n<i>Amsterdam</i>, 1780, 2 vol. in-8<sup>o</sup>. On lit à la\npage 87 du 2<sup>e</sup> vol. du recueil: «Il ne se\ntrouve que dans mes mélanges littéraires\net je l'ai transporté dans cette édition\npour ceux qui désirent se le procurer\ndans un ouvrage moins volumineux.»\nOn le trouve également dans un volume\nde Dorat intitulé: <i>Lettres d'une Chanoinesse</i>.\n<i>Paris, Delalain, 1780</i>; p. 46, avec\ncette note: Cette pièce est tirée du <i>Coup d'œil,\netc.</i></p>",
+    "<p>\n<a id=\"texto_001-Footnote_15\"/>\n<a href=\"#texto_001-FNanchor_15\" class=\"pginternal\">\n<span class=\"label\">[15]</span></a> Ritrati. <i>Brescia</i>, 1807, in-18.</p>",
+    "<p>\n<a id=\"texto_001-Footnote_16\"/>\n<a href=\"#texto_001-FNanchor_16\" class=\"pginternal\">\n<span class=\"label\">[16]</span></a> In-18 (s. l. n. d.) <i>Nulle part et partout.</i>\n132 p. avec figures licencieuses ne se rapportant\nmême pas au texte.</p>",
+    "<p>Une suite inédite du conte <i>Point de\nLendemain</i> aurait paru également à la\nVente des Autographes de M. de Pixérécourt\nsous le n<sup>o</sup> 198.</p>",
+    "<p>\n<a id=\"texto_001-Footnote_17\"/>\n<a href=\"#texto_001-FNanchor_17\" class=\"pginternal\">\n<span class=\"label\">[17]</span></a> <i>Madame du Chatelet ou Point de Lendemain</i>,\ncomédie en 1 acte, mêlée de chant,\npar MM. Ancelot et Gustave. <i>Paris</i>,\n1832.</p>",
+    "<p><i>Le Plastron</i>, comédie en 2 actes, mêlée\nde chant, par MM. Xavier, Duvert et\nLauzanne. <i>Paris</i>, 1839.</p>",
+    "<p><i>Le Chandelier</i>, comédie d'Alf. de Musset.\nCette comédie diffère un peu du conte\npar la conclusion; le <i>Chandelier</i> a un\nlendemain.</p>",
+    "<h2 class=\"nobreak\" id=\"texto_001-bu_h_0_2\">POINT DE LENDEMAIN,<br/>\n<span class=\"small\">CONTE.</span></h2>",
+    "<p>J'aimais éperdument la Comtesse\nde ***; j'avais vingt ans, et j'étais ingénu;\nelle me trompa; je me fâchai; elle\nme quitta. J'étais ingénu, je la regrettai;\nj'avais vingt ans, elle me pardonna; et\ncomme j'avais vingt ans, que j'étais ingénu,\ntoujours trompé, mais plus quitté,\nje me croyais l'amant le mieux aimé,\npartant le plus heureux des hommes. Elle\nétait amie de madame de T…, qui\nsemblait avoir quelques projets sur ma\npersonne, mais sans que sa dignité fût\ncompromise. Comme on le verra, madame\nde T… avait des principes de décence\nauxquels elle était scrupuleusement attachée.</p>",
+    "<p>Un jour que j'allais attendre la Comtesse\ndans sa loge, je m'entends appeler\nde la loge voisine. N'était-ce pas encore\nla décente madame de T…? «Quoi!\ndéjà! me dit-on. Quel désœuvrement!\nVenez donc près de moi.—J'étais loin\nde m'attendre à tout ce que cette rencontre\nallait avoir de romanesque et\nd'extraordinaire. On va vîte avec l'imagination\ndes femmes; et dans ce moment\ncelle de madame de T… fut singulièrement\ninspirée. Il faut, me dit-elle, que\nje vous sauve le ridicule d'une pareille\nsolitude; puisque vous voilà, il faut…\nl'idée est excellente. Il semble qu'une\nmain divine vous ait conduit ici. Auriez-vous\npar hasard des projets pour ce soir?\nIls seraient vains, je vous en avertis;\npoint de questions, point de résistance…\nappelez mes gens. Vous êtes charmant.—Je\nme prosterne… on me presse de\ndescendre, j'obéis.—Allez chez Monsieur,\ndit-on à un domestique; avertissez\nqu'il ne rentrera pas ce soir… Puis\non lui parle à l'oreille, et on le congédie.\nJe veux hasarder quelques mots, l'opéra\ncommence, on me fait taire: on écoute,\nou l'on fait semblant d'écouter. A peine\nle premier acte est-il fini, que le même\ndomestique rapporte un billet à madame\nde T…, en lui disant que tout est prêt.\nElle sourit, me demande la main, descend,\nme fait entrer dans sa voiture, et\nje suis déjà hors de la ville avant d'avoir\npu m'informer de ce qu'on voulait faire\nde moi.</p>",
+    "<p>Chaque fois que je hasardais une\nquestion, on répondait par un éclat de\nrire. Si je n'avais bien su qu'elle était\nfemme à grandes passions, et que dans\nl'instant même elle avait une inclination,\ninclination dont elle ne pouvait\nignorer que je fusse instruit, j'aurais été\ntenté de me croire en bonne fortune.\nElle connaissait également la situation\nde mon cœur, car la comtesse de ***\nétait, comme je l'ai déjà dit, l'amie intime\nde madame de T… Je me défendis\ndonc toute idée présomptueuse, et j'attendis\nles événements. Nous relayâmes,\net repartîmes comme l'éclair. Cela commençait\nà me paraître plus sérieux. Je\ndemandai avec plus d'instance jusqu'où\nme mènerait cette plaisanterie.—Elle\nvous mènera dans un très beau séjour;\nmais devinez où: oh! je vous le donne\nen mille… chez mon mari. Le connaissez-vous?—Pas\ndu tout.—Je crois\nque vous en serez content: on nous\nréconcilie. Il y a six mois que cela se négocie,\net il y en a un que nous nous\nécrivons. Il est, je pense, assez galant à\nmoi d'aller le trouver.—Oui: mais, s'il\nvous plaît, que ferai-je là, moi? à quoi\npuis-je y être bon?—Ce sont mes affaires.\nJ'ai craint l'ennui d'un tête-à-tête; vous\nêtes aimable, et je suis bien aise de vous\navoir.—Prendre le jour d'un raccommodement\npour me présenter, cela me paraît\nbizarre. Vous me feriez croire que je\nsuis sans conséquence. Ajoutez à cela\nl'air d'embarras qu'on apporte à une\npremière entrevue. En vérité, je ne vois\nrien de plaisant pour tous les trois dans\nla démarche que vous allez faire.—Ah!\npoint de morale, je vous en conjure;\nvous manquez l'objet de votre emploi.\nIl faut m'amuser, me distraire, et non\nme prêcher.—</p>",
+    "<p>Je la vis si décidée, que je pris le parti\nde l'être autant qu'elle. Je me mis à rire\nde mon personnage, et nous devînmes\ntrès-gais.</p>",
+    "<p>Nous avions changé une seconde fois\nde chevaux. Le flambeau mystérieux de\nla nuit éclairait un ciel pur et répandait\nun demi-jour très-voluptueux. Nous approchions\ndu lieu où allait finir le tête-à-tête.\nOn me faisait, par intervalles, admirer\nla beauté du paysage, le calme de\nla nuit, le silence touchant de la nature.\nPour admirer ensemble, comme de raison,\nnous nous penchions à la même\nportière; le mouvement de la voiture\nfaisait que le visage de madame de T…\net le mien s'entretouchaient. Dans un\nchoc imprévu, elle me serra la main; et\nmoi, par le plus grand hasard du monde,\nje la retins entre mes bras. Dans cette\nattitude, je ne sais ce que nous cherchions\nà voir. Ce qu'il y a de sûr, c'est\nque les objets se brouillaient à mes yeux,\nlorsqu'on se débarrassa de moi brusquement,\net qu'on se rejeta au fond du\ncarrosse. Votre projet, dit-on après une\nrêverie assez profonde, est-il de me convaincre\nde l'imprudence de ma démarche?—Je\nfus embarrassé de la question. Des\nprojets… avec vous… quelle duperie!\nvous les verriez venir de trop loin: mais\nun hasard, une surprise… cela se pardonne.—Vous\navez compté là-dessus, à ce qu'il me semble.—</p>",
+    "<p>Nous en étions là sans presque nous\napercevoir que nous entrions dans\nl'avant-cour du château. Tout était\néclairé, tout annonçait la joie, excepté\nla figure du maître, qui était rétive à\nl'exprimer. Un air languissant ne montrait\nen lui le besoin d'une réconciliation,\nque pour des raisons de famille.\nLa bienséance amène cependant M. de T…\njusqu'à la portière. On me présente,\nil offre la main, et je suis, en rêvant à\nmon personnage passé, présent, et à\nvenir. Je parcours des salons décorés\navec autant de goût que de magnificence,\ncar le maître de la maison raffinait sur\ntoutes les recherches de luxe. Il s'étudiait\nà ranimer les ressources d'un physique\néteint, par des images de volupté.\nNe sachant que dire, je me sauvai par\nl'admiration. La déesse s'empresse de\nfaire les honneurs du temple, et d'en\nrecevoir les compliments.—Vous ne\nvoyez rien; il faut que je vous mène à\nl'appartement de monsieur.—Madame,\nil y a cinq ans que je l'ai fait démolir.—Ah!\nah!» dit-elle.—A souper, ne voilà-t-il\npas qu'elle s'avise d'offrir à Monsieur\ndu veau de rivière, et que Monsieur lui\nrépond: Madame, il y a trois ans que je\nsuis au lait.—Ah! ah!» dit-elle encore.—Qu'on\nse peigne une conversation\nentre trois êtres si étonnés de se trouver\nensemble!</p>",
+    "<p>Le souper finit. J'imaginais que nous nous\ncoucherions de bonne heure; mais\nje n'imaginais bien que pour le mari.\nEn entrant dans le salon: Je vous sais\ngré, Madame, dit-il, de la précaution\nque vous avez eue d'amener Monsieur.\nVous avez jugé que j'étais de méchante\nressource pour la veillée, et vous avez\nbien jugé, car je me retire. Puis, se\ntournant de mon côté, il ajouta d'un air\nironique: Monsieur voudra bien me pardonner,\net se charger de mes excuses\nauprès de Madame. Il nous quitta.</p>",
+    "<p>Nous nous regardâmes, et, pour nous\ndistraire de toutes réflexions, madame\nde T… me proposa de faire un tour sur\nla terrasse, en attendant que les gens\neussent soupé. La nuit était superbe;\nelle laissait entrevoir les objets, et semblait\nne les voiler que pour donner plus\nd'essor à l'imagination. Le château ainsi\nque les jardins, appuyés contre une\nmontagne, descendaient en terrasse\njusque sur les rives de la Seine; et ses\nsinuosités multipliées formaient de petites\nîles agrestes et pittoresques, qui\nvariaient les tableaux et augmentaient\nle charme de ce beau lieu.</p>",
+    "<p>Ce fut sur la plus longue de ces terrasses\nque nous nous promenâmes d'abord:\nelle était couverte d'arbres épais.\nOn s'était remis de l'espèce de persiflage\nqu'on venait d'essuyer; et tout en\nse promenant, on me fit quelques confidences.\nLes confidences s'attirent, j'en\nfaisais à mon tour, elles devenaient\ntoujours plus intimes et plus intéressantes.\nIl y avait long-temps que nous\nmarchions. Elle m'avait d'abord donné\nson bras, ensuite ce bras s'était entrelacé,\nje ne sais comment, tandis que le\nmien la soulevait et l'empêchait presque\nde poser à terre. L'attitude était agréable,\nmais fatigante à la longue, et nous avions\nencore bien des choses à nous dire. Un\nbanc de gazon se présente; on s'y assied\nsans changer d'attitude. Ce fut dans cette\nposition que nous commençâmes à faire\nl'éloge de la confiance, de son charme,\nde ses douceurs. Eh! me dit-elle, qui\npeut en jouir mieux que nous, avec\nmoins d'effroi? Je sais trop combien\nvous tenez au lien que je vous connais,\npour avoir rien à redouter auprès de\nvous.—Peut-être voulait-elle être contrariée,\nje n'en fis rien. Nous nous persuadâmes\ndonc mutuellement qu'il était\nimpossible que nous puissions jamais nous\nêtre autre chose que ce que nous nous\nétions alors. J'appréhendais cependant,\nlui dis-je, que la surprise de tantôt n'eût\neffrayé votre esprit.—Je ne m'alarme\npas si aisément.—Je crains cependant\nqu'elle ne vous ait laissé quelques nuages.—Que\nfaut-il pour vous rassurer?—Vous\nne devinez pas?—Je souhaite\nd'être éclaircie.—J'ai besoin d'être sûr\nque vous me pardonnez.—Et pour cela\nil faudrait…?—Que vous m'accordassiez\nici ce baiser que le hasard…—Je le\nveux bien: vous seriez trop fier si je le\nrefusais. Votre amour-propre vous ferait\ncroire que je vous crains.—On voulut\nprévenir les illusions, et j'eus le baiser.</p>",
+    "<p>Il en est des baisers comme des confidences:\nils s'attirent, ils s'accélèrent,\nils s'échauffent les uns par les autres.\nEn effet, le premier ne fut pas plus tôt\ndonné qu'un second le suivit; puis, un\nautre: ils se pressaient, ils entrecoupaient\nla conversation, ils la remplaçaient;\nà peine enfin laissaient-ils aux\nsoupirs la liberté de s'échapper. Le silence\nsurvint; on l'entendit (car on entend\nquelquefois le silence): il effraya.\nNous nous levâmes sans mot dire, et\nrecommençâmes à marcher. Il faut rentrer,\ndit-elle, l'air du soir ne nous vaut\nrien. Je le crois moins dangereux pour\nvous, lui répondis-je.—Oui, je suis\nmoins susceptible qu'une autre; mais\nn'importe, rentrons.—C'est par égard\npour moi, sans doute… vous voulez\nme défendre contre le danger des impressions\nd'une telle promenade… et des\nsuites qu'elle pourrait avoir pour moi\nseul.—C'est donner de la délicatesse à\nmes motifs. Je le veux bien comme\ncela… mais rentrons, je l'exige: (propos\ngauches qu'il faut passer à deux êtres\nqui s'efforcent de prononcer, tant bien\nque mal, tout autre chose que ce qu'ils\nont à dire). Elle me força de reprendre\nle chemin du château.</p>",
+    "<p>Je ne sais, je ne savais du moins si ce\nparti était une violence qu'elle se faisait,\nsi c'était une résolution bien décidée, ou\nsi elle partageait le chagrin que j'avais\nde voir terminer ainsi une scène si bien\ncommencée; mais, par un mutuel instinct,\nnos pas se ralentissaient, et nous\ncheminions tristement, mécontents l'un\nde l'autre et de nous-mêmes. Nous ne\nsavions ni à qui, ni à quoi nous en\nprendre. Nous n'étions ni l'un ni l'autre\nen droit de rien exiger, de rien demander:\nnous n'avions pas seulement la ressource\nd'un reproche. Qu'une querelle\nnous aurait soulagés! mais où la prendre?\nCependant nous approchions, occupés\nen silence de nous soustraire au devoir\nque nous nous étions imposé si maladroitement.</p>",
+    "<p>Nous touchions à la porte lorsqu'enfin madame\nde T… parla.—Je suis peu\ncontente de vous… après la confiance\nque je vous ai montrée, il est mal… si\nmal de ne m'en accorder aucune! Voyez\nsi depuis que nous sommes ensemble,\nvous m'avez dit un mot de la Comtesse.\nIl est pourtant si doux de parler de ce\nqu'on aime! et vous ne pouvez douter\nque je ne vous eusse écouté avec intérêt.\nC'était bien le moins que j'eusse pour\nvous cette complaisance après avoir\nrisqué de vous priver d'elle.—N'ai-je\npas le même reproche à vous faire, et\nn'auriez-vous point paré à bien des\nchoses, si au lieu de me rendre confident\nd'une réconciliation avec un mari, vous\nm'aviez parlé d'un choix plus convenable,\nd'un choix…—Je vous arrête… songez\nqu'un soupçon seul nous blesse. Pour\npeu que vous connaissiez les femmes,\nvous savez qu'il faut les attendre sur les\nconfidences… Revenons à vous: où en\nêtes-vous avec mon amie? vous rend-on\nbien heureux? Ah! je crains le contraire:\ncela m'afflige, car je m'intéresse si tendrement\nà vous! Oui, monsieur, je m'y intéresse…\nplus que vous ne pensez peut-être.—Eh!\npourquoi donc, madame,\nvouloir croire avec le public ce qu'il\ns'amuse à grossir, à circonstancier?—Épargnez-vous\nla feinte; je sais sur votre\ncompte tout ce que l'on peut savoir. La\nComtesse est moins mystérieuse que vous.\nLes femmes de son espèce sont prodigues\ndes secrets de leurs adorateurs, surtout\nlorsqu'une tournure discrète comme la\nvôtre pourrait leur dérober leurs triomphes.\nJe suis loin de l'accuser de coquetterie;\nmais une prude n'a pas moins de\nvanité qu'une coquette. Parlez-moi\nfranchement: n'êtes-vous pas souvent la\nvictime de cet étrange caractère? Parlez,\nparlez.—Mais, Madame, vous vouliez\nrentrer… et l'air…—Il a changé.</p>",
+    "<p>Elle avait repris mon bras, et nous\nrecommencions à marcher sans que je\nm'aperçusse de la route que nous prenions.\nCe qu'elle venait de me dire de\nl'amant que je lui connaissais, ce qu'elle\nme disait de la maîtresse qu'elle me savait,\nce voyage, la scène du carrosse, celle\ndu banc de gazon, l'heure, tout cela me\ntroublait; j'étais tour-à-tour emporté par\nl'amour-propre ou les désirs, et ramené\npar la réflexion. J'étais d'ailleurs trop\nému pour me rendre compte de ce que\nj'éprouvais. Tandis que j'étais en proie\nà des mouvements si confus, elle avait\ncontinué de parler, et toujours de la\nComtesse. Mon silence paraissait confirmer\ntout ce qu'il lui plaisait d'en dire.\nQuelques traits qui lui échappèrent me\nfirent pourtant revenir à moi.</p>",
+    "<p>Comme elle est fine, disait-elle! qu'elle\na de grâces! une perfidie dans sa bouche\nprend l'air d'une saillie; une infidélité\nparaît un effort de raison, un sacrifice à\nla décence. Point d'abandon; toujours\naimable; rarement tendre, et jamais\nvraie; galante par caractère, prude par\nsystème, vive, prudente, adroite, étourdie,\nsensible, savante, coquette et philosophe:\nc'est un Protée pour les formes,\nc'est une grâce pour les manières: elle\nattire, elle échappe. Combien je lui ai\nvu jouer de rôles! Entre nous, que de\ndupes l'environnent! Comme elle s'est\nmoquée du Baron…! Que de tours elle\na faits au Marquis! Lorsqu'elle vous prit,\nc'était pour distraire deux rivaux trop\nimprudens, et qui étaient sur le point de\nfaire un éclat. Elle les avait trop ménagés,\nils avaient eu le temps de l'observer;\nils auraient fini par la convaincre.\nMais elle vous mit en scène, les occupa\nde vos soins, les amena à des recherches\nnouvelles, vous désespéra, vous plaignit,\nvous consola; et vous fûtes contents tous\nquatre. Ah! qu'une femme adroite a\nd'empire sur vous! et qu'elle est heureuse\nlorsqu'à ce jeu-là elle affecte tout et n'y\nmet rien du sien!—Madame de T…\naccompagna cette dernière phrase d'un\nsoupir très significatif. C'était le coup\nde maître.</p>",
+    "<p>Je sentis qu'on venait de m'ôter un\nbandeau de dessus les yeux, et ne vis\npoint celui qu'on y mettait. Mon amante\nme parut la plus fausse de toutes les\nfemmes, et je crus tenir l'être sensible.\nJe soupirai aussi, sans savoir à qui\ns'adressait ce soupir, sans démêler si le\nregret ou l'espoir l'avait fait naître. On\nparut fâchée de m'avoir affligé, et de\ns'être laissée emporter trop loin dans une\npeinture qui pouvait paraître suspecte,\nétant faite par une femme.</p>",
+    "<p>Je ne concevais rien à tout ce que j'entendais.\nNous enfilions la grande route du\nsentiment, et la reprenions de si haut,\nqu'il était impossible d'entrevoir le terme\ndu voyage. Au milieu de nos raisonnements\nmétaphysiques, on me fit apercevoir,\nau bout d'une terrasse, un pavillon\nqui avait été le témoin des plus doux\nmoments. On me détailla sa situation,\nson ameublement. Quel dommage de n'en\npas avoir la clef! Tout en causant, nous\napprochions. Il se trouva ouvert; il\nne lui manquait plus que la clarté du\njour. Mais l'obscurité pouvait aussi lui\nprêter quelques charmes. D'ailleurs, je\nsavais combien était charmant l'objet\nqui allait l'embellir.</p>",
+    "<p>Nous frémîmes en entrant. C'était un\nsanctuaire, et c'était celui de l'Amour.\nIl s'empara de nous; nos genoux fléchirent;\nnos bras défaillants s'enlacèrent,\net ne pouvant nous soutenir, nous allâmes\ntomber sur un canapé qui occupait\nune partie du temple. La lune se couchait,\net le dernier de ses rayons emporta bientôt\nle voile d'une pudeur qui, je crois,\ndevenait importune. Tout se confondit\ndans les ténèbres. La main qui voulait\nme repousser sentait battre mon cœur.\nOn voulait me fuir, on retombait plus\nattendrie. Nos âmes se rencontraient, se\nmultipliaient; il en naissait une de chacun\nde nos baisers.</p>",
+    "<p>Devenue moins tumultueuse, l'ivresse\nde nos sens ne nous laissait cependant\npoint encore l'usage de la voix. Nous\nnous entretenions dans le silence par le\nlangage de la pensée. Madame de T…\nse réfugiait dans mes bras, cachait sa tête\ndans mon sein, soupirait, et se calmait\nà mes caresses: elle s'affligeait, se consolait,\net demandait de l'amour pour tout\nce que l'amour venait de lui ravir.</p>",
+    "<p>Cet amour, qui l'effrayait un instant\navant, la rassurait dans celui-ci. Si, d'un\ncôté, on veut donner ce qu'on a laissé\nprendre, on veut, de l'autre, recevoir\nce qui fut dérobé; et de part et d'autre,\non se hâte d'obtenir une seconde victoire\npour s'assurer de sa conquête.</p>",
+    "<p>Tout ceci avait été un peu brusqué.\nNous sentîmes notre faute. Nous reprîmes\navec plus de détail ce qui nous était\néchappé. Trop ardent, on est moins délicat.\nOn court à la jouissance en confondant\ntoutes les délices qui la précèdent:\non arrache un nœud, on déchire une gaze:\npartout la volupté marque sa trace, et\nbientôt l'idole ressemble à la victime.</p>",
+    "<p>Plus calmes, nous trouvâmes l'air plus\npur, plus frais. Nous n'avions pas\nentendu que la rivière, dont les flots baignent\nles murs du pavillon, rompait\nle silence de la nuit par un murmure doux\nqui semblait d'accord avec la palpitation\nde nos cœurs. L'obscurité était trop\ngrande pour laisser distinguer aucun\nobjet; mais à travers le crêpe transparent\nd'une belle nuit d'été, notre imagination\nfaisait d'une île qui était devant notre\npavillon un lieu enchanté. La rivière\nnous paraissait couverte d'amours qui se\njouaient dans les flots. Jamais les forêts\nde Gnide n'ont été si peuplées d'amans,\nque nous en peuplions l'autre rive. Il\nn'y avait pour nous dans la nature que\ndes couples heureux, et il n'y en avait\npoint de plus heureux que nous. Nous\naurions défié Psyché et l'Amour. J'étais\naussi jeune que lui; je trouvais madame\nde T… aussi charmante qu'elle. Plus\nabandonnée, elle me sembla plus ravissante\nencore. Chaque moment me livrait\nune beauté. Le flambeau de l'amour me\nl'éclairait pour les yeux de l'âme, et le\nplus sûr des sens confirmait mon bonheur.\nQuand la crainte est bannie, les caresses\ncherchent les caresses: elles s'appellent\nplus tendrement. On ne veut plus qu'une\nfaveur soit ravie. Si l'on diffère, c'est raffinement.\nLe refus est timide, et n'est qu'un\ntendre soin. On désire, on ne voudrait\npas: c'est l'hommage qui plaît… Le désir\nflatte… L'âme en est exaltée… On adore…\nOn ne cédera point… On a cédé.</p>",
+    "<p>Ah! me dit-elle avec voix céleste,\nsortons de ce dangereux séjour; sans\ncesse les désirs s'y reproduisent, et l'on\nest sans force pour leur résister.—Elle\nm'entraîne.</p>",
+    "<p>Nous nous éloignons à regret; elle\ntournait souvent la tête; une flamme divine\nsemblait briller sur le parvis. Tu\nl'as consacré pour moi, me disait-elle.\nQui saurait jamais y plaire comme toi?\nComme tu sais aimer! Qu'elle est heureuse!—Qui\ndonc, m'écriai-je avec\nétonnement? Ah! si je dispense le bonheur,\nà quel être dans la nature pouvez-vous\nporter envie? Nous passâmes devant\nle banc de gazon, nous nous y arrêtâmes\ninvolontairement et avec une émotion\nmuette. Quel espace immense, me dit-elle,\nentre ce lieu-ci et le pavillon que\nnous venons de quitter! Mon âme est si\npleine de mon bonheur, qu'à peine puis-je\nme rappeler d'avoir pu vous résister. Eh\nbien! lui dis-je, verrai-je se dissiper ici\nle charme dont mon imagination s'était\nremplie là-bas? Ce lieu me sera-t-il toujours\nfatal?—En est-il qui puisse te\nl'être encore quand je suis avec toi?—Oui,\nsans doute, puisque je suis aussi\nmalheureux dans celui-ci que je viens\nd'être heureux dans l'autre. L'amour\nveut des gages multipliés: il croit n'avoir\nrien obtenu tant qu'il lui reste à obtenir.—Encore…\nNon, je ne puis permettre…\nNon, jamais…—Et après un long silence:\nMais tu m'aimes donc bien!</p>",
+    "<p>Je prie le lecteur de se souvenir que\nj'ai vingt ans. Cependant la conversation\nchangea d'objet: elle devint moins sérieuse.\nOn osa même plaisanter sur les\nplaisirs de l'amour, l'analyser, en séparer\nle moral, le réduire au simple, et\nprouver que les faveurs n'étaient que du\nplaisir; qu'il n'y avait d'engagement (philosophiquement\nparlant) que ceux que\nl'on contractait avec le public, en lui\nlaissant pénétrer nos secrets, et en commettant\navec lui quelques indiscrétions.\nQuelle nuit délicieuse, dit-elle, nous\nvenons de passer par l'attrait seul de ce\nplaisir, notre guide et notre excuse! Si\ndes raisons, je le suppose, nous forçaient\nà nous séparer demain, notre bonheur,\nignoré de toute la nature, ne nous laisserait,\npar exemple, aucun lien à dénouer…\nquelques regrets, dont un souvenir\nagréable serait le dédommagement…\net puis, au fait, du plaisir, sans\ntoutes les lenteurs, le tracas et la tyrannie\ndes procédés.</p>",
+    "<p>Nous sommes tellement <i>machines</i> (et\nj'en rougis), qu'au lieu de toute la délicatesse\nqui me tourmentait avant la\nscène qui venait de se passer, j'étais au\nmoins pour moitié dans la hardiesse de\nces principes; je les trouvais sublimes,\net je me sentais déjà une disposition très-prochaine\nà l'amour de la liberté.</p>",
+    "<p>La belle nuit, me disait-elle! les beaux\nlieux! Il y a huit ans que je les avais\nquittés; mais ils n'ont rien perdu de leur\ncharme; ils viennent de reprendre pour\nmoi tous ceux de la nouveauté; nous\nn'oublierons jamais ce cabinet, n'est-il\npas vrai? Le château en recèle un plus\ncharmant encore; mais on ne peut rien\nvous montrer: vous êtes comme un enfant\nqui veut toucher à tout, et qui brise tout\nce qu'il touche.—Un mouvement de curiosité,\nqui me surprit moi-même, me\nfit promettre de n'être que ce que l'on\nvoudrait. Je protestai que j'étais devenu\nbien raisonnable. On changea de propos.\nCette nuit, dit-elle, me paraîtrait complètement\nagréable, si je ne me faisais\nun reproche. Je suis fâchée, vraiment\nfâchée, de ce que je vous ai dit de la\nComtesse. Ce n'est pas que je veuille me\nplaindre de vous. La nouveauté pique.\nVous m'avez trouvée aimable, et j'aime\nà croire que vous étiez de bonne foi;\nmais l'empire de l'habitude est si long à\ndétruire, que je sens moi-même que je\nn'ai pas ce qu'il faut pour en venir à bout.\nJ'ai d'ailleurs épuisé tout ce que le cœur\na de ressources pour enchaîner. Que\npourriez-vous espérer maintenant près\nde moi? Que pourriez-vous désirer? Et\nque devient-on avec une femme, sans le\ndésir et l'espérance! Je vous ai tout prodigué:\nà peine peut-être me pardonnerez-vous\nun jour des plaisirs qui, après le\nmoment de l'ivresse, vous abandonnent\nà la sévérité des réflexions. A propos,\ndites-moi donc, comment avez-vous\ntrouvé mon mari? Assez maussade, n'est-il\npas vrai? Le régime n'est point aimable.\nJe ne crois pas qu'il vous ait vu de sang-froid.\nNotre amitié lui deviendrait suspecte.\nIl faudra ne pas prolonger ce\npremier voyage: il prendrait de l'humeur.\nDès qu'il viendra du monde (et sans doute\nil en viendra)… D'ailleurs vous avez\naussi vos ménagements à garder… Vous\nvous souvenez de l'air de Monsieur, hier\nen nous quittant?… Elle vit l'impression\nque me faisaient ces dernières paroles,\net ajouta tout de suite: «Il était plus gai\nlorsqu'il fit arranger avec tant de recherche\nle cabinet dont je vous parlais\ntout à l'heure. C'était avant mon mariage.\nIl tient à mon appartement. Il n'a\njamais été pour moi qu'un témoignage…\ndes ressources artificielles dont M. de\nT… avait besoin pour fortifier son sentiment,\net du peu de ressort que je donnais\nà son âme.»</p>",
+    "<p>C'est ainsi que, par intervalle, elle excitait\nma curiosité sur ce cabinet. Il tient\nà votre appartement, lui dis-je; quel\nplaisir d'y venger vos attraits offensés!\nde leur y restituer les vols qu'on leur a\nfaits! On trouva ceci d'un meilleur ton.\nAh! lui dis-je, si j'étais choisi pour être\nle héros de cette vengeance, si le goût\ndu moment pouvait faire oublier et\nréparer les langueurs de l'habitude…«—Si\nvous me promettiez d'être sage,\ndit-elle en m'interrompant.» Il faut l'avouer,\nje ne me sentais pas toute la ferveur,\ntoute la dévotion qu'il fallait pour\nvisiter ce nouveau temple; mais j'avais\nbeaucoup de curiosité: ce n'était plus\nmadame de T… que je désirais, c'était\nle cabinet.</p>",
+    "<p>Nous étions rentrés. Les lampes des\nescaliers et des corridors étaient éteintes;\nnous errions dans un dédale. La maîtresse\nmême du château en avait oublié les\nissues; enfin nous arrivâmes à la porte\nde son appartement, de cet appartement\nqui renfermait ce réduit si vanté. Qu'allez-vous\nfaire de moi, lui dis-je? que voulez-vous\nque je devienne? me renverrez-vous\nseul ainsi dans l'obscurité? m'exposerez-vous\nà faire du bruit, à nous déceler, à\nnous trahir, à vous perdre? Cette raison\nlui parut sans réplique.—Vous me promettez\ndonc…—Tout… tout au monde.\nOn reçut mon serment. Nous ouvrîmes\ndoucement la porte: nous trouvâmes deux\nfemmes endormies, l'une jeune, l'autre\nplus âgée. Cette dernière était celle de\nconfiance, ce fut elle qu'on éveilla. On\nlui parla à l'oreille. Bientôt je la vis sortir\npar une porte secrète, artistement fabriquée\ndans un lambris de la boiserie.\nJ'offris de remplir l'office de la femme\nqui dormait. On accepta mes services, on\nse débarrassa de tout ornement superflu.\nUn simple ruban retenait tous les cheveux,\nqui s'échappaient en boucles flottantes;\non y ajouta seulement une rose que\nj'avais cueillie dans le jardin, et que je\ntenais encore par distraction: une robe\nouverte remplaça tous les autres ajustements.\nIl n'y avait pas un nœud à toute\ncette parure; je trouvai madame de T…\nplus belle que jamais. Un peu de fatigue\navait appesanti ses paupières, et donnait\nà ses regards une langueur plus intéressante,\nune expression plus douce. Le\ncoloris de ses lèvres, plus vif que de coutume,\nrelevait l'émail de ses dents, et\nrendait son sourire plus voluptueux; des\nrougeurs éparses çà et là relevaient la\nblancheur de son teint et en attestaient\nla finesse. Ces traces du plaisir m'en rappelaient\nla jouissance. Enfin, elle me parut\nplus séduisante encore que mon imagination\nne se l'était peinte dans nos plus\ndoux moments. Le lambris s'ouvrit de\nnouveau, et la discrète confidente\ndisparut.</p>",
+    "<p>Près d'entrer, on m'arrêta: Souvenez-vous,\nme dit-on gravement, que vous\nserez censé n'avoir jamais vu, ni même\nsoupçonné l'asile où vous allez être introduit.\nPoint d'étourderie; je suis tranquille\nsur le reste.—La discrétion est\nla première des vertus; on lui doit bien\ndes instans de bonheur.</p>",
+    "<p>Tout cela avait l'air d'une initiation.\nOn me fit traverser un petit corridor\nobscur, en me conduisant par la main.\nMon cœur palpitait comme celui d'un\nprosélyte que l'on éprouve avant\nla célébration des grands mystères…\nMais votre Comtesse, me dit-elle en s'arrêtant…\nJ'allais répliquer; les portes\ns'ouvrirent: l'admiration intercepta ma\nréponse. Je fus étonné, ravi; je ne sais\nplus ce que je devins, et je commençai\nde bonne foi à croire à l'enchantement.\nLa porte se referma, et je ne distinguai\nplus par où j'étais entré. Je ne vis plus\nqu'un bosquet aérien qui, sans issue,\nsemblait ne tenir et ne porter sur rien;\nenfin je me trouvai dans une vaste cage\nde glaces, sur lesquelles les objets étaient\nsi artistement peints que, répétés, ils\nproduisaient l'illusion de tout ce qu'ils\nreprésentaient. On ne voyait intérieurement\naucune lumière; une lueur douce\net céleste pénétrait, selon le besoin que\nchaque objet avait d'être plus ou moins\naperçu; des cassolettes exhalaient de\ndélicieux parfums; des chiffres et des\ntrophées dérobaient aux yeux la flamme\ndes lampes qui éclairaient d'une manière\nmagique ce lieu de délices. Le côté par\noù nous entrâmes représentait des portiques\nen treillage ornés de fleurs, et des\nberceaux dans chaque enfoncement; d'un\nautre côté, on voyait la statue de l'Amour\ndistribuant des couronnes; devant cette\nstatue était un autel, sur lequel brillait\nune flamme; au bas de cet autel étaient\nune coupe, des couronnes et des guirlandes;\nun temple d'une architecture\nlégère achevait d'orner ce côté: vis-à-vis\nétait une grotte sombre; le dieu du mystère\nveillait à l'entrée; le parquet,\ncouvert d'un tapis <i>pluché</i>, imitait le gazon.\nAu plafond, des génies suspendaient des\nguirlandes; et du côté qui répondait aux\nportiques était un dais sous lequel s'accumulait\nune quantité de carreaux avec\nun baldaquin soutenu par des amours.</p>",
+    "<p>Ce fut là que la reine de ce lieu alla\nse jeter nonchalamment. Je tombai à ses\npieds; elle se pencha vers moi, elle me\ntendit les bras, et dans l'instant, grâce à\nce groupe répété dans tous ses aspects,\nje vis cette île toute peuplée d'amans\nheureux.</p>",
+    "<p>Les désirs se reproduisent par leurs\nimages. Laisserez-vous, lui dis-je, ma\ntête sans couronne? si près du trône,\npourrai-je éprouver des rigueurs? pourriez-vous\ny prononcer un refus? Et vos\nserments, me répondit-elle en se levant.—J'étais\nun mortel quand je les fis, vous\nm'avez fait un dieu: vous adorer, voilà\nmon seul serment. Venez, me dit-elle,\nl'ombre du mystère doit cacher ma faiblesse,\nvenez… En même temps elle\ns'approcha de la grotte. A peine en avions-nous\nfranchi l'entrée, que je ne sais quel\nressort, adroitement ménagé, nous entraîna.\nPortés par le même mouvement,\nnous tombâmes, mollement renversés sur\nun monceau de coussins. L'obscurité\nrégnait avec le silence dans ce nouveau\nsanctuaire. Nos soupirs nous tinrent lieu\nde langage. Plus tendres, plus multipliés,\nplus ardens, ils étaient les interprètes\nde nos sensations, ils en marquaient les\ndegrés, et le dernier de tous, quelque\ntemps suspendu, nous avertit que nous\ndevions rendre grâce à l'amour. Elle prit\nune couronne qu'elle posa sur ma tête,\net soulevant à peine ses beaux yeux humides\nde volupté, elle me dit: Eh bien!\naimeriez-vous jamais la Comtesse autant\nque moi? J'allais répondre lorsque la\nconfidente, en entrant précipitamment,\nme dit: Sortez bien vîte, il fait grand\njour, on entend déjà du bruit dans le\nchâteau.</p>",
+    "<p>Tout s'évanouit avec la même rapidité\nque le réveil détruit un songe, et je me\ntrouvai dans le corridor avant d'avoir\npu reprendre mes sens. Je voulais regagner\nmon appartement; mais où l'aller\nchercher? Toute information me dénonçait,\ntoute méprise était une indiscrétion.\nLe parti le plus prudent me parut de descendre\ndans le jardin, où je résolus de\nrester jusqu'à ce que je pusse rentrer\navec vraisemblance d'une promenade du\nmatin.</p>",
+    "<p>La fraîcheur et l'air pur de ce moment\ncalmèrent par degrés mon imagination\net en chassèrent le merveilleux. Au lieu\nd'une nature enchantée, je ne vis qu'une\nnature naïve. Je sentais la vérité rentrer\ndans mon âme, mes pensées naître sans\ntrouble et se suivre avec ordre; je respirais\nenfin. Je n'eus rien de plus pressé\nalors que de me demander si j'étais\nl'amant de celle que je venais de quitter,\net je fus bien surpris de ne savoir que\nme répondre. Qui m'eût dit hier à l'Opéra\nque je pourrais me faire une telle question?\nmoi qui croyais savoir qu'elle aimait\néperdument, et depuis deux ans, le\nmarquis de…, moi qui me croyais tellement\népris de la Comtesse, qu'il devait\nm'être impossible de lui devenir infidèle!\nQuoi! hier! madame de T… Est-il bien\nvrai? aurait-elle rompu avec le Marquis?\nm'a-t-elle pris pour lui succéder, ou\nseulement pour le punir? Quelle aventure!\nquelle nuit! Je ne savais si je ne\nrêvais pas encore; je doutais, puis j'étais\npersuadé, convaincu, et puis je ne croyais\nplus rien. Tandis que je flottais dans ces\nincertitudes, j'entendis du bruit près de\nmoi: je levai les yeux, me les frottai, je\nne pouvais croire… c'était… qui…\nle Marquis.—Tu ne m'attendais pas si\nmatin, n'est-il pas vrai? Eh bien! comment\ncela s'est-il passé?—Tu savais\ndonc que j'étais ici, lui demandai-je?—Oui,\nvraiment: on me le fit dire hier au\nmoment de votre départ. As-tu bien joué\nton personnage? le mari a-t-il trouvé ton\narrivée bien ridicule? quand te renvoie-t-on?\nJ'ai pourvu à tout; je t'amène une\nbonne chaise qui sera à tes ordres: c'est\nà charge d'autant. Il fallait un écuyer à\nmadame de T…, tu lui en as servi, tu l'as\namusée sur la route; c'est tout ce qu'elle\nvoulait, et ma reconnaissance…—Oh!\nnon, non, je sers avec générosité; et\ndans cette occasion, madame de T…\npourrait te dire que j'y ai mis un zèle\nau-dessus des pouvoirs de la reconnaissance.</p>",
+    "<p>Il venait de débrouiller le mystère de\nla veille, et de me donner la clef du reste.\nJe sentis dans l'instant mon nouveau rôle.\nChaque mot était en situation. Pourquoi\nvenir sitôt, dis-je? Il me semble qu'il eût\nété plus prudent…—Tout est prévu;\nc'est le hasard qui semble me conduire\nici: je suis censé revenir d'une campagne\nvoisine. Madame de T… ne t'a donc pas\nmis au fait? Je lui veux du mal de ce\ndéfaut de confiance, après ce que tu\nfaisais pour nous.—Elle avait sans doute\nses raisons; et peut-être si elle eût parlé\nn'aurais-je pas si bien joué mon personnage.—Cela,\nmon cher, a donc été bien\nplaisant? Conte-moi les détails… conte\ndonc.—Ah!… Un moment. Je ne savais\npas que tout ceci était une comédie; et,\nbien que je sois pour quelque chose dans\nla pièce…—Tu n'avais pas le beau rôle.—Va,\nva, rassure-toi, il n'y a point de\nmauvais rôle pour de bons acteurs.—J'entends;\ntu t'en es bien tiré.—Merveilleusement.—Et\nmadame de T…—Sublime.\nElle a tous les genres.—Conçois-tu\nqu'on ait pu fixer cette femme-là?\nCela m'a donné de la peine; mais j'ai\namené son caractère au point que c'est\npeut-être la femme de Paris sur la fidélité\nde laquelle il y a le plus à compter.—Fort\nbien!—C'est mon talent, à moi:\ntoute son inconstance n'était que frivolité,\ndérèglement d'imagination: il fallait\ns'emparer de cette âme-là.—C'est le bon\nparti.—N'est-il pas vrai? Tu n'as pas\nd'idée de son attachement pour moi. Au\nfait, elle est charmante; tu en conviendras.\nEntre nous, je ne lui connais qu'un\ndéfaut; c'est que la nature, en lui donnant\ntout, lui a refusé cette flamme divine\nqui met le comble à tous ses bienfaits.\nElle fait tout naître, tout sentir,\net elle n'éprouve rien: c'est un marbre.—Il\nfaut t'en croire, car moi, je ne puis…\nMais sais-tu que tu connais cette femme-là\ncomme si tu étais son mari: vraiment,\nc'est à s'y tromper; et si je n'eusse pas\nsoupé hier avec le véritable…—A propos;\na-t-il été bien bon?—Jamais on n'a été\nplus mari que cela.—Oh! la bonne aventure!\nMais tu n'en ris pas assez, à mon\ngré. Tu ne sens donc pas tout le comique\nde ton rôle? Conviens que le théâtre du\nmonde offre des choses bien étranges;\nqu'il s'y passe des scènes bien divertissantes.\nRentrons; j'ai de l'impatience\nd'en rire avec madame de T… Il doit\nfaire jour chez elle. J'ai dit que j'arriverais\nde bonne heure. Décemment il\nfaudrait commencer par le mari. Viens\nchez toi, je veux remettre un peu de\npoudre. On t'a donc bien pris pour un\namant?—Tu jugeras de mes succès par\nla réception qu'on va me faire. Il est\nneuf heures: allons de ce pas chez Monsieur.\nJe voulais éviter mon appartement,\net pour cause. Chemin faisant, le hasard\nm'y amena: la porte, restée ouverte,\nnous laissa voir mon valet-de-chambre\nqui dormait dans un fauteuil; une bougie\nexpirait près de lui. En s'éveillant au\nbruit, il présenta étourdiment ma robe-de-chambre\nau Marquis, en lui faisant\nquelques reproches sur l'heure à laquelle\nil rentrait. J'étais sur les épines; mais le\nMarquis était si disposé à s'abuser, qu'il\nne vit rien en lui qu'un rêveur qui lui\napprêtait à rire. Je donnais mes ordres\npour mon départ à mon homme, qui ne\nsavait ce que tout cela voulait dire, et\nnous passâmes chez Monsieur. On s'imagine\nbien qui fut accueilli: ce ne fut pas\nmoi; c'était dans l'ordre. On fit à mon\nami les plus grandes instances pour s'arrêter.\nOn voulut le conduire chez Madame,\ndans l'espérance qu'elle le déterminerait.\nQuant à moi, on n'osait, disait-on,\nme faire la même proposition, car\non me trouvait trop abattu pour douter\nque l'air du pays ne me fût pas vraiment\nfuneste. En conséquence, on me conseilla\nde regagner la ville. Le Marquis\nm'offrit sa chaise; je l'acceptai. Tout\nallait à merveille, et nous étions tous\ncontens. Je voulais cependant voir encore\nmadame de T…: c'était une jouissance\nque je ne pouvais me refuser. Mon\nimpatience était partagée par mon ami,\nqui ne concevait rien à ce sommeil, et\nqui était bien loin d'en pénétrer la cause.\nIl me dit en sortant de chez M. de T…:\nCela n'est-il pas admirable! Quand on\nlui aurait communiqué ses répliques,\naurait-il pu mieux dire? Au vrai, c'est\nun fort galant homme; et, tout bien considéré,\nje suis très aise de ce raccommodement.\nCela fera une bonne maison:\net tu conviendras que, pour en faire les\nhonneurs, il ne pouvait mieux choisir\nque sa femme. Personne n'était plus que\nmoi pénétré de cette vérité.—Quelque\nplaisant que soit cela, mon cher, <i>motus</i>;\nle mystère devient plus essentiel que\njamais. Je saurai faire entendre à madame\nde T… que son secret ne saurait\nêtre en de meilleures mains.—Crois,\nmon ami, qu'elle compte sur moi; et tu\nle vois, son sommeil n'en est point troublé.—Oh!\nil faut convenir que tu n'as pas\nton second pour endormir une femme.—Et\nun mari, mon cher, un amant même\nau besoin. On avertit enfin qu'on pouvait\nentrer chez madame de T…: nous nous\ny rendîmes.</p>",
+    "<p>Je vous annonce, madame, dit en entrant\nnotre causeur, vos deux meilleurs\namis.—Je tremblais, me dit madame de\nT…, que vous ne fussiez parti avant\nmon réveil, et je vous sais gré d'avoir\nsenti le chagrin que cela m'aurait donné.\nElle nous examinait l'un et l'autre; mais\nelle fut bientôt rassurée par la sécurité\ndu Marquis, qui continua de me plaisanter.\nElle en rit avec moi autant qu'il\nle fallait pour me consoler, et sans se\ndégrader à mes yeux. Elle adressa à\nl'autre des propos tendres, à moi d'honnêtes\net <i>décens</i>; badina, et ne plaisanta\npoint. Madame, dit le Marquis, il a fini\nson rôle aussi bien qu'il l'avait commencé.\nElle répondit gravement: J'étais\nsûre du succès de tous ceux que l'on\nconfierait à Monsieur. Il lui raconta ce\nqui venait de se passer chez son mari.\nElle me regarda, m'approuva, et ne rit\npoint. Pour moi, dit le Marquis, qui avait\njuré de ne plus finir, je suis enchanté de\ntout ceci: c'est un ami que nous nous\nsommes fait, Madame. Je te le répète\nencore, notre reconnaissance…—Eh!\nmonsieur, dit madame de T…, brisons\nlà-dessus, et croyez que je sens tout ce\nque je dois à Monsieur.</p>",
+    "<p>On annonça M. de T…, et nous nous\ntrouvâmes tous en situation. M. de T…\nm'avait persiflé et me renvoyait, mon\nami le dupait et se moquait de moi; je\nle lui rendais, tout en admirant madame\nde T…, qui nous jouait tous, sans rien\nperdre de la dignité de son caractère.</p>",
+    "<p>Après avoir joui quelques instans de\ncette scène, je sentis que celui de mon\ndépart était arrivé. Je me retirais, madame\nde T… me suivit, feignant de\nvouloir me donner une commission.—Adieu,\nmonsieur; je vous dois bien des\nplaisirs, mais je vous ai payé d'un beau\nrêve. Dans ce moment, votre amour vous\nrappelle; celle qui en est l'objet en est\ndigne. Si je lui ai dérobé quelques transports,\nje vous rends à elle, plus tendre,\nplus délicat et plus sensible.</p>",
+    "<p>Adieu, encore une fois. Vous êtes\ncharmant… Ne me brouillez pas avec\nla Comtesse. Elle me serra la main, et\nme quitta.</p>",
+    "<p>Je montai dans la voiture qui m'attendait.\nJe cherchai bien la morale de\ntoute cette aventure, et… je n'en\ntrouvai point.</p>",
+    "<p class=\"c\"><span class=\"small\">FIN.</span></p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "POINT DE LENDEMAIN"
+    },
+    {
+      "paragraph": 42,
+      "title": "Notes"
+    },
+    {
+      "paragraph": 64,
+      "title": "POINT DE LENDEMAIN, CONTE."
+    }
+  ],
+  "paragraphCount": 106,
+  "wordCount": 8616,
+  "pdfPages": 36,
+  "downloads": {
+    "pdf": {
+      "filename": "L039_Point_de_lendemain_Vivant_Denon.pdf",
+      "bytes": 871648,
+      "sha256": "7f18e23bdcf93381b84b0777819dd477eafe23f37bebc522f4edabeef1783726"
+    },
+    "epub": {
+      "filename": "L039_Point_de_lendemain_Vivant_Denon.epub",
+      "bytes": 761700,
+      "sha256": "b73c7551722a361050230330b5ecb63761debb634484cb3dcedfea34991433cb"
+    }
+  },
+  "podcastEpisode": {
+    "number": "307",
+    "title": "Episódio 307 - Sem Amanhã, Vivant Denon (VS Editor)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-307---Sem-Amanh--Vivant-Denon-VS-Editor-e2nhloo",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/90805464/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-7-23%2F385227155-44100-2-dfe762505f465.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 116,
+    "guid": "00bf8d30-a823-4905-a8cd-75026cd57a0b",
+    "publishedDate": "Sun, 25 Aug 2024 08:00:00 GMT"
+  },
+  "provenance": {
+    "approvedEpubSha256": "b73c7551722a361050230330b5ecb63761debb634484cb3dcedfea34991433cb",
+    "bodyTextSha256": "9292f5657eaa52a7bb710dc7f0e0ba8c6eb355667f819cb61692ba5828018a8d",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "audioTheme": {
+    "accent": "#593b31",
+    "background": "#faf0ec",
+    "text": "#3b302c",
+    "muted": "#634f48",
+    "border": "#cfbcb6",
+    "track": "#d4b4a9"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L050",
+  "slug": "sobre-a-brevidade-da-vida",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 38,
+  "paragraphs": 39,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L050_On_the_Shortness_of_Life_Seneca.pdf",
+      "bytes": 794194,
+      "sha256": "5d96dfb7703dffc51ab7f8a32f2563de078d3afd5dca90144bee7d6fe193bf55"
+    },
+    "epub": {
+      "filename": "L050_On_the_Shortness_of_Life_Seneca.epub",
+      "bytes": 731869,
+      "sha256": "16b4ebfca041299c50d468ed9c95e5046cb4159573cc117ddd9602d709715184"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "16b4ebfca041299c50d468ed9c95e5046cb4159573cc117ddd9602d709715184",
+    "bodyTextSha256": "e5ba3021d9f2e48470d87360f18b0049866d07a38027653cc952ab395790032e",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "181",
+    "title": "Episódio 181 - Sobre a Brevidade da Vida, Séneca",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-181---Sobre-a-Brevidade-da-Vida--Sneca-e263sri",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/72528178/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-5-23%2F336509353-44100-2-8377ebad1505d.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 111,
+    "guid": "68a7707f-c642-4be2-90e3-b56d929d9823",
+    "publishedDate": "Sat, 24 Jun 2023 07:00:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

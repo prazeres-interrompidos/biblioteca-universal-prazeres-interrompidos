@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L039",
+  "slug": "sem-amanha",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 36,
+  "paragraphs": 106,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L039_Point_de_lendemain_Vivant_Denon.pdf",
+      "bytes": 871648,
+      "sha256": "7f18e23bdcf93381b84b0777819dd477eafe23f37bebc522f4edabeef1783726"
+    },
+    "epub": {
+      "filename": "L039_Point_de_lendemain_Vivant_Denon.epub",
+      "bytes": 761700,
+      "sha256": "b73c7551722a361050230330b5ecb63761debb634484cb3dcedfea34991433cb"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "b73c7551722a361050230330b5ecb63761debb634484cb3dcedfea34991433cb",
+    "bodyTextSha256": "9292f5657eaa52a7bb710dc7f0e0ba8c6eb355667f819cb61692ba5828018a8d",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "307",
+    "title": "Episódio 307 - Sem Amanhã, Vivant Denon (VS Editor)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-307---Sem-Amanh--Vivant-Denon-VS-Editor-e2nhloo",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/90805464/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-7-23%2F385227155-44100-2-dfe762505f465.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 116,
+    "guid": "00bf8d30-a823-4905-a8cd-75026cd57a0b",
+    "publishedDate": "Sun, 25 Aug 2024 08:00:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

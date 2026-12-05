@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L061",
+  "slug": "my-own-story",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 350,
+  "paragraphs": 852,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L061_My_Own_Story_Emmeline_Pankhurst.pdf",
+      "bytes": 1530276,
+      "sha256": "1d1c731192d7a858718337c60ffb7c9da653b0fff121c5ac045116c80c147506"
+    },
+    "epub": {
+      "filename": "L061_My_Own_Story_Emmeline_Pankhurst.epub",
+      "bytes": 892437,
+      "sha256": "1f3de2950af2a67470fad0fb4b01d3f989c0f18c775f27a44d3d42f129b494d3"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "1f3de2950af2a67470fad0fb4b01d3f989c0f18c775f27a44d3d42f129b494d3",
+    "bodyTextSha256": "c56f745ce2206b089e8c59bafa5a20e38f0d6ef5f0f997027ae867fb59b1ed98",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "113",
+    "title": "Episódio 113 - My Own Story, Emmeline Pankhurst",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-113---My-Own-Story--Emmeline-Pankhurst-e1rj9o9",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/61498569/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-1%2F300392003-44100-2-301147048b0db.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 94,
+    "guid": "229f7d7d-3e70-4975-94d4-edc5b75a9c7c",
+    "publishedDate": "Sat, 03 Dec 2022 08:02:10 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

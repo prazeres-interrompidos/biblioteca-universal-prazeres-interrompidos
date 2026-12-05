@@ -28,7 +28,7 @@
       "author": "Lao Tse",
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
-      "publicationStatus": "pending"
+      "publicationStatus": "published"
     },
     {
       "id": "L028",
@@ -52,7 +52,7 @@
       "author": "Joseph Conrad",
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
-      "publicationStatus": "pending"
+      "publicationStatus": "published"
     },
     {
       "id": "L031",
@@ -69,7 +69,7 @@
       "author": "Voltaire",
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
-      "publicationStatus": "pending"
+      "publicationStatus": "published"
     },
     {
       "id": "L034",
@@ -86,7 +86,7 @@
       "author": "Marco Polo",
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
-      "publicationStatus": "pending"
+      "publicationStatus": "published"
     },
     {
       "id": "L036",
@@ -125,7 +125,7 @@
       "author": "Vivant Denon",
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
-      "publicationStatus": "pending"
+      "publicationStatus": "published"
     },
     {
       "id": "L045",
@@ -133,7 +133,7 @@
       "author": "Marcel Proust",
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
-      "publicationStatus": "pending"
+      "publicationStatus": "published"
     },
     {
       "id": "L046",
@@ -157,7 +157,7 @@
       "author": "Séneca",
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
-      "publicationStatus": "pending"
+      "publicationStatus": "published"
     },
     {
       "id": "L051",
@@ -165,7 +165,7 @@
       "author": "Anton Tchékhov",
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
-      "publicationStatus": "pending"
+      "publicationStatus": "published"
     },
     {
       "id": "L052",
@@ -173,7 +173,7 @@
       "author": "H. G. Wells",
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
-      "publicationStatus": "pending"
+      "publicationStatus": "published"
     },
     {
       "id": "L053",
@@ -189,7 +189,7 @@
       "author": "Eurípides",
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
-      "publicationStatus": "pending"
+      "publicationStatus": "published"
     },
     {
       "id": "L055",
@@ -205,7 +205,7 @@
       "author": "John Maynard Keynes",
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
-      "publicationStatus": "pending"
+      "publicationStatus": "published"
     },
     {
       "id": "L059",
@@ -213,7 +213,7 @@
       "author": "Louisa May Alcott",
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
-      "publicationStatus": "pending"
+      "publicationStatus": "published"
     },
     {
       "id": "L061",
@@ -221,7 +221,7 @@
       "author": "Emmeline Pankhurst",
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
-      "publicationStatus": "pending"
+      "publicationStatus": "published"
     },
     {
       "id": "L062",
@@ -229,7 +229,7 @@
       "author": "Oscar Wilde",
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
-      "publicationStatus": "pending"
+      "publicationStatus": "published"
     }
   ]
 }

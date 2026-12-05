@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L062",
+  "slug": "the-importance-of-being-earnest",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 127,
+  "paragraphs": 956,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L062_The_Importance_of_Being_Earnest_Oscar_Wilde.pdf",
+      "bytes": 1008656,
+      "sha256": "c436d3f4f2070ce67b8e3f48804232318d888cd6ed5c02c071e3dcdade78d7a5"
+    },
+    "epub": {
+      "filename": "L062_The_Importance_of_Being_Earnest_Oscar_Wilde.epub",
+      "bytes": 800491,
+      "sha256": "9590922fd1d6090ed88f743806ee391b91e4d5f906c0b566b4cbd2829867e45d"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "9590922fd1d6090ed88f743806ee391b91e4d5f906c0b566b4cbd2829867e45d",
+    "bodyTextSha256": "5099ebf06a697203ba75b1788e2d720929ca83a473c6e9f8b0a5f40f911fa2a0",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "100",
+    "title": "Episódio 100 - The Importance of Being Earnest, Oscar Wilde",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-100---The-Importance-of-Being-Earnest--Oscar-Wilde-e1qv8p0",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/60842208/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-18%2F297813124-44100-2-8202d5db9bf1a.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 80,
+    "guid": "f080445a-0103-4d8a-b411-9754ceff7ee1",
+    "publishedDate": "Sat, 19 Nov 2022 08:01:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

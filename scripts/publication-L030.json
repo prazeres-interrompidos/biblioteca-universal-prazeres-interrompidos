@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L030",
+  "slug": "o-agente-secreto",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 339,
+  "paragraphs": 1632,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L030_The_Secret_Agent_Joseph_Conrad.pdf",
+      "bytes": 1412007,
+      "sha256": "a28e71c1824a340e6d70eaeb67ed7bea9beccf0fbbec26d035001b785ed4c433"
+    },
+    "epub": {
+      "filename": "L030_The_Secret_Agent_Joseph_Conrad.epub",
+      "bytes": 809305,
+      "sha256": "3fceb73dfc254915b158828635e19819f9388c43073e9526c3d8d4012b06ab3a"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "3fceb73dfc254915b158828635e19819f9388c43073e9526c3d8d4012b06ab3a",
+    "bodyTextSha256": "025c896b6f4a059371f4b3570ee81df2fd3db1968ce81fb0aa0b88fad3ee5e7b",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "387",
+    "title": "Episódio 387 - O Agente Secreto, Joseph Conrad (Editora Relógio D'Água)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-387---O-Agente-Secreto--Joseph-Conrad-Editora-Relgio-Dgua-e320q9t",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/101787389/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-26%2F399114817-44100-2-251b26a14af3e.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 106,
+    "guid": "981e8c60-4d24-4dd1-b351-828c5b5ffacf",
+    "publishedDate": "Sat, 26 Apr 2025 08:15:48 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

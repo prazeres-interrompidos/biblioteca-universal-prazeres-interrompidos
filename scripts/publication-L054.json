@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L054",
+  "slug": "helena",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 104,
+  "paragraphs": 1080,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L054_Helena_Euripides.pdf",
+      "bytes": 886001,
+      "sha256": "e0a677ab6c3e6a65b894a106b9445966d50f05afb9d8c4d3c2bec826706b1651"
+    },
+    "epub": {
+      "filename": "L054_Helena_Euripides.epub",
+      "bytes": 726020,
+      "sha256": "7482a495384911fef721441c9c5b33ebca168da52e5ff61e629ec83f1258d00b"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "7482a495384911fef721441c9c5b33ebca168da52e5ff61e629ec83f1258d00b",
+    "bodyTextSha256": "7763eb8c116f2573a6cb54a313a69418a903afab896c00495a1514eba745c273",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "170",
+    "title": "Episódio 170 – Helen, Euripides",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-170--Helen--Euripides-e23vllv",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/70292607/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-4-12%2F329248354-44100-2-4810ddf537942.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 112,
+    "guid": "1e520a5c-252e-42b2-9c1c-ea90747fe9da",
+    "publishedDate": "Sun, 14 May 2023 07:00:02 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

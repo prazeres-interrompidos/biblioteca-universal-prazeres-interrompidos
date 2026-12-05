@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L045",
+  "slug": "sobre-a-leitura",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 55,
+  "paragraphs": 64,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L045_Sur_la_lecture_Marcel_Proust.pdf",
+      "bytes": 880333,
+      "sha256": "bf4fa2cff4060c9ce769066dd0af2cba11d974078c13aeb6cd591f4e71edf5fb"
+    },
+    "epub": {
+      "filename": "L045_Sur_la_lecture_Marcel_Proust.epub",
+      "bytes": 747105,
+      "sha256": "4781e78360561a8e12a692a59c484267163ac50394be807a04dcdd8321b2e824"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "4781e78360561a8e12a692a59c484267163ac50394be807a04dcdd8321b2e824",
+    "bodyTextSha256": "0cd8f292b23fe0c2c55a32b9e2fdf4ce725eb67717f50249412107317bcfe69c",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "226",
+    "title": "Episódio 226 - Sobre a Leitura, Marcel Proust (Editora Relógio D’Água)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-226---Sobre-a-Leitura--Marcel-Proust-Editora-Relgio-Dgua-e2cc8bj",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/79093555/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-24%2F357032966-44100-2-3011a8b9b422b.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 120,
+    "guid": "95595165-79e8-4849-94b3-3904ec2bae2d",
+    "publishedDate": "Sun, 26 Nov 2023 08:20:47 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

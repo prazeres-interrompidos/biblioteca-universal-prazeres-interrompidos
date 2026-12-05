@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L051",
+  "slug": "a-estepe",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 148,
+  "paragraphs": 794,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L051_The_Steppe_Anton_Tchekhov.pdf",
+      "bytes": 970385,
+      "sha256": "c65eb7f280b299be84c51eca912335c85c3d4ebb27e1206e7ff66f65e4bec53c"
+    },
+    "epub": {
+      "filename": "L051_The_Steppe_Anton_Tchekhov.epub",
+      "bytes": 721135,
+      "sha256": "3064c745c6ee646cde5c4aaa3e3bde3490a3db911fd55cb139d2a4de298ec281"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "3064c745c6ee646cde5c4aaa3e3bde3490a3db911fd55cb139d2a4de298ec281",
+    "bodyTextSha256": "1da563c7c1a98e708ad6e72a81b770187d5ba21ceffd0c9c1a2a442fd112a2c8",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "178",
+    "title": "Episódio 178 - A Estepe: História de uma Viagem, Anton Tchékhov",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-178---A-Estepe-Histria-de-uma-Viagem--Anton-Tchkhov-e25gmlq",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/71899258/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-5-9%2F334286104-44100-2-50a61f04e158e.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 102,
+    "guid": "16bb7d8b-f18b-49a9-b12f-074d16accef0",
+    "publishedDate": "Sun, 11 Jun 2023 07:00:39 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

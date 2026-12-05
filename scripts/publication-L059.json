@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L059",
+  "slug": "little-women",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 699,
+  "paragraphs": 3900,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L059_Little_Women_Louisa_May_Alcott.pdf",
+      "bytes": 2252431,
+      "sha256": "7a91bfe90e192bd1d28b02e44d7c294da5bc73a91b3ad488acf5abbf8eb6e186"
+    },
+    "epub": {
+      "filename": "L059_Little_Women_Louisa_May_Alcott.epub",
+      "bytes": 1101251,
+      "sha256": "54957ee7be0c87387b677ec93654e348d96102d323598d05ab3246fe766e6222"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "54957ee7be0c87387b677ec93654e348d96102d323598d05ab3246fe766e6222",
+    "bodyTextSha256": "a671a3bfebbf5b1ad2cd3312a6a34c7fe611ced05c17e1bfb7dfb6f4d1eeb799",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "129",
+    "title": "Episódio 129 - Little Women, Louisa May Alcott",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-129---Little-Women--Louisa-May-Alcott-e1sldeb",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/62616459/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-23%2F304578034-44100-2-c98501af75163.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 122,
+    "guid": "4d0bd08e-eaf1-4ca5-815e-ef04dde52ed3",
+    "publishedDate": "Sat, 24 Dec 2022 08:00:17 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

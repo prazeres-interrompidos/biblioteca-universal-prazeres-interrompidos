@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L035",
+  "slug": "viagens-de-marco-polo",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 3285,
+  "paragraphs": 29531,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L035_The_Travels_of_Marco_Polo_Marco_Polo.pdf",
+      "bytes": 7350525,
+      "sha256": "1f82ff2d112ed7bbff94b1283285f5261591e1c32baf7eb030d17741eb24973a"
+    },
+    "epub": {
+      "filename": "L035_The_Travels_of_Marco_Polo_Marco_Polo.epub",
+      "bytes": 2925022,
+      "sha256": "ce1472146ff5c0a97e6c0b536d89f8b2160dded65e2d008a2be3516724f755f9"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "ce1472146ff5c0a97e6c0b536d89f8b2160dded65e2d008a2be3516724f755f9",
+    "bodyTextSha256": "37b376eba86dda2f5ff851fd18df843b8b2984e44389320c17770fabd38cea30",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "343",
+    "title": "Episódio 343 - Viagens, Marco Polo (Editora Assírio & Alvim)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-343---Viagens--Marco-Polo-Editora-Assrio--Alvim-e2rvtb0",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/95466272/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-6%2F391105056-44100-2-5d5fafe0cc5cf.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 116,
+    "guid": "ab66bece-0ace-4f08-bdf7-7aee91aecd99",
+    "publishedDate": "Sat, 07 Dec 2024 09:00:00 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

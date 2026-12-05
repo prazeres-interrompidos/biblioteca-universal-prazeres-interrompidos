@@ -1,5 +1,46 @@
 [
   {
+    "id": "a-estepe",
+    "title": "The Steppe",
+    "author": "Anton Tchékhov",
+    "collection": "Contos",
+    "pdfPages": 148,
+    "downloads": {
+      "pdf": {
+        "filename": "L051_The_Steppe_Anton_Tchekhov.pdf",
+        "bytes": 970385,
+        "sha256": "c65eb7f280b299be84c51eca912335c85c3d4ebb27e1206e7ff66f65e4bec53c"
+      },
+      "epub": {
+        "filename": "L051_The_Steppe_Anton_Tchekhov.epub",
+        "bytes": 721135,
+        "sha256": "3064c745c6ee646cde5c4aaa3e3bde3490a3db911fd55cb139d2a4de298ec281"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-estepe-v1/",
+    "language": "en",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "A Estepe: História de uma Viagem",
+    "podcastEpisode": {
+      "number": "178",
+      "title": "Episódio 178 - A Estepe: História de uma Viagem, Anton Tchékhov",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-178---A-Estepe-Histria-de-uma-Viagem--Anton-Tchkhov-e25gmlq",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/71899258/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-5-9%2F334286104-44100-2-50a61f04e158e.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 102,
+      "guid": "16bb7d8b-f18b-49a9-b12f-074d16accef0",
+      "publishedDate": "Sun, 11 Jun 2023 07:00:39 GMT"
+    },
+    "audioTheme": {
+      "accent": "#513d2b",
+      "background": "#faf3ec",
+      "text": "#3b332c",
+      "muted": "#635548",
+      "border": "#cfc2b6",
+      "track": "#d4bda9"
+    }
+  },
+  {
     "id": "a-falencia",
     "title": "A fallencia",
     "author": "Júlia Lopes de Almeida",
@@ -164,6 +205,47 @@
     }
   },
   {
+    "id": "candide",
+    "title": "Candide, ou l’optimisme",
+    "author": "Voltaire",
+    "collection": "Romances",
+    "pdfPages": 167,
+    "downloads": {
+      "pdf": {
+        "filename": "L032_Candide_ou_loptimisme_Voltaire.pdf",
+        "bytes": 1131251,
+        "sha256": "7866d26e74d21dcfd26b41c182bfe50c6f7e0925fe9452d956919ecfa0193bae"
+      },
+      "epub": {
+        "filename": "L032_Candide_ou_loptimisme_Voltaire.epub",
+        "bytes": 882405,
+        "sha256": "bf239c5b1f48a802a93cc7fb9c550c0f5682d2cabb3286d51d5002a430ce2ca4"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-candide-v1/",
+    "language": "fr",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "Cândido ou O Otimismo",
+    "podcastEpisode": {
+      "number": "351",
+      "title": "Episódio 351 - Cândido ou O Otimismo, Voltaire (Editora Relógio D’Água)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-351---Cndido-ou-O-Otimismo--Voltaire-Editora-Relgio-Dgua-e2srgbl",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/96370485/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-29%2F392232266-44100-2-51c6ddb6e6de6.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 121,
+      "guid": "9ef3e3a7-272d-4838-81c7-0cc8f8a4aa37",
+      "publishedDate": "Sun, 29 Dec 2024 10:48:46 GMT"
+    },
+    "audioTheme": {
+      "accent": "#5d3a18",
+      "background": "#faf3ec",
+      "text": "#3b332c",
+      "muted": "#635548",
+      "border": "#cfc2b6",
+      "track": "#d4bea9"
+    }
+  },
+  {
     "id": "canto-de-mim-mesmo",
     "title": "Song of Myself",
     "author": "Walt Whitman",
@@ -202,6 +284,47 @@
       "muted": "#635f48",
       "border": "#cfcbb6",
       "track": "#d4cda9"
+    }
+  },
+  {
+    "id": "consequencias-economicas-da-paz",
+    "title": "The Economic Consequences of the Peace",
+    "author": "John Maynard Keynes",
+    "collection": "Ensaios",
+    "pdfPages": 327,
+    "downloads": {
+      "pdf": {
+        "filename": "L056_The_Economic_Consequences_of_the_Peace_John_Maynard_Keynes.pdf",
+        "bytes": 1285025,
+        "sha256": "f4b45816893c2908447656367614ccbeb60050bc8387262f18c1cc596df0b859"
+      },
+      "epub": {
+        "filename": "L056_The_Economic_Consequences_of_the_Peace_John_Maynard_Keynes.epub",
+        "bytes": 849006,
+        "sha256": "bb7393c1e92146fa5464bec04d710f9e0e2c027e37896ded8531a8814b92a841"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-consequencias-economicas-da-paz-v1/",
+    "language": "en",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "The Economic Consequences of the Peace",
+    "podcastEpisode": {
+      "number": "148",
+      "title": "Episódio 148 - The Economic Consequences of the Peace, John Maynard Keynes",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-148---The-Economic-Consequences-of-the-Peace--John-Maynard-Keynes-e1ve2mj",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/65521811/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-1-23%2F314423043-44100-2-313303e4cbd84.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 98,
+      "guid": "68434209-4304-4589-b230-a740d11408f2",
+      "publishedDate": "Sun, 26 Feb 2023 08:00:26 GMT"
+    },
+    "audioTheme": {
+      "accent": "#352822",
+      "background": "#faf0ec",
+      "text": "#3b312c",
+      "muted": "#635048",
+      "border": "#cfbeb6",
+      "track": "#d4b7a9"
     }
   },
   {
@@ -328,6 +451,170 @@
     }
   },
   {
+    "id": "helena",
+    "title": "Helena",
+    "author": "Eurípides",
+    "collection": "Teatro",
+    "pdfPages": 104,
+    "downloads": {
+      "pdf": {
+        "filename": "L054_Helena_Euripides.pdf",
+        "bytes": 886001,
+        "sha256": "e0a677ab6c3e6a65b894a106b9445966d50f05afb9d8c4d3c2bec826706b1651"
+      },
+      "epub": {
+        "filename": "L054_Helena_Euripides.epub",
+        "bytes": 726020,
+        "sha256": "7482a495384911fef721441c9c5b33ebca168da52e5ff61e629ec83f1258d00b"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-helena-v1/",
+    "language": "es",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "Helen",
+    "podcastEpisode": {
+      "number": "170",
+      "title": "Episódio 170 – Helen, Euripides",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-170--Helen--Euripides-e23vllv",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/70292607/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-4-12%2F329248354-44100-2-4810ddf537942.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 112,
+      "guid": "1e520a5c-252e-42b2-9c1c-ea90747fe9da",
+      "publishedDate": "Sun, 14 May 2023 07:00:02 GMT"
+    },
+    "audioTheme": {
+      "accent": "#805a3f",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
+    "id": "little-women",
+    "title": "Little Women",
+    "author": "Louisa May Alcott",
+    "collection": "Romances",
+    "pdfPages": 699,
+    "downloads": {
+      "pdf": {
+        "filename": "L059_Little_Women_Louisa_May_Alcott.pdf",
+        "bytes": 2252431,
+        "sha256": "7a91bfe90e192bd1d28b02e44d7c294da5bc73a91b3ad488acf5abbf8eb6e186"
+      },
+      "epub": {
+        "filename": "L059_Little_Women_Louisa_May_Alcott.epub",
+        "bytes": 1101251,
+        "sha256": "54957ee7be0c87387b677ec93654e348d96102d323598d05ab3246fe766e6222"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-little-women-v1/",
+    "language": "en",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "Little Women / Mulherzinhas",
+    "podcastEpisode": {
+      "number": "129",
+      "title": "Episódio 129 - Little Women, Louisa May Alcott",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-129---Little-Women--Louisa-May-Alcott-e1sldeb",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/62616459/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-23%2F304578034-44100-2-c98501af75163.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 122,
+      "guid": "4d0bd08e-eaf1-4ca5-815e-ef04dde52ed3",
+      "publishedDate": "Sat, 24 Dec 2022 08:00:17 GMT"
+    },
+    "audioTheme": {
+      "accent": "#502d20",
+      "background": "#faf0ec",
+      "text": "#3b302c",
+      "muted": "#634f48",
+      "border": "#cfbcb6",
+      "track": "#d4b5a9"
+    }
+  },
+  {
+    "id": "my-own-story",
+    "title": "My Own Story",
+    "author": "Emmeline Pankhurst",
+    "collection": "Memórias",
+    "pdfPages": 350,
+    "downloads": {
+      "pdf": {
+        "filename": "L061_My_Own_Story_Emmeline_Pankhurst.pdf",
+        "bytes": 1530276,
+        "sha256": "1d1c731192d7a858718337c60ffb7c9da653b0fff121c5ac045116c80c147506"
+      },
+      "epub": {
+        "filename": "L061_My_Own_Story_Emmeline_Pankhurst.epub",
+        "bytes": 892437,
+        "sha256": "1f3de2950af2a67470fad0fb4b01d3f989c0f18c775f27a44d3d42f129b494d3"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-my-own-story-v1/",
+    "language": "en",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "My Own Story",
+    "podcastEpisode": {
+      "number": "113",
+      "title": "Episódio 113 - My Own Story, Emmeline Pankhurst",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-113---My-Own-Story--Emmeline-Pankhurst-e1rj9o9",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/61498569/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-1%2F300392003-44100-2-301147048b0db.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 94,
+      "guid": "229f7d7d-3e70-4975-94d4-edc5b75a9c7c",
+      "publishedDate": "Sat, 03 Dec 2022 08:02:10 GMT"
+    },
+    "audioTheme": {
+      "accent": "#4e383c",
+      "background": "#faecef",
+      "text": "#3b2c2f",
+      "muted": "#63484d",
+      "border": "#cfb6ba",
+      "track": "#d4a9b1"
+    }
+  },
+  {
+    "id": "o-agente-secreto",
+    "title": "The Secret Agent",
+    "author": "Joseph Conrad",
+    "collection": "Romances",
+    "pdfPages": 339,
+    "downloads": {
+      "pdf": {
+        "filename": "L030_The_Secret_Agent_Joseph_Conrad.pdf",
+        "bytes": 1412007,
+        "sha256": "a28e71c1824a340e6d70eaeb67ed7bea9beccf0fbbec26d035001b785ed4c433"
+      },
+      "epub": {
+        "filename": "L030_The_Secret_Agent_Joseph_Conrad.epub",
+        "bytes": 809305,
+        "sha256": "3fceb73dfc254915b158828635e19819f9388c43073e9526c3d8d4012b06ab3a"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-agente-secreto-v1/",
+    "language": "en",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "O Agente Secreto",
+    "podcastEpisode": {
+      "number": "387",
+      "title": "Episódio 387 - O Agente Secreto, Joseph Conrad (Editora Relógio D'Água)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-387---O-Agente-Secreto--Joseph-Conrad-Editora-Relgio-Dgua-e320q9t",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/101787389/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-26%2F399114817-44100-2-251b26a14af3e.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 106,
+      "guid": "981e8c60-4d24-4dd1-b351-828c5b5ffacf",
+      "publishedDate": "Sat, 26 Apr 2025 08:15:48 GMT"
+    },
+    "audioTheme": {
+      "accent": "#68461f",
+      "background": "#faf3ec",
+      "text": "#3b342c",
+      "muted": "#635648",
+      "border": "#cfc3b6",
+      "track": "#d4c0a9"
+    }
+  },
+  {
     "id": "o-duelo",
     "title": "The Duel",
     "author": "Anton Tchékhov",
@@ -448,6 +735,47 @@
       "muted": "#485f63",
       "border": "#b6cbcf",
       "track": "#a9cdd4"
+    }
+  },
+  {
+    "id": "o-homem-invisivel",
+    "title": "The Invisible Man",
+    "author": "H. G. Wells",
+    "collection": "Romances",
+    "pdfPages": 203,
+    "downloads": {
+      "pdf": {
+        "filename": "L052_The_Invisible_Man_H_G_Wells.pdf",
+        "bytes": 1175506,
+        "sha256": "4bbb8badea5450d2bb73785f5b44618b2acfd1ebacda3ecc0ed8e5c5917928f2"
+      },
+      "epub": {
+        "filename": "L052_The_Invisible_Man_H_G_Wells.epub",
+        "bytes": 824716,
+        "sha256": "c9f3b4f3c51dead82e505dbc1f9aab94acdbf460daada13c32e137f79ad47930"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-homem-invisivel-v1/",
+    "language": "en",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "O Homem Invisível",
+    "podcastEpisode": {
+      "number": "177",
+      "title": "Episódio 177 - O Homem Invisível, H. G. Wells",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-177---O-Homem-Invisvel--H--G--Wells-e25gmk7",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/71899207/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-5-9%2F334285946-44100-2-c89736c8cf806.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 111,
+      "guid": "d8c8775a-1a42-473d-86af-219b6b265e7a",
+      "publishedDate": "Sat, 10 Jun 2023 07:00:15 GMT"
+    },
+    "audioTheme": {
+      "accent": "#413432",
+      "background": "#faeeec",
+      "text": "#3b2e2c",
+      "muted": "#634b48",
+      "border": "#cfb9b6",
+      "track": "#d4afa9"
     }
   },
   {
@@ -697,6 +1025,47 @@
     }
   },
   {
+    "id": "sem-amanha",
+    "title": "Point de lendemain",
+    "author": "Vivant Denon",
+    "collection": "Contos",
+    "pdfPages": 36,
+    "downloads": {
+      "pdf": {
+        "filename": "L039_Point_de_lendemain_Vivant_Denon.pdf",
+        "bytes": 871648,
+        "sha256": "7f18e23bdcf93381b84b0777819dd477eafe23f37bebc522f4edabeef1783726"
+      },
+      "epub": {
+        "filename": "L039_Point_de_lendemain_Vivant_Denon.epub",
+        "bytes": 761700,
+        "sha256": "b73c7551722a361050230330b5ecb63761debb634484cb3dcedfea34991433cb"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sem-amanha-v1/",
+    "language": "fr",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "Sem Amanhã",
+    "podcastEpisode": {
+      "number": "307",
+      "title": "Episódio 307 - Sem Amanhã, Vivant Denon (VS Editor)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-307---Sem-Amanh--Vivant-Denon-VS-Editor-e2nhloo",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/90805464/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-7-23%2F385227155-44100-2-dfe762505f465.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 116,
+      "guid": "00bf8d30-a823-4905-a8cd-75026cd57a0b",
+      "publishedDate": "Sun, 25 Aug 2024 08:00:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#593b31",
+      "background": "#faf0ec",
+      "text": "#3b302c",
+      "muted": "#634f48",
+      "border": "#cfbcb6",
+      "track": "#d4b4a9"
+    }
+  },
+  {
     "id": "sobre-a-amizade",
     "title": "De Amicitia",
     "author": "Marco Túlio Cícero",
@@ -738,6 +1107,170 @@
     }
   },
   {
+    "id": "sobre-a-brevidade-da-vida",
+    "title": "On the Shortness of Life",
+    "author": "Séneca",
+    "collection": "Ensaios",
+    "pdfPages": 38,
+    "downloads": {
+      "pdf": {
+        "filename": "L050_On_the_Shortness_of_Life_Seneca.pdf",
+        "bytes": 794194,
+        "sha256": "5d96dfb7703dffc51ab7f8a32f2563de078d3afd5dca90144bee7d6fe193bf55"
+      },
+      "epub": {
+        "filename": "L050_On_the_Shortness_of_Life_Seneca.epub",
+        "bytes": 731869,
+        "sha256": "16b4ebfca041299c50d468ed9c95e5046cb4159573cc117ddd9602d709715184"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sobre-a-brevidade-da-vida-v1/",
+    "language": "en",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "Sobre a Brevidade da Vida",
+    "podcastEpisode": {
+      "number": "181",
+      "title": "Episódio 181 - Sobre a Brevidade da Vida, Séneca",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-181---Sobre-a-Brevidade-da-Vida--Sneca-e263sri",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/72528178/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-5-23%2F336509353-44100-2-8377ebad1505d.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 111,
+      "guid": "68a7707f-c642-4be2-90e3-b56d929d9823",
+      "publishedDate": "Sat, 24 Jun 2023 07:00:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#7c391f",
+      "background": "#faf0ec",
+      "text": "#3b302c",
+      "muted": "#634f48",
+      "border": "#cfbdb6",
+      "track": "#d4b5a9"
+    }
+  },
+  {
+    "id": "sobre-a-leitura",
+    "title": "Sur la lecture",
+    "author": "Marcel Proust",
+    "collection": "Ensaios",
+    "pdfPages": 55,
+    "downloads": {
+      "pdf": {
+        "filename": "L045_Sur_la_lecture_Marcel_Proust.pdf",
+        "bytes": 880333,
+        "sha256": "bf4fa2cff4060c9ce769066dd0af2cba11d974078c13aeb6cd591f4e71edf5fb"
+      },
+      "epub": {
+        "filename": "L045_Sur_la_lecture_Marcel_Proust.epub",
+        "bytes": 747105,
+        "sha256": "4781e78360561a8e12a692a59c484267163ac50394be807a04dcdd8321b2e824"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sobre-a-leitura-v1/",
+    "language": "fr",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "Sobre a Leitura",
+    "podcastEpisode": {
+      "number": "226",
+      "title": "Episódio 226 - Sobre a Leitura, Marcel Proust (Editora Relógio D’Água)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-226---Sobre-a-Leitura--Marcel-Proust-Editora-Relgio-Dgua-e2cc8bj",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/79093555/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-24%2F357032966-44100-2-3011a8b9b422b.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 120,
+      "guid": "95595165-79e8-4849-94b3-3904ec2bae2d",
+      "publishedDate": "Sun, 26 Nov 2023 08:20:47 GMT"
+    },
+    "audioTheme": {
+      "accent": "#664d30",
+      "background": "#faf4ec",
+      "text": "#3b342c",
+      "muted": "#635748",
+      "border": "#cfc3b6",
+      "track": "#d4c0a9"
+    }
+  },
+  {
+    "id": "tao-teh-king",
+    "title": "The Tao Teh King",
+    "author": "Lao Tse",
+    "collection": "Ensaios",
+    "pdfPages": 53,
+    "downloads": {
+      "pdf": {
+        "filename": "L027_The_Tao_Teh_King_Lao_Tse.pdf",
+        "bytes": 784547,
+        "sha256": "433eb9603ea5213f7276ab55e41641ed18828b0fa8f1e6af1f552821ee89a288"
+      },
+      "epub": {
+        "filename": "L027_The_Tao_Teh_King_Lao_Tse.epub",
+        "bytes": 629453,
+        "sha256": "4a7ab18b92da99f6f07012eca7c250db0b9cf2ade729192e3e082e308a8d9b38"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-tao-teh-king-v1/",
+    "language": "en",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "O Livro das Cinco Mil Palavras",
+    "podcastEpisode": {
+      "number": "410",
+      "title": "Episódio 410 - O Livro das Cinco Mil Palavras, Lao Tse (Editora Assírio & Alvim)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-410---O-Livro-das-Cinco-Mil-Palavras--Lao-Tse-Editora-Assrio--Alvim-e34qlsa",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/104731978/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-28%2F402953292-44100-2-ad64e88b43c.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 116,
+      "guid": "223b9e38-65b2-418e-8243-178ccd463678",
+      "publishedDate": "Sun, 29 Jun 2025 08:00:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#515e48",
+      "background": "#f2faec",
+      "text": "#323b2c",
+      "muted": "#536348",
+      "border": "#c0cfb6",
+      "track": "#bbd4a9"
+    }
+  },
+  {
+    "id": "the-importance-of-being-earnest",
+    "title": "The Importance of Being Earnest",
+    "author": "Oscar Wilde",
+    "collection": "Teatro",
+    "pdfPages": 127,
+    "downloads": {
+      "pdf": {
+        "filename": "L062_The_Importance_of_Being_Earnest_Oscar_Wilde.pdf",
+        "bytes": 1008656,
+        "sha256": "c436d3f4f2070ce67b8e3f48804232318d888cd6ed5c02c071e3dcdade78d7a5"
+      },
+      "epub": {
+        "filename": "L062_The_Importance_of_Being_Earnest_Oscar_Wilde.epub",
+        "bytes": 800491,
+        "sha256": "9590922fd1d6090ed88f743806ee391b91e4d5f906c0b566b4cbd2829867e45d"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-importance-of-being-earnest-v1/",
+    "language": "en",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "The Importance of Being Earnest",
+    "podcastEpisode": {
+      "number": "100",
+      "title": "Episódio 100 - The Importance of Being Earnest, Oscar Wilde",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-100---The-Importance-of-Being-Earnest--Oscar-Wilde-e1qv8p0",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/60842208/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-18%2F297813124-44100-2-8202d5db9bf1a.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 80,
+      "guid": "f080445a-0103-4d8a-b411-9754ceff7ee1",
+      "publishedDate": "Sat, 19 Nov 2022 08:01:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#655142",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635448",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
     "id": "um-poeta-lirico",
     "title": "Um poeta lírico",
     "author": "Eça de Queiroz",
@@ -764,6 +1297,47 @@
       "muted": "#635848",
       "border": "#cfc4b6",
       "track": "#d4c2a9"
+    }
+  },
+  {
+    "id": "viagens-de-marco-polo",
+    "title": "The Travels of Marco Polo",
+    "author": "Marco Polo",
+    "collection": "História e Viagens",
+    "pdfPages": 3285,
+    "downloads": {
+      "pdf": {
+        "filename": "L035_The_Travels_of_Marco_Polo_Marco_Polo.pdf",
+        "bytes": 7350525,
+        "sha256": "1f82ff2d112ed7bbff94b1283285f5261591e1c32baf7eb030d17741eb24973a"
+      },
+      "epub": {
+        "filename": "L035_The_Travels_of_Marco_Polo_Marco_Polo.epub",
+        "bytes": 2925022,
+        "sha256": "ce1472146ff5c0a97e6c0b536d89f8b2160dded65e2d008a2be3516724f755f9"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-viagens-de-marco-polo-v1/",
+    "language": "en",
+    "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
+    "originalTitle": "Viagens",
+    "podcastEpisode": {
+      "number": "343",
+      "title": "Episódio 343 - Viagens, Marco Polo (Editora Assírio & Alvim)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-343---Viagens--Marco-Polo-Editora-Assrio--Alvim-e2rvtb0",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/95466272/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-6%2F391105056-44100-2-5d5fafe0cc5cf.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 116,
+      "guid": "ab66bece-0ace-4f08-bdf7-7aee91aecd99",
+      "publishedDate": "Sat, 07 Dec 2024 09:00:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#5f3e2c",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbfb6",
+      "track": "#d4b8a9"
     }
   }
 ]
