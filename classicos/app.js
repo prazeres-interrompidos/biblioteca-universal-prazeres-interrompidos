@@ -319,7 +319,7 @@
     new ResizeObserver(setScale).observe(viewport);
     window.addEventListener('resize',() => requestAnimationFrame(setScale));
     document.addEventListener('fullscreenchange', () => requestAnimationFrame(setScale));
-    const jump = index => {pageFlip.turnToPage(Math.max(0,Math.min(pageCount - 1,index)));};
+    const jump = index => {const target=Math.max(0,Math.min(pageCount-1,index));pageFlip.turnToPage(target);updatePage(target);};
     function highlight(target) {
       if (!target) return;
       const visible=target.matches('span:empty') ? target.nextElementSibling || target.parentElement : target;
