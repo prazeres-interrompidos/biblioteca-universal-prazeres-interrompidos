@@ -400,17 +400,17 @@
     "title": "The Treasure",
     "author": "Selma Lagerlöf",
     "collection": "Romances",
-    "pdfPages": 113,
+    "pdfPages": 109,
     "downloads": {
       "pdf": {
         "filename": "Selma_Lagerlof_O_Tesouro.pdf",
-        "bytes": 910428,
-        "sha256": "917861f821766023ac727f6031b5d26cf358bf2e552234783a3fc55848356f2e"
+        "bytes": 901639,
+        "sha256": "a4e41a94f1ca76d4c41e90ca6d839fda2a7824f06b5a848742648a4e777b8c37"
       },
       "epub": {
         "filename": "Selma_Lagerlof_O_Tesouro.epub",
-        "bytes": 727425,
-        "sha256": "83802d8b2b7b78cfe2f107fb7d8c4b6181861ab16b27db553647281bd440fe49"
+        "bytes": 725078,
+        "sha256": "1b65c84299c875d0331ebd09414c13dfb39b218ed44fb557a9f03c37a3a488b6"
       }
     },
     "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-tesouro-v1/",
