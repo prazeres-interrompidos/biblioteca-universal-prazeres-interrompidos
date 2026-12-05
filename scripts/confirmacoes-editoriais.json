@@ -95,7 +95,12 @@
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
       "publicationStatus": "pending",
-      "pendingSourceCheck": "Conferir as condições de distribuição educativa da fonte MIT."
+      "sourceCheck": {
+        "status": "verified",
+        "checkedDate": "2026-12-05",
+        "url": "https://classics.mit.edu/Help/permissions.html",
+        "basis": "A fonte permite descarregar e distribuir os textos para uso educativo sem autorização prévia. O projeto é de promoção da leitura, gratuito e sem fins comerciais. Manter os créditos do autor, tradutores e fontes da transcrição."
+      }
     },
     {
       "id": "L037",
