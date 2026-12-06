@@ -649,6 +649,36 @@
     }
   },
   {
+    "id": "el-monte-de-las-animas",
+    "title": "El monte de las Ánimas",
+    "author": "Gustavo Adolfo Bécquer",
+    "collection": "Contos",
+    "pdfPages": 17,
+    "downloads": {
+      "pdf": {
+        "filename": "El_monte_de_las_Animas_Becquer.pdf",
+        "bytes": 5289150,
+        "sha256": "e73d8bd90dbea98a4413d7c1831c11a784a0fbd8c5f26fbee2fd3704368c3176"
+      },
+      "epub": {
+        "filename": "El_monte_de_las_Animas_Becquer.epub",
+        "bytes": 3154685,
+        "sha256": "25c3dd1db8c989a6d340236e2c61c551cd37c4ea6090868ed660424f25944241"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-el-monte-de-las-animas-v1/",
+    "language": "es",
+    "description": "Conto integral em espanhol, a partir de Obras escogidas (1912), com a grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#4e392a",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
     "id": "elogio-da-loucura",
     "title": "The Praise of Folly",
     "author": "Erasmo de Roterdão",

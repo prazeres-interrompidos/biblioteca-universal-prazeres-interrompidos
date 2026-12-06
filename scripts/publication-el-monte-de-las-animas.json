@@ -1,0 +1,31 @@
+{
+  "id": "el-monte-de-las-animas",
+  "title": "El monte de las Ánimas",
+  "author": "Gustavo Adolfo Bécquer",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "53552",
+    "url": "https://www.gutenberg.org/ebooks/53552",
+    "edition": "Obras escogidas. Madrid: Librería de Fernando Fé, 1912, pp. 117–126.",
+    "transcriptionCredits": "Josep Cols Canals, Ramon Pajares Box e Online Distributed Proofreading Team."
+  },
+  "approvalDate": "2026-12-06",
+  "confirmationText": "confirmo",
+  "publicationApproved": true,
+  "publishedDate": "2026-12-06",
+  "paragraphCount": 64,
+  "pdfPages": 17,
+  "downloads": {
+    "pdf": {
+      "filename": "El_monte_de_las_Animas_Becquer.pdf",
+      "bytes": 5289150,
+      "sha256": "e73d8bd90dbea98a4413d7c1831c11a784a0fbd8c5f26fbee2fd3704368c3176"
+    },
+    "epub": {
+      "filename": "El_monte_de_las_Animas_Becquer.epub",
+      "bytes": 3154685,
+      "sha256": "25c3dd1db8c989a6d340236e2c61c551cd37c4ea6090868ed660424f25944241"
+    }
+  },
+  "editorialNote": "Publicada a prova aprovada, com remoção exclusiva da indicação de prova. Texto conferido integralmente com a transcrição do Project Gutenberg. Sem ligação a episódio ainda não publicado."
+}
