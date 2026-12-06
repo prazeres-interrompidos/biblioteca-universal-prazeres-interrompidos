@@ -1,0 +1,29 @@
+{
+  "id": "a-cartomante",
+  "title": "A Cartomante",
+  "author": "Machado de Assis",
+  "source": {
+    "name": "Biblioteca Brasiliana Guita e José Mindlin (USP)",
+    "id": "bbm/5307",
+    "url": "https://digital.bbm.usp.br/handle/bbm/5307",
+    "edition": "Varias historias. Laemmert & C., Editores, 1896, pp. 9–29."
+  },
+  "approvalDate": "2026-12-06",
+  "publicationApproved": true,
+  "publishedDate": "2026-12-06",
+  "paragraphCount": 58,
+  "pdfPages": 18,
+  "downloads": {
+    "pdf": {
+      "filename": "A_Cartomante_Machado_de_Assis.pdf",
+      "bytes": 5368841,
+      "sha256": "db9277d6e05c45608e537d60343e4da4e178d8592f774036331cd5c7a0ade60f"
+    },
+    "epub": {
+      "filename": "A_Cartomante_Machado_de_Assis.epub",
+      "bytes": 2940345,
+      "sha256": "4184cc6024c352de94d8758a918ea7c0aa469c4524531dee3a257de1d0f7f60c"
+    }
+  },
+  "editorialNote": "Publicada a prova revista de 18 páginas, com remoção exclusiva da indicação de prova. Texto conferido sobre a edição de 1896. Sem ligação a episódio ainda não publicado."
+}
