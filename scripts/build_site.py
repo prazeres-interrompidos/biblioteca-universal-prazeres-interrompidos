@@ -38,11 +38,11 @@ def page(b=None):
     canon=CANON+('livros/'+b['id']+'/' if isbook else '')
     title=f"{b['title']} — {b['author']} | Biblioteca Universal" if isbook else 'Os Nossos Livros | Biblioteca Universal'
     desc=f"Leia {b['title']}, de {b['author']}, gratuitamente. Coleção {b['collection']} de Prazeres Interrompidos. Leitura online e download em PDF e EPUB." if isbook else 'Clássicos para ler e guardar gratuitamente. Descubra Os Nossos Livros da Biblioteca Universal de Prazeres Interrompidos. Leitura online, PDF e EPUB.'
-    og=CANON+('books/'+b['id']+'/cover.jpg' if isbook else 'assets/og-library.jpg')
-    image_path=APP/('books/'+b['id']+'/cover.jpg' if isbook else 'assets/og-library.jpg')
+    og=CANON+('books/'+b['id']+'/cover.jpg' if isbook else 'assets/partilha-biblioteca-01.jpg')
+    image_path=APP/('books/'+b['id']+'/cover.jpg' if isbook else 'assets/partilha-biblioteca-01.jpg')
     with Image.open(image_path) as image:og_width,og_height=image.size
     share_title=f"{b['title']} — {b['author']}" if isbook else title
-    share_description=b.get('shareDescription', '') if isbook else desc
+    share_description=b.get('shareDescription', '') if isbook else 'Edições digitais gratuitas de livros em domínio público. Lê online ou descarrega em PDF e EPUB.'
     episode=''
     if isbook and b.get('podcastEpisode'):
         ep=b['podcastEpisode']

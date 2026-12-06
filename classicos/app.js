@@ -144,17 +144,25 @@
     $('#share-library').addEventListener('click', () => share(null));
   }
   let sharedBook = null;
+  let previousLibraryVariant = '', libraryVariant = '';
+  function chooseLibraryVariant() {
+    // A fixed URL per card keeps crawler metadata and the dialog image in sync.
+    const options = ['01','02','03'].filter(id => id !== previousLibraryVariant);
+    previousLibraryVariant = options[Math.floor(Math.random() * options.length)];
+    return previousLibraryVariant;
+  }
   function share(b) {
     sharedBook = b;
+    if (!b) libraryVariant = chooseLibraryVariant();
     $('#share-title').textContent = b ? 'Partilhar este livro' : 'Partilhar Os Nossos Livros';
-    $('#share-preview-image').src = asset(b ? `books/${b.id}/cover.jpg` : 'assets/og-library.jpg');
+    $('#share-preview-image').src = asset(b ? `books/${b.id}/cover.jpg` : `assets/partilha-biblioteca-${libraryVariant}.jpg`);
     $('#share-preview-image').removeAttribute('width');$('#share-preview-image').removeAttribute('height');
     $('#share-preview-image').parentElement.classList.toggle('share-book-preview',Boolean(b));
     $('#share-preview-title').parentElement.hidden=Boolean(b);
     $('#share-preview-image').alt = b ? `${b.title} — ${b.author}` : 'Os Nossos Livros — Biblioteca Universal';
     $('#share-preview-title').textContent = b ? `${b.title} · ${b.author}` : 'Os Nossos Livros';
     $('#share-card-download').href = $('#share-preview-image').src;
-    $('#share-card-download').download = `${b ? b.id+'-capa' : 'os-nossos-livros-partilha'}.jpg`;
+    $('#share-card-download').download = `${b ? b.id+'-capa' : `biblioteca-universal-partilha-${libraryVariant}`}.jpg`;
     $('#share-card-download').textContent = b ? 'Guardar capa' : 'Guardar imagem de partilha';
     $('#share-position-wrap').hidden = !(b && book && b.id === book.id && pageFlip);
     $('#share-position').checked = false;
@@ -163,7 +171,8 @@
   }
   function updateShare() {
     const b = sharedBook;
-    const url = canonical(b) + ($('#share-position').checked ? `?pagina=${currentPage + 1}` : '');
+    const url = b ? canonical(b) + ($('#share-position').checked ? `?pagina=${currentPage + 1}` : '')
+      : new URL(`../partilha/${libraryVariant}/`, canonicalBase).href;
     const links = {
       WhatsApp:`https://wa.me/?text=${encodeURIComponent(url)}`,
       Facebook:`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`,
