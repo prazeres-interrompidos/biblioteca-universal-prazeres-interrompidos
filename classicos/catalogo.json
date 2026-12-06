@@ -164,6 +164,47 @@
     }
   },
   {
+    "id": "a-shropshire-lad",
+    "title": "A Shropshire Lad",
+    "author": "A. E. Housman",
+    "collection": "Poesia",
+    "pdfPages": 65,
+    "downloads": {
+      "pdf": {
+        "filename": "L026_A_Shropshire_Lad_A_E_Housman.pdf",
+        "bytes": 780763,
+        "sha256": "d730f7e72f3929629e2621bf256c7739ea372bf390d9c042a929b0336c7209b7"
+      },
+      "epub": {
+        "filename": "L026_A_Shropshire_Lad_A_E_Housman.epub",
+        "bytes": 682011,
+        "sha256": "540f00b9e512188063ea9dddf5e229c747fcbe8756a8d3fd4502b4581e530227"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-shropshire-lad-v1/",
+    "language": "en",
+    "description": "Os 63 poemas de A Shropshire Lad, em inglês, sem a introdução de William Stanley Braithwaite. É uma edição diferente de O Filho do Carpinteiro — Poemas Escolhidos, o livro em português apresentado no episódio.",
+    "originalTitle": "O Filho do Carpinteiro — Poemas Escolhidos",
+    "podcastEpisode": {
+      "number": "419",
+      "title": "Episódio 419 - O Filho do Carpinteiro – Poemas Escolhidos, A.E. Housman (Editora Assírio & Alvim)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-419---O-Filho-do-Carpinteiro--Poemas-Escolhidos--A-E--Housman-Editora-Assrio--Alvim-e35o1u5",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/105694597/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-6-19%2F404177773-44100-2-b3eea44b50609.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 113,
+      "guid": "1b1f7e39-fa93-4a75-b67d-ede9e824b5f0",
+      "publishedDate": "Sun, 20 Jul 2025 08:00:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#3e2d23",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4b9a9"
+    }
+  },
+  {
     "id": "alice-no-pais-das-maravilhas",
     "title": "Alice’s Adventures in Wonderland",
     "author": "Lewis Carroll",

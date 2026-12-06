@@ -403,6 +403,15 @@
       "approvalDate": "2026-12-06",
       "publicationApprovalDate": "2026-12-06",
       "publicationStatus": "published"
+    },
+    {
+      "id": "L026",
+      "title": "A Shropshire Lad",
+      "author": "A. E. Housman",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-06",
+      "publicationApprovalDate": "2026-12-06",
+      "publicationStatus": "published"
     }
   ],
   "subsequentConfirmationBatches": [
@@ -473,6 +482,15 @@
         "L064",
         "L066",
         "L077"
+      ]
+    },
+    {
+      "approvalDate": "2026-12-06",
+      "editorialCaseIds": [
+        "L026"
+      ],
+      "publicationAuthorizedCaseIds": [
+        "L026"
       ]
     }
   ]
