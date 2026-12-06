@@ -137,20 +137,45 @@
       return Object.hasOwn(languageLabels,code) ? code : '';
     };
     const upperFirst = value => value.charAt(0).toLocaleUpperCase('pt-PT') + value.slice(1);
-    const totalsRow = (title, items) => `<div class="catalog-totals-row"><strong>${esc(title)}</strong><ul>${items.length
-      ? items.map(([name,total]) => `<li><span>${esc(name)}</span> <b>${total}</b></li>`).join('')
-      : '<li>Sem resultados</li>'}</ul></div>`;
-    function updateTotals(found, filtered) {
+    const collectionFilter = $('#collection');
+    const filterSelects = {language: languageFilter, collection: collectionFilter};
+    function totalsRow(title, items, kind, current) {
+      const known = filterSelects[kind]?.options;
+      const chips = items.map(([name,total,key]) => {
+        const chosen = Boolean(key && key === current);
+        const content = `<span>${esc(name)}</span> <b>${total}</b>`;
+        if (!key || !known || !Array.from(known).some(o => o.value === key)) return `<li>${content}</li>`;
+        return `<li><button type="button" class="catalog-total-filter" data-filter-kind="${kind}" data-filter-key="${esc(key)}" aria-pressed="${chosen}"${total === 0 && !chosen ? ' disabled' : ''}>${content}</button></li>`;
+      }).join('');
+      return `<div class="catalog-totals-row"><strong>${esc(title)}</strong><ul>${chips || '<li>Sem resultados</li>'}</ul></div>`;
+    }
+    function updateTotals(found, filtered, language, collection) {
       count.textContent = `${filtered ? 'Resultados: ' : ''}${found.length} ${found.length === 1 ? 'livro' : 'livros'}`;
       const languages = countBy(found,countedLanguage);
       const languageItems = Object.entries(languageLabels)
-        .filter(([code]) => !filtered || languages.has(code))
-        .map(([code,label]) => [upperFirst(label), languages.get(code) || 0]);
-      if (languages.has('')) languageItems.push(['Língua não indicada',languages.get('')]);
-      const collections = [...countBy(found,b => b.collection || 'Coleção não indicada')]
-        .sort(([a],[b]) => pt.compare(a,b));
-      breakdown.innerHTML = totalsRow('Por língua da edição',languageItems) + totalsRow('Por coleção',collections);
+        .filter(([code]) => !filtered || languages.has(code) || language === code)
+        .map(([code,label]) => [upperFirst(label), languages.get(code) || 0, code]);
+      if (languages.has('')) languageItems.push(['Língua não indicada',languages.get(''),'']);
+      const collectionCounts = countBy(found,b => b.collection || 'Coleção não indicada');
+      if (collection && !collectionCounts.has(collection)) collectionCounts.set(collection,0);
+      const collections = [...collectionCounts].sort(([a],[b]) => pt.compare(a,b))
+        .map(([name,total]) => [name,total,name]);
+      breakdown.innerHTML = totalsRow('Por língua da edição',languageItems,'language',language)
+        + totalsRow('Por coleção',collections,'collection',collection);
     }
+    breakdown.addEventListener('click', event => {
+      const button = event.target.closest('button[data-filter-kind]');
+      if (!button || button.disabled) return;
+      const {filterKind,filterKey} = button.dataset;
+      const select = filterSelects[filterKind];
+      if (!select || !Array.from(select.options).some(o => o.value === filterKey)) return;
+      select.value = select.value === filterKey ? '' : filterKey;
+      select.dispatchEvent(new Event('change', {bubbles:true}));
+      const replacement = $$('button[data-filter-kind]',breakdown).find(candidate =>
+        candidate.dataset.filterKind === filterKind && candidate.dataset.filterKey === filterKey && !candidate.disabled
+      );
+      (replacement || select).focus({preventScroll:true});
+    });
     const languageText = (b, prefix) => {
       const language = languageLabels[editionLanguage(b)];
       return language ? prefix + language : 'Língua não indicada';
@@ -179,7 +204,7 @@
         : '<div class="empty-state">Não encontrámos livros com estes filtros. Experimente outra seleção ou pesquisa.</div>');
       $$('[data-share-book]', list).forEach(button => button.addEventListener('click', () => share(books.find(b => b.id === button.dataset.shareBook))));
       enhanceAudioPlayers(list);
-      updateTotals(found,Boolean(query || collection || language));
+      updateTotals(found,Boolean(query || collection || language),language,collection);
     }
     $('#search').addEventListener('input', render);
     $('#collection').addEventListener('change', render);
