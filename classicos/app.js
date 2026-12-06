@@ -100,11 +100,15 @@
   }
   async function catalog() {
     const books = await getJSON('catalogo.json');
-    // Shuffle once per visit; filters always work on the same ordered list.
+    // Shuffle the unfiltered catalogue once per visit.
     for (let i = books.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [books[i], books[j]] = [books[j], books[i]];
     }
+    const pt = new Intl.Collator('pt-PT', {sensitivity:'base', numeric:true});
+    const booksByAuthor = [...books].sort((a,b) =>
+      pt.compare(a.author,b.author) || pt.compare(a.title,b.title) || pt.compare(a.id,b.id)
+    );
     const list = $('#book-list');
     if (home) {
       const collections = [...new Set(books.map(b => b.collection))].sort((a, b) => a.localeCompare(b, 'pt'));
@@ -123,7 +127,8 @@
       const query = normalize($('#search').value.trim());
       const collection = $('#collection').value;
       const language = languageFilter?.value || '';
-      const found = books.filter(b =>
+      const ordered = query || collection || language ? booksByAuthor : books;
+      const found = ordered.filter(b =>
         normalize(`${b.title} ${b.originalTitle || ''} ${b.author} ${b.collection}`).includes(query) &&
         (!collection || b.collection === collection) &&
         (!language || editionLanguage(b) === language)
