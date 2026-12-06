@@ -100,6 +100,11 @@
   }
   async function catalog() {
     const books = await getJSON('catalogo.json');
+    // Shuffle once per visit; filters always work on the same ordered list.
+    for (let i = books.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [books[i], books[j]] = [books[j], books[i]];
+    }
     const list = $('#book-list');
     if (home) {
       const collections = [...new Set(books.map(b => b.collection))].sort((a, b) => a.localeCompare(b, 'pt'));
