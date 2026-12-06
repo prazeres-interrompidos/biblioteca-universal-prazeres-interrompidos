@@ -90,6 +90,14 @@
   document.addEventListener('play', event => {
     if (event.target.tagName === 'AUDIO') $$('audio').forEach(audio => {if (audio !== event.target) audio.pause();});
   }, true);
+  function catalogDescription(book) {
+    const text = book.description || 'Texto integral, com a grafia da edição de origem preservada.';
+    const link = book.descriptionLink;
+    if (!link || !/^https:\/\/www\.gutenberg\.org\/ebooks\/\d+$/.test(link.url) || !link.label) return esc(text);
+    const at = text.indexOf(link.label);
+    if (at < 0) return esc(text);
+    return esc(text.slice(0,at)) + `<a href="${esc(link.url)}" target="_blank" rel="noopener">${esc(link.label)}</a>` + esc(text.slice(at+link.label.length));
+  }
   async function catalog() {
     const books = await getJSON('catalogo.json');
     const list = $('#book-list');
@@ -107,7 +115,7 @@
       list.innerHTML = found.map((b, index) => `<article class="book-card">
         <a class="cover-link" href="${esc(readerUrl(b))}" aria-label="Ler ${esc(b.title)}, de ${esc(b.author)}"><img src="${asset(`books/${b.id}/thumb.jpg`)}" width="420" height="594" alt="Capa de ${esc(b.title)}" ${home && index >= 4 ? 'loading="lazy"' : 'fetchpriority="high"'}></a>
         <div><div class="eyebrow">Coleção ${esc(b.collection)}</div><${heading}><a href="${esc(readerUrl(b))}">${esc(b.title)}</a></${heading}><p class="author">${esc(b.author)}</p>
-        ${home ? '' : `<p class="book-description">${esc(b.description || 'Texto integral, com a grafia da edição de origem preservada.')}</p>
+        ${home ? '' : `<p class="book-description">${catalogDescription(b)}</p>
         <p class="book-facts"><span>${esc(({en:'Edição em inglês',fr:'Edição em francês',es:'Edição em espanhol',it:'Edição em italiano'})[b.language] || 'Em português')}</span><span>${b.pdfPages} páginas em PDF</span><span>Distribuição gratuita</span></p>`}
         <div class="actions"><a class="button primary" href="${esc(readerUrl(b))}">${icon('book')}${home ? 'Ler' : 'Ler o livro'}</a>${downloadButtons(b)}<button class="button quiet" data-share-book="${b.id}">${icon('share')}Partilhar</button></div>
         ${home ? '<p class="book-language">' + esc(({en:'Em inglês',fr:'Em francês',es:'Em espanhol',it:'Em italiano'})[b.language] || 'Em português') + '</p>' : `<p class="downloads-note">PDF · ${size(b.downloads.pdf.bytes)} &nbsp; / &nbsp; EPUB · ${size(b.downloads.epub.bytes)}</p>${episodeMarkup(b)}`}</div></article>`).join('') || '<div class="empty-state">Não encontrámos livros para esta pesquisa. Experimente outro título ou autor.</div>';

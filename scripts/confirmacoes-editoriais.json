@@ -318,6 +318,24 @@
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
       "publicationStatus": "published"
+    },
+    {
+      "id": "L071",
+      "title": "Don Quijote",
+      "author": "Miguel de Cervantes",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationApprovalDate": "2026-12-06",
+      "publicationStatus": "published"
+    },
+    {
+      "id": "L076",
+      "title": "Ulysses",
+      "author": "James Joyce",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-05",
+      "publicationApprovalDate": "2026-12-06",
+      "publicationStatus": "published"
     }
   ],
   "subsequentConfirmationBatches": [
@@ -348,6 +366,17 @@
         "L079",
         "L080",
         "L081"
+      ]
+    },
+    {
+      "approvalDate": "2026-12-06",
+      "editorialCaseIds": [
+        "L071",
+        "L076"
+      ],
+      "publicationAuthorizedCaseIds": [
+        "L071",
+        "L076"
       ]
     }
   ]

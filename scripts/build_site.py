@@ -18,7 +18,7 @@ for book in books:
     if 'audioTheme' not in book:
         book['audioTheme']=cover_theme(APP/'books'/book['id']/'cover.jpg')
         (APP/'books'/book['id']/'data.json').write_text(json.dumps(book,ensure_ascii=False,indent=2)+'\n')
-CATALOG_KEYS=('id','title','author','collection','pdfPages','downloads','releaseBase','language','description','originalTitle','podcastEpisode','audioTheme')
+CATALOG_KEYS=('id','title','author','collection','pdfPages','downloads','releaseBase','language','description','descriptionLink','originalTitle','podcastEpisode','audioTheme')
 (APP/'catalogo.json').write_text(json.dumps([{k:b[k] for k in CATALOG_KEYS if k in b} for b in books],ensure_ascii=False,indent=2)+'\n')
 
 share='''<dialog id="share-dialog" aria-labelledby="share-title"><div class="dialog-head"><h2 id="share-title">Partilhar</h2><button class="dialog-close" data-close aria-label="Fechar">×</button></div><div class="dialog-body">

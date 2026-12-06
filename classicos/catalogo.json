@@ -451,6 +451,51 @@
     }
   },
   {
+    "id": "don-quijote",
+    "title": "Don Quijote",
+    "author": "Miguel de Cervantes",
+    "collection": "Romances",
+    "pdfPages": 1438,
+    "downloads": {
+      "pdf": {
+        "filename": "L071_Don_Quijote_Miguel_de_Cervantes.pdf",
+        "bytes": 3736501,
+        "sha256": "92d57df78a5b34c534d0b1c39d37e8e1327692b022c5ee3c8c8cdfe470aa8a2d"
+      },
+      "epub": {
+        "filename": "L071_Don_Quijote_Miguel_de_Cervantes.epub",
+        "bytes": 1677698,
+        "sha256": "8638a486a4876128d2eade5525955a5a49634fead5e3aa49cf207836295c1f2f"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-don-quijote-v1/",
+    "language": "es",
+    "description": "O texto segue a transcrição do Project Gutenberg, n.º 2000",
+    "descriptionLink": {
+      "label": "Project Gutenberg, n.º 2000",
+      "url": "https://www.gutenberg.org/ebooks/2000"
+    },
+    "originalTitle": "Dom Quixote de la Mancha",
+    "podcastEpisode": {
+      "number": "57",
+      "title": "Episódio 57 - Dom Quixote de la Mancha, Miguel de Cervantes",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-57---Dom-Quixote-de-la-Mancha--Miguel-de-Cervantes-e1ohp1p",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/58302969/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297678080-44100-2-2fecf5334d40f.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 96,
+      "guid": "7c972b4e-4d3b-4e60-82da-8a26fd0940ec",
+      "publishedDate": "Sat, 01 Oct 2022 07:00:26 GMT"
+    },
+    "audioTheme": {
+      "accent": "#6a4a2d",
+      "background": "#faf3ec",
+      "text": "#3b332c",
+      "muted": "#635548",
+      "border": "#cfc2b6",
+      "track": "#d4bda9"
+    }
+  },
+  {
     "id": "elogio-da-loucura",
     "title": "The Praise of Folly",
     "author": "Erasmo de Roterdão",
@@ -1675,6 +1720,51 @@
       "accent": "#805534",
       "background": "#faf2ec",
       "text": "#3b322c",
+      "muted": "#635448",
+      "border": "#cfc1b6",
+      "track": "#d4bca9"
+    }
+  },
+  {
+    "id": "ulysses",
+    "title": "Ulysses",
+    "author": "James Joyce",
+    "collection": "Romances",
+    "pdfPages": 1108,
+    "downloads": {
+      "pdf": {
+        "filename": "L076_Ulysses_James_Joyce.pdf",
+        "bytes": 2924216,
+        "sha256": "84c2975951c1de2a822eb5f57a53dd62b091f5db08c93c84da03a1245a9da2bd"
+      },
+      "epub": {
+        "filename": "L076_Ulysses_James_Joyce.epub",
+        "bytes": 1384513,
+        "sha256": "ce3d3becd4d08a02e153acc38e13be40f409d91d4d5da098096890d0856fbb46"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-ulysses-v1/",
+    "language": "en",
+    "description": "O texto segue a transcrição do Project Gutenberg, n.º 4300, baseada em edições impressas anteriores a 1923.",
+    "descriptionLink": {
+      "label": "Project Gutenberg, n.º 4300",
+      "url": "https://www.gutenberg.org/ebooks/4300"
+    },
+    "originalTitle": "Ulisses",
+    "podcastEpisode": {
+      "number": "15",
+      "title": "Episódio 15 – Ulisses, James Joyce",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-15--Ulisses--James-Joyce-e1mct69",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/56046217/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297674902-44100-2-53e1fdeb33a51.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 50,
+      "guid": "c4a470ad-2955-4772-a9f7-3e8d9e4a6086",
+      "publishedDate": "Sat, 13 Aug 2022 07:00:39 GMT"
+    },
+    "audioTheme": {
+      "accent": "#5c4029",
+      "background": "#faf2ec",
+      "text": "#3b332c",
       "muted": "#635448",
       "border": "#cfc1b6",
       "track": "#d4bca9"

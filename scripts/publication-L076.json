@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L076",
+  "slug": "ulysses",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 1108,
+  "paragraphs": 7151,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L076_Ulysses_James_Joyce.pdf",
+      "bytes": 2924216,
+      "sha256": "84c2975951c1de2a822eb5f57a53dd62b091f5db08c93c84da03a1245a9da2bd"
+    },
+    "epub": {
+      "filename": "L076_Ulysses_James_Joyce.epub",
+      "bytes": 1384513,
+      "sha256": "ce3d3becd4d08a02e153acc38e13be40f409d91d4d5da098096890d0856fbb46"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "ce3d3becd4d08a02e153acc38e13be40f409d91d4d5da098096890d0856fbb46",
+    "bodyTextSha256": "6647a74a4b9379b49c78dcb70630616fc7a4de6331e6144b99b6e1c3a7cd81a1",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "15",
+    "title": "Episódio 15 – Ulisses, James Joyce",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-15--Ulisses--James-Joyce-e1mct69",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/56046217/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297674902-44100-2-53e1fdeb33a51.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 50,
+    "guid": "c4a470ad-2955-4772-a9f7-3e8d9e4a6086",
+    "publishedDate": "Sat, 13 Aug 2022 07:00:39 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}

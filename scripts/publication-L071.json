@@ -1,0 +1,39 @@
+{
+  "editorialCaseId": "L071",
+  "slug": "don-quijote",
+  "approvedDate": "2026-12-05",
+  "pdfPages": 1438,
+  "paragraphs": 5334,
+  "onlineTextMatchesSource": true,
+  "backCoverHasNoText": true,
+  "downloads": {
+    "pdf": {
+      "filename": "L071_Don_Quijote_Miguel_de_Cervantes.pdf",
+      "bytes": 3736501,
+      "sha256": "92d57df78a5b34c534d0b1c39d37e8e1327692b022c5ee3c8c8cdfe470aa8a2d"
+    },
+    "epub": {
+      "filename": "L071_Don_Quijote_Miguel_de_Cervantes.epub",
+      "bytes": 1677698,
+      "sha256": "8638a486a4876128d2eade5525955a5a49634fead5e3aa49cf207836295c1f2f"
+    }
+  },
+  "sourceSha256": {
+    "approvedEpubSha256": "8638a486a4876128d2eade5525955a5a49634fead5e3aa49cf207836295c1f2f",
+    "bodyTextSha256": "e23f086a446ac2a92741d72cee1e8aa0eb482d045e9c1bc1898ccb437383682c",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "podcastEpisode": {
+    "number": "57",
+    "title": "Episódio 57 - Dom Quixote de la Mancha, Miguel de Cervantes",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-57---Dom-Quixote-de-la-Mancha--Miguel-de-Cervantes-e1ohp1p",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/58302969/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297678080-44100-2-2fecf5334d40f.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 96,
+    "guid": "7c972b4e-4d3b-4e60-82da-8a26fd0940ec",
+    "publishedDate": "Sat, 01 Oct 2022 07:00:26 GMT"
+  },
+  "publicationApproved": true,
+  "epubcheck": "Aprovado"
+}
