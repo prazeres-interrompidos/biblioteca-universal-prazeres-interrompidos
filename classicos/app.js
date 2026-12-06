@@ -105,26 +105,41 @@
       const collections = [...new Set(books.map(b => b.collection))].sort((a, b) => a.localeCompare(b, 'pt'));
       $('#collection').innerHTML = '<option value="">Todas</option>' + collections.map(name => `<option value="${esc(name)}">${esc(name)}</option>`).join('');
     }
+    const languageFilter = $('#edition-language');
+    const editionLanguage = b => (b.language || '').trim().toLowerCase().split('-')[0];
+    const languageLabels = {pt:'português',en:'inglês',es:'espanhol',fr:'francês',it:'italiano'};
+    const languageText = (b, prefix) => {
+      const language = languageLabels[editionLanguage(b)];
+      return language ? prefix + language : 'Língua não indicada';
+    };
     const heading = home ? 'h3' : 'h2';
     const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
     function render() {
       const query = normalize($('#search').value.trim());
       const collection = $('#collection').value;
-      const found = books.filter(b => normalize(`${b.title} ${b.originalTitle || ''} ${b.author} ${b.collection}`).includes(query) && (!collection || b.collection === collection));
+      const language = languageFilter?.value || '';
+      const found = books.filter(b =>
+        normalize(`${b.title} ${b.originalTitle || ''} ${b.author} ${b.collection}`).includes(query) &&
+        (!collection || b.collection === collection) &&
+        (!language || editionLanguage(b) === language)
+      );
       $$('audio',list).forEach(audio => audio.pause());
       list.innerHTML = found.map((b, index) => `<article class="book-card">
         <a class="cover-link" href="${esc(readerUrl(b))}" aria-label="Ler ${esc(b.title)}, de ${esc(b.author)}"><img src="${asset(`books/${b.id}/thumb.jpg`)}" width="420" height="594" alt="Capa de ${esc(b.title)}" ${home && index >= 4 ? 'loading="lazy"' : 'fetchpriority="high"'}></a>
         <div><div class="eyebrow">Coleção ${esc(b.collection)}</div><${heading}><a href="${esc(readerUrl(b))}">${esc(b.title)}</a></${heading}><p class="author">${esc(b.author)}</p>
         ${home ? '' : `<p class="book-description">${catalogDescription(b)}</p>
-        <p class="book-facts"><span>${esc(({en:'Edição em inglês',fr:'Edição em francês',es:'Edição em espanhol',it:'Edição em italiano'})[b.language] || 'Em português')}</span><span>${b.pdfPages} páginas em PDF</span><span>Distribuição gratuita</span></p>`}
+        <p class="book-facts"><span>${esc(languageText(b, 'Edição em '))}</span><span>${b.pdfPages} páginas em PDF</span><span>Distribuição gratuita</span></p>`}
         <div class="actions"><a class="button primary" href="${esc(readerUrl(b))}">${icon('book')}${home ? 'Ler' : 'Ler o livro'}</a>${downloadButtons(b)}<button class="button quiet" data-share-book="${b.id}">${icon('share')}Partilhar</button></div>
-        ${home ? '<p class="book-language">' + esc(({en:'Em inglês',fr:'Em francês',es:'Em espanhol',it:'Em italiano'})[b.language] || 'Em português') + '</p>' : `<p class="downloads-note">PDF · ${size(b.downloads.pdf.bytes)} &nbsp; / &nbsp; EPUB · ${size(b.downloads.epub.bytes)}</p>${episodeMarkup(b)}`}</div></article>`).join('') || '<div class="empty-state">Não encontrámos livros para esta pesquisa. Experimente outro título ou autor.</div>';
+        ${home ? '<p class="book-language">' + esc(languageText(b, 'Em ')) + '</p>' : `<p class="downloads-note">PDF · ${size(b.downloads.pdf.bytes)} &nbsp; / &nbsp; EPUB · ${size(b.downloads.epub.bytes)}</p>${episodeMarkup(b)}`}</div></article>`).join('') || (language && !query && !collection
+        ? `<div class="empty-state">Ainda não há edições em ${esc(languageLabels[language])} no catálogo.</div>`
+        : '<div class="empty-state">Não encontrámos livros com estes filtros. Experimente outra seleção ou pesquisa.</div>');
       $$('[data-share-book]', list).forEach(button => button.addEventListener('click', () => share(books.find(b => b.id === button.dataset.shareBook))));
       enhanceAudioPlayers(list);
       $('#result-count').textContent = `${found.length} ${found.length === 1 ? 'livro' : 'livros'}`;
     }
     $('#search').addEventListener('input', render);
     $('#collection').addEventListener('change', render);
+    languageFilter?.addEventListener('change', render);
     render();
     $('#share-library').addEventListener('click', () => share(null));
   }
