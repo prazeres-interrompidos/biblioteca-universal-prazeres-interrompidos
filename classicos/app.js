@@ -251,19 +251,22 @@
     const title = makePage('title-page'); $('.page-inner', title).innerHTML = `<div class="library-label">Biblioteca Universal</div><div class="series-label">Coleção ${esc(b.collection)}</div><div class="book-author">${esc(b.author)}</div><h2 class="book-title">${esc(b.title)}</h2><div class="book-genre">${esc(b.titlePage.genre || 'Conto')}</div><div class="title-imprint">Prazeres Interrompidos<br>${esc(b.titlePage.dateLabel)}</div>`;pages.push(title);
     const technical = makePage('technical-page'); if (b.technical.join('').length>700) technical.classList.add('technical-page-long'); const ti = $('.page-inner',technical); ti.innerHTML = '<h2>Ficha técnica</h2>';b.technical.forEach(html => {const p = document.createElement('p');p.append(safeMarkup(html));ti.append(p);});pages.push(technical);
     const measure = document.createElement('div'); measure.className = 'book'; measure.style.cssText = 'position:fixed;left:-10000px;top:0;width:420px;visibility:hidden;pointer-events:none';document.body.append(measure);
-    let active, prose, inner;
+    let active, prose, inner, bodyLimit;
     function newPage(first = false) {
       active = makePage('story-page'); inner = $('.page-inner',active);
-      active.style.setProperty('--reader-font-size',`${fontSize}px`);
+      // PageFlip rewrites the outer page's inline styles on each turn.
+      inner.style.setProperty('--reader-font-size',`${fontSize}px`);
       inner.innerHTML = `<div class="running-title">${esc(b.author)} · ${esc(b.title)}</div>${first ? `<h2 class="story-heading">${esc(b.title)}</h2>` : ''}<div class="page-prose"></div><span class="folio">${pages.length + 1}</span>`;
-      prose = $('.page-prose',active); prose.lang=b.language || 'pt-PT'; measure.replaceChildren(active); pages.push(active);
+      prose = $('.page-prose',active); prose.lang=b.language || 'pt-PT'; measure.replaceChildren(active);
+      bodyLimit=Math.min(inner.getBoundingClientRect().top+555, $('.folio',inner).getBoundingClientRect().top-Math.max(24,fontSize*1.65));
+      pages.push(active);
     }
-    const fits = () => prose.getBoundingClientRect().bottom <= inner.getBoundingClientRect().top + 555;
+    const fits = () => prose.getBoundingClientRect().bottom <= bodyLimit;
     newPage(true);
     try { for (let index=0;index<b.paragraphs.length;index++) {
       const html=b.paragraphs[index], meta={...b.paragraphMeta?.[index],sourceParagraph:index};
       if (index && index % 80 === 0) await new Promise(resolve => requestAnimationFrame(resolve));
-      if (meta.kind === 'heading' && prose.childElementCount && inner.getBoundingClientRect().top + 555 - prose.getBoundingClientRect().bottom < 100) newPage();
+      if (meta.kind === 'heading' && prose.childElementCount && bodyLimit - prose.getBoundingClientRect().bottom < 100) newPage();
       const tokens = tokensFrom(html); let from = 0;
       while (from < tokens.length) {
         meta.tokenOffset=from;
