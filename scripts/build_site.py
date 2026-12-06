@@ -42,7 +42,7 @@ def page(b=None):
     image_path=APP/('books/'+b['id']+'/cover.jpg' if isbook else 'assets/og-library.jpg')
     with Image.open(image_path) as image:og_width,og_height=image.size
     share_title=f"{b['title']} — {b['author']}" if isbook else title
-    share_description='' if isbook else desc
+    share_description=b.get('shareDescription', '') if isbook else desc
     episode=''
     if isbook and b.get('podcastEpisode'):
         ep=b['podcastEpisode']
