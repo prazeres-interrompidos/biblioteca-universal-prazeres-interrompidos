@@ -412,6 +412,15 @@
       "approvalDate": "2026-12-06",
       "publicationApprovalDate": "2026-12-06",
       "publicationStatus": "published"
+    },
+    {
+      "id": "L075",
+      "title": "Monday or Tuesday",
+      "author": "Virginia Woolf",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-06",
+      "publicationApprovalDate": "2026-12-06",
+      "publicationStatus": "published"
     }
   ],
   "subsequentConfirmationBatches": [
@@ -491,6 +500,15 @@
       ],
       "publicationAuthorizedCaseIds": [
         "L026"
+      ]
+    },
+    {
+      "approvalDate": "2026-12-06",
+      "editorialCaseIds": [
+        "L075"
+      ],
+      "publicationAuthorizedCaseIds": [
+        "L075"
       ]
     }
   ]

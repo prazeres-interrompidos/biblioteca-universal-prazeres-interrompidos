@@ -1,0 +1,41 @@
+{
+  "id": "L075",
+  "slug": "monday-or-tuesday",
+  "title": "Monday or Tuesday",
+  "author": "Virginia Woolf",
+  "pdfPages": 82,
+  "pdfPagesRenumbered": 0,
+  "paragraphs": 261,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "29220",
+    "url": "https://www.gutenberg.org/ebooks/29220",
+    "edition": "Oito contos em inglês da coletânea de 1921, de Virginia Woolf. O episódio sobre A Arte da Brevidade apresenta uma edição diferente: as duas coletâneas têm em comum Kew Gardens e The Mark on the Wall. Esta edição não reproduz a seleção nem a tradução de Tomaz Tadeu.",
+    "lawUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475"
+  },
+  "episode": {
+    "number": "22",
+    "title": "Episódio 22 – A Arte da Brevidade: Contos, Virginia Woolf",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-22--A-Arte-da-Brevidade-Contos--Virginia-Woolf-e1mk8dm",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/56287094/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297675546-44100-2-39e4d534cca5d.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 61,
+    "guid": "a9cf4a64-bfda-4362-ace2-802785d59d9c",
+    "publishedDate": "Sat, 20 Aug 2022 07:01:19 GMT",
+    "label": "Episódio relacionado: dois contos em comum"
+  },
+  "downloads": {
+    "pdf": {
+      "filename": "L075_Monday_or_Tuesday_Virginia_Woolf.pdf",
+      "bytes": 887248,
+      "sha256": "282f0f426c3ad608b92656c7e86fc51f2b5166bb2005b1f07f74c240f987ca49"
+    },
+    "epub": {
+      "filename": "L075_Monday_or_Tuesday_Virginia_Woolf.epub",
+      "bytes": 731447,
+      "sha256": "d6fde0f00ac23a14d75f70cfbc989c8cd6f7e42b3faa714dd9d0bf4897438be4"
+    }
+  },
+  "publicationApproved": true,
+  "ebookCheck": "0 erros, 0 avisos"
+}

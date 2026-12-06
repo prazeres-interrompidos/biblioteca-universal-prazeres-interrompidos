@@ -56,7 +56,7 @@
     const episode = b.podcastEpisode;
     if (!episode) return '';
     const theme=Object.entries(b.audioTheme || {}).filter(([key,value]) => ['accent','background','text','muted','border','track'].includes(key) && /^#[0-9a-f]{6}$/i.test(value)).map(([key,value]) => `--audio-${key}:${value}`).join(';');
-    return `<section class="episode-player episode-player-compact" style="${theme}" data-audio-duration="${Number(episode.durationSeconds) || 0}" aria-label="Episódio do podcast"><p class="episode-label">Ouvir o episódio</p><p class="episode-title"><a href="${esc(episode.url)}" target="_blank" rel="noopener">${esc(episode.title)}</a></p><audio controls preload="none" aria-label="${esc(episode.title)}"><source src="${esc(episode.audioUrl)}" type="${esc(episode.mimeType || 'audio/mpeg')}">Pode <a href="${esc(episode.url)}">ouvir o episódio na página do podcast</a>.</audio></section>`;
+    return `<section class="episode-player episode-player-compact" style="${theme}" data-audio-duration="${Number(episode.durationSeconds) || 0}" aria-label="${esc(episode.label || 'Episódio do podcast')}"><p class="episode-label">${esc(episode.label || 'Ouvir o episódio')}</p><p class="episode-title"><a href="${esc(episode.url)}" target="_blank" rel="noopener">${esc(episode.title)}</a></p><audio controls preload="none" aria-label="${esc(episode.title)}"><source src="${esc(episode.audioUrl)}" type="${esc(episode.mimeType || 'audio/mpeg')}">Pode <a href="${esc(episode.url)}">ouvir o episódio na página do podcast</a>.</audio></section>`;
   }
   function enhanceAudioPlayers(scope=document) {
     const clock=seconds => {seconds=Math.max(0,Math.floor(seconds || 0));return `${Math.floor(seconds/60)}:${String(seconds%60).padStart(2,'0')}`;};
