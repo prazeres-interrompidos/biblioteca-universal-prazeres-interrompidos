@@ -1,0 +1,2814 @@
+{
+  "schemaVersion": 2,
+  "id": "el-ciclope",
+  "editorialCaseId": "L064",
+  "approved": true,
+  "approvalDate": "2026-12-06",
+  "publicationApproved": true,
+  "releaseTag": "classicos-el-ciclope-v1",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-el-ciclope-v1/",
+  "title": "El Cíclope",
+  "originalTitle": "Cyclops",
+  "author": "Eurípides",
+  "collection": "Teatro",
+  "library": "Biblioteca Universal",
+  "language": "es",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "description": "Peça em espanhol na tradução histórica de Eduardo de Mier, com as notas da edição.",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "75775",
+    "url": "https://www.gutenberg.org/ebooks/75775",
+    "edition": "Peça em espanhol na tradução histórica de Eduardo de Mier, com as notas da edição.",
+    "lawUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475"
+  },
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "titlePage": {
+    "title": "El Cíclope",
+    "author": "Eurípides",
+    "collection": "Teatro",
+    "library": "Biblioteca Universal",
+    "genre": "Teatro",
+    "publisher": "Prazeres Interrompidos",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "technical": [
+    "<i xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\">El Cíclope</i> · Eurípides",
+    "Edição digital: Prazeres Interrompidos, 2026.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/>Biblioteca Universal · Teatro.",
+    "Tradução: Eduardo de Mier.",
+    "Texto de <i xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\">Obras dramáticas de Eurípides (3 de 3)</i>.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/>Fonte: Project Gutenberg, eBook n.º 75775.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/><a xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" href=\"https://www.gutenberg.org/ebooks/75775\">www.gutenberg.org/ebooks/75775</a>",
+    "Transcrição e preparação da fonte: Ramón Pajares Box. (This file was produced from images generously made available by Biblioteca Digital Floridablanca / Fondo antiguo de la Universidad de Murcia.).",
+    "Grafia da fonte preservada. Edição de texto; ilustrações da edição de origem não reproduzidas.",
+    "Texto em domínio público em Portugal, segundo os prazos aplicáveis ao autor e ao tradutor (<a xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" href=\"https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475\">artigos 31.º e 38.º do CDADC</a>).",
+    "Capa e contracapa: ilustração criada com inteligência artificial.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/>Distribuição gratuita e sem fins comerciais."
+  ],
+  "paragraphs": [
+    "<h2 class=\"nobreak g1 ws1\" id=\"texto_001-bu_h_0_0\">EL CÍCLOPE</h2>",
+    "<h3 id=\"texto_001-bu_h_0_1\">ARGUMENTO</h3>",
+    "<p>El famoso Odiseo, rey de Ítaca, no voluntariamente, sino arrastrado\npor vientos contrarios, arriba a la costa de Sicilia, en donde habitaba\nPolifemo, el Cíclope, consagrado en absoluto, a pesar de su origen\ndivino, a satisfacer sus apetitos bestiales. Como gigante, necesitaba\nuna cantidad de alimento proporcionada a su estatura, y aunque\nconstituían su más suculenta comida ordinaria los animales domésticos,\nregalábase también, cuando la ocasión se presentaba, con la carne de\nlos desventurados náufragos o extraviados que aportaban a sus dominios.\nLos esclavos que a la sazón le servían para atender a su ganadería y a\nsu labranza eran Sileno y los sátiros hijos de este, que habían caído\nen sus manos cuando buscaban a Dioniso, su señor, en poder de unos\npiratas tirrenios enviados por Hera, su enemiga.</p>",
+    "<p>Odiseo pide a Sileno víveres y agua, estando ausente el Cíclope,\ny pagándole su precio; y cuando el viejo exayo del hijo de Sémele se\ndispone a complacerlo, por el vino del comprador y con la piadosa\nintención de guardarse el precio de la venta, aparece el Cíclope,\nque desbarata tan seductores proyectos, desoye las súplicas y\nexhortaciones de Odiseo, y lo destina a ser asado o cocido con sus\ncompañeros. Y, en efecto, mata y se come a dos de ellos, accediendo\nsolo por pura benevolencia y cortesía ciclópea, agradecido al deleite\nque ha recibido de su prisionero escanciándole el licor de Dioniso,\na reservarlo para el último de su antropófago banquete. No queda,\npues, otro recurso al héroe de Homero que matar a Polifemo, y así lo hace, embriagándolo\nprimero e introduciendo después en su único ojo frontal un enorme tizón\npuntiagudo ardiendo.</p>",
+    "<p>Esta obra dramática de Eurípides es preciosa para nosotros, por\nser la única de su especie que se conserva, por su mérito literario\nintrínseco, y porque nos ofrece al eminente trágico cómico consumado,\ny justamente en la época más brillante de su vida y en la flor de su\ntalento. Contaba entonces el año 57 de su edad, y la representación de\nesta obra tuvo lugar en la olimpiada 85, y en su tercer año, 438 antes\nde Jesucristo.</p>",
+    "<p>El drama satírico, según la opinión más admitida por los eruditos\ndedicados a estos estudios, fue inventado como homenaje o expiación\nen favor de Dioniso, de cuyas fiestas habían nacido la tragedia y\nla comedia, aunque ni la una ni la otra conservaban de su primitivo\norigen sino la tradición del hecho, desfigurado y casi olvidado,\nhasta el extremo de afirmar los mismos atenienses que en ninguna de\nellas se veía rastro o huella de su origen, aparte de la formación\nde las palabras que expresaban el nombre de la tragedia de τράγος,\n<i>macho cabrío</i>, animal consagrado a Dioniso, y de la época de su\nrepresentación en las fiestas dionisíacas. La prueba evidente y al\nalcance de todos de esta verdad la hallamos en seguida en los lectores\nvulgares de esas composiciones, ignorantes por completo de esa relación\nentre el dios coronado de hiedra y las obras dramáticas griegas,\nsi antes no han llegado a su noticia las indicaciones expuestas.\nSe exigió, pues, en desagravio del dios, que a las obras trágicas\nacompañase un drama satírico, cuyo asunto había de desenvolver una\nfábula o acción relativa a Dioniso, directa o indirectamente, con\nun coro compuesto de sátiros, de donde le vino su nombre, y sujeto,\nademás, a ciertos límites previamente trazados en su exposición y\ndesarrollo, a sus danzas peculiares y hasta a sus ritmos. Solamente en\nla mitología o en la edad heroica, a diferencia de la tragedia y de la\ncomedia, habían de fundarse sus argumentos, y fueron entre los griegos\nlo que las farsas <i>atelanas</i> de los romanos y los entremeses entre\nlos españoles: lo bufo y lo alegre después de lo serio y lo triste.\nLos escribieron y perfeccionaron todos los grandes poetas, Esquilo,\nSófocles, Eurípides, Pratinas, Hegemón y otros muchos.</p>",
+    "<p>Pero\nprescindiendo de su rareza, recomienda especialmente al <span class=\"sc\">Cíclope</span> su valor literario intrínseco, extraordinario\na nuestro juicio. Su acción, elegida, trazada y desenvuelta con\nnaturalidad, sencillez y sobriedad dramática, tan hábil como práctica\nen su conjunto y en sus más ínfimos detalles; la gracia, la claridad\ny la aparente ligereza de sus distintas peripecias, y la variedad,\nla novedad y el interés escénico de las situaciones burlescas de sus\ndistintos personajes; la mezcla de serio y de ridículo de un gusto\ndepurado y ático que resplandece en todas sus estrofas; la diversidad\nde los caracteres de sus personajes, maravillosamente diseñados y\nsostenidos, y, por último, la poesía verdadera derramada a manos llenas\nen toda ella, y en particular en los cantos de los coros, obligan por\nnecesidad a cuantos lean este drama, si poseen sentido natural para\nla percepción de la belleza literaria, y han aprovechado la educación\nconsiguiente para perfeccionarla, a admirar a su autor como merece,\ny a confesar con justicia que su capacidad poética en lo trágico\nno es inferior, sino más bien al contrario, en el drama satírico\ntitulado <span class=\"sc\">El Cíclope</span>. Hasta en las groserías\no indecencias que contiene, se muestra hasta cierto punto moderado,\nporque, comparadas con las de los poetas cómicos contemporáneos,\nresultan, así respecto a su número como a su calidad, pálidos y vagos\nreflejos del cinismo, de la desvergüenza y de la osada procacidad de\nesos antiguos predecesores helenos de algunos novelistas, periódicos y\nautores dramáticos modernos.</p>",
+    "<h3 id=\"texto_001-bu_h_0_2\">PERSONAJES</h3>",
+    "<p><span class=\"sc\">Sileno</span>, <i>exayo de Dioniso.</i></p>",
+    "<p><span class=\"sc\">Coro de sátiros</span>, <i>hijos de Sileno.</i></p>",
+    "<p><span class=\"sc\">Odiseo</span>, <i>príncipe de Ítaca.</i></p>",
+    "<p><span class=\"sc\">El Cíclope</span>, <i>Polifemo.</i></p>",
+    "<p class=\"donde\">La acción pasa en Sicilia, delante de la caverna del Cíclope.</p>",
+    "<p class=\"dondeh\">Se ve en el teatro una caverna y su entrada, y\n  próximo a ella un verde prado.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>¡Oh Dioniso!, por ti soporto ahora innumerables trabajos, semejantes\na los de mi florida juventud. Primero envió Hera contra mí a las Furias\npara que me atormentaran en tu ausencia, después que dejaste a las\nninfas de los montes que te criaron; luego fui tu auxiliar, y a tu\nlado combatí en la lucha contra los gigantes y di muerte a Encélado,\nrompiendo con mi lanza el centro de su escudo. Pero, poco a poco, ¿no\nhe soñado todo esto? No, por Zeus, que presenté a Dioniso los bélicos\ndespojos. Pero nada de esto es comparable a mi última desdicha, cuando\nHera suscitó contra ti a los piratas tirrenios para que te vendiesen en\nlejanas tierras, y yo lo supe y con mis hijos navegué en busca tuya, y\nyo mismo, empuñando el timón en la popa de la nave, al compás de los\nremos y sentados mis hijos en los bancos, azotamos la blanca espuma del\nazulado mar, ansiosos de encontrarte, ¡oh rey! Y ya cerca de Malea,<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_267\" id=\"texto_001-FNanchor_267\">[267]</a> un\nviento que soplaba del oriente combatió nuestro bajel y nos arrojó\ncontra estos escollos del Etna, en donde habitaban los cíclopes<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_268\" id=\"texto_001-FNanchor_268\">[268]</a>\nhomicidas, hijos\nde un solo ojo del dios marino. Esclavos somos de uno de ellos, que\nnos apresó; Polifemo se llama nuestro dueño, y en vez de celebrar\ndanzas báquicas, apacentamos los rebaños del impío Cíclope. Mis hijos,\nmuchachos ya crecidos, apacientan las ovejas en las últimas colinas;\nyo lleno los abrevaderos y limpio la casa, y en ella resido, y sirvo\nal impío Cíclope en sus nefandas cenas. Y ahora, obediente a sus\nórdenes, barreré la gruta con estos rastrillos de hierro, para que esté\nlimpia a la vuelta del Cíclope, mi señor, y de las ovejas. Pero ya\nveo a mis hijos que se acercan apacentando los ganados. ¿Qué es esto?\n¿Acaso os entregáis a vuestras ruidosas danzas,<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_269\" id=\"texto_001-FNanchor_269\">[269]</a> como en otro tiempo,\ncuando erais fieles compañeros de Dioniso en la casa de Altea<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_270\" id=\"texto_001-FNanchor_270\">[270]</a> y os\ndeleitabais al son de las liras y del canto?</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>¿Adónde caminas, ¡oh hijo de padre noble y de noble madre!? ¿Por\nqué vas hacia los escollos? ¿Por ventura no tienes aquí suave aura y\nalegre césped, y agua clara de los ríos que reposa en los abrevaderos\njunto a la gruta en donde balan tus corderillos? ¡Ay de ti! ¿No pacerás\naquí; no pacerás aquí? ¿No en la colina llena de húmedo rocío? ¡Hola!\nPronto te lanzaré una piedra. Apártate; apártate, ¡oh carnero!, vete al\nestablo del pastor, del rústico Cíclope.</p>",
+    "<p>Déjame, oveja, tus tetas turgentes; entrega tus pezones a los corderillos\nque yacen en los lechos. Los balidos de tus hijuelos, que duermen\ndurante el día, te llaman. ¿No volverás al fin a tu establo,\nabandonando los pastos herbosos bajo las rocas del Etna? Aquí no\nestá Dioniso, aquí no hay coros ni bacantes armadas de tirsos, ni\nestrépito de tímpanos junto a las fuentes de agua cristalina, ni\nfrescas gotas de vino, ni Nisa<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_271\" id=\"texto_001-FNanchor_271\">[271]</a> con sus ninfas.</p>",
+    "<p>Báquicos, báquicos versos me hace cantar Afrodita, a la cual\nperseguía yo ligero con las bacantes de pies blancos. ¡Oh Dioniso,\noh Dioniso querido! ¿En dónde yaces solitario sacudiendo tu blonda\ncabellera? Yo, mientras tanto, tu servidor, soy ahora esclavo del\nCíclope de un solo ojo, siervo errante cubierto con esta piel miserable\nde macho cabrío, lejos de ti, a quien amo.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Callad, ¡oh hijos!, y ordenad a los criados que traigan los rebaños a\nla cóncava gruta que forman estos peñascos.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Andad; pero ¿a que tanta precipitación, ¡oh padre!?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Veo a la orilla del mar el casco de una nave griega, y a los\nremeros con su capitán que vienen hacia aquí y traen colgados de\nsu cuello vasos vacíos, sin duda en busca de alimento, y las urnas del agua. ¡Oh\nextranjeros desdichados! ¿Quiénes son? No sabrán quién es Polifemo,\nnuestro señor, cuando se dirigen hacia este techo inhospitalario,\narrastrados por su triste destino para servir de pasto al Cíclope que\ndevora a los hombres. Pero callaos, y les preguntaremos de dónde vienen\na las sículas rocas del Etna.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>¿Me diréis, ¡oh extranjeros!, en dónde encontraremos algún río para\napagar nuestra sed, y alguno que quiera vender víveres a navegantes\nhambrientos? ¿Qué es esto? Parece que hemos arribado a la tierra de\nDioniso, porque veo junto a esa gruta multitud de sátiros. Saludo al\nmás anciano.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Salve, ¡oh extranjero!; di quién eres y cuál es tu patria.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Odiseo, de Ítaca, rey de los cefalonios.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>He oído hablar de cierto Odiseo, hombre locuaz, del astuto\nlinaje de Sísifo.<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_272\" id=\"texto_001-FNanchor_272\">[272]</a></p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Yo soy, pero no me insultes.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>¿Desde dónde venís por mar a Sicilia?</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Desde Troya, después de haber sufrido en ella muchos trabajos.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>¿Cómo, pues? ¿No sabías navegar hacia tu patria?</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Las tempestades y los vientos me han traído aquí a la fuerza.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>¡Hola! Tu fortuna es igual a la mía.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>¿Contra tu voluntad estás aquí también?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Por seguir a los piratas que robaron a Dioniso.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Pero ¿qué país es este y quienes lo habitan?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>El monte Etna, el más alto de Sicilia.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>¿Y las murallas y las torres de la ciudad?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>No hay; en estas cumbres no habitan hombres, ¡oh extranjero!</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>¿A quién pertenece esta región? ¿A las fieras, acaso?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>A los cíclopes, que moran en cavernas, no en casas.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>¿A quién obedecen? ¿Gobierna el pueblo?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Son pastores nómadas; ninguno obedece a otro.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>¿Siembran las espigas de Deméter, o de qué viven?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>De leche y de queso, y de la carne de sus ganados.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>¿Y saborean el licor de Dioniso, el suave jugo de la viña?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>De ninguna manera; en este país son desconocidas las danzas.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>¿Son hospitalarios y benévolos con los extranjeros?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Dicen que no hay manjar tan exquisito como su carne.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>¿Qué dices? ¿Celebran deleitosos banquetes y devoran los hombres\ndespués de matarlos?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Ninguno se ha escapado hasta ahora.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Y el Cíclope, ¿está en la gruta?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Fue al Etna a cazar fieras con sus perros.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>¿Podrás ayudarnos a huir de aquí?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>No me es posible; pero pídeme otra cosa.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Véndenos víveres, que no tenemos.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Ya te he dicho que solo hay carne.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>¡Dulce alivio de nuestra hambre!</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Y queso y leche de vaca.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Traedlo todo, pues, que la luz es necesaria en estos tratos.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Dime tú ahora: ¿cuánto piensas darme en cambio?</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>No traigo dinero, sino néctar de Dioniso.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>¡Dulcísima nueva! ¡Largo tiempo hace que no lo probamos!</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Regalo es de Marón, hijo del dios.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>¿El que tuve en otro tiempo en mis brazos?</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>El hijo de Dioniso, para que me entiendas mejor.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>¿Y lo guardas en la nave, o lo traes allí?</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>En este odre, ¡oh anciano!</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Ni para un trago tengo.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Traeremos dos veces otro tanto.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>¡Deleitosa, gratísima fuente!</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>¿Quieres probarlo, que es puro?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Así debe ser; la prueba atrae compradores.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Con el odre viene también una copa.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Llénala, pues, y recordaré haber bebido en otro tiempo.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Hela aquí.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>¡Oh placer! ¡Qué aroma despide!</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>¿Lo viste acaso?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>No, por Zeus, pero lo percibo.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Pruébalo, pues, y serán fondadas tus alabanzas.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>¡Oh gozo! Dioniso me excita a bailar. ¡Ah, ah, ah!</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>¿Qué tal sonaba al atravesar tu garganta?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Hasta los tuétanos ha penetrado.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Te daré además dinero.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Bástame el odre; déjate ahora de dinero.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Vengan ya los quesos o los corderillos.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Los traeré, sin cuidarme de mi amo; por beber una copa daría todos\nlos rebaños de los cíclopes, y me precipitaría, por embriagarme y\ndesarrugar mi ceño, en la mar desde la roca Léucade. El que no goza\nbebiendo es un insensato; así puedes disfrutar de todos los variados\ny dulces goces del amor,<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_273\" id=\"texto_001-FNanchor_273\">[273]</a> y bailar, y olvidar tus penas. ¿Y no besaré\ntan suave licor sin hacer caso de las necias lágrimas del Cíclope, y\ndel único ojo que brilla en medio de su frente? (<i>Sileno entra en la\ncaverna</i>).</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Oye, Odiseo, quisiéramos hablarte.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Amigos sois; acercaos al que lo es vuestro.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>¿Tomasteis Troya y recobrasteis a la cautiva Helena?</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Y también cautivamos a toda la familia de Príamo.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Y después que recobrasteis a esa tierna joven, ¿no la disfrutasteis\ntodos, por su orden, ya que tanto le plugo casarse con distintos maridos? De la traidora\nhablo, que, al contemplar los calzones de variados colores y el collar\nde oro que adornaba la garganta de Paris, perdió el juicio y abandonó a\nMenelao, el mejor de los hombrecillos. Ojalá que nunca hubiese nacido\nmujer alguna..., a no ser para mí solo.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Aquí tienes, ¡oh rey Odiseo!, nuestras rústicas riquezas,\ncorderillos que balan, y no pocos quesos de cuajada leche. Lleváoslos,\npues; alejaos cuanto antes de estas cavernas, y dadme en cambio este\ndulce néctar de los báquicos racimos. ¡Ay de mí! El Cíclope viene; ¿qué\nhacemos?</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Perdidos somos, anciano. ¿Adónde huimos?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Entrad en las cavernas; quizá logréis esconderos.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Peligroso es tu consejo, pues nosotros mismos nos precipitaremos en las\nredes.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>No lo es; hay dentro ciertos rincones en donde podéis refugiaros.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>No será así; Troya se quejaría bastante si huyésemos de un solo\nhombre, cuando yo resistí muchas veces con mi escudo numeroso escuadrón\nde frigios. Si hemos de morir, será con gloria; y si vivimos, que\nsea después de defendernos con valor, cual cumple a nuestra antigua\nfama.</p>",
+    "<p class=\"rol\">EL\nCÍCLOPE</p>",
+    "<p>Detente; trae la luz. ¿Qué es esto? ¿Jugáis acaso? ¿Qué significan\nesas bacanales? No está aquí Dioniso, ni suenan las trompetas ni se\noyen los tambores. ¿Y los corderillos recién nacidos? ¿Maman todavía y\ncorren alrededor de sus madres? ¿Echasteis ya en las cestillas de junco\nla leche para los quesos? ¿Qué decís? ¿Qué respondéis? Este palo os\nhará llorar en breve; mirad hacia arriba, no al contrario.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Observa tú cómo levantamos al cielo los ojos; veo a las\nestrellas y a Orión.<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_274\" id=\"texto_001-FNanchor_274\">[274]</a></p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¿Preparasteis la comida?</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Sí; apresta también tus fauces.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¿Llenasteis los vasos de leche?</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Si quieres, puedes beberte una cuba entera.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¿Es de oveja, de vaca, o mezclada?</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>La que más te agrade, siempre que no me tragues.</p>",
+    "<p class=\"rol\">EL\nCÍCLOPE</p>",
+    "<p>De ninguna manera, porque bailando en medio de mi vientre, me\nmataríais con vuestros saltos. ¡Hola! ¿Qué gente es esa que veo junto\nal establo? ¿Son piratas, o ladrones que han arribado? Sí, sin duda\nalguna; observo también corderillos de mis rebaños atados con mimbres,\ny entre ellos, castillos con quesos, e hinchada la frente calva de este\nviejo, efecto de los golpes que ha sufrido.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>¡Ay de mí! Tales fueron, que estoy calenturiento.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¿Quién fue el agresor? ¿Quién, ¡oh anciano!, esgrimió sus puños en tu\ncabeza?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Esos, ¡oh Cíclope!, porque me opuse a que se llevaran tus bienes.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¿No sabían que yo era dios e hijo de dioses?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Así les dije, y sin embargo se llevaban tus corderos y comieron queso,\na pesar de mi resistencia, y se disponían a apropiarse los corderos;\naseguraban que te habían de atar a un madero de tres codos, y te\nsacarían las entrañas por el ombligo y azotarían soberbiamente tus\nespaldas, y después, bien sujeto, te llevarían a la nave y te venderían\npara mover piedras con palancas o a trabajar en un molino.</p>",
+    "<p class=\"rol\">EL\nCÍCLOPE</p>",
+    "<p>¿Conque así hablaron? ¿No cortarás pronto estacas puntiagudas y\nencenderás bastante leña? No tardaré en matarlos, y llenarán mi\nestómago, y sin ayuda de trinchante los comeré, los unos calientes,\nrecién sacados de las ascuas, y otros bien cocidos en el puchero,\ncansado ya de carne montés; bastantes ciervos y leones he tragado, y\nhace mucho tiempo que no como carne humana.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Nada hay más sabroso, ¡oh señor!, que alternar con nuevos manjares los\nordinarios; mucho ha que no vienen extranjeros a tu caverna.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Atiende también a estos. Nosotros, deseosos de comprar víveres, vinimos\na tu caverna desde nuestra nave; este nos ha vendido y entregado los\ncorderos por una copa de vino, que apuró, reinando entre todos la\nmejor armonía y sin apelar a la fuerza. Nada tiene de extraño que este\nviejo no haya dicho palabra de verdad, porque lo has cogido <i>in\nfraganti</i> vendiendo lo tuyo.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>¡Yo! ¡Mala muerte te lleve!</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Sí, si miento.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>No, por Poseidón que te engendró, ¡oh Cíclope!; no, por\nTritón el magno<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_275\" id=\"texto_001-FNanchor_275\">[275]</a> y por Nereo;<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_276\" id=\"texto_001-FNanchor_276\">[276]</a> no, por sus hijas y por Calipso,<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_277\" id=\"texto_001-FNanchor_277\">[277]</a> por\nlas sagradas olas y por todos los peces te juro, ¡oh Cíclope bellísimo,\noh dueñecito mío!, que nada tuyo vendí a los extranjeros; si así no\nfuere, que tengan mala muerte estos hijos míos que tanto amo.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Oye tú; seguro estoy de haberte visto vendiendo a los extranjeros, y\nsi es falso, que se muera mi padre; pero no seas injusto con ellos.<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_278\" id=\"texto_001-FNanchor_278\">[278]</a></p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Mentís; más confianza me inspira Sileno que Radamanto,<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_279\" id=\"texto_001-FNanchor_279\">[279]</a> y\ndeclaro que es más imparcial. Pero voy a interrogaros. ¿De dónde venís?\n¿Cuál es vuestra patria? ¿En qué ciudad nacisteis?</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Nacimos en Ítaca, y después de derribar a Ilión, vientos marinos,\n¡oh Cíclope!, nos han arrojado a tus dominios.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¿Sois, acaso, de los que fueron a la ciudad de Ilión, próxima al Escamandro,<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_280\" id=\"texto_001-FNanchor_280\">[280]</a> a\nvengar el rapto de la malvada Helena?</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Somos, en efecto, los que sufrieron tan intolerables trabajos.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Vergonzosa empresa, en verdad, navegar a la Frigia por una mujer.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Obra fue de una deidad, y así, no acuses a los mortales. Nosotros,\n¡oh noble hijo del dios marino!, te suplicamos y te pedimos, a fuer\nde hombres libres, que no mates a tus amigos que han llegado a esta\ncaverna, convirtiéndolos en manjar impío de tu boca, porque nosotros,\n¡oh rey!, dimos a tu padre posesión de varios templos en distintos\nlugares de la Grecia, e inviolados continúan el santo puerto del Ténaro\ny las alturas inaccesibles de Malea, y el promontorio Sunio, abundante\nen plata, consagrado a la diosa Atenea, y los asilos Gerésteos,<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_281\" id=\"texto_001-FNanchor_281\">[281]</a> y\nno perdonamos a los frigios los graves insultos con que deshonraron\na la Grecia, de cuya gloria tú también participas, puesto que griego\nes este rincón apartado<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_282\" id=\"texto_001-FNanchor_282\">[282]</a> que habitas bajo las rocas volcánicas\ndel Etna. Ley es\nentre los mortales, si no te convencen mis palabras, acoger benévolos\na los suplicantes que se pierden en la mar y ofrecerles presentes\nhospitalarios y vestidos, no clavarlos en largos asadores para llenar\ntu vientre y ejercitar tus mandíbulas. Bastantes griegos perecieron en\nla tierra de Príamo, que bebió la sangre de muchos muertos al empuje de\nla lanza, y muchas esposas quedaron sin maridos, y sin hijos ancianos\ny ancianas de blancos cabellos. Si devoras en tus crueles banquetes a\nalgunos de mis compañeros, asándolos antes, ¿adónde nos dirigiremos?\nSigue, pues, mi consejo, ¡oh Cíclope!; refrena tu voraz gula, y\npiadoso, no impío, recuerda que ilícitas ganancias son de ordinario\ngravosas.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Si te atienes a mi dictamen apurarás la carne de este, y si comes su\nlengua, ¡oh Cíclope!, serás charlatán elocuentísimo.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Las riquezas, ¡oh hombrecillo!, son la única deidad de los\nprudentes; todo lo demás, sonoras y vanas palabras. No me cuido\nde los marinos alcázares consagrados a mi padre, e inútilmente\nlos ensalzaste en tu discurso. Tampoco temo el rayo de Zeus, ¡oh\nextranjero!, ni creo que sea un dios más poderoso que yo. Este rey\ndel Olimpo, por las\nrazones que te diré, me inquieta muy poco; cuando difunde la lluvia\ndesde el cielo, me refugio en esta caverna en donde no penetra el\nagua, y saboreo una ternera asada o algún otro animal bien rollizo, y\ndescanso en cómoda postura<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_283\" id=\"texto_001-FNanchor_283\">[283]</a> después de beberme una ánfora de leche,\nresonando mi manto con un ruido émulo de los truenos de Zeus. Cuando\nel tracio Bóreas arrastra nieve, me envuelvo en pieles de fieras,\nenciendo fuego y no me curo de nada. Necesariamente la tierra, ya\nquiera o no, produce hierba que engorda a mis rebaños; yo no mato para\nofrecer víctimas a los dioses, sino solo para mí y para mi vientre, el\nprincipal de todos; beber y comer y satisfacer la necesidad de cada día\nes el Zeus de los sabios, y no afligirme por nada; me compadezco de los\nque establecieron leyes para civilizar al humano linaje, y no dejaré\nde regalarme absteniéndome de comerte. Y para que no me reconvengas,\nrecibirás, en presente hospitalario, fuego, agua y esta caldera que\ncontendrá tu carne hecha pedazos y la cocerá de lo lindo. Pero entrad y\nos acercaréis al ara del dios de la caverna, y celebraré con vosotros\nopíparo banquete. (<i>Entra el Cíclope en la caverna</i>).</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>¡Ay, ay de mí! Ileso salí de los peligros de Troya y de la mar, y\ntropiezo ahora con este ser impío, de corazón inexorable. ¡Oh Palas, oh\nseñora, hija de Zeus,\nsocórreme, socórreme! Aguárdanme trabajos más graves que los de Troya,\ny más temibles riesgos. Y tú, Zeus, protector de la hospitalidad, que\nhabitas entre los astros brillantes, mira todo esto, que si no me\natiendes serás un Zeus inútil, un dios que para nada sirve. (<i>Sigue\nal Cíclope</i>).</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Abre, ¡oh Cíclope!, los labios de tu inmensa boca, que ya están\nprontos tus cocidos y asados; limpielos después de apartarlos del\nfuego, para que tragues y tritures con tus dientes los miembros de los\nextranjeros, recostado en la erizada piel de macho cabrío. Ruégote que\npara mí nada dejes; disfruta tú solo y llena tu vasto vientre. ¡Ojalá\nque yo no vea más esta caverna, ni presencie el impío sacrificio de\nvíctimas que celebra el Cíclope del Etna, ávido de devorar las carnes\nde los navegantes! Cruel es el miserable que degüella a los viajeros\nsuplicantes que se acercan a sus lares y los despedaza y traga, ya\ncomiéndolos cocidos con sus abominables dientes, ya asando carne humana\ny devorándola caliente cuando la aparta del fuego.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>¡Oh Zeus! ¿Qué diré, testigo en esta caverna de tales horrores,\nincreíbles y más fabulosos que reales?</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>¿Qué hay, Odiseo? ¿Por ventura el impío Cíclope saboreó ya a tus amados\ncompañeros?</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Sí; a dos que examinó y pesó con cuidado, muy rollizos por cierto.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>¿Quieres contarme esa desdicha, ¡oh desventurado!?</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Después que entramos en esta peñascosa caverna encendió fuego,\narrojando al vasto hogar troncos de robusta encina, en cantidad\nsuficiente para cargar tres carros. Preparó luego su lecho junto a él\ncon hojas de abeto que extendió en el suelo; llenó de blanca leche de\nvaca, ordeñada por su mano, un vaso que contendría unas diez ánforas,\ny puso a su alcance una copa de hiedra de tres brazas de ancho y cuya\nprofundidad parecía de cuatro. Arrimó al fuego una caldera de bronce\nllena de agua y endureció en él la punta de los asadores de espino\nblanco, puliendo con la hoz lo restante, y pidió vasos del Etna, para\nque al filo del hacha...</p>",
+    "<p class=\"centra\">... ... ... ... ... ... ... ... ... ... ... ...</p>",
+    "<p class=\"ti0\">Hechos estos preparativos por el odioso cocinero de\nHades, se apoderó de dos compañeros míos y los mató, guardando cierto\norden; arrojó al uno a la caldera de bronce, y cogiendo al otro por\nlos pies, lo machacó contra el filo de una piedra que sobresalía en\nla roca, le hizo saltar los sesos, y, cortando sus carnes con cruel\ncuchillo, asó parte al fuego, y echó la restante en la caldera, para\nguisarla. Yo, desventurado, derramaba abundantes lágrimas y servía al\nCíclope, sin separarme de su lado. Los demás, como aves asustadas,\nse refugiaban, temblando, en las hendiduras de la caverna, helada\nsu sangre de terror. Harto ya, después de haber devorado a mis\ncompañeros, se abandonó al descanso, exhalando de sus fauces hediondo\naliento. Ocurrióseme entonces, por inspiración divina, ofrecerle una\ncopa de este vino Marón, para que lo gustase, diciéndole así: «¡Oh Cíclope, hijo del\ndios marino!, mira el néctar suave que te ofrezco, licor de Dioniso,\nextraído de las viñas de la Grecia». Aceptolo; se llenó de manjar\nabominable, y la apuró y la alabó de este modo, levantando la mano:\n«¡Oh tú el más amable de los huéspedes!; grata copa es esta para\ncoronar mi banquete». Conocí que le había gustado y le di otra,\npreviendo que el vino sería su mayor enemigo y el mejor medio para\nque expiase su delito. Empezó a cantar, bebiendo a mi ruego copa tras\ncopa, difundiéndose el calor por sus entrañas. En este momento entona\ndesaliñadas canciones, mientras lloran mis compañeros de navegación\ny repite sus lamentos la caverna. He salido, pues, con cuidado, y\nsi quieres, nos salvaremos todos. Decid, pues, si deseáis abandonar\na este monstruo inhospitalario y habitar el palacio de Dioniso en\ncompañía de vírgenes náyades.<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_284\" id=\"texto_001-FNanchor_284\">[284]</a> Apruébalo tu padre, que está dentro; pero\ncomo es débil y ha percibido el aroma del vino, vacila como el ave\npresa con liga, pegadas sus alas a la copa; pero tú, que eres joven,\nsálvate conmigo y busca a Dioniso, tu antiguo amigo, bien distinto del\nCíclope.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>¡Oh tú el más querido, ojalá que veamos este día venturoso, y huyamos\ndel impío Cíclope! Mi larga y forzosa continencia es ya intolerable.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Oye ahora cómo nos vengaremos de esa bestia feroz y nos libraremos de\nsu servidumbre.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Habla, pues; que más placer ha de infundirnos la muerte del Cíclope\nque si oyésemos el sonido de la cítara asiática.<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_285\" id=\"texto_001-FNanchor_285\">[285]</a></p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Trastornado su juicio con el licor báquico, quiere visitar a los\ncíclopes, sus hermanos, para comer con ellos.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Ya comprendo: proyectas matarlo cuando atraviese solo las selvas o\nacaso precipitarlo desde las rocas.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>No es eso; astuto es mi proyecto.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>¿Cómo, pues? Ya antes de ahora celebró la Fama tu astucia.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Quiero disuadirlo de ese banquete diciéndole que no debe compartir el\nvino con los cíclopes, sino regalarse solo, y cuando se duerma, vencido\npor el licor, cogeré cierta estaca de olivo que hay en la caverna, y\nafilando su extremo con mi espada, lo pondré al fuego, y cuando se\nencienda, lo introduciré por la frente del Cíclope y abrasaré su único\nojo. Como el que traba la tablazón de una nave y mueve el taladro\ncon las dos correas, así haré girar el tizón en el ojo brillante del\nCíclope y quemaré su pupila.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>¡Viva, viva! Nos llena de alegría, locos nos vuelve tu invención.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Y después que te embarque con tus amigos y con ese anciano en el\ncóncavo casco de la negra nave, con duplicados remos os alejaréis de\nesta tierra.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>¿Y no consentirás que yo lo ciegue también con el tizón, a guisa de\npurificación divina? Quisiera ayudarte en este atentado.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Me ayudaréis, sin duda; el tizón es grande, y todos vosotros podréis\nmanejarlo.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Con gusto soportaría la carga de cien carros, siempre que vaciase el\nojo del Cíclope cual nido de avispas, y le diese mala muerte.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Callad ahora; ya conocéis mi proyecto. Y cuando yo lo mande, obedeced\na los arquitectos, que no huiré solo abandonando a los amigos que hay\ndentro de la caverna. Aunque podría escaparme y ya estoy fuera de la\ncueva, no es justo que, siendo mis compañeros, me salve solo. (<i>Entra\nde nuevo en la caverna</i>).</p>",
+    "<p class=\"rol\">PRIMER SEMICORO</p>",
+    "<p>Vamos. ¿Quién será el primero? ¿Quién empuñará el segundo el tizón, e\nintroduciéndolo por los párpados del Cíclope, perforará su ojo claro?</p>",
+    "<p class=\"rol\">SEGUNDO\nSEMICORO</p>",
+    "<p>Calla, calla. Ebrio ya el cantor discordante, y entonando una canción\ndesapacible que aullará después, se adelanta desde su peñascosa\ncaverna. Vamos; enseñemos a este ignorante lo que debe hacer en los\nbanquetes. Pronto quedará completamente ciego.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Bienaventurado el que se embriaga con el grato licor de la uva, tan\ndulce en los festines, estrechando en sus brazos a su joven amigo y\nguardando en su lecho bella y tierna amiga, mientras sus cabellos\nbrillan perfumados, y canta: «¿Quién me abrirá la puerta?».</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¡Hola, hola, hola! Anegado en vino, regocíjanme los banquetes, y mi\nvientre, como nave de carga, relleno está hasta los bordes. El risueño\ncésped me invita a comer, en este hermoso tiempo de primavera, con mis\nhermanos los cíclopes. Vaya, huésped, dame, dame el odre.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Bellos son sus ojos y bello todo él, ahora que sale de su morada.\nÁmanos él, y nosotros le correspondemos. Las antorchas te aguardan\ny tierna ninfa te espera en la gruta, llena de húmedo rocío. Pronto\nllevarás en tu cabeza corona de varios colores.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Escúchame, Cíclope, que yo conozco perfectamente ese Dioniso que te di\na beber.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¿Y qué dice la fama de ese dios Dioniso?</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Que ninguno como él alegra la vida humana.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Por eso yo le eructo tan suavemente.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Tan bondadoso es; a nadie daña.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¿Y cómo, siendo dios, se complace encerrado en un odre?</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>En todas partes contento.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Pero no parece regular que un dios se envuelva en pieles.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>¿Y qué, si te deleita? ¿Te ofende la piel, acaso?</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Detesto el odre, pero me gusta la bebida.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>No te vayas, pues; bebe y alégrate, ¡oh Cíclope!</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¿Pero no debo compartirla con mis hermanos?</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Mayor será tu dicha si solo la disfrutas.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Pero convidando a mis amigos, me lo agradecerán.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Propensos son los banquetes a disputas y reyertas escandalosas.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Nos embriagaremos, y nadie osará tocarme.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>¡Oh amigo!, conserva ese licor en tu gruta.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Necio es el que, bien bebido, no ama los banquetes.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>El que, ebrio, no sale de su casa, es prudente.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¿Qué hacemos, Sileno? ¿Me aconsejas quedarme?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Sí. ¿Qué necesidad tienes de compañeros para beber, ¡oh Cíclope!?</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Y en verdad que florido césped cubre la tierra.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Y grato es beber al sol. Recuéstate, pues, y descansa junto a mí.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Aquí me tienes ya; pero ¿por qué pones la copa detrás de mí?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>No se la lleve alguno que pase.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Lo que tú quieres es empinarla a hurtadillas; ponla en medio de los\ndos. Tú, ¡oh huésped!, dime cómo he de llamarte.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p><i>Ninguno</i>. Pero ¿qué gracia me dispensarás para que yo te alabe?</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Serás el último que devore.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Egregio favor para tu huésped, ¡oh Cíclope!</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¡Hola!, ¿qué haces? ¿Te bebes el vino a escondidas?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>No; Dioniso me ha dado un ósculo, enamorado de mi gracia.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Lágrimas ha de costarte tu afición al vino, que no te ama.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>No, por Zeus; dice que adora mi belleza.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Viértelo, y llena la copa para mí solo.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>¿Qué tal? Veamos si está bien hecha la mezcla.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Tú me desesperas; dámela así.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>No, por Zeus; antes veré la corona en tu cabeza, y lo probaré.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¡Copero bribón!</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>No, por Zeus; que el vinillo es exquisito. Límpiate bien las narices\nantes de beberlo.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Mira; limpios están mis labios y mi barba.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Apoya el codo con gracia; bebe después como me ves beber... y como ya\nno me ves.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¡Ah, ah! ¿Qué haces?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Suavemente me la bebí de un trago.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Tómala tú, huésped, y serás mi copero.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Ya conoce mi mano la viña.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Vamos; llénala ya.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Eso hago; calla ahora.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Difícil será, después de beber mucho.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Aquí la tienes; no dejes una sola gota, que, apurada la copa, lo mejor\nes morirse.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¡Hola! Precioso don es la vid.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Seguro es que si después de comer mucho bebes mucho y humedeces tu\nvientre, aun sin sed, sentirás sueño; pero si dejas algo, Dioniso\nsecará tus fauces.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¡Viva, viva! ¡Casi nado! ¡Puro es este goce! Paréceme que el cielo\ny la tierra se mueven confundidos, y que veo el trono de Zeus y toda\nla corte celestial. No los besaré; las Gracias me provocan; pero\ncontento con este Ganimedes,<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_286\" id=\"texto_001-FNanchor_286\">[286]</a> descansaré por las Gracias muy gustoso.\nHasta cierto punto me gustan más los jóvenes que las mujeres.</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Pero ¿soy acaso el Ganimedes de Zeus, Cíclope?</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Sí, por Zeus, que yo lo arrebato del palacio de Dárdano.<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_287\" id=\"texto_001-FNanchor_287\">[287]</a></p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>Yo muero, ¡oh hijos! Voy a ser víctima de una desgracia indigna.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¿Rechazas a tu amante ebrio y con tanto desdén me tratas?</p>",
+    "<p class=\"rol\">SILENO</p>",
+    "<p>¡Ay de mí! Amargo, en verdad, será pronto para mí el vino que he\nbebido. (<i>El Cíclope arrastra a Sileno a la caverna</i>).</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Vamos ahora, hijos de Dioniso, mancebos generosos; ya entró en la\ngruta; rendido por el sueño, no tardarán sus horribles fauces en\ndevolver la carnaza. El tizón humea ya dentro; todo está preparado, y\nsolo nos resta abrasar el ojo del Cíclope; prueba ahora tu valor.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Duros seremos como la piedra y el hierro. Entra, sin embargo, antes que\nmi padre sea deshonrado; aquí todos te obedecemos.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>¡Oh Vulcano, rey del Etna!, protégeme, y que al primer golpe abrase\nel ojo de tu mal vecino; y tú, Sueño, hijo de la negra Noche, socórreme\ncon todo tu poder contra esta bestia enemiga de los dioses; después de\npasar en Troya tan honrosos trabajos, no entreguéis a la muerte a estos\nnavegantes y al mismo Odiseo por un hombre que desprecia a un tiempo al\ncielo y a la tierra. ¿Creeremos que es diosa la Fortuna, y superior a\nlos demás dioses? (<i>Entra en la caverna</i>).</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Fuertes tenazas oprimirán el cuello del comedor de extranjeros,\ny el fuego abrasará después su brillante pupila, porque ya cubre la ceniza esta robusta\nrama. Venga, pues, Marón, y trastornándole el juicio con su fuego,\nhágale pagar su pena, y destruya el párpado del Cíclope, ya que lo ha\nbebido en su daño. Y yo, dejando este desierto, quiero ver al afable\nDioniso, amante de la hiedra. ¿Lo conseguiré algún día?</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Callad, por los dioses, ¡oh fieras!; estaos quietas y no despegad los\nlabios; ni respirar os permito, ni guiñaros los ojos, ni aun escupir\nsiquiera; no despierte este calamitoso Cíclope antes que el fuego acabe\ncon su ojo.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Callemos, y que solo el aire atraviese nuestras fauces.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Entrad ya, y coged el tizón encendido en punto.</p>",
+    "<p class=\"rol\">PRIMER SEMICORO</p>",
+    "<p>¿No señalarás tú por su orden los que primero han de quemar el ojo del\nCíclope con esta palanca inflamada, para que todos contribuyamos al\nbuen éxito de esta empresa?</p>",
+    "<p class=\"rol\">SEGUNDO SEMICORO</p>",
+    "<p>Nosotros estamos a la puerta, algo lejos, en verdad, para abrasarlo.</p>",
+    "<p class=\"rol\">PRIMER SEMICORO</p>",
+    "<p>Nosotros cojeamos hace poco.</p>",
+    "<p class=\"rol\">SEGUNDO SEMICORO</p>",
+    "<p>Algo parecido me pasa, porque en pie y todo, me acomete una convulsión,\ncuya causa ignoro.</p>",
+    "<p class=\"rol\">PRIMER\nSEMICORO</p>",
+    "<p>¿Y cómo, estando en pie, padecéis convulsiones?</p>",
+    "<p class=\"rol\">SEGUNDO SEMICORO</p>",
+    "<p>Y nuestros ojos están llenos de polvo, o de ceniza, o de otra cualquier\ncosa.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Cobardes auxiliares son estos, y para nada sirven.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>¿Es cobardía acaso cuidar de nuestro pellejo y de nuestras espaldas, y\noponernos a perder los dientes a fuerza de azotes? Conozco un encanto\nexcelente de Orfeo, cuya virtud es tal, que el tizón encendido se\nintroducirá por sí mismo en el cráneo del hijo de la Tierra que ve con\nun ojo solo.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Aunque ya sabía hasta dónde llega tu valor, ahora no tengo la menor\nduda. Más vale que mis amigos me ayuden en la obra. Si nada has de\nhacer, aliéntanos siquiera con tus palabras.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Así lo haré. En los carios<a class=\"fnanchor pginternal\" href=\"#texto_001-Footnote_288\" id=\"texto_001-FNanchor_288\">[288]</a> confiamos. Que nuestras exhortaciones\ncontribuyan a abrasar al Cíclope. (<i>Odiseo entra en la caverna</i>).\n¡Ánimo, ánimo! Blandid el tizón con esfuerzo; daos prisa; quemad las\ncejas de la bestia que traga a los huéspedes. Devorad con el fuego,\n¡oh!, abrasad al\npastor de las ovejas del Etna. Taládralo; déjalo ya, no te maltrate,\natormentado por el dolor.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¡Ay de mí! ¡Apagan la luz de mi ojo!</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>¡Suave himno!; cántalo, ¡oh Cíclope!</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¡Ay de mí, otra vez! ¡Cómo me ultrajan! ¡Cómo me asesinan! Pero nunca\nos escaparéis contentos de esta cueva, hombres que nada valéis; yo\ncerraré la puerta, y mis manos os atraparán.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>¿Qué significan esos clamores, ¡oh Cíclope!?</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¡Muerto soy!</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Deplorable es tu estado.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Y bien mísero, además.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>¿Caíste ebrio en medio del fuego?</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p><i>Ninguno</i> me perdió.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Luego ninguno te ha ofendido.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p><i>Ninguno</i> cegó mi ojo.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>¿Luego no estás ciego?</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Así lo estés tú.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Pero ¿cómo no te ha cegado ninguno?</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¿Te ríes? ¿En donde está <i>Ninguno</i>?</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>En ninguna parte, ¡oh Cíclope!</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Me perdió el huésped odioso que trastornó con su vino mi juicio; ¿lo\nentiendes ya?</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Grande es el poder del vino, y se domina con trabajo.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Por los dioses, ¿se escaparon, o están todavía en la caverna?</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Escondiéronse callados bajo el oscuro peñasco.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¿Hacia qué parte?</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>A tu derecha.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¿En dónde?</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Junto a la misma roca. ¿Los encontraste ya?</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¡Desdicha sobre desdicha! Al tropezar me he roto el cráneo.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Y se escapan.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>No estaban, pues, hacia aquí, como dijiste.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>No digo que ahí.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>Pues ¿en dónde?</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Dan vueltas a tu alrededor por la izquierda.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¡Ay de mí! ¡Cómo se burlan! Os reís de mis males.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Ya no; ahora está delante de ti.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¡Oh infame! Al fin, ¿dónde estás?</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Lejos de ti se halla Odiseo, bien defendido.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¿Qué dices? ¿Cambiaste de nombre? ¿No es este nuevo?</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Llámome Odiseo, como me puso el padre que me engendró. Justo era que\nexpiases tus banquetes impíos; poco glorioso sería para mí haber\nincendiado a Troya y que no vengara en ti la muerte de mis compañeros.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>¡Ay, ay de mí! Cúmplese un oráculo según el cual tú habías de cegarme\nal volver de Troya. Pero también predijo que serías castigado vagando\nlargo tiempo por la mar.</p>",
+    "<p class=\"rol\">ODISEO</p>",
+    "<p>Llora tú ahora, que yo logré mi deseo. Me dirigiré a la ribera, y\nnavegaré hacia el mar Sículo y hacia mi patria.</p>",
+    "<p class=\"rol\">EL CÍCLOPE</p>",
+    "<p>No será así; que este peñasco que he arrancado alcanzará y aplastara a\nti y a tus compañeros de navegación. Subiré, pues, la colina, ciego y\ntodo, atravesando esta caverna de dos bocas.</p>",
+    "<p class=\"rol\">EL CORO</p>",
+    "<p>Y nosotros navegaremos con Odiseo, y en adelante serviremos a Dioniso.</p>",
+    "<p class=\"fin\">FIN DEL TERCERO Y ÚLTIMO TOMO</p>",
+    "<h2 id=\"texto_001-bu_h_0_3\">Notas da edição de origem</h2>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_267\" id=\"texto_001-Footnote_267\">[267]</a>\nMalea, promontorio y cabo del Peloponeso, de navegación peligrosa,\nentre los golfos Lacónico y Argólico. Sicilia queda, pues, al\noccidente, y, por tanto, el viento Levante impulsa a los buques hacia\nella.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_268\" id=\"texto_001-Footnote_268\">[268]</a>\nLos cíclopes eran hijos del Cielo y de la Tierra, gigantes con un solo\nojo en medio de la frente. Habitaban en Sicilia o Lemnos, y se les\natribuye las construcciones denominadas ciclópeas, de enormes peñascos\nsin labrar, que se encuentran en Italia y Grecia.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_269\" id=\"texto_001-Footnote_269\">[269]</a>\nDanza peculiar de los sátiros, de los dramas satíricos, llamadas así de\nsu inventor Sicinnis.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_270\" id=\"texto_001-Footnote_270\">[270]</a>\nAltea era hija de Testio, mujer de Eneo, rey de Calidón, y madre de\nMeleagro. En premio de su tolerancia con los amores de su esposa y de\nDioniso, enseñó ese dios al marido complaciente el arte de cultivar la\nviña y de elaborar el vino.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_271\" id=\"texto_001-Footnote_271\">[271]</a>\nNisa, famoso lugar mitológico, residencia favorita de Dioniso, ya\nmonte, ya ciudad, ya isla en Etiopía, en Arabia o en la India, y nombre\ntambién de dos ciudades, una en la India y otra en Lidia.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_272\" id=\"texto_001-Footnote_272\">[272]</a>\nSísifo, rey de Corinto, el condenado en los infiernos a subir a lo alto\nde un cerro un peñasco enorme, que al llegar a la cumbre se precipita\nde nuevo; tuvo relaciones amorosas con Anticlea, madre de Odiseo,\ny como se llamaba hijo de Laertes, de ahí su natural enfado contra\nSileno.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_273\" id=\"texto_001-Footnote_273\">[273]</a>\nLas frases indecentes de este viejo verde son tales, que su traducción\nes imposible. Uno de sus traductores latinos, T. Fix, dice:</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_274\" id=\"texto_001-Footnote_274\">[274]</a>\nOrión, cazador famoso qué despreció a Artemisa y fue trasladado después\nal cielo, formando una constelación notable.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_275\" id=\"texto_001-Footnote_275\">[275]</a>\nTritón, dios marino, hijo de Poseidón y de Anfitrite, que precedía\nen los mares al carro de su padre, tocando en vez de trompeta un\ncaracol.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_276\" id=\"texto_001-Footnote_276\">[276]</a>\nNereo, deidad marina, hijo del Océano y de Tetis, esposo de Doris y\npadre de las Nereidas, habitaba en el mar Egeo, y como Proteo, variaba\nde forma y predecía lo futuro.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_277\" id=\"texto_001-Footnote_277\">[277]</a>\nCalipso, hija de Atlas o del Océano, que habitaba en la isla Ogigia, en\ndonde fue visitada por Odiseo, su amante por espacio de siete años.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_278\" id=\"texto_001-Footnote_278\">[278]</a>\nEl coro, compuesto de sátiros, hijos de Sileno, acusa, sin embargo, a\nsu padre, consecuente con el papel de juez y de personificación de la\nmoral, o cede tan cobardemente al miedo que le infunde el Cíclope, que\nllega hasta a renegar de su padre.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_279\" id=\"texto_001-Footnote_279\">[279]</a>\nRadamanto, cretense, hijo de Zeus y de Europa, uno de los jueces del\ninfierno.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_280\" id=\"texto_001-Footnote_280\">[280]</a>\nEscamandro, río célebre de Troya.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_281\" id=\"texto_001-Footnote_281\">[281]</a> En\ntodos estos lugares, cabos y promontorios de Ática o de Laconia, había\ntemplos o santuarios consagrados a Poseidón.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_282\" id=\"texto_001-Footnote_282\">[282]</a>\nEs sabido que los griegos fundaron en Sicilia numerosas y florecientes\nciudades griegas, aunque no en los tiempos de Odiseo y de los cíclopes.\nLas obras dramáticas de todos los pueblos están llenas de anacronismos\nde toda especie, no solo porque, como dice Horacio, <i>Pictoribus atque\npoetis quidlibet audendi semper fuit aequa potestas</i>, sino también\nporque la casi totalidad de sus auditores eran en esta materia tan\nignorantes como los autores de las obras representadas, y además porque\natribuían tanta importancia a la verdadera poesía dramática, cuanta\nnegaban a esas pequeñeces, más fielmente guardadas por quienes más que\na lo principal suelen atender a lo accesorio.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_283\" id=\"texto_001-Footnote_283\">[283]</a>\nAlude a ciertos ruidos del vientre; pero tengamos en cuenta, sin\nexcusar tales groserías, que <span class=\"sc\">El Cíclope</span> es una\nobra burlesca, que la acción a que se refieren esas palabras sirve de\nhazmerreír constantemente a la humanidad entera, y que son solo hombres\nquienes habían de oírlas. En Aristófanes forman legión, y aun más\nsucias, esas alusiones.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_284\" id=\"texto_001-Footnote_284\">[284]</a>\nNáyades, ninfas de los ríos y de las fuentes.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_285\" id=\"texto_001-Footnote_285\">[285]</a>\nCítara con que se acompañaba el canto lidio, muelle y afeminado.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_286\" id=\"texto_001-Footnote_286\">[286]</a> El\nGanimedes del Cíclope, copero y favorito de Zeus, como es harto sabido,\nes el viejo Sileno, cuya honestidad se ve en un trance supremo.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_287\" id=\"texto_001-Footnote_287\">[287]</a>\nDárdano, fundador de Troya.</p>",
+    "<p><a class=\"label pginternal\" href=\"#texto_001-FNanchor_288\" id=\"texto_001-Footnote_288\">[288]</a>\nCreíase que los carios habían sido los primeros mercenarios, y por\ntanto, lo que dice el coro es que de sí mismo nada espera.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": [
+        "texto_001-Ch19"
+      ]
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "EL CÍCLOPE"
+    },
+    {
+      "paragraph": 1,
+      "title": "ARGUMENTO"
+    },
+    {
+      "paragraph": 7,
+      "title": "PERSONAJES"
+    },
+    {
+      "paragraph": 517,
+      "title": "Notas da edição de origem"
+    }
+  ],
+  "paragraphCount": 540,
+  "wordCount": 7465,
+  "pdfPages": 49,
+  "downloads": {
+    "pdf": {
+      "filename": "L064_El_Ciclope_Euripides.pdf",
+      "bytes": 755911,
+      "sha256": "cd8550880bbdda399b451da756d1c651749ce4d182a6f8b5b90360c9c0a007bf"
+    },
+    "epub": {
+      "filename": "L064_El_Ciclope_Euripides.epub",
+      "bytes": 698585,
+      "sha256": "aebadc2b4629a620e6e358f5c4543ca221a3a0d7da677b34e385577a1b36b069"
+    }
+  },
+  "podcastEpisode": {
+    "number": "91",
+    "title": "Episódio 91 - Cyclops, Euripides",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-91---Cyclops--Euripides-e1q4u3l",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/59979317/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297685005-44100-2-53b7cb232526f.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 83,
+    "guid": "6a61b68a-3507-4898-8051-95e43f0b7dc0",
+    "publishedDate": "Sun, 06 Nov 2022 08:01:40 GMT"
+  },
+  "provenance": {
+    "approvedEpubSha256": "aebadc2b4629a620e6e358f5c4543ca221a3a0d7da677b34e385577a1b36b069",
+    "bodyTextSha256": "a38cb5159821577c29cfcc36136d3b25274f533de5366627acbdaed4caebbe5f",
+    "illustrationCredit": "Ilustração criada com inteligência artificial para esta edição.",
+    "backCoverText": null
+  },
+  "audioTheme": {
+    "accent": "#613e26",
+    "background": "#faf2ec",
+    "text": "#3b322c",
+    "muted": "#635348",
+    "border": "#cfc0b6",
+    "track": "#d4bba9"
+  },
+  "publishedDate": "2026-12-06"
+}

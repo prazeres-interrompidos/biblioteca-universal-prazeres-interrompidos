@@ -123,6 +123,47 @@
     }
   },
   {
+    "id": "a-letter-concerning-toleration",
+    "title": "A Letter Concerning Toleration",
+    "author": "John Locke",
+    "collection": "Ensaios",
+    "pdfPages": 74,
+    "downloads": {
+      "pdf": {
+        "filename": "L022_A_Letter_Concerning_Toleration_John_Locke.pdf",
+        "bytes": 924415,
+        "sha256": "23dfe8d69b6118047812c30a92febe1d1914109894d80427c2cb77395ee38f25"
+      },
+      "epub": {
+        "filename": "L022_A_Letter_Concerning_Toleration_John_Locke.epub",
+        "bytes": 848586,
+        "sha256": "e2232fc319462380af0dad826dbb7b85adf989de9d46037a70e86418b0fd2c5d"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-letter-concerning-toleration-v1/",
+    "language": "en",
+    "description": "Tradução inglesa de William Popple, publicada em Londres em 1689; transcrição EEBO-TCP A48884.",
+    "originalTitle": "Carta sobre a Tolerância",
+    "podcastEpisode": {
+      "number": "437",
+      "title": "Episódio 437 - Carta Sobre a Tolerância, John Locke (Edições 70)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-437---Carta-Sobre-a-Tolerncia--John-Locke-Edies-70-e38g669",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/108582537/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-20%2F407846065-44100-2-7af2301367661.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 111,
+      "guid": "31008ad4-dd06-4b6a-bd9f-4704c34c4788",
+      "publishedDate": "Sun, 21 Sep 2025 08:00:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#5a3920",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635448",
+      "border": "#cfc0b6",
+      "track": "#d4bca9"
+    }
+  },
+  {
     "id": "alice-no-pais-das-maravilhas",
     "title": "Alice’s Adventures in Wonderland",
     "author": "Lewis Carroll",
@@ -496,6 +537,47 @@
     }
   },
   {
+    "id": "el-ciclope",
+    "title": "El Cíclope",
+    "author": "Eurípides",
+    "collection": "Teatro",
+    "pdfPages": 49,
+    "downloads": {
+      "pdf": {
+        "filename": "L064_El_Ciclope_Euripides.pdf",
+        "bytes": 755911,
+        "sha256": "cd8550880bbdda399b451da756d1c651749ce4d182a6f8b5b90360c9c0a007bf"
+      },
+      "epub": {
+        "filename": "L064_El_Ciclope_Euripides.epub",
+        "bytes": 698585,
+        "sha256": "aebadc2b4629a620e6e358f5c4543ca221a3a0d7da677b34e385577a1b36b069"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-el-ciclope-v1/",
+    "language": "es",
+    "description": "Peça em espanhol na tradução histórica de Eduardo de Mier, com as notas da edição.",
+    "originalTitle": "Cyclops",
+    "podcastEpisode": {
+      "number": "91",
+      "title": "Episódio 91 - Cyclops, Euripides",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-91---Cyclops--Euripides-e1q4u3l",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/59979317/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297685005-44100-2-53b7cb232526f.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 83,
+      "guid": "6a61b68a-3507-4898-8051-95e43f0b7dc0",
+      "publishedDate": "Sun, 06 Nov 2022 08:01:40 GMT"
+    },
+    "audioTheme": {
+      "accent": "#613e26",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
     "id": "elogio-da-loucura",
     "title": "The Praise of Folly",
     "author": "Erasmo de Roterdão",
@@ -619,6 +701,88 @@
     }
   },
   {
+    "id": "histoire-des-treize",
+    "title": "Histoire des Treize",
+    "author": "Honoré de Balzac",
+    "collection": "Romances",
+    "pdfPages": 433,
+    "downloads": {
+      "pdf": {
+        "filename": "L066_Histoire_des_Treize_Honore_de_Balzac.pdf",
+        "bytes": 1759921,
+        "sha256": "dc59fad85baacdedb81c4040af062b8fecd51fd00c87843e5fd6956284cdfc94"
+      },
+      "epub": {
+        "filename": "L066_Histoire_des_Treize_Honore_de_Balzac.epub",
+        "bytes": 1021963,
+        "sha256": "07c68492ec2ebcd46c3f07ca554bacf8842c4561ce29a05a5ba760e7a1ce25a5"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-histoire-des-treize-v1/",
+    "language": "fr",
+    "description": "Trilogia em francês, com o prefácio de Balzac: Ferragus, La Duchesse de Langeais e La Fille aux yeux d’or.",
+    "originalTitle": "História dos Treze: Ferragus; A Duquesa de Langeais; A Menina dos Olhos de Ouro",
+    "podcastEpisode": {
+      "number": "80",
+      "title": "Episódio 80 - História dos Treze (trilogia composta pelos romances \"Ferragus\", \"A duquesa de Langeais'\"e \"A menina dos olhos de ouro\"), Honoré de Balzac",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-80---Histria-dos-Treze-trilogia-composta-pelos-romances-Ferragus--A-duquesa-de-Langeaise-A-menina-dos-olhos-de-ouro--Honor-de-Balzac-e1pfq78",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/59287208/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297683958-44100-2-7080d7adf651a.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 87,
+      "guid": "609f0bfd-c088-4b52-a9a6-65ddfd4b4f8d",
+      "publishedDate": "Sun, 23 Oct 2022 07:02:29 GMT"
+    },
+    "audioTheme": {
+      "accent": "#3e1214",
+      "background": "#faeced",
+      "text": "#3b2c2d",
+      "muted": "#634849",
+      "border": "#cfb6b7",
+      "track": "#d4a9ab"
+    }
+  },
+  {
+    "id": "how-the-two-ivans-quarrelled",
+    "title": "How the Two Ivans Quarrelled",
+    "author": "Nikolai Gogol",
+    "collection": "Contos",
+    "pdfPages": 73,
+    "downloads": {
+      "pdf": {
+        "filename": "L053_How_the_Two_Ivans_Quarrelled_Nikolai_Gogol.pdf",
+        "bytes": 909842,
+        "sha256": "75afe715d24e877ffcb5e2ce450c4ac428e272b8d7ea3c135e85432cd4befd56"
+      },
+      "epub": {
+        "filename": "L053_How_the_Two_Ivans_Quarrelled_Nikolai_Gogol.epub",
+        "bytes": 843226,
+        "sha256": "a8920b8c42a5be4a3389b1f2477d16f27f9b4be0e108f4c4516100227c07f1d0"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-how-the-two-ivans-quarrelled-v1/",
+    "language": "en",
+    "description": "Tradução inglesa anónima publicada por Vizetelly & Co. em 1887, revista pela Standard Ebooks.",
+    "originalTitle": "How the Two Ivans Quarrelled",
+    "podcastEpisode": {
+      "number": "174",
+      "title": "Episódio 174 - How the Two Ivans Quarrelled, Nikolai Gogol ",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-174---How-the-Two-Ivans-Quarrelled--Nikolai-Gogol-e24o0l1",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/71090273/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-4-26%2F331790613-44100-2-58fba941451d.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 116,
+      "guid": "22fc0bdc-d068-478b-9045-8448e94fd0e0",
+      "publishedDate": "Sun, 28 May 2023 07:00:36 GMT"
+    },
+    "audioTheme": {
+      "accent": "#806744",
+      "background": "#faf4ec",
+      "text": "#3b352c",
+      "muted": "#635848",
+      "border": "#cfc4b6",
+      "track": "#d4c2a9"
+    }
+  },
+  {
     "id": "little-women",
     "title": "Little Women",
     "author": "Louisa May Alcott",
@@ -698,6 +862,88 @@
       "muted": "#63484d",
       "border": "#cfb6ba",
       "track": "#d4a9b1"
+    }
+  },
+  {
+    "id": "niels-lyhne",
+    "title": "Niels Lyhne",
+    "author": "Jens Peter Jacobsen",
+    "collection": "Romances",
+    "pdfPages": 256,
+    "downloads": {
+      "pdf": {
+        "filename": "L038_Niels_Lyhne_Jens_Peter_Jacobsen.pdf",
+        "bytes": 1217924,
+        "sha256": "2aebc457e9d828fce9bb4caf036ba8e7efa4b506840b509fad1df616b02fb072"
+      },
+      "epub": {
+        "filename": "L038_Niels_Lyhne_Jens_Peter_Jacobsen.epub",
+        "bytes": 750970,
+        "sha256": "1ccd178ff12c053b400853949ba58bd0603979824a0aa6ba90c5b1b2aa57655b"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-niels-lyhne-v1/",
+    "language": "en",
+    "description": "Tradução e introdução inglesas de Hanna Astrup Larsen, 1919.",
+    "originalTitle": "Niels Lyhne",
+    "podcastEpisode": {
+      "number": "325",
+      "title": "Episódio 325 - Niels Lyhne, Jens Peter Jacobsen (Editora Antígona)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-325---Niels-Lyhne--Jens-Peter-Jacobsen-Editora-Antgona-e2pro9n",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/93232887/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-18%2F388335168-44100-2-7bc3cd26f5a9b.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 106,
+      "guid": "9cf7df80-d946-4850-92b5-8e4adff6706a",
+      "publishedDate": "Sun, 20 Oct 2024 08:18:24 GMT"
+    },
+    "audioTheme": {
+      "accent": "#806c56",
+      "background": "#faf3ec",
+      "text": "#3b342c",
+      "muted": "#635648",
+      "border": "#cfc3b6",
+      "track": "#d4bfa9"
+    }
+  },
+  {
+    "id": "notes-from-the-underground",
+    "title": "Notes from the Underground",
+    "author": "Fiódor Dostoiévski",
+    "collection": "Romances",
+    "pdfPages": 165,
+    "downloads": {
+      "pdf": {
+        "filename": "L077_Notes_from_the_Underground_Fiodor_Dostoievski.pdf",
+        "bytes": 870093,
+        "sha256": "c0817ce9fd033cad1d0a22e7c97dd26c27a29892c03ee55a57a263fdae0ecd3d"
+      },
+      "epub": {
+        "filename": "L077_Notes_from_the_Underground_Fiodor_Dostoievski.epub",
+        "bytes": 554794,
+        "sha256": "5852cc6732611dcdf5c932026b0f6170a45073875e2da4f20d9653372c306761"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-notes-from-the-underground-v1/",
+    "language": "en",
+    "description": "Tradução inglesa de Constance Garnett, publicada em 1918.",
+    "originalTitle": "Memórias do Subterrâneo",
+    "podcastEpisode": {
+      "number": "19",
+      "title": "Episódio 19 - As Escolhas de Sara de Almeida Leite - Memórias do Subterrâneo, Fiódor Dostoievski (Editora Relógio D'Água)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-19---As-Escolhas-de-Sara-de-Almeida-Leite---Memrias-do-Subterrneo--Fidor-Dostoievski-Editora-Relgio-Dgua-e3qtdq3",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/127890691/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-22%2F434734602-44100-2-b8f8ab4c8e711.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 120,
+      "guid": "34cdfc31-f428-49ab-b4a9-094f2c6091f0",
+      "publishedDate": "Fri, 23 Oct 2026 05:05:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#534234",
+      "background": "#faf2ec",
+      "text": "#3b332c",
+      "muted": "#635448",
+      "border": "#cfc1b6",
+      "track": "#d4bca9"
     }
   },
   {
@@ -1021,6 +1267,47 @@
     },
     "audioTheme": {
       "accent": "#5d3d2b",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4b9a9"
+    }
+  },
+  {
+    "id": "poor-folk",
+    "title": "Poor Folk",
+    "author": "Fiódor Dostoiévski",
+    "collection": "Romances",
+    "pdfPages": 211,
+    "downloads": {
+      "pdf": {
+        "filename": "L055_Poor_Folk_Fiodor_Dostoievski.pdf",
+        "bytes": 1049236,
+        "sha256": "b0a575bc552fd2bac1665612a045f31719946782c5756fc1c33025462d305bb9"
+      },
+      "epub": {
+        "filename": "L055_Poor_Folk_Fiodor_Dostoievski.epub",
+        "bytes": 695072,
+        "sha256": "f7cf8379ee34c3774899d216cee568ebb2935c238d983a9c96335b82f48e0408"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-poor-folk-v1/",
+    "language": "en",
+    "description": "Tradução inglesa histórica de C. J. Hogarth.",
+    "originalTitle": "Gente Pobre",
+    "podcastEpisode": {
+      "number": "159",
+      "title": "Episódio 159 - Gente Pobre, Fiódor Dostoiévski",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-159---Gente-Pobre--Fidor-Dostoivski-e21sl4h",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/68096593/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-3-6%2F322538470-44100-2-bc53e8909dfb2.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 108,
+      "guid": "0e63aa8a-d3b2-4680-a572-c83324e72518",
+      "publishedDate": "Sat, 08 Apr 2023 07:00:45 GMT"
+    },
+    "audioTheme": {
+      "accent": "#503220",
       "background": "#faf1ec",
       "text": "#3b312c",
       "muted": "#635248",
@@ -1398,6 +1685,47 @@
     }
   },
   {
+    "id": "symposium",
+    "title": "Symposium",
+    "author": "Platão",
+    "collection": "Ensaios",
+    "pdfPages": 111,
+    "downloads": {
+      "pdf": {
+        "filename": "L044_Symposium_Platao.pdf",
+        "bytes": 989320,
+        "sha256": "499e857fd981ad5fda611533a0779002475a66441542055db09b96cc10d67486"
+      },
+      "epub": {
+        "filename": "L044_Symposium_Platao.epub",
+        "bytes": 801766,
+        "sha256": "652d1b47e5ae47f39f6538e618160aecd44ce64fbb2be84978a892e970cd3f46"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-symposium-v1/",
+    "language": "en",
+    "description": "Tradução e introdução inglesas de Benjamin Jowett, documentadas na edição de Oxford de 1892.",
+    "originalTitle": "O Banquete",
+    "podcastEpisode": {
+      "number": "236",
+      "title": "Episódio 236 - O Banquete, Platão (Editora Tinta-da-China)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-236---O-Banquete--Plato-Editora-Tinta-da-China-e2dq50f",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/80597455/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-11-29%2F361592834-44100-2-a0d20781d8488.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 120,
+      "guid": "83b0e050-3c22-4803-bc4b-cd5070a87af5",
+      "publishedDate": "Sun, 31 Dec 2023 08:54:59 GMT"
+    },
+    "audioTheme": {
+      "accent": "#80472b",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b7a9"
+    }
+  },
+  {
     "id": "tao-teh-king",
     "title": "The Tao Teh King",
     "author": "Lao Tse",
@@ -1436,6 +1764,47 @@
       "muted": "#536348",
       "border": "#c0cfb6",
       "track": "#bbd4a9"
+    }
+  },
+  {
+    "id": "the-fifteen-decisive-battles-of-the-world",
+    "title": "The Fifteen Decisive Battles of the World",
+    "author": "Edward S. Creasy",
+    "collection": "História e Viagens",
+    "pdfPages": 600,
+    "downloads": {
+      "pdf": {
+        "filename": "L043_The_Fifteen_Decisive_Battles_of_the_World_Edward_S_Creasy.pdf",
+        "bytes": 2082745,
+        "sha256": "2ab96040e8d30f2b1b433489d8b5e93e58747e6db78aaa3f84788259a83be114"
+      },
+      "epub": {
+        "filename": "L043_The_Fifteen_Decisive_Battles_of_the_World_Edward_S_Creasy.epub",
+        "bytes": 1058743,
+        "sha256": "02f6e9fbedff9dbd507ce7519b670199011cd935a1b20c4c7b6150712053c5c0"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-fifteen-decisive-battles-of-the-world-v1/",
+    "language": "en",
+    "description": "Texto inglês de Edward S. Creasy, publicado em 1851.",
+    "originalTitle": "Quinze Batalhas Decisivas da Humanidade — De Maratona a Waterloo",
+    "podcastEpisode": {
+      "number": "249",
+      "title": "Episódio 249 - Quinze Batalhas Decisivas da Humanidade - De Maratona a Waterloo, Edward S. Creasy (Edições Sílabo)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-249---Quinze-Batalhas-Decisivas-da-Humanidade---De-Maratona-a-Waterloo--Edward-S--Creasy-Edies-Slabo-e2fspmb",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/82781323/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-1-18%2F367854213-44100-2-73ad66291a18a.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 109,
+      "guid": "19c39976-f4f8-40fd-9686-bd2bf35329d4",
+      "publishedDate": "Sat, 17 Feb 2024 09:23:44 GMT"
+    },
+    "audioTheme": {
+      "accent": "#724432",
+      "background": "#faf0ec",
+      "text": "#3b302c",
+      "muted": "#634f48",
+      "border": "#cfbdb6",
+      "track": "#d4b5a9"
     }
   },
   {
@@ -1723,6 +2092,88 @@
       "muted": "#635448",
       "border": "#cfc1b6",
       "track": "#d4bca9"
+    }
+  },
+  {
+    "id": "traite-sur-la-tolerance",
+    "title": "Traité sur la tolérance",
+    "author": "Voltaire",
+    "collection": "Ensaios",
+    "pdfPages": 158,
+    "downloads": {
+      "pdf": {
+        "filename": "L046_Traite_sur_la_tolerance_Voltaire.pdf",
+        "bytes": 1269122,
+        "sha256": "68dd4b27b6d91e9320d3b534b4eaafd017a93ecd1abe6f577ce06b74b75335a7"
+      },
+      "epub": {
+        "filename": "L046_Traite_sur_la_tolerance_Voltaire.epub",
+        "bytes": 940756,
+        "sha256": "c9a8e4b292c3e1cc76d1ea257b054ad330de62772a6aada003518b94de371112"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-traite-sur-la-tolerance-v1/",
+    "language": "fr",
+    "description": "Texto francês com as notas históricas. A nota técnica moderna da fonte digital não foi reproduzida.",
+    "originalTitle": "Tratado sobre a Tolerância",
+    "podcastEpisode": {
+      "number": "222",
+      "title": "Episódio 222 - Tratado Sobre a Tolerância, Voltaire (Editora Relógio d'Água)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-222---Tratado-Sobre-a-Tolerncia--Voltaire-Editora-Relgio-dgua-e2bov0t",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/78461405/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-10%2F355019238-44100-2-1266175a4e3fc.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 111,
+      "guid": "205618cd-fbc1-44ed-9f7d-59e936335fae",
+      "publishedDate": "Sun, 12 Nov 2023 08:10:08 GMT"
+    },
+    "audioTheme": {
+      "accent": "#3d1e0f",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b7a9"
+    }
+  },
+  {
+    "id": "triste-fim-de-polycarpo-quaresma",
+    "title": "Triste Fim de Polycarpo Quaresma",
+    "author": "Lima Barreto",
+    "collection": "Romances",
+    "pdfPages": 303,
+    "downloads": {
+      "pdf": {
+        "filename": "L021_Triste_Fim_de_Polycarpo_Quaresma_Lima_Barreto.pdf",
+        "bytes": 1489716,
+        "sha256": "e24bcfe40d7c017ae3e12f016fc66a06df646e2ba66ecac87d5044c680681853"
+      },
+      "epub": {
+        "filename": "L021_Triste_Fim_de_Polycarpo_Quaresma_Lima_Barreto.epub",
+        "bytes": 1024183,
+        "sha256": "2acfb068727d98fb6792e97dacec5bfcad83e296a46508e1d6ec0673fd491509"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-triste-fim-de-polycarpo-quaresma-v1/",
+    "language": "pt",
+    "description": "Texto português da edição de 1915.",
+    "originalTitle": "Triste Fim de Policarpo Quaresma",
+    "podcastEpisode": {
+      "number": "438",
+      "title": "Episódio 438 (participação da leitora residente Pituka Nirobe) - Triste Fim de Policarpo Quaresma, Lima Barreto (Editora Penguin)",
+      "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-438-participao-da-leitora-residente-Pituka-Nirobe---Triste-Fim-de-Policarpo-Quaresma--Lima-Barreto-Editora-Penguin-e38otu1",
+      "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/108868993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-26%2F408217240-44100-2-d3be1cd15e211.mp3",
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 129,
+      "guid": "de05b13a-61aa-4de7-b000-a95cd85d36f8",
+      "publishedDate": "Sat, 27 Sep 2025 08:00:00 GMT"
+    },
+    "audioTheme": {
+      "accent": "#80532c",
+      "background": "#faf3ec",
+      "text": "#3b332c",
+      "muted": "#635548",
+      "border": "#cfc1b6",
+      "track": "#d4bda9"
     }
   },
   {

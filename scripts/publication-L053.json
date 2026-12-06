@@ -1,0 +1,40 @@
+{
+  "id": "L053",
+  "slug": "how-the-two-ivans-quarrelled",
+  "title": "How the Two Ivans Quarrelled",
+  "author": "Nikolai Gogol",
+  "pdfPages": 73,
+  "pdfPagesRenumbered": 0,
+  "paragraphs": 363,
+  "source": {
+    "name": "Standard Ebooks",
+    "id": "Gogol-Vizetelly-1887",
+    "url": "https://standardebooks.org/ebooks/nikolai-gogol/short-fiction/various-translators",
+    "edition": "Tradução inglesa anónima publicada por Vizetelly & Co. em 1887, revista pela Standard Ebooks.",
+    "lawUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475"
+  },
+  "episode": {
+    "number": "174",
+    "title": "Episódio 174 - How the Two Ivans Quarrelled, Nikolai Gogol ",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-174---How-the-Two-Ivans-Quarrelled--Nikolai-Gogol-e24o0l1",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/71090273/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-4-26%2F331790613-44100-2-58fba941451d.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 116,
+    "guid": "22fc0bdc-d068-478b-9045-8448e94fd0e0",
+    "publishedDate": "Sun, 28 May 2023 07:00:36 GMT"
+  },
+  "downloads": {
+    "pdf": {
+      "filename": "L053_How_the_Two_Ivans_Quarrelled_Nikolai_Gogol.pdf",
+      "bytes": 909842,
+      "sha256": "75afe715d24e877ffcb5e2ce450c4ac428e272b8d7ea3c135e85432cd4befd56"
+    },
+    "epub": {
+      "filename": "L053_How_the_Two_Ivans_Quarrelled_Nikolai_Gogol.epub",
+      "bytes": 843226,
+      "sha256": "a8920b8c42a5be4a3389b1f2477d16f27f9b4be0e108f4c4516100227c07f1d0"
+    }
+  },
+  "publicationApproved": true,
+  "ebookCheck": "0 erros, 0 avisos"
+}

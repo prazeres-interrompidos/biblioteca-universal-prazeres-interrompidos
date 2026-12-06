@@ -1,0 +1,40 @@
+{
+  "id": "L064",
+  "slug": "el-ciclope",
+  "title": "El Cíclope",
+  "author": "Eurípides",
+  "pdfPages": 49,
+  "pdfPagesRenumbered": 0,
+  "paragraphs": 540,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "75775",
+    "url": "https://www.gutenberg.org/ebooks/75775",
+    "edition": "Peça em espanhol na tradução histórica de Eduardo de Mier, com as notas da edição.",
+    "lawUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475"
+  },
+  "episode": {
+    "number": "91",
+    "title": "Episódio 91 - Cyclops, Euripides",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-91---Cyclops--Euripides-e1q4u3l",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/59979317/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297685005-44100-2-53b7cb232526f.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 83,
+    "guid": "6a61b68a-3507-4898-8051-95e43f0b7dc0",
+    "publishedDate": "Sun, 06 Nov 2022 08:01:40 GMT"
+  },
+  "downloads": {
+    "pdf": {
+      "filename": "L064_El_Ciclope_Euripides.pdf",
+      "bytes": 755911,
+      "sha256": "cd8550880bbdda399b451da756d1c651749ce4d182a6f8b5b90360c9c0a007bf"
+    },
+    "epub": {
+      "filename": "L064_El_Ciclope_Euripides.epub",
+      "bytes": 698585,
+      "sha256": "aebadc2b4629a620e6e358f5c4543ca221a3a0d7da677b34e385577a1b36b069"
+    }
+  },
+  "publicationApproved": true,
+  "ebookCheck": "0 erros, 0 avisos"
+}

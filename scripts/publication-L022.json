@@ -1,0 +1,40 @@
+{
+  "id": "L022",
+  "slug": "a-letter-concerning-toleration",
+  "title": "A Letter Concerning Toleration",
+  "author": "John Locke",
+  "pdfPages": 74,
+  "pdfPagesRenumbered": 0,
+  "paragraphs": 99,
+  "source": {
+    "name": "EEBO Text Creation Partnership",
+    "id": "A48884",
+    "url": "https://github.com/textcreationpartnership/A48884",
+    "edition": "Tradução inglesa de William Popple, publicada em Londres em 1689; transcrição EEBO-TCP A48884.",
+    "lawUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475"
+  },
+  "episode": {
+    "number": "437",
+    "title": "Episódio 437 - Carta Sobre a Tolerância, John Locke (Edições 70)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-437---Carta-Sobre-a-Tolerncia--John-Locke-Edies-70-e38g669",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/108582537/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-20%2F407846065-44100-2-7af2301367661.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 111,
+    "guid": "31008ad4-dd06-4b6a-bd9f-4704c34c4788",
+    "publishedDate": "Sun, 21 Sep 2025 08:00:00 GMT"
+  },
+  "downloads": {
+    "pdf": {
+      "filename": "L022_A_Letter_Concerning_Toleration_John_Locke.pdf",
+      "bytes": 924415,
+      "sha256": "23dfe8d69b6118047812c30a92febe1d1914109894d80427c2cb77395ee38f25"
+    },
+    "epub": {
+      "filename": "L022_A_Letter_Concerning_Toleration_John_Locke.epub",
+      "bytes": 848586,
+      "sha256": "e2232fc319462380af0dad826dbb7b85adf989de9d46037a70e86418b0fd2c5d"
+    }
+  },
+  "publicationApproved": true,
+  "ebookCheck": "0 erros, 0 avisos"
+}

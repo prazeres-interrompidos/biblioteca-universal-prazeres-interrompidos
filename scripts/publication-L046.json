@@ -1,0 +1,40 @@
+{
+  "id": "L046",
+  "slug": "traite-sur-la-tolerance",
+  "title": "Traité sur la tolérance",
+  "author": "Voltaire",
+  "pdfPages": 158,
+  "pdfPagesRenumbered": 154,
+  "paragraphs": 575,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "42131",
+    "url": "https://www.gutenberg.org/ebooks/42131",
+    "edition": "Texto francês com as notas históricas. A nota técnica moderna da fonte digital não foi reproduzida.",
+    "lawUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475"
+  },
+  "episode": {
+    "number": "222",
+    "title": "Episódio 222 - Tratado Sobre a Tolerância, Voltaire (Editora Relógio d'Água)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-222---Tratado-Sobre-a-Tolerncia--Voltaire-Editora-Relgio-dgua-e2bov0t",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/78461405/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-10%2F355019238-44100-2-1266175a4e3fc.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 111,
+    "guid": "205618cd-fbc1-44ed-9f7d-59e936335fae",
+    "publishedDate": "Sun, 12 Nov 2023 08:10:08 GMT"
+  },
+  "downloads": {
+    "pdf": {
+      "filename": "L046_Traite_sur_la_tolerance_Voltaire.pdf",
+      "bytes": 1269122,
+      "sha256": "68dd4b27b6d91e9320d3b534b4eaafd017a93ecd1abe6f577ce06b74b75335a7"
+    },
+    "epub": {
+      "filename": "L046_Traite_sur_la_tolerance_Voltaire.epub",
+      "bytes": 940756,
+      "sha256": "c9a8e4b292c3e1cc76d1ea257b054ad330de62772a6aada003518b94de371112"
+    }
+  },
+  "publicationApproved": true,
+  "ebookCheck": "0 erros, 0 avisos"
+}

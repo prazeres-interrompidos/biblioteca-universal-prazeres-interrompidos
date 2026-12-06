@@ -1,0 +1,40 @@
+{
+  "id": "L044",
+  "slug": "symposium",
+  "title": "Symposium",
+  "author": "Platão",
+  "pdfPages": 111,
+  "pdfPagesRenumbered": 0,
+  "paragraphs": 242,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "1600",
+    "url": "https://www.gutenberg.org/ebooks/1600",
+    "edition": "Tradução e introdução inglesas de Benjamin Jowett, documentadas na edição de Oxford de 1892.",
+    "lawUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475"
+  },
+  "episode": {
+    "number": "236",
+    "title": "Episódio 236 - O Banquete, Platão (Editora Tinta-da-China)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-236---O-Banquete--Plato-Editora-Tinta-da-China-e2dq50f",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/80597455/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-11-29%2F361592834-44100-2-a0d20781d8488.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 120,
+    "guid": "83b0e050-3c22-4803-bc4b-cd5070a87af5",
+    "publishedDate": "Sun, 31 Dec 2023 08:54:59 GMT"
+  },
+  "downloads": {
+    "pdf": {
+      "filename": "L044_Symposium_Platao.pdf",
+      "bytes": 989320,
+      "sha256": "499e857fd981ad5fda611533a0779002475a66441542055db09b96cc10d67486"
+    },
+    "epub": {
+      "filename": "L044_Symposium_Platao.epub",
+      "bytes": 801766,
+      "sha256": "652d1b47e5ae47f39f6538e618160aecd44ce64fbb2be84978a892e970cd3f46"
+    }
+  },
+  "publicationApproved": true,
+  "ebookCheck": "0 erros, 0 avisos"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "L043",
+  "slug": "the-fifteen-decisive-battles-of-the-world",
+  "title": "The Fifteen Decisive Battles of the World",
+  "author": "Edward S. Creasy",
+  "pdfPages": 600,
+  "pdfPagesRenumbered": 0,
+  "paragraphs": 1158,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "4061",
+    "url": "https://www.gutenberg.org/ebooks/4061",
+    "edition": "Texto inglês de Edward S. Creasy, publicado em 1851.",
+    "lawUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475"
+  },
+  "episode": {
+    "number": "249",
+    "title": "Episódio 249 - Quinze Batalhas Decisivas da Humanidade - De Maratona a Waterloo, Edward S. Creasy (Edições Sílabo)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-249---Quinze-Batalhas-Decisivas-da-Humanidade---De-Maratona-a-Waterloo--Edward-S--Creasy-Edies-Slabo-e2fspmb",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/82781323/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-1-18%2F367854213-44100-2-73ad66291a18a.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 109,
+    "guid": "19c39976-f4f8-40fd-9686-bd2bf35329d4",
+    "publishedDate": "Sat, 17 Feb 2024 09:23:44 GMT"
+  },
+  "downloads": {
+    "pdf": {
+      "filename": "L043_The_Fifteen_Decisive_Battles_of_the_World_Edward_S_Creasy.pdf",
+      "bytes": 2082745,
+      "sha256": "2ab96040e8d30f2b1b433489d8b5e93e58747e6db78aaa3f84788259a83be114"
+    },
+    "epub": {
+      "filename": "L043_The_Fifteen_Decisive_Battles_of_the_World_Edward_S_Creasy.epub",
+      "bytes": 1058743,
+      "sha256": "02f6e9fbedff9dbd507ce7519b670199011cd935a1b20c4c7b6150712053c5c0"
+    }
+  },
+  "publicationApproved": true,
+  "ebookCheck": "0 erros, 0 avisos"
+}

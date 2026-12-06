@@ -1,0 +1,40 @@
+{
+  "id": "L066",
+  "slug": "histoire-des-treize",
+  "title": "Histoire des Treize",
+  "author": "Honoré de Balzac",
+  "pdfPages": 433,
+  "pdfPagesRenumbered": 0,
+  "paragraphs": 1476,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "55860",
+    "url": "https://www.gutenberg.org/ebooks/55860",
+    "edition": "Trilogia em francês, com o prefácio de Balzac: Ferragus, La Duchesse de Langeais e La Fille aux yeux d’or.",
+    "lawUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475"
+  },
+  "episode": {
+    "number": "80",
+    "title": "Episódio 80 - História dos Treze (trilogia composta pelos romances \"Ferragus\", \"A duquesa de Langeais'\"e \"A menina dos olhos de ouro\"), Honoré de Balzac",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-80---Histria-dos-Treze-trilogia-composta-pelos-romances-Ferragus--A-duquesa-de-Langeaise-A-menina-dos-olhos-de-ouro--Honor-de-Balzac-e1pfq78",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/59287208/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-17%2F297683958-44100-2-7080d7adf651a.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 87,
+    "guid": "609f0bfd-c088-4b52-a9a6-65ddfd4b4f8d",
+    "publishedDate": "Sun, 23 Oct 2022 07:02:29 GMT"
+  },
+  "downloads": {
+    "pdf": {
+      "filename": "L066_Histoire_des_Treize_Honore_de_Balzac.pdf",
+      "bytes": 1759921,
+      "sha256": "dc59fad85baacdedb81c4040af062b8fecd51fd00c87843e5fd6956284cdfc94"
+    },
+    "epub": {
+      "filename": "L066_Histoire_des_Treize_Honore_de_Balzac.epub",
+      "bytes": 1021963,
+      "sha256": "07c68492ec2ebcd46c3f07ca554bacf8842c4561ce29a05a5ba760e7a1ce25a5"
+    }
+  },
+  "publicationApproved": true,
+  "ebookCheck": "0 erros, 0 avisos"
+}

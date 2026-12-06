@@ -1,0 +1,40 @@
+{
+  "id": "L055",
+  "slug": "poor-folk",
+  "title": "Poor Folk",
+  "author": "Fiódor Dostoiévski",
+  "pdfPages": 211,
+  "pdfPagesRenumbered": 0,
+  "paragraphs": 390,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "2302",
+    "url": "https://www.gutenberg.org/ebooks/2302",
+    "edition": "Tradução inglesa histórica de C. J. Hogarth.",
+    "lawUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475"
+  },
+  "episode": {
+    "number": "159",
+    "title": "Episódio 159 - Gente Pobre, Fiódor Dostoiévski",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-159---Gente-Pobre--Fidor-Dostoivski-e21sl4h",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/68096593/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-3-6%2F322538470-44100-2-bc53e8909dfb2.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 108,
+    "guid": "0e63aa8a-d3b2-4680-a572-c83324e72518",
+    "publishedDate": "Sat, 08 Apr 2023 07:00:45 GMT"
+  },
+  "downloads": {
+    "pdf": {
+      "filename": "L055_Poor_Folk_Fiodor_Dostoievski.pdf",
+      "bytes": 1049236,
+      "sha256": "b0a575bc552fd2bac1665612a045f31719946782c5756fc1c33025462d305bb9"
+    },
+    "epub": {
+      "filename": "L055_Poor_Folk_Fiodor_Dostoievski.epub",
+      "bytes": 695072,
+      "sha256": "f7cf8379ee34c3774899d216cee568ebb2935c238d983a9c96335b82f48e0408"
+    }
+  },
+  "publicationApproved": true,
+  "ebookCheck": "0 erros, 0 avisos"
+}

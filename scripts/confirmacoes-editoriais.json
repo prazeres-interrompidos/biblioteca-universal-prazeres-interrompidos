@@ -117,7 +117,8 @@
       "author": "Jens Peter Jacobsen",
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
-      "publicationStatus": "pending"
+      "publicationStatus": "published",
+      "publicationApprovalDate": "2026-12-06"
     },
     {
       "id": "L039",
@@ -141,7 +142,8 @@
       "author": "Voltaire",
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
-      "publicationStatus": "pending"
+      "publicationStatus": "published",
+      "publicationApprovalDate": "2026-12-06"
     },
     {
       "id": "L047",
@@ -181,7 +183,8 @@
       "author": "Nikolai Gogol",
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
-      "publicationStatus": "pending"
+      "publicationStatus": "published",
+      "publicationApprovalDate": "2026-12-06"
     },
     {
       "id": "L054",
@@ -197,7 +200,8 @@
       "author": "Fiódor Dostoiévski",
       "editorialApproval": "confirmed",
       "approvalDate": "2026-12-05",
-      "publicationStatus": "pending"
+      "publicationStatus": "published",
+      "publicationApprovalDate": "2026-12-06"
     },
     {
       "id": "L056",
@@ -336,6 +340,69 @@
       "approvalDate": "2026-12-05",
       "publicationApprovalDate": "2026-12-06",
       "publicationStatus": "published"
+    },
+    {
+      "id": "L021",
+      "title": "Triste Fim de Polycarpo Quaresma",
+      "author": "Lima Barreto",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-06",
+      "publicationApprovalDate": "2026-12-06",
+      "publicationStatus": "published"
+    },
+    {
+      "id": "L022",
+      "title": "A Letter Concerning Toleration",
+      "author": "John Locke",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-06",
+      "publicationApprovalDate": "2026-12-06",
+      "publicationStatus": "published"
+    },
+    {
+      "id": "L043",
+      "title": "The Fifteen Decisive Battles of the World",
+      "author": "Edward S. Creasy",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-06",
+      "publicationApprovalDate": "2026-12-06",
+      "publicationStatus": "published"
+    },
+    {
+      "id": "L044",
+      "title": "Symposium",
+      "author": "Platão",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-06",
+      "publicationApprovalDate": "2026-12-06",
+      "publicationStatus": "published"
+    },
+    {
+      "id": "L064",
+      "title": "El Cíclope",
+      "author": "Eurípides",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-06",
+      "publicationApprovalDate": "2026-12-06",
+      "publicationStatus": "published"
+    },
+    {
+      "id": "L066",
+      "title": "Histoire des Treize",
+      "author": "Honoré de Balzac",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-06",
+      "publicationApprovalDate": "2026-12-06",
+      "publicationStatus": "published"
+    },
+    {
+      "id": "L077",
+      "title": "Notes from the Underground",
+      "author": "Fiódor Dostoiévski",
+      "editorialApproval": "confirmed",
+      "approvalDate": "2026-12-06",
+      "publicationApprovalDate": "2026-12-06",
+      "publicationStatus": "published"
     }
   ],
   "subsequentConfirmationBatches": [
@@ -377,6 +444,35 @@
       "publicationAuthorizedCaseIds": [
         "L071",
         "L076"
+      ]
+    },
+    {
+      "approvalDate": "2026-12-06",
+      "editorialCaseIds": [
+        "L021",
+        "L022",
+        "L038",
+        "L043",
+        "L044",
+        "L046",
+        "L053",
+        "L055",
+        "L064",
+        "L066",
+        "L077"
+      ],
+      "publicationAuthorizedCaseIds": [
+        "L021",
+        "L022",
+        "L038",
+        "L043",
+        "L044",
+        "L046",
+        "L053",
+        "L055",
+        "L064",
+        "L066",
+        "L077"
       ]
     }
   ]

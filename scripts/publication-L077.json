@@ -1,0 +1,40 @@
+{
+  "id": "L077",
+  "slug": "notes-from-the-underground",
+  "title": "Notes from the Underground",
+  "author": "Fiódor Dostoiévski",
+  "pdfPages": 165,
+  "pdfPagesRenumbered": 0,
+  "paragraphs": 546,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "600",
+    "url": "https://www.gutenberg.org/ebooks/600",
+    "edition": "Tradução inglesa de Constance Garnett, publicada em 1918.",
+    "lawUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475"
+  },
+  "episode": {
+    "number": "19",
+    "title": "Episódio 19 - As Escolhas de Sara de Almeida Leite - Memórias do Subterrâneo, Fiódor Dostoievski (Editora Relógio D'Água)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-19---As-Escolhas-de-Sara-de-Almeida-Leite---Memrias-do-Subterrneo--Fidor-Dostoievski-Editora-Relgio-Dgua-e3qtdq3",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/127890691/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-22%2F434734602-44100-2-b8f8ab4c8e711.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 120,
+    "guid": "34cdfc31-f428-49ab-b4a9-094f2c6091f0",
+    "publishedDate": "Fri, 23 Oct 2026 05:05:00 GMT"
+  },
+  "downloads": {
+    "pdf": {
+      "filename": "L077_Notes_from_the_Underground_Fiodor_Dostoievski.pdf",
+      "bytes": 870093,
+      "sha256": "c0817ce9fd033cad1d0a22e7c97dd26c27a29892c03ee55a57a263fdae0ecd3d"
+    },
+    "epub": {
+      "filename": "L077_Notes_from_the_Underground_Fiodor_Dostoievski.epub",
+      "bytes": 554794,
+      "sha256": "5852cc6732611dcdf5c932026b0f6170a45073875e2da4f20d9653372c306761"
+    }
+  },
+  "publicationApproved": true,
+  "ebookCheck": "0 erros, 0 avisos"
+}

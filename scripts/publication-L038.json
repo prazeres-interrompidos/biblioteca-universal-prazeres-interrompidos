@@ -1,0 +1,40 @@
+{
+  "id": "L038",
+  "slug": "niels-lyhne",
+  "title": "Niels Lyhne",
+  "author": "Jens Peter Jacobsen",
+  "pdfPages": 256,
+  "pdfPagesRenumbered": 0,
+  "paragraphs": 973,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "55389",
+    "url": "https://www.gutenberg.org/ebooks/55389",
+    "edition": "Tradução e introdução inglesas de Hanna Astrup Larsen, 1919.",
+    "lawUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475"
+  },
+  "episode": {
+    "number": "325",
+    "title": "Episódio 325 - Niels Lyhne, Jens Peter Jacobsen (Editora Antígona)",
+    "url": "https://podcasters.spotify.com/pod/show/octavio-nuno/episodes/Episdio-325---Niels-Lyhne--Jens-Peter-Jacobsen-Editora-Antgona-e2pro9n",
+    "audioUrl": "https://anchor.fm/s/9fd320a8/podcast/play/93232887/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-18%2F388335168-44100-2-7bc3cd26f5a9b.mp3",
+    "mimeType": "audio/mpeg",
+    "durationSeconds": 106,
+    "guid": "9cf7df80-d946-4850-92b5-8e4adff6706a",
+    "publishedDate": "Sun, 20 Oct 2024 08:18:24 GMT"
+  },
+  "downloads": {
+    "pdf": {
+      "filename": "L038_Niels_Lyhne_Jens_Peter_Jacobsen.pdf",
+      "bytes": 1217924,
+      "sha256": "2aebc457e9d828fce9bb4caf036ba8e7efa4b506840b509fad1df616b02fb072"
+    },
+    "epub": {
+      "filename": "L038_Niels_Lyhne_Jens_Peter_Jacobsen.epub",
+      "bytes": 750970,
+      "sha256": "1ccd178ff12c053b400853949ba58bd0603979824a0aa6ba90c5b1b2aa57655b"
+    }
+  },
+  "publicationApproved": true,
+  "ebookCheck": "0 erros, 0 avisos"
+}
