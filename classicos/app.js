@@ -117,6 +117,40 @@
     const languageFilter = $('#edition-language');
     const editionLanguage = b => (b.language || '').trim().toLowerCase().split('-')[0];
     const languageLabels = {pt:'português',en:'inglês',es:'espanhol',fr:'francês',it:'italiano'};
+    const count = $('#result-count');
+    count.classList.remove('sr-only');
+    count.classList.add('book-count','catalog-total');
+    const breakdown = document.createElement('div');
+    breakdown.className = 'catalog-breakdown';
+    breakdown.setAttribute('aria-label','Distribuição dos livros');
+    count.after(breakdown);
+    const countBy = (items,key) => {
+      const totals = new Map();
+      for (const item of items) {
+        const name = key(item);
+        totals.set(name,(totals.get(name) || 0) + 1);
+      }
+      return totals;
+    };
+    const countedLanguage = item => {
+      const code = editionLanguage(item);
+      return Object.hasOwn(languageLabels,code) ? code : '';
+    };
+    const upperFirst = value => value.charAt(0).toLocaleUpperCase('pt-PT') + value.slice(1);
+    const totalsRow = (title, items) => `<div class="catalog-totals-row"><strong>${esc(title)}</strong><ul>${items.length
+      ? items.map(([name,total]) => `<li><span>${esc(name)}</span> <b>${total}</b></li>`).join('')
+      : '<li>Sem resultados</li>'}</ul></div>`;
+    function updateTotals(found, filtered) {
+      count.textContent = `${filtered ? 'Resultados: ' : ''}${found.length} ${found.length === 1 ? 'livro' : 'livros'}`;
+      const languages = countBy(found,countedLanguage);
+      const languageItems = Object.entries(languageLabels)
+        .filter(([code]) => !filtered || languages.has(code))
+        .map(([code,label]) => [upperFirst(label), languages.get(code) || 0]);
+      if (languages.has('')) languageItems.push(['Língua não indicada',languages.get('')]);
+      const collections = [...countBy(found,b => b.collection || 'Coleção não indicada')]
+        .sort(([a],[b]) => pt.compare(a,b));
+      breakdown.innerHTML = totalsRow('Por língua da edição',languageItems) + totalsRow('Por coleção',collections);
+    }
     const languageText = (b, prefix) => {
       const language = languageLabels[editionLanguage(b)];
       return language ? prefix + language : 'Língua não indicada';
@@ -145,7 +179,7 @@
         : '<div class="empty-state">Não encontrámos livros com estes filtros. Experimente outra seleção ou pesquisa.</div>');
       $$('[data-share-book]', list).forEach(button => button.addEventListener('click', () => share(books.find(b => b.id === button.dataset.shareBook))));
       enhanceAudioPlayers(list);
-      $('#result-count').textContent = `${found.length} ${found.length === 1 ? 'livro' : 'livros'}`;
+      updateTotals(found,Boolean(query || collection || language));
     }
     $('#search').addEventListener('input', render);
     $('#collection').addEventListener('change', render);
