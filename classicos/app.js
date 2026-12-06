@@ -283,9 +283,14 @@
         }
         while (low <= high) {const n = Math.floor((low + high) / 2);const candidate = paragraph(tokens.slice(from,from + n),from > 0,index === 0 && from === 0,meta);prose.append(candidate);if (fits()) {best=n;low=n+1;}else high=n-1;candidate.remove();}
         if (!best) {if (prose.childElementCount) {newPage();continue;}throw new Error('O texto não cabe na página.');}
-        // Keep spaces with the preceding page, retaining every source character.
-        while (from + best < tokens.length && /^\s+$/.test(tokens[from + best].text)) best++;
-        prose.append(paragraph(tokens.slice(from,from + best),from > 0,index === 0 && from === 0,meta));
+        // Keep whitespace on this page only if it still fits. In verse it can add lines.
+        let trailing=best;
+        while (from + trailing < tokens.length && /^\s+$/.test(tokens[from + trailing].text)) trailing++;
+        const fragment=count=>paragraph(tokens.slice(from,from + count),from > 0,index === 0 && from === 0,meta);
+        const block=fragment(trailing);
+        prose.append(block);
+        if(trailing!==best && !fits()) block.replaceWith(fragment(best));
+        else best=trailing;
         from += best; if (from < tokens.length) {newPage();if (pages.length % 16 === 0) await new Promise(resolve => requestAnimationFrame(resolve));}
       }
     }} finally {measure.remove();}
