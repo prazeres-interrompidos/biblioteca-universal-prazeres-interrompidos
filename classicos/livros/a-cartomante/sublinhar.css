@@ -30,3 +30,9 @@
 #pi-marca-toques {display:none;margin:0 0 .35rem}
 @media (pointer:coarse) { #pi-marca-toques { display:inline-flex;align-items:center } }
 #pi-marca-toques[aria-pressed=true] { border-color:#532b35;background:#f0e2e5 }
+
+#pi-marca-ficheiro[hidden] {display:none!important}
+.pi-marca-copia {border-top:1px solid #e7ddd3;margin-top:.45rem;padding-top:.28rem}
+.pi-marca-copia summary {cursor:pointer;min-height:44px;padding:.65rem 0;box-sizing:border-box;font-weight:600}
+.pi-marca-copia[open] {margin-bottom:.55rem}
+.pi-marca-copia p {color:#62554e;font-size:13px}

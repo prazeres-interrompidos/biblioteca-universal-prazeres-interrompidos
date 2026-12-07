@@ -8,6 +8,13 @@
   const status=panel.querySelector('[role=status]');
   const saveButton=panel.querySelector('#pi-marca-guardar'), removeButton=panel.querySelector('#pi-marca-remover'), undoButton=panel.querySelector('#pi-marca-desfazer');
   const touch=panel.querySelector('#pi-marca-toques');
+  const backupBox=panel.querySelector('#pi-marca-copia');
+  const exportButton=panel.querySelector('#pi-marca-exportar');
+  const importButton=panel.querySelector('#pi-marca-importar');
+  const fileInput=panel.querySelector('#pi-marca-ficheiro');
+  const backupFormat='biblioteca-universal/realces', backupVersion=1;
+  const maxBytes=2*1024*1024, maxMarks=20000;
+  let editionKey=null;
   const colors=['amarelo','verde','azul','rosa'];
   const help='Seleciona o texto e escolhe uma cor. Para virar a página, usa as setas.';
   let active=false, loaded=false, choice=null, marks=[], undo=null, frame=0, modelRef, layout, byTouch=false, touchAnchor=null;
@@ -20,6 +27,7 @@
       status.textContent='Este navegador não disponibiliza realces neste leitor.';
       panel.querySelector('.pi-marca-acoes').hidden=true;
       touch.style.display='none';
+      backupBox.hidden=true;
       panel.querySelector('.pi-marca-cores').hidden=true;
     });
     panel.querySelector('#pi-marca-sair').addEventListener('click',()=> {panel.hidden=true;toggle.setAttribute('aria-pressed','false');toggle.focus();});
@@ -139,6 +147,90 @@
     marks=compact;
     persist(add?'Realce guardado neste navegador.':'Realce removido da seleção.');
   }
+  function editionId() {
+    if (editionKey) return editionKey;
+    const book=window.bibliotecaReader?.book;
+    if (book?.id!==bookId || !Array.isArray(book.paragraphs)) return null;
+    // Fingerprint the actual edition, not the current screen or pagination.
+    const bytes=new TextEncoder().encode(JSON.stringify([book.language,book.paragraphs]));
+    let hash=0xcbf29ce484222325n;
+    for(const byte of bytes) hash=BigInt.asUintN(64,(hash^BigInt(byte))*0x100000001b3n);
+    return editionKey='fnv1a64:'+hash.toString(16).padStart(16,'0');
+  }
+  function exportMarks() {
+    const edition=editionId();
+    if(!edition || !loaded){status.textContent='O livro ainda está a abrir. Tenta novamente daqui a instantes.';return;}
+    if(!marks.length){status.textContent='Ainda não há realces para exportar.';return;}
+    const clean=marks.map(({p,a,b,c})=>({p,a,b,c}));
+    const data=JSON.stringify({format:backupFormat,version:backupVersion,book:bookId,edition,marks:clean});
+    let objectURL='';
+    try {
+      objectURL=URL.createObjectURL(new Blob([data],{type:'application/json'}));
+      const link=document.createElement('a');
+      link.href=objectURL;link.download='A-Cartomante-realces.json';
+      document.body.append(link);link.click();link.remove();
+      status.textContent='Transferência pedida. Procura «A-Cartomante-realces.json» nos ficheiros descarregados.';
+    } catch { status.textContent='Não consegui descarregar a cópia neste navegador.'; }
+    finally { if(objectURL) window.setTimeout(()=>URL.revokeObjectURL(objectURL),10000); }
+  }
+  function mergeMarks(incoming) {
+    // When positions overlap, keep every locally saved colour and fill only gaps.
+    const byParagraph=new Map(), incomingByParagraph=new Map();
+    for(const mark of marks) {
+      const row=byParagraph.get(mark.p)||[];
+      row.push(mark);byParagraph.set(mark.p,row);
+    }
+    for(const mark of incoming) {
+      const row=incomingByParagraph.get(mark.p)||[];
+      row.push(mark);incomingByParagraph.set(mark.p,row);
+    }
+    const gaps=[];
+    for(const [p,source] of incomingByParagraph) {
+      const existing=(byParagraph.get(p)||[]).sort((a,b)=>a.a-b.a);
+      let i=0;
+      for(const m of source) {
+        while(i<existing.length && existing[i].b<=m.a)i++;
+        let at=m.a;
+        for(let j=i;j<existing.length&&existing[j].a<m.b&&at<m.b;j++) {
+          const prior=existing[j];
+          if(prior.a>at)gaps.push({p,a:at,b:prior.a,c:m.c});
+          at=Math.max(at,prior.b);
+        }
+        if(at<m.b)gaps.push({p,a:at,b:m.b,c:m.c});
+      }
+    }
+    if(!gaps.length)return null;
+    const combined=[...marks,...gaps].sort((a,b)=>a.p-b.p||a.a-b.a), compact=[];
+    for(const mark of combined) {
+      const prev=compact.at(-1);
+      if(prev&&prev.p===mark.p&&prev.b===mark.a&&prev.c===mark.c)prev.b=mark.b;
+      else compact.push({...mark});
+    }
+    return compact;
+  }
+  async function importMarks(file) {
+    if(!file || !active)return;
+    const version=editionId(), model=mapPages();
+    if(!version || !model || !loaded){status.textContent='O livro ainda está a abrir. Tenta novamente daqui a instantes.';return;}
+    if(file.size>maxBytes){status.textContent='O ficheiro é demasiado grande. Nada foi alterado.';return;}
+    importButton.disabled=true;
+    try {
+      let data;
+      try{data=JSON.parse(await file.text());}catch{status.textContent='Não consegui ler esta cópia. Escolhe o ficheiro JSON exportado pelo leitor.';return;}
+      if(data?.format!==backupFormat || data.version!==backupVersion){status.textContent='Este ficheiro não é uma cópia de realces compatível. Nada foi alterado.';return;}
+      if(data.book!==bookId || data.edition!==version){status.textContent='Esta cópia é de outro livro ou de outra edição. Nada foi alterado.';return;}
+      const validMark=x=>x&&colors.includes(x.c)&&[x.p,x.a,x.b].every(Number.isInteger)&&x.a>=0&&x.a<x.b&&x.b<=model.offsets.get(x.p);
+      if(!Array.isArray(data.marks) || data.marks.length>maxMarks || !data.marks.every(validMark)){status.textContent='A cópia tem posições inválidas. Nada foi alterado.';return;}
+      const incoming=data.marks.map(({p,a,b,c})=>({p,a,b,c})).sort((a,b)=>a.p-b.p||a.a-b.a);
+      if(incoming.some((m,i)=>i>0&&incoming[i-1].p===m.p&&incoming[i-1].b>m.a)){status.textContent='A cópia tem realces sobrepostos inválidos. Nada foi alterado.';return;}
+      if(!active)return;
+      const combined=mergeMarks(incoming);
+      if(!combined){status.textContent='Não há realces novos nesta cópia. Os teus ficaram como estavam.';return;}
+      if(combined.length>maxMarks){status.textContent='O conjunto seria demasiado grande. Nada foi alterado.';return;}
+      undo=marks;marks=combined;
+      persist('Cópia importada. Os teus realces anteriores foram mantidos.');
+    } finally {importButton.disabled=false;}
+  }
   function open() {
     active=true;panel.hidden=false;toggle.setAttribute('aria-pressed','true');stage.closest('.reader-surface').classList.add('pi-marca-ativa');
     if(document.querySelector('#pi-voz-pausa-direta')?.getAttribute('aria-label')==='Pausar leitura')document.querySelector('#pi-voz-pausa-direta').click();
@@ -193,6 +285,12 @@
     status.textContent=byTouch?'Toca na primeira palavra da passagem.':help;
   });
   panel.querySelector('#pi-marca-sair').addEventListener('click',close);
+  exportButton.addEventListener('click',exportMarks);
+  importButton.addEventListener('click',()=>fileInput.click());
+  fileInput.addEventListener('change',()=>{
+    const file=fileInput.files?.[0];fileInput.value='';
+    if(file)importMarks(file).catch(()=>{status.textContent='Não consegui importar a cópia. Nada foi alterado.';});
+  });
   saveButton.addEventListener('click',()=>change(true));
   removeButton.addEventListener('click',()=>change(false));
   undoButton.addEventListener('click',()=>{if(undo){marks=undo;undo=null;persist('Última alteração desfeita.');}});
