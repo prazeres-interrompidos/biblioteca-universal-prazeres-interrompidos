@@ -8,16 +8,16 @@
     "downloads": {
       "pdf": {
         "filename": "A_Cartomante_Machado_de_Assis.pdf",
-        "bytes": 5368841,
-        "sha256": "db9277d6e05c45608e537d60343e4da4e178d8592f774036331cd5c7a0ade60f"
+        "bytes": 5369057,
+        "sha256": "dd3c2ecb3f9862680a52d0fb8d7c5fd875e07ea4a609c80c7cd83d5b338a3fbf"
       },
       "epub": {
         "filename": "A_Cartomante_Machado_de_Assis.epub",
-        "bytes": 2940345,
-        "sha256": "4184cc6024c352de94d8758a918ea7c0aa469c4524531dee3a257de1d0f7f60c"
+        "bytes": 2940381,
+        "sha256": "c36094c051315481433b32c2aeac744c7b83be043299e83d1407d8ba751391b8"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-cartomante-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-cartomante-um-livro-um-conto-20261207/",
     "language": "pt",
     "description": "Conto autónomo em português, a partir da primeira edição de Várias histórias (1896), com a grafia da fonte preservada.",
     "audioTheme": {
@@ -657,16 +657,16 @@
     "downloads": {
       "pdf": {
         "filename": "El_monte_de_las_Animas_Becquer.pdf",
-        "bytes": 5289150,
-        "sha256": "e73d8bd90dbea98a4413d7c1831c11a784a0fbd8c5f26fbee2fd3704368c3176"
+        "bytes": 5288550,
+        "sha256": "203b12dd7db5deebc1883c1e46a3521f21b8d08cd79b847466c0c255a121e61c"
       },
       "epub": {
         "filename": "El_monte_de_las_Animas_Becquer.epub",
-        "bytes": 3154685,
-        "sha256": "25c3dd1db8c989a6d340236e2c61c551cd37c4ea6090868ed660424f25944241"
+        "bytes": 3154719,
+        "sha256": "49fe977a0ecc0a4b29e1721d3662f6aca9db9d9e6e6f23d1c597d1ecb5730dff"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-el-monte-de-las-animas-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-el-monte-de-las-animas-um-livro-um-conto-20261207/",
     "language": "es",
     "description": "Conto integral em espanhol, a partir de Obras escogidas (1912), com a grafia da transcrição do Project Gutenberg preservada.",
     "audioTheme": {
@@ -1221,16 +1221,16 @@
     "downloads": {
       "pdf": {
         "filename": "F_Scott_Fitzgerald_Benjamin_Button.pdf",
-        "bytes": 867287,
-        "sha256": "f51fe79baba63bd172dd5437d5e02b9e1d0ce51bbee56b4a05950bafedadc0ef"
+        "bytes": 867796,
+        "sha256": "78b10f7814e24b2c01ba63bad0007755e1dac6e1b1ce80ab7b08e016870c21b9"
       },
       "epub": {
         "filename": "F_Scott_Fitzgerald_Benjamin_Button.epub",
-        "bytes": 800668,
-        "sha256": "0297e21fb8e049d428692c653230d0fe15099a7cc08e4962f34079290cf24711"
+        "bytes": 800701,
+        "sha256": "68ee0c2c593998585b451263b973338c7a92bc4eb813f7e562e4238ba9bf036e"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-estranho-caso-de-benjamin-button-ficha-20261207/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-estranho-caso-de-benjamin-button-um-livro-um-conto-20261207/",
     "language": "en",
     "description": "O Estranho Caso de Benjamin Button, de F. Scott Fitzgerald. Texto original em inglês. Grafia da fonte preservada.",
     "originalTitle": "O Estranho Caso de Benjamin Button",
@@ -1702,16 +1702,16 @@
     "downloads": {
       "pdf": {
         "filename": "L039_Point_de_lendemain_Vivant_Denon.pdf",
-        "bytes": 871170,
-        "sha256": "c452a7942b89af1e5690acedec60eb112690a83d5854713f5fbd1d9823c9627e"
+        "bytes": 871518,
+        "sha256": "4ac804a3ae4385a69a566e08af87283b173b588ba3cb16b0b7c355ba140dbc67"
       },
       "epub": {
         "filename": "L039_Point_de_lendemain_Vivant_Denon.epub",
-        "bytes": 761591,
-        "sha256": "a5708cfb7bb84011722dfb192a3fae95123ce0ffe49e6472663588599193161a"
+        "bytes": 761621,
+        "sha256": "d003955b7145ada2715cb3a73782ead31deb6f2e9b5937a25238c59cc1f86185"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sem-amanha-ficha-20261207/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sem-amanha-um-livro-um-conto-20261207/",
     "language": "fr",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "Sem Amanhã",
@@ -2071,16 +2071,16 @@
     "downloads": {
       "pdf": {
         "filename": "L067_The_Oval_Portrait_Edgar_Allan_Poe.pdf",
-        "bytes": 647434,
-        "sha256": "aac5ae453833ac98b5588c65d481105cb732c0d60f8a11749030d919cb6637c8"
+        "bytes": 647778,
+        "sha256": "a2a68dc10141f9f8f2a2f5ed71bbabd1e65f9054372a879386e208178b4135e3"
       },
       "epub": {
         "filename": "L067_The_Oval_Portrait_Edgar_Allan_Poe.epub",
-        "bytes": 642552,
-        "sha256": "38f580fb29b569c99362d292842229ab2a8308a0baca7d67ee4da0067537e28a"
+        "bytes": 642582,
+        "sha256": "70a7913e59e6a9b35d5c7932b3fcd4996700ae5bc96eeb54e9df96ff09f1ab0e"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-oval-portrait-ficha-20261207/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-oval-portrait-um-livro-um-conto-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "The Oval Portrait",
@@ -2153,16 +2153,16 @@
     "downloads": {
       "pdf": {
         "filename": "L073_The_Ring_of_Thoth_Arthur_Conan_Doyle.pdf",
-        "bytes": 723711,
-        "sha256": "b8dd8157591d2d67fc362e42e958ee5593408e41ca60f98dba3b9355ca1de4e7"
+        "bytes": 724059,
+        "sha256": "2f9cfb492a25ea7ff86f53440c897a1417901f761867e1d289472bc61142b0b0"
       },
       "epub": {
         "filename": "L073_The_Ring_of_Thoth_Arthur_Conan_Doyle.epub",
-        "bytes": 695862,
-        "sha256": "14360673ed3608c123a9cce7bff756b1e7c27150903fb4133bb81a91c18d8455"
+        "bytes": 695893,
+        "sha256": "c5b84dbc12c83c582125eafdd16b685b8fd52dfec64c5bb93b56d0dd1cd17ce6"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-ring-of-thoth-ficha-20261207/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-ring-of-thoth-um-livro-um-conto-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "O Anel de Thoth",
@@ -2235,16 +2235,16 @@
     "downloads": {
       "pdf": {
         "filename": "L068_Three_Sundays_in_a_Week_Edgar_Allan_Poe.pdf",
-        "bytes": 819180,
-        "sha256": "2f26f724235ef8236bebc561ba09be92120943bc49d2d1f369e42678f40ea2a9"
+        "bytes": 819524,
+        "sha256": "fba8085202e5ba2b86895634e016771842f3e52d74379afd927fc910b084106a"
       },
       "epub": {
         "filename": "L068_Three_Sundays_in_a_Week_Edgar_Allan_Poe.epub",
-        "bytes": 810719,
-        "sha256": "7d2a921d9f97229c9ae624da53b75548afb4a500254e16cbaa32c198794a1bf3"
+        "bytes": 810749,
+        "sha256": "1171e11eede9d231ae907c27b278c6fd2a9ea6a2a3e43c06d05b88b9aa119d18"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-three-sundays-in-a-week-ficha-20261207/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-three-sundays-in-a-week-um-livro-um-conto-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "Three Sundays in a Week",
@@ -2403,13 +2403,13 @@
     "downloads": {
       "pdf": {
         "filename": "Um_poeta_lirico_colecao_contos.pdf",
-        "bytes": 728514,
-        "sha256": "5a6f3f58dc5c4cf8e9cae96a422b733e3cab1789b7e16b8d1177586b1ab92978"
+        "bytes": 729016,
+        "sha256": "bcb4811011406126a394b8e961f9490da4714461e24915a5487f1e90834c8400"
       },
       "epub": {
         "filename": "Um_poeta_lirico_colecao_contos.epub",
-        "bytes": 982727,
-        "sha256": "e1bb7e42ad9a037d13b1072d16f88e90a45f3a96b445741840b4473b5cde79f6"
+        "bytes": 982749,
+        "sha256": "2387451f0215e1a034676056dc5d8e696fe9a238c14af1e5f25cc608127ef7a6"
       }
     },
     "language": "pt-PT",
@@ -2422,7 +2422,7 @@
       "border": "#cfc4b6",
       "track": "#d4c2a9"
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-um-poeta-lirico-ficha-20261207/"
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-um-poeta-lirico-um-livro-um-conto-20261207/"
   },
   {
     "id": "viagens-de-marco-polo",

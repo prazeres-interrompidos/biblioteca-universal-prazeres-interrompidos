@@ -30,7 +30,8 @@
     "library": "Biblioteca Universal",
     "genre": "Conto",
     "publisher": "Prazeres Interrompidos",
-    "dateLabel": "Dezembro de 2026"
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": "Um livro, um conto"
   },
   "technical": [
     "<i>Um poeta lírico</i> · Eça de Queiroz",
@@ -136,5 +137,5 @@
     "track": "#d4c2a9"
   },
   "releaseTag": "classicos-um-poeta-lirico-um-livro-um-conto-20261207",
-  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-um-poeta-lirico-ficha-20261207/"
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-um-poeta-lirico-um-livro-um-conto-20261207/"
 }

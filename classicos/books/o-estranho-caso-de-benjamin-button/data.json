@@ -5,7 +5,7 @@
   "approved": true,
   "approvalDate": "2026-12-05",
   "releaseTag": "classicos-o-estranho-caso-de-benjamin-button-um-livro-um-conto-20261207",
-  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-estranho-caso-de-benjamin-button-ficha-20261207/",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-estranho-caso-de-benjamin-button-um-livro-um-conto-20261207/",
   "title": "The Curious Case of Benjamin Button",
   "originalTitle": "O Estranho Caso de Benjamin Button",
   "author": "F. Scott Fitzgerald",
@@ -36,7 +36,8 @@
     "library": "Biblioteca Universal",
     "genre": "Conto",
     "publisher": "Prazeres Interrompidos",
-    "dateLabel": "Dezembro de 2026"
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": "Um livro, um conto"
   },
   "technical": [
     "<i>The Curious Case of Benjamin Button</i> · F. Scott Fitzgerald",

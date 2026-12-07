@@ -1,0 +1,16 @@
+[
+  {
+    "id": "um-livro-um-conto",
+    "title": "Um livro, um conto",
+    "books": [
+      "a-cartomante",
+      "el-monte-de-las-animas",
+      "o-estranho-caso-de-benjamin-button",
+      "sem-amanha",
+      "the-oval-portrait",
+      "the-ring-of-thoth",
+      "three-sundays-in-a-week",
+      "um-poeta-lirico"
+    ]
+  }
+]

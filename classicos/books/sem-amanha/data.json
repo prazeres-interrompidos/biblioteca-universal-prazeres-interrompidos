@@ -5,7 +5,7 @@
   "approved": true,
   "approvalDate": "2026-12-05",
   "releaseTag": "classicos-sem-amanha-um-livro-um-conto-20261207",
-  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sem-amanha-ficha-20261207/",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sem-amanha-um-livro-um-conto-20261207/",
   "title": "Point de lendemain",
   "originalTitle": "Sem Amanhã",
   "author": "Vivant Denon",
@@ -35,7 +35,8 @@
     "library": "Biblioteca Universal",
     "genre": "Contos",
     "publisher": "Prazeres Interrompidos",
-    "dateLabel": "Dezembro de 2026"
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": "Um livro, um conto"
   },
   "technical": [
     "<i xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\">Point de lendemain</i> · Vivant Denon",

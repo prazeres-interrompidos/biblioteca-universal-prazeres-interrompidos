@@ -6,7 +6,7 @@
   "publicationApproved": true,
   "publishedDate": "2026-12-06",
   "releaseTag": "classicos-a-cartomante-um-livro-um-conto-20261207",
-  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-cartomante-v1/",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-cartomante-um-livro-um-conto-20261207/",
   "title": "A Cartomante",
   "author": "Machado de Assis",
   "collection": "Contos",
@@ -31,7 +31,8 @@
     "author": "Machado de Assis",
     "collection": "Contos",
     "genre": "Conto",
-    "dateLabel": "Dezembro de 2026"
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": "Um livro, um conto"
   },
   "technical": [
     "<b>A Cartomante · Machado de Assis</b>",

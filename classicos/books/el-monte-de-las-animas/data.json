@@ -6,7 +6,7 @@
   "publicationApproved": true,
   "publishedDate": "2026-12-06",
   "releaseTag": "classicos-el-monte-de-las-animas-um-livro-um-conto-20261207",
-  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-el-monte-de-las-animas-v1/",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-el-monte-de-las-animas-um-livro-um-conto-20261207/",
   "title": "El monte de las Ánimas",
   "author": "Gustavo Adolfo Bécquer",
   "shareDescription": "Um conto de Gustavo Adolfo Bécquer, no original espanhol. Leitura online e download gratuito em PDF e EPUB.",
@@ -26,7 +26,8 @@
     "author": "Gustavo Adolfo Bécquer",
     "collection": "Contos",
     "genre": "Conto",
-    "dateLabel": "Dezembro de 2026"
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": "Um livro, um conto"
   },
   "technical": [
     "<b>El monte de las Ánimas · Gustavo Adolfo Bécquer</b>",

@@ -99,7 +99,14 @@
     return esc(text.slice(0,at)) + `<a href="${esc(link.url)}" target="_blank" rel="noopener">${esc(link.label)}</a>` + esc(text.slice(at+link.label.length));
   }
   async function catalog() {
-    const books = await getJSON('catalogo.json');
+    const [books, specialData] = await Promise.all([
+      getJSON('catalogo.json'),
+      getJSON('colecoes-especiais.json').catch(() => []),
+    ]);
+    const specials = new Map((Array.isArray(specialData) ? specialData : [])
+      .filter(s => typeof s.id === 'string' && typeof s.title === 'string' && Array.isArray(s.books))
+      .map(s => [s.id, {title:s.title, books:new Set(s.books)}]));
+    let selectedSpecial = '';
     // Shuffle the unfiltered catalogue once per visit.
     for (let i = books.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
@@ -139,6 +146,25 @@
     const upperFirst = value => value.charAt(0).toLocaleUpperCase('pt-PT') + value.slice(1);
     const collectionFilter = $('#collection');
     const filterSelects = {language: languageFilter, collection: collectionFilter};
+    const specialFilters = document.createElement('div');
+    specialFilters.setAttribute('role','group');
+    specialFilters.setAttribute('aria-label','Coleções especiais');
+    function updateSpecials(base) {
+      const chips = [...specials].map(([key,special]) => {
+        const selected = key === selectedSpecial;
+        const total = base.filter(book => special.books.has(book.id)).length;
+        return `<li><button type="button" class="catalog-total-filter" data-special-key="${esc(key)}" aria-pressed="${selected}"${!selected && !total ? ' disabled' : ''}><span>${esc(special.title)}</span> <b>${total}</b></button></li>`;
+      }).join('');
+      specialFilters.innerHTML = `<div class="catalog-totals-row"><strong>Coleções especiais</strong><ul>${chips}</ul></div>`;
+    }
+    specialFilters.addEventListener('click', event => {
+      const button = event.target.closest('button[data-special-key]');
+      if (!button || button.disabled) return;
+      const key = button.dataset.specialKey;
+      selectedSpecial = selectedSpecial === key ? '' : key;
+      render();
+      $$('button[data-special-key]', specialFilters).find(el => el.dataset.specialKey === key)?.focus({preventScroll:true});
+    });
     function totalsRow(title, items, kind, current) {
       const known = filterSelects[kind]?.options;
       const chips = items.map(([name,total,key]) => {
@@ -162,6 +188,7 @@
         .map(([name,total]) => [name,total,name]);
       breakdown.innerHTML = totalsRow('Por língua da edição',languageItems,'language',language)
         + totalsRow('Por coleção',collections,'collection',collection);
+      if (specials.size) breakdown.append(specialFilters);
     }
     breakdown.addEventListener('click', event => {
       const button = event.target.closest('button[data-filter-kind]');
@@ -186,12 +213,15 @@
       const query = normalize($('#search').value.trim());
       const collection = $('#collection').value;
       const language = languageFilter?.value || '';
-      const ordered = query || collection || language ? booksByAuthor : books;
-      const found = ordered.filter(b =>
+      const ordered = query || collection || language || selectedSpecial ? booksByAuthor : books;
+      const matching = ordered.filter(b =>
         normalize(`${b.title} ${b.originalTitle || ''} ${b.author} ${b.collection}`).includes(query) &&
         (!collection || b.collection === collection) &&
         (!language || editionLanguage(b) === language)
       );
+      const special = specials.get(selectedSpecial);
+      const found = special ? matching.filter(b => special.books.has(b.id)) : matching;
+      if (specials.size) updateSpecials(matching);
       $$('audio',list).forEach(audio => audio.pause());
       list.innerHTML = found.map((b, index) => `<article class="book-card">
         <a class="cover-link" href="${esc(readerUrl(b))}" aria-label="Ler ${esc(b.title)}, de ${esc(b.author)}"><img src="${asset(`books/${b.id}/thumb.jpg`)}" width="420" height="594" alt="Capa de ${esc(b.title)}" ${home && index >= 4 ? 'loading="lazy"' : 'fetchpriority="high"'}></a>
@@ -199,12 +229,12 @@
         ${home ? '' : `<p class="book-description">${catalogDescription(b)}</p>
         <p class="book-facts"><span>${esc(languageText(b, 'Edição em '))}</span><span>${b.pdfPages} páginas em PDF</span><span>Distribuição gratuita</span></p>`}
         <div class="actions"><a class="button primary" href="${esc(readerUrl(b))}">${icon('book')}${home ? 'Ler' : 'Ler o livro'}</a>${downloadButtons(b)}<button class="button quiet" data-share-book="${b.id}">${icon('share')}Partilhar</button></div>
-        ${home ? '<p class="book-language">' + esc(languageText(b, 'Em ')) + '</p>' : `<p class="downloads-note">PDF · ${size(b.downloads.pdf.bytes)} &nbsp; / &nbsp; EPUB · ${size(b.downloads.epub.bytes)}</p>${episodeMarkup(b)}`}</div></article>`).join('') || (language && !query && !collection
+        ${home ? '<p class="book-language">' + esc(languageText(b, 'Em ')) + '</p>' : `<p class="downloads-note">PDF · ${size(b.downloads.pdf.bytes)} &nbsp; / &nbsp; EPUB · ${size(b.downloads.epub.bytes)}</p>${episodeMarkup(b)}`}</div></article>`).join('') || (language && !query && !collection && !selectedSpecial
         ? `<div class="empty-state">Ainda não há edições em ${esc(languageLabels[language])} no catálogo.</div>`
         : '<div class="empty-state">Não encontrámos livros com estes filtros. Experimente outra seleção ou pesquisa.</div>');
       $$('[data-share-book]', list).forEach(button => button.addEventListener('click', () => share(books.find(b => b.id === button.dataset.shareBook))));
       enhanceAudioPlayers(list);
-      updateTotals(found,Boolean(query || collection || language),language,collection);
+      updateTotals(found,Boolean(query || collection || language || selectedSpecial),language,collection);
     }
     $('#search').addEventListener('input', render);
     $('#collection').addEventListener('change', render);
@@ -326,7 +356,7 @@
     const pages = []; pages.contents=[];pages.anchors={};
     function cover(filename, label) {const p = document.createElement('div');p.className = 'page cover-page';p.dataset.density = 'hard';p.innerHTML = `<img src="${asset(`books/${b.id}/${filename}`)}" alt="${label}">`;pages.push(p);}
     cover('cover.jpg',`Capa de ${esc(b.title)}`);
-    const title = makePage('title-page'); $('.page-inner', title).innerHTML = `<div class="library-label">Biblioteca Universal</div><div class="series-label">Coleção ${esc(b.collection)}</div><div class="book-author">${esc(b.author)}</div><h2 class="book-title">${esc(b.title)}</h2><div class="book-genre">${esc(b.titlePage.genre || 'Conto')}</div><div class="title-imprint">Prazeres Interrompidos<br>${esc(b.titlePage.dateLabel)}</div>`;pages.push(title);
+    const title = makePage('title-page'); $('.page-inner', title).innerHTML = `<div class="library-label">Biblioteca Universal</div><div class="series-label">Coleção ${esc(b.collection)}${b.titlePage.specialCollection ? `<br><em lang="pt-PT" style="text-transform:none;letter-spacing:normal">${esc(b.titlePage.specialCollection)}</em>` : ''}</div><div class="book-author">${esc(b.author)}</div><h2 class="book-title">${esc(b.title)}</h2><div class="book-genre">${esc(b.titlePage.genre || 'Conto')}</div><div class="title-imprint">Prazeres Interrompidos<br>${esc(b.titlePage.dateLabel)}</div>`;pages.push(title);
     const technical = makePage('technical-page'); if (b.technical.join('').length>700) technical.classList.add('technical-page-long'); const ti = $('.page-inner',technical); ti.innerHTML = '<h2>Ficha técnica</h2>';b.technical.forEach(html => {const p = document.createElement('p');p.append(safeMarkup(html));ti.append(p);});pages.push(technical);
     const measure = document.createElement('div'); measure.className = 'book'; measure.style.cssText = 'position:fixed;left:-10000px;top:0;width:420px;visibility:hidden;pointer-events:none';document.body.append(measure);
     let active, prose, inner, bodyLimit;
