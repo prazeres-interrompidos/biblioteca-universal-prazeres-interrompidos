@@ -1,7 +1,7 @@
 # Romeo and Juliet — William Shakespeare
 
-Edição aprovada da Biblioteca Universal de Prazeres Interrompidos. Romeu e Julieta, de William Shakespeare. Texto original em inglês. Grafia da fonte preservada. Grafia preservada, capa própria e contracapa sem texto. Distribuição gratuita, sem fins comerciais.
+Revisão da indicação de direitos na ficha técnica. O texto do livro, a capa e a paginação do PDF não foram alterados.
 
 Fonte: https://www.gutenberg.org/ebooks/1513
 
-Leitura online e episódio do podcast: https://prazeres-interrompidos.github.io/biblioteca-universal-prazeres-interrompidos/classicos/livros/romeu-e-julieta/
+Leitura online: https://prazeres-interrompidos.github.io/biblioteca-universal-prazeres-interrompidos/classicos/livros/romeu-e-julieta/

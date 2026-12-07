@@ -5,7 +5,7 @@
   "approved": true,
   "approvalDate": "2026-12-06",
   "publicationApproved": true,
-  "releaseTag": "classicos-a-shropshire-lad-v1",
+  "releaseTag": "classicos-a-shropshire-lad-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-shropshire-lad-v1/",
   "title": "A Shropshire Lad",
   "originalTitle": "O Filho do Carpinteiro — Poemas Escolhidos",
@@ -469,13 +469,13 @@
   "downloads": {
     "pdf": {
       "filename": "L026_A_Shropshire_Lad_A_E_Housman.pdf",
-      "bytes": 780763,
-      "sha256": "d730f7e72f3929629e2621bf256c7739ea372bf390d9c042a929b0336c7209b7"
+      "bytes": 780289,
+      "sha256": "f055584bfd3f5c09f2a87891c8ab0a9c3bd6ff07a9c9c683472fc1f14247bb3e"
     },
     "epub": {
       "filename": "L026_A_Shropshire_Lad_A_E_Housman.epub",
-      "bytes": 682011,
-      "sha256": "540f00b9e512188063ea9dddf5e229c747fcbe8756a8d3fd4502b4581e530227"
+      "bytes": 681900,
+      "sha256": "1210fafc8c0d10661ba6598e0cdcb895bca78945107e20a347e640ed97189eb6"
     }
   },
   "podcastEpisode": {

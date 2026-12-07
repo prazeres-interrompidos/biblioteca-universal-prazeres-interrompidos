@@ -4,7 +4,7 @@
   "editorialCaseId": "L010",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-romeu-e-julieta-v1",
+  "releaseTag": "classicos-romeu-e-julieta-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-romeu-e-julieta-v1/",
   "title": "Romeo and Juliet",
   "originalTitle": "Romeu e Julieta",
@@ -5824,13 +5824,13 @@
   "downloads": {
     "pdf": {
       "filename": "William_Shakespeare_Romeu_e_Julieta.pdf",
-      "bytes": 994934,
-      "sha256": "4fbfad1fc3c2ed0a6422769951dcfdac65bfbde83aa5d0e10bb6fa633457a0cd"
+      "bytes": 994235,
+      "sha256": "a008d0dae6311a2c2901f5655626ae2b2619c86af3e5712e56adeca3ec3deb61"
     },
     "epub": {
       "filename": "William_Shakespeare_Romeu_e_Julieta.epub",
-      "bytes": 751018,
-      "sha256": "8502cacdb0d8ff1f0ad59048706bf8f15d6b68df140fb314ea8bcfc75985bc4c"
+      "bytes": 751321,
+      "sha256": "8714a33d48d56b81375a5b5bf7266ddefb7291031275d9c6b77a2652717e79b1"
     }
   },
   "podcastEpisode": {

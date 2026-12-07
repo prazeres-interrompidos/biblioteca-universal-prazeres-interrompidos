@@ -5,7 +5,7 @@
   "approved": true,
   "approvalDate": "2026-12-06",
   "publicationApproved": true,
-  "releaseTag": "classicos-histoire-des-treize-v1",
+  "releaseTag": "classicos-histoire-des-treize-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-histoire-des-treize-v1/",
   "title": "Histoire des Treize",
   "originalTitle": "História dos Treze: Ferragus; A Duquesa de Langeais; A Menina dos Olhos de Ouro",
@@ -7466,13 +7466,13 @@
   "downloads": {
     "pdf": {
       "filename": "L066_Histoire_des_Treize_Honore_de_Balzac.pdf",
-      "bytes": 1759921,
-      "sha256": "dc59fad85baacdedb81c4040af062b8fecd51fd00c87843e5fd6956284cdfc94"
+      "bytes": 1759412,
+      "sha256": "b7fe2bf3b6bc822746e9f3145e9571a33635e918345be3f0682269c4b9bc7243"
     },
     "epub": {
       "filename": "L066_Histoire_des_Treize_Honore_de_Balzac.epub",
-      "bytes": 1021963,
-      "sha256": "07c68492ec2ebcd46c3f07ca554bacf8842c4561ce29a05a5ba760e7a1ce25a5"
+      "bytes": 1021858,
+      "sha256": "dd89dc637aa12540d89bf76bc57c47d586e9bb6d9c1c78ab4d0bd4d93c360e0c"
     }
   },
   "podcastEpisode": {

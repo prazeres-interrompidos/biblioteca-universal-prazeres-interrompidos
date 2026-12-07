@@ -1,6 +1,6 @@
 # Histoire des Treize — Honoré de Balzac
 
-Edição da Biblioteca Universal de Prazeres Interrompidos. Trilogia em francês, com o prefácio de Balzac: Ferragus, La Duchesse de Langeais e La Fille aux yeux d’or.
+Revisão da indicação de direitos na ficha técnica. O texto do livro, a capa e a paginação do PDF não foram alterados.
 
 Fonte: https://www.gutenberg.org/ebooks/55860
 
