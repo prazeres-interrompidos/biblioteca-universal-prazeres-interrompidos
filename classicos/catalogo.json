@@ -202,16 +202,16 @@
     "downloads": {
       "pdf": {
         "filename": "L026_A_Shropshire_Lad_A_E_Housman.pdf",
-        "bytes": 780763,
-        "sha256": "d730f7e72f3929629e2621bf256c7739ea372bf390d9c042a929b0336c7209b7"
+        "bytes": 780289,
+        "sha256": "f055584bfd3f5c09f2a87891c8ab0a9c3bd6ff07a9c9c683472fc1f14247bb3e"
       },
       "epub": {
         "filename": "L026_A_Shropshire_Lad_A_E_Housman.epub",
-        "bytes": 682011,
-        "sha256": "540f00b9e512188063ea9dddf5e229c747fcbe8756a8d3fd4502b4581e530227"
+        "bytes": 681900,
+        "sha256": "1210fafc8c0d10661ba6598e0cdcb895bca78945107e20a347e640ed97189eb6"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-shropshire-lad-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-shropshire-lad-ficha-20261207/",
     "language": "en",
     "description": "Os 63 poemas de A Shropshire Lad, em inglês, sem a introdução de William Stanley Braithwaite. É uma edição diferente de O Filho do Carpinteiro — Poemas Escolhidos, o livro em português apresentado no episódio.",
     "originalTitle": "O Filho do Carpinteiro — Poemas Escolhidos",
@@ -810,16 +810,16 @@
     "downloads": {
       "pdf": {
         "filename": "L066_Histoire_des_Treize_Honore_de_Balzac.pdf",
-        "bytes": 1759921,
-        "sha256": "dc59fad85baacdedb81c4040af062b8fecd51fd00c87843e5fd6956284cdfc94"
+        "bytes": 1759412,
+        "sha256": "b7fe2bf3b6bc822746e9f3145e9571a33635e918345be3f0682269c4b9bc7243"
       },
       "epub": {
         "filename": "L066_Histoire_des_Treize_Honore_de_Balzac.epub",
-        "bytes": 1021963,
-        "sha256": "07c68492ec2ebcd46c3f07ca554bacf8842c4561ce29a05a5ba760e7a1ce25a5"
+        "bytes": 1021858,
+        "sha256": "dd89dc637aa12540d89bf76bc57c47d586e9bb6d9c1c78ab4d0bd4d93c360e0c"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-histoire-des-treize-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-histoire-des-treize-ficha-20261207/",
     "language": "fr",
     "description": "Trilogia em francês, com o prefácio de Balzac: Ferragus, La Duchesse de Langeais e La Fille aux yeux d’or.",
     "originalTitle": "História dos Treze: Ferragus; A Duquesa de Langeais; A Menina dos Olhos de Ouro",
@@ -1661,16 +1661,16 @@
     "downloads": {
       "pdf": {
         "filename": "William_Shakespeare_Romeu_e_Julieta.pdf",
-        "bytes": 994934,
-        "sha256": "4fbfad1fc3c2ed0a6422769951dcfdac65bfbde83aa5d0e10bb6fa633457a0cd"
+        "bytes": 994235,
+        "sha256": "a008d0dae6311a2c2901f5655626ae2b2619c86af3e5712e56adeca3ec3deb61"
       },
       "epub": {
         "filename": "William_Shakespeare_Romeu_e_Julieta.epub",
-        "bytes": 751018,
-        "sha256": "8502cacdb0d8ff1f0ad59048706bf8f15d6b68df140fb314ea8bcfc75985bc4c"
+        "bytes": 751321,
+        "sha256": "8714a33d48d56b81375a5b5bf7266ddefb7291031275d9c6b77a2652717e79b1"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-romeu-e-julieta-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-romeu-e-julieta-ficha-20261207/",
     "language": "en",
     "description": "Romeu e Julieta, de William Shakespeare. Texto original em inglês. Grafia da fonte preservada.",
     "originalTitle": "Romeu e Julieta",
