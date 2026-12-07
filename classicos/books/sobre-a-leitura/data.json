@@ -4,7 +4,7 @@
   "editorialCaseId": "L045",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-sobre-a-leitura-v1",
+  "releaseTag": "classicos-sobre-a-leitura-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sobre-a-leitura-v1/",
   "title": "Sur la lecture",
   "originalTitle": "Sobre a Leitura",
@@ -382,13 +382,13 @@
   "downloads": {
     "pdf": {
       "filename": "L045_Sur_la_lecture_Marcel_Proust.pdf",
-      "bytes": 880333,
-      "sha256": "bf4fa2cff4060c9ce769066dd0af2cba11d974078c13aeb6cd591f4e71edf5fb"
+      "bytes": 879843,
+      "sha256": "82a231f0bf9376cdc911ee780d1a2db49b06e3a8a8aa816a40d190d6c8918599"
     },
     "epub": {
       "filename": "L045_Sur_la_lecture_Marcel_Proust.epub",
-      "bytes": 747105,
-      "sha256": "4781e78360561a8e12a692a59c484267163ac50394be807a04dcdd8321b2e824"
+      "bytes": 746996,
+      "sha256": "4e2620276ea9b4a9a847ef2be833371a7b674ecdad079430868f1f20bb830fd2"
     }
   },
   "podcastEpisode": {

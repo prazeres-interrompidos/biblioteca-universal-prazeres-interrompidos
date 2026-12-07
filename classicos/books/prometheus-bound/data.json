@@ -4,7 +4,7 @@
   "editorialCaseId": "L069",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-prometheus-bound-v1",
+  "releaseTag": "classicos-prometheus-bound-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-prometheus-bound-v1/",
   "title": "Prometheus Bound",
   "originalTitle": "Prometheus Bound",
@@ -1591,13 +1591,13 @@
   "downloads": {
     "pdf": {
       "filename": "L069_Prometheus_Bound_Esquilo.pdf",
-      "bytes": 723810,
-      "sha256": "db409606bd57dba7d29bc10f0dd051346428269645b7801e79095b93cc7e43b5"
+      "bytes": 723330,
+      "sha256": "ff5cb89d836653cd707d4d2a3658ead1f5f38f6399369937122e0ea5cf1b50e0"
     },
     "epub": {
       "filename": "L069_Prometheus_Bound_Esquilo.epub",
-      "bytes": 631669,
-      "sha256": "2ce1c3f21a7cb0e10c1b6bdf3acc991291b5e941034df05faf2da7118f67fa10"
+      "bytes": 631568,
+      "sha256": "4e8a1bcd6ea8eeb063b05b8e614faf83b3d2d9be5c753e596681f6327c4428cc"
     }
   },
   "podcastEpisode": {

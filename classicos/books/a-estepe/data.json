@@ -4,7 +4,7 @@
   "editorialCaseId": "L051",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-a-estepe-v1",
+  "releaseTag": "classicos-a-estepe-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-estepe-v1/",
   "title": "The Steppe",
   "originalTitle": "A Estepe: História de uma Viagem",
@@ -4069,13 +4069,13 @@
   "downloads": {
     "pdf": {
       "filename": "L051_The_Steppe_Anton_Tchekhov.pdf",
-      "bytes": 970385,
-      "sha256": "c65eb7f280b299be84c51eca912335c85c3d4ebb27e1206e7ff66f65e4bec53c"
+      "bytes": 969920,
+      "sha256": "8d2acfebc9294a28a49ae76411ad853f178c99e8616781a37a97b1aa2fe30f8b"
     },
     "epub": {
       "filename": "L051_The_Steppe_Anton_Tchekhov.epub",
-      "bytes": 721135,
-      "sha256": "3064c745c6ee646cde5c4aaa3e3bde3490a3db911fd55cb139d2a4de298ec281"
+      "bytes": 721030,
+      "sha256": "7135b3e23fcbe500c56349268ed58daf726f8a46d93bd95161846f678dd3655c"
     }
   },
   "podcastEpisode": {

@@ -1,7 +1,7 @@
 # Don Quijote — Miguel de Cervantes
 
-Edição da Biblioteca Universal. O texto segue a transcrição do Project Gutenberg, n.º 2000
+Revisão da indicação de direitos na ficha técnica. O texto do livro, a capa e a paginação do PDF não foram alterados.
 
 Fonte: https://www.gutenberg.org/ebooks/2000
 
-Leitura online e episódio: https://prazeres-interrompidos.github.io/biblioteca-universal-prazeres-interrompidos/classicos/livros/don-quijote/
+Leitura online: https://prazeres-interrompidos.github.io/biblioteca-universal-prazeres-interrompidos/classicos/livros/don-quijote/

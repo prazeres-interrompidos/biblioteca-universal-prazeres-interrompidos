@@ -4,7 +4,7 @@
   "editorialCaseId": "L014",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-a-falencia-v1",
+  "releaseTag": "classicos-a-falencia-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-falencia-v1/",
   "title": "A fallencia",
   "originalTitle": "A Falência",
@@ -15790,13 +15790,13 @@
   "downloads": {
     "pdf": {
       "filename": "Julia_Lopes_de_Almeida_A_Falencia.pdf",
-      "bytes": 1493171,
-      "sha256": "c21f008c6d13d9b2b8532bf9aacef4e1519924d03d51ab6e42485747486017de"
+      "bytes": 1492463,
+      "sha256": "debf663d01480359891b907bb8a23c29e5e47dbb86426fb278cd406511d3c19e"
     },
     "epub": {
       "filename": "Julia_Lopes_de_Almeida_A_Falencia.epub",
-      "bytes": 935393,
-      "sha256": "26054b44e166bd098d2494917ae0dca55d7732a54ab0de8ac1c28b432bce8d72"
+      "bytes": 935661,
+      "sha256": "265b65f3580e93ef1c887fbad458e073cdc33df69f3456b60e8ba4d348345d76"
     }
   },
   "podcastEpisode": {

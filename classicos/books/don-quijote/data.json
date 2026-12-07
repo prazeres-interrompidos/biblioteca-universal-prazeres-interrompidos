@@ -4,7 +4,7 @@
   "editorialCaseId": "L071",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-don-quijote-v1",
+  "releaseTag": "classicos-don-quijote-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-don-quijote-v1/",
   "title": "Don Quijote",
   "originalTitle": "Dom Quixote de la Mancha",
@@ -27296,13 +27296,13 @@
   "downloads": {
     "pdf": {
       "filename": "L071_Don_Quijote_Miguel_de_Cervantes.pdf",
-      "bytes": 3736501,
-      "sha256": "92d57df78a5b34c534d0b1c39d37e8e1327692b022c5ee3c8c8cdfe470aa8a2d"
+      "bytes": 3736188,
+      "sha256": "09555d87806ca2a88c7b7d2f91dc71dcdedcbd949b4df74b54f071ea73ac9645"
     },
     "epub": {
       "filename": "L071_Don_Quijote_Miguel_de_Cervantes.epub",
-      "bytes": 1677698,
-      "sha256": "8638a486a4876128d2eade5525955a5a49634fead5e3aa49cf207836295c1f2f"
+      "bytes": 1677589,
+      "sha256": "7b73558970e7dce3e0b0d5b20df3b7d0ee996e09549fe4f0c8dd3a3b2bd8e36a"
     }
   },
   "podcastEpisode": {

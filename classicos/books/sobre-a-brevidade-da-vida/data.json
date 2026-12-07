@@ -4,7 +4,7 @@
   "editorialCaseId": "L050",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-sobre-a-brevidade-da-vida-v1",
+  "releaseTag": "classicos-sobre-a-brevidade-da-vida-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sobre-a-brevidade-da-vida-v1/",
   "title": "On the Shortness of Life",
   "originalTitle": "Sobre a Brevidade da Vida",
@@ -258,13 +258,13 @@
   "downloads": {
     "pdf": {
       "filename": "L050_On_the_Shortness_of_Life_Seneca.pdf",
-      "bytes": 794194,
-      "sha256": "5d96dfb7703dffc51ab7f8a32f2563de078d3afd5dca90144bee7d6fe193bf55"
+      "bytes": 793731,
+      "sha256": "d29fc83367de88547dc8f2819d73a5b1615f125326fcf1ace0a3b38b8a24f62e"
     },
     "epub": {
       "filename": "L050_On_the_Shortness_of_Life_Seneca.epub",
-      "bytes": 731869,
-      "sha256": "16b4ebfca041299c50d468ed9c95e5046cb4159573cc117ddd9602d709715184"
+      "bytes": 731766,
+      "sha256": "efbc2caa99b8435452065fc89c73a4937ed4a903ac4298e32e939b77e7e5c792"
     }
   },
   "podcastEpisode": {

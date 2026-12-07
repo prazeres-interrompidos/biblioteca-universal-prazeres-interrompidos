@@ -4,7 +4,7 @@
   "editorialCaseId": "L017",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-dom-casmurro-v1",
+  "releaseTag": "classicos-dom-casmurro-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-dom-casmurro-v1/",
   "title": "Dom Casmurro",
   "originalTitle": "Dom Casmurro",
@@ -10686,13 +10686,13 @@
   "downloads": {
     "pdf": {
       "filename": "Machado_de_Assis_Dom_Casmurro.pdf",
-      "bytes": 1383253,
-      "sha256": "319e66664c7d88283c1881c44d4af70e3e723635475336b40b8db9c503c038a7"
+      "bytes": 1382513,
+      "sha256": "4bebcba8fc669260956d92cc69c6fda7dddd9cbbacfa2ab76f592d9ce04965d7"
     },
     "epub": {
       "filename": "Machado_de_Assis_Dom_Casmurro.epub",
-      "bytes": 745188,
-      "sha256": "6d7027954ecc9a3acc788ecd8ae8a9a053ca477586615195bc8eb80d70d8f032"
+      "bytes": 745455,
+      "sha256": "2a5944363176616c4ffb76e734496d2c5cb29f7827dc6174d405fd03ddcd8be4"
     }
   },
   "podcastEpisode": {

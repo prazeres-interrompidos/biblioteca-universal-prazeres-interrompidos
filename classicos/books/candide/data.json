@@ -4,7 +4,7 @@
   "editorialCaseId": "L032",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-candide-v1",
+  "releaseTag": "classicos-candide-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-candide-v1/",
   "title": "Candide, ou l’optimisme",
   "originalTitle": "Cândido ou O Otimismo",
@@ -2361,13 +2361,13 @@
   "downloads": {
     "pdf": {
       "filename": "L032_Candide_ou_loptimisme_Voltaire.pdf",
-      "bytes": 1131251,
-      "sha256": "7866d26e74d21dcfd26b41c182bfe50c6f7e0925fe9452d956919ecfa0193bae"
+      "bytes": 1130781,
+      "sha256": "58808ac89b7382dd4854cb5b218454d365d9b0a18e855cdb3bef35ca29bb0248"
     },
     "epub": {
       "filename": "L032_Candide_ou_loptimisme_Voltaire.epub",
-      "bytes": 882405,
-      "sha256": "bf239c5b1f48a802a93cc7fb9c550c0f5682d2cabb3286d51d5002a430ce2ca4"
+      "bytes": 882294,
+      "sha256": "62e29a00afbae3195cd815a517368b5877afdf849784ebfb4a8bfb5faae1e76b"
     }
   },
   "podcastEpisode": {

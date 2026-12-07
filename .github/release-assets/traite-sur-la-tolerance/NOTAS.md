@@ -1,6 +1,6 @@
 # Traité sur la tolérance — Voltaire
 
-Edição da Biblioteca Universal de Prazeres Interrompidos. Texto francês com as notas históricas. A nota técnica moderna da fonte digital não foi reproduzida.
+Revisão da indicação de direitos na ficha técnica. O texto do livro, a capa e a paginação do PDF não foram alterados.
 
 Fonte: https://www.gutenberg.org/ebooks/42131
 

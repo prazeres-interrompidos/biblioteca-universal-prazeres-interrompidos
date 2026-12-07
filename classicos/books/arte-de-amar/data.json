@@ -4,7 +4,7 @@
   "editorialCaseId": "L001",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-arte-de-amar-v1",
+  "releaseTag": "classicos-arte-de-amar-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-arte-de-amar-v1/",
   "title": "Ars Amatoria; or, The Art of Love",
   "originalTitle": "Arte de Amar",
@@ -3051,13 +3051,13 @@
   "downloads": {
     "pdf": {
       "filename": "Ovidio_Ars_Amatoria.pdf",
-      "bytes": 1433218,
-      "sha256": "c17d10cba9a48ef57c9fdb30f9df9225971464e0db5874aaa4e7eb000f0f939b"
+      "bytes": 1432729,
+      "sha256": "cf78fbf0296f77b24fa494cbfdceb3237f744ab67f2edbcfca2e0cdf36411bc7"
     },
     "epub": {
       "filename": "Ovidio_Ars_Amatoria.epub",
-      "bytes": 914753,
-      "sha256": "7bacfe00f71e08f3b8543dc177c3c5d50bb954eccd4c32276c0b4472c9c6329c"
+      "bytes": 914957,
+      "sha256": "d561ceda957d96efb5d85cf28a71b47793263d4061183c93cd1b5abfd564638a"
     }
   },
   "podcastEpisode": {

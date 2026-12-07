@@ -4,7 +4,7 @@
   "editorialCaseId": "L006",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-o-misterio-da-estrada-de-sintra-v1",
+  "releaseTag": "classicos-o-misterio-da-estrada-de-sintra-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-misterio-da-estrada-de-sintra-v1/",
   "title": "O Mysterio da Estrada de Cintra",
   "originalTitle": "O Mistério da Estrada de Sintra",
@@ -10562,13 +10562,13 @@
   "downloads": {
     "pdf": {
       "filename": "Eca_Ramalho_Misterio_Estrada_Sintra.pdf",
-      "bytes": 1363181,
-      "sha256": "42ba2b7f8ee8570920d7d8b8c9f47bcb77064dcb00a8b98d19c101ebc11fcec9"
+      "bytes": 1362452,
+      "sha256": "290563d9e9db8e597905aff3ca653888decfec123f1d5cf12a5a84e3065a00aa"
     },
     "epub": {
       "filename": "Eca_Ramalho_Misterio_Estrada_Sintra.epub",
-      "bytes": 849179,
-      "sha256": "04c11604e0cee926bf0be0a69541a10e4a1065aa357cc7c009553176bb0b5308"
+      "bytes": 849476,
+      "sha256": "b4cb78a6051bc9d54769344e16537db288b5dc7c06c39de7433f32c2e2ec0bc6"
     }
   },
   "podcastEpisode": {

@@ -4,7 +4,7 @@
   "editorialCaseId": "L070",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-contes-du-jour-et-de-la-nuit-v1",
+  "releaseTag": "classicos-contes-du-jour-et-de-la-nuit-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-contes-du-jour-et-de-la-nuit-v1/",
   "title": "Contes du jour et de la nuit",
   "originalTitle": "Contos Escolhidos",
@@ -8468,13 +8468,13 @@
   "downloads": {
     "pdf": {
       "filename": "L070_Contes_du_jour_et_de_la_nuit_Guy_de_Maupassant.pdf",
-      "bytes": 1164911,
-      "sha256": "9ffb647608d790507f066800998d1a4f281c54f61c71df14cbfacc0eb3176708"
+      "bytes": 1164413,
+      "sha256": "d9b068eff73d43dc024529fe1e3987cdfd6747019be9ba856335d1bc3b6609d7"
     },
     "epub": {
       "filename": "L070_Contes_du_jour_et_de_la_nuit_Guy_de_Maupassant.epub",
-      "bytes": 898897,
-      "sha256": "0b74606a508f44823ce5ca9cffc4cccec4f790db60fa16448d460d788d748fbf"
+      "bytes": 898787,
+      "sha256": "c584bf5aeebb94daf57c19816731e8313b27d7b103d741d2fb4e0e7fde6126e6"
     }
   },
   "podcastEpisode": {

@@ -4,7 +4,7 @@
   "editorialCaseId": "L072",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-the-virgin-and-the-gipsy-v1",
+  "releaseTag": "classicos-the-virgin-and-the-gipsy-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-virgin-and-the-gipsy-v1/",
   "title": "The Virgin and the Gipsy",
   "originalTitle": "The Virgin and the Gypsy",
@@ -4912,13 +4912,13 @@
   "downloads": {
     "pdf": {
       "filename": "L072_The_Virgin_and_the_Gipsy_D_H_Lawrence.pdf",
-      "bytes": 1087374,
-      "sha256": "52d8c1f579663df4a652d8e78ce0f6e1ffb8af41c77863469200b5aa24053b69"
+      "bytes": 1086877,
+      "sha256": "d0795567ef8de1955eace43eb3e6d7cd871d66b7b0673621a37ed5d74553dbf3"
     },
     "epub": {
       "filename": "L072_The_Virgin_and_the_Gipsy_D_H_Lawrence.epub",
-      "bytes": 859532,
-      "sha256": "55f5811db87c4f0498fb1d64f622bcd615845cbf5731beb6e0290735bb097207"
+      "bytes": 859422,
+      "sha256": "94bdba0e29b7b9006c9b545eab6004817bd379ff74ab2e88ed20d900d4e8f920"
     }
   },
   "podcastEpisode": {

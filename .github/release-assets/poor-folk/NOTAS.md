@@ -1,6 +1,6 @@
 # Poor Folk — Fiódor Dostoiévski
 
-Edição da Biblioteca Universal de Prazeres Interrompidos. Tradução inglesa histórica de C. J. Hogarth.
+Revisão da indicação de direitos na ficha técnica. O texto do livro, a capa e a paginação do PDF não foram alterados.
 
 Fonte: https://www.gutenberg.org/ebooks/2302
 

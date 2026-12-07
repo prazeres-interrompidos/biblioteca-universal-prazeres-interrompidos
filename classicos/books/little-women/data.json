@@ -4,7 +4,7 @@
   "editorialCaseId": "L059",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-little-women-v1",
+  "releaseTag": "classicos-little-women-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-little-women-v1/",
   "title": "Little Women",
   "originalTitle": "Little Women / Mulherzinhas",
@@ -19761,13 +19761,13 @@
   "downloads": {
     "pdf": {
       "filename": "L059_Little_Women_Louisa_May_Alcott.pdf",
-      "bytes": 2252431,
-      "sha256": "7a91bfe90e192bd1d28b02e44d7c294da5bc73a91b3ad488acf5abbf8eb6e186"
+      "bytes": 2251973,
+      "sha256": "17d5c1b5744ec10e975da210ff55cf580f14e7cb9ad9bb41a19f462454ab2bf9"
     },
     "epub": {
       "filename": "L059_Little_Women_Louisa_May_Alcott.epub",
-      "bytes": 1101251,
-      "sha256": "54957ee7be0c87387b677ec93654e348d96102d323598d05ab3246fe766e6222"
+      "bytes": 1101142,
+      "sha256": "aaa149de777eb54ee931a560bae5cdd05023cc3cef7179d1cbb8ff4b5ff11361"
     }
   },
   "podcastEpisode": {

@@ -4,7 +4,7 @@
   "editorialCaseId": "L016",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-quincas-borba-v1",
+  "releaseTag": "classicos-quincas-borba-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-quincas-borba-v1/",
   "title": "Quincas Borba",
   "originalTitle": "Quincas Borba",
@@ -11080,13 +11080,13 @@
   "downloads": {
     "pdf": {
       "filename": "Machado_de_Assis_Quincas_Borba.pdf",
-      "bytes": 1504132,
-      "sha256": "867b9e45afbdcba72ec515fb70ae68e01af2e2ed6fef3fcba369a774a11f8ecb"
+      "bytes": 1503396,
+      "sha256": "39740cea295fd0a7795c3f527f04343dd23e9220b3abae12e74e27ee879eec96"
     },
     "epub": {
       "filename": "Machado_de_Assis_Quincas_Borba.epub",
-      "bytes": 881949,
-      "sha256": "fb6dd042909e1cc787440d1134565a9d3b61a31ecfcd526371d916c3b581b64e"
+      "bytes": 882196,
+      "sha256": "64133e81f165c47f3b575d09206849ed4172127040606564cd23d577b209c102"
     }
   },
   "podcastEpisode": {

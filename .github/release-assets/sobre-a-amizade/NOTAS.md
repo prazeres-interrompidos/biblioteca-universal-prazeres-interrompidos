@@ -1,7 +1,7 @@
 # De Amicitia — Marco Túlio Cícero
 
-Edição aprovada da Biblioteca Universal de Prazeres Interrompidos. Sobre a Amizade, de Marco Túlio Cícero. Tradução inglesa de Andrew P. Peabody. Grafia da fonte preservada. Grafia preservada, capa própria e contracapa sem texto. Distribuição gratuita, sem fins comerciais.
+Revisão da indicação de direitos na ficha técnica. O texto do livro, a capa e a paginação do PDF não foram alterados.
 
 Fonte: https://www.gutenberg.org/ebooks/7491
 
-Leitura online e episódio do podcast: https://prazeres-interrompidos.github.io/biblioteca-universal-prazeres-interrompidos/classicos/livros/sobre-a-amizade/
+Leitura online: https://prazeres-interrompidos.github.io/biblioteca-universal-prazeres-interrompidos/classicos/livros/sobre-a-amizade/

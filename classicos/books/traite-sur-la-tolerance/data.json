@@ -5,7 +5,7 @@
   "approved": true,
   "approvalDate": "2026-12-06",
   "publicationApproved": true,
-  "releaseTag": "classicos-traite-sur-la-tolerance-v1",
+  "releaseTag": "classicos-traite-sur-la-tolerance-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-traite-sur-la-tolerance-v1/",
   "title": "Traité sur la tolérance",
   "originalTitle": "Tratado sobre a Tolerância",
@@ -3041,13 +3041,13 @@
   "downloads": {
     "pdf": {
       "filename": "L046_Traite_sur_la_tolerance_Voltaire.pdf",
-      "bytes": 1269122,
-      "sha256": "68dd4b27b6d91e9320d3b534b4eaafd017a93ecd1abe6f577ce06b74b75335a7"
+      "bytes": 1268626,
+      "sha256": "26ca15b5cd88ff227ff3c3d09696f96146271b89f5cdf3fbad74795c05d75a9d"
     },
     "epub": {
       "filename": "L046_Traite_sur_la_tolerance_Voltaire.epub",
-      "bytes": 940756,
-      "sha256": "c9a8e4b292c3e1cc76d1ea257b054ad330de62772a6aada003518b94de371112"
+      "bytes": 940650,
+      "sha256": "99a399fdf5da47b9c63df9d57c3d260966e1cc85aecbfa60f3e84c0b9f35c41a"
     }
   },
   "podcastEpisode": {

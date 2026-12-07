@@ -4,7 +4,7 @@
   "editorialCaseId": "L076",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-ulysses-v1",
+  "releaseTag": "classicos-ulysses-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-ulysses-v1/",
   "title": "Ulysses",
   "originalTitle": "Ulisses",
@@ -36156,13 +36156,13 @@
   "downloads": {
     "pdf": {
       "filename": "L076_Ulysses_James_Joyce.pdf",
-      "bytes": 2924216,
-      "sha256": "84c2975951c1de2a822eb5f57a53dd62b091f5db08c93c84da03a1245a9da2bd"
+      "bytes": 2923900,
+      "sha256": "ff9469f798b1ab061c18818ce7452664ed636365e4c959aa6bbf7171df75449d"
     },
     "epub": {
       "filename": "L076_Ulysses_James_Joyce.epub",
-      "bytes": 1384513,
-      "sha256": "ce3d3becd4d08a02e153acc38e13be40f409d91d4d5da098096890d0856fbb46"
+      "bytes": 1384403,
+      "sha256": "11d1404853cda00aaac3fa9c03d526b364f5339d1490b13502324fd4056e666c"
     }
   },
   "podcastEpisode": {

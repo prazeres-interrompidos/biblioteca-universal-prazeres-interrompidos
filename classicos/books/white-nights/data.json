@@ -4,7 +4,7 @@
   "editorialCaseId": "L081",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-white-nights-v1",
+  "releaseTag": "classicos-white-nights-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-white-nights-v1/",
   "title": "White Nights",
   "originalTitle": "Noites Brancas",
@@ -1963,13 +1963,13 @@
   "downloads": {
     "pdf": {
       "filename": "L081_White_Nights_Fiodor_Dostoievski.pdf",
-      "bytes": 822795,
-      "sha256": "06a7eba39fc518bda559a730a104c644aa5c1ea43dd06a59d1b6ef28e14799a7"
+      "bytes": 822299,
+      "sha256": "611f10853eb7751a228a915c237ec63157e7fb5cb85523b2811640d87bc6ea79"
     },
     "epub": {
       "filename": "L081_White_Nights_Fiodor_Dostoievski.epub",
-      "bytes": 707687,
-      "sha256": "0433262d17404dee9b2ed70b0ccc36753fb11052c8fa9259bc878e3189b98f8f"
+      "bytes": 707590,
+      "sha256": "dd8158566f5461c2e6a0c8dcf43333836c3e230a9f463810fa8d8fb20f33dff0"
     }
   },
   "podcastEpisode": {

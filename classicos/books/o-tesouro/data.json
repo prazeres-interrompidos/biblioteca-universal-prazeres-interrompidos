@@ -4,7 +4,7 @@
   "editorialCaseId": "L003",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-o-tesouro-v1",
+  "releaseTag": "classicos-o-tesouro-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-tesouro-v1/",
   "title": "The Treasure",
   "originalTitle": "O Tesouro",
@@ -3182,13 +3182,13 @@
   "downloads": {
     "pdf": {
       "filename": "Selma_Lagerlof_O_Tesouro.pdf",
-      "bytes": 901639,
-      "sha256": "a4e41a94f1ca76d4c41e90ca6d839fda2a7824f06b5a848742648a4e777b8c37"
+      "bytes": 901146,
+      "sha256": "b0c5014dda76d352dab973f21aa4e90f3478402e215af1d93313f922ef8ca3d1"
     },
     "epub": {
       "filename": "Selma_Lagerlof_O_Tesouro.epub",
-      "bytes": 725078,
-      "sha256": "1b65c84299c875d0331ebd09414c13dfb39b218ed44fb557a9f03c37a3a488b6"
+      "bytes": 725165,
+      "sha256": "3df259296cdbaabac82deaf401dddd3e4a009753cc7da4f926e6083d7811affd"
     }
   },
   "podcastEpisode": {

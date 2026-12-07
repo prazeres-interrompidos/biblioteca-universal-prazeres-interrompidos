@@ -5,7 +5,7 @@
   "approved": true,
   "approvalDate": "2026-12-06",
   "publicationApproved": true,
-  "releaseTag": "classicos-triste-fim-de-polycarpo-quaresma-v1",
+  "releaseTag": "classicos-triste-fim-de-polycarpo-quaresma-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-triste-fim-de-polycarpo-quaresma-v1/",
   "title": "Triste Fim de Polycarpo Quaresma",
   "originalTitle": "Triste Fim de Policarpo Quaresma",
@@ -10181,13 +10181,13 @@
   "downloads": {
     "pdf": {
       "filename": "L021_Triste_Fim_de_Polycarpo_Quaresma_Lima_Barreto.pdf",
-      "bytes": 1489716,
-      "sha256": "e24bcfe40d7c017ae3e12f016fc66a06df646e2ba66ecac87d5044c680681853"
+      "bytes": 1489239,
+      "sha256": "13f639810ad88492da0d1370c804558971ed89a386c3154e7ed9e13d6881a6ba"
     },
     "epub": {
       "filename": "L021_Triste_Fim_de_Polycarpo_Quaresma_Lima_Barreto.epub",
-      "bytes": 1024183,
-      "sha256": "2acfb068727d98fb6792e97dacec5bfcad83e296a46508e1d6ec0673fd491509"
+      "bytes": 1024075,
+      "sha256": "eea5ebbcd971d53f19a02d040f19505ada41765d48899780db688526720aa619"
     }
   },
   "podcastEpisode": {

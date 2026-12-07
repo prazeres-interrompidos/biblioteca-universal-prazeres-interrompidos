@@ -4,7 +4,7 @@
   "editorialCaseId": "L018",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-alice-no-pais-das-maravilhas-v1",
+  "releaseTag": "classicos-alice-no-pais-das-maravilhas-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-alice-no-pais-das-maravilhas-v1/",
   "title": "Alice’s Adventures in Wonderland",
   "originalTitle": "Alice no País das Maravilhas",
@@ -4204,13 +4204,13 @@
   "downloads": {
     "pdf": {
       "filename": "Lewis_Carroll_Alice_no_Pais_das_Maravilhas.pdf",
-      "bytes": 1007544,
-      "sha256": "f96386ada7bbb730afcd22688cec6275ce0dce1b404f93465525665ab27e2f5b"
+      "bytes": 1006841,
+      "sha256": "df6970abe536b31d3976f250739ddc2fa77f6af9cb9083115d5d20bc0357388e"
     },
     "epub": {
       "filename": "Lewis_Carroll_Alice_no_Pais_das_Maravilhas.epub",
-      "bytes": 831778,
-      "sha256": "fb5a7ac3d522eff15ec0a279d52ff36c09de1107d5e64a7128bdf84f78b5e2c3"
+      "bytes": 831838,
+      "sha256": "c3ae61d818997394aa341ed5d8ade2260ebbb9f34e208e0176a0296c1268c93b"
     }
   },
   "podcastEpisode": {

@@ -5,7 +5,7 @@
   "approved": true,
   "approvalDate": "2026-12-06",
   "publicationApproved": true,
-  "releaseTag": "classicos-monday-or-tuesday-v1",
+  "releaseTag": "classicos-monday-or-tuesday-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-monday-or-tuesday-v1/",
   "title": "Monday or Tuesday",
   "originalTitle": "A Arte da Brevidade: Contos",
@@ -1443,13 +1443,13 @@
   "downloads": {
     "pdf": {
       "filename": "L075_Monday_or_Tuesday_Virginia_Woolf.pdf",
-      "bytes": 887248,
-      "sha256": "282f0f426c3ad608b92656c7e86fc51f2b5166bb2005b1f07f74c240f987ca49"
+      "bytes": 886752,
+      "sha256": "a5b6eaadf08694777488db8319942c245288d66b4ab90988a2f262f3e03a62cc"
     },
     "epub": {
       "filename": "L075_Monday_or_Tuesday_Virginia_Woolf.epub",
-      "bytes": 731447,
-      "sha256": "d6fde0f00ac23a14d75f70cfbc989c8cd6f7e42b3faa714dd9d0bf4897438be4"
+      "bytes": 731339,
+      "sha256": "7372d3c9319f06d18534a76d11d2065583509ac324af5b32760ae3aa18c66545"
     }
   },
   "podcastEpisode": {

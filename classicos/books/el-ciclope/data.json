@@ -5,7 +5,7 @@
   "approved": true,
   "approvalDate": "2026-12-06",
   "publicationApproved": true,
-  "releaseTag": "classicos-el-ciclope-v1",
+  "releaseTag": "classicos-el-ciclope-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-el-ciclope-v1/",
   "title": "El Cíclope",
   "originalTitle": "Cyclops",
@@ -2777,13 +2777,13 @@
   "downloads": {
     "pdf": {
       "filename": "L064_El_Ciclope_Euripides.pdf",
-      "bytes": 755911,
-      "sha256": "cd8550880bbdda399b451da756d1c651749ce4d182a6f8b5b90360c9c0a007bf"
+      "bytes": 755428,
+      "sha256": "d9c2825e91e4f9cf5eacebedf768f8c9576fa0f1f36b9d8758d604a2e47ffa30"
     },
     "epub": {
       "filename": "L064_El_Ciclope_Euripides.epub",
-      "bytes": 698585,
-      "sha256": "aebadc2b4629a620e6e358f5c4543ca221a3a0d7da677b34e385577a1b36b069"
+      "bytes": 698489,
+      "sha256": "09eaf4efc681d964bc6f248a9104a477b5e4ab5e7081151cceadccce8c8e3efc"
     }
   },
   "podcastEpisode": {

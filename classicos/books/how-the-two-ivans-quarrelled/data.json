@@ -5,7 +5,7 @@
   "approved": true,
   "approvalDate": "2026-12-06",
   "publicationApproved": true,
-  "releaseTag": "classicos-how-the-two-ivans-quarrelled-v1",
+  "releaseTag": "classicos-how-the-two-ivans-quarrelled-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-how-the-two-ivans-quarrelled-v1/",
   "title": "How the Two Ivans Quarrelled",
   "originalTitle": "How the Two Ivans Quarrelled",
@@ -1893,13 +1893,13 @@
   "downloads": {
     "pdf": {
       "filename": "L053_How_the_Two_Ivans_Quarrelled_Nikolai_Gogol.pdf",
-      "bytes": 909842,
-      "sha256": "75afe715d24e877ffcb5e2ce450c4ac428e272b8d7ea3c135e85432cd4befd56"
+      "bytes": 909348,
+      "sha256": "215d3a56495c1c2639d83a158c97b60805bacb33fea13a29175b49fc00262332"
     },
     "epub": {
       "filename": "L053_How_the_Two_Ivans_Quarrelled_Nikolai_Gogol.epub",
-      "bytes": 843226,
-      "sha256": "a8920b8c42a5be4a3389b1f2477d16f27f9b4be0e108f4c4516100227c07f1d0"
+      "bytes": 843122,
+      "sha256": "14ab7830aba6a5f54efd9f862625889739c4929a68beb09da18fbcf5e9bf2ba4"
     }
   },
   "podcastEpisode": {

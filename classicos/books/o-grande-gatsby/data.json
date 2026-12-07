@@ -4,7 +4,7 @@
   "editorialCaseId": "L020",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-o-grande-gatsby-v1",
+  "releaseTag": "classicos-o-grande-gatsby-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-grande-gatsby-v1/",
   "title": "The Great Gatsby",
   "originalTitle": "O Grande Gatsby",
@@ -8386,13 +8386,13 @@
   "downloads": {
     "pdf": {
       "filename": "F_Scott_Fitzgerald_O_Grande_Gatsby.pdf",
-      "bytes": 1094410,
-      "sha256": "dbac628694b89065a08b54418b06592da0fe93f8b4577c995da06318e199ccc6"
+      "bytes": 1093701,
+      "sha256": "1477f20c7d9c1660783c5a9bdeaaf2d536e706247e23df836b9e310563ad6cf1"
     },
     "epub": {
       "filename": "F_Scott_Fitzgerald_O_Grande_Gatsby.epub",
-      "bytes": 819147,
-      "sha256": "4951b472b80d43b9af333f2dd32fac75fd6be40837988de1c8203bfdf5bf63cf"
+      "bytes": 819371,
+      "sha256": "a559128639e1f423ddf2073c78febefe8dc75649d90982d10e027f8bd3a3891f"
     }
   },
   "podcastEpisode": {

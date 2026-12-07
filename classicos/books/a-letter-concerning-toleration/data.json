@@ -5,7 +5,7 @@
   "approved": true,
   "approvalDate": "2026-12-06",
   "publicationApproved": true,
-  "releaseTag": "classicos-a-letter-concerning-toleration-v1",
+  "releaseTag": "classicos-a-letter-concerning-toleration-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-letter-concerning-toleration-v1/",
   "title": "A Letter Concerning Toleration",
   "originalTitle": "Carta sobre a Tolerância",
@@ -563,13 +563,13 @@
   "downloads": {
     "pdf": {
       "filename": "L022_A_Letter_Concerning_Toleration_John_Locke.pdf",
-      "bytes": 924415,
-      "sha256": "23dfe8d69b6118047812c30a92febe1d1914109894d80427c2cb77395ee38f25"
+      "bytes": 923930,
+      "sha256": "a444e8ed2c2155136426007a82c707826b0fc2ee5e6eaeef385d8cdefa3932d5"
     },
     "epub": {
       "filename": "L022_A_Letter_Concerning_Toleration_John_Locke.epub",
-      "bytes": 848586,
-      "sha256": "e2232fc319462380af0dad826dbb7b85adf989de9d46037a70e86418b0fd2c5d"
+      "bytes": 848484,
+      "sha256": "d628e3c581af8d234111398f76555408c7879bed7b27c072762bc45a6f083b96"
     }
   },
   "podcastEpisode": {

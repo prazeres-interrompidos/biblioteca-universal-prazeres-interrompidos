@@ -1,6 +1,6 @@
 # Symposium — Platão
 
-Edição da Biblioteca Universal de Prazeres Interrompidos. Tradução e introdução inglesas de Benjamin Jowett, documentadas na edição de Oxford de 1892.
+Revisão da indicação de direitos na ficha técnica. O texto do livro, a capa e a paginação do PDF não foram alterados.
 
 Fonte: https://www.gutenberg.org/ebooks/1600
 

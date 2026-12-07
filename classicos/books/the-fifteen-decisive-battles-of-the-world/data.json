@@ -5,7 +5,7 @@
   "approved": true,
   "approvalDate": "2026-12-06",
   "publicationApproved": true,
-  "releaseTag": "classicos-the-fifteen-decisive-battles-of-the-world-v1",
+  "releaseTag": "classicos-the-fifteen-decisive-battles-of-the-world-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-fifteen-decisive-battles-of-the-world-v1/",
   "title": "The Fifteen Decisive Battles of the World",
   "originalTitle": "Quinze Batalhas Decisivas da Humanidade — De Maratona a Waterloo",
@@ -5998,13 +5998,13 @@
   "downloads": {
     "pdf": {
       "filename": "L043_The_Fifteen_Decisive_Battles_of_the_World_Edward_S_Creasy.pdf",
-      "bytes": 2082745,
-      "sha256": "2ab96040e8d30f2b1b433489d8b5e93e58747e6db78aaa3f84788259a83be114"
+      "bytes": 2082263,
+      "sha256": "352d763abc030395ac7d88586df4c560cbc6c59ca9d598afb4a43b6bb8337ba4"
     },
     "epub": {
       "filename": "L043_The_Fifteen_Decisive_Battles_of_the_World_Edward_S_Creasy.epub",
-      "bytes": 1058743,
-      "sha256": "02f6e9fbedff9dbd507ce7519b670199011cd935a1b20c4c7b6150712053c5c0"
+      "bytes": 1058632,
+      "sha256": "fc86a4ad6f0a053e5a6599c62cb9c084c3c63b30c9282d7d20f23796602e3288"
     }
   },
   "podcastEpisode": {

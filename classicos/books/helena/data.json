@@ -4,7 +4,7 @@
   "editorialCaseId": "L054",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-helena-v1",
+  "releaseTag": "classicos-helena-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-helena-v1/",
   "title": "Helena",
   "originalTitle": "Helen",
@@ -5477,13 +5477,13 @@
   "downloads": {
     "pdf": {
       "filename": "L054_Helena_Euripides.pdf",
-      "bytes": 886001,
-      "sha256": "e0a677ab6c3e6a65b894a106b9445966d50f05afb9d8c4d3c2bec826706b1651"
+      "bytes": 885521,
+      "sha256": "133a23b19f217ea01fef8508ca3d74695044fdf567e3306cfaa0e2775edea576"
     },
     "epub": {
       "filename": "L054_Helena_Euripides.epub",
-      "bytes": 726020,
-      "sha256": "7482a495384911fef721441c9c5b33ebca168da52e5ff61e629ec83f1258d00b"
+      "bytes": 725922,
+      "sha256": "91f624a91a3a759180353f3a915cd5a86b77c13c27facce80da8fa8b01e86f65"
     }
   },
   "podcastEpisode": {

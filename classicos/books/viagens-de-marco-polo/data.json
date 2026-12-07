@@ -4,7 +4,7 @@
   "editorialCaseId": "L035",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-viagens-de-marco-polo-v1",
+  "releaseTag": "classicos-viagens-de-marco-polo-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-viagens-de-marco-polo-v1/",
   "title": "The Travels of Marco Polo",
   "originalTitle": "Viagens",
@@ -151138,13 +151138,13 @@
   "downloads": {
     "pdf": {
       "filename": "L035_The_Travels_of_Marco_Polo_Marco_Polo.pdf",
-      "bytes": 7350525,
-      "sha256": "1f82ff2d112ed7bbff94b1283285f5261591e1c32baf7eb030d17741eb24973a"
+      "bytes": 7350037,
+      "sha256": "91f56ea81291a661d2020bc9cb861485d8a1bd1d66a825e66272cee2bde2b807"
     },
     "epub": {
       "filename": "L035_The_Travels_of_Marco_Polo_Marco_Polo.epub",
-      "bytes": 2925022,
-      "sha256": "ce1472146ff5c0a97e6c0b536d89f8b2160dded65e2d008a2be3516724f755f9"
+      "bytes": 2924916,
+      "sha256": "29e3459167150d92b70bc0f04ce48ad21694aacaefc94f812fd5dfba551ef59b"
     }
   },
   "podcastEpisode": {

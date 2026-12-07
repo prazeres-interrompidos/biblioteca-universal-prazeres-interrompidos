@@ -4,7 +4,7 @@
   "editorialCaseId": "L008",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-o-duelo-v1",
+  "releaseTag": "classicos-o-duelo-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-duelo-v1/",
   "title": "The Duel",
   "originalTitle": "O Duelo",
@@ -5154,13 +5154,13 @@
   "downloads": {
     "pdf": {
       "filename": "Anton_Tchekhov_O_Duelo.pdf",
-      "bytes": 962408,
-      "sha256": "51a0a655f8f67feef9587ac53dabaf447979e0b4699e8536bfd195e37a0ee60a"
+      "bytes": 961943,
+      "sha256": "75d18e1fd04cc1f55ec504fa6e4761afaf2491ce32cc8da54a74c14fb2e6262a"
     },
     "epub": {
       "filename": "Anton_Tchekhov_O_Duelo.epub",
-      "bytes": 673476,
-      "sha256": "d7de332c98ec74f7c34c2bfd1cd8fca6fe12c97f9a01e5e07b976e92b99c3df1"
+      "bytes": 673769,
+      "sha256": "2760e86f908c4b5ff5a42afd3667290b8eeb2ebf3178dfb1691407bb54f4c60f"
     }
   },
   "podcastEpisode": {

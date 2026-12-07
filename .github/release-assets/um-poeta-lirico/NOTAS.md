@@ -1,9 +1,7 @@
-Um poeta lírico, de Eça de Queiroz.
-Biblioteca Universal · Coleção Contos · Prazeres Interrompidos, 2026.
+# Um poeta lírico — Eça de Queiroz
 
-Edição digital gratuita em PDF e EPUB. Texto e grafia da transcrição de origem preservados.
-Fonte: Project Gutenberg, eBook n.º 31347 (Contos, 3.ª edição, 1913).
-Transcrição: Pedro Saborano e Online Distributed Proofreading Team.
-Capa e contracapa: ilustração criada com inteligência artificial.
+Revisão da indicação de direitos na ficha técnica. O texto do livro, a capa e a paginação do PDF não foram alterados.
+
+Fonte: https://www.gutenberg.org/ebooks/31347
 
 Leitura online: https://prazeres-interrompidos.github.io/biblioteca-universal-prazeres-interrompidos/classicos/livros/um-poeta-lirico/

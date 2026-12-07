@@ -4,7 +4,7 @@
   "editorialCaseId": "L074",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-the-kreutzer-sonata-v1",
+  "releaseTag": "classicos-the-kreutzer-sonata-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-kreutzer-sonata-v1/",
   "title": "The Kreutzer Sonata",
   "originalTitle": "The Kreutzer Sonata",
@@ -2824,13 +2824,13 @@
   "downloads": {
     "pdf": {
       "filename": "L074_The_Kreutzer_Sonata_Lev_Tolstoi.pdf",
-      "bytes": 856390,
-      "sha256": "e4f53251bd3f03447e16dbb5993c001bd0814d91214155df4f701ba4c60b48b2"
+      "bytes": 855933,
+      "sha256": "5842acfaff309b307b82309483a79605e17437336b0eca95040a49512e9ff1f3"
     },
     "epub": {
       "filename": "L074_The_Kreutzer_Sonata_Lev_Tolstoi.epub",
-      "bytes": 633345,
-      "sha256": "72bf312bb698fb8383e3768705690afa3a7635418aea52aa47e19cbfa8347dd8"
+      "bytes": 633246,
+      "sha256": "4f5521f798efabb37fab7e95621ea89e5d964e3f94148f9b25672cb8c8d44e0c"
     }
   },
   "podcastEpisode": {

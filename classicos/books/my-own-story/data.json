@@ -4,7 +4,7 @@
   "editorialCaseId": "L061",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-my-own-story-v1",
+  "releaseTag": "classicos-my-own-story-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-my-own-story-v1/",
   "title": "My Own Story",
   "originalTitle": "My Own Story",
@@ -4468,13 +4468,13 @@
   "downloads": {
     "pdf": {
       "filename": "L061_My_Own_Story_Emmeline_Pankhurst.pdf",
-      "bytes": 1530276,
-      "sha256": "1d1c731192d7a858718337c60ffb7c9da653b0fff121c5ac045116c80c147506"
+      "bytes": 1529785,
+      "sha256": "a7c63d185e4b01f882affd191a8a569e422bca463c824cffb8a3a0c124b2b1bf"
     },
     "epub": {
       "filename": "L061_My_Own_Story_Emmeline_Pankhurst.epub",
-      "bytes": 892437,
-      "sha256": "1f3de2950af2a67470fad0fb4b01d3f989c0f18c775f27a44d3d42f129b494d3"
+      "bytes": 892324,
+      "sha256": "ac99926082023d48e59953d793e91de52ad628ba01132d3cf466e9a7749ad742"
     }
   },
   "podcastEpisode": {

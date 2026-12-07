@@ -4,7 +4,7 @@
   "editorialCaseId": "L056",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-consequencias-economicas-da-paz-v1",
+  "releaseTag": "classicos-consequencias-economicas-da-paz-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-consequencias-economicas-da-paz-v1/",
   "title": "The Economic Consequences of the Peace",
   "originalTitle": "The Economic Consequences of the Peace",
@@ -9446,13 +9446,13 @@
   "downloads": {
     "pdf": {
       "filename": "L056_The_Economic_Consequences_of_the_Peace_John_Maynard_Keynes.pdf",
-      "bytes": 1285025,
-      "sha256": "f4b45816893c2908447656367614ccbeb60050bc8387262f18c1cc596df0b859"
+      "bytes": 1284545,
+      "sha256": "ee3f19929b08f78eb8f9ca0c33f046d80932893c5ca2baabab17a0f193e313ba"
     },
     "epub": {
       "filename": "L056_The_Economic_Consequences_of_the_Peace_John_Maynard_Keynes.epub",
-      "bytes": 849006,
-      "sha256": "bb7393c1e92146fa5464bec04d710f9e0e2c027e37896ded8531a8814b92a841"
+      "bytes": 848895,
+      "sha256": "7c04e2c86f59f99eeaf9f6d75f279fd7356ede37709d9369298d93007ab7c1fb"
     }
   },
   "podcastEpisode": {

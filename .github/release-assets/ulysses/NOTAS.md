@@ -1,7 +1,7 @@
 # Ulysses — James Joyce
 
-Edição da Biblioteca Universal. O texto segue a transcrição do Project Gutenberg, n.º 4300, baseada em edições impressas anteriores a 1923.
+Revisão da indicação de direitos na ficha técnica. O texto do livro, a capa e a paginação do PDF não foram alterados.
 
 Fonte: https://www.gutenberg.org/ebooks/4300
 
-Leitura online e episódio: https://prazeres-interrompidos.github.io/biblioteca-universal-prazeres-interrompidos/classicos/livros/ulysses/
+Leitura online: https://prazeres-interrompidos.github.io/biblioteca-universal-prazeres-interrompidos/classicos/livros/ulysses/

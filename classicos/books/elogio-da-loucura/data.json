@@ -4,7 +4,7 @@
   "editorialCaseId": "L015",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-elogio-da-loucura-v1",
+  "releaseTag": "classicos-elogio-da-loucura-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-elogio-da-loucura-v1/",
   "title": "The Praise of Folly",
   "originalTitle": "Elogio da Loucura",
@@ -708,13 +708,13 @@
   "downloads": {
     "pdf": {
       "filename": "Erasmo_Elogio_da_Loucura.pdf",
-      "bytes": 1021434,
-      "sha256": "0903bec157561222c867ccc0842ee5f99355b7cea9e1719e0cad70088b05098a"
+      "bytes": 1020970,
+      "sha256": "d4260e6cbf444997b9cbefa76e1865d4e1297d14cf581f591e280852066288d1"
     },
     "epub": {
       "filename": "Erasmo_Elogio_da_Loucura.epub",
-      "bytes": 795150,
-      "sha256": "3b531af09a271e5c23aa87e8da6fc070aac2e46756be2f7f7ebf3e59f8cc31b4"
+      "bytes": 795291,
+      "sha256": "6d818c61f41dc3a904b18cdfb7de5a8584bfebcbf2c1ad77737d0afc3c4f43c8"
     }
   },
   "podcastEpisode": {

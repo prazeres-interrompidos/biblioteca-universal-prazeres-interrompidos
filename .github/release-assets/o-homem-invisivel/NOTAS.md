@@ -1,7 +1,7 @@
 # The Invisible Man — H. G. Wells
 
-Edição da Biblioteca Universal. Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.
+Revisão da indicação de direitos na ficha técnica. O texto do livro, a capa e a paginação do PDF não foram alterados.
 
 Fonte: https://www.gutenberg.org/ebooks/5230
 
-Leitura online e episódio: https://prazeres-interrompidos.github.io/biblioteca-universal-prazeres-interrompidos/classicos/livros/o-homem-invisivel/
+Leitura online: https://prazeres-interrompidos.github.io/biblioteca-universal-prazeres-interrompidos/classicos/livros/o-homem-invisivel/

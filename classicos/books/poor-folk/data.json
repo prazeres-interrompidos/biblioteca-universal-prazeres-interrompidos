@@ -5,7 +5,7 @@
   "approved": true,
   "approvalDate": "2026-12-06",
   "publicationApproved": true,
-  "releaseTag": "classicos-poor-folk-v1",
+  "releaseTag": "classicos-poor-folk-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-poor-folk-v1/",
   "title": "Poor Folk",
   "originalTitle": "Gente Pobre",
@@ -2249,13 +2249,13 @@
   "downloads": {
     "pdf": {
       "filename": "L055_Poor_Folk_Fiodor_Dostoievski.pdf",
-      "bytes": 1049236,
-      "sha256": "b0a575bc552fd2bac1665612a045f31719946782c5756fc1c33025462d305bb9"
+      "bytes": 1048778,
+      "sha256": "f131d16054a84b12b9c4577f1dc3f3717eadacdb55ea53ebb264112d50ade224"
     },
     "epub": {
       "filename": "L055_Poor_Folk_Fiodor_Dostoievski.epub",
-      "bytes": 695072,
-      "sha256": "f7cf8379ee34c3774899d216cee568ebb2935c238d983a9c96335b82f48e0408"
+      "bytes": 694969,
+      "sha256": "53118f317e142c4e800d4b5674a227f75ee465ac6b480bdac086622263a72bca"
     }
   },
   "podcastEpisode": {

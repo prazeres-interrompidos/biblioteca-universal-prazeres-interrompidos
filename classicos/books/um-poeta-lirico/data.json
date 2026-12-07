@@ -109,13 +109,13 @@
   "downloads": {
     "pdf": {
       "filename": "Um_poeta_lirico_colecao_contos.pdf",
-      "bytes": 729129,
-      "sha256": "8f815d691ae0c216daba404691207ef0b81a0015defae42e43b44a139fbd1cbc"
+      "bytes": 728514,
+      "sha256": "5a6f3f58dc5c4cf8e9cae96a422b733e3cab1789b7e16b8d1177586b1ab92978"
     },
     "epub": {
       "filename": "Um_poeta_lirico_colecao_contos.epub",
-      "bytes": 982827,
-      "sha256": "effa0a4972619d621925ee82678a0aed3b117f6d0278a44753aec9ea64418576"
+      "bytes": 982727,
+      "sha256": "e1bb7e42ad9a037d13b1072d16f88e90a45f3a96b445741840b4473b5cde79f6"
     }
   },
   "provenance": {
@@ -134,5 +134,7 @@
     "muted": "#635848",
     "border": "#cfc4b6",
     "track": "#d4c2a9"
-  }
+  },
+  "releaseTag": "classicos-um-poeta-lirico-ficha-20261207",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-um-poeta-lirico-v1/"
 }

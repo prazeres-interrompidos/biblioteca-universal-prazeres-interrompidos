@@ -4,7 +4,7 @@
   "editorialCaseId": "L065",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-the-poems-of-sappho-v1",
+  "releaseTag": "classicos-the-poems-of-sappho-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-poems-of-sappho-v1/",
   "title": "The Poems of Sappho",
   "originalTitle": "The Poetry of Sappho",
@@ -606,13 +606,13 @@
   "downloads": {
     "pdf": {
       "filename": "L065_The_Poems_of_Sappho_Safo.pdf",
-      "bytes": 835434,
-      "sha256": "94446a2bad18691b7e879e8dbe9d80b0c44ffa4dbddbee6d16d29502bbd53c78"
+      "bytes": 834971,
+      "sha256": "0da1dd60e377ed9b616a0fd5ff3ff9b3c77f6749698b56e391b83cca70701115"
     },
     "epub": {
       "filename": "L065_The_Poems_of_Sappho_Safo.epub",
-      "bytes": 773815,
-      "sha256": "428054c7cea9bd32974e126fd00854c8cd93efbddea70c4945defb70bea05255"
+      "bytes": 773716,
+      "sha256": "052df317509447a3416f24e1136b424db80b33f8d60091e55a751561529d0129"
     }
   },
   "podcastEpisode": {

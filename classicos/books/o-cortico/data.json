@@ -4,7 +4,7 @@
   "editorialCaseId": "L079",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-o-cortico-v1",
+  "releaseTag": "classicos-o-cortico-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-cortico-v1/",
   "title": "O Cortiço",
   "originalTitle": "O Cortiço",
@@ -11539,13 +11539,13 @@
   "downloads": {
     "pdf": {
       "filename": "L079_O_Cortico_Aluisio_Azevedo.pdf",
-      "bytes": 1562859,
-      "sha256": "60e25df89b84470525caf65b334c54ff79f925f13cc28be47f6b827c9cdb7c94"
+      "bytes": 1562380,
+      "sha256": "234b49e96958ff519a2632b461ba905941f1602e9cd990ad51a427337c87f9eb"
     },
     "epub": {
       "filename": "L079_O_Cortico_Aluisio_Azevedo.epub",
-      "bytes": 1004150,
-      "sha256": "26c235866181eda9d529c3130792939c08bd67b03ef70b443a8ba7bd358d30a2"
+      "bytes": 1004039,
+      "sha256": "0228e4800bd7a5bceee447246ee4625642d64f86f2cb37b8991a8cf373b00a38"
     }
   },
   "podcastEpisode": {

@@ -4,7 +4,7 @@
   "editorialCaseId": "L002",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-rei-artur-e-os-seus-cavaleiros-v1",
+  "releaseTag": "classicos-rei-artur-e-os-seus-cavaleiros-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-rei-artur-e-os-seus-cavaleiros-v1/",
   "title": "The Story of King Arthur and His Knights",
   "originalTitle": "A História do Rei Artur e dos Seus Cavaleiros",
@@ -9385,13 +9385,13 @@
   "downloads": {
     "pdf": {
       "filename": "Howard_Pyle_Rei_Artur.pdf",
-      "bytes": 1614809,
-      "sha256": "cd81a99ccf05662da9a0012a1076fb02c373149b7d7860abdc55a922c5a44c79"
+      "bytes": 1614100,
+      "sha256": "d1ba19a4c922445edf9be4ff45ee46f7119a9362b7eb3bfcee74f1dcc9040d28"
     },
     "epub": {
       "filename": "Howard_Pyle_Rei_Artur.epub",
-      "bytes": 901957,
-      "sha256": "013d065013f0b925e9038b62ab0de296566d517fdf7a5ae160dfadc64888f668"
+      "bytes": 902753,
+      "sha256": "3f06863e42dda0a2fe7240ab21e27adcb0466fb86008c8372d88bbe9d22e673e"
     }
   },
   "podcastEpisode": {

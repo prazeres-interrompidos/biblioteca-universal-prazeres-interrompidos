@@ -5,7 +5,7 @@
   "approved": true,
   "approvalDate": "2026-12-06",
   "publicationApproved": true,
-  "releaseTag": "classicos-niels-lyhne-v1",
+  "releaseTag": "classicos-niels-lyhne-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-niels-lyhne-v1/",
   "title": "Niels Lyhne",
   "originalTitle": "Niels Lyhne",
@@ -4996,13 +4996,13 @@
   "downloads": {
     "pdf": {
       "filename": "L038_Niels_Lyhne_Jens_Peter_Jacobsen.pdf",
-      "bytes": 1217924,
-      "sha256": "2aebc457e9d828fce9bb4caf036ba8e7efa4b506840b509fad1df616b02fb072"
+      "bytes": 1217436,
+      "sha256": "ae7dd27fb0e5186d39feafc38ececc8721776c76393c6ea409fc76ea06be8f72"
     },
     "epub": {
       "filename": "L038_Niels_Lyhne_Jens_Peter_Jacobsen.epub",
-      "bytes": 750970,
-      "sha256": "1ccd178ff12c053b400853949ba58bd0603979824a0aa6ba90c5b1b2aa57655b"
+      "bytes": 750867,
+      "sha256": "2452252940f17400a47ba361b54d573a9fe2368899b029d5a0c1dc1f8450ac82"
     }
   },
   "podcastEpisode": {

@@ -1,6 +1,6 @@
 # A Letter Concerning Toleration — John Locke
 
-Edição da Biblioteca Universal de Prazeres Interrompidos. Tradução inglesa de William Popple, publicada em Londres em 1689; transcrição EEBO-TCP A48884.
+Revisão da indicação de direitos na ficha técnica. O texto do livro, a capa e a paginação do PDF não foram alterados.
 
 Fonte: https://github.com/textcreationpartnership/A48884
 

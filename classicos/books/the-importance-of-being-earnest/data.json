@@ -4,7 +4,7 @@
   "editorialCaseId": "L062",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-the-importance-of-being-earnest-v1",
+  "releaseTag": "classicos-the-importance-of-being-earnest-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-importance-of-being-earnest-v1/",
   "title": "The Importance of Being Earnest",
   "originalTitle": "The Importance of Being Earnest",
@@ -4882,13 +4882,13 @@
   "downloads": {
     "pdf": {
       "filename": "L062_The_Importance_of_Being_Earnest_Oscar_Wilde.pdf",
-      "bytes": 1008656,
-      "sha256": "c436d3f4f2070ce67b8e3f48804232318d888cd6ed5c02c071e3dcdade78d7a5"
+      "bytes": 1008183,
+      "sha256": "d7ac9c6a0f04414847839c0db9ec7d01d068de02241ee61357ad3d8971d7ca74"
     },
     "epub": {
       "filename": "L062_The_Importance_of_Being_Earnest_Oscar_Wilde.epub",
-      "bytes": 800491,
-      "sha256": "9590922fd1d6090ed88f743806ee391b91e4d5f906c0b566b4cbd2829867e45d"
+      "bytes": 800384,
+      "sha256": "f6d4cb866723b7b7cd1491a78b004a86c7e29f6426d073b76ff4e7121c41f3dd"
     }
   },
   "podcastEpisode": {

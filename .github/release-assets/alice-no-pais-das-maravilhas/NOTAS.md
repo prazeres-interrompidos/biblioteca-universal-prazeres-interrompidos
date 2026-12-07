@@ -1,7 +1,7 @@
 # Alice’s Adventures in Wonderland — Lewis Carroll
 
-Edição aprovada da Biblioteca Universal de Prazeres Interrompidos. Alice no País das Maravilhas, de Lewis Carroll. Texto original em inglês. Grafia da fonte preservada. Grafia preservada, capa própria e contracapa sem texto. Distribuição gratuita, sem fins comerciais.
+Revisão da indicação de direitos na ficha técnica. O texto do livro, a capa e a paginação do PDF não foram alterados.
 
 Fonte: https://www.gutenberg.org/ebooks/11
 
-Leitura online e episódio do podcast: https://prazeres-interrompidos.github.io/biblioteca-universal-prazeres-interrompidos/classicos/livros/alice-no-pais-das-maravilhas/
+Leitura online: https://prazeres-interrompidos.github.io/biblioteca-universal-prazeres-interrompidos/classicos/livros/alice-no-pais-das-maravilhas/

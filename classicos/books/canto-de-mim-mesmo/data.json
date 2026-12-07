@@ -4,7 +4,7 @@
   "editorialCaseId": "L012",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-canto-de-mim-mesmo-v1",
+  "releaseTag": "classicos-canto-de-mim-mesmo-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-canto-de-mim-mesmo-v1/",
   "title": "Song of Myself",
   "originalTitle": "Canto de Mim Mesmo",
@@ -91,13 +91,13 @@
   "downloads": {
     "pdf": {
       "filename": "Walt_Whitman_Canto_de_Mim_Mesmo.pdf",
-      "bytes": 876923,
-      "sha256": "243108ad798ecc77181b4cc1dfaa89e017deedcc050d94ad055f2e355a9a31a7"
+      "bytes": 876222,
+      "sha256": "8bc1d21684716abf1936930f20f8f89b1c6fbb94b1a5cc523df5a355a55aea84"
     },
     "epub": {
       "filename": "Walt_Whitman_Canto_de_Mim_Mesmo.epub",
-      "bytes": 799172,
-      "sha256": "18fc14903fe29ce34b1bfdd47dc95ecf553382848ee5e63d8980f5cba1606bf7"
+      "bytes": 799188,
+      "sha256": "c7fefd52169bf351158e42380c18aebf13f5be0c25b75d151da241541142945b"
     }
   },
   "podcastEpisode": {

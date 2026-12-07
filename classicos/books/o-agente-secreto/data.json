@@ -4,7 +4,7 @@
   "editorialCaseId": "L030",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-o-agente-secreto-v1",
+  "releaseTag": "classicos-o-agente-secreto-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-agente-secreto-v1/",
   "title": "The Secret Agent",
   "originalTitle": "O Agente Secreto",
@@ -8274,13 +8274,13 @@
   "downloads": {
     "pdf": {
       "filename": "L030_The_Secret_Agent_Joseph_Conrad.pdf",
-      "bytes": 1412007,
-      "sha256": "a28e71c1824a340e6d70eaeb67ed7bea9beccf0fbbec26d035001b785ed4c433"
+      "bytes": 1411533,
+      "sha256": "7b0f6372de50542e51912d0f546e8a49be4a62e7b98d3bd338ff2a2863402b77"
     },
     "epub": {
       "filename": "L030_The_Secret_Agent_Joseph_Conrad.epub",
-      "bytes": 809305,
-      "sha256": "3fceb73dfc254915b158828635e19819f9388c43073e9526c3d8d4012b06ab3a"
+      "bytes": 809195,
+      "sha256": "a8921f0370486810b7f4ba55934f59f874c67a6357d2cb5dd4c4dac1af5fb39f"
     }
   },
   "podcastEpisode": {

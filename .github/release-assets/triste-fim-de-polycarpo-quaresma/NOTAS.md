@@ -1,6 +1,6 @@
 # Triste Fim de Polycarpo Quaresma — Lima Barreto
 
-Edição da Biblioteca Universal de Prazeres Interrompidos. Texto português da edição de 1915.
+Revisão da indicação de direitos na ficha técnica. O texto do livro, a capa e a paginação do PDF não foram alterados.
 
 Fonte: https://www.gutenberg.org/ebooks/67535
 

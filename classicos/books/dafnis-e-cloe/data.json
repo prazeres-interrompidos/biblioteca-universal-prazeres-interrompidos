@@ -4,7 +4,7 @@
   "editorialCaseId": "L005",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-dafnis-e-cloe-v1",
+  "releaseTag": "classicos-dafnis-e-cloe-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-dafnis-e-cloe-v1/",
   "title": "Daphnis et Chloé",
   "originalTitle": "Dáfnis e Cloé",
@@ -2120,13 +2120,13 @@
   "downloads": {
     "pdf": {
       "filename": "Longo_Dafnis_e_Cloe.pdf",
-      "bytes": 1084735,
-      "sha256": "24f6c29e5afce8adf7591e3113d780425a11cc639e1f31cd45ce506c33910ff7"
+      "bytes": 1084263,
+      "sha256": "88d11df59ac2a21208f327bf26593e2ede364ab55bbc1798ab9c5a741cca4c9d"
     },
     "epub": {
       "filename": "Longo_Dafnis_e_Cloe.epub",
-      "bytes": 913757,
-      "sha256": "4837dedeffb2d5d602fcc43e28587224bafbaa573b1d490c71dfab448971fbd5"
+      "bytes": 913839,
+      "sha256": "41864b81b27d2286fd2c3e6181628b1b7cb63ce3794cbabbc5d73bdbbdb6b298"
     }
   },
   "podcastEpisode": {

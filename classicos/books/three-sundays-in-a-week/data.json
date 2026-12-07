@@ -4,7 +4,7 @@
   "editorialCaseId": "L068",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-three-sundays-in-a-week-v1",
+  "releaseTag": "classicos-three-sundays-in-a-week-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-three-sundays-in-a-week-v1/",
   "title": "Three Sundays in a Week",
   "originalTitle": "Three Sundays in a Week",
@@ -297,13 +297,13 @@
   "downloads": {
     "pdf": {
       "filename": "L068_Three_Sundays_in_a_Week_Edgar_Allan_Poe.pdf",
-      "bytes": 819652,
-      "sha256": "9f554781000d84ad563003de879992321fa7897f9d8632a3a258e76ddd2d11b1"
+      "bytes": 819180,
+      "sha256": "2f26f724235ef8236bebc561ba09be92120943bc49d2d1f369e42678f40ea2a9"
     },
     "epub": {
       "filename": "L068_Three_Sundays_in_a_Week_Edgar_Allan_Poe.epub",
-      "bytes": 810827,
-      "sha256": "447bf38bd4e5b3f57775e6fc869d528b80a44bbfaf375ba6dd4bebc6c89a2cba"
+      "bytes": 810719,
+      "sha256": "7d2a921d9f97229c9ae624da53b75548afb4a500254e16cbaa32c198794a1bf3"
     }
   },
   "podcastEpisode": {

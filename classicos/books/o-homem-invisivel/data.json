@@ -4,7 +4,7 @@
   "editorialCaseId": "L052",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-o-homem-invisivel-v1",
+  "releaseTag": "classicos-o-homem-invisivel-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-homem-invisivel-v1/",
   "title": "The Invisible Man",
   "originalTitle": "O Homem Invisível",
@@ -6050,13 +6050,13 @@
   "downloads": {
     "pdf": {
       "filename": "L052_The_Invisible_Man_H_G_Wells.pdf",
-      "bytes": 1175506,
-      "sha256": "4bbb8badea5450d2bb73785f5b44618b2acfd1ebacda3ecc0ed8e5c5917928f2"
+      "bytes": 1175034,
+      "sha256": "de94867ce611cffa40e355953eaa5c46262a4eb96101be3dfc79c6f0b63eb197"
     },
     "epub": {
       "filename": "L052_The_Invisible_Man_H_G_Wells.epub",
-      "bytes": 824716,
-      "sha256": "c9f3b4f3c51dead82e505dbc1f9aab94acdbf460daada13c32e137f79ad47930"
+      "bytes": 824605,
+      "sha256": "0af305eabba64746cf430292220c4a0666c6c8a9d983ea71d1183d40fae3420e"
     }
   },
   "podcastEpisode": {

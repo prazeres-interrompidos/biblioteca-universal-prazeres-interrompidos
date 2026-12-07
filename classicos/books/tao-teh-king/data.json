@@ -4,7 +4,7 @@
   "editorialCaseId": "L027",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-tao-teh-king-v1",
+  "releaseTag": "classicos-tao-teh-king-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-tao-teh-king-v1/",
   "title": "The Tao Teh King",
   "originalTitle": "O Livro das Cinco Mil Palavras",
@@ -1578,13 +1578,13 @@
   "downloads": {
     "pdf": {
       "filename": "L027_The_Tao_Teh_King_Lao_Tse.pdf",
-      "bytes": 784547,
-      "sha256": "433eb9603ea5213f7276ab55e41641ed18828b0fa8f1e6af1f552821ee89a288"
+      "bytes": 784084,
+      "sha256": "442e774be5c18d64443621b599296a15f589d2ed3c5b962fe89ad286dc50e489"
     },
     "epub": {
       "filename": "L027_The_Tao_Teh_King_Lao_Tse.epub",
-      "bytes": 629453,
-      "sha256": "4a7ab18b92da99f6f07012eca7c250db0b9cf2ade729192e3e082e308a8d9b38"
+      "bytes": 629348,
+      "sha256": "5bf6d2b6cf04c3383f81f1cbce8d9cf3df9242cf17f825606bec2705fbb8a1ea"
     }
   },
   "podcastEpisode": {

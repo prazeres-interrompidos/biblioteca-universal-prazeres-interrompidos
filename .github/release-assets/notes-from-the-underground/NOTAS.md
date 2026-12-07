@@ -1,6 +1,6 @@
 # Notes from the Underground — Fiódor Dostoiévski
 
-Edição da Biblioteca Universal de Prazeres Interrompidos. Tradução inglesa de Constance Garnett, publicada em 1918.
+Revisão da indicação de direitos na ficha técnica. O texto do livro, a capa e a paginação do PDF não foram alterados.
 
 Fonte: https://www.gutenberg.org/ebooks/600
 

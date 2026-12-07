@@ -5,7 +5,7 @@
   "approved": true,
   "approvalDate": "2026-12-06",
   "publicationApproved": true,
-  "releaseTag": "classicos-symposium-v1",
+  "releaseTag": "classicos-symposium-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-symposium-v1/",
   "title": "Symposium",
   "originalTitle": "O Banquete",
@@ -1297,13 +1297,13 @@
   "downloads": {
     "pdf": {
       "filename": "L044_Symposium_Platao.pdf",
-      "bytes": 989320,
-      "sha256": "499e857fd981ad5fda611533a0779002475a66441542055db09b96cc10d67486"
+      "bytes": 988862,
+      "sha256": "16fc365b695112164283d64e6296d52d547f9aec60a86bf3d5c6eb2b7b9d1d73"
     },
     "epub": {
       "filename": "L044_Symposium_Platao.epub",
-      "bytes": 801766,
-      "sha256": "652d1b47e5ae47f39f6538e618160aecd44ce64fbb2be84978a892e970cd3f46"
+      "bytes": 801663,
+      "sha256": "da5365d60f7ebe7e2ae7481d01892e8cba78af1a3bc40092a9ec37c6dc5f03a4"
     }
   },
   "podcastEpisode": {

@@ -4,7 +4,7 @@
   "editorialCaseId": "L009",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-robin-dos-bosques-v1",
+  "releaseTag": "classicos-robin-dos-bosques-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-robin-dos-bosques-v1/",
   "title": "The Merry Adventures of Robin Hood",
   "originalTitle": "As Aventuras de Robin dos Bosques",
@@ -8577,13 +8577,13 @@
   "downloads": {
     "pdf": {
       "filename": "Howard_Pyle_Robin_dos_Bosques.pdf",
-      "bytes": 1605399,
-      "sha256": "b7ced84e97a8b3c3ae688d6b6f8fca12054d4ead81ba8888ff5835e22638c0a6"
+      "bytes": 1604691,
+      "sha256": "e5041f4ca0b3b6448e152fadea9bbc49db3d7cd27a0a35ebc6aa92634ffecdb4"
     },
     "epub": {
       "filename": "Howard_Pyle_Robin_dos_Bosques.epub",
-      "bytes": 1073084,
-      "sha256": "9aef9f637078a97516c4e6b9b890c5d7f7c2231787c4261a8eceda7f22cf384e"
+      "bytes": 1073662,
+      "sha256": "e84c56e98c3f9d86c9391b33cc2a166235608a6c2eaadd1d94fc59cf41d82274"
     }
   },
   "podcastEpisode": {

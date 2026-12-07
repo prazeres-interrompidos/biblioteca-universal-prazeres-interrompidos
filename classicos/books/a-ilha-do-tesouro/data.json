@@ -4,7 +4,7 @@
   "editorialCaseId": "L011",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-a-ilha-do-tesouro-v1",
+  "releaseTag": "classicos-a-ilha-do-tesouro-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-ilha-do-tesouro-v1/",
   "title": "Treasure Island",
   "originalTitle": "A Ilha do Tesouro",
@@ -7742,13 +7742,13 @@
   "downloads": {
     "pdf": {
       "filename": "Robert_Louis_Stevenson_A_Ilha_do_Tesouro.pdf",
-      "bytes": 1425751,
-      "sha256": "fcb5d8e86ba297029d6e7b5aed000df2f74c8c8a73ae462784d2dc2dc095bf8b"
+      "bytes": 1425060,
+      "sha256": "ba380e7c65be6670c524ea88b39568a8fc371eecad69e5c9050d4816c43a5d9f"
     },
     "epub": {
       "filename": "Robert_Louis_Stevenson_A_Ilha_do_Tesouro.epub",
-      "bytes": 918133,
-      "sha256": "45f15444db4107264ccda286398b6146da5327034b44e4afe2e5843c72cc8ff8"
+      "bytes": 918469,
+      "sha256": "86704edbfccf1ed96d4e9c2d2e3b932c99beab1515b07f9be6f4b77e36e313dc"
     }
   },
   "podcastEpisode": {

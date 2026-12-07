@@ -1,6 +1,6 @@
 # Niels Lyhne — Jens Peter Jacobsen
 
-Edição da Biblioteca Universal de Prazeres Interrompidos. Tradução e introdução inglesas de Hanna Astrup Larsen, 1919.
+Revisão da indicação de direitos na ficha técnica. O texto do livro, a capa e a paginação do PDF não foram alterados.
 
 Fonte: https://www.gutenberg.org/ebooks/55389
 

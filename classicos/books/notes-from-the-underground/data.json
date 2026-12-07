@@ -5,7 +5,7 @@
   "approved": true,
   "approvalDate": "2026-12-06",
   "publicationApproved": true,
-  "releaseTag": "classicos-notes-from-the-underground-v1",
+  "releaseTag": "classicos-notes-from-the-underground-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-notes-from-the-underground-v1/",
   "title": "Notes from the Underground",
   "originalTitle": "Memórias do Subterrâneo",
@@ -2897,13 +2897,13 @@
   "downloads": {
     "pdf": {
       "filename": "L077_Notes_from_the_Underground_Fiodor_Dostoievski.pdf",
-      "bytes": 870093,
-      "sha256": "c0817ce9fd033cad1d0a22e7c97dd26c27a29892c03ee55a57a263fdae0ecd3d"
+      "bytes": 869633,
+      "sha256": "f78c74af36dc22c7a92cec72988fa266692df18ff08d0c98a32f9e91f1bd3df8"
     },
     "epub": {
       "filename": "L077_Notes_from_the_Underground_Fiodor_Dostoievski.epub",
-      "bytes": 554794,
-      "sha256": "5852cc6732611dcdf5c932026b0f6170a45073875e2da4f20d9653372c306761"
+      "bytes": 554687,
+      "sha256": "13e13f385ea68207cf5281936d682e223034a8af42ec0d07389a2957343b6e6c"
     }
   },
   "podcastEpisode": {

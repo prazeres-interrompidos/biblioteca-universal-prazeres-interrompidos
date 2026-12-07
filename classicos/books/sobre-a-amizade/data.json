@@ -4,7 +4,7 @@
   "editorialCaseId": "L004",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-sobre-a-amizade-v1",
+  "releaseTag": "classicos-sobre-a-amizade-ficha-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sobre-a-amizade-v1/",
   "title": "De Amicitia",
   "originalTitle": "Sobre a Amizade",
@@ -439,13 +439,13 @@
   "downloads": {
     "pdf": {
       "filename": "Cicero_Sobre_a_Amizade.pdf",
-      "bytes": 884512,
-      "sha256": "faf8d20c2553bd04bb4cdfa47f7309bae8adc52f4c616e5fa3d55cddbd27227f"
+      "bytes": 884041,
+      "sha256": "61f0589d59a783c12df0ca9918ed663e56c0b3925bdf6da79b5e853e8e405c63"
     },
     "epub": {
       "filename": "Cicero_Sobre_a_Amizade.epub",
-      "bytes": 747080,
-      "sha256": "6bc3054a3ad4e9c17a5d55fb3286af86fde3fb910e0c79509a65d7742439377d"
+      "bytes": 747091,
+      "sha256": "23ec311576a9edd74b1c78f165a2cec3205d71126545a3b120e6805990dcf80c"
     }
   },
   "podcastEpisode": {
