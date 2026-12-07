@@ -2,13 +2,13 @@
 ::highlight(pi-marca-verde) { background-color: #d1ead9; }
 ::highlight(pi-marca-azul) { background-color: #d6e8fa; }
 ::highlight(pi-marca-rosa) { background-color: #f6dbe8; }
-#pi-sublinhar {
+#pi-sublinhar, #pi-copia-painel {
   position:fixed; z-index:101; right:max(.7rem, env(safe-area-inset-right)); bottom:max(.7rem, env(safe-area-inset-bottom));
   box-sizing:border-box; width:min(21rem,calc(100% - 1.4rem)); max-height:calc(100dvh - 1.4rem); overflow:auto;
   padding:.65rem; border:1px solid #d5c7b7; border-radius:14px; background:#fffdf9; color:#302824;
   box-shadow:0 6px 24px #321e2029; font:14px/1.35 var(--sans,system-ui,sans-serif);
 }
-#pi-sublinhar[hidden],#pi-sublinhar-toggle[hidden],.pi-marca-ativa #pi-voz-pausa-direta {display:none!important}
+#pi-sublinhar[hidden],#pi-sublinhar-toggle[hidden],#pi-copia-painel[hidden],#pi-copia-toggle[hidden],.pi-marca-ativa #pi-voz-pausa-direta {display:none!important}
 #pi-sublinhar-toggle[aria-pressed=true] {border-color:#532b35;background:#f0e2e5}
 .pi-marca-cabecalho,.pi-marca-acoes,.pi-marca-cores {display:flex;align-items:center;gap:.3rem;flex-wrap:wrap}
 .pi-marca-cabecalho {justify-content:space-between}
@@ -25,14 +25,13 @@
 #pi-sublinhar p {margin:.3rem 0 0}
 .pi-marca-ativa #book .page-prose,.pi-marca-ativa #book .page-prose * {user-select:text;-webkit-user-select:text;cursor:text}
 .pi-marca-ativa #book .page-prose ::selection {background:#b6cdf2;color:#1c2330}
-@media (max-width:480px) { #pi-sublinhar { width:calc(100% - 1.4rem); } }
+@media (max-width:480px) { #pi-sublinhar, #pi-copia-painel { width:calc(100% - 1.4rem); } }
 
 #pi-marca-toques {display:none;margin:0 0 .35rem}
 @media (pointer:coarse) { #pi-marca-toques { display:inline-flex;align-items:center } }
 #pi-marca-toques[aria-pressed=true] { border-color:#532b35;background:#f0e2e5 }
 
 #pi-marca-ficheiro[hidden] {display:none!important}
-.pi-marca-copia {border-top:1px solid #e7ddd3;margin-top:.45rem;padding-top:.28rem}
-.pi-marca-copia summary {cursor:pointer;min-height:44px;padding:.65rem 0;box-sizing:border-box;font-weight:600}
-.pi-marca-copia[open] {margin-bottom:.55rem}
-.pi-marca-copia p {color:#62554e;font-size:13px}
+#pi-copia-painel p {color:#62554e;margin:.5rem 0;font-size:14px}
+#pi-copia-painel .button {min-height:44px}
+#pi-copia-estado:empty {display:none}

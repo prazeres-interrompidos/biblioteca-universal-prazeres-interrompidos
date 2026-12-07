@@ -8,10 +8,13 @@
   const status=panel.querySelector('[role=status]');
   const saveButton=panel.querySelector('#pi-marca-guardar'), removeButton=panel.querySelector('#pi-marca-remover'), undoButton=panel.querySelector('#pi-marca-desfazer');
   const touch=panel.querySelector('#pi-marca-toques');
-  const backupBox=panel.querySelector('#pi-marca-copia');
-  const exportButton=panel.querySelector('#pi-marca-exportar');
-  const importButton=panel.querySelector('#pi-marca-importar');
-  const fileInput=panel.querySelector('#pi-marca-ficheiro');
+  const backupBox=document.querySelector('#pi-copia-painel');
+  const backupToggle=document.querySelector('#pi-copia-toggle');
+  const backupClose=document.querySelector('#pi-copia-fechar');
+  const backupStatus=document.querySelector('#pi-copia-estado');
+  const exportButton=backupBox.querySelector('#pi-marca-exportar');
+  const importButton=backupBox.querySelector('#pi-marca-importar');
+  const fileInput=backupBox.querySelector('#pi-marca-ficheiro');
   const backupFormat='biblioteca-universal/realces', backupVersion=1;
   const maxBytes=2*1024*1024, maxMarks=20000;
   let editionKey=null;
@@ -27,7 +30,6 @@
       status.textContent='Este navegador não disponibiliza realces neste leitor.';
       panel.querySelector('.pi-marca-acoes').hidden=true;
       touch.style.display='none';
-      backupBox.hidden=true;
       panel.querySelector('.pi-marca-cores').hidden=true;
     });
     panel.querySelector('#pi-marca-sair').addEventListener('click',()=> {panel.hidden=true;toggle.setAttribute('aria-pressed','false');toggle.focus();});
@@ -117,11 +119,12 @@
     undoButton.setAttribute('aria-disabled',String(!undo));
   }
   function clearSelection() {choice=null;window.getSelection()?.removeAllRanges();updateButtons();}
-  function persist(message) {
+  function persist(message, feedback=status) {
     let saved=true;
     try {localStorage.setItem(storageKey,JSON.stringify(marks));} catch {saved=false;}
-    status.textContent=saved?message:'O navegador não conseguiu guardar. As alterações só ficam nesta sessão.';
-    clearSelection();repaint();
+    feedback.textContent=saved?message:'O navegador não conseguiu guardar. As alterações só ficam nesta sessão.';
+    if(feedback===status)clearSelection();
+    repaint();
   }
   function change(add) {
     readSelection();
@@ -159,8 +162,8 @@
   }
   function exportMarks() {
     const edition=editionId();
-    if(!edition || !loaded){status.textContent='O livro ainda está a abrir. Tenta novamente daqui a instantes.';return;}
-    if(!marks.length){status.textContent='Ainda não há realces para exportar.';return;}
+    if(!edition || !loaded){backupStatus.textContent='O livro ainda está a abrir. Tenta novamente daqui a instantes.';return;}
+    if(!marks.length){backupStatus.textContent='Ainda não há realces para exportar.';return;}
     const clean=marks.map(({p,a,b,c})=>({p,a,b,c}));
     const data=JSON.stringify({format:backupFormat,version:backupVersion,book:bookId,edition,marks:clean});
     let objectURL='';
@@ -169,8 +172,8 @@
       const link=document.createElement('a');
       link.href=objectURL;link.download='A-Cartomante-realces.json';
       document.body.append(link);link.click();link.remove();
-      status.textContent='Transferência pedida. Procura «A-Cartomante-realces.json» nos ficheiros descarregados.';
-    } catch { status.textContent='Não consegui descarregar a cópia neste navegador.'; }
+      backupStatus.textContent='Transferência pedida. Procura «A-Cartomante-realces.json» nos ficheiros descarregados.';
+    } catch { backupStatus.textContent='Não consegui descarregar a cópia neste navegador.'; }
     finally { if(objectURL) window.setTimeout(()=>URL.revokeObjectURL(objectURL),10000); }
   }
   function mergeMarks(incoming) {
@@ -209,29 +212,47 @@
     return compact;
   }
   async function importMarks(file) {
-    if(!file || !active)return;
+    if(!file || backupBox.hidden)return;
     const version=editionId(), model=mapPages();
-    if(!version || !model || !loaded){status.textContent='O livro ainda está a abrir. Tenta novamente daqui a instantes.';return;}
-    if(file.size>maxBytes){status.textContent='O ficheiro é demasiado grande. Nada foi alterado.';return;}
+    if(!version || !model || !loaded){backupStatus.textContent='O livro ainda está a abrir. Tenta novamente daqui a instantes.';return;}
+    if(file.size>maxBytes){backupStatus.textContent='O ficheiro é demasiado grande. Nada foi alterado.';return;}
     importButton.disabled=true;
     try {
       let data;
-      try{data=JSON.parse(await file.text());}catch{status.textContent='Não consegui ler esta cópia. Escolhe o ficheiro JSON exportado pelo leitor.';return;}
-      if(data?.format!==backupFormat || data.version!==backupVersion){status.textContent='Este ficheiro não é uma cópia de realces compatível. Nada foi alterado.';return;}
-      if(data.book!==bookId || data.edition!==version){status.textContent='Esta cópia é de outro livro ou de outra edição. Nada foi alterado.';return;}
+      try{data=JSON.parse(await file.text());}catch{backupStatus.textContent='Não consegui ler esta cópia. Escolhe o ficheiro JSON exportado pelo leitor.';return;}
+      if(data?.format!==backupFormat || data.version!==backupVersion){backupStatus.textContent='Este ficheiro não é uma cópia de realces compatível. Nada foi alterado.';return;}
+      if(data.book!==bookId || data.edition!==version){backupStatus.textContent='Esta cópia é de outro livro ou de outra edição. Nada foi alterado.';return;}
       const validMark=x=>x&&colors.includes(x.c)&&[x.p,x.a,x.b].every(Number.isInteger)&&x.a>=0&&x.a<x.b&&x.b<=model.offsets.get(x.p);
-      if(!Array.isArray(data.marks) || data.marks.length>maxMarks || !data.marks.every(validMark)){status.textContent='A cópia tem posições inválidas. Nada foi alterado.';return;}
+      if(!Array.isArray(data.marks) || data.marks.length>maxMarks || !data.marks.every(validMark)){backupStatus.textContent='A cópia tem posições inválidas. Nada foi alterado.';return;}
       const incoming=data.marks.map(({p,a,b,c})=>({p,a,b,c})).sort((a,b)=>a.p-b.p||a.a-b.a);
-      if(incoming.some((m,i)=>i>0&&incoming[i-1].p===m.p&&incoming[i-1].b>m.a)){status.textContent='A cópia tem realces sobrepostos inválidos. Nada foi alterado.';return;}
-      if(!active)return;
+      if(incoming.some((m,i)=>i>0&&incoming[i-1].p===m.p&&incoming[i-1].b>m.a)){backupStatus.textContent='A cópia tem realces sobrepostos inválidos. Nada foi alterado.';return;}
+      if(backupBox.hidden)return;
       const combined=mergeMarks(incoming);
-      if(!combined){status.textContent='Não há realces novos nesta cópia. Os teus ficaram como estavam.';return;}
-      if(combined.length>maxMarks){status.textContent='O conjunto seria demasiado grande. Nada foi alterado.';return;}
+      if(!combined){backupStatus.textContent='Não há realces novos nesta cópia. Os teus ficaram como estavam.';return;}
+      if(combined.length>maxMarks){backupStatus.textContent='O conjunto seria demasiado grande. Nada foi alterado.';return;}
       undo=marks;marks=combined;
-      persist('Cópia importada. Os teus realces anteriores foram mantidos.');
+      persist('Cópia importada. Os teus realces anteriores foram mantidos.',backupStatus);
     } finally {importButton.disabled=false;}
   }
+  function openBackup() {
+    if(active)close(false);
+    if(document.querySelector('#pi-voz-toggle')?.getAttribute('aria-expanded')==='true')document.querySelector('#pi-voz-fechar').click();
+    backupBox.hidden=false;
+    backupToggle.setAttribute('aria-expanded','true');
+    backupClose.focus({preventScroll:true});
+  }
+  function closeBackup(restoreFocus=true) {
+    if(backupBox.hidden)return;
+    backupBox.hidden=true;
+    backupToggle.setAttribute('aria-expanded','false');
+    if(restoreFocus)backupToggle.focus({preventScroll:true});
+  }
+  backupToggle.hidden=false;
+  backupToggle.addEventListener('click',()=>backupBox.hidden?openBackup():closeBackup());
+  backupClose.addEventListener('click',()=>closeBackup());
+  document.querySelector('#pi-voz-toggle')?.addEventListener('click',()=>closeBackup(false));
   function open() {
+    closeBackup(false);
     active=true;panel.hidden=false;toggle.setAttribute('aria-pressed','true');stage.closest('.reader-surface').classList.add('pi-marca-ativa');
     if(document.querySelector('#pi-voz-pausa-direta')?.getAttribute('aria-label')==='Pausar leitura')document.querySelector('#pi-voz-pausa-direta').click();
     if(document.querySelector('#pi-voz-toggle')?.getAttribute('aria-expanded')==='true')document.querySelector('#pi-voz-fechar').click();
@@ -240,11 +261,11 @@
     }
     status.textContent=help;paintButton(true);
   }
-  function close() {
+  function close(restoreFocus=true) {
     byTouch=false;touchAnchor=null;touch.setAttribute('aria-pressed','false');
     active=false;panel.hidden=true;toggle.setAttribute('aria-pressed','false');stage.closest('.reader-surface').classList.remove('pi-marca-ativa');
     for(const [target,was] of disabled)target.disabled=was;
-    disabled.clear();clearSelection();toggle.focus({preventScroll:true});
+    disabled.clear();clearSelection();if(restoreFocus)toggle.focus({preventScroll:true});
   }
   function touchWord(event) {
     const modern=document.caretPositionFromPoint?.(event.clientX,event.clientY);
@@ -289,7 +310,7 @@
   importButton.addEventListener('click',()=>fileInput.click());
   fileInput.addEventListener('change',()=>{
     const file=fileInput.files?.[0];fileInput.value='';
-    if(file)importMarks(file).catch(()=>{status.textContent='Não consegui importar a cópia. Nada foi alterado.';});
+    if(file)importMarks(file).catch(()=>{backupStatus.textContent='Não consegui importar a cópia. Nada foi alterado.';});
   });
   saveButton.addEventListener('click',()=>change(true));
   removeButton.addEventListener('click',()=>change(false));
@@ -307,7 +328,11 @@
   }
   panel.addEventListener('mousedown',event=>{if(event.target.closest('button:not(#pi-marca-sair)'))event.preventDefault();});
   window.addEventListener('keydown',event=>{
-    if(!active)return;
+    if(!active){
+      if(!backupBox.hidden&&event.key==='Escape'){event.preventDefault();event.stopPropagation();closeBackup();}
+      if(backupBox.contains(event.target)&&/^Arrow/.test(event.key))event.stopPropagation();
+      return;
+    }
     if(event.key==='Escape'){event.preventDefault();event.stopPropagation();close();}
     if((event.shiftKey || stage.contains(event.target) || panel.contains(event.target)) && /^Arrow/.test(event.key))event.stopPropagation();
   },true);
