@@ -34,8 +34,8 @@
     status.textContent = 'Este navegador não disponibiliza leitura em voz alta.';
     return;
   }
-  let timer = 0, chosenVoice = '', expectedPage = -1, pageModel, watcher = 0;
-  select.addEventListener('change', () => {chosenVoice=select.value;});
+  let timer = 0, expectedPage = -1, pageModel, watcher = 0;
+  const voicePreferences=new Map();
   const supported = new Map([
     ['pt','português'], ['en','inglês'], ['es','espanhol'], ['fr','francês'],
   ]);
@@ -43,15 +43,33 @@
   const editionLocale = () => normalizeLang(panel.dataset.language || window.bibliotecaReader?.book?.language);
   const baseLanguage = locale => locale.split('-')[0];
   const voiceKey = v => v.voiceURI || `${v.name}|${v.lang}`;
+  const preferenceKey = family => 'biblioteca-universal:voz:'+family+':v1';
+  function preferredVoice(family) {
+    try {
+      const current=JSON.parse(localStorage.getItem(preferenceKey(family))||'null');
+      if(current && typeof current.key==='string' && typeof current.name==='string' && typeof current.lang==='string' && baseLanguage(normalizeLang(current.lang))===family) return current;
+    } catch {}
+    return voicePreferences.get(family);
+  }
+  select.addEventListener('change',()=>{
+    const family=baseLanguage(editionLocale());
+    const voice=voices.find(v=>voiceKey(v)===select.value);
+    if(!voice || !supported.has(family))return;
+    const preference={key:voiceKey(voice),name:voice.name,lang:voice.lang};
+    voicePreferences.set(family,preference);
+    try {localStorage.setItem(preferenceKey(family),JSON.stringify(preference));}catch{}
+  });
   function loadVoices() {
-    const prior = chosenVoice;
     const locale = editionLocale(), family = baseLanguage(locale);
+    const prior = preferredVoice(family);
     const matchingVoice = v => baseLanguage(normalizeLang(v.lang)) === family;
     const exact = v => Number(normalizeLang(v.lang) === locale);
     voices = supported.has(family) ? synth.getVoices().filter(v => v.localService === true && matchingVoice(v)) : [];
     voices.sort((a,b) => exact(b)-exact(a) || Number(b.default)-Number(a.default) || a.name.localeCompare(b.name,'pt'));
     select.replaceChildren(...(voices.length ? voices.map(v => new Option(`${v.name} (${v.lang})`,voiceKey(v))) : [new Option('Sem vozes disponíveis','')]));
-    if (voices.some(v => voiceKey(v)===prior)) select.value = prior;
+    const remembered=prior && (voices.find(v=>voiceKey(v)===prior.key&&normalizeLang(v.lang)===normalizeLang(prior.lang)) ||
+      voices.find(v=>v.name===prior.name && normalizeLang(v.lang)===normalizeLang(prior.lang)));
+    if(remembered)select.value=voiceKey(remembered);
     select.disabled = !voices.length || state === 'playing';
   }
   function show(next, message) {
