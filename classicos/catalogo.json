@@ -38,16 +38,16 @@
     "downloads": {
       "pdf": {
         "filename": "L051_The_Steppe_Anton_Tchekhov.pdf",
-        "bytes": 970385,
-        "sha256": "c65eb7f280b299be84c51eca912335c85c3d4ebb27e1206e7ff66f65e4bec53c"
+        "bytes": 969920,
+        "sha256": "8d2acfebc9294a28a49ae76411ad853f178c99e8616781a37a97b1aa2fe30f8b"
       },
       "epub": {
         "filename": "L051_The_Steppe_Anton_Tchekhov.epub",
-        "bytes": 721135,
-        "sha256": "3064c745c6ee646cde5c4aaa3e3bde3490a3db911fd55cb139d2a4de298ec281"
+        "bytes": 721030,
+        "sha256": "7135b3e23fcbe500c56349268ed58daf726f8a46d93bd95161846f678dd3655c"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-estepe-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-estepe-ficha-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "A Estepe: História de uma Viagem",
@@ -79,16 +79,16 @@
     "downloads": {
       "pdf": {
         "filename": "Julia_Lopes_de_Almeida_A_Falencia.pdf",
-        "bytes": 1493171,
-        "sha256": "c21f008c6d13d9b2b8532bf9aacef4e1519924d03d51ab6e42485747486017de"
+        "bytes": 1492463,
+        "sha256": "debf663d01480359891b907bb8a23c29e5e47dbb86426fb278cd406511d3c19e"
       },
       "epub": {
         "filename": "Julia_Lopes_de_Almeida_A_Falencia.epub",
-        "bytes": 935393,
-        "sha256": "26054b44e166bd098d2494917ae0dca55d7732a54ab0de8ac1c28b432bce8d72"
+        "bytes": 935661,
+        "sha256": "265b65f3580e93ef1c887fbad458e073cdc33df69f3456b60e8ba4d348345d76"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-falencia-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-falencia-ficha-20261207/",
     "language": "pt",
     "description": "A Falência, de Júlia Lopes de Almeida. Texto original em português. Grafia da fonte preservada.",
     "originalTitle": "A Falência",
@@ -120,16 +120,16 @@
     "downloads": {
       "pdf": {
         "filename": "Robert_Louis_Stevenson_A_Ilha_do_Tesouro.pdf",
-        "bytes": 1425751,
-        "sha256": "fcb5d8e86ba297029d6e7b5aed000df2f74c8c8a73ae462784d2dc2dc095bf8b"
+        "bytes": 1425060,
+        "sha256": "ba380e7c65be6670c524ea88b39568a8fc371eecad69e5c9050d4816c43a5d9f"
       },
       "epub": {
         "filename": "Robert_Louis_Stevenson_A_Ilha_do_Tesouro.epub",
-        "bytes": 918133,
-        "sha256": "45f15444db4107264ccda286398b6146da5327034b44e4afe2e5843c72cc8ff8"
+        "bytes": 918469,
+        "sha256": "86704edbfccf1ed96d4e9c2d2e3b932c99beab1515b07f9be6f4b77e36e313dc"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-ilha-do-tesouro-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-ilha-do-tesouro-ficha-20261207/",
     "language": "en",
     "description": "A Ilha do Tesouro, de Robert Louis Stevenson. Texto original em inglês. Grafia da fonte preservada.",
     "originalTitle": "A Ilha do Tesouro",
@@ -161,16 +161,16 @@
     "downloads": {
       "pdf": {
         "filename": "L022_A_Letter_Concerning_Toleration_John_Locke.pdf",
-        "bytes": 924415,
-        "sha256": "23dfe8d69b6118047812c30a92febe1d1914109894d80427c2cb77395ee38f25"
+        "bytes": 923930,
+        "sha256": "a444e8ed2c2155136426007a82c707826b0fc2ee5e6eaeef385d8cdefa3932d5"
       },
       "epub": {
         "filename": "L022_A_Letter_Concerning_Toleration_John_Locke.epub",
-        "bytes": 848586,
-        "sha256": "e2232fc319462380af0dad826dbb7b85adf989de9d46037a70e86418b0fd2c5d"
+        "bytes": 848484,
+        "sha256": "d628e3c581af8d234111398f76555408c7879bed7b27c072762bc45a6f083b96"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-letter-concerning-toleration-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-letter-concerning-toleration-ficha-20261207/",
     "language": "en",
     "description": "Tradução inglesa de William Popple, publicada em Londres em 1689; transcrição EEBO-TCP A48884.",
     "originalTitle": "Carta sobre a Tolerância",
@@ -243,16 +243,16 @@
     "downloads": {
       "pdf": {
         "filename": "Lewis_Carroll_Alice_no_Pais_das_Maravilhas.pdf",
-        "bytes": 1007544,
-        "sha256": "f96386ada7bbb730afcd22688cec6275ce0dce1b404f93465525665ab27e2f5b"
+        "bytes": 1006841,
+        "sha256": "df6970abe536b31d3976f250739ddc2fa77f6af9cb9083115d5d20bc0357388e"
       },
       "epub": {
         "filename": "Lewis_Carroll_Alice_no_Pais_das_Maravilhas.epub",
-        "bytes": 831778,
-        "sha256": "fb5a7ac3d522eff15ec0a279d52ff36c09de1107d5e64a7128bdf84f78b5e2c3"
+        "bytes": 831838,
+        "sha256": "c3ae61d818997394aa341ed5d8ade2260ebbb9f34e208e0176a0296c1268c93b"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-alice-no-pais-das-maravilhas-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-alice-no-pais-das-maravilhas-ficha-20261207/",
     "language": "en",
     "description": "Alice no País das Maravilhas, de Lewis Carroll. Texto original em inglês. Grafia da fonte preservada.",
     "originalTitle": "Alice no País das Maravilhas",
@@ -284,16 +284,16 @@
     "downloads": {
       "pdf": {
         "filename": "Ovidio_Ars_Amatoria.pdf",
-        "bytes": 1433218,
-        "sha256": "c17d10cba9a48ef57c9fdb30f9df9225971464e0db5874aaa4e7eb000f0f939b"
+        "bytes": 1432729,
+        "sha256": "cf78fbf0296f77b24fa494cbfdceb3237f744ab67f2edbcfca2e0cdf36411bc7"
       },
       "epub": {
         "filename": "Ovidio_Ars_Amatoria.epub",
-        "bytes": 914753,
-        "sha256": "7bacfe00f71e08f3b8543dc177c3c5d50bb954eccd4c32276c0b4472c9c6329c"
+        "bytes": 914957,
+        "sha256": "d561ceda957d96efb5d85cf28a71b47793263d4061183c93cd1b5abfd564638a"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-arte-de-amar-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-arte-de-amar-ficha-20261207/",
     "language": "en",
     "description": "Arte de Amar, de Ovídio, na tradução inglesa em prosa de Henry T. Riley. Texto integral, com as notas desta edição histórica.",
     "originalTitle": "Arte de Amar",
@@ -325,16 +325,16 @@
     "downloads": {
       "pdf": {
         "filename": "L032_Candide_ou_loptimisme_Voltaire.pdf",
-        "bytes": 1131251,
-        "sha256": "7866d26e74d21dcfd26b41c182bfe50c6f7e0925fe9452d956919ecfa0193bae"
+        "bytes": 1130781,
+        "sha256": "58808ac89b7382dd4854cb5b218454d365d9b0a18e855cdb3bef35ca29bb0248"
       },
       "epub": {
         "filename": "L032_Candide_ou_loptimisme_Voltaire.epub",
-        "bytes": 882405,
-        "sha256": "bf239c5b1f48a802a93cc7fb9c550c0f5682d2cabb3286d51d5002a430ce2ca4"
+        "bytes": 882294,
+        "sha256": "62e29a00afbae3195cd815a517368b5877afdf849784ebfb4a8bfb5faae1e76b"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-candide-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-candide-ficha-20261207/",
     "language": "fr",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "Cândido ou O Otimismo",
@@ -366,16 +366,16 @@
     "downloads": {
       "pdf": {
         "filename": "Walt_Whitman_Canto_de_Mim_Mesmo.pdf",
-        "bytes": 876923,
-        "sha256": "243108ad798ecc77181b4cc1dfaa89e017deedcc050d94ad055f2e355a9a31a7"
+        "bytes": 876222,
+        "sha256": "8bc1d21684716abf1936930f20f8f89b1c6fbb94b1a5cc523df5a355a55aea84"
       },
       "epub": {
         "filename": "Walt_Whitman_Canto_de_Mim_Mesmo.epub",
-        "bytes": 799172,
-        "sha256": "18fc14903fe29ce34b1bfdd47dc95ecf553382848ee5e63d8980f5cba1606bf7"
+        "bytes": 799188,
+        "sha256": "c7fefd52169bf351158e42380c18aebf13f5be0c25b75d151da241541142945b"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-canto-de-mim-mesmo-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-canto-de-mim-mesmo-ficha-20261207/",
     "language": "en",
     "description": "Canto de Mim Mesmo, de Walt Whitman. Texto original em inglês. Grafia da fonte preservada.",
     "originalTitle": "Canto de Mim Mesmo",
@@ -407,16 +407,16 @@
     "downloads": {
       "pdf": {
         "filename": "L056_The_Economic_Consequences_of_the_Peace_John_Maynard_Keynes.pdf",
-        "bytes": 1285025,
-        "sha256": "f4b45816893c2908447656367614ccbeb60050bc8387262f18c1cc596df0b859"
+        "bytes": 1284545,
+        "sha256": "ee3f19929b08f78eb8f9ca0c33f046d80932893c5ca2baabab17a0f193e313ba"
       },
       "epub": {
         "filename": "L056_The_Economic_Consequences_of_the_Peace_John_Maynard_Keynes.epub",
-        "bytes": 849006,
-        "sha256": "bb7393c1e92146fa5464bec04d710f9e0e2c027e37896ded8531a8814b92a841"
+        "bytes": 848895,
+        "sha256": "7c04e2c86f59f99eeaf9f6d75f279fd7356ede37709d9369298d93007ab7c1fb"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-consequencias-economicas-da-paz-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-consequencias-economicas-da-paz-ficha-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "The Economic Consequences of the Peace",
@@ -448,16 +448,16 @@
     "downloads": {
       "pdf": {
         "filename": "L070_Contes_du_jour_et_de_la_nuit_Guy_de_Maupassant.pdf",
-        "bytes": 1164911,
-        "sha256": "9ffb647608d790507f066800998d1a4f281c54f61c71df14cbfacc0eb3176708"
+        "bytes": 1164413,
+        "sha256": "d9b068eff73d43dc024529fe1e3987cdfd6747019be9ba856335d1bc3b6609d7"
       },
       "epub": {
         "filename": "L070_Contes_du_jour_et_de_la_nuit_Guy_de_Maupassant.epub",
-        "bytes": 898897,
-        "sha256": "0b74606a508f44823ce5ca9cffc4cccec4f790db60fa16448d460d788d748fbf"
+        "bytes": 898787,
+        "sha256": "c584bf5aeebb94daf57c19816731e8313b27d7b103d741d2fb4e0e7fde6126e6"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-contes-du-jour-et-de-la-nuit-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-contes-du-jour-et-de-la-nuit-ficha-20261207/",
     "language": "fr",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "Contos Escolhidos",
@@ -489,16 +489,16 @@
     "downloads": {
       "pdf": {
         "filename": "Longo_Dafnis_e_Cloe.pdf",
-        "bytes": 1084735,
-        "sha256": "24f6c29e5afce8adf7591e3113d780425a11cc639e1f31cd45ce506c33910ff7"
+        "bytes": 1084263,
+        "sha256": "88d11df59ac2a21208f327bf26593e2ede364ab55bbc1798ab9c5a741cca4c9d"
       },
       "epub": {
         "filename": "Longo_Dafnis_e_Cloe.epub",
-        "bytes": 913757,
-        "sha256": "4837dedeffb2d5d602fcc43e28587224bafbaa573b1d490c71dfab448971fbd5"
+        "bytes": 913839,
+        "sha256": "41864b81b27d2286fd2c3e6181628b1b7cb63ce3794cbabbc5d73bdbbdb6b298"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-dafnis-e-cloe-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-dafnis-e-cloe-ficha-20261207/",
     "language": "fr",
     "description": "Dáfnis e Cloé, de Longo. Tradução francesa de Jacques Amyot e Paul-Louis Courier. Grafia da fonte preservada.",
     "originalTitle": "Dáfnis e Cloé",
@@ -530,16 +530,16 @@
     "downloads": {
       "pdf": {
         "filename": "Machado_de_Assis_Dom_Casmurro.pdf",
-        "bytes": 1383253,
-        "sha256": "319e66664c7d88283c1881c44d4af70e3e723635475336b40b8db9c503c038a7"
+        "bytes": 1382513,
+        "sha256": "4bebcba8fc669260956d92cc69c6fda7dddd9cbbacfa2ab76f592d9ce04965d7"
       },
       "epub": {
         "filename": "Machado_de_Assis_Dom_Casmurro.epub",
-        "bytes": 745188,
-        "sha256": "6d7027954ecc9a3acc788ecd8ae8a9a053ca477586615195bc8eb80d70d8f032"
+        "bytes": 745455,
+        "sha256": "2a5944363176616c4ffb76e734496d2c5cb29f7827dc6174d405fd03ddcd8be4"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-dom-casmurro-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-dom-casmurro-ficha-20261207/",
     "language": "pt",
     "description": "Dom Casmurro, de Machado de Assis. Texto original em português. Grafia da fonte preservada.",
     "originalTitle": "Dom Casmurro",
@@ -571,16 +571,16 @@
     "downloads": {
       "pdf": {
         "filename": "L071_Don_Quijote_Miguel_de_Cervantes.pdf",
-        "bytes": 3736501,
-        "sha256": "92d57df78a5b34c534d0b1c39d37e8e1327692b022c5ee3c8c8cdfe470aa8a2d"
+        "bytes": 3736188,
+        "sha256": "09555d87806ca2a88c7b7d2f91dc71dcdedcbd949b4df74b54f071ea73ac9645"
       },
       "epub": {
         "filename": "L071_Don_Quijote_Miguel_de_Cervantes.epub",
-        "bytes": 1677698,
-        "sha256": "8638a486a4876128d2eade5525955a5a49634fead5e3aa49cf207836295c1f2f"
+        "bytes": 1677589,
+        "sha256": "7b73558970e7dce3e0b0d5b20df3b7d0ee996e09549fe4f0c8dd3a3b2bd8e36a"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-don-quijote-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-don-quijote-ficha-20261207/",
     "language": "es",
     "description": "O texto segue a transcrição do Project Gutenberg, n.º 2000",
     "descriptionLink": {
@@ -616,16 +616,16 @@
     "downloads": {
       "pdf": {
         "filename": "L064_El_Ciclope_Euripides.pdf",
-        "bytes": 755911,
-        "sha256": "cd8550880bbdda399b451da756d1c651749ce4d182a6f8b5b90360c9c0a007bf"
+        "bytes": 755428,
+        "sha256": "d9c2825e91e4f9cf5eacebedf768f8c9576fa0f1f36b9d8758d604a2e47ffa30"
       },
       "epub": {
         "filename": "L064_El_Ciclope_Euripides.epub",
-        "bytes": 698585,
-        "sha256": "aebadc2b4629a620e6e358f5c4543ca221a3a0d7da677b34e385577a1b36b069"
+        "bytes": 698489,
+        "sha256": "09eaf4efc681d964bc6f248a9104a477b5e4ab5e7081151cceadccce8c8e3efc"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-el-ciclope-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-el-ciclope-ficha-20261207/",
     "language": "es",
     "description": "Peça em espanhol na tradução histórica de Eduardo de Mier, com as notas da edição.",
     "originalTitle": "Cyclops",
@@ -687,16 +687,16 @@
     "downloads": {
       "pdf": {
         "filename": "Erasmo_Elogio_da_Loucura.pdf",
-        "bytes": 1021434,
-        "sha256": "0903bec157561222c867ccc0842ee5f99355b7cea9e1719e0cad70088b05098a"
+        "bytes": 1020970,
+        "sha256": "d4260e6cbf444997b9cbefa76e1865d4e1297d14cf581f591e280852066288d1"
       },
       "epub": {
         "filename": "Erasmo_Elogio_da_Loucura.epub",
-        "bytes": 795150,
-        "sha256": "3b531af09a271e5c23aa87e8da6fc070aac2e46756be2f7f7ebf3e59f8cc31b4"
+        "bytes": 795291,
+        "sha256": "6d818c61f41dc3a904b18cdfb7de5a8584bfebcbf2c1ad77737d0afc3c4f43c8"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-elogio-da-loucura-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-elogio-da-loucura-ficha-20261207/",
     "language": "en",
     "description": "Elogio da Loucura, de Erasmo de Roterdão. Tradução inglesa de John Wilson. Grafia da fonte preservada.",
     "originalTitle": "Elogio da Loucura",
@@ -728,16 +728,16 @@
     "downloads": {
       "pdf": {
         "filename": "L080_Genie_du_christianisme_Francois_Rene_de_Chateaubriand.pdf",
-        "bytes": 2627620,
-        "sha256": "0e70b772b503bc41f8b4207e74e668232f46ab8e395199c347ee0ec99bd16204"
+        "bytes": 2627129,
+        "sha256": "c57541b590c8fcbfefc0d8478746f886a4b963b495baf0b9ff6afb317914878b"
       },
       "epub": {
         "filename": "L080_Genie_du_christianisme_Francois_Rene_de_Chateaubriand.epub",
-        "bytes": 1362413,
-        "sha256": "b566a4bc4086af682bec17db91a1a5a5a2e7ea42a5ec66d3b4f451e8fb083718"
+        "bytes": 1362299,
+        "sha256": "48f9a2a971b684ddab463d8ad9be71274482ac1f6429898e6743ee286beec8d3"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-genie-du-christianisme-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-genie-du-christianisme-ficha-20261207/",
     "language": "fr",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "O Génio do Cristianismo",
@@ -769,16 +769,16 @@
     "downloads": {
       "pdf": {
         "filename": "L054_Helena_Euripides.pdf",
-        "bytes": 886001,
-        "sha256": "e0a677ab6c3e6a65b894a106b9445966d50f05afb9d8c4d3c2bec826706b1651"
+        "bytes": 885521,
+        "sha256": "133a23b19f217ea01fef8508ca3d74695044fdf567e3306cfaa0e2775edea576"
       },
       "epub": {
         "filename": "L054_Helena_Euripides.epub",
-        "bytes": 726020,
-        "sha256": "7482a495384911fef721441c9c5b33ebca168da52e5ff61e629ec83f1258d00b"
+        "bytes": 725922,
+        "sha256": "91f624a91a3a759180353f3a915cd5a86b77c13c27facce80da8fa8b01e86f65"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-helena-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-helena-ficha-20261207/",
     "language": "es",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "Helen",
@@ -851,16 +851,16 @@
     "downloads": {
       "pdf": {
         "filename": "L053_How_the_Two_Ivans_Quarrelled_Nikolai_Gogol.pdf",
-        "bytes": 909842,
-        "sha256": "75afe715d24e877ffcb5e2ce450c4ac428e272b8d7ea3c135e85432cd4befd56"
+        "bytes": 909348,
+        "sha256": "215d3a56495c1c2639d83a158c97b60805bacb33fea13a29175b49fc00262332"
       },
       "epub": {
         "filename": "L053_How_the_Two_Ivans_Quarrelled_Nikolai_Gogol.epub",
-        "bytes": 843226,
-        "sha256": "a8920b8c42a5be4a3389b1f2477d16f27f9b4be0e108f4c4516100227c07f1d0"
+        "bytes": 843122,
+        "sha256": "14ab7830aba6a5f54efd9f862625889739c4929a68beb09da18fbcf5e9bf2ba4"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-how-the-two-ivans-quarrelled-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-how-the-two-ivans-quarrelled-ficha-20261207/",
     "language": "en",
     "description": "Tradução inglesa anónima publicada por Vizetelly & Co. em 1887, revista pela Standard Ebooks.",
     "originalTitle": "How the Two Ivans Quarrelled",
@@ -892,16 +892,16 @@
     "downloads": {
       "pdf": {
         "filename": "L059_Little_Women_Louisa_May_Alcott.pdf",
-        "bytes": 2252431,
-        "sha256": "7a91bfe90e192bd1d28b02e44d7c294da5bc73a91b3ad488acf5abbf8eb6e186"
+        "bytes": 2251973,
+        "sha256": "17d5c1b5744ec10e975da210ff55cf580f14e7cb9ad9bb41a19f462454ab2bf9"
       },
       "epub": {
         "filename": "L059_Little_Women_Louisa_May_Alcott.epub",
-        "bytes": 1101251,
-        "sha256": "54957ee7be0c87387b677ec93654e348d96102d323598d05ab3246fe766e6222"
+        "bytes": 1101142,
+        "sha256": "aaa149de777eb54ee931a560bae5cdd05023cc3cef7179d1cbb8ff4b5ff11361"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-little-women-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-little-women-ficha-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "Little Women / Mulherzinhas",
@@ -933,16 +933,16 @@
     "downloads": {
       "pdf": {
         "filename": "L075_Monday_or_Tuesday_Virginia_Woolf.pdf",
-        "bytes": 887248,
-        "sha256": "282f0f426c3ad608b92656c7e86fc51f2b5166bb2005b1f07f74c240f987ca49"
+        "bytes": 886752,
+        "sha256": "a5b6eaadf08694777488db8319942c245288d66b4ab90988a2f262f3e03a62cc"
       },
       "epub": {
         "filename": "L075_Monday_or_Tuesday_Virginia_Woolf.epub",
-        "bytes": 731447,
-        "sha256": "d6fde0f00ac23a14d75f70cfbc989c8cd6f7e42b3faa714dd9d0bf4897438be4"
+        "bytes": 731339,
+        "sha256": "7372d3c9319f06d18534a76d11d2065583509ac324af5b32760ae3aa18c66545"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-monday-or-tuesday-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-monday-or-tuesday-ficha-20261207/",
     "language": "en",
     "description": "Oito contos em inglês da coletânea de 1921, de Virginia Woolf. O episódio sobre A Arte da Brevidade apresenta uma edição diferente: as duas coletâneas têm em comum Kew Gardens e The Mark on the Wall. Esta edição não reproduz a seleção nem a tradução de Tomaz Tadeu.",
     "originalTitle": "A Arte da Brevidade: Contos",
@@ -975,16 +975,16 @@
     "downloads": {
       "pdf": {
         "filename": "L061_My_Own_Story_Emmeline_Pankhurst.pdf",
-        "bytes": 1530276,
-        "sha256": "1d1c731192d7a858718337c60ffb7c9da653b0fff121c5ac045116c80c147506"
+        "bytes": 1529785,
+        "sha256": "a7c63d185e4b01f882affd191a8a569e422bca463c824cffb8a3a0c124b2b1bf"
       },
       "epub": {
         "filename": "L061_My_Own_Story_Emmeline_Pankhurst.epub",
-        "bytes": 892437,
-        "sha256": "1f3de2950af2a67470fad0fb4b01d3f989c0f18c775f27a44d3d42f129b494d3"
+        "bytes": 892324,
+        "sha256": "ac99926082023d48e59953d793e91de52ad628ba01132d3cf466e9a7749ad742"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-my-own-story-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-my-own-story-ficha-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "My Own Story",
@@ -1016,16 +1016,16 @@
     "downloads": {
       "pdf": {
         "filename": "L038_Niels_Lyhne_Jens_Peter_Jacobsen.pdf",
-        "bytes": 1217924,
-        "sha256": "2aebc457e9d828fce9bb4caf036ba8e7efa4b506840b509fad1df616b02fb072"
+        "bytes": 1217436,
+        "sha256": "ae7dd27fb0e5186d39feafc38ececc8721776c76393c6ea409fc76ea06be8f72"
       },
       "epub": {
         "filename": "L038_Niels_Lyhne_Jens_Peter_Jacobsen.epub",
-        "bytes": 750970,
-        "sha256": "1ccd178ff12c053b400853949ba58bd0603979824a0aa6ba90c5b1b2aa57655b"
+        "bytes": 750867,
+        "sha256": "2452252940f17400a47ba361b54d573a9fe2368899b029d5a0c1dc1f8450ac82"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-niels-lyhne-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-niels-lyhne-ficha-20261207/",
     "language": "en",
     "description": "Tradução e introdução inglesas de Hanna Astrup Larsen, 1919.",
     "originalTitle": "Niels Lyhne",
@@ -1057,16 +1057,16 @@
     "downloads": {
       "pdf": {
         "filename": "L077_Notes_from_the_Underground_Fiodor_Dostoievski.pdf",
-        "bytes": 870093,
-        "sha256": "c0817ce9fd033cad1d0a22e7c97dd26c27a29892c03ee55a57a263fdae0ecd3d"
+        "bytes": 869633,
+        "sha256": "f78c74af36dc22c7a92cec72988fa266692df18ff08d0c98a32f9e91f1bd3df8"
       },
       "epub": {
         "filename": "L077_Notes_from_the_Underground_Fiodor_Dostoievski.epub",
-        "bytes": 554794,
-        "sha256": "5852cc6732611dcdf5c932026b0f6170a45073875e2da4f20d9653372c306761"
+        "bytes": 554687,
+        "sha256": "13e13f385ea68207cf5281936d682e223034a8af42ec0d07389a2957343b6e6c"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-notes-from-the-underground-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-notes-from-the-underground-ficha-20261207/",
     "language": "en",
     "description": "Tradução inglesa de Constance Garnett, publicada em 1918.",
     "originalTitle": "Memórias do Subterrâneo",
@@ -1098,16 +1098,16 @@
     "downloads": {
       "pdf": {
         "filename": "L030_The_Secret_Agent_Joseph_Conrad.pdf",
-        "bytes": 1412007,
-        "sha256": "a28e71c1824a340e6d70eaeb67ed7bea9beccf0fbbec26d035001b785ed4c433"
+        "bytes": 1411533,
+        "sha256": "7b0f6372de50542e51912d0f546e8a49be4a62e7b98d3bd338ff2a2863402b77"
       },
       "epub": {
         "filename": "L030_The_Secret_Agent_Joseph_Conrad.epub",
-        "bytes": 809305,
-        "sha256": "3fceb73dfc254915b158828635e19819f9388c43073e9526c3d8d4012b06ab3a"
+        "bytes": 809195,
+        "sha256": "a8921f0370486810b7f4ba55934f59f874c67a6357d2cb5dd4c4dac1af5fb39f"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-agente-secreto-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-agente-secreto-ficha-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "O Agente Secreto",
@@ -1139,16 +1139,16 @@
     "downloads": {
       "pdf": {
         "filename": "L079_O_Cortico_Aluisio_Azevedo.pdf",
-        "bytes": 1562859,
-        "sha256": "60e25df89b84470525caf65b334c54ff79f925f13cc28be47f6b827c9cdb7c94"
+        "bytes": 1562380,
+        "sha256": "234b49e96958ff519a2632b461ba905941f1602e9cd990ad51a427337c87f9eb"
       },
       "epub": {
         "filename": "L079_O_Cortico_Aluisio_Azevedo.epub",
-        "bytes": 1004150,
-        "sha256": "26c235866181eda9d529c3130792939c08bd67b03ef70b443a8ba7bd358d30a2"
+        "bytes": 1004039,
+        "sha256": "0228e4800bd7a5bceee447246ee4625642d64f86f2cb37b8991a8cf373b00a38"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-cortico-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-cortico-ficha-20261207/",
     "language": "pt",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "O Cortiço",
@@ -1180,16 +1180,16 @@
     "downloads": {
       "pdf": {
         "filename": "Anton_Tchekhov_O_Duelo.pdf",
-        "bytes": 962408,
-        "sha256": "51a0a655f8f67feef9587ac53dabaf447979e0b4699e8536bfd195e37a0ee60a"
+        "bytes": 961943,
+        "sha256": "75d18e1fd04cc1f55ec504fa6e4761afaf2491ce32cc8da54a74c14fb2e6262a"
       },
       "epub": {
         "filename": "Anton_Tchekhov_O_Duelo.epub",
-        "bytes": 673476,
-        "sha256": "d7de332c98ec74f7c34c2bfd1cd8fca6fe12c97f9a01e5e07b976e92b99c3df1"
+        "bytes": 673769,
+        "sha256": "2760e86f908c4b5ff5a42afd3667290b8eeb2ebf3178dfb1691407bb54f4c60f"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-duelo-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-duelo-ficha-20261207/",
     "language": "en",
     "description": "O Duelo, de Anton Tchékhov. Tradução inglesa de Constance Garnett. Grafia da fonte preservada.",
     "originalTitle": "O Duelo",
@@ -1221,16 +1221,16 @@
     "downloads": {
       "pdf": {
         "filename": "F_Scott_Fitzgerald_Benjamin_Button.pdf",
-        "bytes": 867994,
-        "sha256": "95e5993280a6a68066f2e5a0b9a517fb779ae5df3d835f4223e157925ce2ded1"
+        "bytes": 867287,
+        "sha256": "f51fe79baba63bd172dd5437d5e02b9e1d0ce51bbee56b4a05950bafedadc0ef"
       },
       "epub": {
         "filename": "F_Scott_Fitzgerald_Benjamin_Button.epub",
-        "bytes": 800739,
-        "sha256": "5a53b1a1f033ff1f30b52e841da0aabc8143e8433dbd1704d04a9fb595726891"
+        "bytes": 800668,
+        "sha256": "0297e21fb8e049d428692c653230d0fe15099a7cc08e4962f34079290cf24711"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-estranho-caso-de-benjamin-button-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-estranho-caso-de-benjamin-button-ficha-20261207/",
     "language": "en",
     "description": "O Estranho Caso de Benjamin Button, de F. Scott Fitzgerald. Texto original em inglês. Grafia da fonte preservada.",
     "originalTitle": "O Estranho Caso de Benjamin Button",
@@ -1262,16 +1262,16 @@
     "downloads": {
       "pdf": {
         "filename": "F_Scott_Fitzgerald_O_Grande_Gatsby.pdf",
-        "bytes": 1094410,
-        "sha256": "dbac628694b89065a08b54418b06592da0fe93f8b4577c995da06318e199ccc6"
+        "bytes": 1093701,
+        "sha256": "1477f20c7d9c1660783c5a9bdeaaf2d536e706247e23df836b9e310563ad6cf1"
       },
       "epub": {
         "filename": "F_Scott_Fitzgerald_O_Grande_Gatsby.epub",
-        "bytes": 819147,
-        "sha256": "4951b472b80d43b9af333f2dd32fac75fd6be40837988de1c8203bfdf5bf63cf"
+        "bytes": 819371,
+        "sha256": "a559128639e1f423ddf2073c78febefe8dc75649d90982d10e027f8bd3a3891f"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-grande-gatsby-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-grande-gatsby-ficha-20261207/",
     "language": "en",
     "description": "O Grande Gatsby, de F. Scott Fitzgerald. Texto original em inglês. Grafia da fonte preservada.",
     "originalTitle": "O Grande Gatsby",
@@ -1303,16 +1303,16 @@
     "downloads": {
       "pdf": {
         "filename": "L052_The_Invisible_Man_H_G_Wells.pdf",
-        "bytes": 1175506,
-        "sha256": "4bbb8badea5450d2bb73785f5b44618b2acfd1ebacda3ecc0ed8e5c5917928f2"
+        "bytes": 1175034,
+        "sha256": "de94867ce611cffa40e355953eaa5c46262a4eb96101be3dfc79c6f0b63eb197"
       },
       "epub": {
         "filename": "L052_The_Invisible_Man_H_G_Wells.epub",
-        "bytes": 824716,
-        "sha256": "c9f3b4f3c51dead82e505dbc1f9aab94acdbf460daada13c32e137f79ad47930"
+        "bytes": 824605,
+        "sha256": "0af305eabba64746cf430292220c4a0666c6c8a9d983ea71d1183d40fae3420e"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-homem-invisivel-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-homem-invisivel-ficha-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "O Homem Invisível",
@@ -1344,16 +1344,16 @@
     "downloads": {
       "pdf": {
         "filename": "Eca_Ramalho_Misterio_Estrada_Sintra.pdf",
-        "bytes": 1363181,
-        "sha256": "42ba2b7f8ee8570920d7d8b8c9f47bcb77064dcb00a8b98d19c101ebc11fcec9"
+        "bytes": 1362452,
+        "sha256": "290563d9e9db8e597905aff3ca653888decfec123f1d5cf12a5a84e3065a00aa"
       },
       "epub": {
         "filename": "Eca_Ramalho_Misterio_Estrada_Sintra.epub",
-        "bytes": 849179,
-        "sha256": "04c11604e0cee926bf0be0a69541a10e4a1065aa357cc7c009553176bb0b5308"
+        "bytes": 849476,
+        "sha256": "b4cb78a6051bc9d54769344e16537db288b5dc7c06c39de7433f32c2e2ec0bc6"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-misterio-da-estrada-de-sintra-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-misterio-da-estrada-de-sintra-ficha-20261207/",
     "language": "pt",
     "description": "O Mistério da Estrada de Sintra, de Eça de Queiroz e Ramalho Ortigão. Texto original em português. Grafia da fonte preservada.",
     "originalTitle": "O Mistério da Estrada de Sintra",
@@ -1385,16 +1385,16 @@
     "downloads": {
       "pdf": {
         "filename": "Selma_Lagerlof_O_Tesouro.pdf",
-        "bytes": 901639,
-        "sha256": "a4e41a94f1ca76d4c41e90ca6d839fda2a7824f06b5a848742648a4e777b8c37"
+        "bytes": 901146,
+        "sha256": "b0c5014dda76d352dab973f21aa4e90f3478402e215af1d93313f922ef8ca3d1"
       },
       "epub": {
         "filename": "Selma_Lagerlof_O_Tesouro.epub",
-        "bytes": 725078,
-        "sha256": "1b65c84299c875d0331ebd09414c13dfb39b218ed44fb557a9f03c37a3a488b6"
+        "bytes": 725165,
+        "sha256": "3df259296cdbaabac82deaf401dddd3e4a009753cc7da4f926e6083d7811affd"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-tesouro-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-tesouro-ficha-20261207/",
     "language": "en",
     "description": "O Tesouro, de Selma Lagerlöf. Tradução inglesa de Arthur G. Chater. Grafia da fonte preservada.",
     "originalTitle": "O Tesouro",
@@ -1456,16 +1456,16 @@
     "downloads": {
       "pdf": {
         "filename": "L055_Poor_Folk_Fiodor_Dostoievski.pdf",
-        "bytes": 1049236,
-        "sha256": "b0a575bc552fd2bac1665612a045f31719946782c5756fc1c33025462d305bb9"
+        "bytes": 1048778,
+        "sha256": "f131d16054a84b12b9c4577f1dc3f3717eadacdb55ea53ebb264112d50ade224"
       },
       "epub": {
         "filename": "L055_Poor_Folk_Fiodor_Dostoievski.epub",
-        "bytes": 695072,
-        "sha256": "f7cf8379ee34c3774899d216cee568ebb2935c238d983a9c96335b82f48e0408"
+        "bytes": 694969,
+        "sha256": "53118f317e142c4e800d4b5674a227f75ee465ac6b480bdac086622263a72bca"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-poor-folk-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-poor-folk-ficha-20261207/",
     "language": "en",
     "description": "Tradução inglesa histórica de C. J. Hogarth.",
     "originalTitle": "Gente Pobre",
@@ -1497,16 +1497,16 @@
     "downloads": {
       "pdf": {
         "filename": "L069_Prometheus_Bound_Esquilo.pdf",
-        "bytes": 723810,
-        "sha256": "db409606bd57dba7d29bc10f0dd051346428269645b7801e79095b93cc7e43b5"
+        "bytes": 723330,
+        "sha256": "ff5cb89d836653cd707d4d2a3658ead1f5f38f6399369937122e0ea5cf1b50e0"
       },
       "epub": {
         "filename": "L069_Prometheus_Bound_Esquilo.epub",
-        "bytes": 631669,
-        "sha256": "2ce1c3f21a7cb0e10c1b6bdf3acc991291b5e941034df05faf2da7118f67fa10"
+        "bytes": 631568,
+        "sha256": "4e8a1bcd6ea8eeb063b05b8e614faf83b3d2d9be5c753e596681f6327c4428cc"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-prometheus-bound-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-prometheus-bound-ficha-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "Prometheus Bound",
@@ -1538,16 +1538,16 @@
     "downloads": {
       "pdf": {
         "filename": "Machado_de_Assis_Quincas_Borba.pdf",
-        "bytes": 1504132,
-        "sha256": "867b9e45afbdcba72ec515fb70ae68e01af2e2ed6fef3fcba369a774a11f8ecb"
+        "bytes": 1503396,
+        "sha256": "39740cea295fd0a7795c3f527f04343dd23e9220b3abae12e74e27ee879eec96"
       },
       "epub": {
         "filename": "Machado_de_Assis_Quincas_Borba.epub",
-        "bytes": 881949,
-        "sha256": "fb6dd042909e1cc787440d1134565a9d3b61a31ecfcd526371d916c3b581b64e"
+        "bytes": 882196,
+        "sha256": "64133e81f165c47f3b575d09206849ed4172127040606564cd23d577b209c102"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-quincas-borba-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-quincas-borba-ficha-20261207/",
     "language": "pt",
     "description": "Quincas Borba, de Machado de Assis. Texto original em português. Grafia da fonte preservada.",
     "originalTitle": "Quincas Borba",
@@ -1579,16 +1579,16 @@
     "downloads": {
       "pdf": {
         "filename": "Howard_Pyle_Rei_Artur.pdf",
-        "bytes": 1614809,
-        "sha256": "cd81a99ccf05662da9a0012a1076fb02c373149b7d7860abdc55a922c5a44c79"
+        "bytes": 1614100,
+        "sha256": "d1ba19a4c922445edf9be4ff45ee46f7119a9362b7eb3bfcee74f1dcc9040d28"
       },
       "epub": {
         "filename": "Howard_Pyle_Rei_Artur.epub",
-        "bytes": 901957,
-        "sha256": "013d065013f0b925e9038b62ab0de296566d517fdf7a5ae160dfadc64888f668"
+        "bytes": 902753,
+        "sha256": "3f06863e42dda0a2fe7240ab21e27adcb0466fb86008c8372d88bbe9d22e673e"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-rei-artur-e-os-seus-cavaleiros-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-rei-artur-e-os-seus-cavaleiros-ficha-20261207/",
     "language": "en",
     "description": "A História do Rei Artur e dos Seus Cavaleiros, de Howard Pyle. Texto original em inglês. Grafia da fonte preservada.",
     "originalTitle": "A História do Rei Artur e dos Seus Cavaleiros",
@@ -1620,16 +1620,16 @@
     "downloads": {
       "pdf": {
         "filename": "Howard_Pyle_Robin_dos_Bosques.pdf",
-        "bytes": 1605399,
-        "sha256": "b7ced84e97a8b3c3ae688d6b6f8fca12054d4ead81ba8888ff5835e22638c0a6"
+        "bytes": 1604691,
+        "sha256": "e5041f4ca0b3b6448e152fadea9bbc49db3d7cd27a0a35ebc6aa92634ffecdb4"
       },
       "epub": {
         "filename": "Howard_Pyle_Robin_dos_Bosques.epub",
-        "bytes": 1073084,
-        "sha256": "9aef9f637078a97516c4e6b9b890c5d7f7c2231787c4261a8eceda7f22cf384e"
+        "bytes": 1073662,
+        "sha256": "e84c56e98c3f9d86c9391b33cc2a166235608a6c2eaadd1d94fc59cf41d82274"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-robin-dos-bosques-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-robin-dos-bosques-ficha-20261207/",
     "language": "en",
     "description": "As Aventuras de Robin dos Bosques, de Howard Pyle. Texto original em inglês. Grafia da fonte preservada.",
     "originalTitle": "As Aventuras de Robin dos Bosques",
@@ -1702,16 +1702,16 @@
     "downloads": {
       "pdf": {
         "filename": "L039_Point_de_lendemain_Vivant_Denon.pdf",
-        "bytes": 871648,
-        "sha256": "7f18e23bdcf93381b84b0777819dd477eafe23f37bebc522f4edabeef1783726"
+        "bytes": 871170,
+        "sha256": "c452a7942b89af1e5690acedec60eb112690a83d5854713f5fbd1d9823c9627e"
       },
       "epub": {
         "filename": "L039_Point_de_lendemain_Vivant_Denon.epub",
-        "bytes": 761700,
-        "sha256": "b73c7551722a361050230330b5ecb63761debb634484cb3dcedfea34991433cb"
+        "bytes": 761591,
+        "sha256": "a5708cfb7bb84011722dfb192a3fae95123ce0ffe49e6472663588599193161a"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sem-amanha-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sem-amanha-ficha-20261207/",
     "language": "fr",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "Sem Amanhã",
@@ -1743,16 +1743,16 @@
     "downloads": {
       "pdf": {
         "filename": "Cicero_Sobre_a_Amizade.pdf",
-        "bytes": 884512,
-        "sha256": "faf8d20c2553bd04bb4cdfa47f7309bae8adc52f4c616e5fa3d55cddbd27227f"
+        "bytes": 884041,
+        "sha256": "61f0589d59a783c12df0ca9918ed663e56c0b3925bdf6da79b5e853e8e405c63"
       },
       "epub": {
         "filename": "Cicero_Sobre_a_Amizade.epub",
-        "bytes": 747080,
-        "sha256": "6bc3054a3ad4e9c17a5d55fb3286af86fde3fb910e0c79509a65d7742439377d"
+        "bytes": 747091,
+        "sha256": "23ec311576a9edd74b1c78f165a2cec3205d71126545a3b120e6805990dcf80c"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sobre-a-amizade-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sobre-a-amizade-ficha-20261207/",
     "language": "en",
     "description": "Sobre a Amizade, de Marco Túlio Cícero. Tradução inglesa de Andrew P. Peabody. Grafia da fonte preservada.",
     "originalTitle": "Sobre a Amizade",
@@ -1784,16 +1784,16 @@
     "downloads": {
       "pdf": {
         "filename": "L050_On_the_Shortness_of_Life_Seneca.pdf",
-        "bytes": 794194,
-        "sha256": "5d96dfb7703dffc51ab7f8a32f2563de078d3afd5dca90144bee7d6fe193bf55"
+        "bytes": 793731,
+        "sha256": "d29fc83367de88547dc8f2819d73a5b1615f125326fcf1ace0a3b38b8a24f62e"
       },
       "epub": {
         "filename": "L050_On_the_Shortness_of_Life_Seneca.epub",
-        "bytes": 731869,
-        "sha256": "16b4ebfca041299c50d468ed9c95e5046cb4159573cc117ddd9602d709715184"
+        "bytes": 731766,
+        "sha256": "efbc2caa99b8435452065fc89c73a4937ed4a903ac4298e32e939b77e7e5c792"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sobre-a-brevidade-da-vida-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sobre-a-brevidade-da-vida-ficha-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "Sobre a Brevidade da Vida",
@@ -1825,16 +1825,16 @@
     "downloads": {
       "pdf": {
         "filename": "L045_Sur_la_lecture_Marcel_Proust.pdf",
-        "bytes": 880333,
-        "sha256": "bf4fa2cff4060c9ce769066dd0af2cba11d974078c13aeb6cd591f4e71edf5fb"
+        "bytes": 879843,
+        "sha256": "82a231f0bf9376cdc911ee780d1a2db49b06e3a8a8aa816a40d190d6c8918599"
       },
       "epub": {
         "filename": "L045_Sur_la_lecture_Marcel_Proust.epub",
-        "bytes": 747105,
-        "sha256": "4781e78360561a8e12a692a59c484267163ac50394be807a04dcdd8321b2e824"
+        "bytes": 746996,
+        "sha256": "4e2620276ea9b4a9a847ef2be833371a7b674ecdad079430868f1f20bb830fd2"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sobre-a-leitura-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sobre-a-leitura-ficha-20261207/",
     "language": "fr",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "Sobre a Leitura",
@@ -1866,16 +1866,16 @@
     "downloads": {
       "pdf": {
         "filename": "L044_Symposium_Platao.pdf",
-        "bytes": 989320,
-        "sha256": "499e857fd981ad5fda611533a0779002475a66441542055db09b96cc10d67486"
+        "bytes": 988862,
+        "sha256": "16fc365b695112164283d64e6296d52d547f9aec60a86bf3d5c6eb2b7b9d1d73"
       },
       "epub": {
         "filename": "L044_Symposium_Platao.epub",
-        "bytes": 801766,
-        "sha256": "652d1b47e5ae47f39f6538e618160aecd44ce64fbb2be84978a892e970cd3f46"
+        "bytes": 801663,
+        "sha256": "da5365d60f7ebe7e2ae7481d01892e8cba78af1a3bc40092a9ec37c6dc5f03a4"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-symposium-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-symposium-ficha-20261207/",
     "language": "en",
     "description": "Tradução e introdução inglesas de Benjamin Jowett, documentadas na edição de Oxford de 1892.",
     "originalTitle": "O Banquete",
@@ -1907,16 +1907,16 @@
     "downloads": {
       "pdf": {
         "filename": "L027_The_Tao_Teh_King_Lao_Tse.pdf",
-        "bytes": 784547,
-        "sha256": "433eb9603ea5213f7276ab55e41641ed18828b0fa8f1e6af1f552821ee89a288"
+        "bytes": 784084,
+        "sha256": "442e774be5c18d64443621b599296a15f589d2ed3c5b962fe89ad286dc50e489"
       },
       "epub": {
         "filename": "L027_The_Tao_Teh_King_Lao_Tse.epub",
-        "bytes": 629453,
-        "sha256": "4a7ab18b92da99f6f07012eca7c250db0b9cf2ade729192e3e082e308a8d9b38"
+        "bytes": 629348,
+        "sha256": "5bf6d2b6cf04c3383f81f1cbce8d9cf3df9242cf17f825606bec2705fbb8a1ea"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-tao-teh-king-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-tao-teh-king-ficha-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "O Livro das Cinco Mil Palavras",
@@ -1948,16 +1948,16 @@
     "downloads": {
       "pdf": {
         "filename": "L043_The_Fifteen_Decisive_Battles_of_the_World_Edward_S_Creasy.pdf",
-        "bytes": 2082745,
-        "sha256": "2ab96040e8d30f2b1b433489d8b5e93e58747e6db78aaa3f84788259a83be114"
+        "bytes": 2082263,
+        "sha256": "352d763abc030395ac7d88586df4c560cbc6c59ca9d598afb4a43b6bb8337ba4"
       },
       "epub": {
         "filename": "L043_The_Fifteen_Decisive_Battles_of_the_World_Edward_S_Creasy.epub",
-        "bytes": 1058743,
-        "sha256": "02f6e9fbedff9dbd507ce7519b670199011cd935a1b20c4c7b6150712053c5c0"
+        "bytes": 1058632,
+        "sha256": "fc86a4ad6f0a053e5a6599c62cb9c084c3c63b30c9282d7d20f23796602e3288"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-fifteen-decisive-battles-of-the-world-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-fifteen-decisive-battles-of-the-world-ficha-20261207/",
     "language": "en",
     "description": "Texto inglês de Edward S. Creasy, publicado em 1851.",
     "originalTitle": "Quinze Batalhas Decisivas da Humanidade — De Maratona a Waterloo",
@@ -1989,16 +1989,16 @@
     "downloads": {
       "pdf": {
         "filename": "L062_The_Importance_of_Being_Earnest_Oscar_Wilde.pdf",
-        "bytes": 1008656,
-        "sha256": "c436d3f4f2070ce67b8e3f48804232318d888cd6ed5c02c071e3dcdade78d7a5"
+        "bytes": 1008183,
+        "sha256": "d7ac9c6a0f04414847839c0db9ec7d01d068de02241ee61357ad3d8971d7ca74"
       },
       "epub": {
         "filename": "L062_The_Importance_of_Being_Earnest_Oscar_Wilde.epub",
-        "bytes": 800491,
-        "sha256": "9590922fd1d6090ed88f743806ee391b91e4d5f906c0b566b4cbd2829867e45d"
+        "bytes": 800384,
+        "sha256": "f6d4cb866723b7b7cd1491a78b004a86c7e29f6426d073b76ff4e7121c41f3dd"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-importance-of-being-earnest-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-importance-of-being-earnest-ficha-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "The Importance of Being Earnest",
@@ -2030,16 +2030,16 @@
     "downloads": {
       "pdf": {
         "filename": "L074_The_Kreutzer_Sonata_Lev_Tolstoi.pdf",
-        "bytes": 856390,
-        "sha256": "e4f53251bd3f03447e16dbb5993c001bd0814d91214155df4f701ba4c60b48b2"
+        "bytes": 855933,
+        "sha256": "5842acfaff309b307b82309483a79605e17437336b0eca95040a49512e9ff1f3"
       },
       "epub": {
         "filename": "L074_The_Kreutzer_Sonata_Lev_Tolstoi.epub",
-        "bytes": 633345,
-        "sha256": "72bf312bb698fb8383e3768705690afa3a7635418aea52aa47e19cbfa8347dd8"
+        "bytes": 633246,
+        "sha256": "4f5521f798efabb37fab7e95621ea89e5d964e3f94148f9b25672cb8c8d44e0c"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-kreutzer-sonata-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-kreutzer-sonata-ficha-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "The Kreutzer Sonata",
@@ -2071,16 +2071,16 @@
     "downloads": {
       "pdf": {
         "filename": "L067_The_Oval_Portrait_Edgar_Allan_Poe.pdf",
-        "bytes": 647903,
-        "sha256": "ffb57678a37e28b7f94775168d326e9e148143a2f52c9538e1378cbaefa46cfd"
+        "bytes": 647434,
+        "sha256": "aac5ae453833ac98b5588c65d481105cb732c0d60f8a11749030d919cb6637c8"
       },
       "epub": {
         "filename": "L067_The_Oval_Portrait_Edgar_Allan_Poe.epub",
-        "bytes": 642663,
-        "sha256": "fdfd1973f852c6ae3820884c2281bfac55a1ba5003f9fbd143664ec8f3822e9d"
+        "bytes": 642552,
+        "sha256": "38f580fb29b569c99362d292842229ab2a8308a0baca7d67ee4da0067537e28a"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-oval-portrait-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-oval-portrait-ficha-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "The Oval Portrait",
@@ -2112,16 +2112,16 @@
     "downloads": {
       "pdf": {
         "filename": "L065_The_Poems_of_Sappho_Safo.pdf",
-        "bytes": 835434,
-        "sha256": "94446a2bad18691b7e879e8dbe9d80b0c44ffa4dbddbee6d16d29502bbd53c78"
+        "bytes": 834971,
+        "sha256": "0da1dd60e377ed9b616a0fd5ff3ff9b3c77f6749698b56e391b83cca70701115"
       },
       "epub": {
         "filename": "L065_The_Poems_of_Sappho_Safo.epub",
-        "bytes": 773815,
-        "sha256": "428054c7cea9bd32974e126fd00854c8cd93efbddea70c4945defb70bea05255"
+        "bytes": 773716,
+        "sha256": "052df317509447a3416f24e1136b424db80b33f8d60091e55a751561529d0129"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-poems-of-sappho-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-poems-of-sappho-ficha-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "The Poetry of Sappho",
@@ -2153,16 +2153,16 @@
     "downloads": {
       "pdf": {
         "filename": "L073_The_Ring_of_Thoth_Arthur_Conan_Doyle.pdf",
-        "bytes": 724185,
-        "sha256": "2c0b47374f4cbc1af484282f6dc1f033d18a06816a3048330fa4ffa40b06c200"
+        "bytes": 723711,
+        "sha256": "b8dd8157591d2d67fc362e42e958ee5593408e41ca60f98dba3b9355ca1de4e7"
       },
       "epub": {
         "filename": "L073_The_Ring_of_Thoth_Arthur_Conan_Doyle.epub",
-        "bytes": 695975,
-        "sha256": "6262d78a27371a7b7077019aec549c1a8beb40f25a496834ceea5cfb46908777"
+        "bytes": 695862,
+        "sha256": "14360673ed3608c123a9cce7bff756b1e7c27150903fb4133bb81a91c18d8455"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-ring-of-thoth-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-ring-of-thoth-ficha-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "O Anel de Thoth",
@@ -2194,16 +2194,16 @@
     "downloads": {
       "pdf": {
         "filename": "L072_The_Virgin_and_the_Gipsy_D_H_Lawrence.pdf",
-        "bytes": 1087374,
-        "sha256": "52d8c1f579663df4a652d8e78ce0f6e1ffb8af41c77863469200b5aa24053b69"
+        "bytes": 1086877,
+        "sha256": "d0795567ef8de1955eace43eb3e6d7cd871d66b7b0673621a37ed5d74553dbf3"
       },
       "epub": {
         "filename": "L072_The_Virgin_and_the_Gipsy_D_H_Lawrence.epub",
-        "bytes": 859532,
-        "sha256": "55f5811db87c4f0498fb1d64f622bcd615845cbf5731beb6e0290735bb097207"
+        "bytes": 859422,
+        "sha256": "94bdba0e29b7b9006c9b545eab6004817bd379ff74ab2e88ed20d900d4e8f920"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-virgin-and-the-gipsy-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-virgin-and-the-gipsy-ficha-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "The Virgin and the Gypsy",
@@ -2235,16 +2235,16 @@
     "downloads": {
       "pdf": {
         "filename": "L068_Three_Sundays_in_a_Week_Edgar_Allan_Poe.pdf",
-        "bytes": 819652,
-        "sha256": "9f554781000d84ad563003de879992321fa7897f9d8632a3a258e76ddd2d11b1"
+        "bytes": 819180,
+        "sha256": "2f26f724235ef8236bebc561ba09be92120943bc49d2d1f369e42678f40ea2a9"
       },
       "epub": {
         "filename": "L068_Three_Sundays_in_a_Week_Edgar_Allan_Poe.epub",
-        "bytes": 810827,
-        "sha256": "447bf38bd4e5b3f57775e6fc869d528b80a44bbfaf375ba6dd4bebc6c89a2cba"
+        "bytes": 810719,
+        "sha256": "7d2a921d9f97229c9ae624da53b75548afb4a500254e16cbaa32c198794a1bf3"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-three-sundays-in-a-week-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-three-sundays-in-a-week-ficha-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "Three Sundays in a Week",
@@ -2276,16 +2276,16 @@
     "downloads": {
       "pdf": {
         "filename": "L046_Traite_sur_la_tolerance_Voltaire.pdf",
-        "bytes": 1269122,
-        "sha256": "68dd4b27b6d91e9320d3b534b4eaafd017a93ecd1abe6f577ce06b74b75335a7"
+        "bytes": 1268626,
+        "sha256": "26ca15b5cd88ff227ff3c3d09696f96146271b89f5cdf3fbad74795c05d75a9d"
       },
       "epub": {
         "filename": "L046_Traite_sur_la_tolerance_Voltaire.epub",
-        "bytes": 940756,
-        "sha256": "c9a8e4b292c3e1cc76d1ea257b054ad330de62772a6aada003518b94de371112"
+        "bytes": 940650,
+        "sha256": "99a399fdf5da47b9c63df9d57c3d260966e1cc85aecbfa60f3e84c0b9f35c41a"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-traite-sur-la-tolerance-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-traite-sur-la-tolerance-ficha-20261207/",
     "language": "fr",
     "description": "Texto francês com as notas históricas. A nota técnica moderna da fonte digital não foi reproduzida.",
     "originalTitle": "Tratado sobre a Tolerância",
@@ -2317,16 +2317,16 @@
     "downloads": {
       "pdf": {
         "filename": "L021_Triste_Fim_de_Polycarpo_Quaresma_Lima_Barreto.pdf",
-        "bytes": 1489716,
-        "sha256": "e24bcfe40d7c017ae3e12f016fc66a06df646e2ba66ecac87d5044c680681853"
+        "bytes": 1489239,
+        "sha256": "13f639810ad88492da0d1370c804558971ed89a386c3154e7ed9e13d6881a6ba"
       },
       "epub": {
         "filename": "L021_Triste_Fim_de_Polycarpo_Quaresma_Lima_Barreto.epub",
-        "bytes": 1024183,
-        "sha256": "2acfb068727d98fb6792e97dacec5bfcad83e296a46508e1d6ec0673fd491509"
+        "bytes": 1024075,
+        "sha256": "eea5ebbcd971d53f19a02d040f19505ada41765d48899780db688526720aa619"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-triste-fim-de-polycarpo-quaresma-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-triste-fim-de-polycarpo-quaresma-ficha-20261207/",
     "language": "pt",
     "description": "Texto português da edição de 1915.",
     "originalTitle": "Triste Fim de Policarpo Quaresma",
@@ -2358,16 +2358,16 @@
     "downloads": {
       "pdf": {
         "filename": "L076_Ulysses_James_Joyce.pdf",
-        "bytes": 2924216,
-        "sha256": "84c2975951c1de2a822eb5f57a53dd62b091f5db08c93c84da03a1245a9da2bd"
+        "bytes": 2923900,
+        "sha256": "ff9469f798b1ab061c18818ce7452664ed636365e4c959aa6bbf7171df75449d"
       },
       "epub": {
         "filename": "L076_Ulysses_James_Joyce.epub",
-        "bytes": 1384513,
-        "sha256": "ce3d3becd4d08a02e153acc38e13be40f409d91d4d5da098096890d0856fbb46"
+        "bytes": 1384403,
+        "sha256": "11d1404853cda00aaac3fa9c03d526b364f5339d1490b13502324fd4056e666c"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-ulysses-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-ulysses-ficha-20261207/",
     "language": "en",
     "description": "O texto segue a transcrição do Project Gutenberg, n.º 4300, baseada em edições impressas anteriores a 1923.",
     "descriptionLink": {
@@ -2403,13 +2403,13 @@
     "downloads": {
       "pdf": {
         "filename": "Um_poeta_lirico_colecao_contos.pdf",
-        "bytes": 729129,
-        "sha256": "8f815d691ae0c216daba404691207ef0b81a0015defae42e43b44a139fbd1cbc"
+        "bytes": 728514,
+        "sha256": "5a6f3f58dc5c4cf8e9cae96a422b733e3cab1789b7e16b8d1177586b1ab92978"
       },
       "epub": {
         "filename": "Um_poeta_lirico_colecao_contos.epub",
-        "bytes": 982827,
-        "sha256": "effa0a4972619d621925ee82678a0aed3b117f6d0278a44753aec9ea64418576"
+        "bytes": 982727,
+        "sha256": "e1bb7e42ad9a037d13b1072d16f88e90a45f3a96b445741840b4473b5cde79f6"
       }
     },
     "language": "pt-PT",
@@ -2421,7 +2421,8 @@
       "muted": "#635848",
       "border": "#cfc4b6",
       "track": "#d4c2a9"
-    }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-um-poeta-lirico-ficha-20261207/"
   },
   {
     "id": "viagens-de-marco-polo",
@@ -2432,16 +2433,16 @@
     "downloads": {
       "pdf": {
         "filename": "L035_The_Travels_of_Marco_Polo_Marco_Polo.pdf",
-        "bytes": 7350525,
-        "sha256": "1f82ff2d112ed7bbff94b1283285f5261591e1c32baf7eb030d17741eb24973a"
+        "bytes": 7350037,
+        "sha256": "91f56ea81291a661d2020bc9cb861485d8a1bd1d66a825e66272cee2bde2b807"
       },
       "epub": {
         "filename": "L035_The_Travels_of_Marco_Polo_Marco_Polo.epub",
-        "bytes": 2925022,
-        "sha256": "ce1472146ff5c0a97e6c0b536d89f8b2160dded65e2d008a2be3516724f755f9"
+        "bytes": 2924916,
+        "sha256": "29e3459167150d92b70bc0f04ce48ad21694aacaefc94f812fd5dfba551ef59b"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-viagens-de-marco-polo-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-viagens-de-marco-polo-ficha-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "Viagens",
@@ -2473,16 +2474,16 @@
     "downloads": {
       "pdf": {
         "filename": "L081_White_Nights_Fiodor_Dostoievski.pdf",
-        "bytes": 822795,
-        "sha256": "06a7eba39fc518bda559a730a104c644aa5c1ea43dd06a59d1b6ef28e14799a7"
+        "bytes": 822299,
+        "sha256": "611f10853eb7751a228a915c237ec63157e7fb5cb85523b2811640d87bc6ea79"
       },
       "epub": {
         "filename": "L081_White_Nights_Fiodor_Dostoievski.epub",
-        "bytes": 707687,
-        "sha256": "0433262d17404dee9b2ed70b0ccc36753fb11052c8fa9259bc878e3189b98f8f"
+        "bytes": 707590,
+        "sha256": "dd8158566f5461c2e6a0c8dcf43333836c3e230a9f463810fa8d8fb20f33dff0"
       }
     },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-white-nights-v1/",
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-white-nights-ficha-20261207/",
     "language": "en",
     "description": "Edição de leitura da Biblioteca Universal, baseada na fonte indicada. Capa própria e acesso gratuito.",
     "originalTitle": "Noites Brancas",

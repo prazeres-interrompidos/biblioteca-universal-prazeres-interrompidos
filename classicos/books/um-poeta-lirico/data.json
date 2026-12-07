@@ -37,7 +37,7 @@
     "Edição digital: Prazeres Interrompidos, 2026.<br/>Biblioteca Universal · Coleção: Contos.",
     "Texto de <i>Contos</i>, 3.ª edição. Porto: Livraria Chardron, de Lelo &amp; Irmão, 1913.",
     "Fonte: Project Gutenberg, eBook n.º 31347.<br/>Transcrição: Pedro Saborano e Online Distributed Proofreading Team.<br/><a href=\"https://www.gutenberg.org/ebooks/31347\">www.gutenberg.org/ebooks/31347</a>",
-    "Grafia preservada. Texto em domínio público em Portugal (<a href=\"https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475\">artigos 31.º e 38.º do Código do Direito de Autor e dos Direitos Conexos</a>).",
+    "Grafia preservada. Texto original em domínio público em Portugal.",
     "Capa e contracapa: ilustração criada com inteligência artificial.<br/>Distribuição gratuita e sem fins comerciais."
   ],
   "paragraphs": [
@@ -136,5 +136,5 @@
     "track": "#d4c2a9"
   },
   "releaseTag": "classicos-um-poeta-lirico-ficha-20261207",
-  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-um-poeta-lirico-v1/"
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-um-poeta-lirico-ficha-20261207/"
 }

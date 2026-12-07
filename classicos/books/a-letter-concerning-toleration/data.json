@@ -6,7 +6,7 @@
   "approvalDate": "2026-12-06",
   "publicationApproved": true,
   "releaseTag": "classicos-a-letter-concerning-toleration-ficha-20261207",
-  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-letter-concerning-toleration-v1/",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-letter-concerning-toleration-ficha-20261207/",
   "title": "A Letter Concerning Toleration",
   "originalTitle": "Carta sobre a Tolerância",
   "author": "John Locke",
@@ -44,7 +44,7 @@
     "Texto de <i xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\">A letter concerning toleration. Londres: Awnsham Churchill, 1689.</i>.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/>Fonte: EEBO Text Creation Partnership (Universidades de Oxford e Michigan).<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/><a xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" href=\"https://github.com/textcreationpartnership/A48884\">https://github.com/textcreationpartnership/A48884</a>",
     "Transcrição e preparação da fonte: Text Creation Partnership, EEBO-TCP A48884.",
     "Grafia da fonte preservada. Edição de texto; ilustrações da edição de origem não reproduzidas.",
-    "Texto em domínio público em Portugal, segundo os prazos aplicáveis ao autor e ao tradutor (<a xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" href=\"https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475\">artigos 31.º e 38.º do CDADC</a>).",
+    "Texto original em domínio público em Portugal.<br/>Tradução em domínio público em Portugal.",
     "Transcrição digital disponibilizada sob <a xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>.",
     "Capa e contracapa: ilustração criada com inteligência artificial.<br xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\"/>Distribuição gratuita e sem fins comerciais."
   ],
