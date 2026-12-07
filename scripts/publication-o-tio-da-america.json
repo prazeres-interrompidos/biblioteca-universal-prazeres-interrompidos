@@ -1,0 +1,72 @@
+{
+  "id": "o-tio-da-america",
+  "title": "O Tio da America",
+  "author": "Fialho de Almeida",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "70819",
+    "url": "https://www.gutenberg.org/ebooks/70819",
+    "edition": "Contos. Porto e Braga: Livraria Internacional de Ernesto Chardron, 1881.",
+    "transcriptionCredits": "Rita Farinha e Online Distributed Proofreading Team"
+  },
+  "approval": {
+    "date": "2026-12-07",
+    "source": "Mensagem do responsável pelo projeto nesta conversa",
+    "text": "está confirmado",
+    "bookIds": [
+      "a-aia",
+      "o-tio-da-america"
+    ],
+    "editorialApproved": true,
+    "publicationApproved": true
+  },
+  "approvalDate": "2026-12-07",
+  "publicationApproved": true,
+  "publishedDate": "2026-12-07",
+  "paragraphCount": 99,
+  "wordCount": 3589,
+  "pdfPages": 22,
+  "downloads": {
+    "pdf": {
+      "filename": "O_Tio_da_America_Fialho_de_Almeida.pdf",
+      "bytes": 5392554,
+      "sha256": "603329c2e108ecf750f4389c2f778f97b572140fa0058ae8a211ec8eb194e283"
+    },
+    "epub": {
+      "filename": "O_Tio_da_America_Fialho_de_Almeida.epub",
+      "bytes": 3015852,
+      "sha256": "3d40a569ee0d84bc7166d21dae8967f7725c04f6c039f702c5a1c7a33c436242"
+    }
+  },
+  "rights": {
+    "verifiedOn": "2026-12-07",
+    "Portugal": {
+      "status": "Texto original em domínio público",
+      "authorDeath": 1911,
+      "basis": "CDADC, artigo 31.º, n.os 1 e 2: prazo de 70 anos após a morte, com efeitos a partir de 1 de janeiro do ano seguinte. Prazo ultrapassado.",
+      "source": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842"
+    },
+    "UnitedStates": {
+      "status": "Texto original em domínio público",
+      "basis": "Estatuto declarado no registo do Project Gutenberg; edição de 1881, anterior a 1931.",
+      "source": "https://www.gutenberg.org/ebooks/70819"
+    },
+    "translation": "Não existe tradução: original em português.",
+    "transcription": "Transcrição do Gutenberg identificada e creditada. Não se atribui autoria literária aos transcritores.",
+    "illustrations": "Capa e contracapa novas criadas com inteligência artificial, aprovadas pelo responsável do projeto em 7 de dezembro de 2026. Estatuto separado do texto original; não se declara domínio público das imagens.",
+    "notes": "Sem notas ou prefácios modernos de terceiros; sem ilustrações históricas da fonte.",
+    "fonts": "Noto, SIL Open Font License 1.1; licença incluída.",
+    "access": "Distribuição gratuita; informação de acesso separada dos direitos."
+  },
+  "textSha256": "f0065364e636a0a20dd2b74d558fa13a5776409d6edd774372f1a515437ac22a",
+  "illustrationMasterSha256": "759ad89e5b6663a3adf2ec36251700ec8859bd2c5a2ffaa3d78ed2fa40aea992",
+  "readerBaseCommit": "7963436efca836abc89701a720a46fe1c1e51667",
+  "sharedReaderModified": false,
+  "editorialNote": "Publicação das provas confirmadas, com remoção exclusiva das indicações de prova. Texto, ilustrações e grafia aprovados preservados. Sem ligação a episódio não publicado.",
+  "alternativeArtworkApproval": {
+    "date": "2026-12-07",
+    "text": "podes avançar com esta nova capa",
+    "scope": "Capa com a carta e o retrato perdidos; contracapa com o quarto preparado para o visitante.",
+    "illustrationMasterSha256": "759ad89e5b6663a3adf2ec36251700ec8859bd2c5a2ffaa3d78ed2fa40aea992"
+  }
+}
