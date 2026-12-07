@@ -1,7 +1,7 @@
-::highlight(pi-marca-amarelo) { text-decoration: underline 3px #ab7400; }
-::highlight(pi-marca-verde) { text-decoration: underline 3px #237445; }
-::highlight(pi-marca-azul) { text-decoration: underline 3px #2866a8; }
-::highlight(pi-marca-rosa) { text-decoration: underline 3px #ac3972; }
+::highlight(pi-marca-amarelo) { background-color: #fae7ad; }
+::highlight(pi-marca-verde) { background-color: #d1ead9; }
+::highlight(pi-marca-azul) { background-color: #d6e8fa; }
+::highlight(pi-marca-rosa) { background-color: #f6dbe8; }
 #pi-sublinhar {
   position:fixed; z-index:101; right:max(.7rem, env(safe-area-inset-right)); bottom:max(.7rem, env(safe-area-inset-bottom));
   box-sizing:border-box; width:min(21rem,calc(100% - 1.4rem)); max-height:calc(100dvh - 1.4rem); overflow:auto;

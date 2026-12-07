@@ -17,7 +17,7 @@
     toggle.addEventListener('click',()=>{
       panel.hidden=!panel.hidden;
       toggle.setAttribute('aria-pressed',String(!panel.hidden));
-      status.textContent='Este navegador não disponibiliza sublinhados neste leitor.';
+      status.textContent='Este navegador não disponibiliza realces neste leitor.';
       panel.querySelector('.pi-marca-acoes').hidden=true;
       touch.style.display='none';
       panel.querySelector('.pi-marca-cores').hidden=true;
@@ -87,7 +87,7 @@
         try {
           const raw=JSON.parse(localStorage.getItem(storageKey)||'[]');
           if(Array.isArray(raw)) marks=raw.filter(x=>x&&colors.includes(x.c)&&[x.p,x.a,x.b].every(Number.isInteger)&&x.a>=0&&x.a<x.b&&x.b<=model.offsets.get(x.p));
-        } catch { status.textContent='Não consegui recuperar os sublinhados guardados.'; }
+        } catch { status.textContent='Não consegui recuperar os realces guardados.'; }
       }
       const highlights=Object.fromEntries(colors.map(c=>[c,new Highlight()]));
       document.querySelectorAll('#book .page-prose [data-source-paragraph]').forEach(block=>{
@@ -137,7 +137,7 @@
       else compact.push({...m});
     });
     marks=compact;
-    persist(add?'Sublinhado guardado neste navegador.':'Sublinhado removido da seleção.');
+    persist(add?'Realce guardado neste navegador.':'Realce removido da seleção.');
   }
   function open() {
     active=true;panel.hidden=false;toggle.setAttribute('aria-pressed','true');stage.closest('.reader-surface').classList.add('pi-marca-ativa');
@@ -181,7 +181,7 @@
     touchAnchor=null;
     selection.removeAllRanges();selection.addRange(range);
     readSelection();
-    status.textContent=choice?'Escolhe a cor e toca em «Sublinhar seleção».':help;
+    status.textContent=choice?'Escolhe a cor e toca em «Realçar seleção».':help;
   }
   function paintButton(open) {
     clearSelection();

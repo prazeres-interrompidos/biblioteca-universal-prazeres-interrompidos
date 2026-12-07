@@ -15,8 +15,8 @@
 .pi-voz select {flex:1;min-width:0;padding:.3rem;color:inherit;background:white}
 .pi-voz p {margin:.4rem 0 0}
 .pi-voz :disabled {opacity:.65}
-::highlight(pi-voz-frase) { background-color:#f8df98; color:#302824; }
-.pi-voz__frase-alternativa { background:#f8df98; color:#302824; }
+::highlight(pi-voz-frase) { text-decoration:underline solid 2px #8b3e31; }
+.pi-voz__frase-alternativa { text-decoration:underline solid 2px #8b3e31; }
 
 #pi-voz-pausa-direta[hidden] {display:none!important}
 #pi-voz-pausa-direta { min-height:44px }
