@@ -20,3 +20,7 @@
 
 #pi-voz-pausa-direta[hidden] {display:none!important}
 #pi-voz-pausa-direta { min-height:44px }
+
+.pi-voz__frases { margin-top:.45rem }
+.pi-voz__frases .button { flex:1 1 auto }
+.pi-voz [aria-disabled="true"] { opacity:.58;cursor:default }
