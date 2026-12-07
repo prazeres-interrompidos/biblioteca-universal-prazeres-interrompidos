@@ -7,7 +7,6 @@
   const start = panel.querySelector('#pi-voz-start');
   const stop = panel.querySelector('#pi-voz-stop');
   const select = panel.querySelector('#pi-voz-voice');
-  const selectLabel = select.closest('label');
   panel.hidden = false;
   if (!synth || typeof window.SpeechSynthesisUtterance !== 'function') {
     start.hidden = true;
@@ -31,15 +30,15 @@
     const exact = v => Number(normalizeLang(v.lang) === locale);
     voices = supported.has(family) ? synth.getVoices().filter(v => v.localService === true && matchingVoice(v)) : [];
     voices.sort((a,b) => exact(b)-exact(a) || Number(b.default)-Number(a.default) || a.name.localeCompare(b.name,'pt'));
-    select.replaceChildren(...voices.map(v => new Option(`${v.name} (${v.lang})`,voiceKey(v))));
+    select.replaceChildren(...(voices.length ? voices.map(v => new Option(`${v.name} (${v.lang})`,voiceKey(v))) : [new Option('Sem vozes disponíveis','')]));
     if (voices.some(v => voiceKey(v)===prior)) select.value = prior;
-    selectLabel.hidden = voices.length < 2;
+    select.disabled = !voices.length || state === 'playing';
   }
   function show(next, message) {
     state = next;
     start.textContent = ({idle:'Ler em voz alta',playing:'Pausar leitura',paused:'Retomar leitura'})[next];
     stop.hidden = next === 'idle';
-    select.disabled = next !== 'idle';
+    select.disabled = !voices.length || next === 'playing';
     status.textContent = message;
   }
   function invalidate() {
@@ -134,6 +133,6 @@
   document.addEventListener('visibilitychange',() => {
     if (document.hidden && state==='playing') {invalidate();show('paused','Leitura em pausa. Toca em «Retomar leitura» para continuar.');}
   });
-  synth.addEventListener?.('voiceschanged',() => {if(state==='idle')loadVoices();});
+  synth.addEventListener?.('voiceschanged',() => {if(state!=='playing')loadVoices();});
   loadVoices();
 })();
