@@ -1,5 +1,35 @@
 [
   {
+    "id": "a-aia",
+    "title": "A Aia",
+    "author": "Eça de Queiroz",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Aia_Eca_de_Queiroz.pdf",
+        "bytes": 5069882,
+        "sha256": "6bf2c75d5335a259761c935004888e62532e74b93858a1ca4e1e88cc1255b2f3"
+      },
+      "epub": {
+        "filename": "A_Aia_Eca_de_Queiroz.epub",
+        "bytes": 2512814,
+        "sha256": "3768d1cf98359381eeb7eb3555d48a6e0661c7a766c6fe921c7711e53f58c2e7"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-aia-um-livro-um-conto-20261207/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
     "id": "a-cartomante",
     "title": "A Cartomante",
     "author": "Machado de Assis",
@@ -1415,6 +1445,36 @@
       "muted": "#635248",
       "border": "#cfbfb6",
       "track": "#d4b9a9"
+    }
+  },
+  {
+    "id": "o-tio-da-america",
+    "title": "O Tio da America",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "pdfPages": 22,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Tio_da_America_Fialho_de_Almeida.pdf",
+        "bytes": 5392554,
+        "sha256": "603329c2e108ecf750f4389c2f778f97b572140fa0058ae8a211ec8eb194e283"
+      },
+      "epub": {
+        "filename": "O_Tio_da_America_Fialho_de_Almeida.epub",
+        "bytes": 3015852,
+        "sha256": "3d40a569ee0d84bc7166d21dae8967f7725c04f6c039f702c5a1c7a33c436242"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-tio-da-america-um-livro-um-conto-20261207/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Contos. Porto e Braga: Livraria Internacional de Ernesto Chardron, 1881. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
     }
   },
   {
