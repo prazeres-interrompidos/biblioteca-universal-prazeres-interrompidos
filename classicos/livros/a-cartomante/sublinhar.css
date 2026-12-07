@@ -1,0 +1,32 @@
+::highlight(pi-marca-amarelo) { text-decoration: underline 3px #ab7400; }
+::highlight(pi-marca-verde) { text-decoration: underline 3px #237445; }
+::highlight(pi-marca-azul) { text-decoration: underline 3px #2866a8; }
+::highlight(pi-marca-rosa) { text-decoration: underline 3px #ac3972; }
+#pi-sublinhar {
+  position:fixed; z-index:101; right:max(.7rem, env(safe-area-inset-right)); bottom:max(.7rem, env(safe-area-inset-bottom));
+  box-sizing:border-box; width:min(21rem,calc(100% - 1.4rem)); max-height:calc(100dvh - 1.4rem); overflow:auto;
+  padding:.65rem; border:1px solid #d5c7b7; border-radius:14px; background:#fffdf9; color:#302824;
+  box-shadow:0 6px 24px #321e2029; font:14px/1.35 var(--sans,system-ui,sans-serif);
+}
+#pi-sublinhar[hidden],#pi-sublinhar-toggle[hidden],.pi-marca-ativa #pi-voz-pausa-direta {display:none!important}
+#pi-sublinhar-toggle[aria-pressed=true] {border-color:#532b35;background:#f0e2e5}
+.pi-marca-cabecalho,.pi-marca-acoes,.pi-marca-cores {display:flex;align-items:center;gap:.3rem;flex-wrap:wrap}
+.pi-marca-cabecalho {justify-content:space-between}
+.pi-marca-cores {border:0;margin:.14rem 0 .4rem;padding:0}
+.pi-marca-cores legend {padding:0;margin:0 0 .15rem}
+.pi-marca-cores label {width:44px;height:44px;display:grid;place-items:center;position:relative;cursor:pointer}
+.pi-marca-cores input {opacity:0;position:absolute;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.pi-marca-cores label>span {width:27px;height:27px;border:1px solid #665c56;border-radius:50%;box-sizing:border-box}
+.pi-marca-cores input:checked+span {box-shadow:0 0 0 2px #fffdf9,0 0 0 4px #532b35}
+.pi-marca-cores input:focus-visible+span {outline:2px solid #2e628b;outline-offset:5px}
+.marca-amarelo {background:#f4d276}.marca-verde {background:#9cd8b0}.marca-azul {background:#a2c9f0}.marca-rosa {background:#f3aacd}
+#pi-sublinhar .button {min-height:44px}
+#pi-sublinhar [aria-disabled=true] {opacity:.55;cursor:default}
+#pi-sublinhar p {margin:.3rem 0 0}
+.pi-marca-ativa #book .page-prose,.pi-marca-ativa #book .page-prose * {user-select:text;-webkit-user-select:text;cursor:text}
+.pi-marca-ativa #book .page-prose ::selection {background:#b6cdf2;color:#1c2330}
+@media (max-width:480px) { #pi-sublinhar { width:calc(100% - 1.4rem); } }
+
+#pi-marca-toques {display:none;margin:0 0 .35rem}
+@media (pointer:coarse) { #pi-marca-toques { display:inline-flex;align-items:center } }
+#pi-marca-toques[aria-pressed=true] { border-color:#532b35;background:#f0e2e5 }
