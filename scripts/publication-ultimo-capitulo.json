@@ -1,0 +1,72 @@
+{
+  "id": "ultimo-capitulo",
+  "title": "Ultimo Capitulo",
+  "author": "Machado de Assis",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "33056",
+    "url": "https://www.gutenberg.org/ebooks/33056",
+    "edition": "Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884.",
+    "transcriptionCredits": "Pedro Saborano",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/33056/pg33056-images.html#SECTION00030000"
+  },
+  "approval": {
+    "date": "2026-12-07",
+    "source": "Confirmações do responsável pelo projeto nesta conversa",
+    "messages": [
+      "sim, gosto desta",
+      "confirmo os outros dois também"
+    ],
+    "bookIds": [
+      "a-egreja-do-diabo",
+      "o-lapso",
+      "ultimo-capitulo"
+    ],
+    "editorialApproved": true,
+    "publicationApproved": true
+  },
+  "approvalDate": "2026-12-07",
+  "publicationApproved": true,
+  "publishedDate": "2026-12-07",
+  "paragraphCount": 28,
+  "wordCount": 3003,
+  "pdfPages": 17,
+  "downloads": {
+    "pdf": {
+      "filename": "Ultimo_Capitulo_Machado_de_Assis.pdf",
+      "bytes": 5182314,
+      "sha256": "650a0b8555cfff3a71675d579d52916c8298068a5c3e0a821d8b4c307960e8c1"
+    },
+    "epub": {
+      "filename": "Ultimo_Capitulo_Machado_de_Assis.epub",
+      "bytes": 2671174,
+      "sha256": "e028cc229b036cdc220e38d8b87134d62518157409a69f0c094a6f9b54208c9f"
+    }
+  },
+  "rights": {
+    "verifiedOn": "2026-12-07",
+    "Portugal": {
+      "status": "Texto original em domínio público",
+      "authorDeath": "1908-09-29",
+      "biography": "https://www.academia.org.br/academicos/machado-de-assis/biografia",
+      "basis": "CDADC, artigo 31.º, n.os 1 e 2: 70 anos após a morte do autor; caducidade a partir de 1 de janeiro do ano seguinte ao termo do prazo. Prazo ultrapassado. Artigo 38.º, n.º 1: entrada no domínio público após os prazos de proteção.",
+      "source": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842"
+    },
+    "UnitedStates": {
+      "status": "Texto original em domínio público",
+      "basis": "Registo do Project Gutenberg: Public domain in the USA; edição de 1884, anterior a 1931.",
+      "source": "https://www.gutenberg.org/ebooks/33056"
+    },
+    "translation": "Original em português; não existe tradução nova. Epígrafe de O Lapso reproduzida tal como consta na edição de 1884, sem substituição por tradução moderna.",
+    "transcription": "Pedro Saborano, conforme créditos da transcrição do Project Gutenberg n.º 33056.",
+    "illustrations": "Imagens novas criadas com inteligência artificial para estas provas; estatuto separado do texto original; não se declara domínio público das imagens. Tipografia reduzida em 7 de dezembro de 2026 segundo as referências da coleção.",
+    "notes": "Sem notas ou prefácios modernos de terceiros; sem ilustrações históricas da fonte.",
+    "fonts": "Noto, SIL Open Font License 1.1; licença incluída.",
+    "access": "Distribuição gratuita; informação de acesso separada dos direitos."
+  },
+  "textSha256": "bd08d24a14c17adbf8384e7a1b6563b336ac892ec1f3b7aa829a2e413934c3a5",
+  "illustrationMasterSha256": "f2f84dadfaea4a74db087b003e479f8410ae87c06f718323221128ff6fdff941",
+  "readerBaseCommit": "33036f15f88bd5be3702ece5ec756d1512d53ea5",
+  "sharedReaderModified": false,
+  "editorialNote": "Publicação das provas aprovadas com remoção exclusiva das indicações de prova. Capas aprovadas, texto e grafia preservados. Sem ligação a episódio não confirmado."
+}

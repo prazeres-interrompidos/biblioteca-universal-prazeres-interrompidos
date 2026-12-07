@@ -1,0 +1,72 @@
+{
+  "id": "o-lapso",
+  "title": "O Lapso",
+  "author": "Machado de Assis",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "33056",
+    "url": "https://www.gutenberg.org/ebooks/33056",
+    "edition": "Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884.",
+    "transcriptionCredits": "Pedro Saborano",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/33056/pg33056-images.html#SECTION00020000"
+  },
+  "approval": {
+    "date": "2026-12-07",
+    "source": "Confirmações do responsável pelo projeto nesta conversa",
+    "messages": [
+      "sim, gosto desta",
+      "confirmo os outros dois também"
+    ],
+    "bookIds": [
+      "a-egreja-do-diabo",
+      "o-lapso",
+      "ultimo-capitulo"
+    ],
+    "editorialApproved": true,
+    "publicationApproved": true
+  },
+  "approvalDate": "2026-12-07",
+  "publicationApproved": true,
+  "publishedDate": "2026-12-07",
+  "paragraphCount": 37,
+  "wordCount": 3036,
+  "pdfPages": 18,
+  "downloads": {
+    "pdf": {
+      "filename": "O_Lapso_Machado_de_Assis.pdf",
+      "bytes": 5057031,
+      "sha256": "1bcf02e11884f6da8be57a0e1bdc91915ace8833689ba7dedfbef541422a1948"
+    },
+    "epub": {
+      "filename": "O_Lapso_Machado_de_Assis.epub",
+      "bytes": 2454017,
+      "sha256": "fcee1717ad2507f9476c52c2795ee408bc261d4382b63f8dc8ae6cc6c368807c"
+    }
+  },
+  "rights": {
+    "verifiedOn": "2026-12-07",
+    "Portugal": {
+      "status": "Texto original em domínio público",
+      "authorDeath": "1908-09-29",
+      "biography": "https://www.academia.org.br/academicos/machado-de-assis/biografia",
+      "basis": "CDADC, artigo 31.º, n.os 1 e 2: 70 anos após a morte do autor; caducidade a partir de 1 de janeiro do ano seguinte ao termo do prazo. Prazo ultrapassado. Artigo 38.º, n.º 1: entrada no domínio público após os prazos de proteção.",
+      "source": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842"
+    },
+    "UnitedStates": {
+      "status": "Texto original em domínio público",
+      "basis": "Registo do Project Gutenberg: Public domain in the USA; edição de 1884, anterior a 1931.",
+      "source": "https://www.gutenberg.org/ebooks/33056"
+    },
+    "translation": "Original em português; não existe tradução nova. Epígrafe de O Lapso reproduzida tal como consta na edição de 1884, sem substituição por tradução moderna.",
+    "transcription": "Pedro Saborano, conforme créditos da transcrição do Project Gutenberg n.º 33056.",
+    "illustrations": "Imagens novas criadas com inteligência artificial para estas provas; estatuto separado do texto original; não se declara domínio público das imagens. Tipografia reduzida em 7 de dezembro de 2026 segundo as referências da coleção.",
+    "notes": "Sem notas ou prefácios modernos de terceiros; sem ilustrações históricas da fonte.",
+    "fonts": "Noto, SIL Open Font License 1.1; licença incluída.",
+    "access": "Distribuição gratuita; informação de acesso separada dos direitos."
+  },
+  "textSha256": "eb5bd8de487ea798684a91457d95f2d79b59642fa7aedae642f069866220d0c1",
+  "illustrationMasterSha256": "0a5607e63e4b912098b0e005cf26e28589a1ccc65c22c015cadfc8c71b6335ba",
+  "readerBaseCommit": "33036f15f88bd5be3702ece5ec756d1512d53ea5",
+  "sharedReaderModified": false,
+  "editorialNote": "Publicação das provas aprovadas com remoção exclusiva das indicações de prova. Capas aprovadas, texto e grafia preservados. Sem ligação a episódio não confirmado."
+}

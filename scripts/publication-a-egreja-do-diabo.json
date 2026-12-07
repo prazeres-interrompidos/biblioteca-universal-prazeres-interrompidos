@@ -1,0 +1,79 @@
+{
+  "id": "a-egreja-do-diabo",
+  "title": "A Egreja do Diabo",
+  "author": "Machado de Assis",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "33056",
+    "url": "https://www.gutenberg.org/ebooks/33056",
+    "edition": "Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884.",
+    "transcriptionCredits": "Pedro Saborano",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/33056/pg33056-images.html#SECTION00010000"
+  },
+  "approval": {
+    "date": "2026-12-07",
+    "source": "Confirmações do responsável pelo projeto nesta conversa",
+    "messages": [
+      "sim, gosto desta",
+      "confirmo os outros dois também"
+    ],
+    "bookIds": [
+      "a-egreja-do-diabo",
+      "o-lapso",
+      "ultimo-capitulo"
+    ],
+    "editorialApproved": true,
+    "publicationApproved": true
+  },
+  "approvalDate": "2026-12-07",
+  "publicationApproved": true,
+  "publishedDate": "2026-12-07",
+  "paragraphCount": 46,
+  "wordCount": 2624,
+  "pdfPages": 17,
+  "downloads": {
+    "pdf": {
+      "filename": "A_Egreja_do_Diabo_Machado_de_Assis.pdf",
+      "bytes": 4996067,
+      "sha256": "f95e40a7c1a5f0b2d48b4c9bc5ec1f02dcddf25e4adc27b2b90eb94e3e35499b"
+    },
+    "epub": {
+      "filename": "A_Egreja_do_Diabo_Machado_de_Assis.epub",
+      "bytes": 2660786,
+      "sha256": "2f30dd2bb55d3037e525c3ace9c4f5d7753acae649e49bd32ef317ee5b4c6145"
+    }
+  },
+  "rights": {
+    "verifiedOn": "2026-12-07",
+    "Portugal": {
+      "status": "Texto original em domínio público",
+      "authorDeath": "1908-09-29",
+      "biography": "https://www.academia.org.br/academicos/machado-de-assis/biografia",
+      "basis": "CDADC, artigo 31.º, n.os 1 e 2: 70 anos após a morte do autor; caducidade a partir de 1 de janeiro do ano seguinte ao termo do prazo. Prazo ultrapassado. Artigo 38.º, n.º 1: entrada no domínio público após os prazos de proteção.",
+      "source": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842"
+    },
+    "UnitedStates": {
+      "status": "Texto original em domínio público",
+      "basis": "Registo do Project Gutenberg: Public domain in the USA; edição de 1884, anterior a 1931.",
+      "source": "https://www.gutenberg.org/ebooks/33056"
+    },
+    "translation": "Original em português; não existe tradução nova. Epígrafe de O Lapso reproduzida tal como consta na edição de 1884, sem substituição por tradução moderna.",
+    "transcription": "Pedro Saborano, conforme créditos da transcrição do Project Gutenberg n.º 33056.",
+    "illustrations": "Capa e contracapa criadas com inteligência artificial para esta edição. Versão com pregador de aparência humana aprovada pelo utilizador em 7 de dezembro de 2026. Não se declara domínio público das imagens.",
+    "notes": "Sem notas ou prefácios modernos de terceiros; sem ilustrações históricas da fonte.",
+    "fonts": "Noto, SIL Open Font License 1.1; licença incluída.",
+    "access": "Distribuição gratuita; informação de acesso separada dos direitos."
+  },
+  "textSha256": "cc84c1d6e71a3f0d01a9c5091c55be6327e4422d001c62789d17c217d6e8edbe",
+  "illustrationMasterSha256": "1452bcfeeb0d2ef5277d9d83e5105434e296961b57f840baff129bbe048be805",
+  "readerBaseCommit": "33036f15f88bd5be3702ece5ec756d1512d53ea5",
+  "sharedReaderModified": false,
+  "editorialNote": "Publicação das provas aprovadas com remoção exclusiva das indicações de prova. Capas aprovadas, texto e grafia preservados. Sem ligação a episódio não confirmado.",
+  "coverApproval": {
+    "approved": true,
+    "approvedOn": "2026-12-07",
+    "userMessage": "sim, gosto desta",
+    "version": "Pregador com aparência humana, carismático e persuasivo; igreja e congregação visíveis; contracapa com esmola.",
+    "publicationApproved": true
+  }
+}
