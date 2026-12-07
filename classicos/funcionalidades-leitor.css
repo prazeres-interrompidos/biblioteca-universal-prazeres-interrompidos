@@ -1,0 +1,70 @@
+.pi-voz {
+  position:fixed; z-index:100; right:max(.7rem, env(safe-area-inset-right)); bottom:max(.7rem, env(safe-area-inset-bottom));
+  box-sizing:border-box; width:min(21rem,calc(100% - 1.4rem)); max-height:calc(100dvh - 1.4rem);
+  margin:0; overflow:auto; padding:.7rem; border:1px solid #d5c7b7; border-radius:14px;
+  background:#fffdf9; color:#302824; box-shadow:0 6px 24px #321e2029;
+  font:14px/1.45 var(--sans,system-ui,sans-serif);
+}
+.pi-voz[hidden],.pi-voz [hidden] {display:none!important}
+.pi-voz__cabecalho,.pi-voz__opcoes,.pi-voz__controles {display:flex;align-items:center;gap:.4rem}
+.pi-voz__cabecalho {justify-content:space-between}
+.pi-voz__opcoes {margin:.45rem 0}
+.pi-voz__opcoes label {font-weight:600}
+.pi-voz__controles {flex-wrap:wrap}
+.pi-voz .button,.pi-voz select {min-height:44px}
+.pi-voz select {flex:1;min-width:0;padding:.3rem;color:inherit;background:white}
+.pi-voz p {margin:.4rem 0 0}
+.pi-voz :disabled {opacity:.65}
+::highlight(pi-voz-frase) { background-color:#f8df98; color:#302824; }
+.pi-voz__frase-alternativa { background:#f8df98; color:#302824; }
+
+#pi-voz-pausa-direta[hidden] {display:none!important}
+#pi-voz-pausa-direta { min-height:44px }
+
+.pi-voz__frases { margin-top:.45rem }
+.pi-voz__frases .button { flex:1 1 auto }
+.pi-voz [aria-disabled="true"] { opacity:.58;cursor:default }
+
+.pi-voz__velocidade {display:flex;align-items:center;gap:.3rem;flex-wrap:wrap;margin:.1rem 0 .45rem}
+.pi-voz__velocidade span {margin-right:auto;font-weight:600}
+.pi-voz__velocidade .button {min-width:44px}
+.pi-voz__velocidade output {min-width:3.6em;text-align:center;font-variant-numeric:tabular-nums}
+.pi-voz__velocidade [aria-disabled="true"] {opacity:.55;cursor:default}
+
+::highlight(pi-marca-amarelo) { background-color: #fae7ad; }
+::highlight(pi-marca-verde) { background-color: #d1ead9; }
+::highlight(pi-marca-azul) { background-color: #d6e8fa; }
+::highlight(pi-marca-rosa) { background-color: #f6dbe8; }
+#pi-sublinhar, #pi-copia-painel {
+  position:fixed; z-index:101; right:max(.7rem, env(safe-area-inset-right)); bottom:max(.7rem, env(safe-area-inset-bottom));
+  box-sizing:border-box; width:min(21rem,calc(100% - 1.4rem)); max-height:calc(100dvh - 1.4rem); overflow:auto;
+  padding:.65rem; border:1px solid #d5c7b7; border-radius:14px; background:#fffdf9; color:#302824;
+  box-shadow:0 6px 24px #321e2029; font:14px/1.35 var(--sans,system-ui,sans-serif);
+}
+#pi-sublinhar[hidden],#pi-sublinhar-toggle[hidden],#pi-copia-painel[hidden],#pi-copia-toggle[hidden],.pi-marca-ativa #pi-voz-pausa-direta {display:none!important}
+#pi-sublinhar-toggle[aria-pressed=true] {border-color:#532b35;background:#f0e2e5}
+.pi-marca-cabecalho,.pi-marca-acoes,.pi-marca-cores {display:flex;align-items:center;gap:.3rem;flex-wrap:wrap}
+.pi-marca-cabecalho {justify-content:space-between}
+.pi-marca-cores {border:0;margin:.14rem 0 .4rem;padding:0}
+.pi-marca-cores legend {padding:0;margin:0 0 .15rem}
+.pi-marca-cores label {width:44px;height:44px;display:grid;place-items:center;position:relative;cursor:pointer}
+.pi-marca-cores input {opacity:0;position:absolute;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.pi-marca-cores label>span {width:27px;height:27px;border:1px solid #665c56;border-radius:50%;box-sizing:border-box}
+.pi-marca-cores input:checked+span {box-shadow:0 0 0 2px #fffdf9,0 0 0 4px #532b35}
+.pi-marca-cores input:focus-visible+span {outline:2px solid #2e628b;outline-offset:5px}
+.marca-amarelo {background:#f4d276}.marca-verde {background:#9cd8b0}.marca-azul {background:#a2c9f0}.marca-rosa {background:#f3aacd}
+#pi-sublinhar .button {min-height:44px}
+#pi-sublinhar [aria-disabled=true] {opacity:.55;cursor:default}
+#pi-sublinhar p {margin:.3rem 0 0}
+.pi-marca-ativa #book .page-prose,.pi-marca-ativa #book .page-prose * {user-select:text;-webkit-user-select:text;cursor:text}
+.pi-marca-ativa #book .page-prose ::selection {background:#b6cdf2;color:#1c2330}
+@media (max-width:480px) { #pi-sublinhar, #pi-copia-painel { width:calc(100% - 1.4rem); } }
+
+#pi-marca-toques {display:none;margin:0 0 .35rem}
+@media (pointer:coarse) { #pi-marca-toques { display:inline-flex;align-items:center } }
+#pi-marca-toques[aria-pressed=true] { border-color:#532b35;background:#f0e2e5 }
+
+#pi-marca-ficheiro[hidden] {display:none!important}
+#pi-copia-painel p {color:#62554e;margin:.5rem 0;font-size:14px}
+#pi-copia-painel .button {min-height:44px}
+#pi-copia-estado:empty {display:none}
