@@ -24,3 +24,9 @@
 .pi-voz__frases { margin-top:.45rem }
 .pi-voz__frases .button { flex:1 1 auto }
 .pi-voz [aria-disabled="true"] { opacity:.58;cursor:default }
+
+.pi-voz__velocidade {display:flex;align-items:center;gap:.3rem;flex-wrap:wrap;margin:.1rem 0 .45rem}
+.pi-voz__velocidade span {margin-right:auto;font-weight:600}
+.pi-voz__velocidade .button {min-width:44px}
+.pi-voz__velocidade output {min-width:3.6em;text-align:center;font-variant-numeric:tabular-nums}
+.pi-voz__velocidade [aria-disabled="true"] {opacity:.55;cursor:default}

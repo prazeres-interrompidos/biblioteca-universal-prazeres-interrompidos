@@ -36,6 +36,31 @@
   }
   let timer = 0, expectedPage = -1, pageModel, watcher = 0;
   const voicePreferences=new Map();
+  const rates=[0.75,0.9,1,1.1,1.25,1.5,1.75,2], rateKey='biblioteca-universal:velocidade-da-voz:v1';
+  const slower=panel.querySelector('#pi-voz-mais-lento'), faster=panel.querySelector('#pi-voz-mais-rapido');
+  const rateOutput=panel.querySelector('#pi-voz-ritmo');
+  const rateFormat=new Intl.NumberFormat('pt-PT',{maximumFractionDigits:2});
+  let rateIndex=rates.indexOf(1);
+  try {const saved=Number(localStorage.getItem(rateKey));if(rates.includes(saved))rateIndex=rates.indexOf(saved);}catch{}
+  const formatRate=()=>rateFormat.format(rates[rateIndex])+' ×';
+  function paintRate() {
+    rateOutput.textContent=formatRate();
+    slower.setAttribute('aria-disabled',String(rateIndex===0));
+    faster.setAttribute('aria-disabled',String(rateIndex===rates.length-1));
+  }
+  function changeRate(direction) {
+    const index=Math.max(0,Math.min(rates.length-1,rateIndex+direction));
+    if(index===rateIndex)return;
+    rateIndex=index;
+    paintRate();
+    try {localStorage.setItem(rateKey,String(rates[rateIndex]));}catch{}
+    status.textContent='Velocidade: '+formatRate()+(state==='playing'?' a partir do próximo trecho.':'.');
+  }
+  slower.addEventListener('click',()=>changeRate(-1));
+  faster.addEventListener('click',()=>changeRate(1));
+  paintRate();
+  panel.querySelector('#pi-voz-velocidade').hidden=false;
+
   const supported = new Map([
     ['pt','português'], ['en','inglês'], ['es','espanhol'], ['fr','francês'],
   ]);
@@ -240,7 +265,7 @@
     expectedPage=reader.currentPage;
     const seq=++generation;
     const u=new SpeechSynthesisUtterance(piece.text);
-    u.voice=voice;u.lang=voice.lang;u.rate=1;
+    u.voice=voice;u.lang=voice.lang;u.rate=rates[rateIndex];
     active=u;
     u.onstart=() => {if (seq===generation) {clearTimeout(timer); paint(piece);}};
     u.onend=() => {
