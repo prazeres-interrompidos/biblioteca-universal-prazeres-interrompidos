@@ -1,7 +1,5 @@
-# The Ring of Thoth — Arthur Conan Doyle
+# The Ring of Thoth
 
-Revisão da indicação de direitos na ficha técnica. O texto do livro, a capa e a paginação do PDF não foram alterados.
+Acrescentou-se «Um livro, um conto» à folha de rosto, sem alterar capa, texto ou paginação do PDF.
 
 Fonte: https://www.gutenberg.org/ebooks/294
-
-Leitura online: https://prazeres-interrompidos.github.io/biblioteca-universal-prazeres-interrompidos/classicos/livros/the-ring-of-thoth/

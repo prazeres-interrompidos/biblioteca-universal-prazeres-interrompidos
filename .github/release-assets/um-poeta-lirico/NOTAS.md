@@ -1,7 +1,5 @@
-# Um poeta lírico — Eça de Queiroz
+# Um poeta lírico
 
-Revisão da indicação de direitos na ficha técnica. O texto do livro, a capa e a paginação do PDF não foram alterados.
+Acrescentou-se «Um livro, um conto» à folha de rosto, sem alterar capa, texto ou paginação do PDF.
 
 Fonte: https://www.gutenberg.org/ebooks/31347
-
-Leitura online: https://prazeres-interrompidos.github.io/biblioteca-universal-prazeres-interrompidos/classicos/livros/um-poeta-lirico/

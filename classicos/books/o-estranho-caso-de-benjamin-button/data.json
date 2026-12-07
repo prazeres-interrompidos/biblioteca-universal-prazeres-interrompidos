@@ -4,7 +4,7 @@
   "editorialCaseId": "L019",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-o-estranho-caso-de-benjamin-button-ficha-20261207",
+  "releaseTag": "classicos-o-estranho-caso-de-benjamin-button-um-livro-um-conto-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-estranho-caso-de-benjamin-button-ficha-20261207/",
   "title": "The Curious Case of Benjamin Button",
   "originalTitle": "O Estranho Caso de Benjamin Button",
@@ -1397,13 +1397,13 @@
   "downloads": {
     "pdf": {
       "filename": "F_Scott_Fitzgerald_Benjamin_Button.pdf",
-      "bytes": 867287,
-      "sha256": "f51fe79baba63bd172dd5437d5e02b9e1d0ce51bbee56b4a05950bafedadc0ef"
+      "bytes": 867796,
+      "sha256": "78b10f7814e24b2c01ba63bad0007755e1dac6e1b1ce80ab7b08e016870c21b9"
     },
     "epub": {
       "filename": "F_Scott_Fitzgerald_Benjamin_Button.epub",
-      "bytes": 800668,
-      "sha256": "0297e21fb8e049d428692c653230d0fe15099a7cc08e4962f34079290cf24711"
+      "bytes": 800701,
+      "sha256": "68ee0c2c593998585b451263b973338c7a92bc4eb813f7e562e4238ba9bf036e"
     }
   },
   "podcastEpisode": {

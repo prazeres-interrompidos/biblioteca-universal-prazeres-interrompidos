@@ -4,7 +4,7 @@
   "editorialCaseId": "L067",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-the-oval-portrait-ficha-20261207",
+  "releaseTag": "classicos-the-oval-portrait-um-livro-um-conto-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-oval-portrait-ficha-20261207/",
   "title": "The Oval Portrait",
   "originalTitle": "The Oval Portrait",
@@ -97,13 +97,13 @@
   "downloads": {
     "pdf": {
       "filename": "L067_The_Oval_Portrait_Edgar_Allan_Poe.pdf",
-      "bytes": 647434,
-      "sha256": "aac5ae453833ac98b5588c65d481105cb732c0d60f8a11749030d919cb6637c8"
+      "bytes": 647778,
+      "sha256": "a2a68dc10141f9f8f2a2f5ed71bbabd1e65f9054372a879386e208178b4135e3"
     },
     "epub": {
       "filename": "L067_The_Oval_Portrait_Edgar_Allan_Poe.epub",
-      "bytes": 642552,
-      "sha256": "38f580fb29b569c99362d292842229ab2a8308a0baca7d67ee4da0067537e28a"
+      "bytes": 642582,
+      "sha256": "70a7913e59e6a9b35d5c7932b3fcd4996700ae5bc96eeb54e9df96ff09f1ab0e"
     }
   },
   "podcastEpisode": {

@@ -5,7 +5,7 @@
   "approvalDate": "2026-12-06",
   "publicationApproved": true,
   "publishedDate": "2026-12-06",
-  "releaseTag": "classicos-a-cartomante-v1",
+  "releaseTag": "classicos-a-cartomante-um-livro-um-conto-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-cartomante-v1/",
   "title": "A Cartomante",
   "author": "Machado de Assis",
@@ -106,13 +106,13 @@
   "downloads": {
     "pdf": {
       "filename": "A_Cartomante_Machado_de_Assis.pdf",
-      "bytes": 5368841,
-      "sha256": "db9277d6e05c45608e537d60343e4da4e178d8592f774036331cd5c7a0ade60f"
+      "bytes": 5369057,
+      "sha256": "dd3c2ecb3f9862680a52d0fb8d7c5fd875e07ea4a609c80c7cd83d5b338a3fbf"
     },
     "epub": {
       "filename": "A_Cartomante_Machado_de_Assis.epub",
-      "bytes": 2940345,
-      "sha256": "4184cc6024c352de94d8758a918ea7c0aa469c4524531dee3a257de1d0f7f60c"
+      "bytes": 2940381,
+      "sha256": "c36094c051315481433b32c2aeac744c7b83be043299e83d1407d8ba751391b8"
     }
   },
   "audioTheme": {

@@ -1,7 +1,5 @@
-# A Cartomante — Machado de Assis
+# A Cartomante
 
-Conto autónomo em português, a partir da primeira edição de Várias histórias (1896), com a grafia da fonte preservada.
+Acrescentou-se «Um livro, um conto» à folha de rosto, sem alterar capa, texto ou paginação do PDF.
 
 Fonte: https://digital.bbm.usp.br/handle/bbm/5307
-
-Leitura online: https://prazeres-interrompidos.github.io/biblioteca-universal-prazeres-interrompidos/classicos/livros/a-cartomante/

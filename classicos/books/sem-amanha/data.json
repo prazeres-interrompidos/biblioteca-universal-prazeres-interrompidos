@@ -4,7 +4,7 @@
   "editorialCaseId": "L039",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-sem-amanha-ficha-20261207",
+  "releaseTag": "classicos-sem-amanha-um-livro-um-conto-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sem-amanha-ficha-20261207/",
   "title": "Point de lendemain",
   "originalTitle": "Sem Amanhã",
@@ -600,13 +600,13 @@
   "downloads": {
     "pdf": {
       "filename": "L039_Point_de_lendemain_Vivant_Denon.pdf",
-      "bytes": 871170,
-      "sha256": "c452a7942b89af1e5690acedec60eb112690a83d5854713f5fbd1d9823c9627e"
+      "bytes": 871518,
+      "sha256": "4ac804a3ae4385a69a566e08af87283b173b588ba3cb16b0b7c355ba140dbc67"
     },
     "epub": {
       "filename": "L039_Point_de_lendemain_Vivant_Denon.epub",
-      "bytes": 761591,
-      "sha256": "a5708cfb7bb84011722dfb192a3fae95123ce0ffe49e6472663588599193161a"
+      "bytes": 761621,
+      "sha256": "d003955b7145ada2715cb3a73782ead31deb6f2e9b5937a25238c59cc1f86185"
     }
   },
   "podcastEpisode": {

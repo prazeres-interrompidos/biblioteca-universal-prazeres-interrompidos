@@ -4,7 +4,7 @@
   "editorialCaseId": "L073",
   "approved": true,
   "approvalDate": "2026-12-05",
-  "releaseTag": "classicos-the-ring-of-thoth-ficha-20261207",
+  "releaseTag": "classicos-the-ring-of-thoth-um-livro-um-conto-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-the-ring-of-thoth-ficha-20261207/",
   "title": "The Ring of Thoth",
   "originalTitle": "O Anel de Thoth",
@@ -552,13 +552,13 @@
   "downloads": {
     "pdf": {
       "filename": "L073_The_Ring_of_Thoth_Arthur_Conan_Doyle.pdf",
-      "bytes": 723711,
-      "sha256": "b8dd8157591d2d67fc362e42e958ee5593408e41ca60f98dba3b9355ca1de4e7"
+      "bytes": 724059,
+      "sha256": "2f9cfb492a25ea7ff86f53440c897a1417901f761867e1d289472bc61142b0b0"
     },
     "epub": {
       "filename": "L073_The_Ring_of_Thoth_Arthur_Conan_Doyle.epub",
-      "bytes": 695862,
-      "sha256": "14360673ed3608c123a9cce7bff756b1e7c27150903fb4133bb81a91c18d8455"
+      "bytes": 695893,
+      "sha256": "c5b84dbc12c83c582125eafdd16b685b8fd52dfec64c5bb93b56d0dd1cd17ce6"
     }
   },
   "podcastEpisode": {

@@ -5,7 +5,7 @@
   "approvalDate": "2026-12-06",
   "publicationApproved": true,
   "publishedDate": "2026-12-06",
-  "releaseTag": "classicos-el-monte-de-las-animas-v1",
+  "releaseTag": "classicos-el-monte-de-las-animas-um-livro-um-conto-20261207",
   "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-el-monte-de-las-animas-v1/",
   "title": "El monte de las Ánimas",
   "author": "Gustavo Adolfo Bécquer",
@@ -42,13 +42,13 @@
   "downloads": {
     "pdf": {
       "filename": "El_monte_de_las_Animas_Becquer.pdf",
-      "bytes": 5289150,
-      "sha256": "e73d8bd90dbea98a4413d7c1831c11a784a0fbd8c5f26fbee2fd3704368c3176"
+      "bytes": 5288550,
+      "sha256": "203b12dd7db5deebc1883c1e46a3521f21b8d08cd79b847466c0c255a121e61c"
     },
     "epub": {
       "filename": "El_monte_de_las_Animas_Becquer.epub",
-      "bytes": 3154685,
-      "sha256": "25c3dd1db8c989a6d340236e2c61c551cd37c4ea6090868ed660424f25944241"
+      "bytes": 3154719,
+      "sha256": "49fe977a0ecc0a4b29e1721d3662f6aca9db9d9e6e6f23d1c597d1ecb5730dff"
     }
   },
   "source": {

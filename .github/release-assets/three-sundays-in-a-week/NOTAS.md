@@ -1,7 +1,5 @@
-# Three Sundays in a Week — Edgar Allan Poe
+# Three Sundays in a Week
 
-Revisão da indicação de direitos na ficha técnica. O texto do livro, a capa e a paginação do PDF não foram alterados.
+Acrescentou-se «Um livro, um conto» à folha de rosto, sem alterar capa, texto ou paginação do PDF.
 
 Fonte: https://www.gutenberg.org/ebooks/2149
-
-Leitura online: https://prazeres-interrompidos.github.io/biblioteca-universal-prazeres-interrompidos/classicos/livros/three-sundays-in-a-week/
