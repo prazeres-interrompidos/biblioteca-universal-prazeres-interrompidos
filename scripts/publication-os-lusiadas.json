@@ -1,0 +1,85 @@
+{
+  "id": "os-lusiadas",
+  "title": "Os Lusíadas",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "3333",
+    "url": "https://www.gutenberg.org/ebooks/3333",
+    "edition": "Transcrição digital atualizada em 11 de junho de 2026. A fonte não identifica a edição impressa de base.",
+    "transcriptionCredits": "Maria Helena Moreira Rodriques e Victor Calha.",
+    "collation": "https://www.gutenberg.org/ebooks/27236"
+  },
+  "pdfPages": 379,
+  "stanzas": 1102,
+  "verses": 8816,
+  "downloads": {
+    "pdf": {
+      "filename": "Os_Lusiadas_Luis_de_Camoes.pdf",
+      "bytes": 6007864,
+      "sha256": "119c8b7e2e72c6295d80613e23d04b209f0a717542049e4780e59ddd4c21ffa4"
+    },
+    "epub": {
+      "filename": "Os_Lusiadas_Luis_de_Camoes.epub",
+      "bytes": 3109813,
+      "sha256": "17acdf10adbc1f1df2656725d4a26d7f5d60c44c5bc0d91f97af14be83b195a3"
+    }
+  },
+  "corrections": [
+    {
+      "canto": 3,
+      "stanza": 21,
+      "kind": "number",
+      "from": "22",
+      "to": "21",
+      "approvedDate": "2026-12-06"
+    },
+    {
+      "canto": 7,
+      "stanza": 15,
+      "verse": 7,
+      "kind": "missing_verse",
+      "to": "Onde vẽ ſamear de Christo a ley,",
+      "originalReading": "Onde vẽ ſamear de Christo a ley,",
+      "approvedDate": "2026-12-06"
+    },
+    {
+      "canto": 1,
+      "stanza": 15,
+      "verse": 8,
+      "from": "marços",
+      "to": "mares",
+      "kind": "transcription_error",
+      "approvedDate": "2026-12-07"
+    },
+    {
+      "canto": 4,
+      "stanza": 61,
+      "verse": 5,
+      "from": "Xados",
+      "to": "fados",
+      "kind": "transcription_error",
+      "approvedDate": "2026-12-07"
+    },
+    {
+      "canto": 7,
+      "stanza": 17,
+      "verse": 8,
+      "from": "morri",
+      "to": "morão",
+      "originalReading": "morão",
+      "kind": "transcription_error",
+      "approvedDate": "2026-12-07"
+    },
+    {
+      "canto": 4,
+      "stanza": 61,
+      "verse": 4,
+      "kind": "transcription_error",
+      "old": "enterra",
+      "new": "enterrada"
+    }
+  ],
+  "approvalDate": "2026-12-07",
+  "publicationApproved": true,
+  "downloadTextMatchesOnline": true
+}

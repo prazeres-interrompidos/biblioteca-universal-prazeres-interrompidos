@@ -1418,6 +1418,36 @@
     }
   },
   {
+    "id": "os-lusiadas",
+    "title": "Os Lusíadas",
+    "author": "Luís de Camões",
+    "collection": "Poesia",
+    "pdfPages": 379,
+    "downloads": {
+      "pdf": {
+        "filename": "Os_Lusiadas_Luis_de_Camoes.pdf",
+        "bytes": 6007864,
+        "sha256": "119c8b7e2e72c6295d80613e23d04b209f0a717542049e4780e59ddd4c21ffa4"
+      },
+      "epub": {
+        "filename": "Os_Lusiadas_Luis_de_Camoes.epub",
+        "bytes": 3109813,
+        "sha256": "17acdf10adbc1f1df2656725d4a26d7f5d60c44c5bc0d91f97af14be83b195a3"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-os-lusiadas-v1/",
+    "language": "pt",
+    "description": "Poema integral em dez cantos, segundo a transcrição do Project Gutenberg n.º3333, com cinco lapsos corrigidos e documentados em nota editorial.",
+    "audioTheme": {
+      "accent": "#3d5b61",
+      "background": "#ecf8fa",
+      "text": "#2c383b",
+      "muted": "#485f63",
+      "border": "#b6cacf",
+      "track": "#a9cdd4"
+    }
+  },
+  {
     "id": "poor-folk",
     "title": "Poor Folk",
     "author": "Fiódor Dostoiévski",
