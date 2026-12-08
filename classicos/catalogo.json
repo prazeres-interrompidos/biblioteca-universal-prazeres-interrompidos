@@ -254,6 +254,36 @@
     }
   },
   {
+    "id": "a-segunda-vida",
+    "title": "A Segunda Vida",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 17,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Segunda_Vida_Machado_de_Assis.pdf",
+        "bytes": 728158,
+        "sha256": "321ef85c0e1c5acfed11528019e0c572de30586c7f9d842ce1a70e410ab43db9"
+      },
+      "epub": {
+        "filename": "A_Segunda_Vida_Machado_de_Assis.epub",
+        "bytes": 619094,
+        "sha256": "2e019155ca121749e309d1d4c0d025c1a5794332825419cb5b9f4d799fe61382"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-segunda-vida-um-livro-um-conto-20261208/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
     "id": "a-senhora-do-galvao",
     "title": "A Senhora do Galvão",
     "author": "Machado de Assis",
