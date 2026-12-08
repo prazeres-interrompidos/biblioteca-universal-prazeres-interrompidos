@@ -34,9 +34,14 @@ jobs:
                   assert book.get('approved') is True and book.get('approvalDate'), slug
               tag = book.get('releaseTag', 'classicos-' + slug + '-v1')
               folder = Path('.github/release-assets') / slug
-              result = subprocess.run(['gh', 'release', 'view', tag], capture_output=True)
+              result = subprocess.run(['gh', 'api', 'repos/{owner}/{repo}/releases/tags/' + tag], capture_output=True)
+              published = {}
               if result.returncode:
                   subprocess.run(['gh', 'release', 'create', tag, '--title', book['title'] + ' — ' + book['author'], '--notes-file', str(folder / 'NOTAS.md'), '--target', __import__('os').environ['GITHUB_SHA']], check=True)
-              assets = [str(folder / item['filename']) for item in book['downloads'].values()]
-              subprocess.run(['gh', 'release', 'upload', tag, *assets, '--clobber'], check=True)
+              else:
+                  published = {entry['name']: entry.get('digest') for entry in json.loads(result.stdout)['assets']}
+              assets = [str(folder / item['filename']) for item in book['downloads'].values()
+                        if published.get(item['filename']) != 'sha256:' + item['sha256']]
+              if assets:
+                  subprocess.run(['gh', 'release', 'upload', tag, *assets, '--clobber'], check=True)
           PY

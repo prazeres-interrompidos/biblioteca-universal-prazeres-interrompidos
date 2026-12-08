@@ -29,13 +29,13 @@
   "downloads": {
     "pdf": {
       "filename": "O_Tio_da_America_Fialho_de_Almeida.pdf",
-      "bytes": 5392554,
-      "sha256": "603329c2e108ecf750f4389c2f778f97b572140fa0058ae8a211ec8eb194e283"
+      "bytes": 5382431,
+      "sha256": "5b298bc4d85737dfa66e3020ae33e4f9bc9a9102072cd5c6935bcfc0966d1735"
     },
     "epub": {
       "filename": "O_Tio_da_America_Fialho_de_Almeida.epub",
-      "bytes": 3015852,
-      "sha256": "3d40a569ee0d84bc7166d21dae8967f7725c04f6c039f702c5a1c7a33c436242"
+      "bytes": 4367790,
+      "sha256": "9b42b6e9c615d56cb234379f6e7cb63545ed2b735443ab59b5e392b8c370eea9"
     }
   },
   "rights": {
@@ -59,7 +59,7 @@
     "access": "Distribuição gratuita; informação de acesso separada dos direitos."
   },
   "textSha256": "f0065364e636a0a20dd2b74d558fa13a5776409d6edd774372f1a515437ac22a",
-  "illustrationMasterSha256": "759ad89e5b6663a3adf2ec36251700ec8859bd2c5a2ffaa3d78ed2fa40aea992",
+  "illustrationMasterSha256": "f737a2f752daa44e0c135a3e7ed8cd43c64c698eae7d1cb7923c0a066fe265f6",
   "readerBaseCommit": "7963436efca836abc89701a720a46fe1c1e51667",
   "sharedReaderModified": false,
   "editorialNote": "Publicação das provas confirmadas, com remoção exclusiva das indicações de prova. Texto, ilustrações e grafia aprovados preservados. Sem ligação a episódio não publicado.",
@@ -68,5 +68,12 @@
     "text": "podes avançar com esta nova capa",
     "scope": "Capa com a carta e o retrato perdidos; contracapa com o quarto preparado para o visitante.",
     "illustrationMasterSha256": "759ad89e5b6663a3adf2ec36251700ec8859bd2c5a2ffaa3d78ed2fa40aea992"
+  },
+  "coverTypographyRevision": {
+    "approvedOn": "2026-12-08",
+    "approval": "Aprovadas!",
+    "previousMasterSha256": "759ad89e5b6663a3adf2ec36251700ec8859bd2c5a2ffaa3d78ed2fa40aea992",
+    "masterSha256": "f737a2f752daa44e0c135a3e7ed8cd43c64c698eae7d1cb7923c0a066fe265f6",
+    "note": "Corpos do título e do nome do autor ajustados segundo o modelo de A Cartomante. Prova aprovada em 8 de dezembro de 2026."
   }
 }

@@ -440,13 +440,13 @@
   "downloads": {
     "pdf": {
       "filename": "O_Tio_da_America_Fialho_de_Almeida.pdf",
-      "bytes": 5392554,
-      "sha256": "603329c2e108ecf750f4389c2f778f97b572140fa0058ae8a211ec8eb194e283"
+      "bytes": 5382431,
+      "sha256": "5b298bc4d85737dfa66e3020ae33e4f9bc9a9102072cd5c6935bcfc0966d1735"
     },
     "epub": {
       "filename": "O_Tio_da_America_Fialho_de_Almeida.epub",
-      "bytes": 3015852,
-      "sha256": "3d40a569ee0d84bc7166d21dae8967f7725c04f6c039f702c5a1c7a33c436242"
+      "bytes": 4367790,
+      "sha256": "9b42b6e9c615d56cb234379f6e7cb63545ed2b735443ab59b5e392b8c370eea9"
     }
   },
   "approvalDate": "2026-12-07",
