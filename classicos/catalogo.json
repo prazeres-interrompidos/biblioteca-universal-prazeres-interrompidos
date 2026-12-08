@@ -254,6 +254,36 @@
     }
   },
   {
+    "id": "a-senhora-do-galvao",
+    "title": "A Senhora do Galvão",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 16,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Senhora_do_Galvao_Machado_de_Assis.pdf",
+        "bytes": 939107,
+        "sha256": "fbba3debb1d5eaff4d25c532c312acac2e3b925e05b0d30186cd0b97c61424d2"
+      },
+      "epub": {
+        "filename": "A_Senhora_do_Galvao_Machado_de_Assis.epub",
+        "bytes": 788204,
+        "sha256": "99e2edf1933ae4572a1f22887f961d1c4b1a857dec26fb49fa4187cb87354c56"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-senhora-do-galvao-um-livro-um-conto-20261208/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
     "id": "a-shropshire-lad",
     "title": "A Shropshire Lad",
     "author": "A. E. Housman",
@@ -336,6 +366,36 @@
     }
   },
   {
+    "id": "anecdota-pecuniaria",
+    "title": "Anecdota Pecuniaria",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 19,
+    "downloads": {
+      "pdf": {
+        "filename": "Anecdota_Pecuniaria_Machado_de_Assis.pdf",
+        "bytes": 922378,
+        "sha256": "b44346c22ad9839d551e3b658008527d22aacdc3cb2541b83fac8985b4ee8091"
+      },
+      "epub": {
+        "filename": "Anecdota_Pecuniaria_Machado_de_Assis.epub",
+        "bytes": 772074,
+        "sha256": "e959edd78538322f548f3b408297fae71fd84b0714a1f518fd374f5fa6b1ae11"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-anecdota-pecuniaria-um-livro-um-conto-20261208/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
     "id": "arte-de-amar",
     "title": "Ars Amatoria; or, The Art of Love",
     "author": "Ovídio",
@@ -374,6 +434,36 @@
       "muted": "#635048",
       "border": "#cfbdb6",
       "track": "#d4b6a9"
+    }
+  },
+  {
+    "id": "as-academias-de-siao",
+    "title": "As Academias de Sião",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 18,
+    "downloads": {
+      "pdf": {
+        "filename": "As_Academias_de_Siao_Machado_de_Assis.pdf",
+        "bytes": 1299661,
+        "sha256": "b4ad01657286e8dcfffb18fae5fe967ec26f513f3c6d9346775b1945fd4be038"
+      },
+      "epub": {
+        "filename": "As_Academias_de_Siao_Machado_de_Assis.epub",
+        "bytes": 1063368,
+        "sha256": "2b61a5a0b651ad799a6b6b3454747276da660010a3d70a76db2b5c6237c20c12"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-as-academias-de-siao-um-livro-um-conto-20261208/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
     }
   },
   {
@@ -418,6 +508,36 @@
     }
   },
   {
+    "id": "cantiga-de-esponsaes",
+    "title": "Cantiga de Esponsaes",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "Cantiga_de_Esponsaes_Machado_de_Assis.pdf",
+        "bytes": 999870,
+        "sha256": "0b26aca58d9d7ee7501e8f0f5bd05d5fce096a3677f04fc4f0379aaf2f8a1599"
+      },
+      "epub": {
+        "filename": "Cantiga_de_Esponsaes_Machado_de_Assis.epub",
+        "bytes": 830215,
+        "sha256": "9f5deed1fa507ce6e6dc8b9cfc3b5226f200284976a6de9d468463880294bab1"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-cantiga-de-esponsaes-um-livro-um-conto-20261208/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
     "id": "canto-de-mim-mesmo",
     "title": "Song of Myself",
     "author": "Walt Whitman",
@@ -456,6 +576,36 @@
       "muted": "#635f48",
       "border": "#cfcbb6",
       "track": "#d4cda9"
+    }
+  },
+  {
+    "id": "capitulo-dos-chapeos",
+    "title": "Capitulo dos Chapéos",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 26,
+    "downloads": {
+      "pdf": {
+        "filename": "Capitulo_dos_Chapeos_Machado_de_Assis.pdf",
+        "bytes": 999386,
+        "sha256": "78d7b135c19a7fdbd7be65c9f1a5fed3b4977002950d2364b59bfb79025b66ec"
+      },
+      "epub": {
+        "filename": "Capitulo_dos_Chapeos_Machado_de_Assis.epub",
+        "bytes": 826464,
+        "sha256": "91a248deda30eff56368fd785c63147c12a026fa4838817839ec226899fbcfa2"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-capitulo-dos-chapeos-um-livro-um-conto-20261208/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
     }
   },
   {
@@ -538,6 +688,36 @@
       "muted": "#635548",
       "border": "#cfc1b6",
       "track": "#d4bda9"
+    }
+  },
+  {
+    "id": "conto-alexandrino",
+    "title": "Conto Alexandrino",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 19,
+    "downloads": {
+      "pdf": {
+        "filename": "Conto_Alexandrino_Machado_de_Assis.pdf",
+        "bytes": 1025329,
+        "sha256": "85ddd01e935e5502d47491b41b49c86e2c38201a58967547741c019f770465af"
+      },
+      "epub": {
+        "filename": "Conto_Alexandrino_Machado_de_Assis.epub",
+        "bytes": 854887,
+        "sha256": "94e1acd37448874f1301eb7823bfd2864f261bec48422960c5ed2a73eec3bb77"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-conto-alexandrino-um-livro-um-conto-20261208/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
     }
   },
   {
@@ -780,6 +960,96 @@
     }
   },
   {
+    "id": "ex-cathedra",
+    "title": "Ex Cathedra",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 17,
+    "downloads": {
+      "pdf": {
+        "filename": "Ex_Cathedra_Machado_de_Assis.pdf",
+        "bytes": 1100062,
+        "sha256": "4e8855a8c94be3c5a5ef54f3a8d1c935c28d8772dc487a4da3208dccc7b6b117"
+      },
+      "epub": {
+        "filename": "Ex_Cathedra_Machado_de_Assis.epub",
+        "bytes": 917256,
+        "sha256": "7a4856bbd4dd466206db42b6c1326cb3c0bb24cc7325867034dec8a1d1882886"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-ex-cathedra-um-livro-um-conto-20261208/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
+    "id": "fulano",
+    "title": "Fulano",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 14,
+    "downloads": {
+      "pdf": {
+        "filename": "Fulano_Machado_de_Assis.pdf",
+        "bytes": 1138919,
+        "sha256": "62550e49fa147dcf0ae1abb054b8ba3d24f407b87a61a80d9081e3edaa8cac87"
+      },
+      "epub": {
+        "filename": "Fulano_Machado_de_Assis.epub",
+        "bytes": 950354,
+        "sha256": "8d986b311d66f4b61e72cfcbd28161786546dc17bcc50360e9000897e77bf60e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-fulano-um-livro-um-conto-20261208/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
+    "id": "galeria-posthuma",
+    "title": "Galeria Posthuma",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 18,
+    "downloads": {
+      "pdf": {
+        "filename": "Galeria_Posthuma_Machado_de_Assis.pdf",
+        "bytes": 956877,
+        "sha256": "459167d1c57d97815614d3d12ef2aac6d2d21d3047aca3d14d337afb31b2e1a7"
+      },
+      "epub": {
+        "filename": "Galeria_Posthuma_Machado_de_Assis.epub",
+        "bytes": 801066,
+        "sha256": "6900967d91aea57682534614dd4e6dec506ff2e8e1f87a321bef32498177d4bb"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-galeria-posthuma-um-livro-um-conto-20261208/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
     "id": "genie-du-christianisme",
     "title": "Génie du christianisme",
     "author": "François-René de Chateaubriand",
@@ -985,6 +1255,36 @@
     }
   },
   {
+    "id": "manuscrito-de-um-sachristao",
+    "title": "Manuscrito de um Sachristão",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 17,
+    "downloads": {
+      "pdf": {
+        "filename": "Manuscrito_de_um_Sachristao_Machado_de_Assis.pdf",
+        "bytes": 878118,
+        "sha256": "6648aaf755c37bf11871f73f8a89ba1af3306471e1dd04f06db05c31383efe43"
+      },
+      "epub": {
+        "filename": "Manuscrito_de_um_Sachristao_Machado_de_Assis.epub",
+        "bytes": 738861,
+        "sha256": "3d79e5b4ea5ce9bd923d089270033eabf6dfc0148a7727cc2c7011eaa0407a76"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-manuscrito-de-um-sachristao-um-livro-um-conto-20261208/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
     "id": "monday-or-tuesday",
     "title": "Monday or Tuesday",
     "author": "Virginia Woolf",
@@ -1106,6 +1406,36 @@
       "muted": "#635648",
       "border": "#cfc3b6",
       "track": "#d4bfa9"
+    }
+  },
+  {
+    "id": "noite-de-almirante",
+    "title": "Noite de Almirante",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 15,
+    "downloads": {
+      "pdf": {
+        "filename": "Noite_de_Almirante_Machado_de_Assis.pdf",
+        "bytes": 829230,
+        "sha256": "eb254d397502dbf59030dec514fba000b8f174ce409fef53435b3422948cf0fc"
+      },
+      "epub": {
+        "filename": "Noite_de_Almirante_Machado_de_Assis.epub",
+        "bytes": 702365,
+        "sha256": "c9f1ee644c20767086a15e0239573df064822c8963f48f89c3a100f4cc2ffb6a"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-noite-de-almirante-um-livro-um-conto-20261208/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
     }
   },
   {
@@ -1609,6 +1939,36 @@
     }
   },
   {
+    "id": "primas-de-sapucaia",
+    "title": "Primas de Sapucaia!",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 18,
+    "downloads": {
+      "pdf": {
+        "filename": "Primas_de_Sapucaia_Machado_de_Assis.pdf",
+        "bytes": 1059159,
+        "sha256": "3174cff89d3df12b781dcf2e0183301d2e2c7a9e7682324a2a84cfe5980642b3"
+      },
+      "epub": {
+        "filename": "Primas_de_Sapucaia_Machado_de_Assis.epub",
+        "bytes": 882590,
+        "sha256": "8c7e7ef73eba5a673a2d29ab196ec301646a716960c9f06265d232b78ad77dfe"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-primas-de-sapucaia-um-livro-um-conto-20261208/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
     "id": "prometheus-bound",
     "title": "Prometheus Bound",
     "author": "Ésquilo",
@@ -1852,6 +2212,36 @@
       "muted": "#634f48",
       "border": "#cfbcb6",
       "track": "#d4b4a9"
+    }
+  },
+  {
+    "id": "singular-occurrencia",
+    "title": "Singular Occurrencia",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 16,
+    "downloads": {
+      "pdf": {
+        "filename": "Singular_Occurrencia_Machado_de_Assis.pdf",
+        "bytes": 1061821,
+        "sha256": "a0f0165815ed7e0680d488a9b6a1af777d7958783fd6fc730dc99efae80748fb"
+      },
+      "epub": {
+        "filename": "Singular_Occurrencia_Machado_de_Assis.epub",
+        "bytes": 874817,
+        "sha256": "6b916bd7949f5776413d09999a3fae4edd30371e8c85fb25b68956dc35f9a2c8"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-singular-occurrencia-um-livro-um-conto-20261208/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
     }
   },
   {
@@ -2573,6 +2963,36 @@
       "track": "#d4c2a9"
     },
     "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-um-poeta-lirico-um-livro-um-conto-20261207/"
+  },
+  {
+    "id": "uma-senhora",
+    "title": "Uma Senhora",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 16,
+    "downloads": {
+      "pdf": {
+        "filename": "Uma_Senhora_Machado_de_Assis.pdf",
+        "bytes": 968965,
+        "sha256": "34f0abb71d24af18d2a7d1e49b26b530b9f64b4a7df4c6bc2bf3bb4c086da410"
+      },
+      "epub": {
+        "filename": "Uma_Senhora_Machado_de_Assis.epub",
+        "bytes": 812548,
+        "sha256": "7444079ca6cc35cb2a4a2b19221936fe6a59bc0bae171afb774fbde67f5acf75"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-uma-senhora-um-livro-um-conto-20261208/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
   },
   {
     "id": "viagens-de-marco-polo",
