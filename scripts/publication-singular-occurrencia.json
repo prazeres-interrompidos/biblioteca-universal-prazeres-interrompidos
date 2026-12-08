@@ -1,0 +1,86 @@
+{
+  "id": "singular-occurrencia",
+  "title": "Singular Occurrencia",
+  "author": "Machado de Assis",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "33056",
+    "url": "https://www.gutenberg.org/ebooks/33056",
+    "edition": "Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884.",
+    "transcriptionCredits": "Pedro Saborano",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/33056/pg33056-images.html#SECTION00050000"
+  },
+  "approval": {
+    "date": "2026-12-08",
+    "source": "Confirmações nesta conversa pelo responsável do projeto",
+    "messages": [
+      "sim todas as outras são para avançar"
+    ],
+    "maintainedCover": "Noite de Almirante: manter capa e contracapa.",
+    "excluded": [
+      "a-segunda-vida"
+    ],
+    "bookIds": [
+      "cantiga-de-esponsaes",
+      "singular-occurrencia",
+      "galeria-posthuma",
+      "capitulo-dos-chapeos",
+      "conto-alexandrino",
+      "primas-de-sapucaia",
+      "uma-senhora",
+      "anecdota-pecuniaria",
+      "fulano",
+      "noite-de-almirante",
+      "manuscrito-de-um-sachristao",
+      "ex-cathedra",
+      "a-senhora-do-galvao",
+      "as-academias-de-siao"
+    ],
+    "editorialApproved": true,
+    "publicationApproved": true
+  },
+  "approvalDate": "2026-12-08",
+  "publicationApproved": true,
+  "publishedDate": "2026-12-08",
+  "paragraphCount": 52,
+  "wordCount": 2537,
+  "pdfPages": 16,
+  "downloads": {
+    "pdf": {
+      "filename": "Singular_Occurrencia_Machado_de_Assis.pdf",
+      "bytes": 1061821,
+      "sha256": "a0f0165815ed7e0680d488a9b6a1af777d7958783fd6fc730dc99efae80748fb"
+    },
+    "epub": {
+      "filename": "Singular_Occurrencia_Machado_de_Assis.epub",
+      "bytes": 874817,
+      "sha256": "6b916bd7949f5776413d09999a3fae4edd30371e8c85fb25b68956dc35f9a2c8"
+    }
+  },
+  "rights": {
+    "verifiedOn": "2026-12-08",
+    "Portugal": {
+      "status": "Texto original em domínio público em Portugal.",
+      "authorDeath": "1908-09-29",
+      "basis": "CDADC, artigo 31.º, n.os 1 e 2: prazo de 70 anos após a morte do autor, com efeitos a partir de 1 de janeiro do ano seguinte ao termo do prazo. Prazo ultrapassado.",
+      "source": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-70763789",
+      "biography": "https://www2.academia.org.br/academicos/machado-de-assis/biografia"
+    },
+    "UnitedStates": {
+      "status": "Public domain in the USA",
+      "basis": "Estatuto confirmado pelo Project Gutenberg para esta obra. Edição de 1884.",
+      "source": "https://www.gutenberg.org/ebooks/33056"
+    },
+    "transcription": "Pedro Saborano, conforme créditos da transcrição do Project Gutenberg n.º 33056.",
+    "translation": "Original em português. Citações e epígrafes reproduzidas como integradas na edição de 1884, sem traduções modernas.",
+    "illustrations": "Imagens novas criadas com inteligência artificial para a capa e a contracapa. Composição gráfica de Prazeres Interrompidos. Estatuto separado do texto.",
+    "fonts": "Noto Serif, Noto Serif Italic, Noto Serif Bold e Noto Sans. SIL Open Font License 1.1, incluída.",
+    "fontSource": "https://github.com/notofonts/noto-fonts/blob/main/hinted/ttf/NotoSerif/NotoSerif-Bold.ttf",
+    "access": "Distribuição gratuita."
+  },
+  "textSha256": "5256bede0edbc30e7b8f4e1eeacac8025fb674287e55d54c4ff4cb3295258293",
+  "illustrationMasterSha256": "fd63e5127b1fd34c4302ae91918f9481bba2604f846290ec1a0859299c151045",
+  "readerBaseCommit": "5f98981a6677c4e9033bef349826cc10a51f47c3",
+  "sharedReaderModified": false,
+  "editorialNote": "Publicação das provas aprovadas com remoção exclusiva das indicações de prova. Capas, texto e grafia aprovados preservados. Sem ligação a episódio não confirmado."
+}

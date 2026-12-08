@@ -1,0 +1,98 @@
+{
+  "id": "uma-senhora",
+  "title": "Uma Senhora",
+  "author": "Machado de Assis",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "33056",
+    "url": "https://www.gutenberg.org/ebooks/33056",
+    "edition": "Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884.",
+    "transcriptionCredits": "Pedro Saborano",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/33056/pg33056-images.html#SECTION000100000"
+  },
+  "approval": {
+    "date": "2026-12-08",
+    "source": "Confirmações nesta conversa pelo responsável do projeto",
+    "messages": [
+      "sim todas as outras são para avançar"
+    ],
+    "maintainedCover": "Noite de Almirante: manter capa e contracapa.",
+    "excluded": [
+      "a-segunda-vida"
+    ],
+    "bookIds": [
+      "cantiga-de-esponsaes",
+      "singular-occurrencia",
+      "galeria-posthuma",
+      "capitulo-dos-chapeos",
+      "conto-alexandrino",
+      "primas-de-sapucaia",
+      "uma-senhora",
+      "anecdota-pecuniaria",
+      "fulano",
+      "noite-de-almirante",
+      "manuscrito-de-um-sachristao",
+      "ex-cathedra",
+      "a-senhora-do-galvao",
+      "as-academias-de-siao"
+    ],
+    "editorialApproved": true,
+    "publicationApproved": true
+  },
+  "approvalDate": "2026-12-08",
+  "publicationApproved": true,
+  "publishedDate": "2026-12-08",
+  "paragraphCount": 27,
+  "wordCount": 2655,
+  "pdfPages": 16,
+  "downloads": {
+    "pdf": {
+      "filename": "Uma_Senhora_Machado_de_Assis.pdf",
+      "bytes": 968965,
+      "sha256": "34f0abb71d24af18d2a7d1e49b26b530b9f64b4a7df4c6bc2bf3bb4c086da410"
+    },
+    "epub": {
+      "filename": "Uma_Senhora_Machado_de_Assis.epub",
+      "bytes": 812548,
+      "sha256": "7444079ca6cc35cb2a4a2b19221936fe6a59bc0bae171afb774fbde67f5acf75"
+    }
+  },
+  "rights": {
+    "verifiedOn": "2026-12-08",
+    "Portugal": {
+      "status": "Texto original em domínio público em Portugal.",
+      "authorDeath": "1908-09-29",
+      "basis": "CDADC, artigo 31.º, n.os 1 e 2: prazo de 70 anos após a morte do autor, com efeitos a partir de 1 de janeiro do ano seguinte ao termo do prazo. Prazo ultrapassado.",
+      "source": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-70763789",
+      "biography": "https://www2.academia.org.br/academicos/machado-de-assis/biografia"
+    },
+    "UnitedStates": {
+      "status": "Public domain in the USA",
+      "basis": "Estatuto confirmado pelo Project Gutenberg para esta obra. Edição de 1884.",
+      "source": "https://www.gutenberg.org/ebooks/33056"
+    },
+    "transcription": "Pedro Saborano, conforme créditos da transcrição do Project Gutenberg n.º 33056.",
+    "translation": "Original em português. Citações e epígrafes reproduzidas como integradas na edição de 1884, sem traduções modernas.",
+    "illustrations": "Imagens novas criadas com inteligência artificial para a capa e a contracapa. Composição gráfica de Prazeres Interrompidos. Estatuto separado do texto.",
+    "fonts": "Noto Serif, Noto Serif Italic, Noto Serif Bold e Noto Sans. SIL Open Font License 1.1, incluída.",
+    "fontSource": "https://github.com/notofonts/noto-fonts/blob/main/hinted/ttf/NotoSerif/NotoSerif-Bold.ttf",
+    "access": "Distribuição gratuita."
+  },
+  "textSha256": "03bc4efa1a0972d7a80d039096c7814eb2982489635892bd0cb670e46c5cf337",
+  "illustrationMasterSha256": "15328fb67cd2406868605481dcd459c11db44996928843f2d58e5b572dd4c79a",
+  "readerBaseCommit": "5f98981a6677c4e9033bef349826cc10a51f47c3",
+  "sharedReaderModified": false,
+  "editorialNote": "Publicação das provas aprovadas com remoção exclusiva das indicações de prova. Capas, texto e grafia aprovados preservados. Sem ligação a episódio não confirmado.",
+  "coverRevision": {
+    "date": "2026-12-08",
+    "change": "Reflexo recomposto após comparação com a pintura de Eckersberg de 1841: mão e braço levantados no lado correspondente ao gesto real. Contracapa original preservada. Aprovação visual pendente.",
+    "status": "Aprovada pelo responsável do projeto"
+  },
+  "mirrorReference": {
+    "artist": "Christoffer Wilhelm Eckersberg",
+    "year": 1841,
+    "work": "A Nude Woman Doing Her Hair in front of a Mirror",
+    "source": "https://www.hirschsprung.dk/en/collection/art/the-golden-age-painters",
+    "use": "Referência visual para conferir o lado e a continuidade do braço no reflexo. Pintura não reproduzida na edição."
+  }
+}

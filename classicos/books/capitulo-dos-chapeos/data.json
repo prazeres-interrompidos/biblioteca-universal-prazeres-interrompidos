@@ -1,0 +1,422 @@
+{
+  "id": "capitulo-dos-chapeos",
+  "title": "Capitulo dos Chapéos",
+  "author": "Machado de Assis",
+  "pdfPages": 26,
+  "paragraphMeta": [
+    {
+      "kind": "verse",
+      "role": "epigraph",
+      "align": "center"
+    },
+    {
+      "kind": "verse",
+      "role": "epigraph"
+    },
+    {
+      "kind": "verse",
+      "role": "epigraph",
+      "align": "center"
+    },
+    {
+      "kind": "verse",
+      "role": "epigraph"
+    },
+    {
+      "kind": "verse",
+      "role": "epigraph",
+      "align": "right"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph",
+      "align": "center"
+    }
+  ],
+  "schemaVersion": 2,
+  "approved": true,
+  "publicationApproved": true,
+  "collection": "Contos",
+  "library": "Biblioteca Universal",
+  "language": "pt",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "titlePage": {
+    "title": "Capitulo dos Chapéos",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "genre": "Conto",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": "Um livro, um conto"
+  },
+  "technical": [
+    "<b>Capitulo dos Chapéos · Machado de Assis</b>",
+    "Edição digital: Prazeres Interrompidos, 2026.<br/>Biblioteca Universal · Contos.<br/>Coleção especial: Um livro, um conto.",
+    "Texto de <i>Historias sem data</i>. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884.",
+    "Fonte: Project Gutenberg, eBook n.º 33056.<br/><a href=\"https://www.gutenberg.org/ebooks/33056\">www.gutenberg.org/ebooks/33056</a><br/>Secção: Capitulo dos Chapéos.",
+    "Transcrição: Pedro Saborano.",
+    "Grafia da transcrição-fonte preservada.<br/>Texto original em domínio público em Portugal.",
+    "Capa e contracapa: imagens criadas com inteligência artificial para esta edição.<br/>Composição gráfica: Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<p>GÉRONTE</p>",
+    "<p>Dans quel chapitre, s&#x27;il vous plait?</p>",
+    "<p>SCAGNARELLE</p>",
+    "<p>Dans le chapitre des chapeaux.</p>",
+    "<p>MOLIÈRE.</p>",
+    "<p>Musa, canta o despeito de Marianna, esposa do bacharel Conrado Seabra, naquella manhã de abril de 1879. Qual a causa de tamanho alvoroço? Um simples chapéo, leve, não deselegante, um chapéo baixo. Conrado, advogado, com escriptorio na rua da Quitanda, trazia-o todos os dias á cidade, ia com elle ás audiencias; só não o levava ás recepções, theatro lyrico, enterros e visitas de ceremonia. No mais era constante, e isto desde cinco ou seis annos, que tantos eram os do casamento. Ora, naquella singular manhã de abril, acabado o almoço, Conrado começou a enrolar um cigarro, e Marianna annunciou sorrindo que ia pedir-lhe uma cousa.</p>",
+    "<p>—Que é, meu anjo?</p>",
+    "<p>—Você é capaz de fazer-me um sacrificio?</p>",
+    "<p>—Dez, vinte...</p>",
+    "<p>—Pois então não vá mais á cidade com aquelle chapéo.</p>",
+    "<p>—Porque? é feio?</p>",
+    "<p>—Não digo que seja feio; mas é cá para fóra, para andar na visinhança, á tarde ou á noite, mas na cidade, um advogado, não me parece que...</p>",
+    "<p>—Que tolice, yayá!</p>",
+    "<p>—Pois sim, mas faz-me este favor, faz?</p>",
+    "<p>Conrado riscou um phosphoro, accendeu o cigarro, e fez-lhe um gesto de gracejo, para desconversar; mas a mulher teimou. A teima, a principio frouxa e supplice, tornou-se logo imperiosa e aspera. Conrado ficou espantado. Conhecia a mulher; era, de ordinario, uma creatura passiva, meiga, de uma plasticidade de encommenda, capaz de usar com a mesma divina indifferença tanto um diadema régio como uma touca. A prova é que, tendo tido uma vida de andarilha nos ultimos dous annos de solteira, tão depressa casou como se affez aos habitos quietos. Sahia ás vezes, e a maior parte dellas por instancias do proprio consorte; mas só estava commodamente em casa. Moveis, cortinas, ornatos suppriam-lhe os filhos; tinha-lhes um amor de mãe; e tal era a concordancia da pessoa com o meio, que ella saboreava os trastes na posição occupada, as cortinas com as dobras do costume, e assim o resto. Uma das tres janellas, por exemplo, que davam para a rua vivia sempre meia aberta; nunca era outra. Nem o gabinete do marido escapava ás exigencias monotonas da mulher, que mantinha sem alteração a desordem dos livros, e até chegava a restaural-a. Os habitos mentaes seguiam a mesma uniformidade. Marianna dispunha de mui poucas noções, e nunca lêra se não os mesmos livros:—a <i>Moreninha</i> de Macedo, sete vezes; <i>Ivanhoe e o Pirata</i> de Walter Scott, dez vezes; o <i>Mot de l&#x27;enigme</i>, de Madame Craven, onze vezes.</p>",
+    "<p>Isto posto, como explicar o caso do chapéo? Na vespera, á noite, emquanto o marido fôra a uma sessão do Instituto da Ordem dos Advogados, o pae de Marianna veiu á casa d&#x27;elles. Era um bom velho, magro, pausado, ex-funccionario publico, ralado de saudades do tempo em que os empregados iam de casaca para as suas repartições. Casaca era o que elle, ainda agora, levava aos enterros, não pela razão que o leitor suspeita, a solemnidade da morte ou a gravidade da despedida ultima, mas por esta menos philosophica, por ser um costume antigo. Não dava outra, nem da casaca nos enterros, nem do jantar ás duas horas, nem de vinte usos mais. E tão afferrado aos habitos, que no anniversario do casamento da filha, ia para lá ás seis horas da tarde, jantado e diggerido, via comer, e no fim acceitava um pouco de doce, um calix de vinho e café. Tal era o sogro de Conrado; como suppor que elle approvasse o chapéo baixo do genro? Supportava-o calado, em attenção ás qualidades da pessoa; nada mais. Acontecera-lhe, porém, naquelle dia, vel-o de relance na rua, de palestra com outros chapéos altos de homens publicos, e nunca lhe pareceu tão torpe. De noite, encontrando a filha sosinha, abriu-lhe o coração; pintou-lhe o chapéo baixo como a abominação das abominações, e instou com ella para que o fizesse desterrar.</p>",
+    "<p>Conrado ignorava essa circumstancia, origem do pedido. Conhecendo a docilidade da mulher, não entendeu a resistencia; e, porque era autoritario, e voluntarioso, a teima veiu irrital-o profundamente. Conteve-se ainda assim; preferiu mofar do caso; fallou-lhe com tal ironia e desdém, que a pobre dama sentiu-se humilhada. Marianna quiz levantar-se duas vezes; elle obrigou-a a ficar, a primeira pegando-lhe levemente no pulso, a segunda subjugando-a com o olhar. E dizia sorrindo:</p>",
+    "<p>—Olhe, yayá, tenho uma razão philosophica para não fazer o que você me pede. Nunca lhe disse isto; mas já agora confio-lhe tudo.</p>",
+    "<p>Marianna mordia o labio, sem dizer mais nada; pegou de uma faca, e entrou a bater com ella devagarinho para fazer alguma cousa; mas, nem isso mesmo consentiu o marido, que lhe tirou a faca delicadamente, e continuou:</p>",
+    "<p>—A escolha do chapéo não é uma acção indifferente, como você póde suppor; é regida por um principio metaphysico. Não cuide que quem compra um chapéo exerce uma acção voluntária e livre; a verdade é que obedece a um determinismo obscuro. A illusão da liberdade existe arraigada nos compradores, e é mantida pelos chapelleiros que, ao verem um freguez ensaiar trinta ou quarenta chapéos, e sair sem comprar nenhum, imaginam que elle está procurando livremente uma combinação elegante. O principio metaphysico é este:—o chapéo é a integração do homem, um prolongamento da cabeça, um complemento decretado <i>ab eterno</i>; ninguem o póde trocar sem mutilação. É uma questão profunda que ainda não occorreu a ninguem. Os sabios tem estudado tudo desde o astro até o verme, ou, para exemplificar bibliographicamente, desde Laplace... Você nunca leu Laplace? desde Laplace e a <i>Mecanica Celeste</i> até Darwin e o seu curioso livro das <i>Minhocas</i>, e, entretanto, não se lembraram ainda de parar deante do chapéo e estudal-o por todos os lados. Ninguem advertiu que ha uma metaphysica do chapéo. Talvez eu escreva uma memoria a este respeito. São nove horas e tres quartos; não tenho tempo de dizer mais nada; mas você reflicta comsigo, e verá... Quem sabe? póde ser até que nem mesmo o chapéo seja complemento do homem, mas o homem do chapéo...</p>",
+    "<p>Marianna venceu-se afinal, e deixou a mesa. Não entendera nada d&#x27;aquella nomenclatura aspera nem da singular theoria; mas sentiu que era um sarcasmo, e, dentro de si, chorava de vergonha. O marido subiu para vestir-se; desceu d&#x27;ahi a alguns minutos, e parou deante della com o famoso chapéo na cabeça. Marianna achou-lh&#x27;o, na verdade, torpe, ordinario, vulgar, nada serio. Conrado despediu-se ceremoniosamente e sahiu.</p>",
+    "<p>A irritação da dama tinha afrouxado muito; mas, o sentimento de humiliação subsistia. Marianna não chorou, não clamou, como suppunha que ia fazer; mas, comsigo mesma, recordou a simplicidade do pedido, os sarcasmos de Conrado, e, posto reconhecesse que fôra um pouco exigente, não achava justificação para taes excessos. Ia de um lado para outro, sem poder parar; foi á sala de visitas, chegou á janella meia aberta, viu ainda o marido, na rua, á espera do <i>bond</i>, de costas para casa, com o eterno e torpissimo chapéo na cabeça. Marianna sentiu-se tomada de odio contra essa peça ridicula; não comprehendia como pudera supportal-a por tantos annos. E relembrava os annos, pensava na docilidade dos seus modos, na acquiescencia a todas as vontades e caprichos do marido, e perguntava a si mesma se não seria essa justamente a causa do excesso d&#x27;aquella manhã. Chamava-se tola, moleirona; se tivesse feito como tantas outras, a Clara e a Sophia, por exemplo, que tratavam os maridos como elles deviam ser tratados, não lhe aconteceria nem metade nem uma sombra do que lhe aconteceu. De reflexão em reflexão, chegou á ideia de sahir. Vestiu-se, e foi á casa da Sophia, uma antiga companheira de collegio, com o fim de espairecer, não de lhe contar nada.</p>",
+    "<p>Sophia tinha trinta annos, mais dous que Marianna. Era alta, forte, muito senhora de si. Recebeu a amiga com as festas do costume; e, posto que esta lhe não dissesse nada, adivinhou que trazia um desgosto e grande. Adeus, planos de Marianna! D&#x27;ahi a vinte minutos contava-lhe tudo. Sophia riu della, sacudiu os hombros; disse-lhe que a culpa não era do marido.</p>",
+    "<p>—Bem sei, é minha, concordava Marianna.</p>",
+    "<p>—Não seja tola, yayá! Você tem sido muito molle com elle. Mas seja forte uma vez; não faça caso; não lhe falle tão cedo; e se elle vier fazer as pazes, diga-lhe que mude primeiro de chapéo.</p>",
+    "<p>—Veja você, uma cousa de nada...</p>",
+    "<p>—No fim de contas, elle tem muita razão; tanta como outros. Olhe a pamonha da Beatriz; não foi agora para a roça, só porque o marido implicou com um inglez que costumava passar o cavallo de tarde? Coitado do inglez! Naturalmente nem deu pela falta. A gente póde viver bem com seu marido, respeitando-se, não indo contra os desejos um do outro, sem pirraças, nem despotismo. Olhe; eu cá vivo muito bem com o meu Ricardo; temos muita harmonia. Não lhe peço uma cousa que elle me não faça logo; mesmo quando não tem vontade nenhuma, basta que eu feche a cara, obedece logo. Não era elle que teimaria assim por causa de um chapéo! Tinha que vêr! Pois não! Onde iria elle parar! Mudava de chapéo, quer quizesse, quer não.</p>",
+    "<p>Marianna ouvia com inveja essa bella definição do socego conjugal. A rebellião de Eva embocava nella os seus clarins; e o contacto da amiga dava-lhe um prurido de independencia e vontade. Para completar a situação, esta Sophia não era só muito senhora de si, mas tambem dos outros; tinha olhos para todos os inglezes, a cavallo ou a pé. Honesta, mas namoradeira; o termo é crú, e não ha tempo de compor outro mais brando. Namorava a torto e a direito, por uma necessidade natural, um costume de solteira. Era o troco miudo do amor, que ella distribuia a todos os pobres que lhe batiam á porta:—um nikel a um, outro a outro; nunca uma nota de cinco mil réis, menos ainda uma apolice. Ora este sentimento caritativo induziu-a a propor á amiga que fossem passear, ver as lojas, contemplar a vista de outros chapéos bonitos e graves. Marianna aceitou; um certo demonio soprava n&#x27;ella as furias da vingança. Demais, a amiga tinha o dom de fascinar, virtude de Bonaparte, e não lhe deu tempo de reflectir. Pois sim, iria, estava cançada de viver captiva. Tambem queria gosar um pouco, etc., etc.</p>",
+    "<p>Emquanto Sophia foi vestir-se, Marianna deixou-se estar na sala, irrequieta e contente comsigo mesma. Planeou a vida de toda aquella semana, marcando os dias e horas de cada cousa, como n&#x27;uma viagem official. Levantava-se, sentava-se, ia á janella, á espera da amiga.</p>",
+    "<p>—Sophia parece que morreu, dizia de quando em quando.</p>",
+    "<p>De uma das vezes que foi á janella, viu passar um rapaz a cavallo. Não era inglez, mas lembrou-lhe a outra, que o marido levou para a roça, desconfiado de um inglez, e sentiu crescer-lhe o odio contra a raça masculina,—com excepção, talvez, dos rapazes a cavallo. Na verdade, aquelle era affectado demais; esticava a perna no estribo com evidente vaidade das botas, dobrava a mão na cintura, com um ar de figurino. Marianna notou-lhe esses dous defeitos; mas achou que o chapéo resgatava-os; não que fosse um chapéo alto; era baixo, mas proprio do apparelho equestre. Não cobria a cabeça de um advogado indo gravemente para o escriptorio, mas a de um homem que espairecia ou matava o tempo.</p>",
+    "<p>Os tacões de Sophia desceram a escada, compassadamente. Prompta! disse ella d&#x27;ahi a pouco, ao entrar na sala. Realmente, estava bonita. Já sabemos que era alta. O chapéo augmentava-lhe o ar senhoril; e um diabo de vestido de seda preta, arredondando-lhe as fórmas do busto, fazia-a ainda mais vistosa. Ao pé della, a figura de Marianna desapparecia um pouco. Era preciso attentar primeiro nesta para ver que possuia feições mui graciosas, uns olhos lindos, muita e natural elegancia. O peior é que a outra dominava desde logo; e onde houvesse pouco tempo de as ver, tomava-o Sophia para si. Este reparo seria incompleto, se eu não accrescentasse que Sophia tinha consciencia da superioridade, e que apreciava por isso mesmo as bellezas do genero Marianna, menos derramadas e apparentes. Se é um defeito, não me compete emendal-o.</p>",
+    "<p>—Onde vamos nós? perguntou Marianna.</p>",
+    "<p>—Que tolice! vamos passear á cidade... Agora me lembro, vou tirar o retrato; depois vou ao dentista. Não; primeiro vamos ao dentista. Você não precisa de ir ao dentista?</p>",
+    "<p>—Não.</p>",
+    "<p>—Nem tirar o retrato?</p>",
+    "<p>—Já tenho muitos. E para que? para dal-o «áquelle senhor»?</p>",
+    "<p>Sophia comprehendeu que o resentimento da amiga persistia, e, durante o caminho, tratou de lhe pôr um ou dous bagos mais de pimenta. Disse-lhe que, embora fosse difficil, ainda era tempo de libertar-se. E ensinava-lhe um methodo para subtrahir-se á tyrannia. Não convinha ir logo de um salto, mas de vagar, com segurança, de maneira que elle desse por si quando ella lhe puzesse o pé no pescoço. Obra de algumas semanas, tres a quatro, não mais. Ella, Sophia, estava prompta a ajudal-a. E repetia-lhe que não fosse molle, que não era escrava de ninguem, etc. Marianna ia cantando dentro do coração a <i>marselheza</i> do matrimonio.</p>",
+    "<p>Chegaram á rua do Ouvidor. Era pouco mais do meio dia. Muita gente, andando ou parada, o movimento do costume. Marianna sentiu-se um pouco atordoada, como sempre lhe acontecia. A uniformidade e a placidez, que eram o fundo do seu caracter e da sua vida, receberam daquella agitação os repellões do costume. Ella mal podia andar por entre os grupos, menos ainda sabia onde fixasse os olhos, tal era a confusão das gentes, tal era a variedade das lojas. Conchegava-se muito á amiga, e, sem reparar que tinham passado a casa do dentista, ia anciosa de lá entrar. Era um repouso; era alguma cousa melhor do que o tumulto.</p>",
+    "<p>—Esta rua do Ouvidor! ia dizendo.</p>",
+    "<p>—Sim? respondia Sophia, voltando a cabeça para ella e os olhos para um rapaz que estava na outra calçada.</p>",
+    "<p>Sophia, prática daquelles mares, transpunha, rasgava ou contornava as gentes com muita pericia e tranquillidade. A figura impunha; os que a conheciam gostavam de vel-a outra vez; os que não a conheciam paravam ou voltavam-se para admirar-lhe o garbo. E a boa senhora, cheia de caridade, derramava os olhos á direita e a esquerda, sem grande escandalo, porque Marianna servia a cohonestar os movimentos. Nada dizia seguidamente; parece até que mal ouvia as respostas da outra: mas fallava de tudo, de outras damas que iam ou vinham, de uma loja, de um chapéo... Justamente os chapéos,—de senhora ou de homem,—abundavam naquella primeira hora da rua do Ouvidor.</p>",
+    "<p>—Olha este, dizia-lhe Sophia.</p>",
+    "<p>E Marianna acudia a vel-os, femininos ou masculinos, sem saber onde ficar, porque os demonios dos chapéos succediam-se como n&#x27;um kaleidoscopio. Onde era o dentista? perguntava ella á amiga. Sophia só á segunda vez lhe respondeu que tinham passado a casa; mas já agora iriam até ao fim da rua; voltariam depois. Voltaram finalmente.</p>",
+    "<p>—Uf! respirou Marianna entrando no corredor.</p>",
+    "<p>—Que é, meu Deus? Ora você! Parece da roça... A sala do dentista tinha já algumas freguezas. Marianna não achou entre ellas uma só cara conhecida, e para fugir ao exame das pessoas estranhas, foi para a janella. Da janella podia gozar a rua, sem atropello. Recostou-se; Sophia veiu ter com ella. Alguns chapéos masculinos, parados, começaram a fital-as; outros, passando, faziam a mesma cousa. Marianna aborreceu-se da insistencia; mas, notando que fitavam principalmente a amiga, dissolveu-se-lhe o tédio n&#x27;uma especie de inveja. Sophia, entretanto, contava-lhe a historia de alguns chapéos,—ou, mais correctamente, as aventuras. Um delles merecia os pensamentos de Fulana; outro andava derretido por Sicrana, e ella por elle, tanto que eram certos na rua do Ouvidor ás quartas e sabbados, entre duas e tres horas. Marianna ouvia aturdida. Na verdade, o chapéo era bonito, trazia uma linda gravata, e possuia um ar entre elegante e pelintra, mas...</p>",
+    "<p>—Não juro, ouviu? replicava a outra, mas é o que se diz.</p>",
+    "<p>Marianna fitou pensativa o chapéo denunciado. Havia agora mais tres, de egual porte e graça, e provavelmente os quatro fallavam dellas, e fallavam bem. Marianna enrubeceu muito, voltou a cabeça para o outro lado, tornou logo á primeira attitude, e afinal entrou. Entrando, viu na sala duas senhoras recem-chegadas, e com ellas um rapaz que se levantou promptamente e veiu comprimental-a com muita ceremonia. Era o seu primeiro namorado.</p>",
+    "<p>Este primeiro namorado devia ter agora trinta e tres annos. Andara por fóra, na roça, na Europa, e afinal na presidencia de uma provincia do sul. Era mediano de estatura, pallido, barba inteira e rara, e muito apertado na roupa. Tinha na mão um chapéo novo, alto, preto, grave, presidencial, administrativo, um chapéo adequado á pessoa e ás ambições. Marianna, entretanto, mal pode vel-o. Tão confusa ficou, tão desorientada com a presença de um homem que conhecera em especiaes circumstancias, e a quem não vira desde 1877, que não pode reparar em nada. Estendeu-lhe os dedos, parece mesmo que murmurou uma resposta qualquer, e ia tornar á janella, quando a amiga sahiu dalli.</p>",
+    "<p>Sophia conhecia tambem o recem-chegado. Trocaram algumas palavras. Marianna, impaciente, perguntou-lhe ao ouvido se não era melhor adiar os dentes para outro dia; mas a amiga disse-lhe que não; negocio de meia hora a trez quartos. Marianna sentia-se oppressa: a presença de um tal homem atava-lhe os sentidos, lançava-a na luta e na confusão. Tudo culpa do marido. Se elle não teimasse e não caçoasse com ella, ainda em cima, não aconteceria nada. E Marianna, pensando assim, jurava tirar uma desforra. De memoria contemplava a casa, tão socegada, tão bonitinha, onde podia estar agora, como de costume, sem os safanões da rua, sem a dependencia da amiga...</p>",
+    "<p>—Marianna, disse-lhe esta, o Dr. Viçoso teima que está muito magro. Você não acha que está mais gordo do que no anno passado... Não se lembra delle no anno passado?</p>",
+    "<p>Dr. Viçoso era o proprio namorado antigo, que palestrava com Sophia, olhando muitas vezes para Marianna. Esta respondeu negativamente. Elle aproveitou a fresta para puxal-a á conversação; disse, que, na verdade, não a vira desde alguns annos. E sublinhava o dito com um certo olhar triste e profundo. Depois abriu o estojo dos assumptos, saccou para fóra o theatro lyrico. Que tal achavam a companhia? Na opinião delle era excellente, menos o barytono; o barytono parecia-lhe cançado. Sophia protestou contra o cançasso do barytono, mas elle insistiu, accrescentando que, em Londres, onde o ouvira pela primeira vez, já lhe parecera a mesma cousa. As damas, sim, senhora; tanto a soprano como a contralto eram de primeira ordem. E fallou das operas, citava os trechos, elogiou a orchestra, principalmente nos <i>Huguenotes</i>... Tinha visto Marianna na ultima noite, no quarto ou quinto camarote da esquerda, não era verdade?</p>",
+    "<p>—Fomos, murmurou ella, accentuando bem o plural.</p>",
+    "<p>—No Cassino é que a não tenho visto, continuou elle.</p>",
+    "<p>—Está ficando um bicho do matto, acudiu Sophia rindo.</p>",
+    "<p>Viçoso gostára muito do ultimo baile, e desfiou as suas recordações; Sophia fez o mesmo ás della. As melhores <i>toilettes</i> foram descriptas por ambos com muita particularidade; depois vieram as pessoas, os caracteres, dous ou tres picos de malicia, mas tão anodina, que não fez mal a ninguem. Marianna ouvia-os sem interesse; duas ou tres vezes chegou a levantar-se e ir á janella; mas os chapéos eram tantos e tão curiosos, que ella voltava a sentar-se. Interiormente, disse alguns nomes feios á amiga; não os ponho aqui por não serem necessarios, e, aliás, seria de máu gosto desvendar o que esta moça pôde pensar da outra durante alguns minutos de irritação.</p>",
+    "<p>—E as corridas do Jockey-Club? perguntou o ex-presidente.</p>",
+    "<p>Marianna continuava a abanar a cabeça. Não tinha ido ás corridas naquelle anno. Pois perdêra muito, a penultima, principalmente; esteve animadissima, e os cavallos eram de primeira ordem. As de Epsom, que elle vira, quando esteve em Inglaterra, não eram melhores do que a penultima do Prado Fluminense. E Sophia dizia que sim, que realmente a penultima corrida honrava o Jockey-Club. Confessou que gostava muito; dava emoções fortes. A conversação descambou em dous concertos daquella semana; depois tomou a barca, subiu a serra e foi a Petropolis, onde dous diplomatas lhe fizeram as despezas da estadia. Como fallassem da esposa de um ministro, Sophia lembrou-se de ser agradavel ao ex-presidente, declarando-lhe que era preciso casar tambem por que em breve estaria no ministerio. Viçoso teve um estremeção de prazer, e sorriu, e protestou que não; depois, com os olhos em Marianna, disse que provavelmente não casaria nunca... Marianna enrubeceu muito e levantou-se.</p>",
+    "<p>—Você está com muita pressa, disse-lhe Sophia. Quantas são? continuou voltando-se para Viçoso.</p>",
+    "<p>—Perto de tres! exclamou elle.</p>",
+    "<p>Era tarde; tinha de ir á camara dos deputados. Foi fallar ás duas senhoras, que acompanhára, e que eram primas suas, e despediu-se; vinha despedir-se das outras, mas Sophia declarou que sahiria tambem. Já agora não esperava mais. A verdade é que a ideia de ir á camara dos deputados começára a faiscar-lhe na cabeça.</p>",
+    "<p>—Vamos á camara? propoz ella á outra.</p>",
+    "<p>—Não, não, disse Marianna; não posso, estou muito cançada.</p>",
+    "<p>—Vamos, um bocadinho só; eu tambem estou muito cançada...</p>",
+    "<p>Marianna teimou ainda um pouco; mas teimar contra Sophia,—a pomba discutindo com o gavião,—era realmente insensatez. Não teve remedio, foi. A rua estava agora mais agitada, as gentes iam e vinham por ambas as calçadas, e complicavam-se no cruzamento das ruas. De mais a mais, o obsequioso ex-presidente flanqueiava as duas damas, tendo-se offerecido para arranjar-lhes uma tribuna.</p>",
+    "<p>A alma de Marianna sentia-se cada vez mais dilacerada de toda essa confusão de cousas. Perdera o interesse da primeira hora; e o despeito, que lhe dera forças para um vôo audaz e fugidio, começava a afrouxar as azas, ou afrouxara-as inteiramente. E outra vez recordava a casa, tão quieta, com todas as cousas nos seus logares, methodicas, respeitosas umas com as outras, fazendo-se tudo sem atropello, e, principalmente, sem mudança imprevista. E a alma batia o pé raivosa... Não ouvia nada do que o Viçoso ia dizendo, comquanto elle fallasse alto, e muitas cousas fossem ditas para ella. Não ouvia, não queria ouvir nada. Só pedia a Deus que as horas andassem depressa. Chegaram á camara e foram para uma tribuna. O rumor das saias chamou a attenção de uns vinte deputados, que restavam, escutando um discurso de orçamento. Tão depressa o Viçoso pediu licença e sahiu, Marianna disse rapidamente á amiga que não lhe fizesse outra.</p>",
+    "<p>—Que outra? perguntou Sophia.</p>",
+    "<p>—Não me pregue outra peça como esta de andar de um logar para outro feito maluca. Que tenho eu com a camara? que me importam discursos que não entendo?</p>",
+    "<p>Sophia sorriu, agitou o leque e recebeu em cheio o olhar de um dos secretarios. Muitos eram os olhos que a fitavam quando ella ia á camara, mas os do tal secretario tinham uma expressão mais especial, callida e supplice. Entende-se, pois, que ella não o recebeu de sopetão; póde mesmo entender-se que o procurou curiosa. Emquanto acolhia esse olhar legislativo ia respondendo á amiga, com brandura, que a culpa era della, e que a sua intenção era boa, era restituir-lhe a posse de si mesma.</p>",
+    "<p>—Mas, se você acha que a aborreço não venha mais commigo, concluiu Sophia.</p>",
+    "<p>E, inclinando-se um pouco:</p>",
+    "<p>—Olha o ministro da justiça.</p>",
+    "<p>Marianna não teve remedio senão ver o ministro da justiça. Este aguentava o discurso do orador, um governista, que provava a conveniencia dos tribunaes correccionaes, e, incidentemente, compendiava a antiga legislação colonial. Nenhum aparte; um silencio resignado, polido, discreto e cauteloso. Marianna passeava os olhos de um lado para outro, sem interesse; Sophia dizia-lhe muitas cousas, para dar saida a uma porção de gestos graciosos. No fim de quinze minutos agitou-se a camara, graças a uma expressão do orador e uma replica da opposição. Trocaram-se apartes, os segundos mais bravos que os primeiros, e seguiu-se um tumulto, que durou perto de um quarto de hora.</p>",
+    "<p>Essa diversão não o foi para Marianna, cujo espirito placido e uniforme, ficou atarantado no meio de tanta e tão inesperada agitação. Ella chegou a levantar-se para sair; mas, sentou-se outra vez. Já agora estava disposta a ir ao fim, arrependida e resoluta a chorar só comsigo as suas magoas conjugaes. A duvida começou mesmo a entrar nella. Tinha razão no pedido ao marido; mas era caso de doer-se tanto? era razoavel o espalhafato? Certamente que as ironias delle foram crueis; mas, em summa, era a primeira vez que ella lhe batêra o pé, e, naturalmente, a novidade irritou-o. De qualquer modo porém, fôra um erro ir revelar tudo á amiga. Sophia iria talvez contal-o a outras... Esta ideia trouxe um calafrio a Marianna; a indiscrição da amiga era certa; tinha-lhe ouvido uma porção de historias de chapéos masculinos e femininos, cousa mais grave do que uma simples briga de casados. Marianna sentiu necessidade de lisonjeal-a, e cobriu a sua impaciencia e zanga com uma mascara de docilidade hypocrita. Começou a sorrir tambem, a fazer algumas observações, a respeito de um ou outro deputado, e assim chegaram ao fim do discurso e da sessão.</p>",
+    "<p>Eram quatro horas dadas. Toca a recolher, disse Sophia; e Marianna concordou que sim, mas sem impaciencia, e ambas tornaram a subir a rua do Ouvidor. A rua, a entrada no <i>bond</i>, completaram a fadiga do espirito de Marianna, que afinal respirou quando viu que ia caminho de casa. Pouco antes de apear-se a outra, pediu-lhe que guardasse segredo sobre o que lhe contára; Sophia prometteu que sim.</p>",
+    "<p>Marianna respirou. A rola estava livre do gavião. Levava a alma doente dos encontrões, vertiginosa da diversidade de cousas e pessoas. Tinha necessidade de equilibrio e saude. A casa estava perto; á medida que ia vendo as outras casas e chacaras proximas, Marianna sentia-se restituida a si mesma. Chegou finalmente; entrou no jardim, respirou. Era aquelle o seu mundo; menos um vaso, que o jardineiro trocára de logar.</p>",
+    "<p>—João, bota este vaso onde estava antes, disse ella.</p>",
+    "<p>Tudo o mais estava em ordem, a sala de entrada, a de visitas, a de jantar, os seus quartos, tudo. Marianna sentou-se primeiro, em differentes logares, olhando bem para todas as cousas, tão quietas e ordenadas. Depois de uma manhã inteira de perturbação e variedade, a monotonia trazia-lhe um grande bem, e nunca lhe pareceu tão deliciosa. Na verdade, fizera mal... Quiz recapitular os successos e não pode; a alma espreguiçava-se toda naquella uniformidade caseira. Quando muito, pensou na figura do Viçoso, que achava agora ridicula, e era injustiça. Despiu-se lentamente, com amor, indo certeira a cada objecto. Uma vez despida, pensou outra vez na briga com o marido. Achou que, bem pesadas as cousas, a principal culpa era della. Que diabo de teima por causa de um chapéo, que o marido usára ha tantos annos? Tambem o pae era exigente de mais...</p>",
+    "<p>—Vou ver a cara com que elle vem, pensou ella.</p>",
+    "<p>Eram cinco e meia; não tardaria muito. Marianna foi á sala da frente espiou pela vidraça, prestou o ouvido ao <i>bond</i>, e nada. Sentou-se alli mesmo com o <i>Ivanhoe</i> nas palmas, querendo ler e não lendo nada. Os olhos iam até o fim da pagina, e tornavam ao principio, em primeiro lugar, porque não apanhavam o sentido, em segundo lugar, porque uma ou outra vez desviavam-se para saborear a correcção das cortinas ou qualquer outra feição particular da sala. Santa monotonia, tu a acalentavas no teu regaço eterno.</p>",
+    "<p>Emfim, parou um <i>bond</i>; apeou-se o marido; rangeu a porta de ferro do jardim. Marianna foi á vidraça, e espiou. Conrado entrava lentamente, olhando para a direita e a esquerda, com o chapéo na cabeça, não o famoso chapéo do costume, porém outro, o que a mulher lhe tinha pedido de manhã. O espirito de Marianna recebeu um choque violento, egual ao que lhe dera o vaso do jardim trocado,—ou ao que lhe daria uma lauda de Voltaire entre as folhas da <i>Moreninha</i> ou de <i>Ivanhoe</i>... Era a nota desegual no meio da harmoniosa sonata da vida. Não, não podia ser esse chapéo. Realmente, que mania a della exigir que elle deixasse o outro que lhe ficava tão bem? E que não fosse o mais proprio, era o de longos annos; era o que quadrava á physionomia do marido... Conrado entrou por uma porta lateral. Marianna recebeu-o nos braços.</p>",
+    "<p>—Então, passou? perguntou elle, emfim, cingindo-lhe a cintura.</p>",
+    "<p>—Escuta uma cousa, respondeu ella com uma caricia divina, bota fóra esse; antes o outro.</p>",
+    "<p>FIM DO CAPITULO DOS CHAPÉOS.</p>"
+  ],
+  "paragraphCount": 84,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "33056",
+    "url": "https://www.gutenberg.org/ebooks/33056",
+    "edition": "Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884.",
+    "transcriptionCredits": "Pedro Saborano",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/33056/pg33056-images.html#SECTION00070000"
+  },
+  "downloads": {
+    "pdf": {
+      "filename": "Capitulo_dos_Chapeos_Machado_de_Assis.pdf",
+      "bytes": 999386,
+      "sha256": "78d7b135c19a7fdbd7be65c9f1a5fed3b4977002950d2364b59bfb79025b66ec"
+    },
+    "epub": {
+      "filename": "Capitulo_dos_Chapeos_Machado_de_Assis.epub",
+      "bytes": 826464,
+      "sha256": "91a248deda30eff56368fd785c63147c12a026fa4838817839ec226899fbcfa2"
+    }
+  },
+  "approvalDate": "2026-12-08",
+  "publishedDate": "2026-12-08",
+  "releaseTag": "classicos-capitulo-dos-chapeos-um-livro-um-conto-20261208",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-capitulo-dos-chapeos-um-livro-um-conto-20261208/",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "wordCount": 4715,
+  "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+  "shareDescription": "Um conto de Machado de Assis. Leitura online e download gratuito em PDF e EPUB.",
+  "audioTheme": {
+    "accent": "#5d4331",
+    "background": "#faf2ec",
+    "text": "#3b322c",
+    "muted": "#635348",
+    "border": "#cfc0b6",
+    "track": "#d4bba9"
+  }
+}
