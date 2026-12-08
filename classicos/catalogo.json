@@ -60,6 +60,36 @@
     }
   },
   {
+    "id": "a-egreja-do-diabo",
+    "title": "A Egreja do Diabo",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 17,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Egreja_do_Diabo_Machado_de_Assis.pdf",
+        "bytes": 4996067,
+        "sha256": "f95e40a7c1a5f0b2d48b4c9bc5ec1f02dcddf25e4adc27b2b90eb94e3e35499b"
+      },
+      "epub": {
+        "filename": "A_Egreja_do_Diabo_Machado_de_Assis.epub",
+        "bytes": 2660786,
+        "sha256": "2f30dd2bb55d3037e525c3ace9c4f5d7753acae649e49bd32ef317ee5b4c6145"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-egreja-do-diabo-um-livro-um-conto-20261207/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
     "id": "a-estepe",
     "title": "The Steppe",
     "author": "Anton Tchékhov",
@@ -1366,6 +1396,36 @@
     }
   },
   {
+    "id": "o-lapso",
+    "title": "O Lapso",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 18,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Lapso_Machado_de_Assis.pdf",
+        "bytes": 5057031,
+        "sha256": "1bcf02e11884f6da8be57a0e1bdc91915ace8833689ba7dedfbef541422a1948"
+      },
+      "epub": {
+        "filename": "O_Lapso_Machado_de_Assis.epub",
+        "bytes": 2454017,
+        "sha256": "fcee1717ad2507f9476c52c2795ee408bc261d4382b63f8dc8ae6cc6c368807c"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-lapso-um-livro-um-conto-20261207/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
     "id": "o-misterio-da-estrada-de-sintra",
     "title": "O Mysterio da Estrada de Cintra",
     "author": "Eça de Queiroz e Ramalho Ortigão",
@@ -2407,6 +2467,36 @@
       "muted": "#635548",
       "border": "#cfc1b6",
       "track": "#d4bda9"
+    }
+  },
+  {
+    "id": "ultimo-capitulo",
+    "title": "Ultimo Capitulo",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 17,
+    "downloads": {
+      "pdf": {
+        "filename": "Ultimo_Capitulo_Machado_de_Assis.pdf",
+        "bytes": 5182314,
+        "sha256": "650a0b8555cfff3a71675d579d52916c8298068a5c3e0a821d8b4c307960e8c1"
+      },
+      "epub": {
+        "filename": "Ultimo_Capitulo_Machado_de_Assis.epub",
+        "bytes": 2671174,
+        "sha256": "e028cc229b036cdc220e38d8b87134d62518157409a69f0c094a6f9b54208c9f"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-ultimo-capitulo-um-livro-um-conto-20261207/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
     }
   },
   {
