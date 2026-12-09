@@ -254,6 +254,36 @@
     }
   },
   {
+    "id": "a-perfeicao",
+    "title": "A perfeição",
+    "author": "Eça de Queiroz",
+    "collection": "Contos",
+    "pdfPages": 33,
+    "downloads": {
+      "pdf": {
+        "filename": "A_perfeicao_Eca_de_Queiroz.pdf",
+        "bytes": 792013,
+        "sha256": "4db036f9bf7c0e2b674f61f57ee3ad454405fa7ff578c73e0289d71a329c763b"
+      },
+      "epub": {
+        "filename": "A_perfeicao_Eca_de_Queiroz.epub",
+        "bytes": 883454,
+        "sha256": "5f7754403436bb048406cd12bd29f1538bacdbf0962ad19b2dbe1f9a0b13e20b"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-perfeicao-um-livro-um-conto-20261209/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
     "id": "a-segunda-vida",
     "title": "A Segunda Vida",
     "author": "Machado de Assis",
@@ -352,6 +382,36 @@
       "muted": "#635248",
       "border": "#cfbfb6",
       "track": "#d4b9a9"
+    }
+  },
+  {
+    "id": "adao-e-eva-no-paraiso",
+    "title": "Adão e Eva no Paraíso",
+    "author": "Eça de Queiroz",
+    "collection": "Contos",
+    "pdfPages": 50,
+    "downloads": {
+      "pdf": {
+        "filename": "Adao_e_Eva_no_Paraiso_Eca_de_Queiroz.pdf",
+        "bytes": 843043,
+        "sha256": "951254ec7e7a88f3ddb4f152dfaee77229e552ebf9ce48fc31d69d1461473310"
+      },
+      "epub": {
+        "filename": "Adao_e_Eva_no_Paraiso_Eca_de_Queiroz.epub",
+        "bytes": 886425,
+        "sha256": "1a5f5b33d62e6a36613496c785605fd3ae1f2987faf72a37fd2a4feecdfec1fd"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-adao-e-eva-no-paraiso-um-livro-um-conto-20261209/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
     }
   },
   {
@@ -629,6 +689,36 @@
     "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-capitulo-dos-chapeos-um-livro-um-conto-20261208/",
     "language": "pt",
     "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
+    "id": "civilizacao",
+    "title": "Civilização",
+    "author": "Eça de Queiroz",
+    "collection": "Contos",
+    "pdfPages": 43,
+    "downloads": {
+      "pdf": {
+        "filename": "Civilizacao_Eca_de_Queiroz.pdf",
+        "bytes": 807655,
+        "sha256": "de472bc89295b2ca2a1b9a1405715a05d0063a706b90b15a91839986fbe322b5"
+      },
+      "epub": {
+        "filename": "Civilizacao_Eca_de_Queiroz.epub",
+        "bytes": 859785,
+        "sha256": "9eb48d752fd68ffc1bc42f2fe7c5c3e66c6191e2b8500c9241aa747c2b2ae569"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-civilizacao-um-livro-um-conto-20261209/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913. Grafia da transcrição do Project Gutenberg preservada.",
     "audioTheme": {
       "accent": "#5d4331",
       "background": "#faf2ec",
@@ -1020,6 +1110,36 @@
     }
   },
   {
+    "id": "frei-genebro",
+    "title": "Frei Genebro",
+    "author": "Eça de Queiroz",
+    "collection": "Contos",
+    "pdfPages": 19,
+    "downloads": {
+      "pdf": {
+        "filename": "Frei_Genebro_Eca_de_Queiroz.pdf",
+        "bytes": 890842,
+        "sha256": "998a8f77c1eb3b4322040789534bb6fe33aa6b6402a77ce3a543a0651ee76fb8"
+      },
+      "epub": {
+        "filename": "Frei_Genebro_Eca_de_Queiroz.epub",
+        "bytes": 950091,
+        "sha256": "cd2cfaea40ad64507674df412cd3e191a3151be8b2f39f0344fc6c22f6a5a040"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-frei-genebro-um-livro-um-conto-20261209/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
     "id": "fulano",
     "title": "Fulano",
     "author": "Machado de Assis",
@@ -1244,6 +1364,36 @@
     }
   },
   {
+    "id": "jose-matias",
+    "title": "José Matias",
+    "author": "Eça de Queiroz",
+    "collection": "Contos",
+    "pdfPages": 38,
+    "downloads": {
+      "pdf": {
+        "filename": "Jose_Matias_Eca_de_Queiroz.pdf",
+        "bytes": 835149,
+        "sha256": "311b49e0ea30fa940858d97143a5254521c05ca054d4e55e2650204f1c1afdf3"
+      },
+      "epub": {
+        "filename": "Jose_Matias_Eca_de_Queiroz.epub",
+        "bytes": 886575,
+        "sha256": "3f855c89b8754db8defc03a649979d809a33b56cad0f1191c0534dfe9c45acbe"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-jose-matias-um-livro-um-conto-20261209/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
     "id": "little-women",
     "title": "Little Women",
     "author": "Louisa May Alcott",
@@ -1439,6 +1589,36 @@
     }
   },
   {
+    "id": "no-moinho",
+    "title": "No moinho",
+    "author": "Eça de Queiroz",
+    "collection": "Contos",
+    "pdfPages": 23,
+    "downloads": {
+      "pdf": {
+        "filename": "No_moinho_Eca_de_Queiroz.pdf",
+        "bytes": 809671,
+        "sha256": "423adb96bcaf88d0bae6a2dd9b86de33e6fa0d5eca9cc2e8c4ea99fa624cacd1"
+      },
+      "epub": {
+        "filename": "No_moinho_Eca_de_Queiroz.epub",
+        "bytes": 959672,
+        "sha256": "cd841c1057fee800fc9a0ac506824bbf77f1fb9d503996a99c20b53566f5aab9"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-no-moinho-um-livro-um-conto-20261209/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
     "id": "noite-de-almirante",
     "title": "Noite de Almirante",
     "author": "Machado de Assis",
@@ -1589,6 +1769,36 @@
       "muted": "#635148",
       "border": "#cfbeb6",
       "track": "#d4b7a9"
+    }
+  },
+  {
+    "id": "o-defunto",
+    "title": "O defunto",
+    "author": "Eça de Queiroz",
+    "collection": "Contos",
+    "pdfPages": 52,
+    "downloads": {
+      "pdf": {
+        "filename": "O_defunto_Eca_de_Queiroz.pdf",
+        "bytes": 742472,
+        "sha256": "0db328197c7a0e58b9ed71fc06f6a915cb02a8eb25778f006d0a351b1572f61c"
+      },
+      "epub": {
+        "filename": "O_defunto_Eca_de_Queiroz.epub",
+        "bytes": 771942,
+        "sha256": "c3b7f2ace15797a965cca0bac8a5d42c3835a6c9ec8e6dcaadad158cc697f947"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-defunto-um-livro-um-conto-20261209/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
     }
   },
   {
@@ -1824,6 +2034,66 @@
       "muted": "#635848",
       "border": "#cfc5b6",
       "track": "#d4c3a9"
+    }
+  },
+  {
+    "id": "o-suave-milagre",
+    "title": "O suave milagre!",
+    "author": "Eça de Queiroz",
+    "collection": "Contos",
+    "pdfPages": 17,
+    "downloads": {
+      "pdf": {
+        "filename": "O_suave_milagre_Eca_de_Queiroz.pdf",
+        "bytes": 710358,
+        "sha256": "fa11626019cbd967b95e8e1f71b07d8dd04d901769c539a8f7bf7aa03169edeb"
+      },
+      "epub": {
+        "filename": "O_suave_milagre_Eca_de_Queiroz.epub",
+        "bytes": 818966,
+        "sha256": "2b7cbaac1098469d5b44e6d6b20beab9dbec08c948739befeba10c985e923ed0"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-suave-milagre-um-livro-um-conto-20261209/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
+    "id": "o-tesoiro",
+    "title": "O tesoiro",
+    "author": "Eça de Queiroz",
+    "collection": "Contos",
+    "pdfPages": 16,
+    "downloads": {
+      "pdf": {
+        "filename": "O_tesoiro_Eca_de_Queiroz.pdf",
+        "bytes": 874070,
+        "sha256": "3db061579ec4d72fd10ab7bbe80fa0b5ed602ba863edfcb8aefb6724b59f83ae"
+      },
+      "epub": {
+        "filename": "O_tesoiro_Eca_de_Queiroz.epub",
+        "bytes": 1014705,
+        "sha256": "626d60809ea73bb311307967956485058a21aa62c6f73b84a748aabcf41a61b9"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-tesoiro-um-livro-um-conto-20261209/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
     }
   },
   {
@@ -2265,6 +2535,36 @@
     "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-singular-occurrencia-um-livro-um-conto-20261208/",
     "language": "pt",
     "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
+    "id": "singularidades-de-uma-rapariga-loura",
+    "title": "Singularidades de uma rapariga loura",
+    "author": "Eça de Queiroz",
+    "collection": "Contos",
+    "pdfPages": 46,
+    "downloads": {
+      "pdf": {
+        "filename": "Singularidades_de_uma_rapariga_loura_Eca_de_Queiroz.pdf",
+        "bytes": 934222,
+        "sha256": "acfdc4b092e1e20c37f24c0ad665db8b8ce32d97f20bf67a17a941da2dc2315a"
+      },
+      "epub": {
+        "filename": "Singularidades_de_uma_rapariga_loura_Eca_de_Queiroz.epub",
+        "bytes": 1057108,
+        "sha256": "4e2c3750dc8793df16e2499d23fbfbb97b39c0fdc427a9edc73df90c670a2d9e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-singularidades-de-uma-rapariga-loura-um-livro-um-conto-20261209/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913. Grafia da transcrição do Project Gutenberg preservada.",
     "audioTheme": {
       "accent": "#5d4331",
       "background": "#faf2ec",
