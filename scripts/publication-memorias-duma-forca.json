@@ -1,0 +1,64 @@
+{
+  "id": "memorias-duma-forca",
+  "title": "Memorias d’uma forca",
+  "author": "Eça de Queiroz",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "68986",
+    "url": "https://www.gutenberg.org/ebooks/68986",
+    "edition": "Prosas Barbaras. Porto, Livraria Chardron, Lello & Irmão, 1903.",
+    "transcriptionCredits": "Rita Farinha, Alberto Manuel Brandão Simões e Online Distributed Proofreading Team.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/68986/pg68986-images.html#MEMORIAS_DUMA_FORCA"
+  },
+  "rights": {
+    "Portugal": {
+      "estatuto": "Texto original em domínio público em Portugal.",
+      "fundamento": "Artigo 31.º, n.os 1 e 2, do CDADC, prazo geral de 70 anos após a morte do criador e contagem a partir de 1 de janeiro do ano seguinte ao termo do prazo. Eça de Queiroz morreu em 1900. Obra divulgada em vida e reunida em 1903.",
+      "lei": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "biografia": "https://www.panteaonacional.gov.pt/homenageados/eca-de-queiroz"
+    },
+    "EUA": {
+      "estatuto": "Texto fonte em domínio público nos EUA.",
+      "fundamento": "Volume publicado em Portugal em 1903. A ficha Gutenberg confirma o domínio público nos EUA.",
+      "fontes": [
+        "https://www.gutenberg.org/ebooks/68986",
+        "https://guides.library.cornell.edu/copyright/publicdomain"
+      ]
+    },
+    "materiais": {
+      "texto": "Três textos originais portugueses, incluindo o latim de O Senhor Diabo, sem tradução acrescentada. A introdução de Jaime Batalha Reis e as imagens do volume não integram as edições.",
+      "arte": "Seis ilustrações criadas com inteligência artificial para estas provas. Composição gráfica do projeto. Estatuto independente do texto.",
+      "notas": "Legendas contemporâneas preparadas para a apreciação editorial.",
+      "tipos": "Noto, licença SIL Open Font License 1.1.",
+      "leitor": "Modelo de prova da coleção. Motor StPageFlip, licença MIT."
+    },
+    "transcricao": "Rita Farinha, Alberto Manuel Brandão Simões e Online Distributed Proofreading Team.",
+    "fonte": "https://www.gutenberg.org/ebooks/68986",
+    "lancamentoGutenberg": "2022-09-14",
+    "atualizacaoGutenberg": "2024-10-19",
+    "criterio": "Grafia, pontuação, divisões, versos e itálicos da transcrição preservados. Os números de página da fonte foram retirados do corpo. Apóstrofo tipográfico apenas no título de apresentação.",
+    "verifiedOn": "2026-12-09"
+  },
+  "sourceHash": "3f64024c524bc426658b26341b17c13c10e2cd0bd73c5aedb39e7f02b1b29567",
+  "sourceTextSha256": "9161fc5a5e0d8e0d57303c093d460a8bd893926f344c41a902ed93b2bc4644b5",
+  "coverSha256": "cb15ff9b217ce17b6dfac6b7f7304075946c3767a62c3d55401decf524181cf8",
+  "backSha256": "02ae0874b048d1671e76de64f79e6d15882b033b5e4309140c2e0cf93bdcd423",
+  "coverRationale": "Na capa, um corvo pousa na madeira que outrora abrigava pássaros. Na contracapa, a trave tombada volta à terra, entre a hera e o musgo.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 17,
+  "wordCount": 2782,
+  "downloads": {
+    "pdf": {
+      "filename": "Memorias_duma_forca_Eca_de_Queiroz.pdf",
+      "bytes": 1458143,
+      "sha256": "6a0f6d823e949d1d628a9c37809b912906bb400e6d3ea6f1e4ca108031027dc9"
+    },
+    "epub": {
+      "filename": "Memorias_duma_forca_Eca_de_Queiroz.epub",
+      "bytes": 1641992,
+      "sha256": "dc54707076f7c4c1e4607133eaead562f3bfbce18d237e97098971f068ac3c18"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "o-senhor-diabo",
+  "title": "O Senhor Diabo",
+  "author": "Eça de Queiroz",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "68986",
+    "url": "https://www.gutenberg.org/ebooks/68986",
+    "edition": "Prosas Barbaras. Porto, Livraria Chardron, Lello & Irmão, 1903.",
+    "transcriptionCredits": "Rita Farinha, Alberto Manuel Brandão Simões e Online Distributed Proofreading Team.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/68986/pg68986-images.html#O_SENHOR_DIABO"
+  },
+  "rights": {
+    "Portugal": {
+      "estatuto": "Texto original em domínio público em Portugal.",
+      "fundamento": "Artigo 31.º, n.os 1 e 2, do CDADC, prazo geral de 70 anos após a morte do criador e contagem a partir de 1 de janeiro do ano seguinte ao termo do prazo. Eça de Queiroz morreu em 1900. Obra divulgada em vida e reunida em 1903.",
+      "lei": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "biografia": "https://www.panteaonacional.gov.pt/homenageados/eca-de-queiroz"
+    },
+    "EUA": {
+      "estatuto": "Texto fonte em domínio público nos EUA.",
+      "fundamento": "Volume publicado em Portugal em 1903. A ficha Gutenberg confirma o domínio público nos EUA.",
+      "fontes": [
+        "https://www.gutenberg.org/ebooks/68986",
+        "https://guides.library.cornell.edu/copyright/publicdomain"
+      ]
+    },
+    "materiais": {
+      "texto": "Três textos originais portugueses, incluindo o latim de O Senhor Diabo, sem tradução acrescentada. A introdução de Jaime Batalha Reis e as imagens do volume não integram as edições.",
+      "arte": "Seis ilustrações criadas com inteligência artificial para estas provas. Composição gráfica do projeto. Estatuto independente do texto.",
+      "notas": "Legendas contemporâneas preparadas para a apreciação editorial.",
+      "tipos": "Noto, licença SIL Open Font License 1.1.",
+      "leitor": "Modelo de prova da coleção. Motor StPageFlip, licença MIT."
+    },
+    "transcricao": "Rita Farinha, Alberto Manuel Brandão Simões e Online Distributed Proofreading Team.",
+    "fonte": "https://www.gutenberg.org/ebooks/68986",
+    "lancamentoGutenberg": "2022-09-14",
+    "atualizacaoGutenberg": "2024-10-19",
+    "criterio": "Grafia, pontuação, divisões, versos e itálicos da transcrição preservados. Os números de página da fonte foram retirados do corpo. Apóstrofo tipográfico apenas no título de apresentação.",
+    "verifiedOn": "2026-12-09"
+  },
+  "sourceHash": "3f64024c524bc426658b26341b17c13c10e2cd0bd73c5aedb39e7f02b1b29567",
+  "sourceTextSha256": "e9ac85d90ba64b8f38af4a2f37724dff70f30a2cd9baae28c3917aeda90cf0c1",
+  "coverSha256": "190f65b660db60c5f02ef6e58ddec29130b1ee42ba68a80dbcb3b1ed5679f85d",
+  "backSha256": "6b873b78bcfd86061ddfea7a345d3f7db63d78ab4931b80440e7a073c74ba5dc",
+  "coverRationale": "A flor vermelha de cacto identifica o desconhecido que chega à rua de Maria. Na contracapa, já de madrugada, ele canta e toca guitarra nos degraus do cruzeiro.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 23,
+  "wordCount": 3604,
+  "downloads": {
+    "pdf": {
+      "filename": "O_Senhor_Diabo_Eca_de_Queiroz.pdf",
+      "bytes": 1470652,
+      "sha256": "244738f03f62185d376bb776a6c9044aa0c3f279d8da83b9a074160525fda2c9"
+    },
+    "epub": {
+      "filename": "O_Senhor_Diabo_Eca_de_Queiroz.epub",
+      "bytes": 1607965,
+      "sha256": "9d216cdfb6b970fa6c595b2860ee58403d1aeacb281164b2279961c1cce811b8"
+    }
+  }
+}

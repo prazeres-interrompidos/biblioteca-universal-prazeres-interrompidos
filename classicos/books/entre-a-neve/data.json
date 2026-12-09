@@ -1,0 +1,353 @@
+{
+  "id": "entre-a-neve",
+  "title": "Entre a neve",
+  "author": "Eça de Queiroz",
+  "pdfPages": 17,
+  "paragraphMeta": [
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "schemaVersion": 2,
+  "approved": true,
+  "publicationApproved": true,
+  "collection": "Contos",
+  "library": "Biblioteca Universal",
+  "language": "pt",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "titlePage": {
+    "title": "Entre a neve",
+    "author": "Eça de Queiroz",
+    "collection": "Contos",
+    "genre": "Conto",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": "Um livro, um conto"
+  },
+  "technical": [
+    "<b>Entre a neve · Eça de Queiroz</b>",
+    "Edição digital: Prazeres Interrompidos, 2026.<br/>Biblioteca Universal · Contos.<br/>Coleção especial: Um livro, um conto.",
+    "Edição-fonte: <i>Prosas Barbaras</i>. Porto, Livraria Chardron, Lello &amp; Irmão, 1903.",
+    "Fonte digital: Project Gutenberg, eBook n.º 68986.<br/><a href=\"https://www.gutenberg.org/cache/epub/68986/pg68986-images.html#ENTRE_A_NEVE\">Secção «Entre a neve» na transcrição integral</a>.",
+    "Transcrição: Rita Farinha, Alberto Manuel Brandão Simões e Online Distributed Proofreading Team. Digitalização disponibilizada pelo Internet Archive.",
+    "Grafia da transcrição-fonte preservada.<br/>Texto original em domínio público em Portugal.",
+    "Capa e contracapa: imagens criadas com inteligência artificial para esta edição.<br/>Composição gráfica: Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<p class=\"epigraph right\">(A ANSELMO D'ANDRADE)<br/> </p>",
+    "<p>O lenhador, pela madrugada, ergueu-se da enxerga e accendeu a candeia.</p>",
+    "<p>Junto da lareira, engelhado de frio, cavado de magresa, dormia um rapaz enrodilhado nos farrapos de uma manta. O pobre lenhador desfallecia de febre: até ao anoitecer da vespera andára pelo negro matto, e depois nem teve um magro caldo junto das somnolencias da lareira.</p>",
+    "<p>Iam grandes neves pelos montes, e o triste tinha filhos pequenos, que á noite, quando resavam, todos arripiados e magros, em redor da mãe, suffocavam no chôro da fome: por isso, áquellas horas, por entre os nevoeiros molles, elle ia pelos montes, pelas collinas, pelos pinheiraes, rachar, cortar e desramar, a asperos ventos, na grande neve silenciosa.</p>",
+    "<p>O rapaz dormia com os pés inteiriçados e todos brancos da lama secca: tinha os grandes cabellos espalhados, e branco tinha o peito. A um canto, sobre esteiras bolorentas, cobertas com o saiote da mãe, as duas creanças dormiam com os cotovellos arroxeados—dissolvidas no somno do frio e da fome. O lenhador tirou a jaleca que levava para os montes, embrulhou-lhes os pés regelados, e com a candeia foi debruçar-se sobre a enxerga onde dormia a mulher: ella tinha o corpo collado ao fraco calor da enxerga como a um seio amado, os braços caidos e frouxos como os de uma mulher esteril: os seus cabellos negros espalhavam-se tristemente pela enxerga como um luto: e a manta esburacada modelava a fórma casta e fecunda dos seus peitos.</p>",
+    "<p>Então o lenhador tomou o machado negro e o feixe rijo das cordas, cobriu-se com o capuz de saragoça e foi-se lento, esfomeado e esqueletico, pelos grandes caminhos, duros, lividos e cobertos de nevoas.</p>",
+    "<p>O seu casebre ficava perdido ao pé dos montes, longe dos povoados, entre umas poucas de arvores que erguiam para o ar os seus braços negros, descarnados, nús e supplicantes.</p>",
+    "<p>Alli vivia aquella familia transida dos frios, emagrecida das fomes, diante da neve e dos invernos, com os peitos cheios da religião do sol, das searas e das fecundidades sonoras e alumiadas—como cousas flammejantes e divinas, que estão tão longe como Deus, inaccessiveis, na poeira da luz, entre os paraizos. O pae ia todos os dias para os grandes montes lidar entre a ramaria: a mulher, em casa, cosia os farrapos ao pé da lareira sem lume, e ao anoitecer ia para junto da porta desconjuntada dos ventos, gretada dos frios, vêr se, pelos atalhos enevoados, via chegar o marido, lento, curvado sob os grandes feixes de lenha.</p>",
+    "<p>O lenhador caminhava para as bandas dos montes.</p>",
+    "<p>A neve caia, levemente. A alma aconchegava-se dentro do corpo—como n'um vestido santo, amedrontada pela dureza sobrenatural das cousas. Porque toda aquella natureza tinha estranhas barbaridades.</p>",
+    "<p>A manhã vinha escura, lenta e lacrimosa, como uma viuva á hora dos enterros: e á pouca luz tenue, os pedaços de gelo pendurados dos cardos e das urzes tinham o aspecto de farrapos de mortalhas: sobre as arvores immoveis, os passaros, quietos e mudos, eriçavam as plumagens aos ventos cortantes.</p>",
+    "<p>O lenhador caminhava sempre, rasgando-se nas silvas, orvalhado dos pingos das arvores, pallido e sereno.</p>",
+    "<p>Ia lento. Pensava nos lavradores, que áquellas horas, nas terras quentes, saem, assobiando sob a noite religiosa e alumiada, entre as hervas altas, ao resplandecimento fecundo dos orvalhos, guiando pelos sulcos, emquanto as andorinhas gritam alegres e gloriosas, os bois fortes, lentos e bons. Elle tinha a mulher e os filhos esfomeados no casebre; desfazia-se em suores e em cansaços, e nem sempre aquellas faces amadas se enchiam das côres da vida. Era o frio, era a fome; nem uma manta nova, nem uma pouca de lã! O bom Deus, lá em cima, parece que está tão bem agasalhado ao calor dos seus paraizos e das suas estrellas, que se não lembra da pobre gente dos campos e dos montes que se arrepia de frio. E havia gente que via sempre os filhos bem quentes e bem córados!</p>",
+    "<p>Assim pensava o triste, caminhando, pesado, molhado e todo cheio de cousas dolorosas e morbidas. A neve vinha descendo como um immenso desprendimento de lãs.</p>",
+    "<p>E elle pensava que podia ser um abastado dos campos, e vêr á noite, em volta da sua lareira flamejante e serena, toda a multidão dura dos ceifadores e dos semeadores, entre os bons risos, em redor da grande tijela de caldo, ao estalido das castanhas, na attitude dos bons e dos simples.</p>",
+    "<p>A neve ia caindo direita e vaga: e ouvia-se o rumor—indefinido como de um mar, laborioso como de uma colmeia—das multidões doentias dos pinheiros.</p>",
+    "<p>O pobre lenhador olhava em redor as grandes neves extensas, enovelladas nas pedras, esfarrapadas pelos cardos: e ás vezes um corvo, passando silencioso e nocturno, vinha bater o ar em redor d'elle com uma selvagem palpitação de azas.</p>",
+    "<p>Começava a espalhar-se o dia. Elle sentia-se só entre aquella natureza inimiga e barbara; e por vezes o braço, enfraquecido da febre, vergava sob o machado e as cordas humidas.</p>",
+    "<p>Elle ia entrando pelo pinheiral, indolente. O pinheiral era cerrado, e a noite continuava ainda no encruzamento das ramagens lividas. A neve, que caía sobre os ramos, desfazia-se em orvalhos ao calor da seiva.</p>",
+    "<p>As arvores estavam como tomadas de um susto religioso.</p>",
+    "<p>Quando saíu do pinheiral, em caminho para os montes, lembrou-lhe quando ia para as escamisadas n'uma aldeia do sul, e sob a luz apaixonada e melodica das constellações cantava á viola junto d'uma dôce rapariga de testa santa e de cabellos côr de amora; e elle, o perdido, amollecia o olhar a passeal-o, pela abertura do lenço, sobre a brancura do collo d'ella!</p>",
+    "<p>Hoje, áquellas horas, pensava elle, aquella pobre mulher gemia na sua alma, vendo os filhos, sem um bocado de pão, andarem pelo casebre humido, rotos, dependurando-se-lhe das saias, gemendo: <i>mãe! mãe!</i> E os olhos do desgraçado tremiam-lhe nas aguas do chôro.</p>",
+    "<p>O lenhador apertou o machado e entrou na floresta.</p>",
+    "<p>Os velhos carvalhos violentos e propheticos, os choupos desfallecidos, os castanheiros ruidosos, os olmos gigantescos, as ramagens e os silvados eriçados onde o vento brada afflicto, todas aquellas verduras vivas e sãs que cantam ao sol, no empoeiramento da luz crúa—toda aquella sombria Diana esguedelhada, que se chama a floresta, dormia sob as oppressões da neve, triste, silenciosa, estoica e soberba.</p>",
+    "<p>O lenhador, com o machado erguido, ia por entre a floresta; elle conhecia aquellas estranhas attitudes, aquelles escarpamentos de neve, as faces pensadoras dos rochedos, todo o emmaranhamento de ramos, de folhas, d'onde cáem gottas como um echo de chuvas passadas: e todavia, ao endireitar-se contra um velho carvalho, empallideceu, como diante de uma profanação.</p>",
+    "<p>O seu coração simples e bom não comprehendia, mas sentia aquellas vidas immoveis, silenciosas e sonoras, que são arvores, ramagens, arbustos, florescencias; elle tinha compaixão dos gemidos dos troncos, das cascas esmigalhadas, das fibras dilaceradas, e sentia que sacrificava alli, á fome dos filhos, vidas infinitas de arvores.</p>",
+    "<p>O lenhador atirou o machado contra o tronco do carvalho—e toda a arvore immensa ficou tomada de vibrações dolorosas: e as suas ramagens estenderam-se caidas, sem vida e sem força, pelo tronco, como para se vêrem morrer sem gemidos, n'um silencio soberbo e selvagem.</p>",
+    "<p>O sol veiu livido, molle, desfallecido, sem força, sem vitalidade, sem ascenção flammejante e sagrada, entre nevoas arrastadas, entre esvaecimentos lugubres de nuvens. Começavam a esvoaçar os passaros, piando tristemente.</p>",
+    "<p>E o lenhador, com o peito arqueado, os cabellos desmanchados, vermelho, feroz, com o machado erguido nas mãos, com tragicos encarniçamentos, luctava contra os troncos, contra os ramos, contra as raizes, contra as duras cortiças e os filamentos tenazes; e enchia o chão de ramagens negras, de braços mortos de arvores, caidos e inertes como armaduras vencidas.</p>",
+    "<p>Aquellas arvores que tanto tempo levaram a formar-se, e a enrijar, e a acostumar-se aos ventos tumultuosos, e a saber agarrar as clinas da chuva, e a enlaçar as molles nudezas das nevoas e dos vapores, aquellas arvores cheias das mordeduras de novembro, cheias de legenda e do cheiro das tormentas, encolhiam os ramos n'um estremecimento medroso quando o machado reluzia lugubremente no ar.</p>",
+    "<p>Elle tinha a camisa solta e esfarrapada: os sóccos faziam covas na neve: e, esfomeado, terrivel, ia a grandes passos pela floresta, rasgando os silvados, esmigalhando as raizes, envolto em estilhas, em fibras partidas, com gestos tragicos, afastando com o machado o vôo dos córvos; e, todo cheio do amor dos filhos, torturava as arvores, com golpes flammejantes, gritando-lhes: <i>covardes!</i></p>",
+    "<p>Assim lidou sob a neve, e o vento, e a chuva, e a humidade, e as nevoas, e a febre, e a dôr, até ao anoitecer.</p>",
+    "<p>Tinha já um monte de ramagens e de lenhas: enfeixou-o nas cordas, duras como os seus braços: encravou no meio o machado: o feixe enorme estava encostado a um monte de neve: as duas pontas da corda por onde elle o havia de erguer, pendiam negras e humidas: então curvou-se todo para tomar o feixe sobre as costas largas: mas quando o ia a erguer, lento e cansado, sentiu os musculos afrouxarem, as mãos esfriarem, subiu-lhe um desfallecimento, e caiu, com os cabellos suados e collados á testa; e os seus dedos inteiriçados esburacaram a neve.</p>",
+    "<p>Assim esteve perdido na mollesa do esvaecimento, até que abriu os olhos vagarosos, e ficou-se encostado ao feixe, silencioso e cheio de tremuras.</p>",
+    "<p>Vinha-se derramando a noite, desciam as neblinas: todo o ar estava tomado de uma pallidez opaca e severa: caía uma chuva vaporisada: todo o chão estava pesado de neve.</p>",
+    "<p>Ao pé do lenhador estava estendido um grande tronco engelhado, morto, sem raizes, sem ramagem, sem seiva: por um lado começava a desfazel-o a podridão.</p>",
+    "<p>Em redor erguiam-se as multidões de arvores cobertas de neve, adelgaçadas entre as transparencias do nevoeiro, tristes e nocturnas como monges brancos.</p>",
+    "<p>Ao fundo abria-se uma clareira, que deixava vêr ao longe a grande luz, que se ia, serena e timida.</p>",
+    "<p>O lenhador, com o pescoço nú, o peito dolorido e ensopado, agarrou as cordas do feixe e, enrijando os musculos, com a face congestionada, as fontes inchadas, as grandes veias saídas como cordagens, e as pernas hirtas, violentou o corpo para se erguer. Mas caíu sobre a neve, amollecido, suffocado, e coberto das friezas humidas da febre.</p>",
+    "<p>Então ficou-se a olhar o tronco esfolhado, nú, coberto de neve, e a pensar que o seu corpo ia alli finar-se e dissipar-se entre as podridões dos troncos.</p>",
+    "<p>E toda a sua carne foi tomada por uma vibração terrivel. Tinham-lhe lembrado os filhos e a mulher, e o pobre pastor que lhe sacudia, quando elle entrava, a neve dos cabellos e as silvas da jaleca.</p>",
+    "<p>A neve caía triste. Áquellas horas ella esperava, junto da porta, a vêr se o via ao longe chegar, curvado debaixo dos seus feixes, pelos caminhos brancos de neve.</p>",
+    "<p>Ella estaria com uma mão apoiada á hombreira, e com a outra agazalhando as creanças nas dobras da saia, contra os frios da noite.</p>",
+    "<p>E elle estava alli só, esmagado, sob a neve implacavel!</p>",
+    "<p>E quando o não vissem vir?! E elle procurava na memoria se já alguma vez teria ficado de noite pelos montes. Nunca.</p>",
+    "<p>Se o não vissem chegar, iriam todos, chorando e bradando, com a candeia acobertada do vento, procural-o pelas urzes sinistras.</p>",
+    "<p>Ás vezes tomava-o o desvairamento, e via grandes figuras de sombra subirem pelos troncos como um fumo terrivel; e sempre aquelle enovellamento de similhanças humanas subia até se perder nas transparencias lividas do ar.</p>",
+    "<p>A neve caía como escorrida das nuvens.</p>",
+    "<p>E elle pensava, triste, que a mulher e os filhos saberiam a sua morte na neve, sob o encruzamento irado das folhagens, e todas as mordeduras da ventania, silencioso e solitario como um lobo!</p>",
+    "<p>Então aquelle corpo, pisado, rôxo, tiritando entre as roupas molhadas, dissolvido nas mollesas da nevoa, inteiriçou-se; com os olhos flammejantes, os dentes irados, tomado de risos, esfarrapado dos cardos, endireitou-se e, suffocado, esguedelhado, hirto, livido, deu um grito na noite.</p>",
+    "<p>Houve um levantamento assustado de passaros por toda a ramagem escura. E veiu um vento e levou, nas suas espiraes violentas, um enovellamento de folhas. E toda a luz do dia se sumiu na clareira. Não havia ninguem pelo monte. Estava só. Só! Nem pastores, nem vaqueiros, nem caminheiros perdidos. Só! E iam-se os passaros, iam-se as folhas, ia-se a luz. Elle ficava só.</p>",
+    "<p>Então, vendo em redor a floresta solitaria e negra, a amontoação crescente das sombras, o esvaecimento livido dos ultimos ramos, as attitudes tenebrosas, as corcovas nocturnas das raizes, sentindo ao longe o uivo dos lobos e por cima da cabeça o esvoaçar dos córvos, estirou-se de bruços e bradou, na noite, sob a neve e o ruido dos ramos:—Jesus!</p>",
+    "<p>E toda a floresta ficou silenciosa, indifferente, soberba; os córvos voaram gritando; elle caíu, fraco, desalentado, roto, agonisante, macerado; e de cima o grande ceu, o ceu justo, o ceu sereno, o ceu sagrado, o ceu consolador cuspia neve sobre aquella carne miseravel.</p>",
+    "<p>E ficou inerte. A neve caía desfeita e branca. Estava estirado. Via por cima a grande immobilidade da floresta, os nevoeiros, que deixavam caír farrapos que lhe vinham roçar o rosto, e a sombra espectral do feixe de lenha.</p>",
+    "<p>Elle sentia o corpo entorpecido pelo frio, e na testa e nos olhos abrazamentos mordentes: e parecia-lhe que lhe mordia as costas uma chaga immensa, que tivesse terriveis ardores ao contacto da neve, sob o peso do corpo.</p>",
+    "<p>Ás vezes soluçava. E, quando assim estava, viu grandes sombras que lhe esvoaçavam sobre a cabeça e fugiam bradando afflictas, com um terrivel ruido d'azas, esbranquiçadas da neve, apavoradas e ferozes.</p>",
+    "<p>Eram os córvos. Tremeu todo. Elle entrevia-os já quando elles viessem pousar-lhe sobre o peito, e curvados, batendo as azas, meio suspensos, enterrar-lhe os bicos negros na pobre carne.</p>",
+    "<p>Então moveu dolorosamente o braço entorpecido e apalpou em redor: encontrou um ramo solto, negro, espinhoso: lançou-o contra as sombras negras dos córvos; mas elle tinha a mão quasi inanimada pelo frio, e o ramo, debilmente arremessado, veio-lhe caír sobre a face, e rasgou-lhe a carne com os espinhos. Já, porém, as mãos inertes não tiveram força para o tirar.</p>",
+    "<p>E poz-se a chorar. Os córvos voavam terriveis: elle enterrava o pé na neve e atirava-a para o ar, como para os apedrejar. Os córvos desciam.</p>",
+    "<p>A neve caía e já lhe cobria as pernas hirtas. Elle então, vendo a floresta que o ensopava de agua, o chão que lhe coalhava a vida, o vento que o transia, a neve que o enterrava, os córvos que vinham comêl-o, todas as hostilidades selvagens das cousas, encheu-se de cóleras, e, silencioso, feroz, com os olhos luzentes na noite, deitou rijamente a cabeça sobre o feixe—e poz-se a morrer.</p>",
+    "<p>Então veiu repentinamente um vento tumultuoso: e pareceu ao pobre lenhador sentir, n'aquelle vento, o som de um chôro e uma voz bradando afflicta.</p>",
+    "<p>O vento redobrou de furia: dispersou os córvos: elles balançavam-se nas azas entre os redemoinhos do sopro feroz.</p>",
+    "<p>A neve caía: e os braços do lenhador já estavam cobertos, e todo o peito estava coberto. Os córvos fugiam: e todo o bando apparecia como uma sombra indecisa e pesada.</p>",
+    "<p>A neve caía. E estava coberta a garganta do homem, e estava coberta a bocca.</p>",
+    "<p>Os córvos iam-se sumindo nas transparencias da noite...</p>",
+    "<p>A neve caía, contínua, silenciosa. A testa do pobre estava coberta, e apenas se moviam ainda, lentamente, ao vento, os seus grandes cabellos escuros.</p>",
+    "<p>A neve riscava a noite de branco. Ao longe uivavam os lobos.</p>",
+    "<p>E a neve descia. As sombras dos córvos sumiram-se para além das ramas negras.</p>",
+    "<p>Os cabellos desappareceram. Só ficou a neve!</p>"
+  ],
+  "paragraphCount": 69,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "68986",
+    "url": "https://www.gutenberg.org/ebooks/68986",
+    "edition": "Prosas Barbaras. Porto, Livraria Chardron, Lello & Irmão, 1903.",
+    "transcriptionCredits": "Rita Farinha, Alberto Manuel Brandão Simões e Online Distributed Proofreading Team.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/68986/pg68986-images.html#ENTRE_A_NEVE"
+  },
+  "downloads": {
+    "pdf": {
+      "filename": "Entre_a_neve_Eca_de_Queiroz.pdf",
+      "bytes": 1383171,
+      "sha256": "97f528af6dba51592633a23f8007460519ca17cccb4693b1ff13107d5155d680"
+    },
+    "epub": {
+      "filename": "Entre_a_neve_Eca_de_Queiroz.epub",
+      "bytes": 1592564,
+      "sha256": "211eb5374204f3c0166ecac6f64e79fe958c57297330e6e6b25f55cd6e013311"
+    }
+  },
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "releaseTag": "classicos-entre-a-neve-um-livro-um-conto-20261209",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-entre-a-neve-um-livro-um-conto-20261209/",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "wordCount": 2592,
+  "description": "Conto integral em português, a partir de Prosas Barbaras, edição da Livraria Chardron, Porto, 1903. Grafia da transcrição do Project Gutenberg preservada.",
+  "shareDescription": "Um conto de Eça de Queiroz. Leitura online e download gratuito em PDF e EPUB.",
+  "audioTheme": {
+    "accent": "#626e80",
+    "background": "#ecf2fa",
+    "text": "#2c323b",
+    "muted": "#485263",
+    "border": "#b6bfcf",
+    "track": "#a9bad4"
+  }
+}

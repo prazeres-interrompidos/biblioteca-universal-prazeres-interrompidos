@@ -1,0 +1,64 @@
+{
+  "id": "entre-a-neve",
+  "title": "Entre a neve",
+  "author": "Eça de Queiroz",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "68986",
+    "url": "https://www.gutenberg.org/ebooks/68986",
+    "edition": "Prosas Barbaras. Porto, Livraria Chardron, Lello & Irmão, 1903.",
+    "transcriptionCredits": "Rita Farinha, Alberto Manuel Brandão Simões e Online Distributed Proofreading Team.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/68986/pg68986-images.html#ENTRE_A_NEVE"
+  },
+  "rights": {
+    "Portugal": {
+      "estatuto": "Texto original em domínio público em Portugal.",
+      "fundamento": "Artigo 31.º, n.os 1 e 2, do CDADC, prazo geral de 70 anos após a morte do criador e contagem a partir de 1 de janeiro do ano seguinte ao termo do prazo. Eça de Queiroz morreu em 1900. Obra divulgada em vida e reunida em 1903.",
+      "lei": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "biografia": "https://www.panteaonacional.gov.pt/homenageados/eca-de-queiroz"
+    },
+    "EUA": {
+      "estatuto": "Texto fonte em domínio público nos EUA.",
+      "fundamento": "Volume publicado em Portugal em 1903. A ficha Gutenberg confirma o domínio público nos EUA.",
+      "fontes": [
+        "https://www.gutenberg.org/ebooks/68986",
+        "https://guides.library.cornell.edu/copyright/publicdomain"
+      ]
+    },
+    "materiais": {
+      "texto": "Três textos originais portugueses, incluindo o latim de O Senhor Diabo, sem tradução acrescentada. A introdução de Jaime Batalha Reis e as imagens do volume não integram as edições.",
+      "arte": "Seis ilustrações criadas com inteligência artificial para estas provas. Composição gráfica do projeto. Estatuto independente do texto.",
+      "notas": "Legendas contemporâneas preparadas para a apreciação editorial.",
+      "tipos": "Noto, licença SIL Open Font License 1.1.",
+      "leitor": "Modelo de prova da coleção. Motor StPageFlip, licença MIT."
+    },
+    "transcricao": "Rita Farinha, Alberto Manuel Brandão Simões e Online Distributed Proofreading Team.",
+    "fonte": "https://www.gutenberg.org/ebooks/68986",
+    "lancamentoGutenberg": "2022-09-14",
+    "atualizacaoGutenberg": "2024-10-19",
+    "criterio": "Grafia, pontuação, divisões, versos e itálicos da transcrição preservados. Os números de página da fonte foram retirados do corpo. Apóstrofo tipográfico apenas no título de apresentação.",
+    "verifiedOn": "2026-12-09"
+  },
+  "sourceHash": "3f64024c524bc426658b26341b17c13c10e2cd0bd73c5aedb39e7f02b1b29567",
+  "sourceTextSha256": "324743e6b121f0e930b2ec8d84ce86aefc115d8b4292e73d0fbb29b5b393ecec",
+  "coverSha256": "700ca67bee23909e52f1b4c08c4aff5336dacd9f9f5f2e7dedca5cb633bc6b98",
+  "backSha256": "98c24b5c9009164f1b722cb97984aa22c15876e03b8a83406b68e6fe4a5557dc",
+  "coverRationale": "O lenhador leva o machado e as cordas para o monte. A contracapa mostra a cena que ele imagina na floresta: a mulher à porta, com os filhos aconchegados às saias, à espera do seu regresso.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 17,
+  "wordCount": 2592,
+  "downloads": {
+    "pdf": {
+      "filename": "Entre_a_neve_Eca_de_Queiroz.pdf",
+      "bytes": 1383171,
+      "sha256": "97f528af6dba51592633a23f8007460519ca17cccb4693b1ff13107d5155d680"
+    },
+    "epub": {
+      "filename": "Entre_a_neve_Eca_de_Queiroz.epub",
+      "bytes": 1592564,
+      "sha256": "211eb5374204f3c0166ecac6f64e79fe958c57297330e6e6b25f55cd6e013311"
+    }
+  }
+}
