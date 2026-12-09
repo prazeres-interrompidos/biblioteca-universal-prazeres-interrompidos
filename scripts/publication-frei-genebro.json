@@ -1,0 +1,62 @@
+{
+  "id": "frei-genebro",
+  "title": "Frei Genebro",
+  "author": "Eça de Queiroz",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "31347",
+    "url": "https://www.gutenberg.org/ebooks/31347",
+    "edition": "Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913.",
+    "transcriptionCredits": "Pedro Saborano e Online Distributed Proofreading Team",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/31347/pg31347-images.html#SECTION000600"
+  },
+  "rights": {
+    "verifiedOn": "2026-12-09",
+    "originalLanguage": "Português",
+    "source": "https://www.gutenberg.org/ebooks/31347",
+    "sourceTranscription": "Pedro Saborano e Online Distributed Proofreading Team",
+    "sourceRelease": "2010-02-22",
+    "sourceOfficialUpdate": "2021-01-06",
+    "Portugal": {
+      "status": "Texto original em domínio público em Portugal.",
+      "death": "1900-08-16",
+      "basis": "CDADC, artigo 31.º, n.os 1 e 2. Decorreu o prazo de 70 anos após a morte do autor. A edição utilizada foi publicada em 1913.",
+      "law": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "biography": "https://www.panteaonacional.gov.pt/homenageados/eca-de-queiroz"
+    },
+    "UnitedStates": {
+      "status": "Public domain in the USA",
+      "basis": "Estatuto confirmado pelo Project Gutenberg para esta obra. Edição impressa de 1913.",
+      "source": "https://www.gutenberg.org/ebooks/31347"
+    },
+    "art": "Capa e contracapa criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos. Estatuto independente do texto.",
+    "translation": "Texto original em português, com as breves citações noutras línguas tal como constam da edição de 1913.",
+    "notes": "As notas de leitura e a justificação das capas são editoriais. O prefácio dos editores, o índice geral e as imagens históricas do volume não integram estas edições individuais.",
+    "fonts": "Noto Serif, Noto Serif Italic, Noto Serif Bold e Noto Sans. SIL Open Font License 1.1. Licença incluída.",
+    "access": "Distribuição gratuita."
+  },
+  "sourceHash": "1c3cb849ea5e665a5b25851a227face5fbfdbadc9a357fead7ab92cfa6ceb884",
+  "textSha256": "de9c38a0ee4552a62481d857c3744f0fecb52b2bcbd4370c46ba4bbc11644bff",
+  "illustrationMasterSha256": "cc80f91d14bc11c41f18cfcd79ea247bc18c976d5c7bc0f93d97ad68dbcc6563",
+  "coverSha256": "406d137c4f3e2ef6f7b897adfa127bb560029929656c42d7033623e648e99f21",
+  "backSha256": "6b07c795c35f2a3dc529a9667f188fa5a38e0ba6da2fe31c0b1ad0e9f6e237a1",
+  "coverRationale": "Junto ao leito de Egídio, vemos a caridade de Genebro pelos olhos de quem recebe o cuidado. Ao virar o livro, encontramos o pequeno animal que ficou fora desse olhar.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 19,
+  "wordCount": 3251,
+  "downloads": {
+    "pdf": {
+      "filename": "Frei_Genebro_Eca_de_Queiroz.pdf",
+      "bytes": 890842,
+      "sha256": "998a8f77c1eb3b4322040789534bb6fe33aa6b6402a77ce3a543a0651ee76fb8"
+    },
+    "epub": {
+      "filename": "Frei_Genebro_Eca_de_Queiroz.epub",
+      "bytes": 950091,
+      "sha256": "cd2cfaea40ad64507674df412cd3e191a3151be8b2f39f0344fc6c22f6a5a040"
+    }
+  },
+  "readerBaseCommit": "d0caf4e6181afe1439ce5680675762f274f4ec7d"
+}

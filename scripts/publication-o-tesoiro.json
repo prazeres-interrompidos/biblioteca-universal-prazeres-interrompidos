@@ -1,0 +1,62 @@
+{
+  "id": "o-tesoiro",
+  "title": "O tesoiro",
+  "author": "Eça de Queiroz",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "31347",
+    "url": "https://www.gutenberg.org/ebooks/31347",
+    "edition": "Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913.",
+    "transcriptionCredits": "Pedro Saborano e Online Distributed Proofreading Team",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/31347/pg31347-images.html#SECTION000500"
+  },
+  "rights": {
+    "verifiedOn": "2026-12-09",
+    "originalLanguage": "Português",
+    "source": "https://www.gutenberg.org/ebooks/31347",
+    "sourceTranscription": "Pedro Saborano e Online Distributed Proofreading Team",
+    "sourceRelease": "2010-02-22",
+    "sourceOfficialUpdate": "2021-01-06",
+    "Portugal": {
+      "status": "Texto original em domínio público em Portugal.",
+      "death": "1900-08-16",
+      "basis": "CDADC, artigo 31.º, n.os 1 e 2. Decorreu o prazo de 70 anos após a morte do autor. A edição utilizada foi publicada em 1913.",
+      "law": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "biography": "https://www.panteaonacional.gov.pt/homenageados/eca-de-queiroz"
+    },
+    "UnitedStates": {
+      "status": "Public domain in the USA",
+      "basis": "Estatuto confirmado pelo Project Gutenberg para esta obra. Edição impressa de 1913.",
+      "source": "https://www.gutenberg.org/ebooks/31347"
+    },
+    "art": "Capa e contracapa criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos. Estatuto independente do texto.",
+    "translation": "Texto original em português, com as breves citações noutras línguas tal como constam da edição de 1913.",
+    "notes": "As notas de leitura e a justificação das capas são editoriais. O prefácio dos editores, o índice geral e as imagens históricas do volume não integram estas edições individuais.",
+    "fonts": "Noto Serif, Noto Serif Italic, Noto Serif Bold e Noto Sans. SIL Open Font License 1.1. Licença incluída.",
+    "access": "Distribuição gratuita."
+  },
+  "sourceHash": "1c3cb849ea5e665a5b25851a227face5fbfdbadc9a357fead7ab92cfa6ceb884",
+  "textSha256": "32082c0a6db0c98fab136f7117d895a56e1c8037a43bcd7057c3cd53e4abf9de",
+  "illustrationMasterSha256": "2aa3b701c79d8b6e77afe040a8fe741356cc1d0cc40b275e73dfdfb9bd49b037",
+  "coverSha256": "b2bf4954251b06277cb3322ea3b1a7e542ce87a428d5b962905f2133a9c5c381",
+  "backSha256": "254b2d1ad63abfeb2549a6a191be091140f5bbe2f2db7f726b50850341f6c7f7",
+  "coverRationale": "Três irmãos encontram um cofre com três fechaduras. O número sugere uma partilha justa. As duas garrafas trazidas para a refeição introduzem a primeira dúvida.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 16,
+  "wordCount": 2274,
+  "downloads": {
+    "pdf": {
+      "filename": "O_tesoiro_Eca_de_Queiroz.pdf",
+      "bytes": 874070,
+      "sha256": "3db061579ec4d72fd10ab7bbe80fa0b5ed602ba863edfcb8aefb6724b59f83ae"
+    },
+    "epub": {
+      "filename": "O_tesoiro_Eca_de_Queiroz.epub",
+      "bytes": 1014705,
+      "sha256": "626d60809ea73bb311307967956485058a21aa62c6f73b84a748aabcf41a61b9"
+    }
+  },
+  "readerBaseCommit": "d0caf4e6181afe1439ce5680675762f274f4ec7d"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "jose-matias",
+  "title": "José Matias",
+  "author": "Eça de Queiroz",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "31347",
+    "url": "https://www.gutenberg.org/ebooks/31347",
+    "edition": "Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913.",
+    "transcriptionCredits": "Pedro Saborano e Online Distributed Proofreading Team",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/31347/pg31347-images.html#SECTION0001000"
+  },
+  "rights": {
+    "verifiedOn": "2026-12-09",
+    "originalLanguage": "Português",
+    "source": "https://www.gutenberg.org/ebooks/31347",
+    "sourceTranscription": "Pedro Saborano e Online Distributed Proofreading Team",
+    "sourceRelease": "2010-02-22",
+    "sourceOfficialUpdate": "2021-01-06",
+    "Portugal": {
+      "status": "Texto original em domínio público em Portugal.",
+      "death": "1900-08-16",
+      "basis": "CDADC, artigo 31.º, n.os 1 e 2. Decorreu o prazo de 70 anos após a morte do autor. A edição utilizada foi publicada em 1913.",
+      "law": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "biography": "https://www.panteaonacional.gov.pt/homenageados/eca-de-queiroz"
+    },
+    "UnitedStates": {
+      "status": "Public domain in the USA",
+      "basis": "Estatuto confirmado pelo Project Gutenberg para esta obra. Edição impressa de 1913.",
+      "source": "https://www.gutenberg.org/ebooks/31347"
+    },
+    "art": "Capa e contracapa criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos. Estatuto independente do texto.",
+    "translation": "Texto original em português, com as breves citações noutras línguas tal como constam da edição de 1913.",
+    "notes": "As notas de leitura e a justificação das capas são editoriais. O prefácio dos editores, o índice geral e as imagens históricas do volume não integram estas edições individuais.",
+    "fonts": "Noto Serif, Noto Serif Italic, Noto Serif Bold e Noto Sans. SIL Open Font License 1.1. Licença incluída.",
+    "access": "Distribuição gratuita."
+  },
+  "sourceHash": "1c3cb849ea5e665a5b25851a227face5fbfdbadc9a357fead7ab92cfa6ceb884",
+  "textSha256": "4a89a072311b317d8d625bbe85a2a1d0a93d58b69398922b305f17d713d75fe0",
+  "illustrationMasterSha256": "3fdd9ab1343dd5113229323eea6a1f30fce64dce62e28af7e4c215e894d4fcb2",
+  "coverSha256": "54f1a017d9355038b5105d738087c8a6c132126f9adb6b71410fda292c108c7d",
+  "backSha256": "b01ea157b81db067c22eedf83fb7b9cb285258e297623f3a2623f5d0748554c4",
+  "coverRationale": "Entre José Matias e a varanda de Elisa fica a largura de uma rua. O ponto aceso do cigarro denuncia a sua presença. As violetas da contracapa são a última mensagem de Elisa, entregue por outro homem.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 38,
+  "wordCount": 7658,
+  "downloads": {
+    "pdf": {
+      "filename": "Jose_Matias_Eca_de_Queiroz.pdf",
+      "bytes": 835149,
+      "sha256": "311b49e0ea30fa940858d97143a5254521c05ca054d4e55e2650204f1c1afdf3"
+    },
+    "epub": {
+      "filename": "Jose_Matias_Eca_de_Queiroz.epub",
+      "bytes": 886575,
+      "sha256": "3f855c89b8754db8defc03a649979d809a33b56cad0f1191c0534dfe9c45acbe"
+    }
+  },
+  "readerBaseCommit": "d0caf4e6181afe1439ce5680675762f274f4ec7d"
+}

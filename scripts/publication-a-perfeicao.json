@@ -1,0 +1,62 @@
+{
+  "id": "a-perfeicao",
+  "title": "A perfeição",
+  "author": "Eça de Queiroz",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "31347",
+    "url": "https://www.gutenberg.org/ebooks/31347",
+    "edition": "Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913.",
+    "transcriptionCredits": "Pedro Saborano e Online Distributed Proofreading Team",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/31347/pg31347-images.html#SECTION0001100"
+  },
+  "rights": {
+    "verifiedOn": "2026-12-09",
+    "originalLanguage": "Português",
+    "source": "https://www.gutenberg.org/ebooks/31347",
+    "sourceTranscription": "Pedro Saborano e Online Distributed Proofreading Team",
+    "sourceRelease": "2010-02-22",
+    "sourceOfficialUpdate": "2021-01-06",
+    "Portugal": {
+      "status": "Texto original em domínio público em Portugal.",
+      "death": "1900-08-16",
+      "basis": "CDADC, artigo 31.º, n.os 1 e 2. Decorreu o prazo de 70 anos após a morte do autor. A edição utilizada foi publicada em 1913.",
+      "law": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "biography": "https://www.panteaonacional.gov.pt/homenageados/eca-de-queiroz"
+    },
+    "UnitedStates": {
+      "status": "Public domain in the USA",
+      "basis": "Estatuto confirmado pelo Project Gutenberg para esta obra. Edição impressa de 1913.",
+      "source": "https://www.gutenberg.org/ebooks/31347"
+    },
+    "art": "Capa e contracapa criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos. Estatuto independente do texto.",
+    "translation": "Texto original em português, com as breves citações noutras línguas tal como constam da edição de 1913.",
+    "notes": "As notas de leitura e a justificação das capas são editoriais. O prefácio dos editores, o índice geral e as imagens históricas do volume não integram estas edições individuais.",
+    "fonts": "Noto Serif, Noto Serif Italic, Noto Serif Bold e Noto Sans. SIL Open Font License 1.1. Licença incluída.",
+    "access": "Distribuição gratuita."
+  },
+  "sourceHash": "1c3cb849ea5e665a5b25851a227face5fbfdbadc9a357fead7ab92cfa6ceb884",
+  "textSha256": "e204aee70fb00bd503291b4f0870d84d4c1e22081a61702adcde8745bfaa2615",
+  "illustrationMasterSha256": "0eddbd2e81a1359a3f24424e36bcf005481ece358d0a5268f2ae8d82156cc3b9",
+  "coverSha256": "5bc47d744a75d7c27731ae412df4444bd600be3616927bb77e54c447104d0b3a",
+  "backSha256": "27bd354a7145a6e4a8b9edac56f1fd7bfa4ec39041df9210a43b0d01d957c16f",
+  "coverRationale": "Em Ogígia, onde tudo lhe é oferecido, Ulisses redescobre o prazer de fazer alguma coisa com as próprias mãos. A jangada feita por ele leva-o para longe de Calipso e da perfeição da ilha.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 33,
+  "wordCount": 6284,
+  "downloads": {
+    "pdf": {
+      "filename": "A_perfeicao_Eca_de_Queiroz.pdf",
+      "bytes": 792013,
+      "sha256": "4db036f9bf7c0e2b674f61f57ee3ad454405fa7ff578c73e0289d71a329c763b"
+    },
+    "epub": {
+      "filename": "A_perfeicao_Eca_de_Queiroz.epub",
+      "bytes": 883454,
+      "sha256": "5f7754403436bb048406cd12bd29f1538bacdbf0962ad19b2dbe1f9a0b13e20b"
+    }
+  },
+  "readerBaseCommit": "d0caf4e6181afe1439ce5680675762f274f4ec7d"
+}

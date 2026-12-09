@@ -1,0 +1,62 @@
+{
+  "id": "singularidades-de-uma-rapariga-loura",
+  "title": "Singularidades de uma rapariga loura",
+  "author": "Eça de Queiroz",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "31347",
+    "url": "https://www.gutenberg.org/ebooks/31347",
+    "edition": "Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913.",
+    "transcriptionCredits": "Pedro Saborano e Online Distributed Proofreading Team",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/31347/pg31347-images.html#SECTION000100"
+  },
+  "rights": {
+    "verifiedOn": "2026-12-09",
+    "originalLanguage": "Português",
+    "source": "https://www.gutenberg.org/ebooks/31347",
+    "sourceTranscription": "Pedro Saborano e Online Distributed Proofreading Team",
+    "sourceRelease": "2010-02-22",
+    "sourceOfficialUpdate": "2021-01-06",
+    "Portugal": {
+      "status": "Texto original em domínio público em Portugal.",
+      "death": "1900-08-16",
+      "basis": "CDADC, artigo 31.º, n.os 1 e 2. Decorreu o prazo de 70 anos após a morte do autor. A edição utilizada foi publicada em 1913.",
+      "law": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "biography": "https://www.panteaonacional.gov.pt/homenageados/eca-de-queiroz"
+    },
+    "UnitedStates": {
+      "status": "Public domain in the USA",
+      "basis": "Estatuto confirmado pelo Project Gutenberg para esta obra. Edição impressa de 1913.",
+      "source": "https://www.gutenberg.org/ebooks/31347"
+    },
+    "art": "Capa e contracapa criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos. Estatuto independente do texto.",
+    "translation": "Texto original em português, com as breves citações noutras línguas tal como constam da edição de 1913.",
+    "notes": "As notas de leitura e a justificação das capas são editoriais. O prefácio dos editores, o índice geral e as imagens históricas do volume não integram estas edições individuais.",
+    "fonts": "Noto Serif, Noto Serif Italic, Noto Serif Bold e Noto Sans. SIL Open Font License 1.1. Licença incluída.",
+    "access": "Distribuição gratuita."
+  },
+  "sourceHash": "1c3cb849ea5e665a5b25851a227face5fbfdbadc9a357fead7ab92cfa6ceb884",
+  "textSha256": "b11025fac380aee4a2f59e523e1946e3c5542f8df0086a08fb4d4dd3b886dde0",
+  "illustrationMasterSha256": "27e8548be65e23a125bce0616f828dfb905b6b1281327104a965bf56f1a075cf",
+  "coverSha256": "ff7287b74184a447e86532f3bc6cceff16d5ba12cc3f007f9d5809fda9319e19",
+  "backSha256": "4d6d7e6950a2bf1819ac0f6fb85820a2f86890d8ca7a9fdd321754c40bb5c23d",
+  "coverRationale": "Macário conhece Luísa primeiro à janela. O leque que o intriga esconde-lhe parte do rosto. Na contracapa, o tabuleiro da ourivesaria convida a olhar para o que falta.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 46,
+  "wordCount": 7886,
+  "downloads": {
+    "pdf": {
+      "filename": "Singularidades_de_uma_rapariga_loura_Eca_de_Queiroz.pdf",
+      "bytes": 934222,
+      "sha256": "acfdc4b092e1e20c37f24c0ad665db8b8ce32d97f20bf67a17a941da2dc2315a"
+    },
+    "epub": {
+      "filename": "Singularidades_de_uma_rapariga_loura_Eca_de_Queiroz.epub",
+      "bytes": 1057108,
+      "sha256": "4e2c3750dc8793df16e2499d23fbfbb97b39c0fdc427a9edc73df90c670a2d9e"
+    }
+  },
+  "readerBaseCommit": "d0caf4e6181afe1439ce5680675762f274f4ec7d"
+}

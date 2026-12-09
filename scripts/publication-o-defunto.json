@@ -1,0 +1,62 @@
+{
+  "id": "o-defunto",
+  "title": "O defunto",
+  "author": "Eça de Queiroz",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "31347",
+    "url": "https://www.gutenberg.org/ebooks/31347",
+    "edition": "Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913.",
+    "transcriptionCredits": "Pedro Saborano e Online Distributed Proofreading Team",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/31347/pg31347-images.html#SECTION000900"
+  },
+  "rights": {
+    "verifiedOn": "2026-12-09",
+    "originalLanguage": "Português",
+    "source": "https://www.gutenberg.org/ebooks/31347",
+    "sourceTranscription": "Pedro Saborano e Online Distributed Proofreading Team",
+    "sourceRelease": "2010-02-22",
+    "sourceOfficialUpdate": "2021-01-06",
+    "Portugal": {
+      "status": "Texto original em domínio público em Portugal.",
+      "death": "1900-08-16",
+      "basis": "CDADC, artigo 31.º, n.os 1 e 2. Decorreu o prazo de 70 anos após a morte do autor. A edição utilizada foi publicada em 1913.",
+      "law": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "biography": "https://www.panteaonacional.gov.pt/homenageados/eca-de-queiroz"
+    },
+    "UnitedStates": {
+      "status": "Public domain in the USA",
+      "basis": "Estatuto confirmado pelo Project Gutenberg para esta obra. Edição impressa de 1913.",
+      "source": "https://www.gutenberg.org/ebooks/31347"
+    },
+    "art": "Capa e contracapa criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos. Estatuto independente do texto.",
+    "translation": "Texto original em português, com as breves citações noutras línguas tal como constam da edição de 1913.",
+    "notes": "As notas de leitura e a justificação das capas são editoriais. O prefácio dos editores, o índice geral e as imagens históricas do volume não integram estas edições individuais.",
+    "fonts": "Noto Serif, Noto Serif Italic, Noto Serif Bold e Noto Sans. SIL Open Font License 1.1. Licença incluída.",
+    "access": "Distribuição gratuita."
+  },
+  "sourceHash": "1c3cb849ea5e665a5b25851a227face5fbfdbadc9a357fead7ab92cfa6ceb884",
+  "textSha256": "8338f6e35e4220c8136c113b36aa8b3e94ed549c07c424e6a0e1ffad2274fc72",
+  "illustrationMasterSha256": "1ff370445fc8faf484f5960c8b8ae5a681c45a8abd52a593231448d2eb639274",
+  "coverSha256": "d47f543eba197389760395c7235aaf8fc63e276c4671b47bc8c1b646aeb1abc3",
+  "backSha256": "adb046048415b34257a0c523de1a5ddef9ab228087bc61024dbb1eca65e4f09a",
+  "coverRationale": "D. Rui vê outro homem subir a escada que o esperava. A capa emprestada torna visível a troca. Na contracapa, a igreja recorda a devoção de D. Rui e o lugar onde o conto termina.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 52,
+  "wordCount": 10320,
+  "downloads": {
+    "pdf": {
+      "filename": "O_defunto_Eca_de_Queiroz.pdf",
+      "bytes": 742472,
+      "sha256": "0db328197c7a0e58b9ed71fc06f6a915cb02a8eb25778f006d0a351b1572f61c"
+    },
+    "epub": {
+      "filename": "O_defunto_Eca_de_Queiroz.epub",
+      "bytes": 771942,
+      "sha256": "c3b7f2ace15797a965cca0bac8a5d42c3835a6c9ec8e6dcaadad158cc697f947"
+    }
+  },
+  "readerBaseCommit": "d0caf4e6181afe1439ce5680675762f274f4ec7d"
+}

@@ -1,0 +1,533 @@
+{
+  "id": "civilizacao",
+  "title": "Civilização",
+  "author": "Eça de Queiroz",
+  "pdfPages": 43,
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "schemaVersion": 2,
+  "approved": true,
+  "publicationApproved": true,
+  "collection": "Contos",
+  "library": "Biblioteca Universal",
+  "language": "pt",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "titlePage": {
+    "title": "Civilização",
+    "author": "Eça de Queiroz",
+    "collection": "Contos",
+    "genre": "Conto",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": "Um livro, um conto"
+  },
+  "technical": [
+    "<b>Civilização · Eça de Queiroz</b>",
+    "Edição digital: Prazeres Interrompidos, 2026.<br/>Biblioteca Universal · Contos.<br/>Coleção especial: Um livro, um conto.",
+    "Edição-fonte: <i>Contos</i>. 3.ª edição. Porto: Livraria Chardron, de Lelo &amp; Irmão, 1913.",
+    "Fonte digital: Project Gutenberg, eBook n.º 31347.<br/><a href=\"https://www.gutenberg.org/cache/epub/31347/pg31347-images.html#SECTION000400\">Secção «Civilização» na transcrição integral</a>.",
+    "Transcrição: Pedro Saborano e Online Distributed Proofreading Team.",
+    "Grafia da transcrição-fonte preservada.<br/>Texto original em domínio público em Portugal.",
+    "Capa e contracapa: imagens criadas com inteligência artificial para esta edição.<br/>Composição gráfica: Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"capitulo-i\">I</h2>",
+    "<p>Eu possuo preciosamente um amigo (o seu nome é Jacinto) que nasceu num palácio, com quarenta contos de renda em pingues terras de pão, azeite e gado.</p>",
+    "<p>Desde o berço, onde sua mãe, senhora gorda e crédula de Trás-os-montes, espalhava, para reter as Fadas Benéficas, funcho e âmbar, Jacinto fôra sempre mais resistente e são que um pinheiro das dunas. Um lindo rio, murmuroso e transparente, com um leito muito liso de areia muito branca, reflectindo apenas pedaços lustrosos de um céu de verão ou ramagens sempre verdes e de bom aroma, não ofereceria, àquele que o descesse numa barca cheia de almofadas e de Champanhe gelada, mais doçura e facilidades do que a vida oferecia ao meu camarada Jacinto. Não teve sarampo e não teve lombrigas. Nunca padeceu, mesmo na idade em que se lê Balzac e Musset, os tormentos da sensibilidade. Nas suas amizades foi sempre tam feliz como o clássico Orestes. Do Amor só experimentára o mel—êsse mel que o amor invariavelmente concede a quem o pratíca, como as abelhas, com ligeireza e mobilidade. Ambição, sentira sómente a de compreender bem as ideas gerais, e a «ponta do seu intelecto» (como diz o vélho cronista medieval) não estava ainda romba nem ferrugenta... E todavia, desde os vinte e oito anos, Jacinto já se vinha repastando de Schopenhauer, do Eclesiastes, doutros Pessimistas menores, e três, quatro vezes por dia, bocejava, com um bocejo cavo e lento, passando os dedos finos sôbre as faces, como se nela só palpasse palidez e ruína. Porquê ?</p>",
+    "<p>Era êle, de todos os homens que conheci, o mais complexamente civilizado—ou antes aquele que se munira da mais vasta sôma de civilização material, ornamental e intelectual. Nesse palácio (floridamente chamado o <i>Jasmineiro</i>) que seu pai, tambêm Jacinto, construira sôbre uma honesta casa do século XVII, assoalhada a pinho e branqueada a cal—existia, creio eu, tudo quanto para bem do espírito ou da matéria os homens teem criado, através da incerteza e dor, desde que abandonaram o vale feliz de Septa-Sindu, a Terra das Águas Fáceis, o doce país Ariano. A biblioteca, que em duas salas, amplas e claras como praças, forrava as paredes, inteiramente, desde os tapetes de Caranânia até ao teto de onde, alternadamente, através de cristais, o sol e a electricidade vertiam uma luz estudiosa e calma—continha vinte e cinco mil volumes, instalados em ébano, magnificamente revestidos de marroquim escarlate. Só sistemas filosóficos (e com justa prudência, para poupar espaço, o bibliotecário apenas colecionára os que irreconciliavelmente se contradizem) havia mil oito centos e dezassete!</p>",
+    "<p>Uma tarde que eu desejava copiar um ditame de Adam Smith, percorri, buscando êste economista ao longo das estantes, oito metros de economia política! Assim se achava formidavelmente abastecido o meu amigo Jacinto de todas as obras essenciais da inteligência—e mesmo da estupidez. E o único inconveniente dêste monumental armazêm do saber era que todo aquele que lá penetrava, inevitavelmente lá adormecia, por causa das poltronas, que provídas de finas pranchas móveis para sustentar o livro, o charuto, o lápis das notas, a taça de café, ofereciam ainda uma combinação oscilante e flácida de almofadas, onde o corpo encontrava logo, para mal do espírito, a doçura, a profundidade e a paz estirada de um leito.</p>",
+    "<p>Ao fundo, e como um altar-mór, era o gabinete de trabalho de Jacinto. A sua cadeira, grave e abacial, de couro, com brazões, datava do século XIV, e em tôrno dela pendiam numerosos tubos acústicos, que, sôbre os panejamentos de sêda côr de musgo e côr de hera, pareciam serpentes adormecidas e suspensas num vélho muro de quinta. Nunca recordo sem assombro a sua mesa, recoberta toda de sagazes e subtis instrumentos para cortar papel, numerar páginas, colar estampilhas, aguçar lápis, raspar emendas, imprimir datas, derreter lacre, cintar documentos, carimbar contas! Uns de níquel, outros de aço, rebrilhantes e frios, todos eram de um manejo laborioso e lento: alguns, com as molas rígidas, as pontas vivas, trilhavam e feriam: e nas largas fôlhas de papel Whatman em que êle escrevia, e que custavam 500 réis, eu por vezes surpreendi gotas de sangue do meu amigo. Mas a todos êle considerava indispensáveis para compôr as suas cartas (Jacinto não compunha obras) assim como os trinta e cinco dicionários, e os manuais, e as enciclopédias, e os guias, e os directórios, atulhando uma estante isolada, esguia, em forma de tôrre, que silenciosamente girava sôbre o seu pedestal, e que eu denominára o Farol. O que, porêm, mais completamente imprimia àquele gabinete um portentoso carácter de civilização eram, sôbre as suas peanhas de carvalho, os grandes aparelhos, facilitadores do pensamento,—a máquina de escrever, os auto-copistas, o telégrafo-Morse, o fonógrafo, o telefone, o teatrofone, outros ainda, todos com metais luzidios, todos com longos fios. Constantemente sons curtos e secos retiniam no ar morno daquele santuário. Tic, tic, tic! Dlin, dlin, dlin! Crac, crac, crac! Trrre, trrre!... Era o meu amigo comunicando. Todos êsses fios mergulhavam em fôrças universais, transmitiam fôrças universais. E elas nem sempre, desgraçadamente, se conservavam domadas e disciplinadas! Jacinto recolhera no fonógrafo a voz do conselheiro Pinto Pôrto, uma voz oracular e rotunda, no momento de exclamar com respeito, com autoridade:</p>",
+    "<p>—«<i>Maravilhosa invenção! ¿Quem não admirará os progressos dêste século?</i>»</p>",
+    "<p>Pois, numa doce noite de S. João, o meu supercivilizado amigo, desejando que umas senhoras parentas de Pinto Pôrto (as amáveis Gouveias) admirassem o fonógrafo, fez romper do bocarrão do aparelho, que parece uma trompa, a conhecida voz rotunda e oracular.</p>",
+    "<p>—<i>¿Quem não admirará os progressos dêste século?</i></p>",
+    "<p>Mas, inábil ou brusco, certamente desconcertou alguma mola vital—porque de repente o fonógrafo começa a redizer, sem descontinuação, interminavelmente, com uma sonoridade cada vez mais rotunda, a sentença do conselheiro:</p>",
+    "<p>—<i>¿Quem não admirará os progressos dêste século?</i></p>",
+    "<p>Debalde Jacinto, pálido, com os dedos trémulos, torturava o aparelho. A exclamação recomeçava, rolava, oracular e majestosa:</p>",
+    "<p>—<i>¿Quem não admirará os progressos dêste século?</i></p>",
+    "<p>Enervados, retiramos para uma sala distante, pesadamente revestida de panos de Arraz. Em vão! A voz de Pinto Pôrto lá estava, entre os panos de Arraz, implacável e rotunda:</p>",
+    "<p>—<i>¿Quem não admirará os progressos dêste século?</i></p>",
+    "<p>Furiosos, enterramos uma almofada na bôca do fonógrafo, atiramos por cima mantas, cobertores espessos, para sufocar a voz abominável. Em vão! sob a mordaça, sob as grossas lãs, a voz rouquejava, surda mas oracular:</p>",
+    "<p>—<i>¿Quem não admirará os progressos dêste século?</i></p>",
+    "<p>As amáveis Gouveias tinham abalado, apertando desesperadamente os chales sôbre a cabeça. Mesmo à cozinha, onde nos refugiamos, a voz descia, engasgada e gosmosa:</p>",
+    "<p>—<i>¿Quem não admirará os progressos dêste século?</i></p>",
+    "<p>Fugimos espavoridos para a rua.</p>",
+    "<p>Era de madrugada. Um fresco bando de raparigas, de volta das fontes, passava cantando com braçados de flores:</p>",
+    "<p>Todas as ervas são bentas <br/> Em manhã de S. João...</p>",
+    "<p>Jacinto, respirando o ar matinal, limpava as bagas lentas do suor. Recolhemos ao <i>Jasmineiro</i>, com o sol já alto, já quente. Muito de manso abrimos as portas, como no receio de despertar <i>alguêm</i>. Horror! Logo da ante-câmara percebemos sons estrangulados, roufenhos: «<i>admirará...</i> <i>progressos...</i> <i>século!...</i>» Só de tarde um electricista pôde emmudecer aquele fonógrafo horrendo.</p>",
+    "<p>Bem mais aprazível (para mim) do que esse gabinete temerosamente atulhado de civilização—era a sala de jantar, pelo seu arranjo compreensível, fácil e íntimo. À mesa só cabiam seis amigos que Jacinto escolhia com critério na literatura, na arte e na metafísica, e que, entre as tapeçarias de Arraz, representando colinas, pomares e portos da Ática cheias de classicismo e de luz, renovavam ali repetidamente banquetes que, pela sua intelectualidade, lembravam os de Platão. Cada garfada se cruzava com um pensamento ou com palavras dextramente arranjadas em forma de pensamento.</p>",
+    "<p>E a cada talher correspondiam seis garfos, todos de feitios dissemelhantes e astuciosos:—um para as ostras, outro para o peixe, outro para as carnes, outro para os legumes, outro para a fruta, outro para o queijo. Os copos, pela diversidade dos contornos e das côres, faziam, sôbre a toalha mais reluzente que esmalte, como ramalhetes silvestres espalhados por cima de neve. Mas Jacinto e os seus filósofos, lembrando o que o experiente Salomão ensina sôbre as ruínas e amarguras do vinho, bebiam apenas em três gotas de água uma gota de Bordeus (Chateaubriand, 1860). Assim o recomendam—Hesíodo no seu <i>Nereu</i>, e Diocles nas suas <i>Abelhas</i>. E de águas havia sempre no <i>Jasmineiro</i> um luxo redundante—águas geladas, águas carbonatadas, águas esterilizadas, águas gasosas, águas de sais, águas minerais, outras ainda, em garrafas sérias, com tratados terapêuticos impressos no rótulo... O cozinheiro, mestre Sardão, era daqueles que Anaxágoras equiparava aos Retóricos, aos oradores, a todos os que sabem a arte divina de «temperar e servir a Idea»: e em Sybaris, cidade do Viver Excelente, os magistrados teriam votado a mestre Sardão, pelas festas de Juno Lacina, a coroa de fôlhas de ouro e a túnica Milésia que se devia aos bemfeitores cívicos. A sua sopa de alcachofra e ovas de carpa; os seus filetes de veado macerados em vélho Madeira com <i>purée</i> de nozes; as suas amoras geladas em éter, outros acepipes ainda, numerosos e profundos (e os únicos que tolerava o meu Jacinto) eram obras de um artista, superior pela abundância das ideas novas—e juntavam sempre a raridade do sabor à magnificência da forma. Tal prato dêsse mestre imcomparável, parecia, pela ornamentação, pela graça florida dos lavores, pelo arranjo dos coloridos frescos e cantantes, uma joia esmaltada do cinzel de Cellini ou Meurice. Quantas tardes eu desejei fotografar aquelas composições de excelente fantasia, antes que o trinchante as retalhasse! E esta superfinidade do comer condizia deliciosamente com a do servir. Por sôbre um tapete, mais fôfo e mole que o musgo da floresta da Brocelândia, deslizavam, como sombras fardadas de branco, cinco criados e um pagem preto, à maneira vistosa do século XVIII. As travessas (de prata) subiam da cozinha e da copa por dous ascensores, um para as iguarias quentes, forrado de tubos onde a água fervia; outro, mais lento, para as iguarias frias, forrado de zinco, amónia e sal, e ambos escondidos por flores tam densas e viçosas que era como se até a sopa saísse fumegando dos românticos jardins de Armida. E muito bem me lembro de um domingo de maio em que, jantando com Jacinto um bispo, o erudito bispo de Chorazin, o peixe emperrou no meio do ascensor, sendo necessário que acudissem, para o extrair, pedreiros com alavancas.</p>",
+    "<h2 id=\"capitulo-ii\">II</h2>",
+    "<p>Nas tardes em que havia «banquete de Platão» (que assim denominávamos essas festas de trutas e ideas gerais), eu, vizinho e íntimo, aparecia ao declinar do sol, e subia familiarmente aos quartos do nosso Jacinto—onde o encontrava sempre incerto entre as suas casacas, porque as usava alternadamente de sêda, de pano, de flanelas Jaegher, e de <i>foulard</i> das Índias. O quarto respirava o frescor e aroma do jardim por duas vastas janelas, providas magnificamente (alêm das cortinas de sêda mole Luís XV) de uma vidraça exterior de cristal inteiro, duma vidraça interior de cristais miudos, dum tôldo rolando na cimalha, dum estore de sedinha frouxa, de gases que franziam e se enrolavam como nuvens, e duma gelosia móvel de gradaria mourisca. Todos êstes resguardos (sábia invenção de Holland &amp; C.ª, de Londres) serviam a guardar a luz e o ar—segundo os avisos de termómetros, barómetros e higrómetros, montados em ébano, e a que um meteorologista (Cunha Guedes) vinha, todas as semanas, verificar a precisão.</p>",
+    "<p>Entre estas duas varandas rebrilhava a mesa de <i>toilette</i>, uma mesa enorme de vidro, toda de vidro, para a tornar impenetrável aos micróbios, e coberta de todos êsses utensílios de asseio e alinho que o homem do século XIX necessita numa capital, para não desfear o conjunto suntuário da civilização. Quando o nosso Jacinto, arrastando as suas engenhosas chinelas de pelica e sêda, se acercava desta ara—eu, bem aconchegado num divã, abria com indolência uma Revista, ordináriamente a <i>Revista Electro-Pática</i>, ou a das <i>Indagações Psíquicas</i>. E Jacinto começava... Cada um dêsses utensílios de aço, de marfim, de prata, impunham ao meu amigo, pela influência omnipoderosa que as cousas exercem sôbre o dono (<i>sunt tyranniæ rerum</i>) o dever de o utilizar com aptidão e deferência. E assim as operações do alindamento de Jacinto apresentavam a prolixidade, reverente e insuprimível, dos ritos dum sacrifício.</p>",
+    "<p>Começava pelo cabelo... Com uma escôva chata, redonda e dura, acamava o cabelo, corredio e louro, no alto, aos lados da risca; com uma escôva estreita e recurva, à maneira do alfange dum persa, ondeava o cabelo sôbre a orelha; com uma escôva côncava, em forma de telha, empastava o cabelo, por trás, sôbre a nuca... Respirava e sorria. Depois, com uma escôva de longas cerdas, fixava o bigode; com uma escôva leve e flácida acurvava as sobrancelhas; com uma escôva feita de penugem regularizava as pestanas. E dêste modo Jacinto ficava diante do espelho, passando pêlos sôbre o seu pêlo, durante catorze minutos.</p>",
+    "<p>Penteado e cansado, ia purificar as mãos. Dois criados, ao fundo, manobravam com perícia e vigor os aparelhos do lavatório—que era apenas um resumo dos maquinismos monumentais da sala de banho. Ali, sôbre o mármore verde e róseo do lavatório, havia apenas duas duches (quente e fria) para a cabeça; quatro jactos, graduados desde <i>zero até cem graus</i>; o vaporizador de perfumes; a fonte de água esterilizada (para os dentes); o repuxo para a barba; e ainda torneiras que rebrilhavam e botões de ébano que, de leve roçados, desencadeavam o marulho e o estridor de torrentes nos Alpes... Nunca eu, para molhar os dedos, me cheguei àquele lavatório sem terror—escarmentado da tarde amarga de janeiro em que bruscamente, dessoldada a torneira, o jacto de água a <i>cem graus</i> rebentou, silvando e fumegando, furioso, devastador... Fugimos todos, espavoridos. Um clamor atroou o <i>Jasmineiro</i>. O vélho Grilo, escudeiro que fôra do Jacinto pai, ficou coberto de empôlas na face, nas mãos fieis.</p>",
+    "<p>Quando Jacinto acabava de se enxugar laboriosamente a toalhas de felpo, de linho, de corda entrançada (para restabelecer a circulação), de sêda frouxa (para lustrar a pele) bocejava, com um bocejo cavo e lento.</p>",
+    "<p>E era êste bocejo, perpétuo e vago, que nos inquietava a nós, seus amigos e filósofos. ¿Que faltava a êste homem excelente? Êle tinha a sua inabalável saúde de pinheiro bravo, crescido nas dunas; uma luz da inteligência, própria a tudo alumiar, firme e clara sem tremor ou morrão; quarenta magníficos contos de renda; todas as simpatias duma cidade chasqueadora e scéptica; uma vida varrida de sombras, mais liberta e lisa do que um céu de verão... E todavia bocejava constantemente, palpava na face, com os dedos finos, a palidez e as rugas. Aos trinta anos Jacinto corcovava, como sob um fardo injusto! E pela morosidade desconsolada de toda a sua acção parecia ligado, desde os dedos até à vontade, pelas malhas apertadas duma rêde que se não via e que o travava. Era doloroso testemunhar o fastio com que êle, para apontar um enderêço, tomava o seu lápis pneumático, a sua pena eléctrica—ou, para avisar o cocheiro, apanhava o tubo telefónico!... Neste mover lento do braço magro, nos vincos que lhe arrepanhavam o nariz, mesmo nos seus silêncios, longos e derreados, se sentia o brado constante que lhe ia na alma;—<i>Que massada! Que massada!</i> Claramente a vida era para Jacinto um cansaço—ou por laboriosa e difícil, ou por desinteressante e ôca... Por isso o meu pobre amigo procurava constantemente juntar à sua vida novos interêsses, novas facilidades. Dois inventores, homens de muito zêlo e pesquiza estavam encarregados, um em Inglaterra, outro na América, de lhe noticiar e de lhe fornecer todas as invenções, as mais miudas, que concorressem a aperfeiçoar a confortabilidade do <i>Jasmineiro</i>. De resto, êle proprio se correspondia com Edison. E, pelo lado do pensamento, Jacinto não cessava tambêm de buscar interêsses e emoções que o reconciliassem com a vida—penetrando à cata dessas emoções e dêsses interêsses pelas veredas mais desviadas do saber, a ponto de devorar, desde janeiro a março, setenta e sete volumes sôbre a <i>evolução das ideas morais entre as raças negróides</i>. Ah! nunca homem dêste século batalhou mais esforçadamente contra a <i>séca de viver</i>! Debalde! Mesmo de explorações tam cativantes como essa, através da moral dos negróides, Jacinto regressava mais murcho, com bocejos mais cavos!</p>",
+    "<p>E era então que êle se refugiava intensamente na leitura de Schopenhauer e do <i>Eclesiastes</i>. Porque? Sem dúvida porque ambos êsses pessimistas o confirmavam nas conclusões que êle tirava de uma experiência paciente e rigorosa: «que tudo é vaidade ou dor, que quanto mais se sabe, mais se péna, e que ter sido rei de Jerusalêm e obtido os gózos todos na vida só leva a maior amargura...» ¿Mas porque rolara assim a tam escura desilusão—o saùdável, rico, sereno e intelectual Jacinto? O vélho escudeiro Grilo pretendia que «S. Ex.ª sofria de fartura!»</p>",
+    "<h2 id=\"capitulo-iii\">III</h2>",
+    "<p>Ora justamente depois dêsse inverno, em que êle se embrenhara na moral dos negróides e instalara a luz eléctrica entre os arvoredos do jardim, sucedeu que Jacinto teve a necessidade moral iniludível de partir para o Norte, para o seu vélho solar de Torges. Jacinto não conhecia Torges, e foi com desusado tédio que êle se preparou, durante sete semanas, para essa jornada agreste. A quinta fica nas serras—e a rude casa solarenga, onde ainda resta uma tôrre do século XV, estava ocupada, havia trinta anos, pelos caseiros, boa gente de trabalho, que comia o seu caldo entre a fumaraça da lareira, e estendia o trigo a secar nas salas senhoriais.</p>",
+    "<p>Jacinto, logo nos começos de março, escrevera cuidadosamente ao seu procurador Sousa, que habitava a aldeia de Torges, ordenando-lhe que compuzesse os telhados, caiasse os muros, envidraçasse as janelas. Depois mandou expedir, por combóios rápidos, em caixotes que transpunham a custo os portões do <i>Jasmineiro</i>, todos os confortos necessários a duas semanas de montanha—camas de penas, poltronas, divãs, lâmpadas de Carcel, banheiras de níquel, tubos acústicos para chamar os escudeiros, tapetes persas para amaciar os soalhos. Um dos cocheiros partiu com um copé, uma vitória, um breque, mulas e guizos.</p>",
+    "<p>Depois foi o cozinheiro, com a bateria, a garrafeira, a geleira, bocais de trufas, caixas profundas de águas mineráis. Desde o amanhecer, nos pátios largos do palacete, se pregava, se martelava, como na construção de uma cidade. E as bagagens, desfilando, lembravam uma página de Heródoto ao narrar a invasão persa. Jacinto emmagrecera com os cuidados daquele Êxodo. Por fim, largamos numa manhã de junho, com o Grilo, e trinta e sete malas.</p>",
+    "<p>Eu acompanhava Jacinto, no meu caminho para Guiães, onde vive minha tia, a uma légua farta de Torges: e íamos num vagom reservado, entre vastas almofadas, com perdizes e Champanhe num cêsto. A meio da jornada devíamos mudar de combóio—nessa estação, que tem um nome sonoro em <i>ola</i> e um tam suave e cândido jardim de roseiras brancas. Era domingo de imensa poeira e sol—e encontrámos aí, enchendo a plata-forma estreita, todo um povaréu festivo que vinha da romaria de S. Gregório da Serra.</p>",
+    "<p>Para aquele trasbôrdo, em tarde de arraial, o horário só nos concedia três minutos avaros. O outro combóio já esperava, rente aos alpendres, impaciente e silvando. Uma sineta badalava com furor. E, sem mesmo atender às lindas môças que ali saracoteavam, aos bandos, afogueadas, de lenços flamejantes, o seio farto coberto de ouro, e a imagem do santo espetada no chapéu—corremos, empurrámos, furámos, saltámos para o outro vagom, já reservado, marcado por um cartão com as iniciais de Jacinto. Imediatamente o trem rolou. Pensei então no nosso Grilo, nas trinta e sete malas! E debruçado da portinhola avistei ainda junto ao cunhal da estação, sob os eucaliptos, um monte de bagagens, e homens de boné agaloado que, diante delas, bracejavam com desespêro.</p>",
+    "<p>Murmurei, recaindo nas almofadas:</p>",
+    "<p>—Que serviço!</p>",
+    "<p>Jacinto, ao canto, sem descerrar os olhos, suspirou:</p>",
+    "<p>—Que massada!</p>",
+    "<p>Toda uma hora deslizamos lentamente entre trigais e vinhedo; e ainda o sol batia nas vidraças, quente e poeirento, quando chegamos à estação de Gondim, onde o procurador de Jacinto, o excelente Sousa, nos devia esperar com cavalos para treparmos a serra até ao solar de Torges. Por trás do jardim da estação, todo florido tambêm de rosas e margaridas, Jacinto reconheceu logo as suas carruagens ainda empacotadas em lona.</p>",
+    "<p>Mas quando nos apeamos no pequeno cais branco e fresco—só houve em tôrno de nós solidão e silêncio. Nem procurador, nem cavalos! O chefe da estação, a quem eu perguntara com ansiedade «se não aparecera ali o snr. Sousa, se não conhecia o snr. Sousa», tirou afavelmente o seu boné de galão. Era um moço gordo e redondo, com côres de maçã camoesa, que trazia sob o braço um volume de versos. «Conhecia perfeitamente o snr. Sousa! Três semanas antes jogara êle a manilha com o snr. Sousa! Nessa tarde porêm, infelizmente, não avistara o snr. Sousa!» O comboio desaparecera por detrás das fragas altas que ali pendem sôbre o rio. Um carregador enrolava o cigarro, assobiando. Rente da grade do jardim, uma vélha, toda de negro, dormitava agachada no chão, diante duma cêsta de ovos. ¿E o nosso Grilo, e as nossas bagagens?... O chefe encolheu risonhamente os ombros nédios. Todos os nossos bens tinham encalhado, de-certo, naquela estação de roseiras brancas que tem um nome sonoro em <i>ola</i>. E nós ali estávamos, perdidos na serra agreste, sem procurador, sem cavalos, sem Grilo, sem malas.</p>",
+    "<p>¿Para que esfiar miudamente o lance lamentável? Ao pé da estação, numa quebrada da serra, havia um casal foreiro à quinta, onde alcançamos, para nos levarem e nos guiarem a Torges, uma égua lazarenta, um jumento branco, um rapaz e um podengo. E aí começamos a trepar, enfastiadamente, êsses caminhos agrestes—os mesmos, de-certo, por onde vinham e iam, de monte a rio, os Jacintos do século XV. Mas, passada uma trémula ponte de pau que galga um ribeiro todo quebrado por fragas (e onde abunda a truta adorável) os nossos males esqueceram, ante a inesperada, incomparável beleza daquela terra bemdita. O divino artista que está nos céus compuzera, certamente, êsse monte numa das suas manhãs de mais solene e bucólica inspiração.</p>",
+    "<p>A grandeza era tanta como a graça... Dizer os vales fôfos de verdura, os bosques quási sacros, os pomares cheirosos e em flor, a frescura das águas cantantes, as ermidinhas branqueando nos altos, as rochas musgosas, o ar de uma doçura de paraíso, toda a majestade e toda a lindeza—não é para mim, homem de pequena arte. Nem creio mesmo que fôsse para mestre Horácio. ¿Quem pode dizer a beleza das cousas, tam simples e inexprímivel? Jacinto adiante, na égua tarda, murmurava:</p>",
+    "<p>—Ah! que beleza!</p>",
+    "<p>Eu atrás, no burro, com as pernas bambas, murmurava:</p>",
+    "<p>—Ah! que beleza!</p>",
+    "<p>Os espertos regatos riam, saltando de rocha em rocha. Finos ramos de arbustos floridos roçavam as nossas faces, com familiaridade e carinho. Muito tempo um melro nos seguiu, de choupo para castanheiro, assobiando os nossos louvores. Serra bem acolhedora e amável... Ah! que beleza!</p>",
+    "<p>Por entre <i>ahs</i> maravilhados chegamos a uma avenida de faias, que nos pareceu clássica e nobre. Atirando uma nova vergastada ao burro e à égua, o nosso rapaz, com o seu podengo ao lado, gritava:</p>",
+    "<p>—Aqui é que estêmos!</p>",
+    "<p>E ao fundo das faias havia, com efeito, um portão de quinta, que um escudo de armas de vélha pedra, roída de musgo, grandemente afidalgava. Dentro já os cães ladravam com furor. E mal Jacinto, e eu atrás dêle no burro de Sancho, transpuzemos o limiar solarengo, correu para nós, do alto da escadaria, um homem branco, rapado como um clérigo, sem colete, sem jaleca, que erguia para o ar, num assombro, os braços desolados. Era o caseiro, o Zé Brás. E logo ali, nas pedras do pátio, entre o latir dos cães, surdiu uma tumultuosa história, que o pobre Brás balbuciava, aturdido, e que enchia a face de Jacinto de lividez e de cólera. O caseiro não esperava S. Ex.ª Ninguêm esperava S. Ex.ª (Êle dizia <i>sua inselência</i>).</p>",
+    "<p>O procurador, o snr. Sousa, estava para a raia desde maio, a tratar a mãe que levára um couce de mula. E de-certo houvera engano, cartas perdidas... Porque o snr. Sousa só contava com S. Ex.ª... em setembro, para a vindima. Na casa nenhuma obra começára. E, infelizmente para S. Ex.ª, os telhados ainda estavam sem telhas, e as janelas sem vidraças...</p>",
+    "<p>Cruzei os braços, num justo espanto. ¿Mas os caixotes—êsses caixotes remetidos para Torges, com tanta prudência, em abril, repletos de colchões, de regalos, de civilização?... O caseiro, vago, sem compreender, arregalava os olhos miudos onde já bailavam lágrimas. Os caixotes?! Nada chegára, nada aparecera. E na sua perturbação o Zé Brás procurava entre as arcadas do pátio, nas algibeiras das pantalonas... Os caixotes? Não, não tinha os caixotes!</p>",
+    "<p>Foi então que o cocheiro de Jacinto (que trouxera os cavalos e as carruagens) se acercou, gravemente. Êsse era um civilizado—e acusou logo o govêrno. Já quando êle servia o snr. visconde de S. Francisco se tinham assim perdido, por desleixo do govêrno, da cidade para a serra, dous caixotes com vinho vélho da Madeira, e roupa branca de senhora. Por isso êle, escarmentado, sem confiança na nação, não largára as carruagens—e era tudo o que restava a S. Ex.ª: o breque, a vitória, o copé e os guizos. Sómente, naquela rude montanha, não havia estradas onde elas rolassem. E como só podiam subir para a quinta em grandes carros de bois—êle lá as deixára em baixo, na estação, quietas, empacotadas na lona...</p>",
+    "<p>Jacinto ficára plantado diante de mim, com as mãos nos bolsos:</p>",
+    "<p>—E agora?</p>",
+    "<p>Nada restava senão recolher, cear o caldo do tio Zé Brás, e dormir nas palhas que os fados nos concedessem. Subimos. A escadaria nobre conduzia a uma varanda, toda coberta, em alpendre, acompanhando a fachada do casarão e ornada, entre os seus grossos pilares de granito, por caixotes cheios de terra, em que floriam cravos. Colhi um cravo. Entramos. E o meu pobre Jacinto contemplou, emfim, as salas do seu solar! Eram enormes, com as altas paredes rebocadas a cal que o tempo e o abandôno tinham ennegrecido, e vazias, desoladamente nuas, oferecendo apenas como vestígio de habitação e de vida, pelos cantos algum monte de cestos ou algum mólho de enxadas. Nos tetos remotos de carvalho negro alvejavam manchas—que era o céu já pálido do fim da tarde, surpreendido através dos buracos do telhado. Não restava uma vidraça. Por vezes, sob os nossos passos, uma tábua pôdre rangia e cedia.</p>",
+    "<p>Paramos, emfim, na última, a mais vasta, onde havia duas arcas tulheiras para guardar o grão; e aí depuzemos, melancólicamente, o que nos ficára de trinta e sete malas—os paletós alvadios, uma bengala e um <i>Jornal da Tarde</i>. Através das janelas desvidraçadas, por onde se avistavam copas de arvoredos e as serras azuis de alêm-rio, o ar entrava, montesino e largo, circulando plenamente como em um eirado, com aromas de pinheiro bravo. E, lá debaixo, dos vales, subia, desgarrada e triste, uma voz de pegureira cantando. Jacinto balbuciou:</p>",
+    "<p>—É horroroso!</p>",
+    "<p>Eu murmurei:</p>",
+    "<p>—É campestre!</p>",
+    "<h2 id=\"capitulo-iv\">IV</h2>",
+    "<p>O Zé Brás, no entanto, com as mãos na cabeça, desaparecera a ordenar a ceia para <i>suas inselências</i>. O pobre Jacinto, esbarrondado pelo desastre, sem resistência contra aquele brusco desaparecimento de toda a civilização, caíra pesadamente sôbre o poial duma janela, e daí olhava os montes. E eu, a quem aqueles ares serranos e o cantar do pegureiro sabiam bem, terminei por descer à cozinha, conduzido pelo cocheiro, através de escadas e becos onde a escuridão vinha menos do crepúsculo do que de densas teias de aranha.</p>",
+    "<p>A cozinha era uma espessa massa de tons e formas negras, côr de fuligem, onde refulgia ao fundo, sôbre o chão de terra, uma fogueira vermelha que lambia grossas panelas de ferro, e se perdia em fumarada pela grade escassa que no alto coava a luz. Aí um bando alvoroçado e palreiro de mulheres depenava frangos, batia ovos, escarolava arroz, com santo fervor... Do meio delas o bom caseiro, estonteado, investiu para mim jurando que «a ceia de <i>suas inselências</i> não demorava um credo». E como eu o interrogava a respeito de camas, o digno Brás teve um murmúrio vago e tímido sobre «enxergasinhas no chão».</p>",
+    "<p>—É o que basta, snr. Zé Brás—acudi eu para o consolar.</p>",
+    "<p>—Pois assim Deus seja servido!—suspirou o homem excelente, que atravessava, nessa hora, o transe mais amargo da sua vida serrana.</p>",
+    "<p>Voltando a cima, com estas consolantes novas de ceia e cama, encontrei ainda o meu Jacinto no poial da janela, embebendo-se todo da doce paz crepuscular, que lenta e caladamente se estabelecia sôbre vale e monte. No alto já tremeluzia uma estrêla, a Vesper diamantina, que é tudo o que neste céu cristão resta do esplendor corporal de Vénus! Jacinto nunca considerára bem aquela estrêla—nem assistira a êste majestoso e doce adormecer das cousas. Êsse ennegrecimento de montes e arvoredos, casais claros fundindo-se na sombra, um toque dormente de sino que vinha pelas quebradas, o cochichar das águas entre relvas baixas—eram para êle como iniciações. Eu estava defronte, no outro poial. E senti-o suspirar como um homem que emfim descansa.</p>",
+    "<p>Assim nos encontrou nesta contemplação o Zé Brás, com o doce aviso de que estava na mesa a <i>ceiasinha</i>. Era adiante, noutra sala mais nua, mais negra. E aí, o meu supercivilizado Jacinto recuou com um pavor genuíno. Na mesa de pinho, recoberta com uma toalha de mãos, encostada à parede sórdida, uma vela de cebo meio derretida num castiçal de latão, alumiava dous pratos de louça amarela, ladeados por colheres de pau e por garfos de ferro. Os copos, de vidro, grosso e baço, conservavam o tom rôxo do vinho que neles passára em fartos anos de fartas vindimas. O covilhete de barro com as azeitonas deleitaria, pela sua singeleza ática, o coração de Diógenes. Na larga brôa estava cravado um facalhão... Pobre Jacinto!</p>",
+    "<p>Mas lá abancou resignado, e muito tempo, pensativamente, esfregou com o seu lenço o garfo negro e a colher de pau. Depois, mudo, desconfiado, provou um gole curto do caldo, que era de galinha e rescendia. Provou, e levantou para mim, seu companheiro e amigo, uns olhos largos que luziam, surpreendidos. Tornou a sorver uma colherada de caldo, mais cheia, mais lenta... E sorriu, murmurando com espanto:</p>",
+    "<p>—Está bom!</p>",
+    "<p>Estava realmente bom: tinha figado e tinha moela: o seu perfume enternecia. Eu, três vezes, com energia, ataquei aquele caldo: foi Jacinto que rapou a sopeira. Mas já, arredando a brôa, arredando a vela, o bom Zé Brás pousára na mesa uma travessa vidrada, que transbordava de arroz com favas. Ora, a-pesar da fava (que os gregos chamaram <i>cibória</i>) pertencer às épocas superiores da civilização, e promover tanto a sapiência que havia em Sycio, na Galácia, um templo dedicado a Minerva Ciboriana—Jacinto sempre detestára favas. Tentou todavia uma garfada tímida. De novo os seus olhos, alargados pelo assombro, procuravam os meus. Outra garfada, outra concentração... E eis que o meu dificíllimo amigo exclama:</p>",
+    "<p>—Está ótimo!</p>",
+    "<p>¿Eram os picantes ares da serra? ¿Era a arte deliciosa daquelas mulheres que em baixo remexiam as panelas, cantando o <i>Vira</i>, <i>meu bem</i>? Não sei:—mas os louvores de Jacinto a cada travessa foram ganhando em amplidão e firmeza. E diante do frango louro, assado no espêto de pau, terminou por bradar:</p>",
+    "<p>—Está divino!</p>",
+    "<p>Nada porêm o entusiasmou como o vinho, o vinho caíndo de alto, da grossa caneca verde, um vinho gostoso, penetrante, vivo, quente, que tinha em si mais alma que muito poema ou livro santo! Mirando à luz de cebo o copo rude que êle orlava de espuma, eu recordava o dia geórgico em que Virgílio, em casa de Horácio, sob a ramada, cantava o fresco palhete da Rética. E Jacinto, com uma côr que eu nunca vira na sua palidez schopenháurica, sussurrou logo o doce verso:</p>",
+    "<p><i>Rethica quò te carmina dicat.</i></p>",
+    "<p>¿Quem dignamente te cantará, vinho daquelas serras?!</p>",
+    "<p>Assim jantamos deliciosamente, sob os auspícios do Zé Brás. E depois voltamos para as alegrias únicas da casa, para as janelas desvidraçadas, a contemplar silenciosamente um suntuoso céu de verão, tam cheio de estrêlas que todo êle parecia uma densa poeirada de oiro vivo, suspensa, imóvel, por cima dos montes negros. Como eu observei ao meu Jacinto, na cidade nunca se olham os astros por causa dos candieiros—que os ofuscam: e nunca se entra por isso numa completa comunhão com o universo. O homem nas capitais pertence à sua casa, ou se o impelem fortes tendências de sociabilidade, ao seu bairro. Tudo o isola e o separa da restante natureza—os prédios obstrutores de seis andares, a fumaça das chaminés, o rolar moroso e grosso dos ónibus, a trama encarceradora da vida urbana... Mas que diferença, num cimo de monte, como Torges! Aí todas essas belas estrelas olham para nós de pérto, rebrilhando, à maneira de olhos conscientes, umas fixamente, com sublime indiferença, outras ansiosamente, com uma luz que palpita, uma luz que chama, como se tentassem revelar os seus segredos ou compreender os nossos... E é impossível não sentir uma solidariedade perfeita entre êsses imensos mundos e os nossos pobres corpos. Todos somos obra da mesma vontade. Todos vivemos da acção dessa vontade imanente. Todos, portanto, desde os Uranos até aos Jacintos, constituimos modos diversos de um ser único, e através das suas transformações somamos na mesma unidade. Não há idea mais consoladora do que esta—que eu, e tu, e aquele monte, e o sol que agora se esconde, somos moléculas do mesmo Todo, governadas pela mesma Lei, rolando para o mesmo Fim. Desde logo se sómem as responsabilidades torturantes do individualismo. ¿Que somos nós? Formas sem fôrça, que uma Fôrça impele. E há um descanso delicioso nesta certeza, mesmo fugitiva, de que se é o grão de pó irresponsável e passivo que vai levado no grande vento, ou a gota perdida na torrente! Jacinto concordava, sumido na sombra. Nem êle nem eu sabíamos os nomes dêsses astros admiráveis. Eu, por causa da maciça e indesbastável ignorância de bacharel, com que saí do ventre de Coímbra, minha mãe espiritual. Jacinto, porque na sua ponderosa biblioteca tinha <i>trezentos e dezoito</i> tratados sôbre astronomia! ¿Mas que nos importava, de resto, que aquele astro alêm se chamasse Sírius e aquele outro Aldebaran? ¿Que lhes importava a êles que um de nós fôsse José e o outro Jacinto? Éramos formas transitórias do mesmo ser eterno—e em nós havia o mesmo Deus. E se êles tambêm assim o compreendiam, estávamos ali, nós à janela num casarão serrano, êles no seu maravilhoso infinito, perfazendo um acto sacrossanto, um perfeito acto de Graça—que era sentir conscientemente a nossa unidade, e realizar, durante um instante, na consciência, a nossa divinização.</p>",
+    "<p>Assim ennevoadamente filosofávamos—quando Zé Brás, com uma candeia na mão, veio avisar que «estavam preparadas as camas de <i>suas inselências...</i>» Da idealidade descemos gostosamente à realidade, ¿e que vimos então nós, os irmãos dos astros? Em duas salas tenebrosas e côncavas, duas enxergas, postas no chão, a um canto, com duas cobertas de chita; à cabeceira um castiçal de latão, pousado sôbre um alqueire: e aos pés, como lavatório, um alguidar vidrado em cima de uma cadeira de pau!</p>",
+    "<p>Em silêncio, o meu super-civilizado amigo palpou a sua enxerga e sentiu nela a rigidez dum granito. Depois, correndo pela face descaída os dedos murchos, considerou que, perdidas as suas malas, não tinha nem chinelas nem roupão! E foi ainda o Zé Brás que providenciou, trazendo ao pobre Jacinto, para êle desafogar os pés, uns tremendos tamancos de pau, e para êle embrulhar o corpo, docemente educado em Sybaris, uma camisa da caseira, enorme, de estopa mais aspera que estamenha de penitente, e com folhos crespos e duros como lavores em madeira... Para o consolar, lembrei que Platão, quando compunha o <i>Banquete</i>, Xenofonte, quando comandava os Dez Mil, dormiam em piores catres. As enxergas austeras fazem as fortes almas—e é só vestido de estamenha que se penetra no Paraíso.</p>",
+    "<p>—¿Tem você—murmurou o meu amigo, desatento e sêco—alguma cousa que eu leia?.... Eu não posso adormecer sem ler!</p>",
+    "<p>Eu possuia apenas o número do <i>Jornal da Tarde</i>, que rasguei pelo meio, e partilhei com êle fraternalmente. E quem não viu então Jacinto, senhor de Torges, acaçapado à borda da enxerga, junto da vela que pingava sôbre o alqueire, com os pés nus encafuados nos grossos sócos, perdido dentro da camisa da patrôa, toda em folhos, percorrendo na metade do <i>Jornal da Tarde</i>, com os olhos turvos, os anúncios dos paquetes—não pode saber o que é uma vigorosa e real imagem do desalento!</p>",
+    "<p>Assim o deixei—e daí a pouco, estendido na minha enxerga tambêm espartana, subia, através dum sonho jovial e erudito, ao planeta Vénus, onde encontrava, entre os olmos e os ciprestes, num vergel, Platão e Zé Brás, em alta camaradagem intelectual, bebendo o vinho da Rética pelos copos de Torges! Travámos todos três bruscamente uma controvérsia sôbre o século XIX. Ao longe, por entre uma floresta de roseiras mais altas que carvalhos, alvejavam os mármores duma cidade e ressoavam cantos sacros. Não recordo o que Xenofonte sustentou àcêrca da civilização e do fonógrafo. De repente tudo foi turbado por fuscas nuvens, através das quais eu distinguia Jacinto, fugindo num burro que êle impelia furiosamente com os calcanhares, com uma vergasta, com berros, para os lados do <i>Jasmineiro</i>!</p>",
+    "<h2 id=\"capitulo-v\">V</h2>",
+    "<p>Cedo, de madrugada, sem rumor, para não despertar Jacinto, que, com as mãos sôbre o peito, dormia plácidamente no seu leito de granito—parti para Guiães. E durante três quietas semanas, naquela vila onde se conservam os hábitos e as ideas do tempo de El-Rei D. Dinís, não soube do meu desconsolado amigo, que de-certo fugira dos seus tetos esburacados e remergulhára na civilização. Depois, por uma abrasada manhã de agosto, descendo de Guiães, de novo trilhei a avenida de faias, e entrei o portão solarengo de Torges, entre o furioso latir dos rafeiros. A mulher do Zé Brás apareceu alvoroçada à porta da tulha. E a sua nova foi logo que o snr. D. Jacinto (em Torges, o meu amigo tinha dom) andava lá em baixo com o Sousa nos campos de Freixomil.</p>",
+    "<p>—¿Então, ainda cá está o snr. D. Jacinto?!</p>",
+    "<p><i>Sua inselência</i> ainda estava em Torges—e <i>sua inselência</i> ficava para a vindima!... Justamente eu reparava que as janelas do solar tinham vidraças novas; e a um canto do pátio pousavam baldes de cal; uma escada de pedreiro ficára arrimada contra a varanda; e num caixote aberto, ainda cheio de palha de empacotar, dormiam dois gatos.</p>",
+    "<p>—E o Grilo apareceu?</p>",
+    "<p>—O snr. Grilo está no pomar, à sombra.</p>",
+    "<p>—Bem! e as malas?</p>",
+    "<p>—O snr. D. Jacinto já tem o seu saquinho de couro...</p>",
+    "<p>Louvado Deus! O meu Jacinto estava, emfim, provido de civilização! Subi contente. Na sala nobre, onde o soalho fôra composto e esfregado, encontrei uma mesa recoberta de oleado, prateleiras de pinho com louça branca de Barcelos e cadeiras de palhinha, orlando as paredes muito caiadas que davam uma frescura de capela nova. Ao lado, noutra sala, tambêm de faiscante alvura, havia o confôrto inesperado de três cadeiras de vêrga da Madeira, com braços largos e almofadas de chita: sôbre a mesa de pinho, o papel almasso, o candieiro de azeite, as penas de pato espetadas num tinteiro de frade, pareciam preparadas para um estudo calmo e ditoso de humanidades: e na parede, suspensa de dois pregos, uma estantesinha continha quatro ou cinco livros, folheados e usados, o <i>D. Quixote</i>, um Virgílio, uma História de Roma, as Crónicas de Froissart. Adiante era certamente o quarto de D. Jacinto, um quarto claro e casto de estudante, com um catre de ferro, um lavatório de ferro, a roupa pendurada de cabides toscos. Tudo resplandecia de asseio e ordem. As janelas cerradas defendiam do sol de agosto, que escaldava fóra os peitoris de pedra. Do soalho, borrifado de água, subia uma fresquidão consoladora. Num vélho vaso azul um mólho de cravos alegrava e perfumava. Não havia um rumor. Torges dormia no esplendor da sésta. E envolvido naquele repouso de convento remoto, terminei por me estender numa cadeira de vêrga junto à mesa, abri lânguidamente o Virgílio, murmurando:</p>",
+    "<p><i>Fortunate Jacinthe! tu inter arva nota</i> <br/> <i>Et fontes sacros frigus captabis opacum.</i></p>",
+    "<p>Já mesmo irreverentemente adormecera sôbre o divino bucolista, quando me despertou um brado amigo. Era o nosso Jacinto. E imediatamente o comparei a uma planta, meio murcha e estiolada no escuro, que fôra profusamente regada e revivera em pleno sol. Não corcovava. Sôbre a sua palidez de supercivilizado, o ar da serra ou a reconciliação com a vida tinham espalhado um tom trigueiro e forte que o virilizava soberbamente. Dos olhos, que na cidade eu lhe conhecera sempre crepusculares, saltava agora um brilho de meio dia, decidido e largo, que mergulhava francamente na beleza das cousas. Já não passava as mãos murchas sôbre a face—batia com elas rijamente na côxa... Que sei eu?! Era uma reincarnação. E tudo o que me contou, pisando alegremente com os sapatos brancos o soalho, foi que se sentira, ao fim de três dias em Torges, como desanuviado, mandára comprar um colchão macio, reùnira cinco livros, nunca lidos, e ali estava...</p>",
+    "<p>—Para todo o verão ?</p>",
+    "<p>—Para todo o sempre! E agora, homem das cidades, vem almoçar umas trutas que eu pesquei, e compreende emfim o que é o céu.</p>",
+    "<p>As trutas eram, com efeito, celestes. E apareceu tambêm uma salada fria de couve-flor e vagens, e um vinho branco de Azães... ¿Mas quem condignamente vos cantará, comeres e beberes daquelas serras?</p>",
+    "<p>De tarde, finda a calma, passeamos pelos caminhos, coleando a vasta quinta, que vai de vales a montes. Jacinto parava a contemplar com carinho os milhos altos. Com a mão espalmada e forte batia no tronco dos castanheiros, como nas costas de amigos recuperados. Todo o fio de água, todo o tufo de erva, todo o pé de vinha o ocupava como vidas filiais porque fôsse responsável. Conhecia certos melros que cantavam em certos choupos. Exclamava enternecido:</p>",
+    "<p>—Que encanto, a flor do trevo!</p>",
+    "<p>À noite, depois de um cabrito assado no forno, a que mestre Horácio teria dedicado uma Ode (talvez mesmo um Carme Heróico) conversamos sôbre o Destino e a Vida. Eu citei, com discreta malícia, Schopenhauer e o <i>Eclesiastes</i>... Mas Jacinto ergueu os ombros, com seguro desdêm. A sua confiança nesses dois sombrios explicadores da vida desaparecera, e irremediavelmente, sem poder mais voltar, como uma névoa que o sol espalha. Tremenda tolice! afirmar que a vida se compõe, meramente, duma longa ilusão—é erguer um aparatoso sistema sôbre um ponto especial e estreito da vida, deixando fóra do sistema toda a vida restante, como uma contradição permanente e soberba. Era como se êle, Jacinto, apontando para uma ortiga, crescida naquele pátio, declarasse, triunfalmente:—«Aqui está uma ortiga! Toda a quinta de Torges, portanto, é uma massa de ortigas.»—Mas bastaria que o hóspede erguesse os olhos, para ver as searas, os pomares e os vinhedos!</p>",
+    "<p>¿De resto, dêsses dois ilustres pessimistas, um o alemão, que conhecia êle da vida—dessa vida de que fizera, com doutoral majestade, uma teoria definitiva e dolente? Tudo o que pode conhecer quem, como êste genial farçante, viveu cincoenta anos numa soturna hospedaria da província, levantando apenas os óculos dos livros para conversar, à mesa redonda, com os alferes da guarnição! E o outro, o israelista, o homem dos <i>Cantares</i>, o muito pedantesco rei de Jerusalêm, só descobre que a vida é uma ilusão aos setenta e cinco anos, quando o poder lhe escapa das mãos trémulas, e o seu serralho de trezentas concubinas se torna ridículamente supérfluo à sua carcassa frígida. Um dogmatiza fúnebremente sôbre o que não sabe—e o outro sôbre o que não pode. ¿Mas que se dê a êsse bom Schopenhauer uma vida tam completa e cheia como a de César, e onde estará o seu schopenhaurismo? ¿que se restitua a êsse sultão, besuntado de literatura, que tanto edificou e professorou em Jerusalêm, a sua virilidade—e onde estará o <i>Eclesiastes</i>? ¿De resto, que importa bemdizer ou maldizer da vida? Afortunada ou dolorosa, fecunda ou vã, ela tem de ser vida. Loucos aqueles que, para a atravessar, se embrulham desde logo em pesados véus de tristeza e desilusão, de sorte que na sua estrada tudo lhe seja negrume, não só as léguas realmente escuras, mas mesmo aquelas em que scintila um sol amável. Na terra tudo vive—e só o homem sente a dor e a desilusão da vida. E tanto mais as sente, quanto mais alarga e acumula a obra dessa inteligência que o torna homem, e que o separa da restante natureza, impensante e inerte. É no máximo de civilização que êle experimenta o máximo de tédio. A sapiência, portanto, está em recuar até êsse honesto mínimo de civilização, que consiste em ter um teto de colmo, uma leira de terra e o grão para nela semear. Em resumo, para reaver a felicidade, é necessário regressar ao Paraíso—e ficar lá, quieto, na sua fôlha de vinha, inteiramente desguarnecido de civilização, contemplando o anho aos saltos entre o tomilho, e sem procurar, nem com o desejo, a árvore funesta da Sciência! <i>Dixi!</i></p>",
+    "<p>Eu escutava, assombrado, êste Jacinto novíssimo. Era verdadeiramente uma ressurreição no magnífico estilo de Lázaro. Ao <i>surge et ambula</i> que lhe tinham sussurrado as águas e os bosques de Torges, êle erguia-se do fundo da cova do Pessimismo, desembaraçava-se das suas casacas de Poole, <i>et ambulabat</i>, e começava a ser ditoso. Quando recolhi ao meu quarto, àquelas horas honestas que convêm ao campo e ao Otimismo, tomei entre as minhas a mão já firme do meu amigo, e pensando que êle emfim alcançára a verdadeira rialeza, porque possuia a verdadeira liberdade, gritei-lhe os meus parabens à maneira do moralista de Tibur:</p>",
+    "<p><i>Vive et regna, fortunate Jacinthe!</i></p>",
+    "<p>Daí a pouco, através da porta aberta que nos separava, senti uma risada fresca, môça, genuína e consolada. Era Jacinto que lia o <i>D. Quixote</i>. Oh bemaventurado Jacinto! Conservava o agudo poder de criticar, e recuperára o dom divino de rir!</p>",
+    "<p>Quatro anos vão passados. Jacinto ainda habita Torges. As paredes do seu solar continuam bem caiadas, mas nuas.</p>",
+    "<p>De inverno enverga um gabão de briche e acende um braseiro. Para chamar o Grilo ou a môça, bate as mãos, como fazia Catão. Com os seus deliciosos vagares, já leu a <i>Ilíada</i>.</p>",
+    "<p>Não faz a barba. Nos caminhos silvestres, pára e fala com as crianças. Todos os casais da serra o bemdizem. Ouço que vai casar com uma forte, sã, e bela rapariga de Guiães. De-certo crescerá ali uma tríbu, que será grata ao Senhor!</p>",
+    "<p>Como êle, recentemente, me mandou pedir livros da sua livraria (uma <i>Vida de Buda</i>, uma <i>História da Grécia</i> e as obras de S. Francisco de Sales) fui, depois dêstes quatro anos, ao <i>Jasmineiro</i> deserto. Cada passo meu sôbre os fofos tapetes de Koranânia soou triste como num chão de mortos. Todos os brocados estavam engelhados, esgaçados. Pelas paredes pendiam, como olhos fóra de órbitas, os botões eléctricos das campainhas e das luzes:—e havia vagos fios de arame, soltos, enroscados, onde a aranha regalada e reinando tecera teias espessas. Na livraria, todo o vasto saber dos séculos jazia numa imensa mudez, debaixo duma imensa poeira. Sôbre as lombadas dos sistemas filosóficos alvejava o bolôr: vorazmente a traça devastára as Histórias Universais: errava ali um cheiro mole de literatura apodrecida:—e eu abalei, com o lenço no nariz, certo de que naqueles vinte mil volumes não restava uma verdade viva! Quis lavar as mãos maculadas pelo contacto com estes detritos de conhecimentos humanos. Mas os maravilhosos aparelhos do lavatório, da sala de banho, enferrujados, perros, dessoldados, não largaram uma gota de água; e, como chovia nessa tarde de abril, tive de saír à varanda, pedir ao céu que me lavasse.</p>",
+    "<p>Ao descer, penetrei no gabinete de trabalho de Jacinto e tropecei num montão negro de ferragens, rodas, lâminas, campainhas, parafusos... Entreabri a janela, e reconheci o telefone, o teatrofone, o fonógrafo, outros aparelhos, tombados das suas peanhas, sórdidos, desfeitos, sob a poeira dos anos. Empurrei com o pé êste lixo do engenho humano. A máquina de escrever, escancarada, com os buracos negros marcando as letras desarraigadas, era como uma bôca alvar e desdentada. O telefone parecia esborrachado, enrodilhado nas suas tripas de arame. Na trompa do fonógrafo, torta, esbeiçada, para sempre muda, fervilhavam carochas. E ali jaziam, tam lamentáveis e grotescas, aquelas geniais invenções, que eu saí rindo, como duma enorme facécia, daquele super-civilizado palácio.</p>",
+    "<p>A chuva de abril secára: os telhados remotos da cidade negrejavam sôbre um poente de carmesim e oiro. E, através das ruas mais frescas, eu ia pensando que êste nosso magnifíco século XIX se assemelharia, um dia, àquele <i>Jasmineiro</i> abandonado, e que outros homens, com uma certeza mais pura do que é a Vida e a Felicidade, dariam, como eu, com o pé no lixo da super-civilização, e, como eu, ririam alegremente da grande ilusão que findára, inútil e coberta de ferrugem.</p>",
+    "<p>Àquela hora, de-certo, Jacinto, na varanda, em Torges, sem fonógrafo e sem telefone, reentrado na simplicidade, via, sob a paz lenta da tarde, ao tremeluzir da primeira estrêla, a boiada recolher entre o canto dos boieiros.</p>"
+  ],
+  "paragraphCount": 114,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "31347",
+    "url": "https://www.gutenberg.org/ebooks/31347",
+    "edition": "Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913.",
+    "transcriptionCredits": "Pedro Saborano e Online Distributed Proofreading Team",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/31347/pg31347-images.html#SECTION000400"
+  },
+  "downloads": {
+    "pdf": {
+      "filename": "Civilizacao_Eca_de_Queiroz.pdf",
+      "bytes": 807655,
+      "sha256": "de472bc89295b2ca2a1b9a1405715a05d0063a706b90b15a91839986fbe322b5"
+    },
+    "epub": {
+      "filename": "Civilizacao_Eca_de_Queiroz.epub",
+      "bytes": 859785,
+      "sha256": "9eb48d752fd68ffc1bc42f2fe7c5c3e66c6191e2b8500c9241aa747c2b2ae569"
+    }
+  },
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "releaseTag": "classicos-civilizacao-um-livro-um-conto-20261209",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-civilizacao-um-livro-um-conto-20261209/",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "wordCount": 8136,
+  "description": "Conto integral em português, a partir de Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913. Grafia da transcrição do Project Gutenberg preservada.",
+  "shareDescription": "Um conto de Eça de Queiroz. Leitura online e download gratuito em PDF e EPUB.",
+  "audioTheme": {
+    "accent": "#5d4331",
+    "background": "#faf2ec",
+    "text": "#3b322c",
+    "muted": "#635348",
+    "border": "#cfc0b6",
+    "track": "#d4bba9"
+  }
+}
