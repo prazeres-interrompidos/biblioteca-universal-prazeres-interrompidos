@@ -90,6 +90,36 @@
     }
   },
   {
+    "id": "a-chinela-turca",
+    "title": "A chinela turca",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 22,
+    "downloads": {
+      "pdf": {
+        "filename": "A_chinela_turca_Machado_de_Assis.pdf",
+        "bytes": 1237670,
+        "sha256": "86a722a67288b6a67fe68470bdb8d9df51eacfd1647367de5488426800e56693"
+      },
+      "epub": {
+        "filename": "A_chinela_turca_Machado_de_Assis.epub",
+        "bytes": 1365362,
+        "sha256": "479d617465203fad1498a31818b8f64583702798dd8b04b395fbc2c446c64d2e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-chinela-turca-um-livro-um-conto-20261209/",
+    "language": "pt-BR",
+    "description": "Conto em português. Edição-fonte: Papeis Avulsos. Rio de Janeiro, Lombaerts & C., 1882. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#230f0b",
+      "background": "#faeeec",
+      "text": "#3b2e2c",
+      "muted": "#634c48",
+      "border": "#cfbab6",
+      "track": "#d4b0a9"
+    }
+  },
+  {
     "id": "a-cidade-e-as-serras",
     "title": "A Cidade e as Serras",
     "author": "Eça de Queiroz",
@@ -961,6 +991,36 @@
     }
   },
   {
+    "id": "d-benedicta",
+    "title": "D. Benedicta",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 38,
+    "downloads": {
+      "pdf": {
+        "filename": "D_Benedicta_Machado_de_Assis.pdf",
+        "bytes": 1350919,
+        "sha256": "6f19de001764d323b4560699ac549c47afd2162712e1551f3045ad4a46cb6c17"
+      },
+      "epub": {
+        "filename": "D_Benedicta_Machado_de_Assis.epub",
+        "bytes": 1496759,
+        "sha256": "37fc549051d2547a6ba6714eb882abe376ce45f63cd998fb978d92e6d069296b"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-d-benedicta-um-livro-um-conto-20261209/",
+    "language": "pt-BR",
+    "description": "Conto em português. Edição-fonte: Papeis Avulsos. Rio de Janeiro, Lombaerts & C., 1882. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#31281d",
+      "background": "#faf4ec",
+      "text": "#3b342c",
+      "muted": "#635748",
+      "border": "#cfc3b6",
+      "track": "#d4c1a9"
+    }
+  },
+  {
     "id": "dafnis-e-cloe",
     "title": "Daphnis et Chloé",
     "author": "Longo",
@@ -999,6 +1059,66 @@
       "muted": "#635448",
       "border": "#cfc1b6",
       "track": "#d4bca9"
+    }
+  },
+  {
+    "id": "dezoito-annos",
+    "title": "Dezoito annos",
+    "author": "Ana de Castro Osório",
+    "collection": "Contos",
+    "pdfPages": 19,
+    "downloads": {
+      "pdf": {
+        "filename": "Dezoito_annos_Ana_de_Castro_Osorio.pdf",
+        "bytes": 1295871,
+        "sha256": "f85be248f95bf91c221880520e096c62dd1334abdd39fdef85fefc2f705f1d91"
+      },
+      "epub": {
+        "filename": "Dezoito_annos_Ana_de_Castro_Osorio.epub",
+        "bytes": 1550664,
+        "sha256": "f5a85a0393518a58d7e0c09a06f0853b1895fc90c065b41e2b88d2d4a25149b1"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-dezoito-annos-um-livro-um-conto-20261209/",
+    "language": "pt-PT",
+    "description": "Conto em português. Edição-fonte: Infelizes (Historias vividas). Lisboa, Empreza Litteraria Lisbonense, Libanio & Cunha, 1898. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#5a4635",
+      "background": "#faf2ec",
+      "text": "#3b332c",
+      "muted": "#635448",
+      "border": "#cfc1b6",
+      "track": "#d4bda9"
+    }
+  },
+  {
+    "id": "dois-primos",
+    "title": "Dois primos",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "pdfPages": 21,
+    "downloads": {
+      "pdf": {
+        "filename": "Dois_primos_Fialho_de_Almeida.pdf",
+        "bytes": 1267207,
+        "sha256": "26693e19848f607240e8631b01e11a6dabf9611c8214f14c90f66846271ec874"
+      },
+      "epub": {
+        "filename": "Dois_primos_Fialho_de_Almeida.epub",
+        "bytes": 1410326,
+        "sha256": "23cc53c5ed2364fc0fecbaaa60895f7888b9f5f04007c60c2ba9b44d75601c6d"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-dois-primos-um-livro-um-conto-20261209/",
+    "language": "pt-PT",
+    "description": "Conto em português. Edição-fonte: Contos. Porto e Braga, Ernesto Chardron, editor, 1881. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#573724",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4b9a9"
     }
   },
   {
@@ -1470,6 +1590,36 @@
       "muted": "#634849",
       "border": "#cfb6b7",
       "track": "#d4a9ab"
+    }
+  },
+  {
+    "id": "historia-de-dois-patifes",
+    "title": "Historia de dois patifes",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "pdfPages": 20,
+    "downloads": {
+      "pdf": {
+        "filename": "Historia_de_dois_patifes_Fialho_de_Almeida.pdf",
+        "bytes": 1134096,
+        "sha256": "612566751571963eb2be890f7441a70cbe0437847d48a19e6f2076bca2bc6524"
+      },
+      "epub": {
+        "filename": "Historia_de_dois_patifes_Fialho_de_Almeida.epub",
+        "bytes": 1269222,
+        "sha256": "a8f27121efc1b8e36293250eb377b3704828ec14f887ab67d7238c1a46501db5"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-historia-de-dois-patifes-um-livro-um-conto-20261209/",
+    "language": "pt-PT",
+    "description": "Conto em português. Edição-fonte: Contos. Porto e Braga, Ernesto Chardron, editor, 1881. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#613c2a",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b7a9"
     }
   },
   {
@@ -3435,6 +3585,36 @@
       "muted": "#635448",
       "border": "#cfc1b6",
       "track": "#d4bca9"
+    }
+  },
+  {
+    "id": "tio-barreiros",
+    "title": "Tio Barreiros",
+    "author": "Ana de Castro Osório",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "Tio_Barreiros_Ana_de_Castro_Osorio.pdf",
+        "bytes": 1558472,
+        "sha256": "165f0035633a1790b2b417de5a2c180a0f56fe45bc0e3de73d846cefaed1906d"
+      },
+      "epub": {
+        "filename": "Tio_Barreiros_Ana_de_Castro_Osorio.epub",
+        "bytes": 1762007,
+        "sha256": "96c74a71c821169c3337cef22964c72d805f13a9c7c2b8f885033dbf935e13bd"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-tio-barreiros-um-livro-um-conto-20261209/",
+    "language": "pt-PT",
+    "description": "Conto em português. Edição-fonte: Infelizes (Historias vividas). Lisboa, Empreza Litteraria Lisbonense, Libanio & Cunha, 1898. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#4f3824",
+      "background": "#faf3ec",
+      "text": "#3b332c",
+      "muted": "#635548",
+      "border": "#cfc1b6",
+      "track": "#d4bda9"
     }
   },
   {
