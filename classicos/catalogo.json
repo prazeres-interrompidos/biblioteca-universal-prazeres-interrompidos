@@ -30,6 +30,36 @@
     }
   },
   {
+    "id": "a-ama",
+    "title": "A ama",
+    "author": "Ana de Castro Osório",
+    "collection": "Contos",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "A_ama_Ana_de_Castro_Osorio.pdf",
+        "bytes": 1246151,
+        "sha256": "aac5835f6bd60b13e684b092903e3cc8f869d8c44d7e41211a1a315063dd9d4f"
+      },
+      "epub": {
+        "filename": "A_ama_Ana_de_Castro_Osorio.epub",
+        "bytes": 1433265,
+        "sha256": "48f97c6de1f0c9566dec7a08147443a8a1b5c7a77e2030771fae7e9792533a6f"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-ama-um-livro-um-conto-20261209/",
+    "language": "pt-PT",
+    "description": "Conto em português. Edição-fonte: Infelizes (Historias vividas). Lisboa, Empreza Litteraria Lisbonense, Libanio & Cunha, 1898. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#402113",
+      "background": "#faf0ec",
+      "text": "#3b312c",
+      "muted": "#635048",
+      "border": "#cfbdb6",
+      "track": "#d4b6a9"
+    }
+  },
+  {
     "id": "a-cartomante",
     "title": "A Cartomante",
     "author": "Machado de Assis",
@@ -2023,6 +2053,36 @@
     }
   },
   {
+    "id": "o-espelho",
+    "title": "O espelho",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 18,
+    "downloads": {
+      "pdf": {
+        "filename": "O_espelho_Machado_de_Assis.pdf",
+        "bytes": 1174570,
+        "sha256": "66e1c4f92cd2802aef03ad47e562b2e59c06049ddcd5311eb507a8c220016536"
+      },
+      "epub": {
+        "filename": "O_espelho_Machado_de_Assis.epub",
+        "bytes": 1358304,
+        "sha256": "1d5b61a13fbbc6cb7c4e9228b3f751ffcc5aa86d99cbb5d2475d4f66eabe5ac6"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-espelho-um-livro-um-conto-20261209/",
+    "language": "pt-BR",
+    "description": "Conto em português. Edição-fonte: Papeis Avulsos. Rio de Janeiro, Lombaerts & C., 1882. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#231209",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
     "id": "o-estranho-caso-de-benjamin-button",
     "title": "The Curious Case of Benjamin Button",
     "author": "F. Scott Fitzgerald",
@@ -2061,6 +2121,36 @@
       "muted": "#635648",
       "border": "#cfc2b6",
       "track": "#d4bfa9"
+    }
+  },
+  {
+    "id": "o-funambulo-de-marmore",
+    "title": "O funambulo de marmore",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "pdfPages": 19,
+    "downloads": {
+      "pdf": {
+        "filename": "O_funambulo_de_marmore_Fialho_de_Almeida.pdf",
+        "bytes": 1108849,
+        "sha256": "a25c00063a2f2e50aa919ca669bf2a7bed1e3e93f1301640e2006edd16ee2a99"
+      },
+      "epub": {
+        "filename": "O_funambulo_de_marmore_Fialho_de_Almeida.epub",
+        "bytes": 1276354,
+        "sha256": "a08584226325fb5b4ae5484e538a82f6eb09b7ea507a13a5ca39610956759a50"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-funambulo-de-marmore-um-livro-um-conto-20261209/",
+    "language": "pt-PT",
+    "description": "Conto em português. Edição-fonte: Contos. Porto e Braga, Ernesto Chardron, editor, 1881. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#56311c",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4b9a9"
     }
   },
   {
