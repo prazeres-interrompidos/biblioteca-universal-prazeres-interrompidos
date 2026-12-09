@@ -60,6 +60,36 @@
     }
   },
   {
+    "id": "a-cidade-e-as-serras",
+    "title": "A Cidade e as Serras",
+    "author": "Eça de Queiroz",
+    "collection": "Romances",
+    "pdfPages": 329,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Cidade_e_as_Serras_Eca_de_Queiroz.pdf",
+        "bytes": 1975498,
+        "sha256": "6c2c9dbb4c30935b45208d745f42077b4a7ccc7cb27d9594ce0dc0345fe91cc8"
+      },
+      "epub": {
+        "filename": "A_Cidade_e_as_Serras_Eca_de_Queiroz.epub",
+        "bytes": 1942602,
+        "sha256": "511f0ab3da9d084d0896f81338ae575ff1d8ec87c9d1e2d98db4c03716ef4bee"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-cidade-e-as-serras-20261209/",
+    "language": "pt",
+    "description": "Romance em português. Edição-fonte: A Cidade e as Serras. Porto, Livraria Chardron, de Lello & Irmão, 1901. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#80654e",
+      "background": "#faf2ec",
+      "text": "#3b332c",
+      "muted": "#635448",
+      "border": "#cfc1b6",
+      "track": "#d4bda9"
+    }
+  },
+  {
     "id": "a-egreja-do-diabo",
     "title": "A Egreja do Diabo",
     "author": "Machado de Assis",
@@ -172,6 +202,36 @@
     }
   },
   {
+    "id": "a-idea-da-comadre-monica",
+    "title": "A idéa da comadre Monica",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "pdfPages": 17,
+    "downloads": {
+      "pdf": {
+        "filename": "A_idea_da_comadre_Monica_Fialho_de_Almeida.pdf",
+        "bytes": 1299351,
+        "sha256": "823a6f346e001d86139d1006085cd85c4e1cbebfebe749dfeee11a229963d4f2"
+      },
+      "epub": {
+        "filename": "A_idea_da_comadre_Monica_Fialho_de_Almeida.epub",
+        "bytes": 1494752,
+        "sha256": "1e8fe776f2c3e4a36a3fcdf3e997878a55d91dcd715637b81c22d3461c83457e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-idea-da-comadre-monica-um-livro-um-conto-20261209/",
+    "language": "pt",
+    "description": "Conto em português. Edição-fonte: Contos. Porto e Braga, Ernesto Chardron, editor, 1881. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#57341f",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4b9a9"
+    }
+  },
+  {
     "id": "a-ilha-do-tesouro",
     "title": "Treasure Island",
     "author": "Robert Louis Stevenson",
@@ -276,6 +336,36 @@
     "description": "Conto integral em português, a partir de Contos. 3.ª edição. Porto: Livraria Chardron, de Lelo & Irmão, 1913. Grafia da transcrição do Project Gutenberg preservada.",
     "audioTheme": {
       "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
+    "id": "a-ruiva",
+    "title": "A Ruiva",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "pdfPages": 114,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Ruiva_Fialho_de_Almeida.pdf",
+        "bytes": 1491963,
+        "sha256": "d41fb7dd13230242dcd4b340ad70697b2b43805b67f5c89ddcb524f91a0e4f4d"
+      },
+      "epub": {
+        "filename": "A_Ruiva_Fialho_de_Almeida.epub",
+        "bytes": 1508140,
+        "sha256": "0cfc5855d0f0cc34383d21ec6a3934b20ad41ae7705c427552880ab8d1e0ae62"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-ruiva-um-livro-um-conto-20261209/",
+    "language": "pt",
+    "description": "Conto em português. Edição-fonte: Contos. Porto e Braga, Ernesto Chardron, editor, 1881. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#7b5e4a",
       "background": "#faf2ec",
       "text": "#3b322c",
       "muted": "#635348",
@@ -1424,6 +1514,36 @@
     }
   },
   {
+    "id": "litteratura-de-natal",
+    "title": "Litteratura de Natal",
+    "author": "Eça de Queiroz",
+    "collection": "Crónicas",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "Litteratura_de_Natal_Eca_de_Queiroz.pdf",
+        "bytes": 1397589,
+        "sha256": "52dd7b9bec29c3707517983986fff1ea3ca862d3404cd7dbd44ca8599c1f8727"
+      },
+      "epub": {
+        "filename": "Litteratura_de_Natal_Eca_de_Queiroz.epub",
+        "bytes": 1602499,
+        "sha256": "3a79fb4c05dbc31bc63fa2470ff4add469c9594a5f6a8f615a4faa3fe1a5daf9"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-litteratura-de-natal-20261209/",
+    "language": "pt",
+    "description": "Crónica em português. Edição-fonte: Cartas de Inglaterra. Porto, Livraria Chardron, de Lello & Irmão, 1905. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#36271c",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
     "id": "little-women",
     "title": "Little Women",
     "author": "Louisa May Alcott",
@@ -2094,6 +2214,36 @@
       "muted": "#635848",
       "border": "#cfc5b6",
       "track": "#d4c3a9"
+    }
+  },
+  {
+    "id": "o-natal",
+    "title": "O Natal",
+    "author": "Eça de Queiroz",
+    "collection": "Crónicas",
+    "pdfPages": 13,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Natal_Eca_de_Queiroz.pdf",
+        "bytes": 1441552,
+        "sha256": "e6d706a1337e292ef816032ed6e663c5375d5cade4cb85d258c10c60a53ac54b"
+      },
+      "epub": {
+        "filename": "O_Natal_Eca_de_Queiroz.epub",
+        "bytes": 1646399,
+        "sha256": "f83c206a4b1b6e6dff7161ea39a8f08fdc6e848a4ff7df569805ae6208e3a0bd"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-natal-20261209/",
+    "language": "pt",
+    "description": "Crónica em português. Edição-fonte: Cartas de Inglaterra. Porto, Livraria Chardron, de Lello & Irmão, 1905. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#714d32",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635448",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
     }
   },
   {
