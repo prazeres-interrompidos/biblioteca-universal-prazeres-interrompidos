@@ -7392,7 +7392,7 @@
     "Edição-fonte: Innocencia. Decimo Primeiro Milheiro. S. Paulo, N. Falcone &amp; Cia., 1906.",
     "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/68635/pg68635-images.html\">Project Gutenberg, eBook n.º 68635</a>.",
     "Transcrição: Laura Natal Rodrigues, a partir de imagens da HathiTrust Digital Library.",
-    "Inclui dedicatória, prefácio, notas, trinta capítulos e epílogo. No capítulo XXVII corrigiu-se «XXXVII» segundo o índice da fonte. As ilustrações históricas podem consultar-se na fonte.",
+    "Inclui dedicatória, prefácio, notas, trinta capítulos e epílogo. As ilustrações históricas podem consultar-se na fonte.",
     "Grafia da transcrição-fonte preservada. Índice recomposto para esta edição.<br/>Texto original em domínio público em Portugal.",
     "Capa e contracapa: ilustrações criadas com inteligência artificial. Composição gráfica: Prazeres Interrompidos.",
     "Distribuição gratuita."
@@ -9866,13 +9866,13 @@
   "downloads": {
     "pdf": {
       "filename": "Innocencia_Visconde_de_Taunay.pdf",
-      "bytes": 1965426,
-      "sha256": "d5a481b783f2fb58443b6f285469dc065e6625dbbe4b64e823dee80aeeefd9a5"
+      "bytes": 1965277,
+      "sha256": "d010823b6a01ce6160a372316444a413815506718680385838589172f96d8983"
     },
     "epub": {
       "filename": "Innocencia_Visconde_de_Taunay.epub",
-      "bytes": 1378581,
-      "sha256": "b76828cff74f4235485439d486accd403c654664b2c8ff3e75061aa54dca7a20"
+      "bytes": 1378541,
+      "sha256": "79d6777ee725bb3d4372021e572dda354013961600dc189a6993820fe5cdbe85"
     }
   },
   "contents": [
