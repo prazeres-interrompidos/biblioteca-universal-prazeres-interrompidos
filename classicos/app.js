@@ -121,6 +121,19 @@
       const collections = [...new Set(books.map(b => b.collection))].sort((a, b) => a.localeCompare(b, 'pt'));
       $('#collection').innerHTML = '<option value="">Todas</option>' + collections.map(name => `<option value="${esc(name)}">${esc(name)}</option>`).join('');
     }
+    const authorFilter = $('#catalog-author');
+    // Keep the displayed bibliographic credit; index each credited coauthor separately.
+    const jointCredits = new Map([
+      ['Eça de Queiroz e Ramalho Ortigão', ['Eça de Queiroz', 'Ramalho Ortigão']],
+    ]);
+    const authorNames = b => jointCredits.get(b.author) || [b.author];
+    const uniqueAuthors = entries => new Set(entries.flatMap(authorNames).filter(Boolean));
+    const authors = [...uniqueAuthors(books)].sort(pt.compare);
+    if (authorFilter) {
+      authorFilter.replaceChildren(new Option('Todos os autores', ''),
+        ...authors.map(name => new Option(name, name)));
+      authorFilter.disabled = false;
+    }
     const languageFilter = $('#edition-language');
     const editionLanguage = b => (b.language || '').trim().toLowerCase().split('-')[0];
     const languageLabels = {pt:'português',en:'inglês',es:'espanhol',fr:'francês',it:'italiano'};
@@ -176,7 +189,8 @@
       return `<div class="catalog-totals-row"><strong>${esc(title)}</strong><ul>${chips || '<li>Sem resultados</li>'}</ul></div>`;
     }
     function updateTotals(found, filtered, language, collection) {
-      count.textContent = `${filtered ? 'Resultados: ' : ''}${found.length} ${found.length === 1 ? 'livro' : 'livros'}`;
+      const authorsFound = uniqueAuthors(found).size;
+      count.textContent = `${filtered ? 'Resultados: ' : ''}${found.length} ${found.length === 1 ? 'livro' : 'livros'} · ${authorsFound} ${authorsFound === 1 ? 'autor' : 'autores'}`;
       const languages = countBy(found,countedLanguage);
       const languageItems = Object.entries(languageLabels)
         .filter(([code]) => !filtered || languages.has(code) || language === code)
@@ -213,11 +227,14 @@
       const query = normalize($('#search').value.trim());
       const collection = $('#collection').value;
       const language = languageFilter?.value || '';
-      const ordered = query || collection || language || selectedSpecial ? booksByAuthor : books;
+      const author = authorFilter?.value || '';
+      const filtered = Boolean(query || collection || language || author || selectedSpecial);
+      const ordered = filtered ? booksByAuthor : books;
       const matching = ordered.filter(b =>
         normalize(`${b.title} ${b.originalTitle || ''} ${b.author} ${b.collection}`).includes(query) &&
         (!collection || b.collection === collection) &&
-        (!language || editionLanguage(b) === language)
+        (!language || editionLanguage(b) === language) &&
+        (!author || authorNames(b).includes(author))
       );
       const special = specials.get(selectedSpecial);
       const found = special ? matching.filter(b => special.books.has(b.id)) : matching;
@@ -229,16 +246,17 @@
         ${home ? '' : `<p class="book-description">${catalogDescription(b)}</p>
         <p class="book-facts"><span>${esc(languageText(b, 'Edição em '))}</span><span>${b.pdfPages} páginas em PDF</span><span>Distribuição gratuita</span></p>`}
         <div class="actions"><a class="button primary" href="${esc(readerUrl(b))}">${icon('book')}${home ? 'Ler' : 'Ler o livro'}</a>${downloadButtons(b)}<button class="button quiet" data-share-book="${b.id}">${icon('share')}Partilhar</button></div>
-        ${home ? '<p class="book-language">' + esc(languageText(b, 'Em ')) + '</p>' : `<p class="downloads-note">PDF · ${size(b.downloads.pdf.bytes)} &nbsp; / &nbsp; EPUB · ${size(b.downloads.epub.bytes)}</p>${episodeMarkup(b)}`}</div></article>`).join('') || (language && !query && !collection && !selectedSpecial
+        ${home ? '<p class="book-language">' + esc(languageText(b, 'Em ')) + '</p>' : `<p class="downloads-note">PDF · ${size(b.downloads.pdf.bytes)} &nbsp; / &nbsp; EPUB · ${size(b.downloads.epub.bytes)}</p>${episodeMarkup(b)}`}</div></article>`).join('') || (language && !query && !collection && !author && !selectedSpecial
         ? `<div class="empty-state">Ainda não há edições em ${esc(languageLabels[language])} no catálogo.</div>`
         : '<div class="empty-state">Não encontrámos livros com estes filtros. Experimente outra seleção ou pesquisa.</div>');
       $$('[data-share-book]', list).forEach(button => button.addEventListener('click', () => share(books.find(b => b.id === button.dataset.shareBook))));
       enhanceAudioPlayers(list);
-      updateTotals(found,Boolean(query || collection || language || selectedSpecial),language,collection);
+      updateTotals(found,filtered,language,collection);
     }
     $('#search').addEventListener('input', render);
     $('#collection').addEventListener('change', render);
     languageFilter?.addEventListener('change', render);
+    authorFilter?.addEventListener('change', render);
     render();
     $('#share-library').addEventListener('click', () => share(null));
   }
