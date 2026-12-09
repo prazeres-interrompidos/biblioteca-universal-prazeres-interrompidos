@@ -1,0 +1,382 @@
+{
+  "id": "dois-primos",
+  "title": "Dois primos",
+  "author": "Fialho de Almeida",
+  "pdfPages": 21,
+  "paragraphMeta": [
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "schemaVersion": 2,
+  "approved": true,
+  "publicationApproved": true,
+  "collection": "Contos",
+  "library": "Biblioteca Universal",
+  "language": "pt-PT",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "titlePage": {
+    "title": "Dois primos",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "genre": "Conto",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": "Um livro, um conto"
+  },
+  "technical": [
+    "<b>Dois primos · Fialho de Almeida</b>",
+    "Edição digital: Prazeres Interrompidos, 2026.<br/>Biblioteca Universal · Contos.<br/>Coleção especial: Um livro, um conto.",
+    "Edição-fonte: Contos. Porto e Braga, Ernesto Chardron, editor, 1881.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/70819/pg70819-images.html#Dois_Primos\">Project Gutenberg, eBook n.º 70819</a>.",
+    "Transcrição: Rita Farinha e Online Distributed Proofreading Team, a partir de digitalizações do Google Books.",
+    "Grafia da transcrição-fonte preservada.<br/>Texto original em domínio público em Portugal.",
+    "Capa e contracapa: imagens criadas com inteligência artificial para esta edição.<br/>Composição gráfica: Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<p>Quando Jorge bateu, a Albertina acabava de se levantar da mesa. Era uma rapariga alta e fina, com o typo meudinho e arrebitado, que dá á mulher o ar <i>canaille</i> da ribalta. A sua elegancia formulava a ultima novidade dos armazens de modas, tinha o <i>chic</i> do dia, a côr e a graça da ultima revista de Paris. Vestida com uma simples saia, um reles chale e uma cuia torta, teria passado indifferente até á policia civil, que é quem na capital roe nos ultimos detritos da femea, que o amor escalavrou por essas alcovas e restaurantes nocturnos. Sem o espartilho <i>cuirasse</i> que lhe dava o rhythmo postiço e flexuoso do busto, sem as meias escarlates luzentes de abelhas de oiro e esticadas acima do joelho, sem os sapatos de decote largo onde uma roseta de setim se enroscava com volutas de serpe negra, sem o nankim das pestanas, a <i>veloutine</i> da garganta, o carmim da bocca e a unha crescida dos fados electrisantes, essa boneca que tinha o ar de parir o utero á força de comprimir as ancas, daria a simples femea lymphatica, com <i>folies de cœur</i> e hysterismos alambicados, ninho de tuberculos do peito e uma genuina incapacidade para os misteres da sua condição e da sua classe.</p>",
+    "<p>Seria uma preguiçosa, uma gulosa, uma estupida, incapaz da maternidade, incapaz da abnegação, incapaz da lucta pelos que amasse, da permanencia no dever como n’um tabernaculo inviolavel, e da resignação, tão heroica e tão santa, de certas mulheres pobrissimas, na sua labuta tormentosa e quotidiana.</p>",
+    "<p>Aquella vida do palco era a unica que ella teria podido seguir sem contrariar os seus instinctos e satisfazendo todas as suas vaidades.</p>",
+    "<p>Em criança tivera uma educação apurada e completa—diziam os paes. Fallava as linguas, cantava, tocava, e implantára no pequenino craneo a paixão do luxo e a paixão do namoro—duas lanternas que ao longe pareciam illuminar-lhe as phantasias do futuro. D’uma vez que a trouxeram a Lisboa e a levaram ao theatro, um subitaneo clarão se lhe fez dentro—tornára nitida a aspiração vaga em que ardia nas suas insomnias de virgem provinciana, descobrira a vereda que havia muito, as suas tendencias tacteavam, como um cego em busca de uma porta para tomar folego. Tinha sido na Trindade, n’uma noite de <i>première</i>. As decorações da scena com os seus cambiantes tenros, as suas florescencias singulares, as cascatas de perolas cahidas na limpidez ideal dos lagos cortados a palmouras de cysnes, as transmutações, os adereços, os vestuarios dos principes e das princezas, dos pagens imberbes e das bailarinas aladas, surgindo em attitudes lascivas das cascas de ostra giganteas, esquecidas na gruta marinha da penedia, galvanisaram-lhe os nervos e o coração, arrebatando-a do seu ninho de senhora nubente para a phantastica allucinação das liberrimas existencias onde se vive em azul, se cingem as carnes em photospheras de pedras, e se faz roçagar no mosaico hilariante das alcatifas, as longas caudas dos vestidos de quarenta libras, amarrotados hoje e ámanhã benevolamente esquecidos a Fanchette, nossa confidente e nossa criada de quarto. Ah! como seria bom cantar alli, quasi nua, com os pequenos pés inquietos calçados na chinelinha de <i>Cendrillon</i> ou nas botas altas do principe Jasmim, os cabellos polvilhados de loiro, as mãos cobertas de rubis e a garganta titilante no fremito de um trillo ou na petulancia de uma aria, escarlate de provocações!... E as paixões desencadeadas com o impeto das procellas andinas, as supplicas virginaes dos adolescentes loiros que lhe devessem o primeiro grito do sexo espicaçado, as apoplexias dos banqueiros e as surdas invejas das mulheres mordidas pela estranha aureola do seu imperio!... Não dormiu n’essa noite. Era cerrar os olhos e encher-se-lhe logo a cabeça de bailados, córos, transformações e esplendores, cuidando estar diante da multidão, phrenetica ante a nudez dos bustos e abrasada pelo calor do ambiente. O expluir das ovações como a embalava n’uma embriaguez funesta, que lhe fazia latejar as fontes; e em circulos de diabolicas walsas vinham-lhe as reminiscencias da vida de terra pequena, tão insipidas de episodios e tão aridas de commoções, em que a sua mocidade deslisára até alli, como em calmaria podre. Operou-se n’ella então uma brusca metamorphose, uma rebellião feroz contra a pequena roda em que vivia. A tranquilla casa burgueza dos paes, cheia de um conforto simples e de um aconchego honrado, fez-se-lhe odiosa e triste. Entrou a embirrar com os moveis, com os velhos criados, com o jardim de canteiros oblongos e cheios das magnificas roseiras que o papá cultivava, e tinham a reputação das mais bellas da terra. As suas maneiras eram agora seccas, as suas respostas sacudidas e imperiosas. Soffria distracções profundas, e respirava a espaços por grandes suspiros de cansaço. Aquella tristeza sem explicação inquietou os paes e as tias. Que era? Que não era? Depois, a phase de explosão chegou, periodo singular de contrastes, ora alegre, ora colerico, ora sarcastico, em que nada parava, as musicas, o guarda-roupa, os criados, a reputação e o <i>toilette</i> das ricas e pretenciosas herdeiras suas visinhas. Tudo achava banal e indigno da sua attencão.</p>",
+    "<p>Uma crueza de palavras entrou a expluir-lhe na bocca; achava os homens pelintras e as mulheres idiotas, e reclamou um dia asperamente do primo Jorge as cartas que lhe escrevera, dizia—para mangar com elle. E como estranharam, ella bateu o pé, tremula de raiva, gritando que nunca seria esposa de um homem com tamanho nó de guela.</p>",
+    "<p>Um dia desappareceu de casa para não voltar lá mais—e d’alli a um mez os cartazes annunciavam o seu debute.</p>",
+    "<p class=\"section-start\">Seis mezes que se não viam. Como o tempo passa, bom Deus! Havia tres que ella debutára, e tinham-se passado tantas coisas, tantas!... Quando elle entrou, Albertina sentiu um fremito pela espinha dorsal ao encaral-o. Estava mais vigoroso e mais bonito, correcto no seu <i>veston</i> de grandes botões, sapatos de bicos curvos e a calça azul ferrete cahindo amplamente sobre as polainas côr de perola. Era alto, nunca lhe parecera tão alto, realmente. E o vermelho dos beiços dava-lhe um ar sadio que a frescura dos dentes justificava. A vida de Lisboa refundira completamente aquelle provinciano timido, pacato e sincero, apaixonado pela caça, leitor dos maus romances e cheio de uns acanhamentos que realmente...</p>",
+    "<p>Ella soubera da nova residencia de Jorge, e uma tarde, quando subia o Chiado vestida na sua pelliça e baixando a cabeça ás barretadas dos folhetinistas que por alli se davam ares principescos, tinha dado com elle, cara a cara.</p>",
+    "<p>Fingiu não o vêr. Tinham-se-lhe esgarçado já as primeiras illusões faiscantes da vida nova em que entrára; sem querer até, experimentava ás vezes n’aquella solidão em que se via, mesmo no calor da celebridade que se arrogára, o quer que era de remorso, tristeza impregnada de torpor, um secreto medo da morte e a ternura para os tristes velhos que quasi aniquilára com os desvarios d’aquella vida deshonesta. Ria-se d’estas pieguices depois. Realmente, uma rapariga como ella era, a pensar em coisas de tão ridicula sentimentalidade!... Um dia escreveu-lhe; queria ser perdoada, amada outra vez com aquelle amor tão sincero e tão simples, de homem forte e cheio de mansidão benevola dos sãos. O egoismo da gente com quem tratava, fizera-lhe sentir a necessidade de ter como defeza um amigo leal. Estimal-o-hia simplesmente, vertendo-lhe no seio as pequenas amarguras da sua vida caprichosa. Amal-o não, talvez não. Além de que, Jorge podia lá amar uma mulher de theatro, que ia cear ao José Augusto com actores e jornalistas, dava beijos nas faces oleosas dos empresarios, e era forçada a pagar generosidades de joias com generosidades de alcova... Amal-o não, ai não! Conhecia-lhe bem a linha de caracter, escrupulosa e séria. Sentira a adoração d’aquelle homem, ardente e balbuciante, com uma especie de mysticismo estranho. Que dedicação e que lealdade! Ah! tivesse ella conservado a sua linha casta de filha unica, reclusa na paz da casa paterna, e seria agora a esposa d’aquelle rapaz de hombros redondos e epiderme fina, sob que um sangue generoso em reticulos circulava. Que vida teriam feito juntos ás noites, de serão, sob a luz do mesmo globo e em torno da mesma banca de trabalho, os pequenitos adormecidos n’um canto de sophá, cahidos os reposteiros e uma paz celeste abrindo as azas sobre o dulcissimo grupo das duas cabeças sonhadoras! Que de asneiras se fazem na vida, bom Deus! Inda se elle a quizesse como amante... Áquella idéa, uns restos de pudor afogueavam-na, erguia-se phrenetica amarrotando as bordaduras da <i>robe</i>, uma vontade amarga de morrer.</p>",
+    "<p>Encararam-se por um instante, ella com um sorriso contraindo, elle de imperturbavel seriedade e muito pallido. Quando Albertina lhe tocou na mão sentiu-a abandonada, como a que se dá aos indifferentes. Seis mezes antes, que differença!...</p>",
+    "<p>—Senta-te aqui, disse ella.</p>",
+    "<p>E passado um instante:</p>",
+    "<p>—E meu pai, e a mamã?</p>",
+    "<p>Jorge encolheu os hombros.</p>",
+    "<p>—Que tens tu com essa gente?</p>",
+    "<p>—É verdade, esquecia-me, tornou ella baixinho, com um estrangulamento de lagrimas. Eram sete horas, e não havia espectaculo n’essa noite. O gabinete tinha uma claridade velada, que esbatida do globo fosco do candieiro, amaciava os aspectos n’uma penumbra vaga de entrevista. Com as janellas cerradas—era no inverno—os perfumes dos enormes <i>bouquets</i> suffocavam, tepidos e langorosos. Nas jardineiras, em pinhas de pequeninos vasos branco e ouro, as begonias espalmavam as suas folhas decorativas e gordas, bronze raiado de escarlate, e cobertas de um delicioso <i>crochet</i>. Cahiam pesadamente das galerias os reposteiros amarellos, destacando no fundo claro das paredes. Pelos <i>fauteuils</i>, na ottomana e sobre as <i>etagères</i> douradas esqueciam-se as partituras em voga e os papeis, trasladados pela grossa letra enfadonha dos copistas. N’um angulo de marmore, jazia a cinza do charuto de um outro, que estivera antes e se fôra. Jorge pôz-se a mirar em torno. Era luxuoso aquillo, cheirando a femea. Defronte da ottomana e por uma porta aberta, via-se um canto de toilette na penumbra: fórmas albas de cortinados e rendas, uma luzerna de espelho, e ao canto a psyché de marmore branco, em forma de concha. Quem pagava aquillo tudo? dizia Jorge para si.</p>",
+    "<p>—Mas falla, pelo amor de Deus! disse ella puxando-lhe o braço e forçando-o a sentar-se. E febrilmente, com voz um pouco tremula:</p>",
+    "<p>—Foi uma desgraça, bem sei. Tinha porém de ser e não ha remedio já. É o destino, que queres? Fui bem má comtigo. Uma mulher como eu, era indigna de um homem como tu. Sabia lá fazer-me do teu tamanho!... Atirou-lhe os braços ao pescoço:</p>",
+    "<p>—Mas falla, falla!... dizia entre beijos.</p>",
+    "<p>Jorge repelliu-a devagar, com esforço. Pensava, nem sabia em que estava a pensar. Estava magnifica, a priminha—era tudo.</p>",
+    "<p>—Ha seis mezes não usarias d’essa frieza commigo, murmurou ella, deixando-lhe a cabeça no hombro.</p>",
+    "<p>—Eras honesta.</p>",
+    "<p>—És cruel, tambem.</p>",
+    "<p>—Ouve, exclamou Jorge violentamente, tomando-a pelos pulsos—para que te pintas? Para que?</p>",
+    "<p>—Eu?</p>",
+    "<p>—Tu. Nos olhos, na bocca, nos hombros. E esta casa, quem paga? E este luxo? Não respondas. Paga quem entra, bem se vê.</p>",
+    "<p>—Oh Jorge! gritou ella em soluços. E um pouco dobrada, deixava escancarar com abandono provocante, a <i>fenêtre</i> do roupão de velludo, orlada de rendasinhas sobrepostas.</p>",
+    "<p>—É claro, bem claro, dizia elle com uma scintilla de cão cioso na vista.—E mais baixo, n’um tom de reprehensão amiga:</p>",
+    "<p>—Foi para isto que deixaste Leiria, a nossa casa, o tio Arsenio e as familias das nossas relações, não? Pensas que poderás viver sempre cantando, tendo celebridade e reclames nos jornaes?</p>",
+    "<p>—E porque não? dizia ella ingenuamente.</p>",
+    "<p>—Olha que é uma vida de encher olho, não tem duvida. Foi então para enriquecer uma <i>cocotte</i>, que teu pai trabalhou quarenta annos sem descanço, não vendo outra coisa senão a filha, e não se importando com outra coisa que não fosse um teu capricho? Educaram-te nas virtudes burguezas, que na mulher preparam a mãi, simplesmente para que um bello dia fugisses, roubando a casa dos teus?</p>",
+    "<p>—Estás doido?</p>",
+    "<p>—Seria melhor que o estivesse. E agora? Em que ponto ficam as nossas relações, não me dirás?</p>",
+    "<p>Ella quiz attrahil-o a si:</p>",
+    "<p>—No ponto em que as interrompemos em Leiria. Porque não?</p>",
+    "<p>O primo Jorge riu com uma casquinada brutal.</p>",
+    "<p>—Tu estás tola, priminha. Eu namorar-te? Tem graça, palavra.</p>",
+    "<p>E com ares de cynico:</p>",
+    "<p>—As mulheres do theatro não se namoram.</p>",
+    "<p>Albertina estava attonita do que ouvia.</p>",
+    "<p>—Então? disse ella sem saber, ao acaso.</p>",
+    "<p>—É simples, ia dizendo Jorge. Primeiro cercam-se, como as cidades sem viveres. Depois compram-se. Entendeste?</p>",
+    "<p>Ella ergueu-se com os labios brancos e as mãos crispadas. Estendeu-lhe seccamente a mão.</p>",
+    "<p>—Adeus.</p>",
+    "<p>Voltou-lhe as costas com um ar de rainha e entrou na alcova.</p>",
+    "<p>Jorge não se perturbou lá muito com aquella despedida formal, e deixou-se ficar socegadamente ao canto do sophá, fumando o seu charuto. Só quando ouviu os soluços da prima se resolveu a entrar devagarinho na alcova. Havia um cheiro de <i>Ylang-Ylang</i> e pó d’arroz de Lubin; fórmas brancas cahiam na penumbra, de cassas apanhadas e <i>fauteuils</i> muito baixos, de casimira perola. Os pés afogavam-se n’uma pelle de urso, macia e branca, com garras douradas. Primo Jorge respirava alto, caminhando ás escuras, entontecido de perfumes, um baque nas fontes. E muito baixo:</p>",
+    "<p>—Albertina! disse elle. Voejavam-lhe diante dos olhos, abelhas de oiro, em circulos febris. Os seus dedos tocaram n’uns cabellos, depois um bocado de pelle setinosa. Ergueu-lhe carinhosamente a cabeça pelo queixo, ajoelhára-lhe aos pés, apoiando-lhe os braços nos joelhos. E n’um tom de voz, em que havia o uivo do desejo refreado, dizia-lhe:</p>",
+    "<p>—Pateta! Ouve.</p>",
+    "<p>E aos beijos, com palavras entrecortadas:</p>",
+    "<p>—Como d’antes, minha filha, como d’antes...</p>",
+    "<p>Retesados, os seus braços enlaçavam-na pelo busto, com uma ancia que fazia medo.</p>",
+    "<p>D’alli a nada, Albertina terminava com voz plangente o romance do ultimo semestre da sua vida. Era pura como outr’ora, apesar de tudo, jurava ella, expondo pelo quebramento da postura na ottomana, o onduloso desenho dos quadris e a linha elastica do collo todo abotoado nas costas, cingido n’um corpete de velludo bronze e aberto no seio em <i>fenêtre</i>, d’onde espumava a gargantilha, n’uma alvura de nymphêa.</p>",
+    "<p>Se elle soubesse!... No theatro e na cidade sentia-se fluctuar n’um abandono glacial. A adulação e os <i>bouquets</i> com que lhe atapetavam o caminho, causavam-lhe a nostalgia da sua pequena cidade natal. Quem se interessava agora por ella, quem? Ás vezes, olhando a gente que passava nas ruas, acotovelando-se com pressa de chegar cedo, e não querendo saber dos que paravam no caminho, sentia um medo funebre invadil-a toda. Se morresse, quem lhe fecharia piedosamente os olhos e a acompanharia ao cemiterio? Que olhasse pelas janellas d’aquelle segundo andar a cidade, viva em baixo e a róda—transeuntes cacheticos e ruas tenebrosas, mesmo á claridade do gaz. Que triste era tudo! O primo Jorge deixava-a fallar á vontade, aninhado junto d’ella, como sob a tepidez de uma aza de cysne, e tendo uma das mãos em viagem <i>touriste</i> pelas colinas, de que o decote triangular patenteava o sopé, de uma amenidade inteiramente grega.</p>",
+    "<p>—E que mais, que mais? dizia elle, gaguejando.</p>",
+    "<p>Albertina mirava-o com esses olhos velados de reptil, que exercem em certas organisações nervosas invencivel fascinação. A curva do queixo era redondinha e branca, e subia n’um espraiamento suave até ao lobulo escarlate da orelha, onde um diamante faiscava como pupilla ciumenta. Parecia bonita sob aquella excitação, com os olhos fendidos a nankim, as olheiras ensombradas a bistre, e verniz labial do mais caro. Todo debruçado, o primo Jorge inhalava os perfumes tepidos da sua carne, olhando-lhe, nas pennugens da face encarada de perfil, os corpusculos suspensos da <i>veloutine</i> que a alabastrisava. Aquella absorpção lethargica e a excitabilidade excessiva que lhe viera, deram-lhe um quebramento dorsal, uma lassidão de musculos e o desejo incoherente de se abandonar n’um espreguiçamento eterno, sobre a flaccidez eburnea das espádoas. Sentia um peso de palpebras langoroso e febril, que não era o somno.</p>",
+    "<p>—Que horas são?</p>",
+    "<p>—Oito.</p>",
+    "<p>Eram dez e meia dadas. Albertina fallava baixinho, como receando acordar um <i>baby</i>, e a sua voz de estranha doçura, vinha, filtrada por um secreto medo, anesthesial-o como esse insidioso gaz hilariante que traz a morte entre risos.</p>",
+    "<p>—Amava-o, tinha-o sempre amado como em criança. Por nenhum homem mais sentia aquella attracção, aquella confiança e a intima alegria de lhe fallar sem receio. Porque fugira ella de casa e se afastára da profunda ventura de ser d’elle, mediante os latins de um padre? Mas não se separariam nunca mais, não era verdade? Nunca mais! Seriam como um irmão com uma irmã, ella dizendo-lhe a sua vida sem omittir o episodio mais vulgar, elle contando-lhe tambem <i>au jour le jour</i> as suas esperanças e os seus desalentos. E seria ella quem lhe faria tudo, quem o trataria se estivesse doente, quem lhe daria conselhos e lhe engommaria as camisas, obscuramente, sinceramente, sem o menor resquicio de peccado entre os dois. Os perfumes que pelo decote vinham do seio d’ella embriagavam-no; sentia-se penetrado por aquelles olhos de salamandra, como velados por uma nictitante subtil. Havia dois mezes que tinha entrado na chamada grande vida, vida realmente bem pequena, que consiste em um sujeito estragar o estomago nos hoteis, dizer asneiras n’uma tabacaria, n’um café ou no camarim d’um actor, e arranjar pelo attrito das solas duras e das convivencias safadas, ao mesmo tempo uma collecção de callos e um museu de vicios pelintras.</p>",
+    "<p>Estava no primeiro andar do <i>Alliance</i>, quarto e saleta com porta independente, frequentava os theatros e batia em tipoia pelo Chiado ás quatro da tarde, mostrando no assento dianteiro os bicos dos enormes sapatos de polimento e a sêda côr de perola das meias esticadas. De resto, fazia um gasto decente no elemento hespanhola, sem indagar se lhe vinha directamente das Caldas ou da agencia de criadas. E á noite, descendo o Chiado com a gola do carrik levantada, sentia-se appetecido pelas senhoras pallidas que iam pelo braço dos maridos cacheticos ou condescendentes, com o adulterio nos olhos. O seu ar de camponio de bom sangue fazia impressão: era desejado. E como tinha dinheiro...</p>",
+    "<p>Extincta a phase nevrotica com que é uso iniciar-se um <i>bourgeois gentilhomme</i> na roda galante da juventude oiro e azul, o primo Jorge entrou a vêr um pouco n’esse como encandeamento em que se deslumbrára. Mesmo entre vadios é forçoso ter posição. Já hoje se começa a penetrar um pouco pela vida intima de cada qual. A Jorge bastaria o ser rico ou parecel-o—uma amante sempre dá outro ar, outro tom e outra consideração. Foi quando recebeu a carta de Albertina. Que diabo! Já lhe tinha feito a côrte, de mais a mais. Eram tres da manhã quando se despediram.</p>",
+    "<p>Ella, envolta n’um grande penteador de cauda, tremia de frio, offerecendo-lhe a testa ao ultimo beijo, pés nús sobre a felpa cariciosa e fofa do tapete. Fallavam muito baixo, com singulares fulgores na pupilla e uma meiguice de termos, que lhes vinha do orgasmo nervoso em que estavam.</p>",
+    "<p>—Mas és lindissima assim, dizia-lhe Jorge, cingindo-a pela cinta e beijando-a na bocca.</p>",
+    "<p>Albertina tinha um riso delicioso, gulosamente recortado pela dentadura, de gata irascivel. E mordaz:</p>",
+    "<p>—E aquella tua tirada de ha pouco... disse ella surprehendendo-o vencido, e batendo-lhe na face com o ar petulante, que tantos applausos lhe rendia no palco.</p>",
+    "<p>—Moralista! dizia zombeteira. Todos o mesmo.</p>",
+    "<p>Cantavam gallos pela cidade, quando elle sahiu. Desenhados em negro, ora no clarão baço dos lampeões batidos pela ventania do inverno, ora alongados na penumbra das ruas e lembrando arganassas estropeadas, os varredores desciam de vassoura ao hombro, batendo gallegamente os tamancos. Primo Jorge ia contente, cerebro lucido, um bom charuto na bocca.</p>",
+    "<p>Ao entrar no quarto do <i>Alliance</i>, não se conteve que não dissesse:</p>",
+    "<p>—O que ella sabe, senhores, o que ella sabe!—Despia o carrik de pello fulvo.—Esplendida! E que artista...</p>",
+    "<p>Viu sobre a mesa uma carta. Era da mãi de Albertina dizendo ao sobrinho que estava viuva, e supplicando-lhe instasse com a filha, para ella abandonar a vida má que emprehendera. Encontral-a-hia de braços abertos, cheia de perdão no seu luto, e prompta a adoral-a como outr’ora. O primo Jorge riu-se. Estava um pouco bebedo, e passára sempre por isto que se chama—um bom rapaz.</p>",
+    "<p>—Está tola, a velhota, disse elle.</p>",
+    "<p>E queimando a carta:</p>",
+    "<p>—Afinal se não fôr eu, é outro. Ao menos fica tudo em familia.</p>",
+    "<p class=\"section-start\">E d’alli por diante acompanhou a prima todas as noites ao theatro, e ficou com ella por amante.</p>",
+    "<p>Acrescentando, com ares devassos:</p>",
+    "<p>—Até apparecer coisa melhor.</p>"
+  ],
+  "paragraphCount": 76,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "70819",
+    "url": "https://www.gutenberg.org/ebooks/70819",
+    "edition": "Contos. Porto e Braga, Ernesto Chardron, editor, 1881.",
+    "transcriptionCredits": "Rita Farinha e Online Distributed Proofreading Team, a partir de digitalizações do Google Books.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/70819/pg70819-images.html#Dois_Primos"
+  },
+  "downloads": {
+    "pdf": {
+      "filename": "Dois_primos_Fialho_de_Almeida.pdf",
+      "bytes": 1267207,
+      "sha256": "26693e19848f607240e8631b01e11a6dabf9611c8214f14c90f66846271ec874"
+    },
+    "epub": {
+      "filename": "Dois_primos_Fialho_de_Almeida.epub",
+      "bytes": 1410326,
+      "sha256": "23cc53c5ed2364fc0fecbaaa60895f7888b9f5f04007c60c2ba9b44d75601c6d"
+    }
+  },
+  "contents": [],
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "releaseTag": "classicos-dois-primos-um-livro-um-conto-20261209",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-dois-primos-um-livro-um-conto-20261209/",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "wordCount": 3383,
+  "description": "Conto em português. Edição-fonte: Contos. Porto e Braga, Ernesto Chardron, editor, 1881. Grafia da transcrição do Project Gutenberg preservada.",
+  "shareDescription": "Um conto de Fialho de Almeida. Leitura online e download gratuito em PDF e EPUB.",
+  "audioTheme": {
+    "accent": "#573724",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635248",
+    "border": "#cfbfb6",
+    "track": "#d4b9a9"
+  }
+}

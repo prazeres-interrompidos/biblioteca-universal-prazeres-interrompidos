@@ -1,0 +1,72 @@
+{
+  "id": "a-chinela-turca",
+  "title": "A chinela turca",
+  "author": "Machado de Assis",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "57001",
+    "url": "https://www.gutenberg.org/ebooks/57001",
+    "edition": "Papeis Avulsos. Rio de Janeiro, Lombaerts & C., 1882.",
+    "transcriptionCredits": "Laura Natal Rodrigues e Marc D’Hooghe (Free Literature), a partir de imagens da Biblioteca Brasiliana Guita e José Mindlin.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/57001/pg57001-images.html#A_CHINELA_TURCA"
+  },
+  "rights": {
+    "Portugal": "CDADC, artigo 31.º. Decorreram mais de 70 anos após a morte dos autores destes textos originais portugueses. As edições históricas aqui utilizadas foram tornadas públicas em 1881, 1882 e 1898.",
+    "fontesPortugal": [
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "https://adbja.dglab.gov.pt/registo-de-batismo-de-fialho-de-almeida/",
+      "https://www.gutenberg.org/ebooks/27155",
+      "https://www.gutenberg.org/ebooks/57001",
+      "https://www.gutenberg.org/browse/languages/pt"
+    ],
+    "EUA": "Verificação da edição impressa e da declaração de domínio público nos EUA em cada ficha Gutenberg.",
+    "materiais": {
+      "texto": "Transcrição da edição histórica. Conservam-se a nota do autor em A chinela turca e as quatro partes de D. Benedicta. As iniciais ilustradas de Ana de Castro Osório são reproduzidas como letras. Não se reproduzem imagens das edições-fonte.",
+      "arte": "Doze ilustrações criadas com inteligência artificial para estas provas. Composição gráfica do projeto. Crédito independente do texto.",
+      "notas": "Legendas contemporâneas preparadas para apreciação editorial.",
+      "tipos": "Noto, licença SIL Open Font License 1.1.",
+      "leitor": "Modelo da coleção, StPageFlip, licença MIT."
+    },
+    "dataVerificacao": "2026-12-09",
+    "edicao": {
+      "titulo": "A chinela turca",
+      "autor": "Machado de Assis",
+      "genero": "Conto",
+      "colecao": "Contos",
+      "edicao": "Papeis Avulsos. Rio de Janeiro, Lombaerts & C., 1882.",
+      "transcricao": "Laura Natal Rodrigues e Marc D’Hooghe (Free Literature), a partir de imagens da Biblioteca Brasiliana Guita e José Mindlin.",
+      "fonte": "https://www.gutenberg.org/ebooks/57001",
+      "html": "https://www.gutenberg.org/cache/epub/57001/pg57001-images.html#A_CHINELA_TURCA",
+      "fonteSha256": "ca2d1dc5dbaa297f2e1b6ce9d01310b4c6064c62287c11c776751c278fd4453a",
+      "anoMorteAutor": 1908,
+      "contributosHistoricos": "Texto do autor em português.",
+      "Portugal": "Texto original em domínio público em Portugal.",
+      "EUA": "Domínio público confirmado na ficha Gutenberg; edição publicada antes de 1931.",
+      "dataGutenberg": "2018-04-19",
+      "paragrafos": 98,
+      "paginasPDF": 22,
+      "capas": "A capa mostra a chinela tal como o suposto agente a descreve a Duarte, ornada de diamantes. Mais tarde, o velho desfaz essa versão. Na contracapa, o major Lopo Alves lê-lhe o seu drama, enquanto a noite do baile se escoa."
+    }
+  },
+  "sourceTextSha256": "3b759a0eb2092a8a6fd3448db441cb7e75b4d80ae41b31e2db6d49b1821dec5e",
+  "coverSha256": "d5e615ad9ebeba91060f5672c0c2b3a60df172dd134ed7d61936ed0cf86d5896",
+  "backSha256": "4787dc723c6aceed15fe3357c0a25accde48150705797be8f714df270e6f1652",
+  "coverRationale": "A capa mostra a chinela tal como o suposto agente a descreve a Duarte, ornada de diamantes. Mais tarde, o velho desfaz essa versão. Na contracapa, o major Lopo Alves lê-lhe o seu drama, enquanto a noite do baile se escoa.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 22,
+  "wordCount": 3540,
+  "downloads": {
+    "pdf": {
+      "filename": "A_chinela_turca_Machado_de_Assis.pdf",
+      "bytes": 1237670,
+      "sha256": "86a722a67288b6a67fe68470bdb8d9df51eacfd1647367de5488426800e56693"
+    },
+    "epub": {
+      "filename": "A_chinela_turca_Machado_de_Assis.epub",
+      "bytes": 1365362,
+      "sha256": "479d617465203fad1498a31818b8f64583702798dd8b04b395fbc2c446c64d2e"
+    }
+  }
+}

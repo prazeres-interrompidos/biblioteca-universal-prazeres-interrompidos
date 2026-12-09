@@ -1,0 +1,72 @@
+{
+  "id": "dois-primos",
+  "title": "Dois primos",
+  "author": "Fialho de Almeida",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "70819",
+    "url": "https://www.gutenberg.org/ebooks/70819",
+    "edition": "Contos. Porto e Braga, Ernesto Chardron, editor, 1881.",
+    "transcriptionCredits": "Rita Farinha e Online Distributed Proofreading Team, a partir de digitalizações do Google Books.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/70819/pg70819-images.html#Dois_Primos"
+  },
+  "rights": {
+    "Portugal": "CDADC, artigo 31.º. Decorreram mais de 70 anos após a morte dos autores destes textos originais portugueses. As edições históricas aqui utilizadas foram tornadas públicas em 1881, 1882 e 1898.",
+    "fontesPortugal": [
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "https://adbja.dglab.gov.pt/registo-de-batismo-de-fialho-de-almeida/",
+      "https://www.gutenberg.org/ebooks/27155",
+      "https://www.gutenberg.org/ebooks/57001",
+      "https://www.gutenberg.org/browse/languages/pt"
+    ],
+    "EUA": "Verificação da edição impressa e da declaração de domínio público nos EUA em cada ficha Gutenberg.",
+    "materiais": {
+      "texto": "Transcrição da edição histórica. Conservam-se a nota do autor em A chinela turca e as quatro partes de D. Benedicta. As iniciais ilustradas de Ana de Castro Osório são reproduzidas como letras. Não se reproduzem imagens das edições-fonte.",
+      "arte": "Doze ilustrações criadas com inteligência artificial para estas provas. Composição gráfica do projeto. Crédito independente do texto.",
+      "notas": "Legendas contemporâneas preparadas para apreciação editorial.",
+      "tipos": "Noto, licença SIL Open Font License 1.1.",
+      "leitor": "Modelo da coleção, StPageFlip, licença MIT."
+    },
+    "dataVerificacao": "2026-12-09",
+    "edicao": {
+      "titulo": "Dois primos",
+      "autor": "Fialho de Almeida",
+      "genero": "Conto",
+      "colecao": "Contos",
+      "edicao": "Contos. Porto e Braga, Ernesto Chardron, editor, 1881.",
+      "transcricao": "Rita Farinha e Online Distributed Proofreading Team, a partir de digitalizações do Google Books.",
+      "fonte": "https://www.gutenberg.org/ebooks/70819",
+      "html": "https://www.gutenberg.org/cache/epub/70819/pg70819-images.html#Dois_Primos",
+      "fonteSha256": "85d7b11efd2c91f9fa2da72167a483b2f82ee461e1f5ce7f9f91590e7db3dc81",
+      "anoMorteAutor": 1911,
+      "contributosHistoricos": "Texto do autor em português.",
+      "Portugal": "Texto original em domínio público em Portugal.",
+      "EUA": "Domínio público confirmado na ficha Gutenberg; edição publicada antes de 1931.",
+      "dataGutenberg": "2023-05-20",
+      "paragrafos": 76,
+      "paginasPDF": 21,
+      "capas": "O encontro entre a actriz Albertina e o primo Jorge ocupa a capa. Na contracapa, a carta que a mãe de Albertina envia a Jorge começa a arder."
+    }
+  },
+  "sourceTextSha256": "08e46a9147882ae9ba34af8bf1f944592e043358fa8e7ee0e3552800d709c84d",
+  "coverSha256": "cd8af87575c78bbbca815679617152f8a1ed7c090348a8d26f4a17d0165d9da8",
+  "backSha256": "73c84ffb4ac96c2d02571484918e182d765d5b1055150e129ef76ebd1bc8a950",
+  "coverRationale": "O encontro entre a actriz Albertina e o primo Jorge ocupa a capa. Na contracapa, a carta que a mãe de Albertina envia a Jorge começa a arder.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 21,
+  "wordCount": 3383,
+  "downloads": {
+    "pdf": {
+      "filename": "Dois_primos_Fialho_de_Almeida.pdf",
+      "bytes": 1267207,
+      "sha256": "26693e19848f607240e8631b01e11a6dabf9611c8214f14c90f66846271ec874"
+    },
+    "epub": {
+      "filename": "Dois_primos_Fialho_de_Almeida.epub",
+      "bytes": 1410326,
+      "sha256": "23cc53c5ed2364fc0fecbaaa60895f7888b9f5f04007c60c2ba9b44d75601c6d"
+    }
+  }
+}

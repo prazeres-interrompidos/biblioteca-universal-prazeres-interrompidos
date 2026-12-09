@@ -1,0 +1,72 @@
+{
+  "id": "tio-barreiros",
+  "title": "Tio Barreiros",
+  "author": "Ana de Castro Osório",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "27155",
+    "url": "https://www.gutenberg.org/ebooks/27155",
+    "edition": "Infelizes (Historias vividas). Lisboa, Empreza Litteraria Lisbonense, Libanio & Cunha, 1898.",
+    "transcriptionCredits": "Pedro Saborano e Online Distributed Proofreading Team, a partir de digitalizações do Google Print.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/27155/pg27155-images.html#SECTION00210000000000000000"
+  },
+  "rights": {
+    "Portugal": "CDADC, artigo 31.º. Decorreram mais de 70 anos após a morte dos autores destes textos originais portugueses. As edições históricas aqui utilizadas foram tornadas públicas em 1881, 1882 e 1898.",
+    "fontesPortugal": [
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "https://adbja.dglab.gov.pt/registo-de-batismo-de-fialho-de-almeida/",
+      "https://www.gutenberg.org/ebooks/27155",
+      "https://www.gutenberg.org/ebooks/57001",
+      "https://www.gutenberg.org/browse/languages/pt"
+    ],
+    "EUA": "Verificação da edição impressa e da declaração de domínio público nos EUA em cada ficha Gutenberg.",
+    "materiais": {
+      "texto": "Transcrição da edição histórica. Conservam-se a nota do autor em A chinela turca e as quatro partes de D. Benedicta. As iniciais ilustradas de Ana de Castro Osório são reproduzidas como letras. Não se reproduzem imagens das edições-fonte.",
+      "arte": "Doze ilustrações criadas com inteligência artificial para estas provas. Composição gráfica do projeto. Crédito independente do texto.",
+      "notas": "Legendas contemporâneas preparadas para apreciação editorial.",
+      "tipos": "Noto, licença SIL Open Font License 1.1.",
+      "leitor": "Modelo da coleção, StPageFlip, licença MIT."
+    },
+    "dataVerificacao": "2026-12-09",
+    "edicao": {
+      "titulo": "Tio Barreiros",
+      "autor": "Ana de Castro Osório",
+      "genero": "Conto",
+      "colecao": "Contos",
+      "edicao": "Infelizes (Historias vividas). Lisboa, Empreza Litteraria Lisbonense, Libanio & Cunha, 1898.",
+      "transcricao": "Pedro Saborano e Online Distributed Proofreading Team, a partir de digitalizações do Google Print.",
+      "fonte": "https://www.gutenberg.org/ebooks/27155",
+      "html": "https://www.gutenberg.org/cache/epub/27155/pg27155-images.html#SECTION00210000000000000000",
+      "fonteSha256": "cb1bba29f34e52f932164b57121fc850d7c2ad6dc6bce9ff206ee8478b3cfdfb",
+      "anoMorteAutor": 1935,
+      "contributosHistoricos": "Texto do autor em português.",
+      "Portugal": "Texto original em domínio público em Portugal.",
+      "EUA": "Domínio público confirmado na ficha Gutenberg; edição publicada antes de 1931.",
+      "dataGutenberg": "2008-11-04",
+      "paragrafos": 35,
+      "paginasPDF": 10,
+      "capas": "O velho Barreiros leva a menina pela horta, à sombra da parreira. Na contracapa, atravessa o pátio para ir reclamar ao correio o jornal dela, seguido das aves de capoeira."
+    }
+  },
+  "sourceTextSha256": "d5d53ce64676be20133ff5f7fc49c15d92958994335e56a5ffdef40780b3a21a",
+  "coverSha256": "0b965fea8a9941efe0e1bb7eb85f4e712e9982ba095561891792f5af76cf996a",
+  "backSha256": "7d9536497882840d7afd19c3762e9bc26cbb7ae324a1bbb7d88294ef9de6f519",
+  "coverRationale": "O velho Barreiros leva a menina pela horta, à sombra da parreira. Na contracapa, atravessa o pátio para ir reclamar ao correio o jornal dela, seguido das aves de capoeira.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 10,
+  "wordCount": 1064,
+  "downloads": {
+    "pdf": {
+      "filename": "Tio_Barreiros_Ana_de_Castro_Osorio.pdf",
+      "bytes": 1558472,
+      "sha256": "165f0035633a1790b2b417de5a2c180a0f56fe45bc0e3de73d846cefaed1906d"
+    },
+    "epub": {
+      "filename": "Tio_Barreiros_Ana_de_Castro_Osorio.epub",
+      "bytes": 1762007,
+      "sha256": "96c74a71c821169c3337cef22964c72d805f13a9c7c2b8f885033dbf935e13bd"
+    }
+  }
+}

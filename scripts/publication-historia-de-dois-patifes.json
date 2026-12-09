@@ -1,0 +1,72 @@
+{
+  "id": "historia-de-dois-patifes",
+  "title": "Historia de dois patifes",
+  "author": "Fialho de Almeida",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "70819",
+    "url": "https://www.gutenberg.org/ebooks/70819",
+    "edition": "Contos. Porto e Braga, Ernesto Chardron, editor, 1881.",
+    "transcriptionCredits": "Rita Farinha e Online Distributed Proofreading Team, a partir de digitalizações do Google Books.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/70819/pg70819-images.html#Historia_de_Dois_Patifes"
+  },
+  "rights": {
+    "Portugal": "CDADC, artigo 31.º. Decorreram mais de 70 anos após a morte dos autores destes textos originais portugueses. As edições históricas aqui utilizadas foram tornadas públicas em 1881, 1882 e 1898.",
+    "fontesPortugal": [
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "https://adbja.dglab.gov.pt/registo-de-batismo-de-fialho-de-almeida/",
+      "https://www.gutenberg.org/ebooks/27155",
+      "https://www.gutenberg.org/ebooks/57001",
+      "https://www.gutenberg.org/browse/languages/pt"
+    ],
+    "EUA": "Verificação da edição impressa e da declaração de domínio público nos EUA em cada ficha Gutenberg.",
+    "materiais": {
+      "texto": "Transcrição da edição histórica. Conservam-se a nota do autor em A chinela turca e as quatro partes de D. Benedicta. As iniciais ilustradas de Ana de Castro Osório são reproduzidas como letras. Não se reproduzem imagens das edições-fonte.",
+      "arte": "Doze ilustrações criadas com inteligência artificial para estas provas. Composição gráfica do projeto. Crédito independente do texto.",
+      "notas": "Legendas contemporâneas preparadas para apreciação editorial.",
+      "tipos": "Noto, licença SIL Open Font License 1.1.",
+      "leitor": "Modelo da coleção, StPageFlip, licença MIT."
+    },
+    "dataVerificacao": "2026-12-09",
+    "edicao": {
+      "titulo": "Historia de dois patifes",
+      "autor": "Fialho de Almeida",
+      "genero": "Conto",
+      "colecao": "Contos",
+      "edicao": "Contos. Porto e Braga, Ernesto Chardron, editor, 1881.",
+      "transcricao": "Rita Farinha e Online Distributed Proofreading Team, a partir de digitalizações do Google Books.",
+      "fonte": "https://www.gutenberg.org/ebooks/70819",
+      "html": "https://www.gutenberg.org/cache/epub/70819/pg70819-images.html#Historia_de_Dois_Patifes",
+      "fonteSha256": "85d7b11efd2c91f9fa2da72167a483b2f82ee461e1f5ce7f9f91590e7db3dc81",
+      "anoMorteAutor": 1911,
+      "contributosHistoricos": "Texto do autor em português.",
+      "Portugal": "Texto original em domínio público em Portugal.",
+      "EUA": "Domínio público confirmado na ficha Gutenberg; edição publicada antes de 1931.",
+      "dataGutenberg": "2023-05-20",
+      "paragrafos": 34,
+      "paginasPDF": 20,
+      "capas": "Fernanda observa os dois gatinhos brancos que a tia Consuelo lhe prometeu. Na contracapa, o que resta do chapéu de palha com miosótis conta a história da travessura."
+    }
+  },
+  "sourceTextSha256": "7447e6824d9ffd2af05d25b801b2f5d466a757e83b85683ef214d2f92d8b4790",
+  "coverSha256": "0e12aef3932e82e2c71efb3e5a507ab0771ef78c2c546b1384e1ffbb686494d3",
+  "backSha256": "2170152f33a0e07f7a2e099c2dd3a3253cf8aadcaf24144a7fb52ce6076f9b4e",
+  "coverRationale": "Fernanda observa os dois gatinhos brancos que a tia Consuelo lhe prometeu. Na contracapa, o que resta do chapéu de palha com miosótis conta a história da travessura.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 20,
+  "wordCount": 3455,
+  "downloads": {
+    "pdf": {
+      "filename": "Historia_de_dois_patifes_Fialho_de_Almeida.pdf",
+      "bytes": 1134096,
+      "sha256": "612566751571963eb2be890f7441a70cbe0437847d48a19e6f2076bca2bc6524"
+    },
+    "epub": {
+      "filename": "Historia_de_dois_patifes_Fialho_de_Almeida.epub",
+      "bytes": 1269222,
+      "sha256": "a8f27121efc1b8e36293250eb377b3704828ec14f887ab67d7238c1a46501db5"
+    }
+  }
+}
