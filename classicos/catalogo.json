@@ -1080,6 +1080,36 @@
     }
   },
   {
+    "id": "entre-a-neve",
+    "title": "Entre a neve",
+    "author": "Eça de Queiroz",
+    "collection": "Contos",
+    "pdfPages": 17,
+    "downloads": {
+      "pdf": {
+        "filename": "Entre_a_neve_Eca_de_Queiroz.pdf",
+        "bytes": 1383171,
+        "sha256": "97f528af6dba51592633a23f8007460519ca17cccb4693b1ff13107d5155d680"
+      },
+      "epub": {
+        "filename": "Entre_a_neve_Eca_de_Queiroz.epub",
+        "bytes": 1592564,
+        "sha256": "211eb5374204f3c0166ecac6f64e79fe958c57297330e6e6b25f55cd6e013311"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-entre-a-neve-um-livro-um-conto-20261209/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Prosas Barbaras, edição da Livraria Chardron, Porto, 1903. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#626e80",
+      "background": "#ecf2fa",
+      "text": "#2c323b",
+      "muted": "#485263",
+      "border": "#b6bfcf",
+      "track": "#a9bad4"
+    }
+  },
+  {
     "id": "ex-cathedra",
     "title": "Ex Cathedra",
     "author": "Machado de Assis",
@@ -1462,6 +1492,36 @@
       "muted": "#635348",
       "border": "#cfc0b6",
       "track": "#d4bba9"
+    }
+  },
+  {
+    "id": "memorias-duma-forca",
+    "title": "Memorias d’uma forca",
+    "author": "Eça de Queiroz",
+    "collection": "Contos",
+    "pdfPages": 17,
+    "downloads": {
+      "pdf": {
+        "filename": "Memorias_duma_forca_Eca_de_Queiroz.pdf",
+        "bytes": 1458143,
+        "sha256": "6a0f6d823e949d1d628a9c37809b912906bb400e6d3ea6f1e4ca108031027dc9"
+      },
+      "epub": {
+        "filename": "Memorias_duma_forca_Eca_de_Queiroz.epub",
+        "bytes": 1641992,
+        "sha256": "dc54707076f7c4c1e4607133eaead562f3bfbce18d237e97098971f068ac3c18"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-memorias-duma-forca-um-livro-um-conto-20261209/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Prosas Barbaras, edição da Livraria Chardron, Porto, 1903. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#7f5e38",
+      "background": "#faf4ec",
+      "text": "#3b342c",
+      "muted": "#635748",
+      "border": "#cfc3b6",
+      "track": "#d4c0a9"
     }
   },
   {
@@ -2034,6 +2094,36 @@
       "muted": "#635848",
       "border": "#cfc5b6",
       "track": "#d4c3a9"
+    }
+  },
+  {
+    "id": "o-senhor-diabo",
+    "title": "O Senhor Diabo",
+    "author": "Eça de Queiroz",
+    "collection": "Contos",
+    "pdfPages": 23,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Senhor_Diabo_Eca_de_Queiroz.pdf",
+        "bytes": 1470652,
+        "sha256": "244738f03f62185d376bb776a6c9044aa0c3f279d8da83b9a074160525fda2c9"
+      },
+      "epub": {
+        "filename": "O_Senhor_Diabo_Eca_de_Queiroz.epub",
+        "bytes": 1607965,
+        "sha256": "9d216cdfb6b970fa6c595b2860ee58403d1aeacb281164b2279961c1cce811b8"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-senhor-diabo-um-livro-um-conto-20261209/",
+    "language": "pt",
+    "description": "Conto integral em português, a partir de Prosas Barbaras, edição da Livraria Chardron, Porto, 1903. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#421d1d",
+      "background": "#faecec",
+      "text": "#3b2c2c",
+      "muted": "#634848",
+      "border": "#cfb6b6",
+      "track": "#d4a9a9"
     }
   },
   {
