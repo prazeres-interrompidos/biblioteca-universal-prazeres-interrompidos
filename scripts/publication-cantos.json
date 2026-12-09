@@ -1,0 +1,70 @@
+{
+  "id": "cantos",
+  "title": "Cantos",
+  "author": "Gonçalves Dias",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "74854",
+    "url": "https://www.gutenberg.org/ebooks/74854",
+    "edition": "Cantos. Collecção de poesias. 3.ª edição. Leipzig, F. A. Brockhaus, 1860.",
+    "transcriptionCredits": "Rita Farinha, Laura Natal, Alberto Manuel Brandão Simões e Online Distributed Proofreading Team, a partir de imagens do Google Books.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/74854/pg74854-images.html"
+  },
+  "rights": {
+    "Portugal": "CDADC, artigos 31.º e 37.º. Prazo de 70 anos post mortem, contado desde 1 de janeiro do ano seguinte à morte. Cesário Verde (1886), Silva Pinto (1911), Gonçalves Dias (1864, também tradutor) e Alexandre Herculano (1877): prazos expirados.",
+    "fontesPortugal": [
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "https://literaturabrasileira.ufsc.br/autores?id=17970",
+      "https://doi.org/10.5007/2175-7968.2022.e77636",
+      "https://www.gutenberg.org/ebooks/8698",
+      "https://www.gutenberg.org/ebooks/74854"
+    ],
+    "EUA": "Ambas as edições foram publicadas antes de 1931. A ficha de cada transcrição Gutenberg indica Public domain in the USA, incluindo o texto português da edição de Leipzig de 1860.",
+    "materiais": {
+      "texto": "Poemas, prólogos, notas históricas, citações e traduções mantidos a partir das edições de 1887 e 1860. Índices recompostos.",
+      "arte": "Quatro ilustrações criadas com inteligência artificial para as edições, com composição original de Prazeres Interrompidos. Nenhuma estampa da edição-fonte reutilizada.",
+      "leitor": "StPageFlip, licença MIT.",
+      "fontes": "Noto, SIL Open Font License."
+    },
+    "dataVerificacao": "2026-12-09",
+    "edicao": {
+      "titulo": "Cantos",
+      "autor": "Gonçalves Dias",
+      "genero": "Poesia",
+      "colecao": "Poesia",
+      "edicao": "Cantos. Collecção de poesias. 3.ª edição. Leipzig, F. A. Brockhaus, 1860.",
+      "transcricao": "Rita Farinha, Laura Natal, Alberto Manuel Brandão Simões e Online Distributed Proofreading Team, a partir de imagens do Google Books.",
+      "fonte": "https://www.gutenberg.org/ebooks/74854",
+      "html": "https://www.gutenberg.org/cache/epub/74854/pg74854-images.html",
+      "fonteSha256": "61e74b500bb71a713277385bbd64adf48e5e0094f0353b01548f70ad4c2e942f",
+      "anoMorteAutor": 1864,
+      "dataGutenberg": "2024-12-07",
+      "colaboradores": "Alexandre Herculano (1810–1877), autor de Futuro litterario de Portugal e do Brazil. Gonçalves Dias (1823–1864), tradutor de A morte é vária, A queda de Satanaz e Canção de Bug-Jargal; Protesto vem identificado como imitação.",
+      "conteudo": "Inclui o artigo de Alexandre Herculano e as notas de Gonçalves Dias. As traduções em verso de Gonçalves Dias estão em domínio público em Portugal.",
+      "paragrafos": 2570,
+      "paginasPDF": 474,
+      "capas": "As palmeiras e o sabiá da Canção do Exilio e o leito sob a mangueira à espera de Jatyr, em Leito de folhas verdes."
+    }
+  },
+  "sourceTextSha256": "82cc99e2a6dbc366706d20e4723216557ab034e504e1cc71bc089559261a1d1b",
+  "coverSha256": "c21853df0c31d944194150a14ec7158008f38c54915ebf422f370f30b5240e63",
+  "backSha256": "9fd1c95bee56061bc03862c5636ae51e0f8fafae6189ab7cd823518cf389e5f0",
+  "coverRationale": "As palmeiras e o sabiá da Canção do Exilio e o leito sob a mangueira à espera de Jatyr, em Leito de folhas verdes.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 474,
+  "wordCount": 72986,
+  "downloads": {
+    "pdf": {
+      "filename": "Cantos_Goncalves_Dias.pdf",
+      "bytes": 2154411,
+      "sha256": "097180a71710b3aa6bba2ec008ff50b6fe910cbe5128adaa436d808a39c68d9d"
+    },
+    "epub": {
+      "filename": "Cantos_Goncalves_Dias.epub",
+      "bytes": 1437995,
+      "sha256": "a87c51025a213b23ae8ce75f6ee8df13cbb7d7bfa62a74eb9af10ea258709312"
+    }
+  }
+}

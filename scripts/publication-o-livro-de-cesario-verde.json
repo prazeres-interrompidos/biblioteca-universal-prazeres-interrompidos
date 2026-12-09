@@ -1,0 +1,70 @@
+{
+  "id": "o-livro-de-cesario-verde",
+  "title": "O Livro de Cesario Verde",
+  "author": "Cesário Verde",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "8698",
+    "url": "https://www.gutenberg.org/ebooks/8698",
+    "edition": "O Livro de Cesario Verde. Recolha póstuma organizada por Silva Pinto, 1887.",
+    "transcriptionCredits": "João Miguel Neves, a partir de imagens da Biblioteca Nacional de Portugal.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/8698/pg8698-images.html"
+  },
+  "rights": {
+    "Portugal": "CDADC, artigos 31.º e 37.º. Prazo de 70 anos post mortem, contado desde 1 de janeiro do ano seguinte à morte. Cesário Verde (1886), Silva Pinto (1911), Gonçalves Dias (1864, também tradutor) e Alexandre Herculano (1877): prazos expirados.",
+    "fontesPortugal": [
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "https://literaturabrasileira.ufsc.br/autores?id=17970",
+      "https://doi.org/10.5007/2175-7968.2022.e77636",
+      "https://www.gutenberg.org/ebooks/8698",
+      "https://www.gutenberg.org/ebooks/74854"
+    ],
+    "EUA": "Ambas as edições foram publicadas antes de 1931. A ficha de cada transcrição Gutenberg indica Public domain in the USA, incluindo o texto português da edição de Leipzig de 1860.",
+    "materiais": {
+      "texto": "Poemas, prólogos, notas históricas, citações e traduções mantidos a partir das edições de 1887 e 1860. Índices recompostos.",
+      "arte": "Quatro ilustrações criadas com inteligência artificial para as edições, com composição original de Prazeres Interrompidos. Nenhuma estampa da edição-fonte reutilizada.",
+      "leitor": "StPageFlip, licença MIT.",
+      "fontes": "Noto, SIL Open Font License."
+    },
+    "dataVerificacao": "2026-12-09",
+    "edicao": {
+      "titulo": "O Livro de Cesario Verde",
+      "autor": "Cesário Verde",
+      "genero": "Poesia",
+      "colecao": "Poesia",
+      "edicao": "O Livro de Cesario Verde. Recolha póstuma organizada por Silva Pinto, 1887.",
+      "transcricao": "João Miguel Neves, a partir de imagens da Biblioteca Nacional de Portugal.",
+      "fonte": "https://www.gutenberg.org/ebooks/8698",
+      "html": "https://www.gutenberg.org/cache/epub/8698/pg8698-images.html",
+      "fonteSha256": "b522b80be344c1b2f17ac57b86dfb015258c14cb5b1410259ec29d92b20db1a6",
+      "anoMorteAutor": 1886,
+      "dataGutenberg": "2005-08-01",
+      "colaboradores": "Silva Pinto (1848–1911), compilador e autor do prefácio e notas.",
+      "conteudo": "Organização, prefácio e notas de Silva Pinto.",
+      "paragrafos": 600,
+      "paginasPDF": 86,
+      "capas": "As varinas de O Sentimento d’um Occidental e a giga de hortaliças de N’um bairro moderno."
+    }
+  },
+  "sourceTextSha256": "8a78159ced50f715e2616dfbecc9b1a2ca00ecca3ee2b1b823eea713730773ff",
+  "coverSha256": "8fdb02b81daefbac2f1172c889d5675602c41ab57ad96a4b89af7102b142cb95",
+  "backSha256": "9e59e61eeaac432415f1e99f7e65768ebf2102f424b31730dd8650819f406549",
+  "coverRationale": "As varinas de O Sentimento d’um Occidental e a giga de hortaliças de N’um bairro moderno.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 86,
+  "wordCount": 14281,
+  "downloads": {
+    "pdf": {
+      "filename": "O_Livro_de_Cesario_Verde_Cesario_Verde.pdf",
+      "bytes": 1832402,
+      "sha256": "859e1ae800a14a00190a5f5c0f20559308fad268f3c9d591dcb79d328b0ddfad"
+    },
+    "epub": {
+      "filename": "O_Livro_de_Cesario_Verde_Cesario_Verde.epub",
+      "bytes": 1508316,
+      "sha256": "46774d2dd807bfc52b8827ef2f0c8443b52b9ebd2ad962dd0c56dbbac9c2a0d6"
+    }
+  }
+}
