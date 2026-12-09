@@ -2241,6 +2241,36 @@
     }
   },
   {
+    "id": "o-atheneu",
+    "title": "O Atheneu",
+    "author": "Raul Pompeia",
+    "collection": "Romances",
+    "pdfPages": 300,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Atheneu_Raul_Pompeia.pdf",
+        "bytes": 1951598,
+        "sha256": "c31ab2f9a19d513121e815adcff1b4571d6a30437223cef408ca981b083f48f7"
+      },
+      "epub": {
+        "filename": "O_Atheneu_Raul_Pompeia.epub",
+        "bytes": 1413387,
+        "sha256": "e3cd5dfe29a622d8e03db6b0329a743e6ae8ee7e634ccadcd59d5d61969ea910"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-atheneu-20261209/",
+    "language": "pt-BR",
+    "description": "Romance em português. Edição-fonte: O Atheneu (Chronica de saudades). 2.ª edição definitiva. Rio de Janeiro, Francisco Alves & Cia., sem data no rosto. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#4d2b21",
+      "background": "#faefec",
+      "text": "#3b2f2c",
+      "muted": "#634e48",
+      "border": "#cfbbb6",
+      "track": "#d4b3a9"
+    }
+  },
+  {
     "id": "o-cortico",
     "title": "O Cortiço",
     "author": "Aluísio Azevedo",
@@ -2855,6 +2885,36 @@
       "muted": "#485f63",
       "border": "#b6cacf",
       "track": "#a9cdd4"
+    }
+  },
+  {
+    "id": "os-meus-amores",
+    "title": "Os meus amores",
+    "author": "Trindade Coelho",
+    "collection": "Contos",
+    "pdfPages": 207,
+    "downloads": {
+      "pdf": {
+        "filename": "Os_meus_amores_Trindade_Coelho.pdf",
+        "bytes": 2046750,
+        "sha256": "03f573ca6b67156266f78858e484247de27347361d82cdafd9acfbe9c92b2041"
+      },
+      "epub": {
+        "filename": "Os_meus_amores_Trindade_Coelho.epub",
+        "bytes": 1592721,
+        "sha256": "cf32bbc5ce9b9348b9e2619e06767c77250ad04ba1df4249541939e8a287a114"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-os-meus-amores-20261209/",
+    "language": "pt-PT",
+    "description": "Contos e balladas em português. Edição-fonte: Os meus amores (Contos e Balladas). 2.ª edição. Lisboa, Livraria de Antonio Maria Pereira, 1894. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#35261b",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
     }
   },
   {
