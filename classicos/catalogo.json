@@ -819,6 +819,36 @@
     }
   },
   {
+    "id": "cantos",
+    "title": "Cantos",
+    "author": "Gonçalves Dias",
+    "collection": "Poesia",
+    "pdfPages": 474,
+    "downloads": {
+      "pdf": {
+        "filename": "Cantos_Goncalves_Dias.pdf",
+        "bytes": 2154411,
+        "sha256": "097180a71710b3aa6bba2ec008ff50b6fe910cbe5128adaa436d808a39c68d9d"
+      },
+      "epub": {
+        "filename": "Cantos_Goncalves_Dias.epub",
+        "bytes": 1437995,
+        "sha256": "a87c51025a213b23ae8ce75f6ee8df13cbb7d7bfa62a74eb9af10ea258709312"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-cantos-20261209/",
+    "language": "pt-BR",
+    "description": "Poesia em português. Edição-fonte: Cantos. Collecção de poesias. 3.ª edição. Leipzig, F. A. Brockhaus, 1860. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#3d3210",
+      "background": "#faf7ec",
+      "text": "#3b372c",
+      "muted": "#635d48",
+      "border": "#cfc8b6",
+      "track": "#d4c9a9"
+    }
+  },
+  {
     "id": "capitulo-dos-chapeos",
     "title": "Capitulo dos Chapéos",
     "author": "Machado de Assis",
@@ -2473,6 +2503,36 @@
       "muted": "#635348",
       "border": "#cfc0b6",
       "track": "#d4bba9"
+    }
+  },
+  {
+    "id": "o-livro-de-cesario-verde",
+    "title": "O Livro de Cesario Verde",
+    "author": "Cesário Verde",
+    "collection": "Poesia",
+    "pdfPages": 86,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Livro_de_Cesario_Verde_Cesario_Verde.pdf",
+        "bytes": 1832402,
+        "sha256": "859e1ae800a14a00190a5f5c0f20559308fad268f3c9d591dcb79d328b0ddfad"
+      },
+      "epub": {
+        "filename": "O_Livro_de_Cesario_Verde_Cesario_Verde.epub",
+        "bytes": 1508316,
+        "sha256": "46774d2dd807bfc52b8827ef2f0c8443b52b9ebd2ad962dd0c56dbbac9c2a0d6"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-livro-de-cesario-verde-20261209/",
+    "language": "pt-PT",
+    "description": "Poesia em português. Edição-fonte: O Livro de Cesario Verde. Recolha póstuma organizada por Silva Pinto, 1887. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#523027",
+      "background": "#faefec",
+      "text": "#3b2f2c",
+      "muted": "#634d48",
+      "border": "#cfbbb6",
+      "track": "#d4b2a9"
     }
   },
   {
