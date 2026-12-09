@@ -1,0 +1,69 @@
+{
+  "id": "o-atheneu",
+  "title": "O Atheneu",
+  "author": "Raul Pompeia",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "68541",
+    "url": "https://www.gutenberg.org/ebooks/68541",
+    "edition": "O Atheneu (Chronica de saudades). 2.ª edição definitiva. Rio de Janeiro, Francisco Alves & Cia., sem data no rosto.",
+    "transcriptionCredits": "Laura Natal Rodrigues, a partir de imagens da Biblioteca Brasiliana da Universidade de São Paulo.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/68541/pg68541-images.html"
+  },
+  "rights": {
+    "Portugal": "CDADC, arts. 31.º e 33.º. Trindade Coelho morreu em 1908, Raul Pompeia em 1895 e o poeta Luís Osório em 1900. Prazo geral de 70 anos post mortem expirado. A nota editorial sem assinatura individual foi publicada em 1894, há mais de 70 anos.",
+    "fontesPortugal": [
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475",
+      "https://www.infopedia.pt/artigos/$luis-osorio",
+      "https://www.gutenberg.org/ebooks/17503",
+      "https://www.gutenberg.org/ebooks/68541",
+      "https://www.brasiliana.usp.br/handle/bbm/4999"
+    ],
+    "EUA": "Os meus amores: edição usada de 1894. O Atheneu: primeira publicação de 1888; edição-fonte póstuma sem data no rosto, baseada nos originais e desenhos deixados pelo autor. Fichas Gutenberg dos dois textos declaram Public domain in the USA.",
+    "materiais": {
+      "texto": "Originais em português, sem tradução. Os meus amores inclui o soneto de Luiz Osorio, dedicatórias, os 13 textos do índice e a nota do editor; não se reproduz o apêndice histórico de crítica de terceiros. O Atheneu inclui os doze capítulos do romance. Índices recompostos.",
+      "arte": "Quatro ilustrações originais criadas com inteligência artificial para estas edições, aprovadas em 9 de dezembro de 2026. Composição gráfica de Prazeres Interrompidos. Não reproduzidas as imagens das fontes.",
+      "leitor": "StPageFlip, licença MIT.",
+      "fontes": "Noto, SIL Open Font License."
+    },
+    "dataVerificacao": "2026-12-09",
+    "edicao": {
+      "titulo": "O Atheneu",
+      "autor": "Raul Pompeia",
+      "genero": "Romance",
+      "colecao": "Romances",
+      "edicao": "O Atheneu (Chronica de saudades). 2.ª edição definitiva. Rio de Janeiro, Francisco Alves & Cia., sem data no rosto.",
+      "transcricao": "Laura Natal Rodrigues, a partir de imagens da Biblioteca Brasiliana da Universidade de São Paulo.",
+      "fonte": "https://www.gutenberg.org/ebooks/68541",
+      "html": "https://www.gutenberg.org/cache/epub/68541/pg68541-images.html",
+      "fonteSha256": "96f04235ac2838bebd20dead8337566700e232ccc8cbe126401293a8caabf062",
+      "anoMorteAutor": 1895,
+      "dataGutenberg": "2022-07-17",
+      "conteudo": "Texto dos doze capítulos. As ilustrações interiores da edição histórica podem consultar-se na fonte digital.",
+      "paragrafos": 1116,
+      "paginasPDF": 300,
+      "capas": "Sérgio chega com o pai à festa da ginástica, sob as lanternas de papel. Na contracapa, Aristarco está sentado no terraço diante das ruínas do colégio."
+    }
+  },
+  "sourceTextSha256": "079cb07e02630b8293839fd22d60713f4cd180d44ee590ec1bcc613d1be4b60e",
+  "coverSha256": "eac57b0d455fbec38634541483a011e49460a82cd569757da58c3a1058af4ff2",
+  "backSha256": "538bd06b1e97cf9e4090b123da135a00eb6a2b31f56fb055241662a2bc2afe71",
+  "coverRationale": "Sérgio chega com o pai à festa da ginástica, sob as lanternas de papel. Na contracapa, Aristarco está sentado no terraço diante das ruínas do colégio.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 300,
+  "wordCount": 60560,
+  "downloads": {
+    "pdf": {
+      "filename": "O_Atheneu_Raul_Pompeia.pdf",
+      "bytes": 1951598,
+      "sha256": "c31ab2f9a19d513121e815adcff1b4571d6a30437223cef408ca981b083f48f7"
+    },
+    "epub": {
+      "filename": "O_Atheneu_Raul_Pompeia.epub",
+      "bytes": 1413387,
+      "sha256": "e3cd5dfe29a622d8e03db6b0329a743e6ae8ee7e634ccadcd59d5d61969ea910"
+    }
+  }
+}

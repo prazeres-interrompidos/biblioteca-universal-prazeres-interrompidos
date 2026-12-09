@@ -1,0 +1,69 @@
+{
+  "id": "os-meus-amores",
+  "title": "Os meus amores",
+  "author": "Trindade Coelho",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "17503",
+    "url": "https://www.gutenberg.org/ebooks/17503",
+    "edition": "Os meus amores (Contos e Balladas). 2.ª edição. Lisboa, Livraria de Antonio Maria Pereira, 1894.",
+    "transcriptionCredits": "Carla Martins Ramos e Ricardo Diogo. Edição digital revista por Rita Farinha a partir de imagens da Biblioteca Nacional de Portugal.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/17503/pg17503-images.html"
+  },
+  "rights": {
+    "Portugal": "CDADC, arts. 31.º e 33.º. Trindade Coelho morreu em 1908, Raul Pompeia em 1895 e o poeta Luís Osório em 1900. Prazo geral de 70 anos post mortem expirado. A nota editorial sem assinatura individual foi publicada em 1894, há mais de 70 anos.",
+    "fontesPortugal": [
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475",
+      "https://www.infopedia.pt/artigos/$luis-osorio",
+      "https://www.gutenberg.org/ebooks/17503",
+      "https://www.gutenberg.org/ebooks/68541",
+      "https://www.brasiliana.usp.br/handle/bbm/4999"
+    ],
+    "EUA": "Os meus amores: edição usada de 1894. O Atheneu: primeira publicação de 1888; edição-fonte póstuma sem data no rosto, baseada nos originais e desenhos deixados pelo autor. Fichas Gutenberg dos dois textos declaram Public domain in the USA.",
+    "materiais": {
+      "texto": "Originais em português, sem tradução. Os meus amores inclui o soneto de Luiz Osorio, dedicatórias, os 13 textos do índice e a nota do editor; não se reproduz o apêndice histórico de crítica de terceiros. O Atheneu inclui os doze capítulos do romance. Índices recompostos.",
+      "arte": "Quatro ilustrações originais criadas com inteligência artificial para estas edições, aprovadas em 9 de dezembro de 2026. Composição gráfica de Prazeres Interrompidos. Não reproduzidas as imagens das fontes.",
+      "leitor": "StPageFlip, licença MIT.",
+      "fontes": "Noto, SIL Open Font License."
+    },
+    "dataVerificacao": "2026-12-09",
+    "edicao": {
+      "titulo": "Os meus amores",
+      "autor": "Trindade Coelho",
+      "genero": "Contos e balladas",
+      "colecao": "Contos",
+      "edicao": "Os meus amores (Contos e Balladas). 2.ª edição. Lisboa, Livraria de Antonio Maria Pereira, 1894.",
+      "transcricao": "Carla Martins Ramos e Ricardo Diogo. Edição digital revista por Rita Farinha a partir de imagens da Biblioteca Nacional de Portugal.",
+      "fonte": "https://www.gutenberg.org/ebooks/17503",
+      "html": "https://www.gutenberg.org/cache/epub/17503/pg17503-images.html",
+      "fonteSha256": "dcdbcee08ddd99b8708305f360cda384cda1a08fd31cf897cddcfa5b173820b5",
+      "anoMorteAutor": 1908,
+      "dataGutenberg": "2006-01-12",
+      "conteudo": "Inclui os 13 textos do índice, o soneto de abertura de Luiz Osorio e a nota do editor. O apêndice de recortes de imprensa pode consultar-se na fonte digital.",
+      "paragrafos": 1509,
+      "paginasPDF": 207,
+      "capas": "Gonçalo e Rosária atravessam a ponte de três arcos com o rebanho. Na contracapa, Tomé sorri ao jumento Sultão à porta do cortelho."
+    }
+  },
+  "sourceTextSha256": "6c70a5b5b84b2fdfe653829d30c1a1f201f9307a8b3ee5ec730f11ec1990b62d",
+  "coverSha256": "1bbc4420d75def3ee0170b4a64c45b3f316539dfeadad2a04ad285f88f67b87f",
+  "backSha256": "d6dde3e58bc40fcbd4b7791c847694b8d01311413cc610486ac13fca64396b2e",
+  "coverRationale": "Gonçalo e Rosária atravessam a ponte de três arcos com o rebanho. Na contracapa, Tomé sorri ao jumento Sultão à porta do cortelho.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 207,
+  "wordCount": 38620,
+  "downloads": {
+    "pdf": {
+      "filename": "Os_meus_amores_Trindade_Coelho.pdf",
+      "bytes": 2046750,
+      "sha256": "03f573ca6b67156266f78858e484247de27347361d82cdafd9acfbe9c92b2041"
+    },
+    "epub": {
+      "filename": "Os_meus_amores_Trindade_Coelho.epub",
+      "bytes": 1592721,
+      "sha256": "cf32bbc5ce9b9348b9e2619e06767c77250ad04ba1df4249541939e8a287a114"
+    }
+  }
+}
