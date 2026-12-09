@@ -999,6 +999,36 @@
     }
   },
   {
+    "id": "como-e-porque-sou-romancista",
+    "title": "Como e porque sou romancista",
+    "author": "José de Alencar",
+    "collection": "Memórias",
+    "pdfPages": 46,
+    "downloads": {
+      "pdf": {
+        "filename": "como_e_porque_sou_romancista.pdf",
+        "bytes": 646171,
+        "sha256": "62f145750abd0b81dcbb28b40af42897c7c2596b102c07936e558000818413ac"
+      },
+      "epub": {
+        "filename": "como_e_porque_sou_romancista.epub",
+        "bytes": 465100,
+        "sha256": "230abc6fb58a3473fc923c66c04554f428f3c0993020b7ba6fecaccc1d7dc839"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-como-e-porque-sou-romancista-20261209/",
+    "language": "pt-BR",
+    "description": "Autobiografia literária em português. Rio de Janeiro, Typ. de G. Leuzinger & Filhos, 1893.",
+    "audioTheme": {
+      "accent": "#55321c",
+      "background": "#faf1ec",
+      "text": "#3b322c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4baa9"
+    }
+  },
+  {
     "id": "consequencias-economicas-da-paz",
     "title": "The Economic Consequences of the Peace",
     "author": "John Maynard Keynes",
@@ -1103,6 +1133,36 @@
     "description": "Conto integral em português, a partir de Historias sem data. Rio de Janeiro: B. L. Garnier, Livreiro-Editor, 1884. Grafia da transcrição do Project Gutenberg preservada.",
     "audioTheme": {
       "accent": "#5d4331",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
+    "id": "contos-e-phantasias",
+    "title": "Contos e Phantasias",
+    "author": "Maria Amália Vaz de Carvalho",
+    "collection": "Contos",
+    "pdfPages": 240,
+    "downloads": {
+      "pdf": {
+        "filename": "contos_e_phantasias.pdf",
+        "bytes": 1335543,
+        "sha256": "5b9531241dcf5bebc4abb4ca9cf5868aca1d71e427cb9d649eae9af5b1395034"
+      },
+      "epub": {
+        "filename": "contos_e_phantasias.epub",
+        "bytes": 630967,
+        "sha256": "431bffca622307b5c787cbd5fc6c9580ef33902502a14c3c37dd2d675af12f1d"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-contos-e-phantasias-20261209/",
+    "language": "pt-PT",
+    "description": "Contos e ensaios em português. 2.ª edição. Lisboa, Parceria Antonio Maria Pereira, 1905.",
+    "audioTheme": {
+      "accent": "#80624e",
       "background": "#faf2ec",
       "text": "#3b322c",
       "muted": "#635348",
@@ -2585,6 +2645,36 @@
     }
   },
   {
+    "id": "o-guarany",
+    "title": "O Guarany",
+    "author": "José de Alencar",
+    "collection": "Romances",
+    "pdfPages": 511,
+    "downloads": {
+      "pdf": {
+        "filename": "o_guarany.pdf",
+        "bytes": 2348446,
+        "sha256": "8b7406319e4e2b81aa69b651940827d6432f45ea4a3c030873e81fcaf2852016"
+      },
+      "epub": {
+        "filename": "o_guarany.epub",
+        "bytes": 923834,
+        "sha256": "8566ae6e39746fff3b47cbd803f57e977479e0e407a8ef954c22be0c71dd73f9"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-guarany-20261209/",
+    "language": "pt-BR",
+    "description": "Romance em português. O Guarany. Romance brazileiro. 5.ª edição, tomos I e II. Rio de Janeiro, B.-L. Garnier, 1883.",
+    "audioTheme": {
+      "accent": "#2e2a1c",
+      "background": "#faf7ec",
+      "text": "#3b372c",
+      "muted": "#635d48",
+      "border": "#cfc9b6",
+      "track": "#d4caa9"
+    }
+  },
+  {
     "id": "o-homem-invisivel",
     "title": "The Invisible Man",
     "author": "H. G. Wells",
@@ -3355,6 +3445,36 @@
     }
   },
   {
+    "id": "so",
+    "title": "Só",
+    "author": "António Nobre",
+    "collection": "Poesia",
+    "pdfPages": 112,
+    "downloads": {
+      "pdf": {
+        "filename": "so.pdf",
+        "bytes": 749097,
+        "sha256": "ef876d042ade68b6645e4a80a7f567e62eee7b2e12cc155c0d48915c7b71e0d2"
+      },
+      "epub": {
+        "filename": "so.epub",
+        "bytes": 487769,
+        "sha256": "169d60220e6cecaa02d88d01660db9a3bd42896893637d71e349854a179b3396"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-so-20261209/",
+    "language": "pt-PT",
+    "description": "Poesia em português. Paris, Léon Vanier, 1892.",
+    "audioTheme": {
+      "accent": "#5d4f48",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
     "id": "sobre-a-amizade",
     "title": "De Amicitia",
     "author": "Marco Túlio Cícero",
@@ -4103,6 +4223,36 @@
       "track": "#d4c2a9"
     },
     "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-um-poeta-lirico-um-livro-um-conto-20261207/"
+  },
+  {
+    "id": "uma-familia-ingleza",
+    "title": "Uma familia ingleza",
+    "author": "Júlio Dinis",
+    "collection": "Romances",
+    "pdfPages": 584,
+    "downloads": {
+      "pdf": {
+        "filename": "uma_familia_ingleza.pdf",
+        "bytes": 2497543,
+        "sha256": "4881b0e092a9cef86beabc98a35130b8052f50b23f4efe338d5358650ee1cc76"
+      },
+      "epub": {
+        "filename": "uma_familia_ingleza.epub",
+        "bytes": 863759,
+        "sha256": "088f778ac2d782f0fb0333e8a935d37370f04cb29808766a9bd7622853f633f3"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-uma-familia-ingleza-20261209/",
+    "language": "pt-PT",
+    "description": "Romance em português. Uma familia ingleza. Scenas da vida do Porto. 3.ª edição. Porto, A. R. da Cruz Coutinho, 1875.",
+    "audioTheme": {
+      "accent": "#3c271b",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4b9a9"
+    }
   },
   {
     "id": "uma-senhora",
