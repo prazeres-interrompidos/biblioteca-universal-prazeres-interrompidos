@@ -1410,6 +1410,36 @@
     }
   },
   {
+    "id": "frei-luiz-de-sousa",
+    "title": "Frei Luiz de Sousa",
+    "author": "Almeida Garrett",
+    "collection": "Teatro",
+    "pdfPages": 95,
+    "downloads": {
+      "pdf": {
+        "filename": "Frei_Luiz_de_Sousa_Almeida_Garrett.pdf",
+        "bytes": 1410184,
+        "sha256": "8af85f10afff8518cdcdfbc83548e5c1208472f4e999fc4aa74b9522f34ab5f2"
+      },
+      "epub": {
+        "filename": "Frei_Luiz_de_Sousa_Almeida_Garrett.epub",
+        "bytes": 1442622,
+        "sha256": "fa43627b2ce81274c63105096d7c8b6001bbac6c8e8cdfd762e6c93f8a30e5a9"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-frei-luiz-de-sousa-20261209/",
+    "language": "pt-PT",
+    "description": "Drama em português. Edição-fonte: Frei Luiz de Sousa. Porto, Escriptorio de Publicações de Ferreira dos Santos, Imprensa Commercial, sem data no rosto. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#80583f",
+      "background": "#faf1ec",
+      "text": "#3b322c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4b9a9"
+    }
+  },
+  {
     "id": "fulano",
     "title": "Fulano",
     "author": "Machado de Assis",
@@ -1661,6 +1691,36 @@
       "muted": "#635848",
       "border": "#cfc4b6",
       "track": "#d4c2a9"
+    }
+  },
+  {
+    "id": "iracema",
+    "title": "Iracema",
+    "author": "José de Alencar",
+    "collection": "Romances",
+    "pdfPages": 149,
+    "downloads": {
+      "pdf": {
+        "filename": "Iracema_Jose_de_Alencar.pdf",
+        "bytes": 1711357,
+        "sha256": "f680bd3a8547316e731325fafb85b64af6d81501f19b3f4cb9020c157f64ebc6"
+      },
+      "epub": {
+        "filename": "Iracema_Jose_de_Alencar.epub",
+        "bytes": 1682883,
+        "sha256": "93dc2ff54f1d329db95dd9442242acad12423dc22caa8ab945e514477b973fdf"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-iracema-20261209/",
+    "language": "pt-BR",
+    "description": "Romance em português. Edição-fonte: Iracema. Lisboa, Companhia Nacional Editora, 1890. Bibliotheca Universal Antiga e Moderna, 13.ª série, n.º 49. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#6f3e1c",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
     }
   },
   {
