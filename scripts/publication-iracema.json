@@ -1,0 +1,68 @@
+{
+  "id": "iracema",
+  "title": "Iracema",
+  "author": "José de Alencar",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "67740",
+    "url": "https://www.gutenberg.org/ebooks/67740",
+    "edition": "Iracema. Lisboa, Companhia Nacional Editora, 1890. Bibliotheca Universal Antiga e Moderna, 13.ª série, n.º 49.",
+    "transcriptionCredits": "Laura Natal Rodrigues, a partir de imagens da HathiTrust Digital Library.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/67740/pg67740-images.html"
+  },
+  "rights": {
+    "Portugal": "CDADC, artigo 31.º. Prazo geral de 70 anos contado a partir da morte do autor já decorrido para os dois originais.",
+    "fontesPortugal": [
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842"
+    ],
+    "EUA": "Verificação da publicação original anterior a 1931 e do estado de domínio público em cada ficha Gutenberg.",
+    "materiais": {
+      "texto": "Textos integrais de Garrett e de Alencar, em português. Excluídos a apreciação anónima apensa à peça, a biografia de terceiro no romance e os retratos históricos.",
+      "notaEditorial": "A data final da carta foi corrigida de 1995 para 1865; cotejo com a edição Câmara dos Deputados, 2013, baseada na primeira, https://cursos.fdr.org.br/pluginfile.php/1171970/mod_page/content/4/ALENCAR_Iracema.pdf.",
+      "arte": "Quatro ilustrações criadas com inteligência artificial para a edição; composição gráfica própria de Prazeres Interrompidos. Crédito independente do texto.",
+      "leitor": "StPageFlip, licença MIT.",
+      "fontes": "Noto, SIL Open Font License."
+    },
+    "dataVerificacao": "2026-12-09",
+    "edicao": {
+      "titulo": "Iracema",
+      "autor": "José de Alencar",
+      "genero": "Romance",
+      "colecao": "Romances",
+      "edicao": "Iracema. Lisboa, Companhia Nacional Editora, 1890. Bibliotheca Universal Antiga e Moderna, 13.ª série, n.º 49.",
+      "transcricao": "Laura Natal Rodrigues, a partir de imagens da HathiTrust Digital Library.",
+      "fonte": "https://www.gutenberg.org/ebooks/67740",
+      "html": "https://www.gutenberg.org/cache/epub/67740/pg67740-images.html",
+      "fonteSha256": "221a2227d6f2b03f21cb755264025b0cac02766112dcb5aea1f5c789ad9354cb",
+      "anoMorteAutor": 1877,
+      "dataGutenberg": "2022-03-30",
+      "Portugal": "Texto original em domínio público em Portugal.",
+      "EUA": "Public domain in the USA, confirmado na ficha Gutenberg do texto português. Os originais foram publicados em 1844 e 1865, respetivamente.",
+      "conteudo": "Inclui dedicatória, prólogo, notas e carta do autor. A notícia biográfica do Diccionario Popular fica fora desta edição.",
+      "paragrafos": 1158,
+      "paginasPDF": 149,
+      "capas": "À beira da lagoa, a jandaia volta a pousar no ombro de Iracema. Na contracapa, a jangada afasta-se da costa do Ceará. O reencontro da mulher com a ave faz par com a imagem de partida que abre o romance."
+    }
+  },
+  "sourceTextSha256": "55f0627cbcac0c2d8ddb6b082fb75800871baa3a56f7dea71ebaf7b5c97d10d5",
+  "coverSha256": "f5a897d345effd749c7ff35a65e03e44c9aa45f0a81ac6c71cd9200c82a6989e",
+  "backSha256": "bbae10cc6b0a4431a492c6f54cf77f77081b03c6051c8029030c9574913bc56d",
+  "coverRationale": "À beira da lagoa, a jandaia volta a pousar no ombro de Iracema. Na contracapa, a jangada afasta-se da costa do Ceará. O reencontro da mulher com a ave faz par com a imagem de partida que abre o romance.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 149,
+  "wordCount": 28665,
+  "downloads": {
+    "pdf": {
+      "filename": "Iracema_Jose_de_Alencar.pdf",
+      "bytes": 1711357,
+      "sha256": "f680bd3a8547316e731325fafb85b64af6d81501f19b3f4cb9020c157f64ebc6"
+    },
+    "epub": {
+      "filename": "Iracema_Jose_de_Alencar.epub",
+      "bytes": 1682883,
+      "sha256": "93dc2ff54f1d329db95dd9442242acad12423dc22caa8ab945e514477b973fdf"
+    }
+  }
+}

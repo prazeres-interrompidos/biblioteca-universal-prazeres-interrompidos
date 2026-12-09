@@ -1,0 +1,68 @@
+{
+  "id": "frei-luiz-de-sousa",
+  "title": "Frei Luiz de Sousa",
+  "author": "Almeida Garrett",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "17591",
+    "url": "https://www.gutenberg.org/ebooks/17591",
+    "edition": "Frei Luiz de Sousa. Porto, Escriptorio de Publicações de Ferreira dos Santos, Imprensa Commercial, sem data no rosto.",
+    "transcriptionCredits": "Rita Farinha e Online Distributed Proofreading Team, a partir de imagens da Biblioteca Nacional de Portugal.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/17591/pg17591-images.html"
+  },
+  "rights": {
+    "Portugal": "CDADC, artigo 31.º. Prazo geral de 70 anos contado a partir da morte do autor já decorrido para os dois originais.",
+    "fontesPortugal": [
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842"
+    ],
+    "EUA": "Verificação da publicação original anterior a 1931 e do estado de domínio público em cada ficha Gutenberg.",
+    "materiais": {
+      "texto": "Textos integrais de Garrett e de Alencar, em português. Excluídos a apreciação anónima apensa à peça, a biografia de terceiro no romance e os retratos históricos.",
+      "notaEditorial": "A data final da carta foi corrigida de 1995 para 1865; cotejo com a edição Câmara dos Deputados, 2013, baseada na primeira, https://cursos.fdr.org.br/pluginfile.php/1171970/mod_page/content/4/ALENCAR_Iracema.pdf.",
+      "arte": "Quatro ilustrações criadas com inteligência artificial para a edição; composição gráfica própria de Prazeres Interrompidos. Crédito independente do texto.",
+      "leitor": "StPageFlip, licença MIT.",
+      "fontes": "Noto, SIL Open Font License."
+    },
+    "dataVerificacao": "2026-12-09",
+    "edicao": {
+      "titulo": "Frei Luiz de Sousa",
+      "autor": "Almeida Garrett",
+      "genero": "Drama",
+      "colecao": "Teatro",
+      "edicao": "Frei Luiz de Sousa. Porto, Escriptorio de Publicações de Ferreira dos Santos, Imprensa Commercial, sem data no rosto.",
+      "transcricao": "Rita Farinha e Online Distributed Proofreading Team, a partir de imagens da Biblioteca Nacional de Portugal.",
+      "fonte": "https://www.gutenberg.org/ebooks/17591",
+      "html": "https://www.gutenberg.org/cache/epub/17591/pg17591-images.html",
+      "fonteSha256": "8faaee8c244d6fbea5de21acf6accfe201d5070ffca4eaa52fff45dd8331f057",
+      "anoMorteAutor": 1854,
+      "dataGutenberg": "2006-01-23",
+      "Portugal": "Texto original em domínio público em Portugal.",
+      "EUA": "Public domain in the USA, confirmado na ficha Gutenberg do texto português. Os originais foram publicados em 1844 e 1865, respetivamente.",
+      "conteudo": "Texto integral do drama. A nota de apreciação anónima da edição-fonte fica fora desta edição.",
+      "paragrafos": 647,
+      "paginasPDF": 95,
+      "capas": "Madalena deixa cair a leitura e cruza as mãos sobre o livro aberto. Na contracapa, o Romeiro aponta com o bordão para o retrato de D. João de Portugal. Os dois gestos vêm das indicações de cena de Garrett."
+    }
+  },
+  "sourceTextSha256": "f8aebe7e72f8e00f09f1728a7256e17983010c4714795c6b7d14d6c854e56261",
+  "coverSha256": "485a293765cf4cc15b1827fb3a7d00711edc3db92f1a5df8d74e3f4b479cc573",
+  "backSha256": "dff4797219b0483bf1cd1d6a569d3ce8c84c69b74194d9de3b2e969ccc0b6fee",
+  "coverRationale": "Madalena deixa cair a leitura e cruza as mãos sobre o livro aberto. Na contracapa, o Romeiro aponta com o bordão para o retrato de D. João de Portugal. Os dois gestos vêm das indicações de cena de Garrett.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 95,
+  "wordCount": 17486,
+  "downloads": {
+    "pdf": {
+      "filename": "Frei_Luiz_de_Sousa_Almeida_Garrett.pdf",
+      "bytes": 1410184,
+      "sha256": "8af85f10afff8518cdcdfbc83548e5c1208472f4e999fc4aa74b9522f34ab5f2"
+    },
+    "epub": {
+      "filename": "Frei_Luiz_de_Sousa_Almeida_Garrett.epub",
+      "bytes": 1442622,
+      "sha256": "fa43627b2ce81274c63105096d7c8b6001bbac6c8e8cdfd762e6c93f8a30e5a9"
+    }
+  }
+}
