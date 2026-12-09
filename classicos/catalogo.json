@@ -180,6 +180,36 @@
     }
   },
   {
+    "id": "a-escrava-isaura",
+    "title": "A Escrava Isaura",
+    "author": "Bernardo Guimarães",
+    "collection": "Romances",
+    "pdfPages": 252,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Escrava_Isaura_Bernardo_Guimaraes.pdf",
+        "bytes": 1687706,
+        "sha256": "4303d4cf2f409e1f4038974ee8c4a37a4038b5b2ac14573c5210af1249e8d47f"
+      },
+      "epub": {
+        "filename": "A_Escrava_Isaura_Bernardo_Guimaraes.epub",
+        "bytes": 1254813,
+        "sha256": "5722f41b5cab4c5dcf3120d365e716ae6cc54251f00a3c99d7325b7de3016c0e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-escrava-isaura-20261209/",
+    "language": "pt-BR",
+    "description": "Romance em português. Edição-fonte: A Escrava Isaura. Rio de Janeiro, B. L. Garnier, 1875. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#805b42",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4baa9"
+    }
+  },
+  {
     "id": "a-estepe",
     "title": "The Steppe",
     "author": "Anton Tchékhov",
@@ -603,6 +633,36 @@
       "muted": "#635848",
       "border": "#cfc4b6",
       "track": "#d4c2a9"
+    }
+  },
+  {
+    "id": "amor-de-perdicao",
+    "title": "Amor de Perdição",
+    "author": "Camilo Castelo Branco",
+    "collection": "Romances",
+    "pdfPages": 244,
+    "downloads": {
+      "pdf": {
+        "filename": "Amor_de_Perdicao_Camilo_Castelo_Branco.pdf",
+        "bytes": 1715343,
+        "sha256": "139038c6719c1077bb1b84c283d7cc660d8a1e225a2d5aed4b4e28337b2479e6"
+      },
+      "epub": {
+        "filename": "Amor_de_Perdicao_Camilo_Castelo_Branco.epub",
+        "bytes": 1219183,
+        "sha256": "684fb384c94d188b0df5480930ce8cec6f9690d72c7a2915b7800a07ee85e95e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-amor-de-perdicao-20261209/",
+    "language": "pt-PT",
+    "description": "Romance em português. Edição-fonte: Amor de Perdição (Memorias d’uma familia). Porto, N. Moré, 1862. Typ. de Sebastião José Pereira. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#3a281a",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635448",
+      "border": "#cfc1b6",
+      "track": "#d4bca9"
     }
   },
   {
