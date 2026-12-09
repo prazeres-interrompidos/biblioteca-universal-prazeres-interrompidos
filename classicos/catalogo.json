@@ -1,5 +1,35 @@
 [
   {
+    "id": "a-abobada",
+    "title": "A Abobada",
+    "author": "Alexandre Herculano",
+    "collection": "Contos",
+    "pdfPages": 72,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Abobada_Alexandre_Herculano.pdf",
+        "bytes": 1456628,
+        "sha256": "ba6b52c9f65df333984cdefd3dfb6f53f09e13a8d5e24f081666a879db10c8a2"
+      },
+      "epub": {
+        "filename": "A_Abobada_Alexandre_Herculano.epub",
+        "bytes": 1258438,
+        "sha256": "4e2c17559dec36ae124283d501ceb28bedcc81dd85148cf0e8a09bbe1059cb2c"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-abobada-um-livro-um-conto-20261209/",
+    "language": "pt-PT",
+    "description": "Conto em português. Edição-fonte: Lendas e Narrativas, tomo I, 2.ª edição, 1858. «A Abobada (1401)». Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#644f3d",
+      "background": "#faf2ec",
+      "text": "#3b332c",
+      "muted": "#635448",
+      "border": "#cfc1b6",
+      "track": "#d4bda9"
+    }
+  },
+  {
     "id": "a-aia",
     "title": "A Aia",
     "author": "Eça de Queiroz",
@@ -1781,6 +1811,36 @@
       "muted": "#635848",
       "border": "#cfc4b6",
       "track": "#d4c2a9"
+    }
+  },
+  {
+    "id": "innocencia",
+    "title": "Innocencia",
+    "author": "Visconde de Taunay",
+    "collection": "Romances",
+    "pdfPages": 289,
+    "downloads": {
+      "pdf": {
+        "filename": "Innocencia_Visconde_de_Taunay.pdf",
+        "bytes": 1965277,
+        "sha256": "d010823b6a01ce6160a372316444a413815506718680385838589172f96d8983"
+      },
+      "epub": {
+        "filename": "Innocencia_Visconde_de_Taunay.epub",
+        "bytes": 1378541,
+        "sha256": "79d6777ee725bb3d4372021e572dda354013961600dc189a6993820fe5cdbe85"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-innocencia-20261209/",
+    "language": "pt-BR",
+    "description": "Romance em português. Edição-fonte: Innocencia. Decimo Primeiro Milheiro. S. Paulo, N. Falcone & Cia., 1906. Grafia da transcrição do Project Gutenberg preservada.",
+    "audioTheme": {
+      "accent": "#583726",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
     }
   },
   {
