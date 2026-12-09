@@ -1,0 +1,67 @@
+{
+  "id": "a-escrava-isaura",
+  "title": "A Escrava Isaura",
+  "author": "Bernardo Guimarães",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "74475",
+    "url": "https://www.gutenberg.org/ebooks/74475",
+    "edition": "A Escrava Isaura. Rio de Janeiro, B. L. Garnier, 1875.",
+    "transcriptionCredits": "Laura Natal Rodrigues, a partir de imagens da Brasiliana Digital.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/74475/pg74475-images.html"
+  },
+  "rights": {
+    "Portugal": "CDADC, artigo 31.º. Prazo de 70 anos post mortem. Camilo Castelo Branco morreu em 1890 e Bernardo Guimarães em 1884. Caducidade em 1 de janeiro de 1961 e de 1955, respetivamente, segundo o prazo geral atual. A epígrafe de Camilo é de D. Francisco Manuel de Melo (1608–1666).",
+    "fontesPortugal": [
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475",
+      "https://www.gutenberg.org/ebooks/16425",
+      "https://www.gutenberg.org/ebooks/74475"
+    ],
+    "EUA": "Primeiras publicações em 1862 e 1875, há mais de 95 anos. Ambas as fichas Gutenberg assinalam Public domain in the USA.",
+    "materiais": {
+      "texto": "Originais em português, sem tradução. Texto literário e notas da edição-fonte. Índices recompostos. Excluídos marcas de encadernação, aparato Gutenberg e estampas antigas.",
+      "arte": "Quatro ilustrações criadas com inteligência artificial para as edições. Composição gráfica de Prazeres Interrompidos. Crédito independente do texto.",
+      "leitor": "StPageFlip, licença MIT.",
+      "fontes": "Noto, SIL Open Font License."
+    },
+    "dataVerificacao": "2026-12-09",
+    "edicao": {
+      "titulo": "A Escrava Isaura",
+      "autor": "Bernardo Guimarães",
+      "genero": "Romance",
+      "colecao": "Romances",
+      "edicao": "A Escrava Isaura. Rio de Janeiro, B. L. Garnier, 1875.",
+      "transcricao": "Laura Natal Rodrigues, a partir de imagens da Brasiliana Digital.",
+      "fonte": "https://www.gutenberg.org/ebooks/74475",
+      "html": "https://www.gutenberg.org/cache/epub/74475/pg74475-images.html",
+      "fonteSha256": "a21db2d5a44a89cf5196cffea6b97cef12ea258fa3b4e6f5b66575796d259a6b",
+      "anoMorteAutor": 1884,
+      "dataGutenberg": "2024-09-25",
+      "conteudo": "Texto dos 22 capítulos, com as estrofes da canção de Isaura. Conservam-se as opções da transcrição digital.",
+      "paragrafos": 1197,
+      "paginasPDF": 252,
+      "capas": "Isaura ao piano, de vestido de chita azul-clara, contempla a janela. À porta do salão de baile, Martinho compara o anúncio de fuga com a jovem que dança."
+    }
+  },
+  "sourceTextSha256": "46a79c0e8019749c4c563849d3ccd178e779357fbf095dfd3160202b2975e490",
+  "coverSha256": "88a3df674c94fdd8f2d65a38387c00ff605ed4da8e5626886898719a015190de",
+  "backSha256": "1cecc1d23df596e241d91b973da7d10e42a84166488c108d925a41eee25b8a61",
+  "coverRationale": "Isaura ao piano, de vestido de chita azul-clara, contempla a janela. À porta do salão de baile, Martinho compara o anúncio de fuga com a jovem que dança.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 252,
+  "wordCount": 51483,
+  "downloads": {
+    "pdf": {
+      "filename": "A_Escrava_Isaura_Bernardo_Guimaraes.pdf",
+      "bytes": 1687706,
+      "sha256": "4303d4cf2f409e1f4038974ee8c4a37a4038b5b2ac14573c5210af1249e8d47f"
+    },
+    "epub": {
+      "filename": "A_Escrava_Isaura_Bernardo_Guimaraes.epub",
+      "bytes": 1254813,
+      "sha256": "5722f41b5cab4c5dcf3120d365e716ae6cc54251f00a3c99d7325b7de3016c0e"
+    }
+  }
+}

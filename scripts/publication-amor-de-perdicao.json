@@ -1,0 +1,67 @@
+{
+  "id": "amor-de-perdicao",
+  "title": "Amor de Perdição",
+  "author": "Camilo Castelo Branco",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "16425",
+    "url": "https://www.gutenberg.org/ebooks/16425",
+    "edition": "Amor de Perdição (Memorias d’uma familia). Porto, N. Moré, 1862. Typ. de Sebastião José Pereira.",
+    "transcriptionCredits": "Biblioteca Nacional Digital, Rita Farinha e Online Distributed Proofreading Team.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/16425/pg16425-images.html"
+  },
+  "rights": {
+    "Portugal": "CDADC, artigo 31.º. Prazo de 70 anos post mortem. Camilo Castelo Branco morreu em 1890 e Bernardo Guimarães em 1884. Caducidade em 1 de janeiro de 1961 e de 1955, respetivamente, segundo o prazo geral atual. A epígrafe de Camilo é de D. Francisco Manuel de Melo (1608–1666).",
+    "fontesPortugal": [
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475",
+      "https://www.gutenberg.org/ebooks/16425",
+      "https://www.gutenberg.org/ebooks/74475"
+    ],
+    "EUA": "Primeiras publicações em 1862 e 1875, há mais de 95 anos. Ambas as fichas Gutenberg assinalam Public domain in the USA.",
+    "materiais": {
+      "texto": "Originais em português, sem tradução. Texto literário e notas da edição-fonte. Índices recompostos. Excluídos marcas de encadernação, aparato Gutenberg e estampas antigas.",
+      "arte": "Quatro ilustrações criadas com inteligência artificial para as edições. Composição gráfica de Prazeres Interrompidos. Crédito independente do texto.",
+      "leitor": "StPageFlip, licença MIT.",
+      "fontes": "Noto, SIL Open Font License."
+    },
+    "dataVerificacao": "2026-12-09",
+    "edicao": {
+      "titulo": "Amor de Perdição",
+      "autor": "Camilo Castelo Branco",
+      "genero": "Romance",
+      "colecao": "Romances",
+      "edicao": "Amor de Perdição (Memorias d’uma familia). Porto, N. Moré, 1862. Typ. de Sebastião José Pereira.",
+      "transcricao": "Biblioteca Nacional Digital, Rita Farinha e Online Distributed Proofreading Team.",
+      "fonte": "https://www.gutenberg.org/ebooks/16425",
+      "html": "https://www.gutenberg.org/cache/epub/16425/pg16425-images.html",
+      "fonteSha256": "998af23510c2990eff6194d52699dada2606c65111b39f56fe8c218962e7e972",
+      "anoMorteAutor": 1890,
+      "dataGutenberg": "2005-08-03",
+      "conteudo": "Inclui a epígrafe, a dedicatória, o prefácio e as seis notas do autor. Os sinais de itálico e sobrescrito da transcrição são apresentados tipograficamente.",
+      "paragrafos": 1612,
+      "paginasPDF": 244,
+      "capas": "Simão aperta a mão de Teresa à porta do quintal. Na cadeia, a caixa de pau preto guarda as cartas de Teresa, ramalhetes secos e o avental de Mariana."
+    }
+  },
+  "sourceTextSha256": "61ae43b2a294608e56a777e334950ed862514d8ba7a13a2522ec64fbc776f89f",
+  "coverSha256": "de63ea1955677d72477cfe26e5560ebe8a07fa56488a03fcf919ce7caf553037",
+  "backSha256": "cc1089a0d72917893d6c37eb7b6151a443efb62a28781f6012652a8519a8dc1e",
+  "coverRationale": "Simão aperta a mão de Teresa à porta do quintal. Na cadeia, a caixa de pau preto guarda as cartas de Teresa, ramalhetes secos e o avental de Mariana.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 244,
+  "wordCount": 48302,
+  "downloads": {
+    "pdf": {
+      "filename": "Amor_de_Perdicao_Camilo_Castelo_Branco.pdf",
+      "bytes": 1715343,
+      "sha256": "139038c6719c1077bb1b84c283d7cc660d8a1e225a2d5aed4b4e28337b2479e6"
+    },
+    "epub": {
+      "filename": "Amor_de_Perdicao_Camilo_Castelo_Branco.epub",
+      "bytes": 1219183,
+      "sha256": "684fb384c94d188b0df5480930ce8cec6f9690d72c7a2915b7800a07ee85e95e"
+    }
+  }
+}
