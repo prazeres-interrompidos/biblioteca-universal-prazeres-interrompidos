@@ -1,0 +1,71 @@
+{
+  "id": "litteratura-de-natal",
+  "title": "Litteratura de Natal",
+  "author": "Eça de Queiroz",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "25641",
+    "url": "https://www.gutenberg.org/ebooks/25641",
+    "edition": "Cartas de Inglaterra. Porto, Livraria Chardron, de Lello & Irmão, 1905.",
+    "transcriptionCredits": "Pedro Saborano, a partir de digitalizações do Google Book Search.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/25641/pg25641-images.html#SECTION00500000000000000000"
+  },
+  "rights": {
+    "Portugal": "CDADC, artigo 31.º. Decorreram mais de 70 anos após a morte dos autores e do revisor da edição póstuma. As edições históricas aqui utilizadas foram tornadas públicas em 1881, 1901 e 1905.",
+    "fontesPortugal": [
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "https://adbja.dglab.gov.pt/registo-de-batismo-de-fialho-de-almeida/",
+      "https://imprensanacional.pt/edicoes/a-cidade-e-as-serras/",
+      "https://www.gutenberg.org/browse/languages/pt"
+    ],
+    "EUA": "Verificação da edição impressa e da declaração de domínio público nos EUA em cada ficha Gutenberg.",
+    "materiais": {
+      "texto": "Transcrição da edição histórica. Conservam-se as notas de A Ruiva e a Advertencia de A Cidade e as Serras. Não se reproduzem imagens das edições-fonte.",
+      "arte": "Dez ilustrações criadas com inteligência artificial para estas provas. Composição gráfica do projeto. Crédito independente do texto.",
+      "notas": "Legendas contemporâneas preparadas para apreciação editorial.",
+      "tipos": "Noto, licença SIL Open Font License 1.1.",
+      "leitor": "Modelo da coleção, StPageFlip, licença MIT."
+    },
+    "dataVerificacao": "2026-12-09",
+    "edicao": {
+      "titulo": "Litteratura de Natal",
+      "autor": "Eça de Queiroz",
+      "genero": "Crónica",
+      "colecao": "Crónicas",
+      "edicao": "Cartas de Inglaterra. Porto, Livraria Chardron, de Lello & Irmão, 1905.",
+      "transcricao": "Pedro Saborano, a partir de digitalizações do Google Book Search.",
+      "fonte": "https://www.gutenberg.org/ebooks/25641",
+      "html": "https://www.gutenberg.org/cache/epub/25641/pg25641-images.html#SECTION00500000000000000000",
+      "fonteSha256": "891afa2c29fb8831247bbef9115652e4911e6798d9ef30dd3d9018d88511babf",
+      "anoMorteAutor": 1900,
+      "contributosHistoricos": "Texto do autor em português.",
+      "Portugal": "Texto original em domínio público em Portugal.",
+      "EUA": "Domínio público confirmado na ficha Gutenberg; edição publicada antes de 1931.",
+      "dataGutenberg": "2008-05-29",
+      "paragrafos": 22,
+      "paginasPDF": 10,
+      "capas": "Da criança que lê passamos à história que ela imagina. Os três sábios de Chester, a barrica, o pastor e a ovelha vêm de um dos livros infantis que Eça conta aos seus leitores."
+    }
+  },
+  "sourceTextSha256": "99e94c58919c2c64482bf8dc6f962a1ebc6fe56dc88f3dfba0b45d42283b66f1",
+  "coverSha256": "3bb79ff7193ff53366c593af1ca2003cbfbaafa7146cdf94ea98f457c9e39997",
+  "backSha256": "319c76144a160d60520b163ab8e4d8b931782d385afa72519d9af3a85420e212",
+  "coverRationale": "Da criança que lê passamos à história que ela imagina. Os três sábios de Chester, a barrica, o pastor e a ovelha vêm de um dos livros infantis que Eça conta aos seus leitores.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 10,
+  "wordCount": 1281,
+  "downloads": {
+    "pdf": {
+      "filename": "Litteratura_de_Natal_Eca_de_Queiroz.pdf",
+      "bytes": 1397589,
+      "sha256": "52dd7b9bec29c3707517983986fff1ea3ca862d3404cd7dbd44ca8599c1f8727"
+    },
+    "epub": {
+      "filename": "Litteratura_de_Natal_Eca_de_Queiroz.epub",
+      "bytes": 1602499,
+      "sha256": "3a79fb4c05dbc31bc63fa2470ff4add469c9594a5f6a8f615a4faa3fe1a5daf9"
+    }
+  }
+}

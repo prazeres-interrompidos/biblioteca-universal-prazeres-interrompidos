@@ -1,0 +1,71 @@
+{
+  "id": "a-cidade-e-as-serras",
+  "title": "A Cidade e as Serras",
+  "author": "Eça de Queiroz",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "18220",
+    "url": "https://www.gutenberg.org/ebooks/18220",
+    "edition": "A Cidade e as Serras. Porto, Livraria Chardron, de Lello & Irmão, 1901.",
+    "transcriptionCredits": "Rita Farinha e Online Distributed Proofreading Team.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/18220/pg18220-images.html"
+  },
+  "rights": {
+    "Portugal": "CDADC, artigo 31.º. Decorreram mais de 70 anos após a morte dos autores e do revisor da edição póstuma. As edições históricas aqui utilizadas foram tornadas públicas em 1881, 1901 e 1905.",
+    "fontesPortugal": [
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "https://adbja.dglab.gov.pt/registo-de-batismo-de-fialho-de-almeida/",
+      "https://imprensanacional.pt/edicoes/a-cidade-e-as-serras/",
+      "https://www.gutenberg.org/browse/languages/pt"
+    ],
+    "EUA": "Verificação da edição impressa e da declaração de domínio público nos EUA em cada ficha Gutenberg.",
+    "materiais": {
+      "texto": "Transcrição da edição histórica. Conservam-se as notas de A Ruiva e a Advertencia de A Cidade e as Serras. Não se reproduzem imagens das edições-fonte.",
+      "arte": "Dez ilustrações criadas com inteligência artificial para estas provas. Composição gráfica do projeto. Crédito independente do texto.",
+      "notas": "Legendas contemporâneas preparadas para apreciação editorial.",
+      "tipos": "Noto, licença SIL Open Font License 1.1.",
+      "leitor": "Modelo da coleção, StPageFlip, licença MIT."
+    },
+    "dataVerificacao": "2026-12-09",
+    "edicao": {
+      "titulo": "A Cidade e as Serras",
+      "autor": "Eça de Queiroz",
+      "genero": "Romance",
+      "colecao": "Romances",
+      "edicao": "A Cidade e as Serras. Porto, Livraria Chardron, de Lello & Irmão, 1901.",
+      "transcricao": "Rita Farinha e Online Distributed Proofreading Team.",
+      "fonte": "https://www.gutenberg.org/ebooks/18220",
+      "html": "https://www.gutenberg.org/cache/epub/18220/pg18220-images.html",
+      "fonteSha256": "7132d1a48c61edec95009b93d40c1b4b318b27ee11289c6c10dcf64197e48703",
+      "anoMorteAutor": 1900,
+      "contributosHistoricos": "Preparação e revisão póstumas de Ramalho Ortigão (1836–1915), incluindo a Advertencia datada de 24 de abril de 1901.",
+      "Portugal": "Texto original em domínio público em Portugal.",
+      "EUA": "Domínio público confirmado na ficha Gutenberg; edição publicada antes de 1931.",
+      "dataGutenberg": "2006-04-21",
+      "paragrafos": 1426,
+      "paginasPDF": 329,
+      "capas": "O telefone e os livros de Jacintho situam a capa no 202 dos Campos Elyseos. Na contracapa, uma travessa de arroz com favas evoca o primeiro jantar em Tormes."
+    }
+  },
+  "sourceTextSha256": "2a92b3a343656517e2bcf8efc760a8c3f0c7bce28d1ab1d82fabb749324251f2",
+  "coverSha256": "7acdbafcf6fd1132a82434d47f4983f82659e307f6c22973b1e5cfab170f0e75",
+  "backSha256": "000777420e059147107470cabd532c1432cb30cdf733005f47ab9e6718de58c4",
+  "coverRationale": "O telefone e os livros de Jacintho situam a capa no 202 dos Campos Elyseos. Na contracapa, uma travessa de arroz com favas evoca o primeiro jantar em Tormes.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 329,
+  "wordCount": 67822,
+  "downloads": {
+    "pdf": {
+      "filename": "A_Cidade_e_as_Serras_Eca_de_Queiroz.pdf",
+      "bytes": 1975498,
+      "sha256": "6c2c9dbb4c30935b45208d745f42077b4a7ccc7cb27d9594ce0dc0345fe91cc8"
+    },
+    "epub": {
+      "filename": "A_Cidade_e_as_Serras_Eca_de_Queiroz.epub",
+      "bytes": 1942602,
+      "sha256": "511f0ab3da9d084d0896f81338ae575ff1d8ec87c9d1e2d98db4c03716ef4bee"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "a-ruiva",
+  "title": "A Ruiva",
+  "author": "Fialho de Almeida",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "70819",
+    "url": "https://www.gutenberg.org/ebooks/70819",
+    "edition": "Contos. Porto e Braga, Ernesto Chardron, editor, 1881.",
+    "transcriptionCredits": "Rita Farinha e Online Distributed Proofreading Team, a partir de digitalizações do Google Books.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/70819/pg70819-images.html#A_Ruiva"
+  },
+  "rights": {
+    "Portugal": "CDADC, artigo 31.º. Decorreram mais de 70 anos após a morte dos autores e do revisor da edição póstuma. As edições históricas aqui utilizadas foram tornadas públicas em 1881, 1901 e 1905.",
+    "fontesPortugal": [
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "https://adbja.dglab.gov.pt/registo-de-batismo-de-fialho-de-almeida/",
+      "https://imprensanacional.pt/edicoes/a-cidade-e-as-serras/",
+      "https://www.gutenberg.org/browse/languages/pt"
+    ],
+    "EUA": "Verificação da edição impressa e da declaração de domínio público nos EUA em cada ficha Gutenberg.",
+    "materiais": {
+      "texto": "Transcrição da edição histórica. Conservam-se as notas de A Ruiva e a Advertencia de A Cidade e as Serras. Não se reproduzem imagens das edições-fonte.",
+      "arte": "Dez ilustrações criadas com inteligência artificial para estas provas. Composição gráfica do projeto. Crédito independente do texto.",
+      "notas": "Legendas contemporâneas preparadas para apreciação editorial.",
+      "tipos": "Noto, licença SIL Open Font License 1.1.",
+      "leitor": "Modelo da coleção, StPageFlip, licença MIT."
+    },
+    "dataVerificacao": "2026-12-09",
+    "edicao": {
+      "titulo": "A Ruiva",
+      "autor": "Fialho de Almeida",
+      "genero": "Conto",
+      "colecao": "Contos",
+      "edicao": "Contos. Porto e Braga, Ernesto Chardron, editor, 1881.",
+      "transcricao": "Rita Farinha e Online Distributed Proofreading Team, a partir de digitalizações do Google Books.",
+      "fonte": "https://www.gutenberg.org/ebooks/70819",
+      "html": "https://www.gutenberg.org/cache/epub/70819/pg70819-images.html#A_Ruiva",
+      "fonteSha256": "85d7b11efd2c91f9fa2da72167a483b2f82ee461e1f5ce7f9f91590e7db3dc81",
+      "anoMorteAutor": 1911,
+      "contributosHistoricos": "Texto do autor em português.",
+      "Portugal": "Texto original em domínio público em Portugal.",
+      "EUA": "Domínio público confirmado na ficha Gutenberg; edição publicada antes de 1931.",
+      "dataGutenberg": "2023-05-20",
+      "paragrafos": 469,
+      "paginasPDF": 114,
+      "capas": "Carolina dá o rosto à capa. Na contracapa, o muro em construção diante da taberna do Pescada devolve-nos ao lugar onde os trabalhadores se juntam e começa a história."
+    }
+  },
+  "sourceTextSha256": "f2c816ec3577c02542e5cd54c45dc56b36a7f6497462c5a935d27e635f1041fd",
+  "coverSha256": "efddb7902f19d078bd27caa79385752095d01e717586fda3f58c84c21f766ce3",
+  "backSha256": "7b0114ce6fa9b256947f65efc0eae8a46aed9fd2f4d9fbf4ab79f031c58da10b",
+  "coverRationale": "Carolina dá o rosto à capa. Na contracapa, o muro em construção diante da taberna do Pescada devolve-nos ao lugar onde os trabalhadores se juntam e começa a história.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 114,
+  "wordCount": 23183,
+  "downloads": {
+    "pdf": {
+      "filename": "A_Ruiva_Fialho_de_Almeida.pdf",
+      "bytes": 1491963,
+      "sha256": "d41fb7dd13230242dcd4b340ad70697b2b43805b67f5c89ddcb524f91a0e4f4d"
+    },
+    "epub": {
+      "filename": "A_Ruiva_Fialho_de_Almeida.epub",
+      "bytes": 1508140,
+      "sha256": "0cfc5855d0f0cc34383d21ec6a3934b20ad41ae7705c427552880ab8d1e0ae62"
+    }
+  }
+}

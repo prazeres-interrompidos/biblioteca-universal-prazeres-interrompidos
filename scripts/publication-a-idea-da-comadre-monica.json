@@ -1,0 +1,71 @@
+{
+  "id": "a-idea-da-comadre-monica",
+  "title": "A idéa da comadre Monica",
+  "author": "Fialho de Almeida",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "70819",
+    "url": "https://www.gutenberg.org/ebooks/70819",
+    "edition": "Contos. Porto e Braga, Ernesto Chardron, editor, 1881.",
+    "transcriptionCredits": "Rita Farinha e Online Distributed Proofreading Team, a partir de digitalizações do Google Books.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/70819/pg70819-images.html#A_Idea_da_Comadre_Monica"
+  },
+  "rights": {
+    "Portugal": "CDADC, artigo 31.º. Decorreram mais de 70 anos após a morte dos autores e do revisor da edição póstuma. As edições históricas aqui utilizadas foram tornadas públicas em 1881, 1901 e 1905.",
+    "fontesPortugal": [
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "https://adbja.dglab.gov.pt/registo-de-batismo-de-fialho-de-almeida/",
+      "https://imprensanacional.pt/edicoes/a-cidade-e-as-serras/",
+      "https://www.gutenberg.org/browse/languages/pt"
+    ],
+    "EUA": "Verificação da edição impressa e da declaração de domínio público nos EUA em cada ficha Gutenberg.",
+    "materiais": {
+      "texto": "Transcrição da edição histórica. Conservam-se as notas de A Ruiva e a Advertencia de A Cidade e as Serras. Não se reproduzem imagens das edições-fonte.",
+      "arte": "Dez ilustrações criadas com inteligência artificial para estas provas. Composição gráfica do projeto. Crédito independente do texto.",
+      "notas": "Legendas contemporâneas preparadas para apreciação editorial.",
+      "tipos": "Noto, licença SIL Open Font License 1.1.",
+      "leitor": "Modelo da coleção, StPageFlip, licença MIT."
+    },
+    "dataVerificacao": "2026-12-09",
+    "edicao": {
+      "titulo": "A idéa da comadre Monica",
+      "autor": "Fialho de Almeida",
+      "genero": "Conto",
+      "colecao": "Contos",
+      "edicao": "Contos. Porto e Braga, Ernesto Chardron, editor, 1881.",
+      "transcricao": "Rita Farinha e Online Distributed Proofreading Team, a partir de digitalizações do Google Books.",
+      "fonte": "https://www.gutenberg.org/ebooks/70819",
+      "html": "https://www.gutenberg.org/cache/epub/70819/pg70819-images.html#A_Idea_da_Comadre_Monica",
+      "fonteSha256": "85d7b11efd2c91f9fa2da72167a483b2f82ee461e1f5ce7f9f91590e7db3dc81",
+      "anoMorteAutor": 1911,
+      "contributosHistoricos": "Texto do autor em português.",
+      "Portugal": "Texto original em domínio público em Portugal.",
+      "EUA": "Domínio público confirmado na ficha Gutenberg; edição publicada antes de 1931.",
+      "dataGutenberg": "2023-05-20",
+      "paragrafos": 78,
+      "paginasPDF": 17,
+      "capas": "Na capa, Luiza e a comadre provam o vinho que o Canellas esperava guardar. Na contracapa, o pote vazio deixa adivinhar o problema que as duas terão de resolver."
+    }
+  },
+  "sourceTextSha256": "819bc0cd006cb1875266038cd4802d06d4ddb142addebc58b0b4081a9b7eba01",
+  "coverSha256": "b23f016bf29d373321cd3d7258383f34fd8504543ff7f7ecbfdc6f3a91594e98",
+  "backSha256": "1ced6a63304ca6cbd116d47a9ea6118910798fff903d029d22c42a82d10c136f",
+  "coverRationale": "Na capa, Luiza e a comadre provam o vinho que o Canellas esperava guardar. Na contracapa, o pote vazio deixa adivinhar o problema que as duas terão de resolver.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 17,
+  "wordCount": 2572,
+  "downloads": {
+    "pdf": {
+      "filename": "A_idea_da_comadre_Monica_Fialho_de_Almeida.pdf",
+      "bytes": 1299351,
+      "sha256": "823a6f346e001d86139d1006085cd85c4e1cbebfebe749dfeee11a229963d4f2"
+    },
+    "epub": {
+      "filename": "A_idea_da_comadre_Monica_Fialho_de_Almeida.epub",
+      "bytes": 1494752,
+      "sha256": "1e8fe776f2c3e4a36a3fcdf3e997878a55d91dcd715637b81c22d3461c83457e"
+    }
+  }
+}
