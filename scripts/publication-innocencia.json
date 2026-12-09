@@ -1,0 +1,67 @@
+{
+  "id": "innocencia",
+  "title": "Innocencia",
+  "author": "Visconde de Taunay",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "68635",
+    "url": "https://www.gutenberg.org/ebooks/68635",
+    "edition": "Innocencia. Decimo Primeiro Milheiro. S. Paulo, N. Falcone & Cia., 1906.",
+    "transcriptionCredits": "Laura Natal Rodrigues, a partir de imagens da HathiTrust Digital Library.",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/68635/pg68635-images.html"
+  },
+  "rights": {
+    "Portugal": "CDADC, arts. 31.º e 33.º. Originais de Alexandre Herculano (1810–1877) e Alfredo d’Escragnolle Taunay (1843–1899), prazos gerais de 70 anos expirados. Prefácio sem assinatura e epígrafes na redação portuguesa da edição de 1906, publicadas há mais de 70 anos.",
+    "fontesPortugal": [
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475",
+      "https://www.gutenberg.org/ebooks/9654",
+      "https://www.gutenberg.org/ebooks/68635"
+    ],
+    "EUA": "Edições de 1858 e 1906: prazos expirados, ambas identificadas pelo Project Gutenberg como Public domain in the USA.",
+    "materiais": {
+      "texto": "Conto integral de Herculano e romance original de Taunay com notas. Sem tradução moderna e sem reproduções das ilustrações históricas. Índices recompostos.",
+      "arte": "Ilustrações criadas com IA para estas edições, aprovadas em 9 de dezembro de 2026. Apenas na contracapa de A Abobada, abóbada recriada a partir das fotografias de Concierge.2C (Mosteiro da Batalha - Sala do Capítulo (1)) e Duca696 (Casa do Capítulo - tecto). Fotografias e adaptação CC BY-SA 3.0. Hiperligações para fontes e licença na ficha técnica.",
+      "leitor": "StPageFlip, licença MIT.",
+      "fontes": "Noto, SIL Open Font License."
+    },
+    "dataVerificacao": "2026-12-09",
+    "edicao": {
+      "titulo": "Innocencia",
+      "autor": "Visconde de Taunay",
+      "genero": "Romance",
+      "colecao": "Romances",
+      "edicao": "Innocencia. Decimo Primeiro Milheiro. S. Paulo, N. Falcone & Cia., 1906.",
+      "transcricao": "Laura Natal Rodrigues, a partir de imagens da HathiTrust Digital Library.",
+      "fonte": "https://www.gutenberg.org/ebooks/68635",
+      "html": "https://www.gutenberg.org/cache/epub/68635/pg68635-images.html",
+      "fonteSha256": "292b1653487c1f965578c80d07e2ad4d729735b885c5784ce988980de4f91961",
+      "anoMorteAutor": 1899,
+      "dataGutenberg": "2022-07-29",
+      "conteudo": "Inclui dedicatória, prefácio, notas, trinta capítulos e epílogo. No capítulo XXVII corrigiu-se «XXXVII» segundo o índice da fonte. As ilustrações históricas podem consultar-se na fonte.",
+      "paragrafos": 2455,
+      "paginasPDF": 289,
+      "capas": "Innocencia à porta, envolta na manta de Minas. Na contracapa, a borboleta a que Meyer deu o nome da rapariga."
+    }
+  },
+  "sourceTextSha256": "d221fe058f9d149185ea4cef56b0f5f812abf8c1101bc4bba78ee0b9acbc9255",
+  "coverSha256": "1c7121e3427d5086da249352c60cb59e61444cc42ecb367d2000b142af03cc4b",
+  "backSha256": "61e6bb645c18f5d36e39bde65f649c69dc8dfa6f46bbe2fc146ea5d0ddc67ea2",
+  "coverRationale": "Innocencia à porta, envolta na manta de Minas. Na contracapa, a borboleta a que Meyer deu o nome da rapariga.",
+  "publicationApproved": true,
+  "approvalDate": "2026-12-09",
+  "publishedDate": "2026-12-09",
+  "pdfPages": 289,
+  "wordCount": 52443,
+  "downloads": {
+    "pdf": {
+      "filename": "Innocencia_Visconde_de_Taunay.pdf",
+      "bytes": 1965426,
+      "sha256": "d5a481b783f2fb58443b6f285469dc065e6625dbbe4b64e823dee80aeeefd9a5"
+    },
+    "epub": {
+      "filename": "Innocencia_Visconde_de_Taunay.epub",
+      "bytes": 1378581,
+      "sha256": "b76828cff74f4235485439d486accd403c654664b2c8ff3e75061aa54dca7a20"
+    }
+  }
+}
