@@ -5016,5 +5016,36 @@
       "border": "#cfbeb6",
       "track": "#d4b8a9"
     }
+  },
+  {
+    "id": "a-pata-da-gazella",
+    "title": "A Pata da Gazella",
+    "originalTitle": "A Pata da Gazella",
+    "author": "José de Alencar",
+    "collection": "Romances",
+    "pdfPages": 138,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Pata_Da_Gazella_Jose_De_Alencar.pdf",
+        "bytes": 997098,
+        "sha256": "b1bb0f3e902876d36d919521622ce0ed131a617ae451c6b2f255a720eebd105e"
+      },
+      "epub": {
+        "filename": "A_Pata_Da_Gazella_Jose_De_Alencar.epub",
+        "bytes": 658343,
+        "sha256": "a670720bad3533a0659490fb19f4f27737f7c3d72685fb4fc305a1f229087596"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-pata-da-gazella-20261210/",
+    "language": "pt-BR",
+    "description": "A Pata da Gazella, de José de Alencar. Edição em português a partir de 1870, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
   }
 ]
