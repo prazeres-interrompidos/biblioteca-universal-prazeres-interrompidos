@@ -1,0 +1,2947 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "no-paiz-dos-yankees",
+  "title": "No Paiz dos Yankees",
+  "originalTitle": "No Paiz dos Yankees",
+  "author": "Adolfo Caminha",
+  "language": "pt-BR",
+  "collection": "Viagens",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-no-paiz-dos-yankees-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-no-paiz-dos-yankees-20261210/",
+  "titlePage": {
+    "title": "No Paiz dos Yankees",
+    "author": "Adolfo Caminha",
+    "collection": "Viagens",
+    "genre": "Viagens",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": ""
+  },
+  "technical": [
+    "<b>No Paiz dos Yankees · Adolfo Caminha</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Viagens.",
+    "Edição-fonte: Rio de Janeiro, Domingos de Magalhães, Livraria Moderna, 1894.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/ebooks/24190\">Project Gutenberg, eBook n.º 24190</a>.",
+    "Transcrição: Ricardo F. Diogo, Rita Farinha e Online Distributed Proofreading Team.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<p id=\"p0\">Taine, o glorioso Taine, o querido philosopho, cuja obra admiravel tem sido uma especie de bussola para os que se iniciam na complicada arte da palavra; Taine, o mestre, aconselhava sabiamente, com aquella profundeza de vista e com aquelle raro e superior criterio de artista e pensador:―«Que chacun dise ce qu&#x27;il a vu, et seulement ce qu&#x27;il a vu; les observations, pourvu qu&#x27;elles soient personnelles et faites de bonne foi, sont toujours utiles.»</p>",
+    "<p id=\"p1\">Devo a estas palavras a lembrança de escrever as multiplas impressões, os successivos transportes de admiração, de jubilo e tristeza por que passou meu espirito durante alguns mezes de viagem nos Estados-Unídos.</p>",
+    "<p id=\"p2\">A principio afigurou-se-me obra de alevantado alcance e de extrema coragem traçar, ainda que ligeiramente, o plano de um livro sobre a grande nação americana, tão singular em seus costumes, em sua vida agitada e tumultuosa, em seus variadissimos aspectos...</p>",
+    "<p id=\"p3\">E de facto, esse trabalho, essa difficil tarefa demandaria, incontestavelmente, muito mais que uma somma de notas mais ou menos verdadeiras e algum estylo. Era preciso, antes de tudo, um elevado criterio historico e scientifico, grande cópia de conhecimentos e profundo espirito analytico.</p>",
+    "<p id=\"p4\">Não se escreve a historia de um paiz,―a vida inteira de um povo―sem demorar-se em largo e paciente estudo sobre as suas origens, seus habitantes primitivos, sua evolução politica e social, suas luctas intestinas e sobre os elementos que mais directamente influíram para sua independencia.</p>",
+    "<p id=\"p5\">A elles, os historiadores e analystas da sciencia, tão arriscada empreza.</p>",
+    "<p id=\"p6\">Os poucos mezes que passei nos Estados-Unidos apenas me proporcionaram ensejo de admirar, atravéz de um prisma todo pessoal, o progresso assombroso d&#x27;esse extraordinario paíz.</p>",
+    "<p id=\"p7\">Comprehendem-se, pois, os meus intuitos: nada mais que reproduzir, com a possível exactidão, <em>o que vi</em>, somente <em>o que vi</em> nessa interessante viagem ao paiz dos <em>yankees</em>.</p>",
+    "<p id=\"p8\">Procurei ser espontaneo e simples, natural e logico, evitando exageros de observação e o estylo rebuscado e palavroso dos que, á fina força, pretendem transformar a litteratura n&#x27;uma simples arte mecanica de construir phrases ôcas e coloridas.</p>",
+    "<p id=\"p9\">Escriptas em 1890, as paginas que se vão ler podem não ter a importancia de um estudo completo, mas de algum modo têm seu valor intrinseco.</p>",
+    "<p id=\"p10\">Rio, 1º de Agosto de 1893.</p>",
+    "<p id=\"p11\"><em>Ad. Caminha</em></p>",
+    "<h2 id=\"p12\">NO PAIZ DOS YANKEES</h2>",
+    "<h2 id=\"p13\">I</h2>",
+    "<p id=\"p14\">...Tinha cessado a faina geral de suspender ancora. Os marinheiros estavam todos em seus postos, alerta á primeira voz, silenciosos, enfileirados a bombordo e á boréste, alguns convenientemente distribuidos na pôpa, na prôa e nas cobertas do cruzador.</p>",
+    "<p id=\"p15\">Noite escura e chuvosa, cheia de nevoeiro e tristeza, fria, sem estrellas, cortada de clarões longinquos. Tão escura que se não distinguia um palmo diante do nariz, tão feia que os bicos de gaz da cidade, soturna e quieta, bruxoleavam pallidamente com a sua luz tremula e vacillante...</p>",
+    "<p id=\"p16\">E comtudo estavamos a 19 de Fevereiro, em plena estação calmosa, no rigor do verão.</p>",
+    "<p id=\"p17\">Chuvera todo o dia. O céo conservava-se coberto de nuvens bojudas e côr de chumbo, velando uns restos de lua.</p>",
+    "<p id=\"p18\">Um grande silencio de alto mar alastrava-se por toda a bahia do Rio de Janeiro. Sómente ao longe, para os lados da cidade, badalava o sino d&#x27;uma egreja, compassado e lugubre.</p>",
+    "<p id=\"p19\">De vez em quando passava rente com a pôpa do <em>Barrozo</em> o vulto sombrio e largo de uma barca Ferry, com o seu pharól de côr, dezerta, indistincta, e que desapparecia logo na escuridão.</p>",
+    "<p id=\"p20\">Seria meia noite quando o navio começou a mover-se lentamente, caminho da barra, cheio da silenciosa melancolia dos que partiam, e uma hora depois a cidade, as praias, e as montanhas sumiam-se na distancia, como si o mar as fosse engolindo com a voracidade de um monstro.</p>",
+    "<p id=\"p21\">Restava apenas um ponto luminoso, uma visão microscopica da terra fluminense; era o pharol da ilha Rasa tremeluzindo, como palpebra somnolenta, atravéz da noite.</p>",
+    "<p id=\"p22\">E todos a bordo, todos silenciosamente, egoistas na sua dôr concentrada e incommunicavel, mandaram ainda um―adeus―profundamente saudoso á vida alegre e ruidosa do Rio.</p>",
+    "<p id=\"p23\">Dizem que o homem do mar é insensivel aquelles que nunca viram esta realidade: a lagryma da saudade brilhar na face de um marinheiro.</p>",
+    "<p id=\"p24\">Lá fomos mar afóra...</p>",
+    "<p id=\"p25\">Pernambuco foi o primeiro porto da nossa escala.</p>",
+    "<p id=\"p26\">Viagem monotona, sem accidentes notaveis, essa do Rio ao Recife. As horas succediam-se n&#x27;uma uniformidade tediosa e imperturbavel. Sempre o mar, sempre o céo, ora sombrios, ora azues...</p>",
+    "<p id=\"p27\">Durante o dia 21 avistámos, e isso nos consolou, uma vela que bordejava, muito branca, triste garça erradia no horisonte luminoso.</p>",
+    "<p id=\"p28\">Para quem viaja no mar uma vela que se avista é sempre motivo de innocente alegria O marinheiro com especialidade gosta de seguil-a com o olhar nostalgico até perdel-a completamente. É como ao avistar-se terra depois de longa travessia: sente-se a mesma impressão bôa e indefinivel.</p>",
+    "<p id=\"p29\">Na manhã de 26―léste-oeste com o pharol de S. Agostinho, e ás onze horas recebiamos o pratico.</p>",
+    "<p id=\"p30\">Impossivel entrar nesse dia, por falta de maré: passámos a noite fóra, no Lamarão, aos solavancos, vendo, por um oculo, a cidade do Recife, illuminada e bella, hombro a hombro com a legendaria Olinda dos hollandezes e dos banhos de mar.</p>",
+    "<p id=\"p31\">Na falta de outro assumpto falou se de historia patria.</p>",
+    "<p id=\"p32\">Pela manhã de 27 o <em>Barrozo</em> sulcava as aguas do Lamarão, lento e magestoso, crivado de olhares. O povo saudava-o do cáes da Lingueta. Espalhou-se logo que o principe D. Augusto, neto do imperador, vinha a bordo, e toda a gente correu a recebel-o com essa avidez instinctiva das massas populares. O povo pernambucano, tradicionalmente inimigo dos imperadores, lembrava-se do tempo em que o Sr. D. Pedro de Alcantara dava-se ao luxo de visitar o norte.</p>",
+    "<p id=\"p33\">Mais tarde, ao desembarcar a turma de guardas-marinha, de que fazia parte o principe, subiu de ponto a curiosidade publica.</p>",
+    "<p id=\"p34\">―Oh! o principe!―Que é d&#x27;elle?―É um ruivo?―É aquelle barbado?</p>",
+    "<p id=\"p35\">O pobre moço viu-se em apuros, e mudava de côres, e fazia-se escarlate, e vociferava contra a plebe, occultando-se entre os collegas, desapontado. Um preto velho teve a lembrança de ajoelhar-se aos pés de S. A. e supplicar-lhe uma esmola. Aconteceu, porém, que errou o alvo e foi direito a um outro rapaz, louro e rubro, como o principe, que se apressou em desfazer o engano.</p>",
+    "<p id=\"p36\">O imperial senhor achava-se ridiculo no meio de toda aquella multidão servil e anonyma que o acompanhava, «como si visse n&#x27;elle um animal selvagem...»</p>",
+    "<p id=\"p37\">É assim o povo―ingenuo, pueril.</p>",
+    "<p id=\"p38\">Visitámos, em romaria, os principaes edificios publicos: a Penitenciaria, a Assembléa Provincial, o Gymnasio, o Theatro.</p>",
+    "<p id=\"p39\">A nova Penitenciaria do Recife é um bello edificio no genero.</p>",
+    "<p id=\"p40\">Impressiona tristemente esse casarão sombrio com escadarias de ferro, onde mal penetra a claridade meridiana.</p>",
+    "<p id=\"p41\">Ha criminosos de toda a especie, em cujos semblantes retratam-se delictos tenebrosos. Nada, porém, nos commoveu tanto como a historia do preso Gustavo Adolpho, que, ha quasi vinte annos, cumpria a terrivel sentença a que fôra condemnado. Era um d&#x27;esses sentenciados sympathicos que inspiram compaixão a quem os observa de perto.</p>",
+    "<p id=\"p42\">Um dos nossos companheiros desejou saber a historia do seu crime e pediu ao infeliz que lh&#x27;a contasse elle proprio.</p>",
+    "<p id=\"p43\">―Não queira, disse o condemnado, não queira obrigar-me a fazer minha propria autopsia moral... Narral-a, essa historia, seria um supplicio muito maior do que estar eu aqui, n&#x27;este carcere, ha vinte annos...</p>",
+    "<p id=\"p44\">Gustavo Adolpho parecia-nos um regenedo, tal o aspecto humilde de sua physionomia e o tom commovente de sua voz. O isolamento transformara-lhe a alma. A dôr tem isto de bom―purifica o espirito, é como um crysol. Esse infame, esse assassino, Gustavo Adolpho, era um martyr. Aquelle semblante abatido pelas insomnias, aquelle rosto descarnado, aquelles olhos cansados de chorar, aquelles labios lividos de defunto, cansados de repetir a palavra―perdão, lembravam a figura resignada de um moribundo que nada mais espera senão a eterna liberdade―a morte...</p>",
+    "<p id=\"p45\">Vimol-o na casa dos condemnados, entre as quatro paredes de um miseravel cubiculo, vestido de preto, barba crescida, macilento, arrependido e só.</p>",
+    "<p id=\"p46\">Poucos iam incommodal-o ali, n&#x27;aquella pavorosa solidão, e no emtanto elle não odiava ninguem e desejava falar a todos.</p>",
+    "<p id=\"p47\">Tinha dezenove annos quando a fatalidade o arremessou a Fernando de Noronha. A justiça humana o havia condemnado a esta pena infamante―galés perpetuas.</p>",
+    "<p id=\"p48\">Perdoar a um arrependido nas condições de Gustavo Adolpho, me parece a mais nobre acção de um rei. Todavia elle continuava, mendigo de liberdade, a pedir, a pedir...</p>",
+    "<p id=\"p49\">Por diversas vezes a academia de direito, pelo orgão de seus representantes, exorara a piedade imperial, mas o imperador nunca estendeu o seu <em>magnanimo</em> olhar até aos carceres senão em certos dias de gala natalicia para indultar os escolhidos da politica dominante.</p>",
+    "<p id=\"p50\">―Console-se, disse eu ao desventurado moço. E citei Lamartine:―<em>Vivre c&#x27;est attendre...</em></p>",
+    "<p id=\"p51\">Retirámo-nos commentando aquella catastrophe desastrada.</p>",
+    "<p id=\"p52\">A historia tragica d&#x27;esse preso foi-nos contada por um empregado do estabelecimento. Eu podia resumil-a em duas palavras:―<em>cherchez la femme</em>, si não fosse o prurido de registrar, ainda que brevemente, um caso curioso de processo crime. Cada um tire as illações que lhe aprouverem.</p>",
+    "<p id=\"p53\">Gustavo Adolpho nasceu no Pará onde iniciou seus estudos como seminarista.</p>",
+    "<p id=\"p54\">Muito cedo seu espirito mostrou-se refractario á educação ecclesiastica, e desviou-se dos livros sagrados para outro genero de leituras e estudos mais concentaneos com as suas aspirações.</p>",
+    "<p id=\"p55\">Os paes do nubil seminarista desgostaram-se com o procedimento do filho revolucionario e ardente apologista de Martinho Luthero, que não occultava-lhes suas tendencias anti-catholicas. Elle, porém, o apostata, o hereje, sentia-se instinctivamente arrebatado pelas idéas do seculo e tratou de trocar a sotaina de noviço pelo frak á ultima moda. Ninguem põe peias á fatalidade. Não contente com ir de encontro á vontade de seus paes e preceptores, o ex-seminarista tomou o primeiro vapor, e, subito, vio-se na capital do Brazil, sem um amigo que o guiasse n&#x27;esse labyrintho de ruas suspeitas onde o vicio assentou praça. A rua do Ouvidor e os theatros sempre eram mais agradaveis que o claustro e as impertinencias do reitor,―muito mais...</p>",
+    "<p id=\"p56\">Pobre Gustavo Adolpho! Salvara-se de um abysmo para precipitar-se imprudentemente, como creança inexperta, n&#x27;outro abysmo talvez mais perigoso.</p>",
+    "<p id=\"p57\">Sem amigos, sem protecção, longe de sua terra e de seus paes,―que podia esperar o joven desconhecido n&#x27;aquelle turbilhão de vis interesses?</p>",
+    "<p id=\"p58\">Imbert-Galloix, um italiano, tambem adolescente e cheio de esperanças, intelligente e trabalhador, morreu de miseria n&#x27;uma rua de Pariz, por ter trocado sua patria natal por um paiz que só conhecia de nome. Fôra em busca de glorias e encontrou a miseria, o frio, a fome, e a morte por fim.</p>",
+    "<p id=\"p59\">Esses sonhadores como Imbert-Galloix são sempre victimas da propria imaginação.</p>",
+    "<p id=\"p60\">A sorte de Gustavo Adolpho foi mais cruel.</p>",
+    "<p id=\"p61\">Custa a crêr que um insignificante par de brincos leve um homem á cadeia e depois ao exilio perpetuo!</p>",
+    "<p id=\"p62\">Uma vez sem meios de subsistencia, luctando com a má vontade de uns e a indifferença de outros, Gustavo Adolpho, que tinha certa dóse de espirito, d&#x27;esse espirito fino que caracterisa o homem de talento, fez-se <em>bohemio</em>, isto é, indifferente á vida, nomade a quem tanto faz dormir sobre flacido colxão, como ao relento e sobre a lage das calçadas. Ora, os bohemios são umas creaturas sympathicas. Quando um bohemio tem espirito acha sempre quem lhe estenda a mão. Gustavo Adolpho preferiu a mão leve, alva e setinosa, de uma cortezã pela qual apaixonou-se devéras.</p>",
+    "<p id=\"p63\">A mulher, sempre essa creatura profundamente seductora e mysteriosa!</p>",
+    "<p id=\"p64\">E, parece incrivel! quando na primeira noite, após as ineffaveis caricias do amor, a misera Manon, adormecida ao lado do amante, sonhava, talvez, n&#x27;algum banquete sumptuoso, á sombra d&#x27;alamos frondosos, talvez n&#x27;alguma de suas passadas orgias, á luz de candelabros deslumbrantes, elle, o malaventurado moço, cujo olhar fitava na meia sombra da alcova o rosto sereno de sua amante, antepensava um crime e um crime excepcional, monstruoso, inqualificavel.</p>",
+    "<p id=\"p65\">―Estes brincos, estes brincos... pensava elle fitando as joias, duas grandes lagrimas de diamante pendentes das orelhas da rapariga. Seu espirito oscillava como um pendulo na duvida terrivel, aguçado por um desejo louco.</p>",
+    "<p id=\"p66\">Eil-o que se levanta de um impeto, pisando devagar, surrateiramente, tão de leve que dir-se-ia uma sombra; eil-o que se encaminha para a porta da rua, tacteando, encostando-se as paredes, pé ante pé, sem respirar, olhando sempre para traz, para o leito da amante (lembra-me a scena da «Cymbelina» de Shakspeare).</p>",
+    "<p id=\"p67\">Meia noite... Eil-o ainda que volta e se approxima do leito onde ha pouco boiara em mar de volupia. Traz na mão um objecto reluzente, uma cousa disforme... uma machadinha.</p>",
+    "<p id=\"p68\">Que irá elle fazer?!...</p>",
+    "<p id=\"p69\">Approxima-se mais, rastejando quasi, mansamente, subtilmente.</p>",
+    "<p id=\"p70\">De repente sôa uma pancada surda, e um grito estrangulado:―Soc...corro! Sôa outra pancada surda, outra, outra, muitas pancadas, e sobre os brancos lençóes d&#x27;aquelle malfadado leito palpitam as carnes sangrentas, moribundas, de um corpo de mulher que ainda ha pouco sentia e pensava...</p>",
+    "<p id=\"p71\">Obseccado pela idéa do roubo, o assassino arranca brutalmente as joias do cadaver, e, á luz do combustor de crystal, reconhece que são falsas!</p>",
+    "<p id=\"p72\">Foge rua fóra, como um possesso, enfia num becco, sae por outra rua, e desapparece na escuridão da noite.</p>",
+    "<p id=\"p73\">No dia seguinte seu nome lá estava estampado em letras garrafaes no livro dos réos: «Gustavo Adolpho... preso pelo duplo crime de assassinato e roubo.»</p>",
+    "<p id=\"p74\">Mais tarde, annos depois, o joven criminoso tentou fugir de Fernando de Noronha onde fôra recolhido. Prenderam-no em flagrante. E ha poucos mezes, no anno passado, a princeza Isabel, então regente do Brazil, abriu-lhe as portas da prisão.</p>",
+    "<p id=\"p75\">Gustavo Adolpho publicou, no degredo, um livro de versos intitulado <em>Risos e Lagrimas</em>, uma collecção de poesias sentimentaes e amorosos que pouco valem pela fórma e onde se acham crystalisadas as dôres do infeliz poeta, cuja imaginação cantava entre lagrimas.</p>",
+    "<p id=\"p76\">Penalisou-nos a sorte d&#x27;esse rapaz sympathico e intelligente.</p>",
+    "<p id=\"p77\">Havia, alem de Gustavo Adolpho, outro preso não menos interessante e que nos excitou a curiosidade. Indigitado autor de não sei que roubo, fôra condemnado igualmente a galés perpetuas.</p>",
+    "<p id=\"p78\">Interrogado, disse-nos contar oitenta (!) annos de idade e possuir familia numerosa:―mulher e 30 filhos!</p>",
+    "<p id=\"p79\">―Qual foi o seu crime? perguntámos.</p>",
+    "<p id=\"p80\">O velhinho todo tremulo, a cabeça muito branca; uma nevoa humida no olhar, sem forças quasi para dar um passo, murmurou tristemente:</p>",
+    "<p id=\"p81\">―Nenhum, meus caros senhores... Supponho que houve engano da justiça...</p>",
+    "<p id=\"p82\">―E si lhe dessem liberdade agora?...</p>",
+    "<p id=\"p83\">―De que me servia? Mal me tenho em pé e já não sei de minha mulher e de meus filhos, Estou muito velho, preciso morrer descansado aqui mesmo na prisão.</p>",
+    "<p id=\"p84\">O edificio da Penitenciaria tem, logo á entrada, a seguinte inscripção em marmore:</p>",
+    "<p id=\"p85\">No dia 23 de abril de 1885 sendo presidente da provincia o Illm. Sr. Conselheiro Dr. José Bento da C. Figueiredo foram removidos os presos para este edificio organisado sob a direcção do engenheiro José Mamede Alves Pereira.</p>",
+    "<p id=\"p86\">Contava, portanto, trinta e cinco annos.</p>",
+    "<p id=\"p87\">Foi a mais interessante de todas as nossas visitas em Pernambuco.</p>",
+    "<h2 id=\"p88\">II</h2>",
+    "<p id=\"p89\">No dia 27 deixámos o Recife em direcção ás Antilhas.</p>",
+    "<p id=\"p90\">Como até ahi, a viagem continuou a vapor,―uma verdadeira viagem de recreio si não fosse a exiguidade dos commodos a bordo do cruzador.</p>",
+    "<p id=\"p91\">O commandante levava ordem para chegar a Nova Orleans em tempo de assistirmos a abertura da exposição internacional americana, onde o <em>Almirante Barroso</em> devia figurar como legitimo e admiravel producto da industria naval brazileira tão pouco conhecida no extrangeiro.</p>",
+    "<p id=\"p92\">Adoptavamos, sempre que o vento permittia, a navegação mixta, e deste modo, á vela e a vapor, arrastados pelas correntes maritimas que puxam para o norte, alcançámos, a 2 de Março, a linha equatorial, onde apanhámos alguns chuviscos debaixo d&#x27;uma athmosphera ardentissima.</p>",
+    "<p id=\"p93\">Reinava «calmaria pôdre». Ferraram-se as velas á mingua da mais leve aragem, armaram-se os toldos para que podessemos supportar o calor na tólda, e os banhos salgados de ducha foram recebidos com especialissimo agrado. Suava-se a valer. Imagine-se: embaixo, no porão, as fornalhas accesas, e em cima o sol ardente, o medonho sol do equador, cahindo como um caustico sobre o navio.</p>",
+    "<p id=\"p94\">Á tardinha incendiavam-se os horisontes de um colorido rubro, ensanguentado, de magica, reflectindo-se no espelho do mar tranquillo como num grande lago de crystal...</p>",
+    "<p id=\"p95\">Demos graças a Deus quando nos vimos fóra de tão desagradaveis regiões.</p>",
+    "<p id=\"p96\">No dia 11 avistámos terra de Barbados, uma das mais prosperas colonias inglezas das Antilhas. Era o primeiro porto extrangeiro do intinerario.</p>",
+    "<p id=\"p97\">O Capitão do Porto foi o primeiro personagem que pisou a bordo: um inglez de aspecto duro como em geral o de todo inglez, olhando atravéz de uns grandes oculos azues e ostentando fleugmaticamente um par de soiças ruivas. Trajava <em>dolman</em> branco, muito justo ao corpo, calças de panno preto e chapéo de cortiça branco, de grandes abas, tombado para a nuca.</p>",
+    "<p id=\"p98\">Fez a visita sacramental e poz-se ao fresco em menos de dois minutos, depois de um fortissimo <em>shake-hand</em>.</p>",
+    "<p id=\"p99\">A ilha de Barbados vista de bordo é de uma nudez quasi completa: nenhuma vegetação cobre as vastas planicies que primeiro ferem a retina do observador. Ao approximar-se-lhe, porém, novas paisagens de effeitos cambiantes vão-se desenrolando á maneira de cosmorama. Moinhos rodam ao sopro do vento que ordinariamente é fresco ahi, casas de campo confortaveis, arvores, chaminés fumegantes, tudo isso vai apparecendo á medida que nos approximamos, até que, com verdadeira surpresa, surge-nos toda a cidade de Bridgetown e então basta um golpe de vista largo para abrangel-a.</p>",
+    "<p id=\"p100\">Á distancia Bridgetown semelha uma pobre cidade deshabitada, sem indicio de civilisação. A surpreza que experimenta o viajante é completa depois. Alguem que ahi esteve annos antes admirou-se da enorme quantidade de embarcações inglezas surtas no porto. Entre estas contavam-se quatro encouraçados, bonitos vasos que honram a Inglaterra affirmando o grande poder maritimo desse paiz, cuja esquadra ainda hoje não tem rival no mundo.</p>",
+    "<p id=\"p101\">Um dia e meio―eis todo o tempo de nossa demora em Barbados, tempo sufficiente para conhecermos a ilha a <em>vol d&#x27;oiseau</em>.</p>",
+    "<p id=\"p102\">A população, na maior parte negra, é composta de gente de baixa classe e geralmente intratavel.</p>",
+    "<p id=\"p103\">Abundam os <em>ciceroni</em>, especie curiosissima de especuladores, que perseguem os viajantes de uma maneira barbara. Querem, á fina força, ensinar-lhes as ruas, os hoteis, e não os largam emquanto não satisfazem a sua ambição, cobrando, no fim de contas, certo numero de <em>shillings</em>.</p>",
+    "<p id=\"p104\">Falam um <em>patois</em> detestavel; ninguem os entende com facilidade. Imagine-se um pobre diabo acompanhado d&#x27;uma multidão que grita e fala idioma desconhecido a repetir-lhe alto aos ouvidos:―<em>Came hear! came hear!</em> discutindo, altercando-se de cacete em punho. O misero julga-se por um momento transportado, como por encanto, ás costas d&#x27;Africa, fecha ouvidos á grita dos importunos <em>ciceroni</em>, brada mil vezes <em>no, no, no</em>..., e não tem remedio senão deitar a correr como um possesso, perseguido sempre pela turba multa de vadios, até que, depois de uma lucta incrivel, esguedelhado, offegante, pallido, embarafusta pela porta d&#x27;um hotel escorrendo suor, esfalfado, morto de cansaço!</p>",
+    "<p id=\"p105\">E ainda por cima vociféra a legião faminta dos negros!</p>",
+    "<p id=\"p106\">Nao exagéro. Parece realmente um paiz semi-barbaro aquelle, e ai! de nós si não fossem os <em>policemen</em>, a, activos e energicos guardas da vigilancia publica, que a um simples franzir de sobr&#x27;olhos fazem desapparecer a medonha horda de capadocios, ou que melhor nome tenham esses turbulentos demonios.</p>",
+    "<p id=\"p107\">É espantosa a ambição do povo por dinheiro.</p>",
+    "<p id=\"p108\">Ao tilintar do <em>money</em> surgem de repente vinte, trinta cabeças negras, cada qual mais negra, disputando a posse do precioso metal.</p>",
+    "<p id=\"p109\">Basta dizer que ainda não tinhamos fundeado e já grande numero de pequenas embarcações á vela e a remos,―<em>fly boats</em>,―approximavam-se do navio, cortando-lhe a prôa com risco de serem espedaçadas. Ouvia-se, então, de todos os lados vozes que gritavam:―<em>I am pilot! I am pilot!</em></p>",
+    "<p id=\"p110\">Embalde procuravamos persuadir áquelles esfaimados de dinheiro que não precisavamos de pratico, pois a bahia de Bridgetown é bastante espaçosa e offerece entrada franca.</p>",
+    "<p id=\"p111\">Davamos com o lenço, mandando-os embóra―que não! mas os gritos repetiam-se:―<em>I am pilot! I am pilot!</em></p>",
+    "<p id=\"p112\">Todos queriam, a troco de dinheiro, conduzir o navio extrangeiro ao ancoradouro e para isso exigiam um preço fabuloso.</p>",
+    "<p id=\"p113\">Formidaveis importunos os taes negros de Barbados!</p>",
+    "<p id=\"p114\">A edificação de Bridgetown, puramente ingleza, é curiosa, pittoresca mesmo, si bem que uniforme.</p>",
+    "<p id=\"p115\">As casas, baixas quasi todas, geometricamente dispostas, alpendradas na frente, simples e elegantes na sua architectura, são confortaveis e convidam ao <em>far-niente</em>.</p>",
+    "<p id=\"p116\">As ruas, porém, estreitas e mal calçadas, são, por assim dizer, intransitaveis, em consequencia do poeiral que sobe, como fumaça, ao rosto dos transeuntes.</p>",
+    "<p id=\"p117\">No que respeita a estabelecimentos importantes, vimos a―<em>St. Leonard&#x27;s School</em> e uma igreja-cemiterio.</p>",
+    "<p id=\"p118\">A estatua de Nelson, o heroe de Trafalgar, ergue-se, em bronze massiço, n&#x27;uma das melhores praças do logar―<em>Nelson&#x27;s square</em>, si me não engano.</p>",
+    "<p id=\"p119\">Os poucos hoteis que existem na ilha são vastos e offerecem o necessario conforto ao viajante: boa mesa, bons petiscos, magnifico vinho, deliciosos sorvetes―<em>ice-cream</em>―e, finalmente, boas camas e muito aceio.</p>",
+    "<p id=\"p120\">O brazileiro que viaja, com raras excepções, tem necessidade imprescindivel de duas cousas que elle julga essenciaes ao seu bem estar: café e cigarros.</p>",
+    "<p id=\"p121\"><em>Spleen</em> e charutos―são cousas inseparaveis de um inglez da Inglaterra; café e cigarros―eis o que um brazileiro não dispensa.</p>",
+    "<p id=\"p122\">Infelizmente para nós, o café, tal qual se prepara em Barbados, é um licor detestavel composto de muito pó e pouca agua, que os naturaes mixturam á guisa de chocolate, mas de um sabor desagradavel, repugnante.</p>",
+    "<p id=\"p123\">Duas linhas de bonds percorrem a capital d&#x27;um extremo a outro.</p>",
+    "<p id=\"p124\">A ilha é circumdada por uma via-ferrea.</p>",
+    "<p id=\"p125\">De resto, é admiravel senão assombroso o progresso d&#x27;essa colonia, relativamente pequena e tão longe da metropole.</p>",
+    "<p id=\"p126\">E, note-se, de vez em quando atravessam aquellas regiões terriveis cyclones produzindo estragos incalculaveis em toda a extensão da ilha. Innumeras embarcações, algumas de grande porte, têm sido arrojadas á costa por esses formidaveis meteóros. O ultimo cahiu em 1851 e figura nos annaes da navegação como um dos grandes desastres maritimos do Atlantico.</p>",
+    "<h2 id=\"p127\">III</h2>",
+    "<p id=\"p128\">Na manhã do dia 13 suspendemos ancora em direcção á ilha da Jamaica, fundeando no mesmo dia na bahia de Port-Royal.</p>",
+    "<p id=\"p129\">Denso nevoeiro envolvia, como uma gaze alvissima, as altas montanhas que orlam magestosamente a antiga colonia hespanhola.</p>",
+    "<p id=\"p130\">Ao approximarmo-nos da pequena e elegante cidade de Port-Royal, pedimos pratico o qual nos levou á Kingston.</p>",
+    "<p id=\"p131\">O brazileiro que, depois de longa ausencia do Brazil, chega á Jamaica sente logo um prazer especial, um fremito de patriotismo, ao contemplar as soberbas montanhas da ilha, tanto ellas lembram a natureza do nosso paiz. A bahia, salpicada de interessantes ilhotas de verduras, verdadeiras ilhas fluctuantes, em cujas aguas immoveis bandos de aves ribeirinhas ostentam sua plumagem garrída e multicolor, voando d&#x27;uma margem á outra n&#x27;uma contradansa animada, offerece aspectos lindissimos. Jamaica parece um pedaço do Brazil transplantado para as Antilhas, tal a opulencia da sua natureza.</p>",
+    "<p id=\"p132\">É a maior e a mais florescente das colonias inglezas da America depois de Barbados. Mede approximadamente quarenta leguas de comprimento.</p>",
+    "<p id=\"p133\">Kingston não é uma cidade como Bridgetown, onde a cada passo depara-se com uma prova de adiantamento material. É, por assim dizer, uma capital morta, quasi sem commercio, mas, em compensação, muito mais pittoresca que a capital de Barbados. Os habitantes são morigerados, e uma paz religiosa parece reinar no seio de cada familia.</p>",
+    "<p id=\"p134\">Ha mais pobresa, é certo, mas incomparavelmente o povo é mais educado, mais pronunciado o instincto de civilisação.</p>",
+    "<p id=\"p135\">Muitas estatuas. Vimos as de Lewis Quier Bower Bonk, nascido em 1815, Edward Jordon, um dos principaes fundadores da―<em>Jamaica Mutual Life Assurance Society</em>, Sir Charles Theophilus Metcaf, governador em 1845―todas ao redor de um parque. Isso prova quanto respeito infunde ao inglez o nome de um compatriota celebre.</p>",
+    "<p id=\"p136\">Um brazileiro estabelecido em Kingston disse-nos ser o <em>Almirante Barroso</em> o primeiro navio brazileiro que ahi aportava desde 1871.</p>",
+    "<p id=\"p137\">Nossa demora em Jamaica foi rapida como em Barbados. Telegrammas officiaes do Rio apressavam-nos cada vez mais. Já se havia inaugurado a Exposição de Nova Orleans; era-nos forçoso assistir ao menos o encerramento. Estavamos convictos de que o cruzador brazileiro ia figurar com brilho no importante certamen americano. Tanto em Bridgetown como em Kingston não lhe faltaram elogios de pessoas competentes.</p>",
+    "<p id=\"p138\">Todos anceavamos pela chegada ao paiz maravilhoso dos <em>yankees</em>, ao berço da electricidade, todos queriamos conhecer <em>de visu</em> o celebrado paiz das descobertas engenhosas. Desde logo entrámos, de combinação, em «serios» estudos do idioma inglez praticando uns com os outros, compulsando manuaes de conversação, decorando significados, preparando-nos, emfim, da melhor forma, para retribuir gentilezas, captar amizades, responder a todas as perguntas que nos fossem feitas á queima roupa. Sim, porque tudo quanto haviamos aprendido theorica e praticamente na Escola, não era bastante. Faltava-nos a facilidade, o traquejo da palavra extrangeira, que haviamos de adquirir á força de vontade e applicação assidua.</p>",
+    "<p id=\"p139\">Alguns officiaes, entre os quaes o commandante, riam-se do nosso apuro, e, de vez em quando, atiravam-nos de surpreza uma pergunta em inglez. Quanto disparate, quanta tolice a principio! O certo é que depois, com o tempo, já nos entendiamos soffrivelmente. <em>Noblesse oblige</em>...</p>",
+    "<h2 id=\"p140\">IV</h2>",
+    "<p id=\"p141\">A hospitaleira sociedade de Jamaica havia-nos conquistado a sympathia. Todos sentimos deixar tão cedo aquella encantadora ilha, cujos habitantes nos tinham prodigalisado tão generoso acolhimento. Lenços ascenavam para bordo ao deixarmos o ancoradouro ás 5 horas da tarde de 21, despedindo-nos talvez para sempre d&#x27;essa boa gente.</p>",
+    "<p id=\"p142\">Durante os dias 22 e 23, mar e vento rebellaram-se contra o navio.</p>",
+    "<p id=\"p143\">Navegavamos á bolina, sempre á vela e a vapor, amurados por bombordo.</p>",
+    "<p id=\"p144\">Grandes rajadas frias sopravam do norte, cantando nos cabos da mastreação, sacudindo-os com violencia.</p>",
+    "<p id=\"p145\">O thermometro baixara sensivelmente, e a columna barometrica punha-nos calefrios...</p>",
+    "<p id=\"p146\">O mar quebrava-se de encontro ás bochechas do cruzador desafiando-lhe a resistencia colossal.</p>",
+    "<p id=\"p147\">Sabiamos que a latitude em que navegavamos, nas Antilhas, era muito frequentada pelos cyclones, esses terriveis inimigos dos navegantes, que arrastam em sua cauda milhares de vidas. Receiavamos esses phenomenos tanto mais porque os seus effeitos fazem-se sentir a grandes distancias.</p>",
+    "<p id=\"p148\">Os symptomas visiveis, si não eram evidentes, approximavam-se das descripções de navegantes experimentados. O céo estendia-se limpo, como um largo pallio azul esbranquiçado; apenas no horisonte fluctuavam pequenos <em>stratus</em> em fórma de rabo de gallo e algumas estrias avermelhadas, escarlates, despertavam-nos a attenção.</p>",
+    "<p id=\"p149\">Ao meio-dia o sol tinha uma côr baça, com um disco azulado ao redor.</p>",
+    "<p id=\"p150\">E crescia o mar em vagalhões medonhos e esfusiava o vento no cordame.</p>",
+    "<p id=\"p151\">O navio caturrava e arfava morosamente; ouvia-se o barulho do helice trabalhando fóra d&#x27;agua.</p>",
+    "<p id=\"p152\">Pela madrugada de 24 lobrigámos por boréste o pharol da ilha de Cuba, de luz muito branca, e no dia seguinte sulcavamos o golfo do Mexico.</p>",
+    "<p id=\"p153\">Poucos dias restavam para alcançarmos Nova-Orleans.</p>",
+    "<p id=\"p154\">E nada do supposto cyclone!</p>",
+    "<p id=\"p155\">Por via de duvidas, como o tempo continuasse borrascoso, ferrámos a maior parte do panno, conservando apenas as gaveas risadas nos <em>terceiros</em> e a mezena de capa.</p>",
+    "<p id=\"p156\">Capeámos tres dias consecutivos, sem que apparecesse o medonho visitante.</p>",
+    "<p id=\"p157\">No quinto dia o vento amainou rondando para nordeste e o mar, por força das circumstancias, tambem acalmou-se. Ferrámos o resto do panno, navegando só a vapor.</p>",
+    "<p id=\"p158\">A idéa da chegada preoccupava todos os espiritos. Os Estados-Unidos eram o assumpto de todas as conversações.</p>",
+    "<p id=\"p159\">Cedo tratou-se da limpeza do navio.</p>",
+    "<p id=\"p160\">Cada qual tratou de si, de sua roupa, de seus objectos que o mar sacudira de um lado a outro dos camarotes. Os alojamentos apresentavam o curioso aspecto de um campo de batalha; malas confundiam-se umas sobre outras formando empilhamentos, a roupa branca usada andava de mixtura com os fatos novos de panno; livros, papeis―tudo quanto era de uso quotidiano estava espalhado no convéz, como si andasse por ali alguma creança traquinas.</p>",
+    "<p id=\"p161\">Guerra ao môfo! Roupas ao sol! Ninguem se fez esperar. Começaram as arrumações, uma faina açodada, durante a qual soaram boas gargalhadas filhas de inalteravel bom humor.</p>",
+    "<p id=\"p162\">Os guardas-marinha alojavam-se á pôpa n&#x27;um acanhadissimo compartimento que mal os comportava. Ahi tinham suas camas, suas malas, seus livros.</p>",
+    "<p id=\"p163\">Quantos prejuizos! Quantas decepções!</p>",
+    "<p id=\"p164\">E todos acocorados, arrumando e desarrumando, n&#x27;uma confusão burlesca, maldiziam o mar e apostrophavam o vento. Neptuno e Eolo nunca receberam tantas manifestações desairosas. Pois não! Ninguem tem suas cousas para vel-as de um dia para outro arruinadas, inutilisadas pelos caprichos incoerciveis do mar e do vento.</p>",
+    "<p id=\"p165\">Finalmente, como nada ha melhor que um dia depois de outro, veio o dia 29 de Março em que dos váos do joanete de prôa o gageiro annunciou―terra!</p>",
+    "<p id=\"p166\">Continuava, entretanto, incessantemente, a asáfama. A guarnição da bateria occupava-se da limpeza das peças, collocando-as em posição, abrindo e fechando culatras, lixando-as, lubrificando-as emquanto o fiel ia distribuindo o cartuxame.</p>",
+    "<p id=\"p167\">Havia uma alegria geral a bordo e sentia-se um vago odor de tintas, como ao entrar-se n&#x27;uma casa nova, pintada de fresco.</p>",
+    "<p id=\"p168\">Já era tempo de repousarmos das fadigas da viagem.</p>",
+    "<h2 id=\"p169\">V</h2>",
+    "<p id=\"p170\">Ninguem póde imaginar o que é a chegada de um navio de guerra a porto extrangeiro depois de uma tempestade ou mesmo depois d&#x27;uma ameaça de temporal. A faina tor-na-se geral e o ruido inevitavel. É de ver-se a promptidão, a rapidez com que se executam as ordens. Como que ha mais vontade para o trabalho, desenvolve-se logo um contagioso bem estar, ninguem foge ao serviço.</p>",
+    "<p id=\"p171\">Tezar cabos de laborar, baldear o convez a ficar alvo e polido, como uma sala de visitas, limpar, areiar os metaes amarellos até ficarem relusentes como ouro de lei, ferrar o panno a capricho, cuidadosamente, de modo a confundil-o com as vergas e os mastros, preparar os escaleres―tudo isso é cousa d&#x27;um abrir e fechar d&#x27;olhos.</p>",
+    "<p id=\"p172\">A guarnição do <em>Almirante Barroso</em>, disciplinada e obediente como todas as que serviam sob as ordens do commandante Saldanha, primava pelo aceio, pela ordem, pela destreza e pela actividade. Não se lhe póde fazer maior elogio. Cada marinheiro era como uma machina prompta sempre ao menor impulso.</p>",
+    "<p id=\"p173\">A chibata era n&#x27;esse tempo, como ainda hoje o terror das guarnições da armada.</p>",
+    "<p id=\"p174\">Sempre manifestei-me contra esse barbaro castigo que avilta e corrompe em vez de corrigir. Um castigo de chibata é a cousa mais revoltante que já tenho visto, mormente quando é mandado applicar por authoridade deshumana, sem noções do legitimo direito que a cada homem assiste, quem quer que elle seja soldado ou pariá.</p>",
+    "<p id=\"p175\">O meu primeiro passo ao deixar a Escola e envergar a farda de guarda-marinha foi publicar um protesto contra essa pena infamante, e fil-o desassombradamente, convicto mesmo de que sobre mim ia cahir a odiosidade de meus superiores em geral apologistas da chibata.</p>",
+    "<p id=\"p176\">A primeira vez que minha posição official obrigou-me a assistir um desses castigos, tive impetos de bradar com toda a força dos pulmões contra semelhante attentado á natureza humana.</p>",
+    "<p id=\"p177\">Quem já assistiu uma d&#x27;essas pavorosas scenas do eito, magistralmente descriptas por Julio Ribeiro na sua obra <em>A Carne</em>, póde fazer idéa do que seja o castigo da chibata.</p>",
+    "<p id=\"p178\">Despir-se a meio corpo um pobre homem, um servidor da patria, pés e mãos algemados, muita vez depois de trez dias de <em>solitaria</em> a pão e agua, e descarregar-se-lhe sobre a espinha, sobre as espaduas, sobre o peito, sobre o ventre, na cara mesmo, em todo o corpo cincoenta, cem, duzentas chibatadas, em presença de todos os seus companheiros, me parece indigno d&#x27;uma geração que se préza, de uma sociedade de homens civilisados, de cidadãos, de cavalheiros que ostentam triumphalmente galões dourados na farda―na farda, que significa a nobreza, a coragem, o patriotismo e a honra d&#x27;uma nação.</p>",
+    "<p id=\"p179\">Revoltei-me contra semelhante barbaridade inquisitorial, como quem tem consciencia de que está praticando uma acção justa e honrosa. Doía-me por um lado pertencer a uma classe nobre por tantos titulos, é certo, mas em cujo seio era permittido a chibata e, o que é mais, o seu abuso.</p>",
+    "<p id=\"p180\">A esse tempo a <em>Gazeta de Noticias</em> do Rio de Janeiro publicava semanalmente um boletim litterario no louvavel intuito de estimular os incipientes das letras. Offerecia-se-me opportunidade para um conto maritimo, cujo assumpto fosse a chibata.</p>",
+    "<p id=\"p181\">Escusado é dizer que o meu artigo provocou o despeito dos culpados indirectamente feridos no seu amor proprio. Embora! Fiquei satisfeito, como si tivesse sacudido para longe um fardo pesadissimo; e, é preciso dizer, não hesitei em declarar-me autor do conto que vinha firmado por meu nome, então desconhecido na armada.</p>",
+    "<p id=\"p182\">Alguns de meus companheiros taxaram-me de imprudente e «indiscreto». Outros levaram seus conselhos até á minha <em>inexperiencia de adolescente indisciplinado</em>.</p>",
+    "<p id=\"p183\">Todo o mundo julgou-se com direito a censurar meu procedimento: «que roupa suja deixa-se ficar em casa; que a chibata era um castigo imprescindivel», e outros arrasoados soffrivelmente banaes.</p>",
+    "<p id=\"p184\">Meu consolo é que d&#x27;entre aquelles que preconisavam os effeitos prodigiosos da chibata n&#x27;outros tempos, muitos concorreram em demasia para a sua extincção.</p>",
+    "<p id=\"p185\">Dei parabens á patria e á humanidade.</p>",
+    "<h2 id=\"p186\">VI</h2>",
+    "<p id=\"p187\">Como militar e disciplinador o commandante Saldanha da Gama distinguia-se por sua inflexibilidade porventura exagerada, especialmente para com as guarnições sob seu zeloso commando. Temperamento atrabiliario, sanguineo-nervoso, sujeito a transições bruscas, inesperadas, impetuosas e violentas, o illustre marinheiro, espirito eminentemente illustrado, não sabia, entretanto, guardar a necessaria calma quando devia applicar as penas do codigo. Essas penas, como se sabe, acham-se perfeitamente explicitas, precisamente formuladas de modo a não deixar duvida nos espiritos rectos e amigos da lei. Entre os artigos que constituem o codigo penal militar existe um que limita o numero de chibatadas, o qual não deve, em caso algum, exceder de vinte e cinco por dia.</p>",
+    "<p id=\"p188\">Pois bem, o commandante Saldanha pouquissimas vezes castigava conforme a lei. Collocava acima d&#x27;ella seus caprichos inexplicaveis, sua natureza rancorosa, sua vontade suprema. Nao trepidava, e isto é sabido, em mandar açoitar com duzentas chibatadas uma praça qualquer, tal fosse o delicto commettido. A um simples olhar seu as guarnições tremiam como caniços. A qualidade caracteristica d&#x27;esse illustre official era ser arbitrario e prepotente. Por isso a guarnição do <em>Almirante Barroso</em> corria a seus postos, em occasião de manobra, com a velocidade d&#x27;uma setta.</p>",
+    "<p id=\"p189\">Estavamos quasi á entrada do Mississipe, a grande arteria fluvial da America do Norte, que nós imaginavamos um colosso talvez superior em volume d&#x27;agua ao Amazonas,―o Mississipe, decantado pelo autor dos <em>Natchez</em>, e em cujas margens fica a cidade de Nova Orleans nosso ponto de chegada.</p>",
+    "<p id=\"p190\">Ninguem pensava mais no Rio de Janeiro para só se lembrar de Nova Orleans, a <em>Cidade Crescente</em>, como a denominam os americanos.</p>",
+    "<p id=\"p191\">Trez horas da tarde, mais ou menos. Embarcações á vela e vapores bordejavam fóra da barra á espera de pratico, sem o qual era impossivel a entrada. Mar calmo, com uma côr esbranquiçada, lembrando na sua quietação dormente um vasto lago estagnado. Em frente, muito longe ainda, mal distinguiamos com o binoculo o pharol, microscopica torre branca, invisivel quasi.</p>",
+    "<p id=\"p192\">Envolvidos em grossas capas de lã, abotoados até o pescoço ao abrigo do frio que se tornava insupportavel para nós da zona torrida, de pé no tombadilho, machina a um quarto de força, bandeira nacional desfraldada na carangueja do mastro de ré, esperavamos tambem o <em>pilot</em> que nos devia conduzir á Nova Orleans, 110 milhas da foz do Mississipe.</p>",
+    "<p id=\"p193\">O Mississipe! Dentro em pouco sulcavamos a grande corrente.</p>",
+    "<p id=\"p194\">Não tardou muito o pratico, por cujo intermedio tivemos noticia da estrondosa manifestação com que os habitantes da cidade americana aguardavam a chegada do cruzador brazileiro.</p>",
+    "<p id=\"p195\">Bella surpreza essa! Cresceu o enthusiasmo entre os noveis officiaes.</p>",
+    "<p id=\"p196\">Entrámos. Durante o nosso trajecto pelo Mississipe a anciedade a bordo tocou o seu auge. Queriamos, todos a um tempo, avistar as embarcações que, dizia-se, vinham nos receber.</p>",
+    "<p id=\"p197\">O autor d&#x27;estas simples notas de viagem, que admira os Estados-Unidos como uma segunda patria, porque ali moram juntas todas as liberdades e florescem prodigiosamente todas as nobres idéas civilisadas, de braços cruzados estendia o olhar cheio de admiração, cheio de deslumbramento por cima das extensas planicies das margens do grande rio.</p>",
+    "<p id=\"p198\">O pôr do sol entre a neblina que cobria os horisontes fazia lembrar as paginas de Chateaubriand na sua <em>Voyage en Amérique</em>, paginas esculpturaes e cheias da commovida nostalgia dos que se vão da patria...</p>",
+    "<p id=\"p199\">Quanta verdade nas sumptuosas descripções do poeta! Quanta poesia n&#x27;aquellas paragens desertas da foz do Mississipe,―Sahara de neve estendendo-se a perder de vista nos horisontes sem fim! Que de maravilhas occultavam-se por traz d&#x27;aquellas planicies, lá onde o olhar não attingia!</p>",
+    "<p id=\"p200\">Eram Ave-Marias. Lembrei-me do Brazil, dos sertões de minha terra natal, da torresinha branca do Senhor do Bomfim badalando o <em>terço</em> das almas, justamente aquella hora, quando as boiadas recolhiam mugindo, pesadas e melancolicas...</p>",
+    "<p id=\"p201\">Ave-Marias!... Mesmo quando não se é crente, áquella hora da tarde o coração fica cheio de não sei que terna e piedosa uncção mystica...</p>",
+    "<p id=\"p202\">Fundeámos no ponto em que o rio se divide em dois braços ou pequenos confluentes, e ahi passámos a noite inteira, essa longa e tristissima noite de inverno.</p>",
+    "<p id=\"p203\">Frio de rachar. As aguas do rio, pardas e barrentas, estavam quasi geladas.</p>",
+    "<p id=\"p204\">As margens do Mississipe, em varios pontos, são, no inverno, verdadeiras planicies, onde apenas medra a herva rasteira. Á distancia, pobre alma perdida no descampado, ergue-se ás vezes uma arvore muito esguia, como um phantasma de braços abertos para o céo. De quando em quando atravessa a solidão uma ave desconhecida batendo as azas, como um agouro.</p>",
+    "<p id=\"p205\">N&#x27;outros logares, porém, vêm-se rebanhos pastando silenciosamente, plantações verdejantes, casas de campo, postes de correio, em cujas portas destacam-se em caracteres maiusculos as palavras―<em>Post office</em>.</p>",
+    "<p id=\"p206\">O povo parece viver satisfeito no meio de suas plantações e de seu gado, entregue á cultura e á creação.</p>",
+    "<p id=\"p207\">Nuvens de mosquitos atordoaram-nos toda a noite. «―Caramba! exclamava o barbeiro de bordo, um estimavel hespanhol que traziamos do Rio de Janeiro. Caramba! Mosquitos por mosquitos me gustam mas los del Brasil!» E tinha razão o nosso companheiro. Os mosquitos do Mississipe são muito capazes de dar cabo d&#x27;um pobre homem. E que medonha orchestração nos ouvidos da gente?</p>",
+    "<p id=\"p208\">Felizmente na manhã do dia seguinte levantámos ferro.</p>",
+    "<p id=\"p209\">O navio estava completamente prompto a fazer sua entrada em Nova Orleans. Durante quasi toda a noite a guarnição occupara-se em colher cabos, esfregar a amurada e baldear o costado.</p>",
+    "<p id=\"p210\">Como passatempo liamos os jornaes que o pratico trouxera, os quaes noticiavam a recepção popular e official que se nos preparava.</p>",
+    "<p id=\"p211\">Dois hiates a vapor―o <em>Cora</em> e o <em>Pansy</em>―propriedade de Mr. Morris, largariam de Nova Orleans a nosso encontro, embandeirados, com bandas de musica, commissões de senhoras, representantes do commercio e d&#x27;outras classes sociaes.</p>",
+    "<p id=\"p212\">Ou fosse a natural affinidade que existe entre as duas nações americanas, ou fosse o facto de ir a bordo do cruzador brazileiro um representante da familia imperial do Brazil, o certo é que durante nossa travessia da foz do Mississipe á cidade fomos con Ou fosse a natural affinidade que existe entre as duas nações americanas, ou fosse o facto de ir a bordo do cruzador brazileiro um representante da familia imperial do Brazil, o certo é que durante nossa travessia da foz do Mississipe á cidade fomos constantemente saudados de ambas as margens do rio a tiros de espingarda e a lenços que nos acenavam de longe.</p>",
+    "<p id=\"p213\">E o <em>Almirante</em> seguia devagar, alvo de mil olhares curiosos.</p>",
+    "<p id=\"p214\">Ao meio-dia ouvimos as notas de uma musica alegre que se approximava, e em breve surgiram n&#x27;uma curva do rio os dois magnificos hiates―o <em>Cora</em> e o <em>Pancy</em>―apinhados de gente, enfeitados de galhardetes de côres variadas, em cujos mastros tremulavam as duas bandeiras amigas.</p>",
+    "<p id=\"p215\">De ambos os lados, no cruzador e nos hiates, hurrahs confundiam-se no ar.</p>",
+    "<p id=\"p216\">Em viva effusão de inexprimivel jubilo patriotico estreitavam-se as duas grandes potencias da America; a mesma brisa balouçava simultaneamente os dois gloriosos pavilhões.</p>",
+    "<p id=\"p217\">A gente do <em>Barroso</em> subiu ás vergas accelerada, e, acenando com os lenços e os bonés, saudava com vivas estrepitosos e delirantes acclamações aos Estados-Unidos, ao mesmo tempo que das duas embarcações partiam ruidosas manifestações ao Brazil.</p>",
+    "<p id=\"p218\">Fardada em segundo uniforme, espada e dragonas, a officialidade do cruzador brazileiro, em pé no tombadilho, vivamente commovida, descobria-se a todo instante risonha e feliz.</p>",
+    "<p id=\"p219\">Sentiamos a falta de uma banda de musica bem organisada, que n&#x27;aquelle momento, verdadeiramente solemne, entoasse o hymno da republica a bordo.</p>",
+    "<p id=\"p220\">Passado o primeiro momento de delirio, approximaram-se os dois hiates que nos acompanhavam e o cruzador diminuiu a marcha. Ficámos borda á borda. N&#x27;um instante toda aquella gente que vinha nos vaporesinhos, passou para o <em>Barroso</em>.</p>",
+    "<p id=\"p221\">Houve um silencio respeitoso de parte a parte e começaram os abraços.</p>",
+    "<p id=\"p222\">O consul geral brazileiro, Sr. Dr. Salvador de Mendonça, tão conhecido entre nós por seu talento e por sua illustração, como homem de letras e diplomata, juntamente com Mr. Eustis, consul em Nova-Orleans, foram recebidos no portaló pelo commandante e officiaes com todas as honras que lhes eram devidas. Seguiram-se os representantes da imprensa, do commercio, etc.</p>",
+    "<p id=\"p223\">Conduzidos á camara, desde logo estabeleceu-se entre brazileiros e americanos uma camaradagem franca, uma corrente communicativa de affabilidades, como si já fossemos conhecidos velhos. As taças de <em>champagne</em> chocavam-se, vivas succediam-se, levantavam-se <em>toasts</em> ás duas nações, trocavam-se os mais espontaneos comprimentos.</p>",
+    "<p id=\"p224\">A viagem continuou ao som da musica do <em>Cora</em> e do <em>Pansy</em>.</p>",
+    "<p id=\"p225\">Ás 4 horas da tarde largámos ferro defronte da antiga capital da Luiziania.</p>",
+    "<h2 id=\"p226\">VII</h2>",
+    "<p id=\"p227\">Nova-Orleans é, talvez, a cidade mais importante do sul dos Estados-Unidos.</p>",
+    "<p id=\"p228\">Nosso primeiro cuidado, como era natural foi desembarcar, «ir á terra», ceiar bem e dormir tranquillamente um somno bom e reparador. Nao nos faltariam esplendidos hoteis e magnificos <em>rooms</em> onde podessemos, á vontade, descansar dos trabalhos da viagem.</p>",
+    "<p id=\"p229\">Nossa demora devia prolongar-se ahi mais do que em qualquer outro porto, por causa da Exposição e a instancias dos habitantes da cidade, que nos preparavam deliciosas surprezas.</p>",
+    "<p id=\"p230\">Tinhamos tempo bastante para ver Nova-Orleans, para observar os costumes americanos e fazer um juizo mais ou menos approximado d&#x27;aquelle bello povo.</p>",
+    "<p id=\"p231\">O porto estava atulhado de barcas de commercio―vastas embarcações de dois e trez pavimentos, duas e trez chaminés negras a deitar fumaça n&#x27;uma actividade constante, rodas na pôpa, muito mais amplas que as nossas barcas Ferry do Rio de Janeiro. Atopetadas de saccas de algodão e outros generos do paiz, esperavam o momento preciso e regulamentar de se fazerem ao largo.</p>",
+    "<p id=\"p232\">Emquanto esperavamos, vivamente anciosos, o escaler que nos devia conduzir ao caes, assestavamos o oculo para a cidade quasi silenciosa áquella hora, e cujas ruas não tardariamos a conhecer. Accendiam-se os primeiros bicos de gaz. Ao longe, n&#x27;alguma egreja remota, badalava um sino triste. Já não se ouvia quasi o brouhaha quotidiano. Numerosas embarcações cruzavam-se no rio. Ouviamos guinchos de locomotivas e o surdo ruido de carros que ainda labutavam.</p>",
+    "<p id=\"p233\">Alguns officiaes deixaram-se ficar aguardando o dia immediato para mais commodamente satisfazerem sua curiosidade de viajantes em terra extrangeira.</p>",
+    "<p id=\"p234\">entrada de nova-orléans</p>",
+    "<p id=\"p235\">Era fim de inverno. Ameaçava chover. O frio continuava bastante forte ainda e os camarotes do <em>Barroso</em> offereciam, nessas condições, agasalho confortavel aos mais friorentos.</p>",
+    "<p id=\"p236\">Na manhã seguinte, grupos de officiaes brazileiros, uns fardados, outros á paisana, percorriam Nova-Orleans.</p>",
+    "<p id=\"p237\">O <em>St. Charles Hotel</em>, um dos melhores estabelecimentos da cidade, e o <em>Royal Hotel</em>―primeiro em luxo e ornamentação―eram procurados avidamente.</p>",
+    "<p id=\"p238\">Os jornaes davam noticias circumstanciadas de nossa chegada e annunciavam festas em homenagem ao Brazil.</p>",
+    "<p id=\"p239\">Uma vez installados nos hoteis, cada um de nós em seu vasto aposento, onde nada faltava, tão differente dos estreitos camarotes de bordo, dividimo-nos em grupos.</p>",
+    "<p id=\"p240\">Quanto a mim, o meu primeiro cuidado foi munir-me de um guia da cidade, especie de <em>pocket-book</em> muito commodo, registrando indicações uteis de estabelecimentos e logares principaes.</p>",
+    "<p id=\"p241\">Meu quarto ficava no segundo andar do <em>St. Charles Hotel</em> com frente para a rua do mesmo nome―uma saleta mobiliada com a maxima sobriedade, sem luxuosas decorações, contendo apenas os moveis indispensaveis a um rapaz solteiro, e o fogão a um canto.</p>",
+    "<p id=\"p242\">Depois de magnifico banho morno em bacia de marmore (perdôem-se-me estas innocentes confidencias, aliás de bom gosto) seguido de um valente almoço de ostras crúas, as melhores que eu tenho provado, regadas á Sauterne, mastigando (é o termo, porque não sou lá muito admirador de charutos) mastigando um charuto, que não sei bem si era de Havana, sahi a fazer meu primeiro passeio, minha <em>promenade</em> matinal, começando pela Canal Street, a rua mais importante de Nova Orleans, que a divide em dois grandes bairros―o francez e o hespanhol.</p>",
+    "<p id=\"p243\">No cruzamento das ruas de St. No cruzamento das ruas de St. Charles e Canal erguia-se a estatua de Clay. É esse o ponto principal da cidade e o de maior movimento nos dias uteis.</p>",
+    "<p id=\"p244\">Parei defronte do monumento e consultei meu alcorão, quero dizer meu guia manual.</p>",
+    "<p id=\"p245\">«<em>Estatua de Clay</em>―Inaugurada solemnemente no dia 12 de Abril de 1860. Joêl T. Harl, de Kentucky, o artista que deu forma e proporções á estatua, assistiu ao acto. O orador official foi Wen H. Hemt.».</p>",
+    "<p id=\"p246\">Maldito laconismo! Pouco adiantei com as explicações do livrinho.</p>",
+    "<p id=\"p247\">A estatua é de bronze, sobre pedestal de marmore, e mede, approximadamente, quinze pés inglezes de altura.</p>",
+    "<p id=\"p248\">―Continuam as estatuas! exclamei recordando as que vira em Barbados e Jamaica. Felizmente até agora não vira a de nenhum monarcha. Veio-me então á memoria aquella colossal massa de bronze que se ergue no largo do Rocio, no Rio de Janeiro, em fórma de um monarcha escanchado n&#x27;um bello cavallo.</p>",
+    "<p id=\"p249\">Tive pena de não ser aquelle bronze aproveitado para outra cousa mais digna e util.</p>",
+    "<p id=\"p250\">―Que diabo! Aquillo é uma pagina de historia patria, reflecti.―E continuei o meu <em>tour</em>.</p>",
+    "<p id=\"p251\">A Canal Street é o centro commercial de Nova-Orleans, é a rua do Ouvidor d&#x27;aquella cidade, sem os grandes inconvenientes do nosso querido becco.</p>",
+    "<p id=\"p252\">Larga, bastante espaçosa e comprida, offerece transitos especiaes para a população, para trens, bondes e carruagens.</p>",
+    "<p id=\"p253\">As ruas, na maior parte são mal calçadas, principalmente para o interior da cidade.</p>",
+    "<p id=\"p254\">É, sem duvida, admiravel semelhante incuria em se tratando de americanos do norte, entretanto, é uma verdade que não deve ser esquecida, para consolo de nossas municipalidades.</p>",
+    "<p id=\"p255\">Na Canal se acham os melhores e mais solidos edificios, as mais fortes casas commerciaes, os mais importantes armazens da cidade, cafés, restaurantes, clubs, etc.</p>",
+    "<p id=\"p256\">Convenci-me desde logo que os principaes productos industriaes de exportação eram―assucar e algodão, como bem presumira ao desembarcar, no caes, onde era enorme a accumulação de fardos desses dois generos.</p>",
+    "<p id=\"p257\">De vitrine em vitrine, observando sempre, escrupulosamente, curiosamente, á cata de novidades extrangeiras, posso affirmar que nada vi, surprehendente... Ah! sim, vi umas graciosas caixeiras accudirem pressurosas e desenvoltas, com o desembaraço proprio de sua raça, aos compradores, cousa aliás muito simples, muitissimo natural, mas não no Brazil, onde as senhoras estão eternamente prohibidas de competir com o outro sexo na vida publica.</p>",
+    "<p id=\"p258\">Parece-me que só n&#x27;este paiz ainda não se observa nem se permitte esse costume tão natural, tão proprio, tão efficaz mesmo, das senhoras pobres empregarem-se no commercio a retalho. Na Inglaterra, em Franca, na Allemanha, na Italia e nos Estados-Unidos é habito velho, ao que me consta, as senhoras servirem nos balcões, e é de notar que cumprem seus deveres com assombrosa pericia. Ás nove horas da manhã, que digo eu! ás seis horas, depois de ligeira refeição, encaminham-se para o trabalho quotidiano, felizes, satisfeitas, envolvidas em grossas capas de lã no inverno, a bolsa de um lado, sem siquer fazerem-se acompanhar. Vão direitinhas de casa para a loja ou escriptorio, sem que ninguem lhes dirija uma pilheria, sem que ninguem as desrespeite, e, á noite, recolhem-se da mesma fórma, sempre alegres, transpirando saúde, a face rubra.</p>",
+    "<p id=\"p259\">Muitas vezes sahem das lojas, mudam a <em>toilette</em>, fazem seu penteado, perfeitamente dispostas, e d&#x27;ahi a pouco estão nos bailes, nos concertos, nos theatros.</p>",
+    "<p id=\"p260\">Rara a casa de modas, o armarinho, a livraria onde se não encontra uma senhora exercendo as funcções de simples caxeira, ou como guarda-livros, silenciosa na sua carteira, escripturando cuidadosamente o Caixa.</p>",
+    "<p id=\"p261\">Em alguns estabelecimentos publicos, no Correio, por exemplo, grande parte do serviço é feito por senhoras. Esse edificio, digamol-o de passagem, na rua Canal, é de apparencia extraordinariamente simples e desgraciosa. O serviço, porém, como em toda estação americana é correcto e sem demora.</p>",
+    "<p id=\"p262\">Individuos de muitas nacionalidades acotovellam-se na grande rua.</p>",
+    "<p id=\"p263\">Em Nova Orleans, como em quasi toda a a Luiziania, fala-se mais o francez que outro idioma qualquer, não sendo raro ouvirem-se negociantes, mesmo senhoras de elevada hierarchia falar, embora mediocremente, o hespanhol.</p>",
+    "<p id=\"p264\">Havia chegado o momento fatal, inevitavel, de nos exhibirmos tambem em lingua alheia.</p>",
+    "<p id=\"p265\">Pouco a pouco, nos iamos familiarisando com a população e com o ídioma d&#x27;esse adoravel canto da terra que o Mississipe banha.</p>",
+    "<p id=\"p266\">O dia seguinte ao de nossa chegada á Nova Orleans (31 de Março) estava designado para o encerramento da Exposição das Trez Americas. Avisados d&#x27;esta solemnidade, deviamos comparecer a ella em grande uniforme, encorporados.</p>",
+    "<p id=\"p267\">Foi um dia essencialmente brazileiro esse. Nos convites para a festividade lia-se esta impagavel gentilesa: <em>Brasilian day</em>.</p>",
+    "<p id=\"p268\">Todas as attenções convergiam para o <em>Almirante Barroso (brazilian man of war)</em>. br /&gt; <br/> O palacio da Exposição estava situado a alguns kilometros fóra da cidade, n&#x27;um de seus pontos mais pittorescos, o Upper City Park, á margem do Mississipe―largo edificio vistosamente adornado e do alto do qual se avistava toda a cidade e immediações.</p>",
+    "<p id=\"p269\">Na manhã d&#x27;esse dia, por signal chuvoso e coberto de nevoeiro, embarcámos em trem especial, que nos fôra destinado pelo presidente da Exposição, Mr. Ed. Richardson, um <em>yankee</em> muito amavel, todo cortesia, sempre com um bello e espontaneo sorriso a captivar a gente, correcto sempre, irreprehensivelmente correcto.</p>",
+    "<p id=\"p270\">Embarcámos na Canal street, defronte do <em>Pickwick Club</em>, em companhia de muitos officiaes da Guarda Nacional, de Mr. Richardson e de officiaes da corveta franceza <em>l&#x27;Étoile</em>, que se achava no porto de Nova Orleans, dos consules e outras summidades do paiz.</p>",
+    "<p id=\"p271\">O trem abalou como um raio, todo enfeitado de bandeirolas americanas, brazileiras e d&#x27;outras nações, ao som de musicas e acclamações delirantes, rasgando, na sua marcha vertiginosa, o nevoeiro que cahia sem cessar penetrando os wagons escancarados ao ar frio da manhã, soltando guinchos medonhos...</p>",
+    "<p id=\"p272\">Durante o trajecto não me cansei de observar os sitios que o trem atravessava.</p>",
+    "<p id=\"p273\">De um lado e d&#x27;outro da linha estendiam-se vastas plantações de algodoeiros desfolhados pelo rigor do inverno, amontoados de neve, immoveis phantasmas brancos no silencio infinito dos descampados; casas de campo deliciosas para se passar o verão, trancadas á neve, muito brancas e desoladas, riam, como saudando a nossa passagem, e desappareciam rapidamente no horisonte esfumado.</p>",
+    "<p id=\"p274\">É de vêr a simplicidade reunida á graça que apresentam essas habitações: vêr uma é vêr cem, tal a uniformidade de sua architectura. Em geral são de madeira, pintadas de branco e cinzento, com seu terraço para as calidas noites de verão, jardim e horta arranjados com admiravel cuidado e bom gosto.</p>",
+    "<p id=\"p275\">Absorvido completamente pelo aspecto variado da paisagem, sem prestar attenção ao circulo ruidoso dos collegas, eu (lembro-me bem) formava planos de vida socegada, n&#x27;algum eremiterio entre a eterna frescura das plantas e o amor eterno d&#x27;uma creatura querida.</p>",
+    "<p id=\"p276\">Invejava os simples, os sertanejos, os homens dos campo―esses para quem a vida corre sempre calma, porque seu coração não conhece outro amor senão o da esposa e o dos filhos, esses de quem Boileau dizia</p>",
+    "<p id=\"p277\"><em>Heureux est le mortel qui du mond ignoré</em><br/><em> Vit content de soi même en un coin retiré...</em></p>",
+    "<p id=\"p278\">E eu me transportava outra vez ao Brazil, outra vez eu tinha a nostalgia da patria, a saudade vaga e inexplicavel de minha terra natal.</p>",
+    "<p id=\"p279\">Parecerá uma phantasia de poeta adolescente isto que acabo de dizer, mas é a verdade, a expressão sincera do que eu sentia ao atravessar a região que ia ter lá, ao palacio da Exposição.</p>",
+    "<p id=\"p280\">A tristeza da neve communicava-se ao meu espirito imprimindo n&#x27;elle não sei que despretenciosas ambições de silencio e recolhimento. Alguem já procurou explicar a influencia que exerce o estado hygrometrico da atmosphera no estado psychologico do individuo.</p>",
+    "<p id=\"p281\">Eu de mim só sei que o patriotismo, longe da patria, dupplica.</p>",
+    "<p id=\"p282\">E fechemos esta especie de parenthesis.</p>",
+    "<p id=\"p283\">Uma commissão de cavalheiros, competentemente encasacados, veio receber-nos ao desembarque.</p>",
+    "<p id=\"p284\">Entrámos. Nossa entrada foi verdadeiramente triumphal.</p>",
+    "<p id=\"p285\">Dentro e fóra do edificio era grande a agitação. Ondas de povo entravam e sahiam percorrendo o pittoresco <em>Upper City Park</em>.</p>",
+    "<p id=\"p286\">Felizmente «levantou o tempo», como se costuma dizer.</p>",
+    "<p id=\"p287\">Ao assomar á porta do grande salão de honra o primeiro official brazileiro, o commandante do <em>Barroso</em>, ao lado do consul e do presidente da Exposição, a orchestra de professores, brilhantemente organisada, rompeu lá dentro o hymno nacional americano (não conheciam o nosso hymno aliás tão vulgarisado), os espectadores que enchiam o vasto recinto ergueram-se, e uma salva estrepitosa de palmas acolheu o resto da officialidade.</p>",
+    "<p id=\"p288\">Houve um momento de verdadeiro delirio, em que todos batiam palmas sem interrupção levantando vivas ao Brazil.</p>",
+    "<p id=\"p289\">Serenado o enthusiasmo, um enthusiasmo indescriptivel, apopletico, tomou a palavra Mr. Richardson, que proferio o discurso de encerramento, saudando a armada brazileira.</p>",
+    "<p id=\"p290\">Seguiu-se na tribuna o orador official, que, n&#x27;um improviso eloquentissimo, patenteou a necessidade de uma união entre todas as nações americanas, desenvolvendo largamente as vantagens que d&#x27;ahi proveriam a todas elas.</p>",
+    "<p id=\"p291\">Falou tambem o governador da Luiziania, e, finalmente, os Srs. Salvador de Mendonça e Saldanha da Gama, cujas palavras foram cobertas dos mais significativos applausos.</p>",
+    "<p id=\"p292\">Terminada a ceremonia oratoria, foi-nos franqueado o edificio da Exposição, que percorremos examinando com interesse os differentes pavilhões industriaes.</p>",
+    "<p id=\"p293\">O Brazil―é triste dizel-o―fizera-se representar de modo bem insignificante.</p>",
+    "<p id=\"p294\">Brilhariamos pela ausencia, si o Governo não tivesse a lembrança de mandar o <em>Almirante Barroso</em>.</p>",
+    "<p id=\"p295\">Amostras de madeiras, café em grão, fumo, artigos de borracha, constituiam os principaes productos brazileiros expostos á curiosidade dos visitantes de quasi todas as partes do mundo civilisado. O pavilhão do Brazil deixava-se ficar em plano inferior aos das outras nações, como si fossemos um pobre paiz, cujos productos não valessem a pena de ser expostos n&#x27;um certamen internacional!</p>",
+    "<p id=\"p296\">D&#x27;ahi, talvez, o assombro dos americanos ao verem o <em>Almirante Barroso</em>, esse esplendido vaso de guerra de envergadura possante, capaz de resistir aos mais fortes temporaes e que elles, os extrangeiros, duvidavam fosse obra nossa.</p>",
+    "<p id=\"p297\">―Como? Pois no Brazil tambem se fabricam navios de guerra? Está muito adiantado o Brazil!</p>",
+    "<p id=\"p298\">E repetiam com um ar de duvida e de ironia medindo d&#x27;alto a baixo e de pôpa á prôa o magestoso cruzador, que balouçava de leve sobre o Mississipe:</p>",
+    "<p id=\"p299\">―Está muito adiantado o Brazil!</p>",
+    "<p id=\"p300\">Entretanto o Mexico, a America Central e as republicas sul-americanas, sem os recursos invejaveis da grande nação, sobresahiam admiravelmente. O pavilhão do Mexico, sobretudo, desafiava a maior parte dos outros não só em abundancia de artigos, mas, principalmente, em belleza e bom gosto, em elegancia e riqueza.</p>",
+    "<p id=\"p301\">Escusado, parece, falar do importante logar que coube aos Estados-Unidos. Que profusão de machinas e instrumentos industriaes de invenção puramente americana! Ali mesmo, á vista do observador, fabricavam-se os mais curiosos objectos de fantasia e de uso domestico; o linho, o algodão, a sêda―eram tecidos rapidamente aos olhos de todos.</p>",
+    "<p id=\"p302\">Imagine-se agora o ruido, a algazarra, a movimentação que devia reinar ali dentro d&#x27;aquelle immenso edificio, certamente muito longe de ser comparado aos palacios de exposições universaes, mas ainda assim um dos maiores que se tem levantado n&#x27;esse genero.</p>",
+    "<p id=\"p303\">Para dar uma idéa de suas dimensões―não o chamaremos vaticano da industria para não exagerar―basta dizer que o salão de musica―<em>music hall</em>―accommodava 11.000 pessoas, inclusive uma vasta área para 600 figuras.</p>",
+    "<p id=\"p304\">Impossivel descrever as amabilidades, as gentilezas que nos foram prodigalisadas largamente pelas adoraveis americanas de Nova Orleans nessa festa democratica de confraternisação internacional; recordar as phrases deliciosas, os galanteios irresistiveis...</p>",
+    "<p id=\"p305\">O que posso affirmar é que o <em>brazilian day</em> ha de perdurar por muito tempo no coração d&#x27;aquelles que tiveram a felicidade de assistir essa bellissima festa.</p>",
+    "<p id=\"p306\">Dias depois voltei ao palacio da Exposição, sosinho, como simples curioso que não tivera tempo bastante para examinar tudo no pequeno espaço de doze horas.</p>",
+    "<p id=\"p307\">Nada mais restava senão o esqueleto nú do edificio em via de demolição. Todos os objectos tinham sido retirados com assombrosa rapidez. Operarios em mangas de camisa martellavam grandes caixões, assobiando monotonamente, emquanto outros carregavam pesados volumes contendo os ultimos especimens da industria americana.</p>",
+    "<p id=\"p308\">Voltei immediatamente com um ar compungido de quem acaba de acompanhar um enterro, lamentando o tempo perdido e exclamando de mim para mim:</p>",
+    "<p id=\"p309\">―Ah! americanos d&#x27;uma figa, sois um povo excepcional!</p>",
+    "<p id=\"p310\">Agora uma pergunta ingenua: Porque é que o Brazil, com os numerosos recursos que tem á mão, timbra em occupar logar segundario em quasi todas as Exposições a que concorre?</p>",
+    "<p id=\"p311\">Indifferença, talvez, simples indifferença de nossos governos.</p>",
+    "<p id=\"p312\">Na celebre Exposição de Philadelphia não sabiamos á ultima hora como e onde accomodar os productos deste paiz, em consequencia de não ter o governo mandado construir um pavilhão especial.</p>",
+    "<p id=\"p313\">Contentamo-nos em enviar objectos bastante conhecidos, não fazemos selecção na escolha d&#x27;elles, não nos importa o modo como devam ser acondicionados.</p>",
+    "<p id=\"p314\">Na Exposição de Vienna ainda o Brazil teve de occupar logar pouco lisongeiro, e si alguns de seus productos principaes tiveram a felicidade de ser premiados foi isso devido, não ao governo, mas tão somente a esforços de muitos negociantes do Rio de Janeiro e do Pará.</p>",
+    "<p id=\"p315\">Annuncia-se para o anno vindouro uma <em>Universal Great Exhibition</em>, nos Estados-Unidos, cujo successo irá rivalisar, talvez, com o da Exposição Universal realisada ha mezes em Pariz e notavel pela colossal e tão celebre torre Eiffel. Nenhuma razão assiste para que a grande nação da America do Sul, o Brazil, não se faça representar com todo o brilho de sua incontestavel riqueza.</p>",
+    "<p id=\"p316\">Agora que somos republica, torna-se dupplamente preciso que patenteemos ao mundo inteiro a infinita variedade de nossas produções agricolas, a opulencia invejavel da flora brazileira e da industria já bastante adiantada d&#x27;este bellissimo paiz, cuja natureza extasiou Humboldt, Agassiz e tantos outros sabios da Europa.</p>",
+    "<p id=\"p317\">Si cada Estado souber cumprir seu dever não poupando esforços para esse nobilissimo fim, certo d&#x27;esta vez não teremos que corar perante as outras nações como nos tempos do anachronico imperio do Sr. D. Pedro II.</p>",
+    "<h2 id=\"p318\">VIII</h2>",
+    "<p id=\"p319\">A grande Exposição Industrial de Nova Orleans prolongou-se até ao <em>Almirante Barroso</em>. O bello cruzador brazileiro começou desde logo a ser o alvo dos curiosos de todas as nações ali representadas.</p>",
+    "<p id=\"p320\">Comprehende-se o vivo interesse do povo em assumptos d&#x27;esta ordem.</p>",
+    "<p id=\"p321\">Não havia na cidade quem não soubesse que estava no porto um navio de guerra do Brazil, e este facto por si só era bastante para que toda a gente ardesse em desejo de vel-o de perto, de o percorrer d&#x27;um extremo a outro.</p>",
+    "<p id=\"p322\">―Quantos canhões traz? perguntava-se. A machina quantas milhas vence por hora? Quantas rotações por minuto?</p>",
+    "<p id=\"p323\">E quando affirmavamos que a machina do <em>Barroso</em> era de ferro Ipanema e d&#x27;outros metaes brazileiros, que todo o navio, da pôpa á prôa, era construcção inteiramente nacional, subia de ponto a surpreza dos nossos visinhos.</p>",
+    "<p id=\"p324\">O quê! No Brazil já se constroem navios de guerra?―<em>It is impossible!...</em> E toda a população, tomada de um quasi espanto, duvidando, talvez, da nossa habilidade, affluía ao caes.</p>",
+    "<p id=\"p325\">Todo o cruzador, desde a camara do commandante até ao alojamento dos marinheiros, desde o tombadilho até ao porão, foi exposto á curiosidade publica.</p>",
+    "<p id=\"p326\">O sexo gentil, com especialidade, repetia suas visitas.</p>",
+    "<p id=\"p327\">Desde ás oito horas da manhã, ao içar-se a bandeira, começavam a atracar lanchas a vapor e escaleres cheios de visitantes de ambos os sexos.</p>",
+    "<p id=\"p328\">Grandes lanchas iam e vinham do caes para o cruzador e do cruzador para o caes, continuamente, incessantemente, apinhadas de passageiros, que pagavam 5 centimos de ida e volta. Cada uma trazia á prôa, em letras esparramadas e vivas, a senha:―<em>Brazilian man of war</em>.</p>",
+    "<p id=\"p329\">Á tarde, depois d&#x27;uma faina acabrunhadora de receber familias e percorrer duas, tres e mais vezes o navio, dando explicações, descrevendo apparelhos e machinismos com uma paciencia de pedagogos, iamos á terra, distrahir nos cafés, nos theatros, nos bailes, tanto mais quanto multiplicavam-se os convites para todas as diversões publicas e familiares.</p>",
+    "<p id=\"p330\">As familias com que iamos entretendo relações de amizade exigiam que fossemos quotidianamente a suas casas, como si nos sobrasse tempo para isso; e, força é confessar, dispensavam-nos um tratamento quasi paternal.</p>",
+    "<p id=\"p331\">A melhor de todas as recepções que tivemos, não obstante o caracter official que a revestia, foi a do Governador da Luiziania, esplendido baile no <em>Royal Hotel</em>, no dia 8 de, no dia 8 de Abril, ao qual compareceram todas as autoridades civis e militares da cidade em uniforme de gala.</p>",
+    "<p id=\"p332\">A casaca, o clak, a gravata de sêda branca, o vestido decotado até aonde permitte a decencia, confundiam-se nos salões do hotel ricamente adornados, cheios de luz, escancarados de par em par como um palacio em festa.</p>",
+    "<p id=\"p333\">A joven officialidade brazileira, eximia em <em>cotillons</em>, expandiu-se a valer n&#x27;essa magnifica <em>soirée</em> de inverno, fria e clara, constellada de botões d&#x27;ouro e brilhante, longe da patria, longe de suas familias, mas no seio d&#x27;um povo que nos amava devéras.</p>",
+    "<p id=\"p334\">Saráo principesco esse de que ainda sinto o saibo exquisito ao traçar as reminiscencias da minha primeira ausencia do Brazil.</p>",
+    "<p id=\"p335\">Mesa abundantissima e franca, desde a deliciosa sôpa d&#x27;ostras com molho inglez á mais fina champagne Clicot, com escala pela <em>mayonnaise</em> de lagosta, fresca e picante, pelo succulento <em>poisson à l&#x27;itallienne</em>, rubro e apettitoso... e tantos, meu Deus, e tantissimos outros pratos maravilhosos inventados pela gula epicurista de todas as gerações desde Luculo até á nossa.</p>",
+    "<p id=\"p336\">Volvemos para bordo seria madrugadinha, tropegos, cansados e somnolentos, palpebras cahidas, supplicando a frescura d&#x27;um travesseiro, dentro de nossas inviolaveis capas da Bretanha.</p>",
+    "<p id=\"p337\">Uma noite brazileira com todos os excessos da nossa educação e do nosso caracter; saudosa noite, a primeira de minha vida em que me enfronhei n&#x27;uma casaca irreprehensivelmente bem feita...</p>",
+    "<p id=\"p338\">O <em>Barroso</em>, diluído na escuridão da noite, aproado á correnteza que descia rio abaixo cantando uma melopéa de lenda, o <em>Barroso</em>―pedaço da patria longinqua―acenava-nos com a sua luzinha amarella palpitando ás rajadas do vento frio.</p>",
+    "<p id=\"p339\">... E os bailes repetiam-se e nós viviamos cercados da alegria communicativa d&#x27;esse povo americano eternamente jovial!</p>",
+    "<p id=\"p340\">Falemos ainda das mulheres de Nova Orleans.</p>",
+    "<p id=\"p341\">Bellas quasi todas, amaveis e insinuantes, cheias d&#x27;uma inexcedivel graça que arrebata e seduz voluptuosamente.</p>",
+    "<p id=\"p342\">As <em>créoles</em>, ah! as <em>créoles</em>... ninguem as vê que não as fique desejando.</p>",
+    "<p id=\"p343\">Caracteres principaes: tez morena, com uns tons de rosa na face, olhos muito negros, criminosos até ao homicidio flagrante, pequenas, delicadas, flexiveis, aereas quasi, conjuncto meigo e melancolico, muito sensiveis... A vaga expressão de seu olhar avelludado derrama não sei que mysterioso fluido, cujos effeitos traduzem-se em voluptuosas sensações, secretos desejos de posse absoluta...</p>",
+    "<p id=\"p344\">Como differem as chamadas <em>créoles</em> das verdadeiras americanas!</p>",
+    "<p id=\"p345\">Estas―muito rubras, cabello côr de ouro, olhos azues―são frias, quasi indifferentes ao amor, egoistas de sua belleza de estatua, vivendo para o trabalho e para a familia; aquellas―adoraveis com as suas linhas ideaes, com a vaga e communicativa melancolia de seu olhar voluptuoso―fazem lembrar um povo mystico e cheio de bondade d&#x27;algum paiz nebuloso e desconhecido...</p>",
+    "<p id=\"p346\">É curiosa a origem da população <em>créole</em> de Nova Orleans. Ella descende na maior parte de aventureiros canadaenses e <em>courreurs des bois</em>―gente ousada e valente, que emigrou do norte para o sul da America septentrional, por terra, atravéz de inhospitos desertos povoados de selvagens perigosissimos. Esses aventureiros chegaram a Luiziania sem familias, depois de uma viagem cheia de trabalhos e fadigas, descansando, por fim, ás margens do Mississipe. A Luiziania era então colonia franceza, e o rei, apiedando-se da sorte dos infelizes immigrantes, que viviam solteiros, longe de sua patria natal, sujeitos a uma castidade quasi absoluta, quiz aproveital-os para a colonisação. N&#x27;esse intuito mandou vir de Paris um <em>carregamento</em> de mulheres, prisioneiras da Salpetrière, que chegaram a Nova-Orleans em ferros, e onde foram postas em liberdade e entregues á concupiscencia da população masculina.</p>",
+    "<p id=\"p347\">Isso, porem, não trazia vantagens á colonia, que precisava de gente. Os canadaenses satisfaziam seus apetites carnaes sem que augmentasse o numero de habitantes―facto este que não passou despercebido ao directorio da Companhia da Luiziania, cujo principal interesse era a multiplicação das almas.</p>",
+    "<p id=\"p348\">N&#x27;estas condições foram dadas outras providencias, e, em 1728, chegou a Nova-Orleans um grupo de raparigas, conhecidas na Luiziania historica pelas <em>filles de la cassette</em> ou <em>casket girls</em>, mandadas pelo rei para o convento das Ursulinas afim de se casarem licitamente. A experiencia foi coroada de successos. Em breve tempo começou a crescer a colonia e os descendentes da <em>cassette</em> tinham orgulho em o serem.</p>",
+    "<p id=\"p349\">Tal foi a origem humilde dos primeiros filhos nativos da Luiziania.</p>",
+    "<p id=\"p350\">Seu sangue é uma mixtura de sangue canadaense e sangue francez.</p>",
+    "<p id=\"p351\">A mulher americana do norte é geralmente bem educada. Muitas vimos em Nova-Orleans, que conheciam e falavam dois, tres idiomas, alem do vernaculo.</p>",
+    "<p id=\"p352\">Preoccupam-se pouco com bailes e modas, trajam com simplicidade e elegancia, sem affectação, sem a natural <em>coquetterie</em> da mulher parisiense. Seu divertimento predilecto é a musica.</p>",
+    "<p id=\"p353\">O proverbial desembaraço das americanas manifesta-se a todo instante. Promptas sempre a repellir com dignidade um ataque á sua honestidade, ellas se dirigem aos homens em qualquer parte, na rua ou nos salões, com a mesma simplicidade com que o fazem ás amigas. O respeito entre os dois sexos, nas classes superiores, é um dos principaes caracteres do povo americano. Habituados, homens e mulheres, a uma educação livre, vivendo uns e outros em commun desde creança, as americanas não se confundem nunca diante dos homens.</p>",
+    "<p id=\"p354\">Nos Estados-Unidos o bello sexo é respeitado como em parte alguma.</p>",
+    "<p id=\"p355\">Os paes depositam confiança illimitada nas filhas. Deixam, sem escrupulo, que ellas saiam a passeio, de carro ou a pé, só ou em companhia de um amigo da casa, na certeza de que ellas saberão zelar a sua castidade.</p>",
+    "<p id=\"p356\">Os raptos e os defloramentos são raros, não sei si devido ao temperamento da raça ou si á inflexibilidade da Lei. O que sei é que, si um rapaz gosta de uma rapariga de familia reconhecidamente honesta, não tem mais do que namoral-a escandalosamente ás barbas de quem quer que seja, á vista do mundo inteiro, beijal-a sem ceremonia, como si fossem irmãos, e, d&#x27;ahi a pouco, eil-os casadinhos de fresco, <em>bras dessus, bras dessous</em>.</p>",
+    "<p id=\"p357\">E ai! d&#x27;aquelle que violar os preceitos decretados pelo governo! Immediatamente vê-se dentro d&#x27;este triangulo medonho: o casamento, o dote, ou a cadeia. A Lei é inexoravel e a policia exerce uma vigilancia sem igual.</p>",
+    "<p id=\"p358\">Informados de taes particularidades do caracter americano, nós, brazileiros, pusemos um dique ao nosso temperamento de meridionaes, evitando o mais possivel os compromissos amorosos, as manifestações de sympathia por essas adoraveis <em>ladies</em>, que, a falar verdade, inflingiam-nos os maiores supplicios com o maravilhoso poder de suas qualidades physicas.</p>",
+    "<p id=\"p359\">Tantalos do coração, eramos obrigados a conter os impetos ferozes da carne que nos aguilhoava implacavelmente no delicioso convivio das louras <em>miss</em> e das ternas <em>créoles</em>.</p>",
+    "<p id=\"p360\"><em>Estão verdes, não prestam</em>―era a nossa divisa e d&#x27;est&#x27;arte escapavamos sempre aos ataques de tão perigoso inimigo...</p>",
+    "<h2 id=\"p361\">IX</h2>",
+    "<p id=\"p362\">O dia 14 de Abril (deixem passar a precisão chronologica) estava destinado pelo commandante do <em>Barroso</em> para uma excursão fluvial, scientifica, á foz do Mississipe, onde iriamos observar <em>de visu</em> os importantes trabalhos hydraulicos, que ahi se procediam sob a intelligente direcção do notavel engenheiro americano Mr. Jas. B. Eads, um velho respeitavel, encanecido no serviço da engenharia, e cujo nome está ligado a muitas obras notaveis de seu paiz.</p>",
+    "<p id=\"p363\">Ás onze horas da noite a barca de passeio <em>Keokuk</em> largou de Nova Orleans, rio abaixo, conduzindo a turma de guardas-marinha, alguns officiaes e o commandante, com destino ás <em>Jetties</em>.</p>",
+    "<p id=\"p364\">Uma excellente embarcação a <em>Keokuk</em>, especie de pequena cidade fluctuante, muito larga e espaçosa, avantajando-se em dimensões aos vapores da Companhia Brazileira. Tres pavimentos: o superior, coberto por um grande toldo, onde os passageiros podiam fumar á vontade; o do meio formando um salão-refeitorio, ao lado do qual ficavam os camarotes e o porão, para mercadorias; rodas á pôpa, systema de locomoção que não conheciamos; duas chaminés, e machina possante. Em semelhantes condições eramos capazes de fazer a <em>volta do mundo em oitenta dias</em>...</p>",
+    "<p id=\"p365\">Passámos a noite sobre o rio, navegando á meia força, ao sabor da correnteza.</p>",
+    "<p id=\"p366\">Lá iamos outra vez para a região dos mosquitos! Preparámo-nos para dar quixotesca batalha, apezar da falta impreenchivel do nosso querido companheiro, o barbeiro de Sevilha, quero dizer o barbeiro de bordo, o impagavel hespanhol que tanto nos divertira na caça aos mosquitos.</p>",
+    "<p id=\"p367\">Pela manhã, cedinho, estavamos em Port-Eads, defronte do escriptorio central do respeitavel engenheiro.</p>",
+    "<p id=\"p368\">Café, biscoitos..., e desembarcámos.</p>",
+    "<p id=\"p369\">O bom velho já nos esperava com o seu bello ar de urso domestico, barba muito branca, de barrete e oculos, entre os seus mappas coloridos e os seus prospectos representando <em>steamers</em> e as <em>jetties</em>.</p>",
+    "<p id=\"p370\">―Folgo bastante em lhes poder mostrar o plano da empreza ha tantos annos iniciada sob minha direcção, disse elle com um amavel sorriso de bonhomia patriarchal.</p>",
+    "<p id=\"p371\">E começou a desenrolar diante de nossos olhos uma serie infindavel de cartas hydrographicas, mappas, desenhos...</p>",
+    "<p id=\"p372\">Vale a pena se admirar essa obra monumental.</p>",
+    "<p id=\"p373\">Tratava-se de cavar o leito do rio, n&#x27;um dos braços de sua foz, por modo a effectuar-se a navegação livremente, na linha da correnteza, e terem entrada embarcações de grande calado, desenvolvendo-se assim o já notavel commercio de Nova-Orleans. Com esses trabalhos o porto irá melhorando consideravelmente, sendo para notar o grande movimento de navios que entram e sahem durante o dia.</p>",
+    "<p id=\"p374\">O rio tem pelo menos 16.000 milhas navegaveis que os americanos dia a dia tratam de aproveitar dando sahida a innumeros productos do fertilissimo valle do Mississipe, o qual abrange cerca de 768.000.000 geiras <em>das mais ricas terras do mundo</em>, como elles lá dizem. Sua emboccadura é, portanto, a passagem natural de todos aquelles productos.</p>",
+    "<p id=\"p375\">Desde 1726 têm sido empregados esforços inauditos a fim de se aprofundar essa parte do famoso rio; mas, foi em 1875 que o governo dos Estados Unidos contratou definitivamente esse serviço com Mr. Eads, e é bem provavel que em futuro não muito remoto esteja o porto franqueado a todos os navios do mundo, graças á perseverança e aos esforços de habeis engenheiros.</p>",
+    "<p id=\"p376\">A visita foi curta, mas proveitosa.</p>",
+    "<p id=\"p377\">Tomámos novamente a barca, e ás cinco horas da tarde atracavamos no forte Jackson, velha fortaleza abandonada, á margem direita do rio. Lá estava ainda, immovel e muda, a descommunal artilharia que Farragut, o velho almirante, commandara na guerra sanguinolenta dos separatistas, que terminou com a tomada de Nova-Orleans.</p>",
+    "<p id=\"p378\">Os velhos canhões dormiam seu somno de bronze, lá dentro, nos corredores escuros como os de uma Bastilha, e a nós, estudantes de historia naval, inspiravam não sei que respeito sagrado. Perante elles falavamos baixo, como para não os acordar...</p>",
+    "<p id=\"p379\">A fortaleza é grande, mas só tem a importancia archeologica que a historia lhe empresta; não resistiria, talvez, ás modernas baterias. Opulenta vegetação rasteira cresce-lhe em derredor. O seu aspecto é sombrio como o de um cemiterio: as grossas paredes denegridas e o silencio que a cerca dão-lhe um cunho mysterioso de crypta subterranea e produzem no visitante uma incommoda sensação de abandono e tristeza. Em cada canto parece surgir a sombra de um confederado clamando vingança.</p>",
+    "<p id=\"p380\">Retirámo-nos em marcha funebre, calados e supersticiosos...</p>",
+    "<p id=\"p381\">Dormimos ainda essa noite sobre o rio para amanhecermos em Nova-Orleans. Já estavamos com saudade do <em>Barroso</em>.</p>",
+    "<p id=\"p382\">Continuaram as manifestações de amisade ao Brazil.</p>",
+    "<p id=\"p383\">O neto do imperador, jovem e irrequieto, embalde procurava fugir ás insistencias da aristocracia local e por diversas vezes desejou ter nascido simples burguezinho, como qualquer de seus collegas.</p>",
+    "<p id=\"p384\">E digamos aqui, muito a discreção, Sua Alteza podia ser um bello moço, um digno cavalheiro, um excellente amigo e camarada, mas... Sua Alteza era um pessimo principe. A sua grande aspiração era a vida livre, sem peias, essa vida alegre e bohemia que se exgota depressa nos <em>cafés-concertos</em> e nos <em>restaurants</em>.</p>",
+    "<p id=\"p385\">Não gostava de continencias e despresava o juizo imbecil dos que lhe apodavam de estroina. O certo é que esse juizo em nada o compromettia perante o <em>high-life</em> americano que o estimava sufficientemente. Elle era o representante immediato da familia imperial, era o alvo predilecto de todas as manifestações ao Brazil na grande festa internacional.</p>",
+    "<p id=\"p386\">Seria ocioso, senão monotono e fatigante, descrever, uma por uma, em todos os seus detalhes, com todas as suas côres mirabolantes, essas manifestações, profundamente fraternaes e democraticas, com que nos recebeu a distincta sociedade de Nova-Orleans. Bailes, regatas, passeios improvisados, concertos, brindes,―e não raro a tolda do nosso bello cruzador converteu-se em esplendido salão de baile, acordando a sons de orchestra e gritos de alegria o silencio agreste das margens do Mississipe.</p>",
+    "<p id=\"p387\">É este o unico consolo d&#x27;aquelles que andam no mar em serviço da patria―o repousar em terra amiga. Vão-se as saudades para dar logar á franca expansão dos corações: a alma do marinheiro transforma-se, como por encanto, n&#x27;um hostiario de alegrias de uma ingenuidade incomparavel, e elle ri com os outros, canta e sente-se tão bem como si estivesse em seu proprio paiz, no meio de seus amigos e de seus parentes. Encantadora illusão, que só dura emquanto elle não abre as velas mar em fóra nessa interminavel derrota de argonautas que vão atraz do bezerro de ouro da felicidade...</p>",
+    "<p id=\"p388\">Não direi, não, o que nos divertimos, as multiplas sensações por que passou o nosso espirito n&#x27;essa Luiziania que o Mississipe embala com o rithmo nostalgico de suas aguas côr de barro. Seria desdobrar a natureza humana tão complexa e mysteriosa.</p>",
+    "<p id=\"p389\">Vamos adiante, consultemos o caderno de notas.</p>",
+    "<p id=\"p390\"><em>25 de Abril</em>...―Estavamos na Paschoa, a festa risonha e popular da ressurreição do Christo. Até então nenhum desgosto, nenhuma tristeza, nenhuma magoa toldara o céo purissimo de nossas alegrias. Vagavamos em mar de rosa, egoistas de felicidade, sereno o espirito, aberto o coração a todos os influxos bons. Boa vida, por um lado, essa de quem viaja sem grandes preoccupações, no bojo de um navio patricio.</p>",
+    "<p id=\"p391\">Eis que, de repente, uma nota dissonante e sombria chamou-nos á realidade pungente da vida humana: morrera um nosso companheiro de bordo, o Leocadio..., que digo eu? um d&#x27;esses heróes anonymos que usam gola ao pescoço, um pobre marinheiro que a fatalidade arrebatou de sua terra natal para morrer tysico em paiz estranho.</p>",
+    "<p id=\"p392\">Ninguem imagina a dolorosa impressão que produz a morte de um companheiro de viagem longe da patria, n&#x27;um hospital desconhecido.</p>",
+    "<p id=\"p393\">Fez-se o enterro com todas as honras devidas ao obscuro soldado e velho marinheiro, nascido, por assim dizer, sobre o mar e educado na escola das tempestades. Tinha sessenta annos. Era o «cosinheiro da prôa». Sobre o seu corpo foi estendido a bandeira nacional brazileira como symbolo da patria reconhecida.</p>",
+    "<p id=\"p394\">N&#x27;esse dia, conforme já estava assentado, toda a guarnição do <em>Barroso</em> desembarcou a fim de assistir á missa solemne da Paschoa na cathedral de S. Luiz, o mais importante dos templos catholicos da cidade, situado na rua Chartres.</p>",
+    "<p id=\"p395\">Bem que antiga, essa egreja parece resistir ainda por muito tempo. Foi o primeiro edificio catholico erigido em Nova-Orleans pelos capuchinhos, em 1718, ao tempo da fundação da cidade. Tomou o nome de S. Luiz em homenagem ao rei da França.</p>",
+    "<p id=\"p396\">Mais tarde, em Setembro de 1723, desabou sobre a nascente cidade, cuja população elevava-se a 200 almas, formidavel cyclone, que arrasou todos os edificios, causando uma mortandade incalculavel. Narram os chronistas que foram arrojados á costa trez navios que se achavam fundeados no porto. Em breve, porem, a cidade foi reedificada, sendo em 1724 reconstruida a egreja, essa mesma que ainda hoje ergue seus torreões vetustos na rua Chartres.</p>",
+    "<p id=\"p397\">Naquelle anno o territorio de Nova-Orleans foi dividido em tres grandes districtos sob a administração dos capuchinhos, dos carmelítas e dos jesuitas. De então em diante multiplicaram-se os edificios religiosos, egrejas palacios episcopaes, conventos, etc.</p>",
+    "<p id=\"p398\">O convento das Ursulinas data egualmente da fundação da cidade e é um estabelecimento catholico á maneira do de Ruão conhecido por esse mesmo nome.</p>",
+    "<p id=\"p399\">É um dos ultimos conventos que ainda existem nos Estados-Unidos. Consta de trez andares e ergue-se á margem do rio, para onde abre suas janellinhas atravéz das quaes se vê passar a sombra phantastica das religiosas.</p>",
+    "<h2 id=\"p400\">X</h2>",
+    "<p id=\"p401\">Um bello povo, o de Nova-Orleans―jovial, communicativo, hospitaleiro e sincero. A elle devemos os melhores dias dessa longa viagem ao paiz suggestivo e excepcional dos <em>yankees</em>, universalmente querido e respeitado por sua grandeza industrial e por suas bellas tradições de energia e patriotismo.</p>",
+    "<p id=\"p402\">E emtanto approximava-se o dia da partida: iamos embora rumo de norte, levando comnosco a immorredoura lembrança do Meschasebé, «le roi des fleuves», e das legendarias terras que Chateaubriand poetisara nas suas inimitaveis <em>viagens</em>. Restava-nos, porem, o consolo de que ainda iriamos á sonhada Nova-York dos trens aere. Restava-nos, porem, o consolo de que ainda iriamos á sonhada Nova-York dos trens aereos e das emprezas colossaes.</p>",
+    "<p id=\"p403\">Corações á larga, rapazes! Um homem é um homem!...</p>",
+    "<p id=\"p404\">A saudade, porem, não é uma simples figura de rethorica, pelo amor de Deus! É um estado d&#x27;alma como a nostalgia, como o amor, como a tristeza, como a dôr...</p>",
+    "<p id=\"p405\">A saudade existe, é um phenomeno perfeitamente real e determinado na ordem dos factos psychologicos. Não nos venham dizer outra cousa os senhores neologistas <em>fin de siècle</em>. Por ter sido cantada em prosa e verso, nem por isso a saudade deixa de ser o que é na verdade―uma commoção nervosa interessando o mais delicado e sensivel do coração humano, uma dolencia vaga, fluctuante n&#x27;alma, intraduzivel como um sonho nebuloso, tocada de doçura e ungida de tristeza...</p>",
+    "<p id=\"p406\">Por que uma pessoa tem barba no rosto e já passou dos vinte annos, segue-se que não deve ter mais saudade, que deve ser um insensivel, uma massa inabalavel?</p>",
+    "<p id=\"p407\">Absolutamente não. A lagrima, expliquem-na como quizerem os doutores da sciencia, hade existir emquanto palpitar em nós esse musculo que se chama coração, emquanto a humanidade soffrer e houver um motivo sentimental para commover os seres dotados de intelligencia. É talvez uma questão de mais ou menos intensidade nervosa. Por que tudo é egoismo neste seculo essencialmente palavroso e mercantil, deve-se concluir que, em futuro não muito longe, a raça humana se transforme n&#x27;uma como esphynge, sem affectividade possivel, ou que o systema nervoso passe a exercer funcções negativas na physiologia do porvir? Não o acreditamos...</p>",
+    "<p id=\"p408\">A lagrima hade existir <em>per omnia secula</em>, e a saudade terá sempre a sua lagrima, como sentimento superior ás nossas forças.</p>",
+    "<p id=\"p409\">Chorar sobre o tumulo de um amigo é tão natural, tão humano como chorar porque nos separamos de um ente querido. Não desejo agora, por um velleidade de rabiscador sentimentalista, fazer a psychologia da lagrima. O que eu quero é confessar, embora d&#x27;isso me advenha o qualificativo de <em>piégas</em>, que não podiamos―eu e a maior parte dos meus collegas―pensar em deixar Nova-Orleans sem um demorado fremito de palpebras e uma nevoa humida no olhar triste...</p>",
+    "<p id=\"p410\">E, dizendo isto, está dito o que nos merecia a hospitaleira população d&#x27;aquella cidade.</p>",
+    "<p id=\"p411\">Entretanto, ainda não estavam satisfeitos os luizianenses. Como ultima prova de verdadeira estima o <em>Luiziania Jockey-Club</em> deu-nos um magnifico baile na vespera da partida.</p>",
+    "<p id=\"p412\">Tenho ainda na memoria essa derradeira impressão que me ficou de Nova-Orleans. Fazia um luar soberbo, um luar tropical, um luar de legenda, tão limpido e tão claro que se não viam as estrellas... O <em>Jockey-Club</em>, em baixo, fazia um effeito surprehendente com a sua illuminação de mil côres rodeando a grande raia das corridas, com o seu aspecto phantastico de kermesse nocturna, salpicado de pontos luminosos e galhardetes em miniatura, immoveis na calmaria da noite.</p>",
+    "<p id=\"p413\">Em derredor a mudez solemne da floresta acordada de instante a instante pelo echo da musica cortando o ar calmo.</p>",
+    "<p id=\"p414\">Perto do <em>Club</em> tinha-se armado um grande estrado para a dansa ao ar livre, sem tecto, sem toldo, sob o luar.</p>",
+    "<p id=\"p415\">Cruzavam-se os pares, n&#x27;um turbilhão impetuoso, ao som das walsas americanas e dos galopes á brazileira.</p>",
+    "<p id=\"p416\">N&#x27;essa noite, e pela primeira vez, conversei longamente com uma <em>créole</em>, Mlle... já me não lembra o nome, um typo ideal de Walkyria de olhos negros com um extraordinario brilho nas pupillas,―microscopica, delgada, flexivel, cintura extremamente fina, certo geito adoravel de pender a cabeça para os lados, n&#x27;um abandono irresistivel... Toda de preto.</p>",
+    "<p id=\"p417\">Dansámos uma quadrilha e ella convidou-me a passeiar no Prado.</p>",
+    "<p id=\"p418\">Lá fomos, braço dado, eu muito circumspecto, teso dentro da minha farda de guarda-marinha, levado quasi que machinalmente por essa formosa dama d&#x27;olhos negos e seductores, arranjando a custo umas phrases de effeito, que eu não teria coragem de reproduzir; ella, desenvolta e pequenina, muito leve na sua <em>toilette</em> escura, conduzindo-me n&#x27;aquella esplendida <em>promenade au clair de la lune</em>, para onde... não sei eu...</p>",
+    "<p id=\"p419\">Perguntou-me si as brazileiras eram bonitas e ricas, si no Brazil dansava-se muito, e que tal nós tinhamos achado as americanas. Explicou-me então a differença entre <em>créoles</em> e americanas propriamente ditas.</p>",
+    "<p id=\"p420\">Respondi-lhe como pude, exaltando as nossas patricias, «bellas e ricas, como não ha eguaes no mundo...»</p>",
+    "<p id=\"p421\">Parámos. Tinhamos andado seguramente dois kilometros e não viamos agora senão a parte superior do <em>Club</em>, por traz do arvoredo, toda illuminada ao longe, como uma cousa phantastica.</p>",
+    "<p id=\"p422\">Á proporção que nos afastavamos dos nossos companheiros a conversa tornava-se menos animada, e, por fim, já seguiamos calados, como dois somnanbulos, no silencio da noite enluarada...</p>",
+    "<p id=\"p423\">Depois é que vimos a distancia que nos separava do centro da festa.</p>",
+    "<p id=\"p424\">Na volta encontrámos outros pares em doce confabulação, como nós, longe do ruido.</p>",
+    "<p id=\"p425\">Despedi-me para tomar o trem, e ella, a dama dos olhos negros, disse-me um <em>Good bye</em> tão sentido e tão suggestivo que eu não tive geito senão perder o trem.</p>",
+    "<p id=\"p426\"><em>Good bye!</em> Nada mais doce e expressivo que estas simples palavras em bocca de americana. Uma ingleza talvez que as não pronuncie com tanta suavidade, com tão sonora flexão, com tanto sentimento. <em>Good bye</em>... Ha qualquer cousa de avelludado no timbre cantante com que ellas, as <em>miss</em> da Nova-Inglaterra dizem a sua phrase sacramental de despedida. O nosso <em>adeus</em>, aliás tão laconico e singelo não exprime tanto, não caracterisa tão bem esse estado d&#x27;alma que se denomina―saudade.</p>",
+    "<p id=\"p427\">E, a proposito de―<em>Good bye</em>, vem-me a memoria um episodio de uma simplicidade primitiva e commovente que a minha indiscrição de observador tagarella não deixa calar.</p>",
+    "<p id=\"p428\">Esqueçamos a rapariga d&#x27;olhos negros e narremol-o em toda a sua verdade.</p>",
+    "<p id=\"p429\">Entre os nossos companheiros de viagem havia um, cuja vida estava cheia das mais interessantes aventuras amorosas. Chamava-se Manoel..., o apellido de familia não nos interessa. O joven official de marinha, moço de bella apparencia e excellente coração, apaixonara-se por uma Eva Smith muito conhecida nos cafés-concertos de Nova-Orleans. Até aqui nada mais natural. Ella vira-o uma vez diante de um <em>bock</em>, seus olhos se encontraram, e, desde logo, Manoel ficou sendo a menina dos olhos de Eva. Amaram-se por muitos dias, gosaram todas as delicias imaginaveis, elle prohibiu-a de andar nos cafés, ella prohibiu-o de olhar para outras raparigas, e assim corresponderam-se de commum accordo, sem que nunca houvesse entre elles a menor desavença.</p>",
+    "<p id=\"p430\">―Leva-me para o Brazil, Manoel... (ella só o tratava por Manoel).</p>",
+    "<p id=\"p431\">―Sim, filha, depois havemos de ver isso...</p>",
+    "<p id=\"p432\">―I love you very much...</p>",
+    "<p id=\"p433\">―Oh! yess... I think so...</p>",
+    "<p id=\"p434\">Viviam felizes como um casal de noivos, longe da cidade, n&#x27;um quarto d&#x27;hotel, onde havia do melhor vinho e da melhor sôpa.</p>",
+    "<p id=\"p435\">Um bello dia:</p>",
+    "<p id=\"p436\"><em>Elle</em>―Olha, sabes? O <em>Barroso</em> suspende ferro amanhã.?.</p>",
+    "<p id=\"p437\"><em>Ella</em> (surprehendida)―What do you say?!</p>",
+    "<p id=\"p438\"><em>Elle</em> (trincando um rabanete)―É o que estou lhe dizendo. Amanhã, por estas horas, o Manoel vai sulcando o golfo do Mexico.</p>",
+    "<p id=\"p439\"><em>Ella</em> (cruzando o talher)―Impossivel! Por que já não me disseste?</p>",
+    "<p id=\"p440\">―Para te poupar o desgosto...</p>",
+    "<p id=\"p441\">―Oh! não, meu querido Manoel, é historia, tu não vás amanhã...</p>",
+    "<p id=\"p442\">―Assim é preciso. São cousas da vida...</p>",
+    "<p id=\"p443\">―Não, não, meu amor (<em>my love</em>) tu não vás, porque eu não quero, do contrario faço escandalo, estás ouvindo?</p>",
+    "<p id=\"p444\">E, ao dizer estas palavras, a pobre Eva deixou cahir uma lagrima...</p>",
+    "<p id=\"p445\">Silencio. Manoel continuou a jantar sem interrupção, muito calmo, com uma fleugma verdadeiramente britannica. Eva, coitada, abriu a soluçar baixinho, fungando a mais não poder, sem se aperceber de que estava fazendo de um guardanapo um lenço.</p>",
+    "<p id=\"p446\">Ultimo acto, e aqui é que está o aproposito.</p>",
+    "<p id=\"p447\">Scenario: O Mississipe pardo e murmurejante sob a luz moribunda do crepusculo.</p>",
+    "<p id=\"p448\">O <em>Almirante Barroso</em>, immovel sobre o rio, com a sua mastreação muito alta, fuméga. Ouve-se barulho de cabrestante e de amarras cahindo no convéz. Tremúla a bandeira brazileira na carangueija da mezena... Ultimos preparos.</p>",
+    "<p id=\"p449\">No cáes agita-se uma multidão compacta.</p>",
+    "<p id=\"p450\">De repente surge á tona d&#x27;agua o cepo da ancora enlameada, pingando um lodo cinzento, e o navio começa a andar vagarosamente.</p>",
+    "<p id=\"p451\">A guarnição sóbe ás vergas, alastrando-se de um bordo e d&#x27;outro, e acena para terra ao som de―vivas!</p>",
+    "<p id=\"p452\">Agitam-se lenços na praia, correspondendo ás saudações de bordo. Um fremito percorre os que estão no cruzador...</p>",
+    "<p id=\"p453\">É o momento decisivo.</p>",
+    "<p id=\"p454\">Um grande rebocador, <em>The Warriaro</em>, vistoso e arquejante, acompanha as manobras do <em>Barroso</em>, á distancia de uma amarra, solitario e sombrio, envolto n&#x27;uma nuvem de fumaça, e em cuja tolda assoma a figura desgrenhada de uma mulher.</p>",
+    "<p id=\"p455\">O cruzador segue á vante, magestoso e lento, descrevendo uma bella curva no espelho da agua, e torna a passar defronte da cidade, apressando a marcha.</p>",
+    "<p id=\"p456\">As religiosas das Ursulinas lá cima, nas janellinhas do convento, acenam tambem com os seus lenços brancos.</p>",
+    "<p id=\"p457\">E, no silencio da tarde que a nevoa melancolisa, repercutem estas palavras tocadas de saudade:</p>",
+    "<p id=\"p458\">―<em>Good bye!</em></p>",
+    "<p id=\"p459\">―<em>Good bye!</em> repete a mesma voz avelludada como um carinho...</p>",
+    "<p id=\"p460\">Olhámos uns para os outros commovidos.</p>",
+    "<p id=\"p461\">Quem seria que se lembrara de levar tão perto sua despedida aos brazileiros?</p>",
+    "<p id=\"p462\">A voz era de mulher, não restava duvida...</p>",
+    "<p id=\"p463\">Com effeito, reconhecemos na figura desgrenhada que viamos a bordo do rebocador Eva Smith, a amante de Manoel..., a apaixonada rapariga muito conhecida nos cafés cantantes de Nova-Orleans, cujo enthusiasmo pelo nosso companheiro tinha chegado a seu auge.</p>",
+    "<p id=\"p464\">E quando o <em>Barroso</em> desappareceu na primeira curva do rio, ainda ouviamos, tomados de uma tristeza infinita, a mesma voz cheia de desespero, agora abafada pela distancia, soluçada e plangente:</p>",
+    "<p id=\"p465\">―<em>Good bye</em>, Manoel! <em>Good bye!</em>...</p>",
+    "<p id=\"p466\">E dizer que a <em>Dama das Camelias</em> é uma excepção na vida sentimental das filhas de Eva!...</p>",
+    "<p id=\"p467\">O nosso Armando, que aliás nunca pretendeu regenerar ninguem, deixou se cahir n&#x27;uma saudade profunda, n&#x27;um longo adormecimento d&#x27;alma, de que só accordou no alto mar, quando já não se avistava um ponto siquer da costa americana.</p>",
+    "<h2 id=\"p468\">XI</h2>",
+    "<p id=\"p469\">Abençoada ilha de Cuba, direi muito pouco de teus aspectos, de teus costumes, de tua gente, de tua civilisação, mesmo porque a nossa demora em tua bizarra capital, foi curta como um sonho bom. Um epicurista diria que apenas tivemos tempo de mastigar um <em>havana</em>, d&#x27;esses que fabrícas aos milheiros e que fazem a delicia dos consumidores do bom tabaco.</p>",
+    "<p id=\"p470\">Bellas cubanas d&#x27;olhos rasgados e sensuaes, acreditamos piamente nas coloridas descripções em que viajantes de todas as nacionalidades gabam as vossas preciosas qualidades physicas, os vossos olhos ardentes, os vossos cabellos negros, a vossa graça incomparavel e seductora... Nos oito curtos dias que passámos em vossa patria não tivemos a felicidade, a gostosa satisfação de vos contemplar senão de relance, por um acaso verdadeiramente providencial.</p>",
+    "<p id=\"p471\">Dizem outros que sois bellas e irresistiveis, que dansais divinamente o <em>salero</em>, que possuís todos os encantos possiveis, e isto é quanto basta para que dispenseis o desmaiado elogio dos que não tiveram a fortuna de confabular comvosco.</p>",
+    "<p id=\"p472\">E o leitor, por sua vez, contente-se em saber que Havana, com suas <em>calles</em> irregulares, estreitas e pacatas, é uma pequena capital sem <em>capitaes</em>, sobriissima de diversões populares, quasi monotona, mas relativamente adiantada.</p>",
+    "<p id=\"p473\">Não se lhe póde negar certo progresso material e mesmo uma ponta de civilisação européa.</p>",
+    "<p id=\"p474\">Encontram-se nella importantes estabelecimentos commerciaes, grandes tabacarias que fornecem fumo e seus preparados a quasi todos os mercados do globo; excellentes botequins, poucos hoteis.</p>",
+    "<p id=\"p475\">O celebre professor Agassiz, no roteiro de uma de suas excursões á America, disse que toda a architectura brazileira é <em>pesada e sombria</em>; eu accrescentarei que no mesmo genero são as edificações de Havana, o que não é para surprehender n&#x27;uma cidade antiga, onde se observa ainda o cunho tradicional da velha metropole hespanhola.</p>",
+    "<p id=\"p476\">Entre os monumentos archeologicos notámos a secular cathedral onde (refere a chronica) estão sepultados os ossos de Christovão Colombo.</p>",
+    "<p id=\"p477\">Vimos uma estatua―a de Izabel a Catholica, n&#x27;um grande largo que tem o nome da santa rainha.</p>",
+    "<p id=\"p478\">Particularidade interessante: a população dá a vida por gelados, em consequencia do calor excessivo e constante a que vive sujeita.</p>",
+    "<p id=\"p479\">Visitámos tambem (ia-me esquecendo) os aqueductos que fornecem agua á população da cidade. Todos elles vão despejar n&#x27;um immenso reservatorio de pedra inteiriça (como os nossos diques da ilha das Cobras), cavado no sólo, formando uma especie de tanque de grande capacidade para comportar muitos e muitos metros cubicos d&#x27;agua crystalina. O sitio onde se acha essa importante obra de engenharia, lembra, de relance, a Tijuca com as suas cascatas despejadas do alto de rochedos inaccessiveis, com a extrema frescura de suas montanhas verde-escuras, debaixo de um céo límpido e azul. É um dos melhores passeios de Havana. A viagem até ahi se faz em diligencias puxadas á mulas, arriscando-se o <em>touriste</em> a chegar sem bofes ao fim da jornada longa e sem o attractivo das bellas paisagens claras do Brazil.</p>",
+    "<p id=\"p480\">O sol é ardentissimo em Cuba, e, entretanto, as diligencias partem da cidade pela manhã e chegam ás onze horas ao reservatorio, onde não se encontram hoteis nem botequins. Sua-se por todos os póros e, no fim de contas, volta-se fatigado, com a curiosidade satisfeita, mas o corpo moido.</p>",
+    "<p id=\"p481\">O Passeio Publico... Oh! não falemos de cousas tristes. Quem já viu o Passeio Publico da Bahia pode imaginar o de Havana: o mesmissimo cemiterio dezerto e sombrio, o mesmissimo abandono criminoso; arvores colossaes, meia duzia de castanheiros decrepitos, e um silencio, um silencio absoluto de arripiar cabellos. Aos domingos costuma ir chorar p&#x27;r&#x27;ali uma banda militar. Só então é que a gente se lembra que existe um Passeio Publico em Havana.</p>",
+    "<p id=\"p482\"><em>La Havana</em>, de resto, é o que se póde chamar uma cidade pacifica, socegada e sem attractivos. A impressão que ella deixa no espirito de quem a viu exteriormente é de uma velha capital decadente, muito cheia de sol e poeira.</p>",
+    "<p id=\"p483\">Mas, para que não fosse de todo ociosa e inutil a nossa visita á Cuba, aproveitámos o ensejo de ver uma de suas mais pittorescas e curiosas cidades―Matanzas, onde chegámos depois de algumas horas de viagem costeira. Ahi nos esperava o vice-consul do Brazil, excellente cavalheiro, cujo primeiro cuidado foi pôr á nossa disposição vinte e tantos carros de praça a fim de que não perdessemos opportunidade de contemplar o magestoso panorama do valle de Yumiri, um dos mais bellos do mundo, cerca de uma legua distante da cidade.</p>",
+    "<p id=\"p484\">―Os senhores vão vêr um bellissimo trecho da natureza americana, como talvez não haja igual no Brazil, preveniu-nos o consul. É uma maravilha!</p>",
+    "<p id=\"p485\">E lá fomos, subindo e descendo morros, completamente alheios á topographia do paiz, cheia d&#x27;altibaixos, lá fomos caminho de Monserrate, n&#x27;uma disparada unica por montes e valles, aos solavancos.</p>",
+    "<p id=\"p486\">Era quasi noite quando parou o ultimo carro, e corremos logo á tal «maravilha» que o diplomata recommendara.</p>",
+    "<p id=\"p487\">Aqui têm os aguarellistas <em>motivo sensacional</em> para uma téla rembrannesca:</p>",
+    "<p id=\"p488\">Crepusculo... Céo pardo com uns tons de azinhavre muito vagos, aqui, ali, bordando nuvens... Embaixo a longa extensão concava do valle afundando-se como o leito de um grande mar, que tivesse desapparecido, verde escuro, indistincto quasi a essa hora do dia.</p>",
+    "<p id=\"p489\">Defronte, no segundo plano, a sombra opaca de uma cordilheira,―larga faixa de velludo cinzento―limita o scenario, confundindo-se com as tintas indecisas da planura sideral. E, sobre tudo isso, uma tristeza religiosa, um vago silencio de abysmo...</p>",
+    "<p id=\"p490\">Vê-se muito ao longe, de um lado da paísagem, rasgando o fundo nebuloso do quadro, uma nodoa escarlate, ao comprido, muito desenhada, muito escandalosa mesmo em meio de toda essa harmonia de côres esmaecidas...</p>",
+    "<p id=\"p491\">Ha muito que o sol tombou na sua eterna circumvolução diurna. A sombra que se alastra, a pleiada phosphorecente dos pyrilampos, o silencio absoluto que nos cerca―tudo inspira respeito: e a gente esquece preconceitos e doutrinas para, instinctamente, levantar uma prece á mysteriosa Força que rege o Universo...</p>",
+    "<p id=\"p492\">Existe no alto da montanha a modesta capella de N. S. de Monserrate, sempre aberta aos crentes, muito branca na sua despretenção de nicho d&#x27;aldeia, com a sua torresinha triangular onde vão fazer ninho, no inverno, as andorinhas do valle.</p>",
+    "<p id=\"p493\">Cahio de todo a noite, e, no silencio da estrada que descia em broncas sinuosidades, regressámos para o hotel, cujo salão príncipal tinha agora o aspecto sumptuoso (dados os devidos descontos...) d&#x27;um refeitorio de convento em dia de festa paschoal: meza lauta, vinte variedades de vinho excellentes e tudo mais que se faz mister n&#x27;um banquete finamente organisado á moderna.</p>",
+    "<p id=\"p494\">O resto é facil de imaginar: brindes, hurrahs, charutos finissimos... e um somno reparador obrigado a pezadelos...</p>",
+    "<p id=\"p495\">Na manhã seguinte acordámos para outro passeio não menos agradavel. Era preciso aproveitar o tempo do melhor modo possivel. Cometteriamos indisculpavel falta si não fossemos ver as <em>Cuevas de Bella-mar</em>, essas caprichosas grutas subterraneas, verdadeiros palacios de crystal puríssimo, que se abrem terra dentro em toda a opulencia de suas maravilhosas stalagmites e stalactites. Era mais uma deliciosa surpreza que nos estava reservada. Ir á Matanzas e não ver as <em>Cuevas</em> equivale a ir a Roma e não ver o Papa. Cumprimos o nosso dever de viajantes, que não se contentam com a vaidade infantil de pisar solo extrangeiro.</p>",
+    "<p id=\"p496\"><em>Cuevas de Bella-mar</em>... Entre os numerosos phenomenos que a geologia registra muitos ha que ainda estão por ser lucidamente explicados, por sua propria natureza complexa e profundamente scientifica.</p>",
+    "<p id=\"p497\">No terreno da geologia subterranea, com especialidade, innumeros são os problemas a destrinçar, e um dos mais curiosos e interessantes é, sem duvida, a formação das cavernas, as excavações produzidas por agentes externos, pela infiltração natural da agua no solo calcareo, formando essas caprichosas pyramides de crystal, que a sciencia denomina <em>stalagmites</em> e <em>statactites</em>.</p>",
+    "<p id=\"p498\">As <em>Cuevas de Bella-mar</em> formam um dos mais bellos panoramas que se podem imaginar.</p>",
+    "<p id=\"p499\">Figure-se um grande tunel aberto no subsolo e de cuja abobada pendem crystaes multiformes, cada qual o mais surprehendente, alguns de tamanho admiravel, emquanto do chão constantemente humido sobem outros de egual estructura, ponteagudos quasi sempre, formando, ás vezes, columnatas brilhantes, esplendidos capiteis, tão caprichosamente dispostos que dir-se-iam architectados por mãos humanas. A caverna prolonga-se a perder de vista, deslumbrante como um palacio encantado, á luz dos archotes, porque é impossivel percorrel-a sem luz, e a cada passo uma nova exclamação de surpreza irrompe da bocca do observador, espontanea e enthusiastica.</p>",
+    "<p id=\"p500\">É, com effeito, encantador o aspecto das <em>Cuevas</em>.</p>",
+    "<p id=\"p501\">A athmosphera é quasi insupportavel, apezar da humidade que se reflecte das paredes da gruta: um calor medonho de fornalha acceza!</p>",
+    "<p id=\"p502\">É expressamente prohibido tocar nos crystaes. Um guarda, empunhando um archote, acompanha o visitante, recommendando-lhe de espaço a espaço, todo cuidado, toda cautela para que não dê alguma cabeçada...</p>",
+    "<p id=\"p503\">Desta vez tinhamos sabido preencher o tempo utilmente, compensando as horas perdidas em Havana.</p>",
+    "<p id=\"p504\">N&#x27;esse mesmo dia o <em>Barroso</em> fez-se de marcha para o <em>paiz dos yankees</em>, para Nova-York, a bella e maravilhosa cidade que o consenso universal alcunhou de Londres americana.</p>",
+    "<p id=\"p505\">E... foi um dia a ilha de Cuba...</p>",
+    "<h2 id=\"p506\">XII</h2>",
+    "<p id=\"p507\">...Manhã de inverno, fria e nebulosa, sem uma restea de luz confortavel. Estava interdicta a nossa curiosidade, pois que amanhecemos defronte da bahia de Hampton Road, a essa hora coberta de cerração, cheia de nevoeiro, impenetravel. Não podiamos, que pena! ver Nova-York de fóra, do mar, abrangel-a toda com um golpe de vista, stereotypal-a na imaginação para todo o resto da nossa vida. A grande cidade cosmopolita dos trens elevados e das pontes colossaes dormia o somno beatifico da madrugada, envolvida n&#x27;um largo capuz de neve atravéz do qual apenas se podia ouvir a sineta de invisiveis embarcações que bordejavam demandando o porto. Adivinhavamos que muitos vapores transatlanticos aguardavam, como nós, o momento azado para fazerem sua entrada.</p>",
+    "<p id=\"p508\">Felizmente não durou muito esse estado quasi afflictivo. Por traz do nevoeiro compacto e lugubre os primeiros clarões da manhã surgiram como uma apparição bemdita, rompendo a monotonia branca da atmosphera, e pouco a pouco, á proporção que a neve ia se rarefazendo, o <em>Barroso</em> tomava chegada muito lento, e Nova-York destoucava-se n&#x27;um fundo luminoso, batida pelas primeiras irradiações do sol, ruidosa e alviçareira, toda cheia de brilhos, como um quadro de malacacheta.</p>",
+    "<p id=\"p509\">Onze horas. Céo limpo e mar chão―como se diz nos diarios nauticos. Nem mais um floco de neve, tudo luz agora, e já podemos ver cheios da mais intima satisfação, com uma surpreza ingenua no olhar, o aspecto risonho da bahia cortada de embarcações á vela e á vapor, com os seus longes de verdura matizando perfis de montanhas indistinctas, muito descoberta, sem o sombrio magestoso das paisagens americanas do sul, bella na sua simplicidade natural, e, sobretudo, muito clara áquella hora.</p>",
+    "<p id=\"p510\">Á direita destacava, á bocca do Hudson, a grande, a enorme, a colossal ponte que liga Brooklin á Nova-York lembrando-nos que realmente tinhamos chegado outra vez á terra feliz dos <em>yankees</em>, e d&#x27;outro lado erguia-se, <em>illuminando o mundo</em>, a estatua da liberdade, bello symbolo de bronze, cujo pedestal occupa toda a ilha de Bedloe.</p>",
+    "<p id=\"p511\">Era um dia de domingo, um desses dias de expansão popular, em que, no mar como em terra, ha quasi sempre uma alegria nova entre os que passaram a semana a trabalhar, a lutar pela vida incansavelmente com a consciencia tranquilla de quem vive honestamente á custa do proprio esforço. A bahia de Nova-York tinha o festivo aspecto de um dia de regatas. Esquadrilhas de hiates, com suas velas quadrangulares, muito elegantes e asseiados, cruzavam na barra, aproveitando a fresca do mar. Passavam barcas de recreio, embandeiradas, conduzindo bandas de musica, que tocavam alegremente o <em>Yankee doodle</em>. Á cerração matinal succedera um sol frio d&#x27;inverno, que dava vontade a gente improvisar pic-nics á beira-mar, fóra da cidade, longe dos botequins e das <em>brasseries</em>, nalgum verde recanto onde houvesse bastante quietação e muita agua, n&#x27;um logarejo calmo de suburbio d&#x27;onde se podesse ver ao longe, mas muito ao longe, a miniatura da cidade soturna e cansada...</p>",
+    "<p id=\"p512\">O <em>Barroso</em> tinha fundeado em frente á Battery Square e com pouco recebia a visita official do Consul brazileiro e d&#x27;outras autoridades do paiz, sendo para notar que uma das primeiras pessoas que pizaram a bordo foi o reporter do <em>New-York Herald</em>, a importante folha americana tradicionalmente conhecida no mundo jornalistico. Um cavalheiro <em>irreprochable</em>, de cartola e sobrecasaca de panno, bem apessoado, bigode louro e olhos azues, verdadeiro typo de <em>yankee</em>, amavel e expansivo. É escusado dizer, n&#x27;um parenthesis, que no dia seguinte a kilometrica folha descrevia, com uma precisão photographica, o cruzador brazileiro, sem esquecer mesmo um carneiro de estima que traziamos e que o espirituoso noticiarista incluia na lotação do navio, emprestando-lhe qualidades invejaveis. Creio até que o pobre lanigero figurou na folha <em>yankee</em> entre os heróes de Humaytá!</p>",
+    "<p id=\"p513\">Satisfeitas as formalidades officiaes da chegada, trocadas as salvas do estylo, nada mais nos restava senão ver de perto a bella cidade.</p>",
+    "<p id=\"p514\">Nova-York estava quieta, muitissimo quieta, com as suas praças dezertas, com os seus parques silenciosos, fechado o commercio a ponto de não se encontrar aberta uma só tabacaria, siquer um botequim. Isso, porém, não nos causou estranheza. Sabiamos que o domingo nos Estados-Unidos é um dia completamente inutil, um dia triste para os centros populosos. Toda a gente dezerta para os arrabaldes em seus trajes domingueiros. As ruas, muito largas e compridas, permanecem ermas e cheias de silencio, entregues á vigilancia dos <em>policimen</em>. Todas as casas commerciaes, todos os armazens, todas as fabricas, todos os estabelecimentos publicos conservam-se fechados e taciturnos, como n&#x27;uma cidade abandonada.</p>",
+    "<p id=\"p515\">Nova-York, a opulenta e alegre cidade cosmopolíta, tinha esguichado para New-Jersey, para Brooklin e para Conney-Island. Toda aquella multidão laboriosa e ourisedenta, que nos dias de trabalho se atropella na Broadway, bebia e cantava nos arrabaldes, expandia-se largamente nos hoteis ambulantes e nas cervejarias suburbanas, folgava e ria com desespero, sem pensar na segunda-feira, sem se inquietar com o futuro.</p>",
+    "<p id=\"p516\">Por isso é que não se deparava ninguem nas ruas, por isso não se ouvia o barulho infernal das carroças e das carruagens.</p>",
+    "<p id=\"p517\">O domingo no paiz dos <em>yankees</em> é para se divertir, para se descansar, para se jogar o <em>criket</em>, para se passeiar a cavallo, para se apostar regatas, de modo que o protestantismo americano nada tem de commum com o protestantismo britannico.</p>",
+    "<p id=\"p518\">Emquanto nos domingos (a dar credito na chronica) o inglez reza a Biblia no interior de seu <em>home</em>, em companhia de sua mulher e de seus filhos, o americano, ou melhor o <em>yankee</em> exercita os musculos e bebe cerveja fóra da cidade.</p>",
+    "<p id=\"p519\">Não admira semelhante discordancia, quando é sabido que a religião protestante subdivide-se em milhares de seitas. A este respeito leiam-se os bellos capitulos em que Mr. Laboulaye (Ed. Lefèvre), estuda, com uma graça especial e encantadora, cheia de humorismo e de senso critico, as instituições religiosas na America do Norte. <em>Paris en Amérique</em> é um dos livros mais curiosos e originaes que eu tenho lido sobre os Estados-Unidos.</p>",
+    "<p id=\"p520\">Em taes condições, extrangeiros no meio de uma cidade dezerta, imagine-se o nosso embaraço, a triste situação em que nos collocava a curiosidade.</p>",
+    "<p id=\"p521\">Os rarissimos transeuntes que porventura encontravamos, marinheiros ou vagabundos que desciam para o caes da Battery, olhavam-nos com um ar de surpreza, embasbacados, medindo-nos d&#x27;alto a baixo, com si fossemos uns verdadeiros botocudos de tanga e cocar.</p>",
+    "<p id=\"p522\">Entretanto, não perdemos a precisa calma, e, sem mais tirte nem guarte, saltámos dentro do primeiro vehiculo que passava, uma velha carruagem de aluguel, cujo boleeiro custou devéras a comprehender que desejavamos fazer um passeio ao redor da cidade.</p>",
+    "<p id=\"p523\">―Oh! yess! Yess!...</p>",
+    "<p id=\"p524\">E disparou a trote largo por aquellas ruas fóra.</p>",
+    "<p id=\"p525\">De modo que n&#x27;esse dia vimos Nova-York <em>à vol d&#x27;oiseau</em> e por um prisma de tristeza e monotonia.</p>",
+    "<p id=\"p526\">Em compensação a nossa demora n&#x27;aquella cidade ia ser mais longa que em qualquer dos outros portos do intinerario.</p>",
+    "<p id=\"p527\">No dia immediato, uma segunda-feira, recomeçámos, sem perda de tempo, a nossa tarefa de extrangeiros em paiz desconhecido.</p>",
+    "<p id=\"p528\">Eu, por mim, confesso que Nova-York produzia-me vertigens. O desejo immoderado de tudo vêr, de tudo observar, de tudo saber, trazia-me n&#x27;uma inquietação continua, tirava-me o somno, arrebatava-me á todas as commodidades, torturava-me o espirito de analyse. Uma cousa, porem, devo dizer: raro é o official de marinha, mormente da marinha brazileira, que sabe aproveitar o tempo n&#x27;essas viagens ao extrangeiro. Aproveitar o tempo, entendamo-nos, as horas de folga. Preferiamos a convivencia dos cafés-cantantes aos passeios uteis e ao mesmo tempo agradaveis. Um extrangeiro já teve a coragem de dizer que os officiaes de marinha brazíleiros levavam o tempo, na Europa, a frequentar os <em>conventilhos</em> e os cafés-cantantes. Até certo ponto isso é verdade.</p>",
+    "<p id=\"p529\">Em geral elles pouco conhecem dos paizes que têm visitado, a não ser em assumptos de sua profissão, e as suas narrativas entre amigos limitam-se quasi sempre a recordações de aventuras amorosas.</p>",
+    "<p id=\"p530\">Tambem são tão curtas e tão raras essas viagens...</p>",
+    "<p id=\"p531\">Quando se tem a felicidade relativa de viajar sob o commando de um official illustrado e curioso como o Sr. Saldanha da Gama, cujos conhecimentos não se restringem á navegação e á artilharia, o aproveitamento é certo. Elle não é sómente um superior hierarchico―faz-se mestre e sabe proporcionar aos seus subalternos a maior somma possivel de excursões uteis e proveitosas.</p>",
+    "<p id=\"p532\">Uma das nossas primeiras visitas foi á estatua da Liberdade, na ilha de Bedloe.</p>",
+    "<p id=\"p533\">O importante monumento ainda não estava completamente prompto, mas já se podia fazer uma idéa do que seria elle depois de concluido. O pedestal, de granito, occupa quasi toda a ilhota e mede, approximadamente, 15 a 20 metros de altura, 154 pés, desde o nivel do mar, formando uma especie de casamata cuja utilidade não souberam nos dizer. Sobre o pedestal ergue-se a estatua, em bronze, armada por meio de vigamentos de ferro, pois que não é inteiriça.</p>",
+    "<p id=\"p534\">Conta-se que dentro d&#x27;ella realisara-se, em Pariz, um magnifico banquete de 12 talheres, presidido por V. Hugo.</p>",
+    "<p id=\"p535\">Como se sabe, a estatua foi offerecida aos Estados-Unidos pela França em agradecimento dos serviços prestados por esta nação á sua amiga na guerra franco-prussiana.</p>",
+    "<p id=\"p536\">O pedestal foi mandado construir á custa de subscripções populares, que em pouco tempo attingiram a uma somma elevadissima.</p>",
+    "<p id=\"p537\">Não ha por ahi quem não tenha ouvido falar na famosa ponte de Brooklin (<em>Brooklin Bridge</em>), uma das maravilhas da engenharia moderna, que liga a ilha de Brooklin á Nova York.</p>",
+    "<p id=\"p538\">Esta cidade, incontestavelmente o primeiro emporio commercial da America e uma das mais populosas do mundo, fica situada n&#x27;uma grande ilha formada por dois braços do rio Hudson. De um lado, á direita de quem olha para o mar, um dos deltas, o North River, separa-a de New-Jersey, e á esquerda o East River separa-a de Brooklin. A travessia para qualquer desses pontos faz-se rapidamente, em barcas que a todo instante largam de Nova-York, e por preço assaz diminuto.</p>",
+    "<p id=\"p539\">A principio, quando se projectou levantar a grande ponte, surgiram mil difficuldades.</p>",
+    "<p id=\"p540\">Parecia impossivel que se podesse levar a effeito obra tão arriscada e dispendiosa. Como assentar as bases do colosso n&#x27;uma profundidade de mil e seiscentos pés, que é esta a altura do rio na sua parte mais estreita?</p>",
+    "<p id=\"p541\">Demais era preciso não prejudicar a navegação, construindo a ponte muito acima do nivel do mar de modo a dar passagem livre ás embarcações de commercio.</p>",
+    "<p id=\"p542\">Com tudo isso os americanos metteram mãos á obra e dentro de alguns annos de trabalho assiduo os Estados-Unidos contavam mais uma gloria.</p>",
+    "<p id=\"p543\">O comprimento total d&#x27;essa magnifica ponte é de uma milha pouco mais ou menos. As torres onde ella está suspensa erguem-se a 268 pés acima da prêa-mar, de forma que as maiores embarcações de commercio têm passagem facil por baixo.</p>",
+    "<p id=\"p544\">O <em>Barroso</em>, cuja guinda era uma das mais altas que se tem visto em navio de guerra, apenas foi obrigado a «acachapar» os mastaréos de joanetes.</p>",
+    "<p id=\"p545\">Atravessa-se a ponte em vagons movidos á electricidade, em carros de praça ou mesmo a pé. Paga-se um centimo para atravessal-a a pé!</p>",
+    "<p id=\"p546\">O movimento é espantoso. Cruzam-se diariamente as duas populações de Nova-York e de Brooklin, em carros em wagons e a pé, sem risco de se atropellar, por que a cada especie de vehiculos corresponde uma passagem independente e adequada. Os que transitam á pé têm tambem o seu caminho livre e, por consequencia, não correm o perigo de ser pisados pelos carros.</p>",
+    "<p id=\"p547\">Á noite o aspecto da ponte é feerico. Logo ás seis horas da tarde começa a illuminação em toda ella, de um lado e d&#x27;outro, destacando-se em alguns pontos fócos de luz electrica, enormes botões de brilhante que encandeiam a vista.</p>",
+    "<p id=\"p548\">Vista do mar, então, o effeito é deslumbrante! Lembra as lendarias pontes de Veneza cortando canaes, projectando n&#x27;agua seus reflexos luminosos.</p>",
+    "<p id=\"p549\">Um dos meus divertimentos predilectos era contemplar Nova-York do alto. Muitas vezes punha-me lá de cima da ponte de Brooklin, braços cruzados, n&#x27;um extase de fetiche, a olhar para um e outro lado, acompanhando com a vista a vela das embarcações que singravam no rio, pequeninos, microscopicas.</p>",
+    "<p id=\"p550\">E punha-me, nessa embriaguez do grandioso a pensar no progresso dos Estados-Unidos, d&#x27;esse paiz modelo, onde tudo move-se por meio de electricidade e vapor, onde tudo é feito ás carreiras, n&#x27;um abrir e fechar d&#x27;olhos, sem a menor perda de tempo; vinham-me a imaginação escandecida as descobertas de Franklin, de Fulton e de Edison, as maravilhosas experiencias sobre o telegrapho, sobre o telephone e sobre o phonographo, e eu repetia com os meus botões, mergulhando o olhar na distancia, abarcando a cidade inteira:―Grande paiz! Grande povo, gente feliz, que sabe comprehender a vida e amar a patria!</p>",
+    "<p id=\"p551\">Como era pequeno o meu paiz, com toda a grandeza de suas montanhas e de seus rios, diante do colosso americano do norte!</p>",
+    "<p id=\"p552\">Cahia-me n&#x27;alma uma tristeza de desterrado, uma profunda e incomprehensivel melancolia, feita ao mesmo tempo de saudade e descrença...</p>",
+    "<p id=\"p553\">Incansaveis os americanos! Nenhum povo os excede em temeridade e perseverança. Sequiosos de glorias para o seu paiz, ávidos de emprehendimentos que causem assombro ao mundo, elles tem uma grande qualidade―o amor á sua terra, o nativismo instinctivo, o <em>chauvinismo</em> (deixem passar o termo) incondicional, absoluto, e é força confessar que, sem essa qualidade, sem esse egoismo patriotico, as nações vivem, mas não progridem.</p>",
+    "<p id=\"p554\">Ainda ultimamente a camara do Estado de Nova-York approvou, por unanimidade, o <em>bill</em> que propoz a construcção de uma nova ponte de ferro sobre o East River, passando sobre a ilha de Blackorel, que ligue Nova-York á Long-Island, e que terá seis mil metros de comprimento e 46 de altura, com uma resistencia de 65 kilometros de velocidade para os trens que a devem atravessar.</p>",
+    "<p id=\"p555\">É o caso de dizer, parodiando o outro: si eu não fosse brazileiro, desejaria ser americano do norte...</p>",
+    "<h2 id=\"p556\">XIII</h2>",
+    "<p id=\"p557\">Nunca fui a Londres, apezar do grande e impaciente desejo que tenho de visitar a sombria capital britannica, mas estou bem certo de que Nova-York em muitos respeitos pode ser denominada a Londres americana.</p>",
+    "<p id=\"p558\">Toda nova, toda alegre e pittoresca, sem os bairros immundos que o Tamisa lambe com as suas aguas putridas, onde boiam cadaveres em decomposição, illuminada por um sol que dá vida e confórta, a nova Londres tem um cunho especial de cidade latina. Como em Londres, tudo n&#x27;ella é grandioso e opulento, desde a edificação igual, solida e elegante, até ás festividades publicas e ás instituições nacionaes.</p>",
+    "<p id=\"p559\">As ruas, longas e direitas, cruzam-se geometricamente e distinguem-se pela numeração (<em>Fourteen street</em>, <em>Fifteen street</em> etc).</p>",
+    "<p id=\"p560\">A Broadway é o centro commercial, a rua de maior movimento quotidiano,―equivale á City de Londres.</p>",
+    "<p id=\"p561\">Ahi é que os carros se atropellam, que os transeuntes se abalroam n&#x27;uma confusão burlesca e indescriptivel de que a nossa rua do Ouvidor não dá siquer a menor idéa. Negociantes, capitalistas, banqueiros, correctores, operarios e vagabundos, acotovelam-se, empurram-se, pisam-se os callos e vão seguindo adiante, sem olhar p&#x27;ra traz, carregados de embrulhos, suando no verão, que costuma ser muito forte em Nova-York. A gente vê-se abarbada para romper aquella multidão cerrada, compacta e egoista.</p>",
+    "<p id=\"p562\">Um cosmopolitismo sem igual em parte alguma.</p>",
+    "<p id=\"p563\">Americanos, inglezes, hespanhoes, francezes, italianos, allemães, gente de todas as nacionalidades, até turcos com os seus costumes exquisitos, confundem-se nas ruas de Nova York, enchendo-as em ondas successivas e tumultuosas, como em dias de carnaval no Rio. Parece mesmo, á primeira vista, que o elemento extrangeiro absorve o nacional, tão numeroso é aquelle. Custa, porém, a encontrar-se um portuguez ou um brazileiro. Em compensação a raça latina é abundantemente representada por hespanhoes da Europa e da America. Os mexicanos, apezar da natural e occulta ogerisa que têm aos americanos dos Estados-Unidos, encontram-se a cada passo e distinguem-se logo pelo seu typo original: estatura média, rosto anguloso e abolachado, moreno, cabello duro, olhos pequenos; amaveis. Não perdem occasião de dizer mal dos americanos, que, entretanto, dedicam-lhes uma affeição especial.</p>",
+    "<p id=\"p564\">Uma das cousas mais curiosas de Nova-York são os trens elevados (<em>elevated rail road</em>), a complicada rêde de linhas ferreas que rodeia a cidade passando em muitos pontos por cima da casaria, atravessando ruas inteiras sobre grandes columnas resistentes de ferro. Partem todas da Battrey Square, ponto mais meridional da ilha de Manhattan (onde fica a cidade) e vão terminar na sua extremidade septentrional, em Barlem River. Segundo o relatorio apresentado pela <em>New-York Elevated</em>, o numero de viajantes transportados em 1878 por essa linha foi de 107.079.625. (Sempre a estatistica como base fundamental do progresso entre os americanos!). A linha inteira, que tem seguramente trinta milhas, estava concluida até Harlem. Os moradores das margens d&#x27;essas estradas de ferro aereas queixavam-se continuamente da visinhança.</p>",
+    "<p id=\"p565\">Podéra! Ruido, fumo e fagulhas a toda hora sobre a cabeça, não são cousas que agradem a ninguem. A pobre gente fica em risco de perder o juizo, pois não!</p>",
+    "<p id=\"p566\">Felizmente, o que aliás é muito admiravel, os desastres reproduzem-se rarissimas vezes. É que o serviço faz-se com inexcedivel perfeição e as posturas municipaes verificam-se enexoravelmente.</p>",
+    "<p id=\"p567\">As estações são numeradas, como as ruas: <em>Primeira Estação</em>, <em>Segunda Estação</em>, etc.</p>",
+    "<p id=\"p568\">Os passageiros desembarcam em plataformas de ferro gradeadas, que communicam com as estações.</p>",
+    "<p id=\"p569\">O espirito inventivo dos americanos revela-se a cada passo nas grandes cidades dos Estados-Unidos. Em todos os estabelecimentos, em todos os ramos da actividade publica se encontra uma applicação nova de mecanica industrial, um artificio de utilidade pratica, economico e curioso, uma invenção engenhosa...</p>",
+    "<p id=\"p570\">Aproveitar o tempo e economisar os <em>dollars</em>―tal é o principio fundamental da sabedoria <em>yankee</em>.</p>",
+    "<p id=\"p571\">Um domingo em Coney-Island: nada mais pittoresco e hilariante, nada mais suggestivo...</p>",
+    "<p id=\"p572\">Coney-Island aos domingos é para os americanos o que o Bois é para os francezes e Hyde Park é para os inglezes―um interessantissimo microcosmo de incrivel bizarraria, cheio do vago rumor de uma multidão que passeia, que canta, que ri e que bebe ao ar livre, n&#x27;um <em>pêle-mêle</em> vertiginoso, com as suas <em>toilettes</em> claras, com o seu bello ar despretencioso, com os seus gestos largos de quem respira uma atmosphera leve e pura.</p>",
+    "<p id=\"p573\">Essa pequena ilha constitue a principal diversão domingueira dos habitantes de Nova York.</p>",
+    "<p id=\"p574\">Familias inteiras, burguezes de todas as castas, <em>cocottes</em>, affluem para ali n&#x27;esses dias. Pela manhã, cedo, largam da Fulton Station grandes barcas embandeiradas conduzindo musicas, cheias de passageiros. Muita gente prefere ir por terra, em trens que partem de Brooklin.</p>",
+    "<p id=\"p575\">Não ha logar para todos nos hoteis. Improvisam-se <em>pic-nics</em> defronte do mar, na beira da praia, formam-se pagodeiras, e muitas pessoas ha que não se lembram de comer―preferem a cerveja, o <em>bock</em> a qualquer especie de alimento solido.</p>",
+    "<p id=\"p576\">Vimos dois grandes hoteis―o <em>Great Hotel</em> e o <em>Gigantic Elephant</em>.</p>",
+    "<p id=\"p577\">Aquelle é um magnifico estabelecimento, todo construido de madeira de lei sobre enorme plataforma que se move em trilhos proprios. Novo genero de hoteis até então desconhecido para nós. N&#x27;um dado momento podem ser conduzidos, como qualquer <em>tramway</em> d&#x27;um logar para outro.</p>",
+    "<p id=\"p578\">O <em>Gigantic Elephant (the monarch of the architectural world</em>, como lá dizem...) mede 175 pés inglezes de altura, é dividido em 31 compartimentos, ventilados por 63 janellas, e illuminado, á noite, por 25 fócos de luz electrica. Figura um elephante colossal, de madeira, em pé, no meio de um jardim. Em cima, no dorso do monstro, existe um terraço d&#x27;onde se descortina uma esplendida paisagem rasa e calma.</p>",
+    "<p id=\"p579\">Quer n&#x27;um, quer n&#x27;outro, o <em>promeneur</em> encontra abundante variedade de petiscos e bebidas.</p>",
+    "<p id=\"p580\">As creanças, com especialidade, fazem de Coney-Island um céo aberto. Ellas, sim, não perdem os cavallinhos que andam á roda ao som de um classico realejo seboso, os passeios aereos, na ponte russa, nas barquinhas, nos trens elevados...</p>",
+    "<p id=\"p581\">Por toda a parte musica, realejos, pregoeiros de <em>cousas maravilhosas</em>, gritos, gargalhadas...</p>",
+    "<p id=\"p582\">Tiram-se retratos instantaneos, apostam-se corridas, sobem-se elevadores de duzentos metros acima do solo, pesca-se, alugam-se cavallos de passeio... Emfim, Coney-Island é uma miniatura da vida tumultuosa das grandes cidades.</p>",
+    "<p id=\"p583\">O pobre diabo que não fôr esperto e economico arisca-se a voltar com as algibeiras cheias de vento...</p>",
+    "<p id=\"p584\">Á noite enchem-se novamente os trens e as barcas. Em uns e outros a algazarra torna-se insupportavel. Canta-se a <em>Marselheza</em> em vozes detestaveis, grita-se, bate-se com a ponteira da bengala no chão, assovia-se, imitam-se animaes de toda a especie... Uma loucura!</p>",
+    "<p id=\"p585\">Entretanto, abençoado paiz! em todas essas pagoderias não se distingue siquer um bonné policial. Não ha conflictos, nem desastres.</p>",
+    "<p id=\"p586\">Tudo corre na maior harmonia, sem intervenção da guarda civica. Os <em>policemen</em> podem cochilar á vontade: a população americana é naturalmente pacata e respeitadora da ordem.</p>",
+    "<p id=\"p587\">Coney-Island é o complemento necessario e indispensavel de Nova-York.</p>",
+    "<p id=\"p588\">Pelo verão reunem-se ali cerca de 5.000 pessoas, segundo o calculo approximado do consul brasileiro.</p>",
+    "<p id=\"p589\">Dias depois da nossa chegada, o <em>Barroso</em> entrou para o dique de Brooklin, a fim de soffrer alguns reparos no casco.</p>",
+    "<p id=\"p590\">Emquanto isto se dava, emquanto a guarnição occupava-se da limpeza externa do cruzador, com o cuidado, com o desvelo e com o carinho mesmo de amigos dedicados, iamos visitando outras cidades americanas, ligeiramente, de relance.</p>",
+    "<p id=\"p591\">Não nos foi dado, porem, diga-se em parenthesis, ver o mais grandioso espectaculo dos Estados-Unidos―a celebre cascata do Niagara, que Chateaubriand pinta com as maravilhosas côres de sua palheta de artista inimitavel.</p>",
+    "<p id=\"p592\">Não tivemos mesmo a felicidade de ver Washington, a bonita capital americana, e tão pouco o presidente Cleveland.</p>",
+    "<p id=\"p593\">Esse previlegio coube quasi que exclusivamente ao ex-principe D. Augusto, que aliás não revelou grande admiração pela Niagara, nem pelo presidente Cleveland.</p>",
+    "<p id=\"p594\">Sua Alteza não era para que digamos muito amigo da natureza, e menos aínda de personagens illustres.</p>",
+    "<p id=\"p595\">Quanto a mim continuei a ver a famosa cascata por um oculo, nos livros do poeta, e o Sr. Cleveland, vi-o casualmente no <em>Daily News</em>, no acto do seu casamento realisado a esse tempo. Pareceu-me um bello typo de <em>yankee</em>: cheio de corpo, cabello penteado p&#x27;ra traz, olhar firme, bigode grosso...</p>",
+    "<p id=\"p596\">Assim, contentámo-nos com visitar algumas cidades de importancia e tão depressa que era impossivel apanhar com precisão todos os caracteres por meio dos quaes se pode apreciar a vida de uma população.</p>",
+    "<p id=\"p597\">Vejamos:</p>",
+    "<p id=\"p598\">Baltimore―Cídade aristocratica, pequena, mas extremamente bella na simplicidade, no gosto sobrio de sua edificação, muito asseiada, muito clara, semelhando toda ella, no seu conjuncto gracioso, uma confortavel habitação de outomno, fresca e risonha, boa para se gozar o socego de uma villegiatura sem preoccupaçães mercantis e utilitarias.</p>",
+    "<p id=\"p599\">A gente de Baltimore parece viver uma vida tranquilla e descuidada no calmo interior de seu <em>home</em>, longe da mentira social, longe de todo o ruido, beatificamente, n&#x27;uma paz invejavel, respirando uma atmosphera livre do microbio daminho das civilisações tumultuosas.</p>",
+    "<p id=\"p600\">Baltimore é uma cidade por excellencia aristocratica e hygienica, onde os temperamentos requintadamente pacificos encontrariam o desejado repouso trespassado da incomparavel doçura de um clima raro.</p>",
+    "<p id=\"p601\">Na melhor de suas praças e no mais elevado de seus pontos ergue-se a estatua em marmore do grande Washington, geralmente considerada «um dos mais interessantes monumentos da America» e inaugurada em 1809. Mede 60 pés quadrados na base e 15 de altura. Sobre o pedestal foi levantada uma elegante columna dorica de 20 pés de diametro na base e 15 no cimo, onde branqueja a estatua do primeiro presidente dos Estados-Unidos, representando-o no momento de renunciar a sua commissão de general em chefe dos exercitos de seu paiz.</p>",
+    "<p id=\"p602\">Para subir até essa galeria fui obrigado a vencer duzentos degráos (contados) de uma estreita escadaria de pedra, em espiral. De cima vê-se, a olho nú, todo o panorama, realmente bello, da cidade, que lembra uma d&#x27;essas paisagens hollandezas, muito claras e suggestivas, taes como descreve Ramalho Ortigão, e onde destacam, n&#x27;um fundo de aguarella, linhas de arvoredo e reverberos d&#x27;agua parada...</p>",
+    "<p id=\"p603\">Ouvi dizer algures que as mulheres mais bonítas dos Estados-Unidos são as de Baltimore. Durante as poucas horas que ahi nos demorámos vimos alguns rostos femininos na verdade encantadores. É possivel que vissemos com olhos protectores de hospedes em Ouvi dizer algures que as mulheres mais bonítas dos Estados-Unidos são as de Baltimore. Durante as poucas horas que ahi nos demorámos vimos alguns rostos femininos na verdade encantadores. É possivel que vissemos com olhos protectores de hospedes em terra estranha...</p>",
+    "<p id=\"p604\">Era nosso consul n&#x27;aquella cidade Fontoura Xavier, o conhecido autor das <em>Opalas</em>, bom poeta e pessimo republicano, que se apressou em nos proporcionar todas as commodidades possiveis, franqueando-nos os quartos e os salões do melhor hotel do logar. Fez mais: offereceu gentilmente á officialidade brazileira um delicadissimo almoço ao qual compareceram diversos estudantes nossos patricios.</p>",
+    "<p id=\"p605\">Guardamos bellas recordações de Baltimore.</p>",
+    "<p id=\"p606\">Philadelphia―Grande centro de industria e commercio. Altas chaminés caracteristicas. Céo encoberto de fumaça, pesado e lugubre a certas horas do dia. Aqueductos, casas colossaes, ruas largas e atulhadas de barricas e caixotes. Continuo movimento de carros e tramways. Immensa e grandiosa, a cidade vista de qualquer ponto elevado. A lembrança que fica é a de um grande edificio em construcção, cheio de rumor de machinas e de operarios em actividade permanente.―Jardim Zoologico.―Universidade importantissima, onde vão estudar moços de todas as nacionalidades.―City Hall, edificio monumental, vasto e muito alto, onde funccionam as repartições publicas: dizem ser o maior dos Estados-Unidos.</p>",
+    "<p id=\"p607\">Não ha tempo a perder. Temos apenas trez horas a nossa disposição, pois que o trem deve partir para Annapolis ás cinco da tarde e já são duas...</p>",
+    "<p id=\"p608\">Leio na taboleta de um bond: <em>Zoological Garden</em>... Oh! sim, vamos ao Jardim Zoologico, a mais completa collecção de animaes, que já se conseguiu formar. O meu companheiro, que conhece o Jardim Zoologico de Londres e o de Philadelphia, opta por este. Vejo, de passagem ruas bellissimas, esplendidas filas de casas luxuosas, magnificos jardins particulares, templos em estylo gothico; descampados...</p>",
+    "<p id=\"p609\">Mas, a viagem é longa, o tempo escorre sem a gente perceber, e é preciso contar com a volta, a fim de apanhar o trem.</p>",
+    "<p id=\"p610\">Trabalho perdido! Voltámos no mesmo bonde, sem ter visto o appetecido Jardim... Zoologico.</p>",
+    "<p id=\"p611\">Mal tivemos tempo de chegar, embarafustar por entre os passageiros que se accumulavam na <em>gare</em>, e saltar para dentro do vagon.</p>",
+    "<p id=\"p612\">E eu fiz o resto da viagem pensando no assombroso progresso d&#x27;aquella cidade enorme, que ainda em 1791 não era mais que uma simples colonia a respeito da qual Chateaubriand exprimia-se d&#x27;este modo:―<em>L&#x27;aspect de Philadelphie est froid et monotone</em>...</p>",
+    "<p id=\"p613\">Não foi preciso mais de um seculo para que os americanos fizessem d&#x27;ella uma das principaes cidades industriaes do mundo.</p>",
+    "<p id=\"p614\">Em Philadelphia tive occasião de ver, pela primeira vez, bondes electricos funccionando com a maxima regularidade.</p>",
+    "<p id=\"p615\">O que será a grande cidade americana d&#x27;aqui a cem annos?</p>",
+    "<h2 id=\"p616\">XIV</h2>",
+    "<p id=\"p617\">Abramos capitulo especial para Annapolis, não que esta cidade, a mais antiga dos Estados-Unidos, mereça-nos mais que qualquer das outras, absolutamente não, mas por uma deferencia bem entendida, por um recolhido sentimento de gratidão para com a joven officialidade da marinha norte-americana, que ali recebeu as primeiras lições de disciplina militar e dever civico, e que soube nos acolher em seu seio como verdadeiros irmãos de armas que eramos.</p>",
+    "<p id=\"p618\">A nossa visita coincidía com a festa de formatura dos guardas-marinha, uma das bellas solemnidades annuaes dos Estados-Unidos á qual concorrem centenas de pessoas da mais elevada sociedade―a fina flor da aristocracia d&#x27;aquelle paiz―movidas pelo nobre enthusiasmo de apertar a mão á mocidade que se despede da escola para entregar-se ás duras lidas do mar.</p>",
+    "<p id=\"p619\">Antes, porem, de dizer o que foi essa festa descrevamos, rapidamente, a cidade.</p>",
+    "<p id=\"p620\">Annapolis é como uma nota dissonante na civilisação americana. Imagine-se um quilombo africano, uma grande aldeia cortada de ruas desiguaes, estreitas e desalinhadas, com um aspecto sombrio e detestavel de velho burgo colonial, onde se move uma população na maior parte negra e atrazadissima―e ter-se-ha essa antithese da cidade moderna. Bridgetown, a capital de Barbados, avantaja-se-lhe mil vezes com toda sua poeira, com toda a imprudencia e mizeria de sua baixa população.</p>",
+    "<p id=\"p621\">Vê-se que os americanos têm-lhe certo respeito e conservam-na esquecida e retrograda por uma especie de devoção archeologica, sacrificando por esse modo o seu bom gosto caracteristico e o seu tradicional amor ao progresso.</p>",
+    "<p id=\"p622\">Insipida, monotona e triste como um cemiterio de pagãos―Annapolis é um protesto, um anathema contra a evolução natural das cousas, uma nodoa antipathica em pleno mappa da Confederação americana. Nada ha ali que interesse e desperte a curiosidade senão a Escola Naval (<em>Naval Academy</em>) situada n&#x27;uma das extremidades da cidade, á beira-mar.</p>",
+    "<p id=\"p623\">De anno em anno enche-se de povo; seu unico hotel, um pardieiro, extravasa, e então sente-se um fremito de vida nova percorrer aquellas ruas habitualmente socegadas e tristes. Passeiam bandas de musica, fluctuam bandeiras na frontaria das casas, por toda a parte ouve-se uma vozeria estranha de gente que bebe e canta nos cafés (arremedo de cafés) e todas as janellas abrem-se como para receber o desinfectante da alegria, importado das grandes cidades circumvisinhas.</p>",
+    "<p id=\"p624\">Annapolis accorda, então, de seu pesado somno tumbal para saudar os estudantes que saem da academia para a vida publica.</p>",
+    "<p id=\"p625\">O grande acto, a que assistimos, da distribuição de titulos, realisou-se n&#x27;um dos vastos salões da Escola, presente numerosissimo auditorio: familias em grandes trajos de luxo, altos funccionarios, estudantes...</p>",
+    "<p id=\"p626\">Ao receberem seus diplomas os noveis officiaes de marinha foram vivamente applaudidos pelos seus companheiros, cahindo sobre elles uma chuva imprevista de flores, no meio de palmas e gritos de enthusiasmo. E, começaram os abraços, as felicitações, os conselhos e as lagrimas de commoção...</p>",
+    "<p id=\"p627\">Abrem-se de par em par as portas do estabelecimento e a multidão de espectadores precipita-se por todos os lados, feliz, alegre, desafogada como si acabasse de assistir a uma festa de amor e justiça.</p>",
+    "<p id=\"p628\">Ainda não estava concluido o programma.</p>",
+    "<p id=\"p629\">Em seguida á solemnidade official,―a festa intima, a festa de despedida que os <em>naval cadets</em> (aspirantes) offereciam aos seus companheiros.</p>",
+    "<p id=\"p630\">Noite clara e constellada. O largo edificio da Escola de Marinha regorgita de convidados que se cruzam em todos os sentidos no salão do baile, nos corredores, nos <em>bouffets</em>, nas ante-salas...</p>",
+    "<p id=\"p631\">Nota-se em todas as caras certo ar de intimidade, certo bem estar flagrante, um quer que é communicativo e bom.</p>",
+    "<p id=\"p632\">Uma ou outra casaca solitaria, destoando da linha geral das <em>toilettes</em> largas e frescas. Observo curiosamente o apuro de um official japonez que franze as sobrancelhas n&#x27;um gesto de enfado.―Por que será?... Julgo de mim para mim que o pobre camarada não se sente á vontade dentro de suas calças de panno com largos galões dourados. A casaca o incommóda visivelmente. O chapéo armado, elle já não sabe como o tenha―si na mão, si debaixo do braço ou mesmo si na cabeça...</p>",
+    "<p id=\"p633\">Desabotoam-se risos gentis em boccas purpurinas. Derramam-se essencias preciosas no ambiente luminoso. Conversa-se alto. Bellas <em>miss</em> de face escarlate abanam-se com os leques de ricas plumas de edredon. Os leques e as joias são as unicas riquezas que conduzem n&#x27;um contraste frizante com os vestidos leves e claros.</p>",
+    "<p id=\"p634\">Em um dos lados do enorme quadrilatero, onde reluziam panoplias arranjadas á capricho, estava levantado um pavilhão de aspecto risonho, em cujo frontespicio destacavam em letras de luz</p>",
+    "<p id=\"p635\">1887 to 1886</p>",
+    "<p id=\"p636\">farwell</p>",
+    "<p id=\"p637\">Era o logar do director da escola.</p>",
+    "<p id=\"p638\">Começou a dança...</p>",
+    "<p id=\"p639\">...E á meia noite a musica fazia signal para a ultima valsa.</p>",
+    "<p id=\"p640\">Ficamos sabendo que todas as festas nocturnas terminam invariavelmente á meia noite, nos Estados-Unidos. É uma velha praxe que os americanos poucas vezes transgridem.</p>",
+    "<p id=\"p641\">Annapolis, <em>blak city</em>―como te chamam teus proprios patricios, tu não poderás saber nunca a saudade que levámos de tí n&#x27;essa esplendida noite clara e constellada!...</p>",
+    "<h2 id=\"p642\">XV</h2>",
+    "<p id=\"p643\">O <em>Barroso</em> continuava no dique, em Brooklin.</p>",
+    "<p id=\"p644\">Logo ao regressarmos de nossa viagem á Annapolis tivemos aviso para uma outra excursão não menos interessante e agradavel.</p>",
+    "<p id=\"p645\">West Point era agora o principal objecto de nossa curiosidade,―West Point, a bella povoação á margem do Hudson, onde funcciona a Escola Militar. Estavamos convidados para assistir a outra festividade academica―um combate simulado entre os alumnos do estabelecimento,―manejos d&#x27;armas, exercicios de esgrima, assaltos.</p>",
+    "<p id=\"p646\">Comprehende-se a grande utilidade que necessariamente nos adveria d&#x27;essas visitas aos estabelecimentos militares no extrangeiro. Sem nos aperceber, iamos conhecendo, <em>de visu</em>, os diversos processos de ensino pratico, os methodos mais modernos de educação physica, e, quando mais não fosse, lucravamos com a vista de objectos novos e de novas paisagens.</p>",
+    "<p id=\"p647\">O viajar é uma necessidade quasi imprescindivel para o espirito e para o organismo. A alma como que se dilata em presença de estranhas combinações de côr e de luz. A monotonia da vida urbana cansa o espirito, fatiga-o, consome-o lentamente: é preciso o grande ar, o ar livre e temperado dos campos, a natureza em toda sua belleza original, para que não se morra de tédio e desanimo. O tempo é limitadissimo e inapreciavel para quem viaja com desejo de ver e saber.</p>",
+    "<p id=\"p648\">Muitos ha que preferem morar eternamente em Paris ou em Londres, no centro da cidade, asphyxíado pela poeira dos <em>boulevards</em>, a gastar economicamente o seu rico dinheirinho vendo a natureza de perto, gosando as inaffaveis delicias do ca, a gastar economicamente o seu rico dinheirinho vendo a natureza de perto, gosando as inaffaveis delicias do campo e das praias, saboreando o clima das montanhas, deliciando a vista com o espectaculo das fontes mumurejantes, dos frescos arvoredos trespassados de luz...</p>",
+    "<p id=\"p649\">Eu preferirei sempre a paz absoluta e invejavel dos suburbios.</p>",
+    "<p id=\"p650\">E é por isso que, a cada nova excursão fóra da cidade, eu sentia-me bem commigo e bem com o resto da humanidade. Voltava sempre mais consolado e mais leve, como si sahisse de um quarto muito escuro e abafado para a claridade larga e bella do dia...</p>",
+    "<p id=\"p651\">Foi assim que recebi a noticia do passeio a West-Point.</p>",
+    "<p id=\"p652\">Como devia ser magnifico o Hudson lá para as bandas de sua nascente, a qualquer hora do dia, iluminado pelo sol, calmo e radiante, ou coberto de nevoa, pela manhãsinha, ou no silencio da noite, vago e sombrio como um pantano dormente!...</p>",
+    "<p id=\"p653\">Era o que iamos vêr.</p>",
+    "<p id=\"p654\">Seis horas da manhã...</p>",
+    "<p id=\"p655\">Cahia uma neve friissima, transparente, e aggressiva como alfinetadas.</p>",
+    "<p id=\"p656\">O <em>Express</em>, pequeno e elegante cruzador americano, especie de transporte de guerra, esperava-nos de «fogos accezas», deitando fumo pela chaminé.</p>",
+    "<p id=\"p657\">Remos n&#x27;agua e toca p&#x27;r&#x27;adiante! Pontualidade no caso.</p>",
+    "<p id=\"p658\">Estamos á bordo.</p>",
+    "<p id=\"p659\">O <em>Express</em> offerece o bello aspecto de uma galeota imperial que vai suspender ferro...</p>",
+    "<p id=\"p660\">Fazia gosto ver a ordem e o asseio que apresentavam o convéz e a camara.</p>",
+    "<p id=\"p661\">Tinha-se acabado de fazer a baldeação matinal. Marinheiros, perfeitamente uniformisados, occupavam-se em limpar as chapas de metal; outros colhiam cabos á prôa; outros lá cima, nas vergas, atavam ou desatavam andarivelos, muíto rubros, com os seus bonnés de panno azul marinho onde se lia o nome do navio, em letras cor de ouro:―<em>Express</em>.</p>",
+    "<p id=\"p662\">A camara―uma sala espaçosa e clara, elegantemente adornada―occupava um terço do pontal, a ré, na primeira coberta. Em baixo, na segunda coberta, ficavam os camarotes e a praça de armas.</p>",
+    "<p id=\"p663\">Servido o <em>fine cognac</em>, que os americanos de bom tratamento não dispensam nos dias invernosos, o <em>captain</em> subio ao passadiço e deu a voz de suspender. A machina tocou adiante e o <em>Express</em> começou a singrar o Hudson.</p>",
+    "<p id=\"p664\">Variadissimo o aspecto da paisagem. Ora o rio se estreita em curvas caprichosas, ora vai-se alargando, sempre manso, banhando cidades e aldeias, limpido ás vezes, outras vezes toldado e sombrio.</p>",
+    "<p id=\"p665\">West Point fica á duzentas milhas de Brooklin.</p>",
+    "<p id=\"p666\">Passámos o dia inteiro e a noite em viagem para amanhecermos em nosso destino.</p>",
+    "<p id=\"p667\">Novas manifestações de sympathia. Officiaes e alumnos da Escola Militar esperavam-nos com aquelle sorriso affavel de gente hospitaleira, que logo se traduz em franca e sincera camaradagem.</p>",
+    "<p id=\"p668\">A Escola estava acampada perto do estabelecimento, em exercicios praticos.</p>",
+    "<p id=\"p669\">Innumeras barraquinhas de lona, alinhadas em symetria, alvejavam, como um acampamento de beduinos, guardadas por sentinellas que rondavam de arma ao hombro, perfilando-se de vez em quando em continencia a um official que passava.</p>",
+    "<p id=\"p670\">Cada barraca abrigava cinco a seis alumnos que se rendiam pontualmente na sentinella.</p>",
+    "<p id=\"p671\">Emquanto um rondava, grave e silencioso, de mochila ás costas e espingarda ao hombro, os outros divertiam-se a trocar sôcos, a jogar o dominó, a apostar corridas, até que o tambor ou a corneta os chamasse á fórma. Então, com uma rapidez extraordinaria, lestos, vivos e fortes, corriam todos a seus postos, e, em menos de um minuto, estava formada a companhia.</p>",
+    "<p id=\"p672\">Cada alumno era um verdadeiro soldado.</p>",
+    "<p id=\"p673\">Alegres, o sangue a pular-lhes no rosto, cheios de saúde, tesos, empinados, quadris largos, espaduas amplas, todos se pareciam em robustez physica.</p>",
+    "<p id=\"p674\">Uns rapagões sadios!</p>",
+    "<p id=\"p675\">Notei mesmo certa propensão dos americanos para o militarismo. Parece que a educação militar, a adapção de principios rigorosos na disciplina do corpo, é o unico meio de obterem-se homens robustos e cumpridores do dever. A Escola de West Point é, sem exagero, um exemplo raro de estabelecimentos d&#x27;esse genero. E não era sem uma ponta de tristeza que nós, brazileiros,―raça degenerada e lymphatica―viamos crear-se assim uma raça forte e alegre com todos os caracteres de virilidade e independencia.</p>",
+    "<p id=\"p676\">Tive occasião de assistir a uma lucta corporal entre dois alumnos, competentemente armados de luvas de camurça, rosto a descoberto. Pegaram-se a sôcos, um defronte do outro, calmos e convictos, como si estivessem commettendo uma nobre acção.</p>",
+    "<p id=\"p677\">No fim de alguns minutos, o aggressor estava com o rosto inchado, escorrendo sangue, os olhos vermelhos, injectados, e a lucta acabava com um abraço entre os dois contendores. O mais forte foi acclamado pelos companheiros, teve o prémio de sua robustez.</p>",
+    "<p id=\"p678\">É talvez um duro systhema de educação esse, mas incontestavelmente o mais acertado e efficaz.</p>",
+    "<p id=\"p679\">Simples questão de raça...</p>",
+    "<h2 id=\"p680\">XVI</h2>",
+    "<p id=\"p681\">Estava terminada a nossa estação de quasi dois mezes em Nova-York.</p>",
+    "<p id=\"p682\">No dia 30 de Julho o <em>Barroso</em> deixou aquelle porto em direcção a New-Port, outra cidade dos Estados-Unidos, refugio da população aristocratica nos quentes días de verão. Uma perfeita cidade balnearia, muito fresca e saudavel, á beira-mar, olhando para o largo oceano e recebendo-lhe as emanações salinas, com um Cassino e um Passeio Publico.</p>",
+    "<p id=\"p683\">Os banqueiros e a gente rica de Nova-York costumam fazer ahi o seu ninho de verão, e, de vez em vez, para amenisar a vida monotona que se leva n&#x27;esse pequeno mundo de simplicidade e conforto, promovem regatas na esplendida enseada que orla a cidade e que n&#x27;esses dias de festa maritima toma uma feição ridente e caracteristica de aguarella ingleza, com os seus <em>cutters</em> á vela, com os seus hiates de recreio bordejando ao largo como um bando de gaivotas pousadas n&#x27;agua...</p>",
+    "<p id=\"p684\">Apostam-se milhões de libras. De França e de Inglaterra principes e lords vêm assistir e tomar parte no jogo.</p>",
+    "<p id=\"p685\">A regata é um dos divertimentos predilectos dos americanos. Todas as cidades maritimas e fluviaes dos Estados-Unidos têm pelo menos um club de regatas.</p>",
+    "<p id=\"p686\">Nota curiosa: em New-Port não se bebe alcool. É prohibida a importação de bebidas que contenham espirito, ou qualquer outra substancia nociva. Não se encontra um só botequim na cidade. Para tomarmos um refrigerante, uma simples limonada, fomos bater a uma pharmacia! Garantiram-nos que esse preceito contra o alcool é escrupulosamente observado n&#x27;aquella cidade. Custavamos a acreditar, mas, emfim, não havia geito senão ser delicados...</p>",
+    "<p id=\"p687\">De resto, uma cidadesinha elegante e socegada, New-Port. O commercio ahi é quasi nullo.</p>",
+    "<p id=\"p688\">No fim de oito dias o <em>Barroso</em> deixava de uma vez o paiz dos <em>yankees</em>, fazendo-se de vela para os Açores.</p>",
+    "<p id=\"p689\">Já agora não nos doía muito a saudade desse bello e prodigioso paiz. O regresso á patria, depois de uma ausencia de quasi um anno, enchia-nos o coração de alegria.</p>",
+    "<p id=\"p690\">Não fôra a perda de um companheiro em Nova-Orleans e voltariamos todos, sem faltar ninguem, sadios e fortes, cheios de impressões novas e cheios de esperança.</p>",
+    "<p id=\"p691\">Voltavamos, sim, mas tinhamos deixado atraz, em terra extrangeira, n&#x27;um cemiterio de Nova-Orleans, um dos nossos camaradas.</p>",
+    "<p id=\"p692\">Traziamos uma convicção, e é que nenhum povo sabe comprehender tão bem o problema da vida humana como os americanos dos Estados-Unidos. A idéa da morte não os preoccupa: um <em>yankee</em> triste é cousa rara e toma proporções de phenomeno.</p>",
+    "<p id=\"p693\">Elles, os americanos, são geralmente alegres, bem dispostos, amigos do trabalho, compenetrados de seus deveres, e, acima de tudo, amam a sua patria mais do que qualquer outro povo.</p>",
+    "<p id=\"p694\">A patria e a familia são os seus principaes objectivos. Menos egoistas que os inglezes, energicos e resolutos, sobra-lhes tempo e dinheiro para se divertirem.</p>",
+    "<p id=\"p695\">Esse povo verdadeiramente democratico não pede licções a paiz nenhum: engrandeceu a custa de seus proprios esforços e dia a dia prospéra, assombrando o mundo com as suas emprezas colossaes.</p>",
+    "<p id=\"p696\">Si a Allemanha representa no seculo XIX a patria das sciencias moraes, aos Estados-Unidos compete o primeiro logar na ordem dos paizes que tem concorrido grandemente para o aperfeiçoamento e bem estar humanos.</p>",
+    "<p id=\"p697\">Emquanto as nações da Europa degladiam-se n&#x27;uma lucta continua, perdendo na guerra o que difficilmente accumularam em poucos annos de paz, a grande nação americana deixa-se estar quieta e desarmada, sem exercito e sem marinha, confiada no seu proprio valor, no patriotismo de seus filhos, certa de que, n&#x27;um dado momento, cada cidadão, cada americano saberá cumprir com heroismo o seu dever e honrar as suas tradições de povo independente e forte.</p>",
+    "<p id=\"p698\"><em>Go ahead! never mind; help yourself!</em>―eis a maxima de todo <em>yankee</em>. Elles não a esquecem nunca e marcham desassombradamente na vida, como quem tem absoluta confiança no proprio valor.</p>",
+    "<p id=\"p699\">ceará―1890.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 12,
+      "title": "NO PAIZ DOS YANKEES"
+    },
+    {
+      "paragraph": 13,
+      "title": "I"
+    },
+    {
+      "paragraph": 88,
+      "title": "II"
+    },
+    {
+      "paragraph": 127,
+      "title": "III"
+    },
+    {
+      "paragraph": 140,
+      "title": "IV"
+    },
+    {
+      "paragraph": 169,
+      "title": "V"
+    },
+    {
+      "paragraph": 186,
+      "title": "VI"
+    },
+    {
+      "paragraph": 226,
+      "title": "VII"
+    },
+    {
+      "paragraph": 318,
+      "title": "VIII"
+    },
+    {
+      "paragraph": 361,
+      "title": "IX"
+    },
+    {
+      "paragraph": 400,
+      "title": "X"
+    },
+    {
+      "paragraph": 468,
+      "title": "XI"
+    },
+    {
+      "paragraph": 506,
+      "title": "XII"
+    },
+    {
+      "paragraph": 556,
+      "title": "XIII"
+    },
+    {
+      "paragraph": 616,
+      "title": "XIV"
+    },
+    {
+      "paragraph": 642,
+      "title": "XV"
+    },
+    {
+      "paragraph": 680,
+      "title": "XVI"
+    }
+  ],
+  "paragraphCount": 700,
+  "wordCount": 22447,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "24190",
+    "url": "https://www.gutenberg.org/ebooks/24190",
+    "edition": "Rio de Janeiro, Domingos de Magalhães, Livraria Moderna, 1894.",
+    "transcriptionCredits": "Ricardo F. Diogo, Rita Farinha e Online Distributed Proofreading Team"
+  },
+  "description": "No Paiz dos Yankees, de Adolfo Caminha. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "No Paiz dos Yankees, de Adolfo Caminha. Leitura online, PDF e EPUB.",
+  "pdfPages": 94,
+  "downloads": {
+    "pdf": {
+      "filename": "No_Paiz_Dos_Yankees_Adolfo_Caminha.pdf",
+      "bytes": 1159015,
+      "sha256": "b219fe9d6af04290a4dceb597374efb211213ef2020a55ce6200e037174c5fc0"
+    },
+    "epub": {
+      "filename": "No_Paiz_Dos_Yankees_Adolfo_Caminha.epub",
+      "bytes": 862134,
+      "sha256": "a7558c002be73f7bf58b18b4ae195acd8fc55540c6d2f3ae550b3483ab767c2a"
+    }
+  }
+}

@@ -1,0 +1,739 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "miragaia",
+  "title": "Miragaia",
+  "originalTitle": "Miragaia",
+  "author": "Almeida Garrett",
+  "language": "pt-PT",
+  "collection": "Poesia",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-miragaia-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-miragaia-20261210/",
+  "titlePage": {
+    "title": "Miragaia",
+    "author": "Almeida Garrett",
+    "collection": "Poesia",
+    "genre": "Poesia",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": ""
+  },
+  "technical": [
+    "<b>Miragaia · Almeida Garrett</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Poesia.",
+    "Edição-fonte: Lisboa, Typographia da Sociedade Propagadora dos Conhecimentos Uteis, 1844.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/ebooks/24411\">Project Gutenberg, eBook n.º 24411</a>.",
+    "Transcrição: Pedro Saborano.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<p id=\"p0\">Quando dei ésta bagatella aos Srs. Editores do jornal das bellas-artes para encherem algum vão que lhes sobrasse n&#x27;aquella tam linda e tam elegante publicação, escrevi, a um canto do proprio rascunho original que não tive paciencia de copear, as seguintes palavras:</p>",
+    "<p id=\"p1\">«Este romance é uma verdadeira reconstrucção de um monumento antigo. Algumas coplas são textualmente conservadas da tradição popular, e se cantam no meio da historia <em>rezada</em>, ainda hoje repetida por velhas e barbeiros do logar. O conde D. Pedro e os chronistas velhos tambem fabulam cada um a seu modo. O auctor, ou, mais exactamente, o recopilador, seguiu muito pontualmente a narrativa oral do povo, e sobretudo quiz ser fiel ao stylo, modos, e tom de cantar e contar d&#x27;elle; sem o quê, é sua íntima persuasão que se não póde restituir a perdida nacionalidade á nossa litteratura.»</p>",
+    "<p id=\"p2\">O postscriptum, servindo de nota ou commento, sahiu impresso no primeiro número do referido jornal com os dois primeiros cantares do romance, e foi ampliado com algumas observações por extremo lisongeiras dos Srs. Editores, a quem tomára eu auxiliar como elles merecem por sua gentil imprêza, que é a mais bella e das mais uteis que se teem commettido em Portugal.</p>",
+    "<p id=\"p3\">Devo ao seu favor, não so o terem adornado a minha miragaia com as suas graciosas gravuras em madeira que todos teem admirado, mas o permittirem que fizesse com ellas ésta pequena edição em separado com que quero brindar alguns amigos apaixonados, como eu, de nossas antigualhas populares.</p>",
+    "<p id=\"p4\">É uma folha avulsa do meu romanceiro geral cujo primeiro volume ja está em podêr do público; e lá será reposta em tempo e logar conveniente.</p>",
+    "<p id=\"p5\">Foi das primeiras coisas d&#x27;este genero em que trabalhei; e é a mais antiga reminiscencia de poesia popular que me ficou da infancia, porque eu abri os olhos á primeira luz da razão nos proprios sitios em que se passam as principaes scenas d&#x27;este romance. Dos cinco aos dez annos de edade vivi com meus paes n&#x27;uma pequena quinta, chamada o «Castello », que tinhamos áquem Doiro, e que se dizia tirar esse nome da vizinhança das ruinas do antigo castello mourisco que alli jazem perto. Com os olhos tapados eu iria ainda hoje achar todos esses sitios marcados pela tradição popular. Muita vez brinquei na fonte do rei Ramiro,--cuja água é deliciosa com effeito; e tenho idêa de me ter custado caro, outra vez, o imitar, com uma gaita da feira de San&#x27;Miguel, os toques da bozina de S. M. Leoneza, impoleirado eu, como elle, n&#x27;um resto de muralha velha do castello d&#x27;elrei Alboazar: o que meu pae desapprovou com tam significante energia, que ainda hoje me lembra tambem.</p>",
+    "<p id=\"p6\">Assim ólho para ésta pobre Miragaia como para um brinco meu de criança que me apparecesse agora; e quero-lhe--que mal ha n&#x27;isso?--quero-lhe como a tal. Não a julguem tambem por mais, que o não vale.</p>",
+    "<p id=\"p7\">Lisboa 24 de Janeiro 1844.</p>",
+    "<h2 id=\"p8\">MIRAGAIA</h2>",
+    "<h2 id=\"p9\">I</h2>",
+    "<p id=\"p10\">Noite escura tam formosa,<br/> Linda noite sem luar,<br/> As tuas estrellas de oiro<br/> Quem n&#x27;as poderá contar!</p>",
+    "<p id=\"p11\">Como as folhinhas do bosque,<br/> Como as areias do mar...<br/> Em tantas lettras se escreve<br/> O que Deus mandou guardar.</p>",
+    "<p id=\"p12\">Mas guai do homem que se fia<br/> N&#x27;essas lettras decifrar!<br/> Que a ler no livro de Deus<br/> Nem anjo póde atinar.</p>",
+    "<p id=\"p13\">Bem ledo está Dom Ramiro<br/> Com sua dama a folgar;<br/> Um perro bruxo judio<br/> Foi causa de elle a roubar:</p>",
+    "<p id=\"p14\">Disse-lhe que pelos astros<br/> Bem lhe podia affirmar<br/> Que Zahara, a flor da belleza,<br/> Lhe devia de tocar.</p>",
+    "<p id=\"p15\">E o rei veio de cilada<br/> D&#x27;além do Doiro passar,<br/> E furtou a linda moira,<br/> A irman d&#x27;Alboazar.</p>",
+    "<p id=\"p16\">A <em>Milhor</em>, que é terra sua<br/> E está á beira do mar,<br/> Se acolheu com sua dama,<br/> Nem de mais sabe cuidar.</p>",
+    "<p id=\"p17\">Chora a triste da rainha,<br/> Não se póde consolar:<br/> Deixá-la por [~u]a moira<br/> Deixá-la com tal dezar!</p>",
+    "<p id=\"p18\">E a noite é escura cerrada,<br/> Noite negra sem luar,<br/> Sosinha no seu balcão<br/> Assim se estava a queixar:</p>",
+    "<p id=\"p19\">--«Rei Ramiro, rei Ramiro,<br/> Rei de muito mau pezar,<br/> Em que te errei d&#x27;alma ou corpo,<br/> Que fiz para tal penar?</p>",
+    "<p id=\"p20\">«Diz que é formosa essa moira,<br/> Que te soube infeitiçar...<br/> Mas tu dizias-me d&#x27;antes<br/> Que eu era bella sem par.</p>",
+    "<p id=\"p21\">«Que é môça, na flor da vida...<br/> Eu, se ainda bem sei contar,<br/> Ha tres que tinha vinte annos,<br/> Fi-los depois de casar.</p>",
+    "<p id=\"p22\">«Diz que tem os olhos pretos.<br/> D&#x27;estes que sabem mandar...<br/> Os meus são azues, coitados!<br/> Não sabem senão chorar.</p>",
+    "<p id=\"p23\">«Zahara, que é flor, lhe chamam<br/> A mim, Gaia... Que acertar!<br/> Eu fiquei sem alegria,<br/> A flor quem lh&#x27;a hade voltar?</p>",
+    "<p id=\"p24\">«Oh! quem podéra ser homem,<br/> Vestir armas, cavalgar,<br/> Que eu me fôra ja direita<br/> A esse moiro Alboazar...»</p>",
+    "<p id=\"p25\">Palavras não eram dittas,<br/> Os olhos foi a abaixar,<br/> Muitos vultos acercados<br/> Ao palacio viu estar.</p>",
+    "<p id=\"p26\">--«Peronella, Peronella,<br/> Criada do meu mandar,<br/> Que vultos serão aquelles<br/> Que por alli vejo andar?»</p>",
+    "<p id=\"p27\">Peronella não responde:<br/> Que havia de ella fallar?<br/> Riccas peitas de oiro e joias<br/> A tinham feito callar.</p>",
+    "<p id=\"p28\">A rainha que se erguia<br/> Por sua gente a bradar,<br/> Sette moiros cavalleiros<br/> A foram logo cercar;</p>",
+    "<p id=\"p29\">Soltam prégas de um turbante,<br/> A bôcca lhe vão tapar;<br/> Tres a tomaram nos braços...<br/> Nem mais um ai pôde dar.</p>",
+    "<p id=\"p30\">Criados da sua casa,<br/> Nenhum veio a seu chamar;<br/> Ou peitados ou captivos<br/> Não n&#x27;a podem resgatar.</p>",
+    "<p id=\"p31\">São sette os moiros que entraram,<br/> Sette os estão a aguardar;<br/> Não fallam nem uns nem outros...<br/> E prestes, a cavalgar!</p>",
+    "<p id=\"p32\">So um, que de arção a toma,<br/> Parece aos outros mandar...<br/> Junctos junctos, certos certos,<br/> Galopa a bom galopar!</p>",
+    "<p id=\"p33\">Toda a noite, toda a noite<br/> Vão correndo sem cessar;<br/> Pelos montes trote largo,<br/> Por valles a desfilar.</p>",
+    "<p id=\"p34\">Nos ribeiros--peito n&#x27;agua,<br/> Chape, chape, a vadear!<br/> Nas defesas dos vallados<br/> Up! salto--e a galgar!</p>",
+    "<p id=\"p35\">Vai o dia alvorecendo,<br/> Estão á beira do mar.<br/> Que rio é este tam fundo<br/> Que n&#x27;elle vem desaguar?</p>",
+    "<p id=\"p36\">A bôcca ja tinha livre,<br/> Mas não acerta a fallar<br/> A pasmada da rainha...<br/> Cuida ainda de sonhar!</p>",
+    "<p id=\"p37\">--«Rio Doiro, rio Doiro,<br/> Rio de mau navegar,<br/> Dize-me, essas tuas aguas<br/> Aonde as foste buscar?</p>",
+    "<p id=\"p38\">«Dir-te-hei a perola fina<br/> Aonde eu a fui roubar.<br/> Ribeiros correm ao rio,<br/> O rio corre a la mar,</p>",
+    "<p id=\"p39\">«Quem me roubou minha joia,<br/> Sua joia lhe fui roubar.»<br/> O moiro que assim cantava,<br/> Gaia que o estava a mirar...</p>",
+    "<p id=\"p40\">Quanto o mais mirares, Gaia,<br/> Mais formoso o hasde achar.<br/> --«Quantos barcos alli véem!»<br/> --«Barcos que nos véem buscar.»<br/> --«Que lindo castello aquelle!»<br/> --«É o do moiro Alboazar.»</p>",
+    "<h2 id=\"p41\">II</h2>",
+    "<p id=\"p42\">Rei Ramiro, rei Ramiro,<br/> Rei de muito mau pezar,<br/> Ruins fadas te fadaram,<br/> Má sina te foram dar.</p>",
+    "<p id=\"p43\">Do que tens não fazer conta,<br/> O que não tens cubiçar..!<br/> Zahara, a flor de teus cuidados,<br/> Ja te não dá que pensar.</p>",
+    "<p id=\"p44\">A rainha, que era tua,<br/> Que não soubeste guardar,<br/> Agora morto de zelos<br/> Do moiro a queres cobrar.</p>",
+    "<p id=\"p45\">Oh!.. que barcos são aquelles<br/> Doiro acima a navegar?<br/> A noite escura cerrada,<br/> E elles mansinho a remar...</p>",
+    "<p id=\"p46\">Cozeram-se com a terra,<br/> Lá se foram incostar;<br/> Entre os ramos dos salgueiros<br/> Mal se podem divisar.</p>",
+    "<p id=\"p47\">Um homem saltou em terra:<br/> Onde irá n&#x27;aquelle andar?<br/> Leva bordão e esclavina,<br/> Nas contas vai a rezar.</p>",
+    "<p id=\"p48\">Inda a névoa tolda o rio,<br/> O sol ja vem a rasgar,<br/> Pela incosta do castello<br/> Vai um romeiro a cantar:</p>",
+    "<p id=\"p49\">--«Sanctiago de Galliza,<br/> Longe fica o vosso altar:<br/> Peregrino que la chegue<br/> Não sabe se hade voltar.»</p>",
+    "<p id=\"p50\">Na incosta do castello<br/> Uma fonte está a manar;<br/> Donzella que está na fonte<br/> Poz-se o romeiro a escutar»</p>",
+    "<p id=\"p51\">A donzella está na fonte,<br/> A jarra cheia a deitar:<br/> --«Bemditto sejais, romeiro,<br/> E o vosso doce cantar!</p>",
+    "<p id=\"p52\">«Por éstas terras de moiros<br/> É maravilha de azar,<br/> Ouvir cantigas tão sanctas<br/> Cantigas do meu criar.</p>",
+    "<p id=\"p53\">«Sette padres as cantavam<br/> Á roda de um bento altar;<br/> Outros sette respondiam<br/> No côro do salmear,<br/> Entre véspera e completas;<br/> E os sinos a repicar.</p>",
+    "<p id=\"p54\">«Ai triste da minha vida<br/> Que os não oiço ja tocar!<br/> E as rezas d&#x27;estes moiros<br/> Ao demo as quizera eu dar.»</p>",
+    "<p id=\"p55\">--«Deus vos mantenha, donzella<br/> E o vosso cortez fallar:<br/> Por éstas terras de moiros<br/> Quem tal soubera de achar!</p>",
+    "<p id=\"p56\">«Por vossa tenção, donzella,<br/> Uma reza heide rezar<br/> Aqui ao-pé d&#x27;esta fonte,<br/> Que não posso mais andar.</p>",
+    "<p id=\"p57\">«Oh! que fresca está a fonte,<br/> Oh! que sêde de matar!<br/> Que Deus vos salve, donzella,<br/> Se aqui me deixais sentar.»</p>",
+    "<p id=\"p58\">--«Sente-se o bom do romeiro,<br/> Assente-se a descansar.<br/> Fresca é a fonte, doce a agua,<br/> Tem virtude singular:</p>",
+    "<p id=\"p59\">«D&#x27;outra não bebe a rainha<br/> Que aqui m&#x27;a manda buscar<br/> Por manhanzinha bem cedo<br/> Antes de o sol aquentar.»</p>",
+    "<p id=\"p60\">--«Doce agua deve de ser,<br/> De virtude singular:<br/> Dae-me vós uma vez d&#x27;ella<br/> Que me quero consolar.»</p>",
+    "<p id=\"p61\">--«Beba o peregrino, beba<br/> Por esta fonte real,<br/> Cântara de prata virgem,<br/> Tem mais valor que oiro tal.»</p>",
+    "<p id=\"p62\">--«Dona Gaia que diria,<br/> Que faria Alboazar<br/> Se visse o pobre romeiro<br/> Beber da fonte real?..»</p>",
+    "<p id=\"p63\">--«Inda era noite fechada<br/> Meu senhor foi a caçar:<br/> Maus javardos o detenham,.<br/> Que é bem ruim de aturar!</p>",
+    "<p id=\"p64\">«Minha senhora, coitada,<br/> Essa não tem que fallar:<br/> Quem ja teve fontes de oiro<br/> Prata não sabe zelar.»</p>",
+    "<p id=\"p65\">--«Pois um recado, donzella,<br/> Agora lhe heisde levar;<br/> Que o romeiro christão<br/> Lhe deseja de fallar</p>",
+    "<p id=\"p66\">«Da parte de um que é ja morto,<br/> Que morreu por seu pezar,<br/> Que á hora de sua morte<br/> Este annel lhe quiz mandar.»</p>",
+    "<p id=\"p67\">Tirou o annel do dedo,<br/> E na jarra o foi deitar:<br/> --«Quando ella beber da agua<br/> No annel hade attentar.»</p>",
+    "<p id=\"p68\">Fôra d&#x27;alli a donzella,<br/> Ia morta por fallar...<br/> --«Anda ca, ó Peronella,<br/> Criada de mau mandar,</p>",
+    "<p id=\"p69\">«Tua ama morrendo á sêde<br/> E tu na fonte a folgar?»<br/> --«Folgar não folguei, senhora,<br/> Mas deixei-me adormentar,</p>",
+    "<p id=\"p70\">«Que a moira vida que eu levo<br/> Ja não n&#x27;a posso aturar.<br/> Ai terra da minha terra,<br/> Ai <em>Milhor</em> da beira-mar!</p>",
+    "<p id=\"p71\">«Aquella sim que era vida,<br/> Aquillo que era folgar!<br/> E em sancto temor de Deus,<br/> Não aqui n&#x27;este peccar!»</p>",
+    "<p id=\"p72\">--«Cal-te, cal-te, Peronella,<br/> Não me queiras attentar;<br/> Que eu a viver entre moiros<br/> Me não vim por meu gostar.</p>",
+    "<p id=\"p73\">«Mas ja tenho perdoado<br/> A quem lá me foi roubar,<br/> Que antes escrava contente<br/> Do que rainha a chorar.</p>",
+    "<p id=\"p74\">«Forte christandade aquella,<br/> Bom era aquelle reinar!<br/> Viver so, desemparada,<br/> Ver a moira em meu logar!..»</p>",
+    "<p id=\"p75\">Lembrava-lhe a sua offensa,<br/> Está-lhe o sangue a queimar...<br/> Na agua fria da fonte<br/> A sêde quiz apagar.</p>",
+    "<p id=\"p76\">A fonte de prata virgem<br/> Á bôcca foi a levar,<br/> As riccas pedras do annel<br/> No fundo viu a brilhar.</p>",
+    "<p id=\"p77\">--«Jesus seja c&#x27;o a minha alma!<br/> Feitiços me querem dar...<br/> O fogo a arder dentro n&#x27;agua<br/> E ella fria de nevar!»</p>",
+    "<p id=\"p78\">--«Senhora, c&#x27;o esses feitiços<br/> Me tomára eu imbruxar!<br/> Foi um bemditto romeiro<br/> Que á fonte fui incontrar,</p>",
+    "<p id=\"p79\">«Que ahi deitou esse annel<br/> Para próva singular<br/> De um recado que vos trouxe<br/> Com que muito heisde folgar.»</p>",
+    "<p id=\"p80\">--«Venha ja esse romeiro,<br/> Que lhe quero ja fallar:<br/> Embaixador deve ser<br/> Quem traz presente real.»</p>",
+    "<h2 id=\"p81\">III</h2>",
+    "<p id=\"p82\">Por Deus vos digo, romeiro,<br/> Que vos queirais levantar;<br/> Minhas mãos não são reliquias,<br/> Basta de tanto beijar!»</p>",
+    "<p id=\"p83\">O romeiro não se erguia,<br/> As mãos não lhe quer largar;<br/> Os beijos uns sobre os outros<br/> Que era um nunca acabar.</p>",
+    "<p id=\"p84\">Ia a infadar-se a rainha,<br/> Ouviu-o a soluçar,<br/> E as lagrymas, quatro e quatro,<br/> Nas mãos sentia rollar:</p>",
+    "<p id=\"p85\">--«Que tem o bom do romeiro<br/> Que lhe dá tanto pezar?<br/> Diga-me las suas penas<br/> Se lh&#x27;as posso alliviar.»</p>",
+    "<p id=\"p86\">--«Minhas penas não são minhas,<br/> Que aos mortos morre o penar:<br/> Mas a vida que eu perdi<br/> Em vós podia incontrar.</p>",
+    "<p id=\"p87\">«Minhas penas não são minhas,<br/> Senão vossas, mal pezar!<br/> Que uma rainha christan<br/> Feita moira vim achar...»</p>",
+    "<p id=\"p88\">--«Romeiro não tomeis coita<br/> Por quem se não quer coitar:<br/> Do que fui ja me não lembro,<br/> O que sou não me é dezar.</p>",
+    "<p id=\"p89\">«Deus terá dó da minha alma,<br/> Que meu não foi o peccar;<br/> E a esse traidor Ramiro<br/> As contas lhe hade tomar.»</p>",
+    "<p id=\"p90\">--«Pois não espereis, senhora,<br/> Por Deus que póde tardar:<br/> Dom Ramiro aqui o tendes,<br/> Mandae-o ja castigar.»</p>",
+    "<p id=\"p91\">Em pé está Dom Ramiro,<br/> Ja não ha que disfarçar:<br/> Aquellas barbas tam brancas<br/> Cahiram de um impuxar;</p>",
+    "<p id=\"p92\">O bordão e a esclavina<br/> A terra foram parar:<br/> Não ha ver mais gentilezas<br/> De meneio e de trajar.</p>",
+    "<p id=\"p93\">Quem viu olhos como aquelles<br/> Com que o ella está a mirar!<br/> Quem passou ja transes d&#x27;alma<br/> Como ella está a passar?</p>",
+    "<p id=\"p94\">Um tremor que não é mêdo,<br/> Um surriso de infiar,<br/> Vergonha que não é pejo,<br/> Faces que ardem sem corar...</p>",
+    "<p id=\"p95\">Tudo isso tem no semblante,<br/> Tudo lhe está a assomar<br/> Como ondas que vão e véem<br/> Na travessia do mar.</p>",
+    "<p id=\"p96\">A vingança é o prazer do homem;<br/> Da mulher, é seu manjar:<br/> Assim perdoa elle e vive,<br/> Ella não--que era acabar.</p>",
+    "<p id=\"p97\">Vingar-se foi o primeiro<br/> E o derradeiro pensar<br/> Que, entre tantos pensamentos,<br/> Em Gaia estão a pullar:</p>",
+    "<p id=\"p98\">Logo depois a vaidade,<br/> O gôsto de triumphar<br/> N&#x27;um coração que foi seu,<br/> Que seu lhe torna a voltar.</p>",
+    "<p id=\"p99\">E o rei moiro estava longe<br/> C&#x27;os seus no monte a caçar,<br/> Ella so n&#x27;aquella tôrre...<br/> Prudencia e dissimular!</p>",
+    "<p id=\"p100\">Abre a bôcca a um surriso<br/> Doce e triste--de matar!<br/> Tempéra a chamma dos olhos,<br/> Abafa-a por mais queimar.</p>",
+    "<p id=\"p101\">Poz na voz aquelle incauto<br/> Que--ou minta ou não, é fatal.<br/> E, com o inferno no seio,<br/> Falla o ceo no seu fallar.</p>",
+    "<p id=\"p102\">Ja os amargos queixumes<br/> Se imbrandecem no chorar,<br/> E em sua propria justiça<br/> Com arte finge affrouxar.</p>",
+    "<p id=\"p103\">Protesta a bôcca a verdade:<br/> «Que não hade perdoar...»<br/> Mas a verdade dos labios<br/> Os olhos querem negar.</p>",
+    "<p id=\"p104\">De joelhos Dom Ramiro<br/> Alli se estava a humilhar,<br/> Supplíca, roga, promette...<br/> Ella parece hesitar.</p>",
+    "<p id=\"p105\">Senão quando uma bozina<br/> Se ouviu ao longe tocar...<br/> A rainha mal podia<br/> O seu prazer disfarçar:</p>",
+    "<p id=\"p106\">--«Escondei-vos, Dom Ramiro,<br/> Que é chegado Alboazar;<br/> Depressa, n&#x27;este aposento...<br/> Ou ja me vereis matar.»</p>",
+    "<p id=\"p107\">Mal a chave deu tres voltas,<br/> Na manga a foi resguardar;<br/> Mal tirou a mão da cotta,<br/> Que o rei moiro vinha a entrar.</p>",
+    "<p id=\"p108\">--«Tristes novas, minha Gaia,<br/> Novas de muito pezar!<br/> Primeira vez em tres annos<br/> Que me succede este azar!..</p>",
+    "<p id=\"p109\">«Toquei a minha bozina<br/> Ás portas, antes de entrar,<br/> E não correste ás ameias<br/> Para me ver e saudar!</p>",
+    "<p id=\"p110\">«Muito mal fizeste, amiga,<br/> Em tam mal me costumar:<br/> Não sei que fazes agora<br/> Em me querer emendar...»</p>",
+    "<p id=\"p111\">No coração da rainha<br/> Batalha se estão a dar<br/> Os mais estranhos affectos<br/> Que nunca se hãode incontrar:</p>",
+    "<p id=\"p112\">O que foi, o que é agora,<br/> E a ambição de reinar...<br/> O amor que tem ao moiro,<br/> E o gôsto de se vingar...</p>",
+    "<p id=\"p113\">Venceu amor e vingança:<br/> Deviam de triumphar,<br/> Que era em peito de mulher<br/> Que a batalha se foi dar.</p>",
+    "<p id=\"p114\">--«Novas tenho e grandes novas,<br/> Amigo, para vos dar:<br/> Tomae esta chave e abride,<br/> Vereis se são de pezar.»</p>",
+    "<p id=\"p115\">Com que ância elle abriu a porta,<br/> Vista que foi incontrar!..<br/> Palavras que alli disseram,<br/> Não n&#x27;as saberei contar:</p>",
+    "<p id=\"p116\">Que foi um bramir de ventos,<br/> Um bater d&#x27;aguas no mar,<br/> Um confundir ceo e terra,<br/> Querer-se o mundo acabar...</p>",
+    "<p id=\"p117\">Vereis por fim o rei moiro<br/> Que sentença veio a dar:<br/> --«Perdeste a honra, christão:<br/> Vida, quero-t&#x27;a deixar.</p>",
+    "<p id=\"p118\">«De uma vez que me roubaste<br/> Muito bem me fiz pagar:<br/> D&#x27;esta basta-me a vergonha<br/> Para de ti me vingar.»</p>",
+    "<p id=\"p119\">Sentia-se elrei Ramiro<br/> Do despeito devorar;<br/> Com ar contricto e affligido<br/> Assim lhe foi a fallar:</p>",
+    "<p id=\"p120\">--«Grandes foram meus peccados,<br/> Poderoso Alboazar;<br/> E taes que a mercê da vida<br/> De ti não posso acceitar:</p>",
+    "<p id=\"p121\">«Eu não vim a teu castello<br/> Senão so por me intregar,<br/> Para receber a morte<br/> Que tu me quizeres dar:</p>",
+    "<p id=\"p122\">«Que assim me foi ordenado<br/> Para minha alma salvar<br/> Por um sancto confessor<br/> A quem me fui confessar.</p>",
+    "<p id=\"p123\">«E mais me disse e mandou,<br/> E assim t&#x27;o quero rogar,<br/> Que, pois foi pública a offensa,<br/> Público seja o penar:</p>",
+    "<p id=\"p124\">«Que ahi n&#x27;essa praça d&#x27;armas<br/> Tua gente faças junctar,<br/> Ahi deante de todos<br/> A vida quero acabar</p>",
+    "<p id=\"p125\">«Tangendo n&#x27;ésta bozina<br/> Tangendo até rebentar;<br/> Que digam os que isto virem,<br/> E lhes fique de alembrar:</p>",
+    "<p id=\"p126\">«Grande foi o seu peccado,<br/> «No mundo andou a soar;<br/> «Mas a sua penitencia<br/> «Mais alto som veio a dar.»</p>",
+    "<p id=\"p127\">Quizera-lhe o bom do moiro<br/> Por fôrça alli perdoar:<br/> Mas se a pêrra da rainha<br/> Jurou de á morte o levar!...</p>",
+    "<p id=\"p128\">Veis na praça do castello,<br/> Toda moirama a ajunctar;<br/> Em pé no meio da turba<br/> Ramiro se foi alçar.</p>",
+    "<p id=\"p129\">Tange que lhe tangerás,<br/> Toca rijo a bom tocar;<br/> Por muitas leguas á roda<br/> Reboava o bozinar.</p>",
+    "<p id=\"p130\">Se o ouvirão nas galés<br/> Que deixou a beira-mar?<br/> De-certo ouviram, que um grito<br/> Tremendo se ouve soar...</p>",
+    "<h2 id=\"p131\">IV</h2>",
+    "<p id=\"p132\">«Sanctiago!.. Cerra, cerra!<br/> Sanctiago, e a matar!»<br/> Abertas estão as portas<br/> Da torre de par em par;</p>",
+    "<p id=\"p133\">Nem atalaias nos muros<br/> Nem roldas para as velar.<br/> Os moiros despercebidos<br/> Sentem-se logo apertar</p>",
+    "<p id=\"p134\">De um tropel de leonezes<br/> Ja portas a dentro a entrar.<br/> Deixa a bozina Ramiro,<br/> Mão á espada foi lançar,</p>",
+    "<p id=\"p135\">E, de um só golpe, fendente,<br/> Sem mais pôr nem mais tirar,<br/> Parte a cabeça até os peitos<br/> Ao rei moiro Alboazar.</p>",
+    "<p id=\"p136\">Ja tudo é morto ou captivo,<br/> Ja o castello está a queimar,<br/> Ás galés, com seu despojo,<br/> Se foram logo imbarcar.</p>",
+    "<p id=\"p137\">--«Voga, rema! d&#x27;além Doiro<br/> Á pressa, á pressa a passar,<br/> Que ja oiço alli na praia<br/> Cavallos a relinchar.</p>",
+    "<p id=\"p138\">«Bandeiras são de Leão<br/> Que lá vejo tremular:<br/> Voga, voga, que além Doiro<br/> É terra nossa!.. a remar!</p>",
+    "<p id=\"p139\">«D&#x27;aqui é moirama cerrada<br/> Até Coimbra e Thomar.<br/> Voga, rema, e d&#x27;além Doiro!<br/> D&#x27;aquem não ha que fiar.»</p>",
+    "<p id=\"p140\">Á poppa vai Dom Ramiro<br/> De sua galé real,<br/> Leva a rainha á direita<br/> Como quem a quer honrar:</p>",
+    "<p id=\"p141\">Ella muda, os olhos baixos<br/> Leva n&#x27;agua... sem olhar,<br/> E como quem de outras vistas<br/> Se quer so desaffrontar.</p>",
+    "<p id=\"p142\">Ou Dom Ramiro fingia<br/> Ou não vem n&#x27;isso a attentar:<br/> Ja vão a meia corrente,<br/> Sem um para o outro fallar.</p>",
+    "<p id=\"p143\">Ainda arde, inda fumega<br/> O alcaçar de Alboazar:<br/> Gaia alevantou os olhos,<br/> Triste se poz a mirar;</p>",
+    "<p id=\"p144\">As lagrymas, uma e uma,<br/> Lhe estavam a desfiar,<br/> Ao longo, longo das faces<br/> Correm... sem ella as chorar.</p>",
+    "<p id=\"p145\">Olhou elrei para Gaia,<br/> Não se pôde mais callar:<br/> Cuidava o bom do marido<br/> Que era remorso e pezar</p>",
+    "<p id=\"p146\">Do mau termo atraiçoado<br/> Que com elle fôra usar<br/> Quando o intregou ao moiro<br/> Tam so para se vingar.</p>",
+    "<p id=\"p147\">Com a voz internecida<br/> Assim lhe foi a fallar:<br/> --«Que tens, Gaia... minha Gaia?<br/> Ora pois! não mais chorar,</p>",
+    "<p id=\"p148\">«Que o feito é feito...»--«E bem feito!»<br/> Tornou-lhe ella a soluçar,<br/> Rompendo agora n&#x27;uns prantos<br/> Que parecia estalar:</p>",
+    "<p id=\"p149\">«E bem feito, rei Ramiro!<br/> Valente acção! de pasmar!<br/> Á lei de bom cavalleiro,<br/> Para de um rei se contar!</p>",
+    "<p id=\"p150\">«Á falsa fe o mataste...<br/> Quem a vida te quiz dar!<br/> Á traição... que d&#x27;outro modo<br/> Não es homem para tal.</p>",
+    "<p id=\"p151\">«Mataste o mais bello moiro,<br/> Mais gentil, mais para amar<br/> Que entre moiros e christãos<br/> Nunca mais não terá par.</p>",
+    "<p id=\"p152\">«Perguntas-me porque choro!..<br/> Traidor rei, que heide eu chorar?<br/> Que o não tenho nos meus braços,<br/> Que a teu poder vim parar.</p>",
+    "<p id=\"p153\">«Perguntaste-me o que miro!..<br/> Traidor rei, que heide eu mirar?<br/> As torres d&#x27;aquelle alcaçar<br/> Que ainda estão a fumegar:</p>",
+    "<p id=\"p154\">«Se eu fui alli tam ditosa,<br/> Se alli soube o que era amar,<br/> Se alli me fica alma e vida...<br/> Traidor rei, que heide eu mirar?»</p>",
+    "<p id=\"p155\">--«Pois <em>mira</em>, <em>Gaia!</em>» E, dizendo,<br/> Da espada foi arrancar:<br/> <em>«Mira</em>, <em>Gaia</em>, que esses olhos<br/> Não terão mais que mirar.»</p>",
+    "<p id=\"p156\">Foi-lhe a cabeça de um talho;<br/> E com o pé, sem olhar,<br/> Borda fóra impuxa o corpo...<br/> O Doiro que os leve ao mar.</p>",
+    "<p id=\"p157\">Do estranho caso inda agora<br/> Memoria está a durar:<br/> Gaia é o nome do castello<br/> Que alli Gaia fez queimar;</p>",
+    "<p id=\"p158\">E d&#x27;além Doiro, essa praia<br/> Onde o barco ia a aproar<br/> Quando bradou «Mira, Gaia!»<br/> O rei que a vai degollar,</p>",
+    "<p id=\"p159\">Ainda hoje está dizendo<br/> Na tradição popular,<br/> Que o nome tem--Miragaia<br/> D&#x27;aquelle fatal mirar.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 8,
+      "title": "MIRAGAIA"
+    },
+    {
+      "paragraph": 9,
+      "title": "I"
+    },
+    {
+      "paragraph": 41,
+      "title": "II"
+    },
+    {
+      "paragraph": 81,
+      "title": "III"
+    },
+    {
+      "paragraph": 131,
+      "title": "IV"
+    }
+  ],
+  "paragraphCount": 160,
+  "wordCount": 3296,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "24411",
+    "url": "https://www.gutenberg.org/ebooks/24411",
+    "edition": "Lisboa, Typographia da Sociedade Propagadora dos Conhecimentos Uteis, 1844.",
+    "transcriptionCredits": "Pedro Saborano"
+  },
+  "description": "Miragaia, de Almeida Garrett. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Miragaia, de Almeida Garrett. Leitura online, PDF e EPUB.",
+  "pdfPages": 27,
+  "downloads": {
+    "pdf": {
+      "filename": "Miragaia_Almeida_Garrett.pdf",
+      "bytes": 1051674,
+      "sha256": "614afed808f6ea1e975e97d8857f06784c963b4976f53e48c7a9f49bda7733e0"
+    },
+    "epub": {
+      "filename": "Miragaia_Almeida_Garrett.epub",
+      "bytes": 847445,
+      "sha256": "cee12034ab7c47e2134cacea4b544eaa54e28e7f3dc5f1b76cb3fc90d1127f78"
+    }
+  }
+}

@@ -1,0 +1,3360 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "versos-de-bulhao-pato",
+  "title": "Versos de Bulhão Pato",
+  "originalTitle": "Versos de Bulhão Pato",
+  "author": "Bulhão Pato",
+  "language": "pt-PT",
+  "collection": "Poesia",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-versos-de-bulhao-pato-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-versos-de-bulhao-pato-20261210/",
+  "titlePage": {
+    "title": "Versos de Bulhão Pato",
+    "author": "Bulhão Pato",
+    "collection": "Poesia",
+    "genre": "Poesia",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": ""
+  },
+  "technical": [
+    "<b>Versos de Bulhão Pato · Bulhão Pato</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Poesia.",
+    "Edição-fonte: Lisboa, Typographia da Sociedade Typographica Franco-Portugueza, 1862.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/ebooks/25840\">Project Gutenberg, eBook n.º 25840</a>.",
+    "Transcrição: Pedro Saborano e Online Distributed Proofreading Team.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "«Canção dos Piratas» é tradução de Bulhão Pato a partir de The Corsair, de Lord Byron. «Parisina» é uma imitação declarada de Byron. As versões de Bulhão Pato estão em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">A HELENA</h2>",
+    "<p id=\"p1\">Lembras-te, Helena, o dia em que deixámos<br/> O teu saudoso valle, e lentamente<br/> Pela elevada encosta caminhámos?<br/> O sol do estio ardente,<br/> Já não brilhava nos frondosos ramos<br/> Do arvoredo virente.</p>",
+    "<p id=\"p2\">Chegára o fim do outono: a natureza,<br/> Sem ter os mimos da estação festiva,<br/> Nem aquelle esplendor e gentileza<br/> Que tem na quadra estiva,<br/> Na languida tristeza,<br/> Na luz branda e serena<br/> D&#x27;aquelle ameno dia,<br/> Que immensa poesia,<br/> E que saudade respirava, Helena!</p>",
+    "<p id=\"p3\">Subindo pelo monte,<br/> Chegámos ao casal onde habitava<br/> A tua protegida,<br/> Aquella pobre anciã que se agarrava<br/> Aos restos d&#x27;esta vida!<br/> Assim que te avistou, ergueu a fronte<br/> Curvada ao peso de tão longa edade,<br/> Sorrindo nesse instante<br/> Com tal vida, que a luz da mocidade<br/> Parecia alegrar o seu semblante!</p>",
+    "<p id=\"p4\">Estendeste-lhe a mão, entre as mãos d&#x27;ella,<br/> Grosseiras pelo habito constante<br/> Do trabalho da terra,<br/> Queimadas pelo vento sibilante,<br/> E pelo sol da serra,<br/> Produzia essa mão graciosa e bella,<br/> Effeito similhante<br/> Ao que por entre o mato<br/> Produziria a rosa de Benguela,<br/> A flor mais alva e de mais fino trato!</p>",
+    "<p id=\"p5\">Vinte annos tu contavas nesse dia;<br/> A fiel servidora,<br/> Era a primeira vez que não podia<br/> Deixar a casa ao despontar da aurora,<br/> E cheia de alegria<br/> Caminhar para o valle como outr&#x27;ora,<br/> Depôr uma lembrança em teu regaço,<br/> E unir-te ao coração num meigo abraço!</p>",
+    "<p id=\"p6\">Tu, na força da vida,<br/> Circundada de luz e formosura,<br/> Foste levar á pobre desvalida<br/> Os dons do lar paterno;<br/> Alegrar com teu riso de ternura<br/> Aquelle frio inverno!</p>",
+    "<p id=\"p7\">Ao ver-te com teus braços,<br/> Nos seus braços senis entrelaçados,<br/> A ventura nos olhos encantados,<br/> A inspiração na fronte deslumbrante,<br/> Afigurou-me então o pensamento<br/> Ver um anjo descido dos espaços,<br/> D&#x27;aspecto fulgurante,<br/> Enviado por Deus nesse momento,<br/> Para animar os derradeiros dias<br/> De quem cançado do lidar constante<br/> Abre o seio na morte ás alegrias!</p>",
+    "<p id=\"p8\">As lagrimas de gosto,<br/> Corriam cristalinas<br/> No rosto d&#x27;ella e no teu bello rosto!<br/> Como orvalhos do ceo aquelles prantos,<br/> Um brilhava na hera das ruinas,<br/> Outro na flor de festivaes encantos,<br/> Na rosa das campinas!</p>",
+    "<p id=\"p9\">Quando voltaste a mim illuminava<br/> O teu semblante uma alegria infinda.<br/> Depois quizeste ainda<br/> Ir visitar a ermida que ficava<br/> No apice do monte:<br/> Firmaste-te ao meu braço, e caminhámos.<br/> No esplendido horisonte<br/> Já declinava o sol quando chegámos.</p>",
+    "<p id=\"p10\">Era singelo, mas sublime o quadro!<br/> Em roda o mato agreste;<br/> No meio a pobre ermida; ao lado d&#x27;ella<br/> Um secular cypreste,<br/> E sobre a cruz do adro<br/> Pendente uma capella<br/> De algumas tristes, desbotadas flores,<br/> Talvez emblema de profundas dores!</p>",
+    "<p id=\"p11\">Oh! como tu, suspensa<br/> Num extasi ideal de sentimento,<br/> Expandias o livre pensamento<br/> Pela amplidão immensa!<br/> Como depois descendo das alturas<br/> Aonde te arrojára a phantazia,<br/> Parece que a tua alma me trazia<br/> Occulto premio de immortaes venturas!</p>",
+    "<p id=\"p12\">Tanto expressava o teu olhar profundo,<br/> Que o ceo, a terra, o mar, quanto rodeia<br/> O homem neste mundo,<br/> Jámais me trouxe a idéa<br/> Do suppremo poder da Providencia<br/> Com tamanha eloquencia!</p>",
+    "<p id=\"p13\">O sol quasi no termo<br/> Com um brando reflexo,<br/> Cingia a cruz do ermo<br/> Em amoroso amplexo!<br/> O rei da creação, o astro orgulhoso,<br/> Que enche a terra de luz,<br/> Tambem vinha prostrar-se saudoso<br/> Aos pés da humilde cruz!</p>",
+    "<p id=\"p14\">Era solemne e santo<br/> Naquell&#x27;hora supprema o teu aspecto!<br/> Nos labios a oração, no rosto o pranto,<br/> As mãos cruzadas sobre o seio inquieto,<br/> Os olhos postos na amplidão do espaço,<br/> E em derredor da frente<br/> Um luminoso traço<br/> A inundarte de luz resplandecente!<br/> ..................................</p>",
+    "<p id=\"p15\">Branda a tarde expirou! D&#x27;aquelle dia,<br/> E de outros dias de íntimas venturas,<br/> De immensa poesia,<br/> Nasceram essas paginas obscuras,<br/> Que hoje a teus pés deponho,<br/> Como saudoso emblema,<br/> Do tempo em que sorrira<br/> O nosso bello sonho!<br/> Terias um poema,<br/> Se tão gratas memorias<br/> Podessem ser cantadas numa lyra<br/> Votada a eternas glorias!</p>",
+    "<p id=\"p16\">Emfim: se um pensamento,<br/> Se uma singela idéa onde transpire<br/> O perfume de vivo sentimento,<br/> Nestas folhas traçar a minha penna...<br/> A estrophe, o canto que o leitor admire,<br/> Seja o teu nome, Helena!</p>",
+    "<p id=\"p17\">6 de Junho de 1862.</p>",
+    "<h2 id=\"p18\">I</h2>",
+    "<h2 id=\"p19\">A CONVALESCENTE NO OUTONO</h2>",
+    "<p id=\"p20\">Revive teu rosto pallido<br/> Á chamma do meu amor;<br/> De novo com mais ardor<br/> Pula em teu seio, querida,<br/> O sangue, o prazer, a vida.</p>",
+    "<p id=\"p21\">O sopro que na existencia<br/> D&#x27;esta luz nos illumina,<br/> Não se ha de extinguir jámais;<br/> Oh! provém da mesma essencia,<br/> Da mesma porção divina,<br/> Com que a mão da Providencia<br/> Torna as almas immortais!<br/> Firma teu braço ao meu braço,<br/> Vem commigo respirar<br/> Este ar vivo e salutar.</p>",
+    "<p id=\"p22\">Não sentes na luz do ceo,<br/> E no perfume saudoso<br/> Do bosque espesso e formoso,<br/> Que o doce outono volveu?<br/> As folhas que pelo chão<br/> Crestadas dispersa o vento,<br/> Não desprendem um lamento<br/> Que intristece o coração!?</p>",
+    "<p id=\"p23\">E a voz d&#x27;essa ave amorosa,<br/> Que alem na balsa murmura,<br/> Melancolico modilho,<br/> Não parece a voz saudosa<br/> Da mãe que adormenta o filho<br/> Entre os braços com ternura?</p>",
+    "<p id=\"p24\">D&#x27;aquelle pobre casal,<br/> O fumo que vae subindo<br/> Em ondulante espiral,<br/> Não diz que em volta do lar<br/> Se reune a pobre gente,<br/> Que já de perto pressente,<br/> O frio inverno chegar?</p>",
+    "<p id=\"p25\">Não vês que ha tanta tristeza<br/> Na voz que se eleva a Deus<br/> Agora da natureza!<br/> Oh! mas como aos olhos teus,<br/> E como ao meu coração<br/> É grata a melancolia<br/> D&#x27;esta languida estação!</p>",
+    "<p id=\"p26\">Toda a explendida poesia<br/> Do ceo, da terra, e das flores,<br/> Quando mil cansões de amores<br/> Improvisa o rouxinol,<br/> Alegrando o mez de maio<br/> Desde os clarões do arreból<br/> Até que em doce desmaio<br/> Nas aguas se occulte o sol,<br/> Terá, sim, tem mais frescura,<br/> Mais vida e mais esplendor,<br/> Mas não tem tanta ternura,<br/> Nem respira tanto amor!</p>",
+    "<p id=\"p27\">Paremos aqui, descansa<br/> Um momento neste abrigo;<br/> O sopro da aragem mansa<br/> Anda em roda a murmurar,<br/> E um raio de sol amigo,<br/> A teus pés se vem prostrar<br/> ...........................<br/> Oh! que noites de amargura!<br/> Que horas lentas de agonia!<br/> Que instantes naquelle dia,<br/> Quando tu sem voz, sem gesto,<br/> Suspensa num fio a vida...<br/> Emfim te julguei perdida!</p>",
+    "<p id=\"p28\">Chegára a noite; uma estrella,<br/> Uma só, não transluzia<br/> No ceo triste e carregado;<br/> Oppresso e desalentado,<br/> O coração me batia.</p>",
+    "<p id=\"p29\">Pouco a pouco no horisonte<br/> Foi rompendo a nevoa densa;<br/> Era a vida, a luz, o dia,<br/> Aquella alegria immensa,<br/> Que no murmurar da fonte,<br/> No perfume da campina,<br/> Na brisa e na voz divina<br/> Do amoroso rouxinol,<br/> Seduz, arrebata, inspira,<br/> Quando acorda a terra em canticos,<br/> Aos raios vivos do sol!</p>",
+    "<p id=\"p30\">«Pois tudo se anima agora,<br/> Tudo nasce com a aurora,<br/> Tudo é vida e tudo é luz;<br/> Só nesta face adorada,<br/> Inerte, fria, gelada,<br/> Nem um só clarão reluz!»</p>",
+    "<p id=\"p31\">Ouviu Deus naquelle instante<br/> A minha supplica ardente;<br/> Em teu lívido semblante<br/> Vi despontar docemente<br/> Um reflexo semelhante<br/> Ao que o sol derrama á tarde<br/> Sobre as nuvens do ponente.</p>",
+    "<p id=\"p32\">Prostrei-me a rogar então;<br/> E essa estrella de bonança,<br/> Essa casta divindade,<br/> Risonha irmã do infortunio,<br/> Companheira da saudade,<br/> Que o mundo chama—Esperança—<br/> Senti-a no coração!</p>",
+    "<p id=\"p33\">Com aquelle sol explendido<br/> Que rompêra a nevoa densa,<br/> E com a alegria immensa<br/> Do mar, da terra, e dos ceos,<br/> Quiz de novo a Providencia<br/> Que eu visse nos olhos teus<br/> O mundo, a luz, a existencia!</p>",
+    "<p id=\"p34\">Agora pois, neste instante,<br/> Agora, que lá distante,<br/> O sino da pobre ermida<br/> Dá signal do fim do dia,<br/> Co&#x27; a prece da <em>Ave-Maria</em>,<br/> Ergâ-mos, ambos querida,<br/> Graças mil a Deus piedoso,<br/> Por te haver tornado á vida!</p>",
+    "<p id=\"p35\">Setembro de 1854.</p>",
+    "<h2 id=\"p36\">II</h2>",
+    "<h2 id=\"p37\">FELIZ DE AMOR!</h2>",
+    "<p id=\"p38\">Não sabes que ao ver-te triste,<br/> E pensativa a meu lado,<br/> O rosto na mão firmado.<br/> E os olhos postos no chão,<br/> Calado, ancioso, anhelante,<br/> Quero ler no teu semblante<br/> A causa da dôr constante<br/> Que te opprime o coração?</p>",
+    "<p id=\"p39\">Pois não basta o meu amor<br/> Para te dar a ventura?<br/> Responde: quando a luz pura<br/> Do sol vem beijar a flor,<br/> Não lhe accende mais a côr?<br/> Não lhe dá mais formosura?</p>",
+    "<p id=\"p40\">Agora, quando se inflamma<br/> Em teu peito aquella chamma,<br/> Á qual tudo se illumina<br/> De viva, encantada luz,<br/> Dize: é quando, minha vida,<br/> Pallida, triste, abatida,<br/> A tua fronte se inclina,<br/> E melancolica sombra,<br/> De mal contida amargura<br/> Nos teus olhos se traduz?!</p>",
+    "<p id=\"p41\">Certeza de que és amada<br/> Com quanto poder na terra<br/> Em peito de homem se encerra,<br/> Tem-la em tua alma gravada!<br/> Então de fundo desgosto<br/> Porque vem nuvem pesada<br/> Carregar teu bello rosto?</p>",
+    "<p id=\"p42\">Pois se ao vívido calor<br/> Do sol a rosa fulgura<br/> E redobra aroma e côr,<br/> Não te ha de dar a ventura<br/> A chamma do meu amor?!</p>",
+    "<p id=\"p43\">Maio de 1859.</p>",
+    "<h2 id=\"p44\">III</h2>",
+    "<h2 id=\"p45\">VAES PARTIR!</h2>",
+    "<p id=\"p46\">Vaes partir! cada instante que passa<br/> Aproxima o adeus derradeiro,<br/> Para mim neste mundo o primeiro,<br/> Que teus olhos proferem aos meus!<br/> Vaes partir! nessas morbidas palpebras,<br/> Treme agora uma lagrima anciosa,<br/> Já deslisa na face formosa,<br/> Já teus labios me dizem adeus!</p>",
+    "<p id=\"p47\">Vaes partir! contemplar esses campos,<br/> Que o sol vivo de abril illumina,<br/> Ver as relvas da alegre campina<br/> Já cobertas agora de flor.<br/> Escutar as estrophes sentidas<br/> Que de tarde improvisam as aves,<br/> Recordar os instantes suaves<br/> De outros dias de encanto, e de amor.</p>",
+    "<p id=\"p48\">Vaes partir! vaes tornar aos logares<br/> Testemunhas de um ceo de delicias,<br/> Que em suaves risonhas caricias,<br/> Para nós neste mundo brilhou!<br/> Cada flor, cada tronco viçoso,<br/> Cada espaço de relva florída<br/> Vae lembrar-te uma scena da vida,<br/> Um momento feliz que passou!</p>",
+    "<p id=\"p49\">Quando for aos clarões da alvorada<br/> O perfume das plantas mais brando,<br/> Quando as aves voarem em bando,<br/> E cantarem ditosas no val;<br/> Quando as aguas correrem mais vivas,<br/> Pelo verde declivio do monte,<br/> Quando as rosas erguerem a fronte<br/> Animadas de um sopro vital...</p>",
+    "<p id=\"p50\">Que saudade! ai que funda saudade<br/> Has de ter d&#x27;esse tempo encantado,<br/> Em que bella e feliz a meu lado<br/> Viste as pompas da terra e dos ceos!<br/> Quando a aurora era a pura alegria,<br/> Uma vaga saudade o sol posto,<br/> Quando meigo sorria teu rosto<br/> Se eu fitava meus olhos nos teus!</p>",
+    "<p id=\"p51\">.................................</p>",
+    "<p id=\"p52\">Vaes partir! cada instante que passa<br/> Aproxima o adeus derradeiro,<br/> Para mim neste mundo o primeiro<br/> Que teus olhos proferem aos meus!<br/> Vaes partir! nessas morbidas palpebras,<br/> Treme agora uma lagrima anciosa,<br/> Já deslisa na face formosa,<br/> Já teus labios me dizem adeus!</p>",
+    "<p id=\"p53\">Abril de 1855.</p>",
+    "<h2 id=\"p54\">IV</h2>",
+    "<h2 id=\"p55\">A JULIA</h2>",
+    "<h2 id=\"p56\">(Da Paquita)</h2>",
+    "<p id=\"p57\">Naquella deserta ermida,<br/> Que alveja na serrania,<br/> Deu signal, Julia querida,<br/> O sino da <em>Ave-Maria</em>.</p>",
+    "<p id=\"p58\">Este som tão conhecido<br/> Da nossa innocente infancia,<br/> Como agora vem sentido<br/> Trazer-me viva á lembrança,<br/> Toda essa doce fragrancia<br/> D&#x27;aquelle existir d&#x27;então!</p>",
+    "<p id=\"p59\">Ai! lembrança não, saudade!<br/> Saudade Julia, tão funda...<br/> Mas tão grata, que me innunda<br/> De ventura o coração.</p>",
+    "<p id=\"p60\">Espera... se neste instante<br/> Mandasse á terra o Senhor,<br/> Anjo de meigo semblante,<br/> E aos dias d&#x27;aquella edade<br/> Nos tornasse o seu amor...<br/> Oh! responde-me, querida,<br/> Se quanto depois na vida<br/> De bello nos ha passado,<br/> Não devera ser trocado<br/> Por esses dias em flor?!</p>",
+    "<p id=\"p61\">Que lá vão! lembras-te ainda?<br/> Tu risonha doidejavas,<br/> Por entre as moitas de flores<br/> Como ellas fragrante e linda.<br/> Quando o som pausado e lento<br/> D&#x27;<em>Ave-Maria</em> escutavas,<br/> Então naquelle momento<br/> Aos pés da Cruz te prostravas!...</p>",
+    "<p id=\"p62\">Que fronte de anjo era a tua<br/> Vista ao reflexo amoroso<br/> Dos frouxos raios da lua!<br/> Uma tarde, ao pôr do sol,<br/> No recosto pedregoso<br/> Do monte nos encontrámos;<br/> Lembras-te! essa hora bateu,<br/> Porem nós mal a escutámos!<br/> Os olhos, tu perturbada,<br/> Baixavas, e no semblante<br/> Não sei que luz te brilhava,<br/> Eu sei que naquelle instante<br/> O prazer me enlouqueceu.</p>",
+    "<p id=\"p63\">Oh! fatal loucura aquella!<br/> Tinha-me ali tão perdido,<br/> Que, sem mais ver, delirante<br/> Nos braços te arrebatei.</p>",
+    "<p id=\"p64\">Não sei por onde vagava,<br/> Nem quanto, nem como andei;<br/> Só me lembra que a ventura<br/> Ali real me fallava,<br/> E que aos incertos lampejos<br/> Das estrellas desmaiadas,<br/> Impremi ardentes beijos</p>",
+    "<p id=\"p65\">Nas tuas faces rosadas!<br/> Foi breve aquelle delirio;<br/> Ao menos breve o julguei;<br/> E quando, outra vez á vida<br/> De sobressalto voltei,<br/> Desbotada como um lyrio<br/> Pelos vendavaes batido,<br/> Nos meus braços te encontrei!</p>",
+    "<p id=\"p66\">Setembro de 1851</p>",
+    "<h2 id=\"p67\">V</h2>",
+    "<h2 id=\"p68\">IMPROVISO</h2>",
+    "<p id=\"p69\">Porque languida essa frente<br/> Descai, quando a tarde espira?<br/> Porque nesse olhar dormente<br/> Tua alma ingenua suspira?</p>",
+    "<p id=\"p70\">Porque? ai! porque? responde;<br/> Que se amor do ceo procura,<br/> Eil-o; em meu peito se esconde;<br/> Vive, é teu, tens a ventura!</p>",
+    "<p id=\"p71\">Verás como então brilhante,<br/> Seduz, toma vida, inspira,<br/> Esse teu bello semblante,<br/> Que apenas hoje se admira!</p>",
+    "<p id=\"p72\">Ilha da Madeira—Novembro de 1850.</p>",
+    "<h2 id=\"p73\">VI</h2>",
+    "<h2 id=\"p74\">A UM RETRATO</h2>",
+    "<p id=\"p75\">És tu, sim, o mesmo olhar,<br/> A mesma ardente expressão,<br/> Com que teus olhos sabiam,<br/> Tão habilmente occultar<br/> O gêlo do coração.</p>",
+    "<p id=\"p76\">Como fascina o teu ser?<br/> Agora, que eu posso ver,<br/> Vejo bem que não és bella.<br/> Quem for buscar no teu rosto,<br/> A severa correcção<br/> Que esta palavra revela,<br/> Tirar feição, por feição...</p>",
+    "<p id=\"p77\">Não pode achal-a, bem sei.<br/> Oh! mas nessa viva luz,<br/> Que teus olhos illumina,<br/> Ha de achar, como eu achei,<br/> O fogo que nos seduz,<br/> A chamma que nos fascina!</p>",
+    "<p id=\"p78\">E agora vais escutar;<br/> Agora, que a Providencia<br/> Piedosa me quiz salvar<br/> D&#x27;essa fatal influencia,<br/> Vais saber como te amei!</p>",
+    "<p id=\"p79\">Não é sómente da gloria,<br/> Das illusões, da ventura,<br/> Que é doce narrar a historia.<br/> Repassando na memoria<br/> Tantas scenas de amargura,<br/> Vendo-as saltar palpitantes<br/> Ante meus olhos agora,<br/> Com toda a sinistra pompa<br/> Da vida que tinham d&#x27;antes,<br/> Ao ver de quanto é capaz,<br/> Não sabes?... na propria dor,<br/> O coração se compraz!</p>",
+    "<p id=\"p80\">Medindo o padecimento<br/> Do martyrio atroz e lento<br/> Que me trouxe o teu amor,<br/> S&#x27;inda aterrado contemplo,<br/> As crenças que fui depôr<br/> Sobre as aras d&#x27;esse templo,<br/> A dor do arrependimento<br/> Ha de salvar-me da culpa<br/> Ante os olhos do Senhor.</p>",
+    "<p id=\"p81\">Ai de ti! mil vezes mais<br/> És tu desgraçada agora!<br/> Viveste, reinaste um&#x27;hora,<br/> E com que imperio! jámais,<br/> Em delirio o pensamento<br/> Te fez julgar adorada<br/> Como eu te adorei, jámais!</p>",
+    "<p id=\"p82\">Ninguem neste mundo ousára,<br/> Erguer a mão para um culto<br/> Tão santo como eu criára!<br/> Tu foste a que, cega um dia,<br/> Por loucura e por vaidade,<br/> As crenças que nelle havia,<br/> Destruiste sem piedade!</p>",
+    "<p id=\"p83\">Punida estás, bem punida,<br/> Sabe pois que amor do ceo,<br/> Amor como foi o meu,<br/> Encontra-se um só na vida!</p>",
+    "<p id=\"p84\">Inda ao ver-te... porque não,<br/> Porque t&#x27;o devo occultar?!<br/> Este morto coração,<br/> De novo sinto pular<br/> Em meu peito fatigado!</p>",
+    "<p id=\"p85\">Emfim, se o destino agora,<br/> Quer que não possa existir<br/> Da esperança do porvir,<br/> Deixal-o existir embora,<br/> Da saudade do passado!</p>",
+    "<p id=\"p86\">Esse é meu como tu foste<br/> Na illusão de tanto amor,<br/> E tu mesma, tu, que um dia<br/> Com semblante mudo e frio<br/> Lhe disseste o extremo adeus,<br/> Com quanto remorso e dor<br/> Has de ter rogado a Deus<br/> Perdão de tal desvario!</p>",
+    "<p id=\"p87\">E dizes tu que ao <em>dever</em>,<br/> Sacrificaste a existencia<br/> E sujeitaste o meu ser!!...<br/> Pois ha dever neste mundo,<br/> Que aos olhos da Providencia,<br/> Possa mais alto valer<br/> Do que aquelle amor profundo<br/> Que tu fizeste nascer?!<br/> .............................<br/> .............................</p>",
+    "<p id=\"p88\">Quando foi? vivo o momento,<br/> E quanto então nos cercava<br/> Existe em meu pensamento:<br/> Era á tarde; o firmamento,<br/> De nuvens se carregava,<br/> E nos fraguedos da costa<br/> O mar soturno quebrava.</p>",
+    "<p id=\"p89\">Olhei-te, e vi nesse instante,<br/> Assumir o teu semblante,<br/> Aquella mesma expressão,<br/> Que de toda a natureza<br/> Fatal respirava então.</p>",
+    "<p id=\"p90\">Pausada, lenta, glacial,<br/> A tua voz respondia,<br/> A tudo que eu proferia!<br/> E depois dos labios teus<br/> Desprendeste um frio adeus!</p>",
+    "<p id=\"p91\">Cuidaste sacrificar<br/> A Deus em tua loucura,<br/> Sem ver que foste apagar<br/> A chamma d&#x27;essa ternura<br/> Que só elle pode dar,<br/> E te atreveste a tentar<br/> O poder do Creador,<br/> Na obra da creatura!</p>",
+    "<p id=\"p92\">Ai de ti! mil vezes mais<br/> És tu desgraçada agora!<br/> Viveste, reinaste um&#x27;hora,<br/> E d&#x27;esse imperio, jámais<br/> Na terra serás senhora!</p>",
+    "<p id=\"p93\">Fevereiro de 1855.</p>",
+    "<h2 id=\"p94\">VII</h2>",
+    "<h2 id=\"p95\">QUIEN NO AMA, NO VIVE</h2>",
+    "<p id=\"p96\">Pois não vês que se a luz do sol nascente<br/> Á rosa na manhã desabroxada,<br/> Não illumina as folhas, desbotada<br/> Fica n&#x27;aste pendente,<br/> Sem perfume, sem vida abandonada?</p>",
+    "<p id=\"p97\">Dize: então queres tu que a formosura<br/> Que o Senhor estampou no teu semblante,<br/> Sem renome, sem gloria, passe obscura<br/> No mundo em que radiante<br/> Ostentar-se podia magestosa?<br/> Queres vel-a abatida como a rosa<br/> Que o sol não illumina?</p>",
+    "<p id=\"p98\">Pois o que falta a essa fronte bella?<br/> Oh! vais sabel-o:—O amor!<br/> Que se anime e reviva á luz divina<br/> E verás se depois alguem ao vel-a<br/> Lhe nega o seu fulgor!</p>",
+    "<p id=\"p99\">Ajuda 1850.</p>",
+    "<h2 id=\"p100\">VIII</h2>",
+    "<h2 id=\"p101\">AMANHÃ!</h2>",
+    "<p id=\"p102\">Resta um dia, mais um dia,<br/> Algumas horas ainda<br/> De amor, de ternura infinda!<br/> Amanhã nos olhos teus,<br/> Uma lagrima sentida;<br/> Em teus labios, um <em>adeus</em>!</p>",
+    "<p id=\"p103\">O instante da despedida<br/> Tão perto está!... Minha vida,<br/> Crava teus olhos nos meus,<br/> Um sorriso, um beijo ainda,<br/> Mais um&#x27;hora de ternura,<br/> De amor, de alegria infinda<br/> Antes d&#x27;esse longo <em>adeus</em>!</p>",
+    "<p id=\"p104\">Adeus de tanta amargura!<br/> Sabe Deus! oh! sabe Deus,<br/> Quando outros dias virão,<br/> Tão gratos ao coração!<br/> Quando nessa face linda<br/> Verei sorrir a ventura;<br/> Mas agora um beijo ainda<br/> Antes que chegue o momento<br/> De soltar o extremo <em>adeus</em>!</p>",
+    "<p id=\"p105\">Oh! tira do pensamento,<br/> A hora da despedida;<br/> Mais um instante de vida,<br/> De delicia e gloria infinda!...</p>",
+    "<p id=\"p106\">Amanhã!... ai! não te lembres<br/> De tal dia de amargura!<br/> Crava teus olhos nos meus;<br/> Inda um&#x27;hora de ventura,<br/> De amor, de alegria infinda<br/> Sorrindo nos olhos teus:<br/> Um beijo, mais outro ainda,<br/> O derradeiro: oh! <em>adeus</em>!</p>",
+    "<p id=\"p107\">Abril de 1857.</p>",
+    "<h2 id=\"p108\">ANJO CAÍDO</h2>",
+    "<p id=\"p109\">Na flor da vida, formosa,<br/> Ingenua, casta, innocente,<br/> Eras tu no mundo, rosa!<br/> Quem te arrojou de repente<br/> Para o abysmo fatal!<br/> Viste um dia o sol de abril;<br/> O teu seio virginal<br/> Sorriu alegre e gentil.</p>",
+    "<p id=\"p110\">Ergueu-se aos clarões suaves<br/> D&#x27;aquella doce alvorada<br/> A tua face encantada.<br/> Amaste o doce gorgeio<br/> Que desprendiam as aves,<br/> E no teu candido seio<br/> Quanto amor, quanta illusão<br/> Alegre pulava então!</p>",
+    "<p id=\"p111\">Mal haja o fatal destino,<br/> Maldita a sinistra mão,<br/> Que em teu calix purpurino<br/> Derramou fera e brutal<br/> Esse veneno fatal.</p>",
+    "<p id=\"p112\">Hoje és bella; mas teu rosto<br/> Que outr&#x27;ora alegre sorria,<br/> É todo melancolia!<br/> Hoje nem sol, nem estrella,<br/> Para ti brilha no ceo;<br/> Mal haja quem te perdeu!</p>",
+    "<p id=\"p113\">Novembro de 1857.</p>",
+    "<h2 id=\"p114\">X</h2>",
+    "<h2 id=\"p115\">PIEDADE!</h2>",
+    "<p id=\"p116\">Em torno da mesma idéa,<br/> Meu ardente pensamento<br/> Constantemente volteia.<br/> Que horas estas de tormento!<br/> E póde viver-se assim?<br/> Que força tens, coração?<br/> Pois tudo que sinto em mim<br/> És capaz de supportar?<br/> Oh! basta! por compaixão<br/> Deixa emfim de palpitar!</p>",
+    "<p id=\"p117\">Agosto de 1856.</p>",
+    "<h2 id=\"p118\">XI</h2>",
+    "<h2 id=\"p119\">BELLEZA E MORTE</h2>",
+    "<p id=\"p120\">Quando Deus á terra envia<br/> Um anjo dos seus, é breve<br/> A vida que lhe confia.<br/> .........................</p>",
+    "<p id=\"p121\">Como a flor branca de neve<br/> Que ao primeiro alvor do dia<br/> No prado desabroxou,<br/> Assim ella veiu ao mundo,<br/> E tão rapida passou,<br/> Que d&#x27;este rumor profundo<br/> Nem um som, nem um gemido<br/> Por esse anjo foi ouvido!<br/> Nasceu, e sorrindo amou!</p>",
+    "<p id=\"p122\">Quem ao vel-a tão ditosa<br/> Tão feliz por ser amada,<br/> E tão feliz por amar,<br/> Bella, fragrante, viçosa,<br/> Cheia de vida no olhar,<br/> De luz na face encantada;<br/> Quem diria que esse amor<br/> Seria a chamma fatal,<br/> Que a devia emfim matar!?</p>",
+    "<p id=\"p123\">Pobre florinha do val,<br/> Da aurora ao primeiro alvor<br/> Nasceu, e sorrindo, amou,<br/> Mas com a tarde... expirou!</p>",
+    "<p id=\"p124\">Junho de 1857.</p>",
+    "<h2 id=\"p125\">XII</h2>",
+    "<h2 id=\"p126\">ORAÇÃO DA MANHÃ</h2>",
+    "<h2 id=\"p127\">Á filha do meu amigo Magalhães Coutinho</h2>",
+    "<p id=\"p128\">Vem reflorindo a aurora;<br/> A voz do rouxinol,<br/> Mais inspirada agora,<br/> Sauda a luz do sol.</p>",
+    "<p id=\"p129\">A perfumada aragem<br/> Beija no campo a flor;<br/> Tudo sorri á imagem,<br/> Do nosso Creador.</p>",
+    "<p id=\"p130\">No bosque as avesinhas<br/> Soltam os hymnos seus;<br/> No berço as criancinhas<br/> Resam tambem a Deus.</p>",
+    "<p id=\"p131\">«Por minha mãe, por ella,<br/> E por meu pae, Senhor!<br/> Dai-lhes propicia estrella,<br/> Gloria, ventura, amor!</p>",
+    "<p id=\"p132\">«Cercai de mil delicias,<br/> A sua vida emfim,<br/> Como elles de caricias<br/> Me tem cercado a mim.</p>",
+    "<p id=\"p133\">«As preces da innocencia<br/> No ceo ouvidas são;<br/> E a minha, oh Providencia,<br/> Parte do coração,</p>",
+    "<p id=\"p134\">«Parte ao florir da aurora,<br/> Co&#x27;a voz do rouxinol,<br/> Que se desprende agora<br/> Saudando a luz do sol!»</p>",
+    "<p id=\"p135\">Junho de 1859.</p>",
+    "<h2 id=\"p136\">XIII</h2>",
+    "<h2 id=\"p137\">CARIDADE</h2>",
+    "<h2 id=\"p138\">Á Ex.<sup>ma</sup> Sr.<sup>a</sup> Viscondessa d&#x27;Asseca</h2>",
+    "<p id=\"p139\">Como avesinhas implumes<br/> Enjeitadas nos seus ninhos,<br/> Deixa a sorte os pobresinhos,<br/> Sem lar, sem pão, sem carinhos<br/> De maternal coração.<br/> Escutando os seus queixumes,<br/> Compassiva a Providencia,<br/> Volve os olhos á innocencia,<br/> E em sua eterna clemencia<br/> Da-lhes lar, ensino, e pão.</p>",
+    "<p id=\"p140\">Mais vivos torna os desejos<br/> No seio da caridade,<br/> Que á desvalida orfandade<br/> Vai com sincera piedade<br/> Inundar de puro amor;<br/> Amor, que em candidos beijos,<br/> Suavemente procura<br/> Dar conforto na amargura,<br/> Aos que fez a desventura,<br/> Orfãos no berço e na dor.</p>",
+    "<p id=\"p141\">A quem busca a Providencia<br/> Para amparar o destino,<br/> Do que pobre e pequenino<br/> Se encontra sem luz, sem tino,<br/> Logo no mundo ao nascer!?<br/> Anjos de viva clemencia,<br/> Que onde existe o sofrimento,<br/> Correm, voam num momento,<br/> A dar todo o sentimento,<br/> Que taes almas sabem ter!</p>",
+    "<p id=\"p142\">São ellas mães, são esposas,<br/> E recordando os carinhos<br/> Que tiveram seus filhinhos,<br/> Não podem ver pobresinhos<br/> Sem amor, sem lar, sem pão!<br/> No berço desfolham rosas,<br/> Onde espinhos só havia,<br/> E o sol de pura alegria,<br/> Já de affectos alumia,<br/> Dos orfãos o coração.</p>",
+    "<p id=\"p143\">Salve pois, oh Caridade!<br/> Que assim abres o teu seio,<br/> Áquelle que sem esteio,<br/> Á luz d&#x27;este mundo veiu<br/> Para viver na afflicção.<br/> Salve casta divindade!<br/> Terna irmã da desventura,<br/> Que os suspiros da amargura<br/> Convertes á creatura<br/> Em risos de gratidão!</p>",
+    "<p id=\"p144\">Junho de 1856.</p>",
+    "<h2 id=\"p145\">XIV</h2>",
+    "<h2 id=\"p146\">BELLA SEM CORAÇÃO</h2>",
+    "<p id=\"p147\">Era uma esplendida imagem<br/> De olhos rasgados e bellos;<br/> Negros, negros os cabellos;<br/> Boca gentil como a rosa,<br/> Que á luz da manhã formosa<br/> Sorri ao sopro da aragem.</p>",
+    "<p id=\"p148\">Alta, graciosa, elegante,<br/> Um ar de tal distincção,<br/> Na figura e no semblante,<br/> Que eu disse commigo ao vel-a:<br/> «Como esta mulher é bella,<br/> Sobre tudo na expressão<br/> De pallidez namorada,<br/> Que tem na face encantada!<br/> Esta sim, por Deus o juro,<br/> Esta ha de ter coração!»</p>",
+    "<p id=\"p149\">A estação, o sitio, a hora...<br/> Era a hora do sol posto,<br/> E um frouxo raio de luz<br/> Vinha bater-lhe no rosto.<br/> A estação o meigo outono,<br/> Quando o prado se descora,<br/> No bosque cessa a harmonia,<br/> Quando tudo emfim seduz<br/> Com vaga melancolia.<br/> O sitio, ameno e saudoso,<br/> Onde livre a alma podia<br/> Dar-se inteira aos sentimentos<br/> De paz, de amor, de poesia!</p>",
+    "<p id=\"p150\">Aproximei-me da imagem<br/> Meiga, risonha, singela;<br/> Soltára a voz, era bella,<br/> Bella sim, vibrante e pura,<br/> Mas sem aquella ternura,<br/> Sem aquelle sentimento,<br/> Que diz tudo num momento!<br/> Sem tremor, sem sobresalto,<br/> Voz que dos labios saía,<br/> Dos labios só, que se via,<br/> Não provir do coração;<br/> Voz sonora, porem fria;<br/> Bella sim, mas sem paixão.</p>",
+    "<p id=\"p151\">«Pois essa gentil figura,<br/> Esse pallido semblante,<br/> Essa expressão de ternura<br/> Que todo o teu ar respira,<br/> A luz do olhar scintillante,<br/> Dize emfim: quanto se admira,<br/> Quanto ao ver-te nos encanta,<br/> Será sem alma, e sem vida?!»</p>",
+    "<p id=\"p152\">Sorrindo me respondeu:<br/> «Aqui não ha coração!»<br/> Mas eu vi que elle bateu<br/> D&#x27;essa vez precipitado<br/> Por que a sua nivea mão<br/> Tentou comprimil-o em vão!<br/> E no olhar enamorado,<br/> E na voz que estremecia,<br/> Oh! Deus! o que não dizia<br/> A bella sem coração!</p>",
+    "<p id=\"p153\">Setembro de 1856.</p>",
+    "<h2 id=\"p154\">XV</h2>",
+    "<h2 id=\"p155\">PERDOASTE!</h2>",
+    "<p id=\"p156\">Anjo offendido; outra vez,<br/> Volve teus olhos do ceo<br/> Áquelle que te offendeu!<br/> Vel-o abatido a teus pés,<br/> Anjo esquece, e compassivo,<br/> Num sorriso de perdão,<br/> Torna a dar-lhe o coração.<br/> A cada instante mais vivo<br/> O remorso cresce em mim;<br/> Perdoa, oh! perdoa, emfim!</p>",
+    "<p id=\"p157\">Offendi-te num momento<br/> De terrivel desvario;<br/> Era o ciume violento!<br/> O rubor da castidade<br/> A tua face affrontava,<br/> E eu cego, eu perdido, ousava<br/> Proseguir! oh! por piedade,<br/> Por piedade, anjo do ceo,<br/> Perdoa a quem te offendeu!</p>",
+    "<p id=\"p158\">Em breve a razão voltou,<br/> E com ella essa anciedade<br/> Do desgraçado que ousou<br/> Num momento de loucura<br/> Offender a divindade.<br/> Nas trevas da noite escura,<br/> Nem ao menos uma estrella,<br/> Brilhava serena e bella!<br/> E eu caminhava em delirio<br/> Sem força para acabar<br/> A vida que era um martyrio!<br/> A tão profunda amargura<br/> Quem me podia arrancar,<br/> Quem, senão um teu olhar?</p>",
+    "<p id=\"p159\">Lá, nas sombras do horisonte,<br/> Despontou por fim a luz,<br/> A mesma que em tua fronte<br/> Bella e placida reluz.<br/> No peito afflicto e cançado<br/> Senti dilatar-se então<br/> Este oppresso coração;<br/> O teu olhar adorado<br/> A mim outra vez volveu,<br/> Terno, meigo, apaixonado.<br/> Perdoaste, anjo do ceo!</p>",
+    "<p id=\"p160\">Abril de 1857.</p>",
+    "<h2 id=\"p161\">XVI</h2>",
+    "<h2 id=\"p162\">TRES RETRATOS</h2>",
+    "<h2 id=\"p163\">(Num album)</h2>",
+    "<p id=\"p164\">Como as horas passam rapidas<br/> Nesta doce companhia!<br/> Brilha impaciente alegria<br/> Em tudo á roda de mim.<br/> Nunca fui tão venturoso,<br/> Nunca a mão da Providencia<br/> Fez com que eu visse a existencia<br/> Tão bella e risonha emfim.</p>",
+    "<p id=\"p165\">Esta noite, quando a lua<br/> No horisonte resvalava,<br/> Inspirado a saudava<br/> Nas balsas o rouxinol.<br/> Vem agora a primavera<br/> Abrindo o virginio manto,<br/> Cada dia um novo encanto<br/> Nos traz o romper do sol.</p>",
+    "<p id=\"p166\">Como a vida assim é bella,<br/> Nesta amena convivencia,<br/> Com tres anjos de innocencia<br/> De formosura, e de amor!<br/> Dezaseis annos talvez<br/> Não tem Julia, bem contados,<br/> Alta, airosa, olhos rasgados,<br/> E sorriso encantador.</p>",
+    "<p id=\"p167\">O pesinho estreito e breve<br/> Cinturinha delicada,<br/> A fronte um pouco inclinada,<br/> Com seu ar sentimental.<br/> Na ramagem das pestanas<br/> Occulta a traidora chamma,<br/> Que no instante em que se inflamma<br/> Dardeja um raio mortal.</p>",
+    "<p id=\"p168\">Mas que morte tão suave!<br/> Inda ha pouco, em certa hora,<br/> Que essa chamma seductora<br/> O coração me accendeu...<br/> Se é morte esquecer a terra,<br/> Naquelle instante morria,<br/> Por que tudo o que sentia,<br/> Era a ventura do ceo!</p>",
+    "<p id=\"p169\">Vel-a sorrir entre os campos,<br/> Bella, candida, animada,<br/> Como as flores que a alvorada<br/> De sua luz inundou!...<br/> Vel-a, co&#x27;as mãos impacientes,<br/> Afastar do rosto bello,<br/> O basto e fino cabello,<br/> Que a aragem desalinhou!</p>",
+    "<p id=\"p170\">Vel-a depois pensativa,<br/> Quando tibio o sol declina,<br/> Na corrente cristalina<br/> Os olhos negros fitar!<br/> Vagas sombras de tristeza<br/> Que vem toldar-lhe o semblante,<br/> São tão bellas nesse instante,<br/> Dizem tanto sem fallar!</p>",
+    "<p id=\"p171\">Laura, Elisa, as outras duas,<br/> Laura, pallida e morena,<br/> Baixa um pouco, mão pequena,<br/> Expressivas as feições;<br/> Os olhos claros e vivos,<br/> No seu brilho insinuante,<br/> Reflectem a cada instante<br/> Milhares de sensações.</p>",
+    "<p id=\"p172\">Eliza, a timida Eliza,<br/> Que innocente singeleza,<br/> Que perfume, que belleza<br/> Naquella face gentil!<br/> Cabellos loiros cendrados,<br/> Olhos d&#x27;esse azul escuro,<br/> Que é semelhante ao ceo puro<br/> De um bello dia de abril!</p>",
+    "<p id=\"p173\">As rosas da formosura<br/> Sempre vivas no semblante,<br/> O corpo esbelto e ondulante,<br/> Se é permittida a expressão;<br/> Uma tal ingenuidade,<br/> No seu todo se revela,<br/> Que em se olhando para ella,<br/> Bate alegre o coração.</p>",
+    "<p id=\"p174\">Tirados daguerreotypo<br/> Não ficavam mais exactos<br/> De certo estes tres retratos<br/> Que procurei desenhar;<br/> Qual porém é mais sympathico,<br/> Mais perfeito, deve agora<br/> Dizel-o a amavel senhora<br/> Do livro onde os vou deixar.</p>",
+    "<p id=\"p175\">Eu de certo não me atrevo!<br/> Nos olhos tem Julia a chamma<br/> Que nos sentidos derrama<br/> Torrentes de languidez!<br/> Laura... Eliza... mil encantos;<br/> Emfim, não sei qual prefiro,<br/> Não sei a que mais admiro,<br/> Sei que adoro a todas tres!</p>",
+    "<p id=\"p176\">Setembro de 1857.</p>",
+    "<h2 id=\"p177\">XVII</h2>",
+    "<h2 id=\"p178\">ADEUS</h2>",
+    "<p id=\"p179\">Vai-te, oh! vai sombra mentida,<br/> Para nunca mais volver!<br/> Vai-te, deixa-me na vida,<br/> Que esse teu estranho ser,<br/> Fatal sempre me tem sido,<br/> Fatal sempre me ha de ser.</p>",
+    "<p id=\"p180\">Qual era a traidora mão<br/> Que para ti me impellia?<br/> Eu desvairado não via,<br/> Ser aquelle um fulgor vão<br/> Que no horisonte luzia?!<br/> Crente a vista repousava<br/> Na luz clara, intensa, bella,<br/> Que para a terra manava<br/> Do seio da meiga estrella,<br/> E que minh&#x27;alma inundava<br/> D&#x27;aquella celeste chamma<br/> Que a vida e razão inflamma<br/> No ardente fogo de amor!</p>",
+    "<p id=\"p181\">Deixei-me cegar por ella;<br/> Quanto e como então vivia<br/> Ao grato e doce calor<br/> D&#x27;essa que assim me perdia,<br/> Não sei; porem sei que um dia,<br/> Num&#x27;hora de maldição,<br/> Não vi mais no firmamento<br/> O seu mentido clarão.<br/> Desvairado em tal momento<br/> Fugi sem norte e sem tino;<br/> Mas quem foge ao seu destino!?</p>",
+    "<p id=\"p182\">Numa d&#x27;estas noites placidas,<br/> Em que as estrellas fulgentes,<br/> Reflectem vívida luz,<br/> Á flor das aguas dormentes;<br/> Em que o rouxinol seduz,<br/> Co&#x27;as inspiradas endeixas<br/> Soltando sentidas queixas,<br/> D&#x27;entre as balseiras virentes;<br/> Quando respira no ar,<br/> Do monte que o mato veste<br/> Aquelle perfume agreste,<br/> Que é tão grato de aspirar;<br/> Quando emfim a natureza,<br/> No seu mais pleno vigor<br/> Ergue a Deus seu hymno eterno<br/> De graças, de paz, de amor!<br/> Eu na minha alma abatida,<br/> Procurava, mas em vão,<br/> Uma só nota do canto<br/> Immenso da creação.</p>",
+    "<p id=\"p183\">Debalde encontrar buscava,<br/> Naquella ardente anciedade<br/> Em que o peito arqueja e cança,<br/> No passado uma saudade,<br/> No porvir uma esperança!</p>",
+    "<p id=\"p184\">Debalde a vista alongava,<br/> Pelo ceo onde as estrellas,<br/> Resplandeciam tão bellas!<br/> Em meu peito arido e morto<br/> O reflexo d&#x27;uma d&#x27;ellas<br/> Nem sequer compenetrava!<br/> Fatigado, exangue, absorto,<br/> Sem luz, sem norte, e sem tino<br/> Prosseguia o meu destino!<br/> Quando ao chegar um instante<br/> Em que afflicto a vista erguia,<br/> Dei com teu bello semblante,<br/> Pallido, triste, abatido,<br/> Que para mim se volvia<br/> Saudoso e compadecido.</p>",
+    "<p id=\"p185\">Oh! tão fundo sentimento<br/> Brilhava nos olhos teus<br/> Que ao ver-te nesse momento<br/> Quem te não dissera um anjo<br/> Do ceo á terra descido,<br/> E que volve arrependido,<br/> Outra vez aos pés de Deus!</p>",
+    "<p id=\"p186\">Lá, na extrema do horisonte<br/> Vinha então rompendo a lua;<br/> Melancolica a luz sua,<br/> O teu semblante inundou;<br/> E nunca no prado ou monte,<br/> Aquella face formosa,<br/> Outra tão pallida rosa<br/> De um reflexo illuminou!</p>",
+    "<p id=\"p187\">Comtemplava-te perdido,<br/> De esperança, amor, e gosto,<br/> Quando teu languido rosto,<br/> Pouco a pouco se animou;<br/> E a tua voz docemente<br/> Murmurando ao meu ouvido,<br/> De novo um amor ardente<br/> Outra vez me protestou.</p>",
+    "<p id=\"p188\">Hesitava em crer-te ainda;<br/> Mas o pobre coração,<br/> Quando se vê na desgraça<br/> Encontra a crença tão linda!<br/> A plenos tragos a taça,<br/> D&#x27;esse philtro enganador<br/> Ancioso esgotava então,<br/> Sem me lembrar que no fundo,<br/> Estava o fel da traição.</p>",
+    "<p id=\"p189\">Vai-te, adeus, pallida sombra,<br/> Vai, porque este coração,<br/> Por tuas mãos lacerado,<br/> Com a tua vista se assombra,<br/> E de ti foge aterrado!</p>",
+    "<p id=\"p190\">Janeiro de 1855.</p>",
+    "<h2 id=\"p191\">XVIII</h2>",
+    "<h2 id=\"p192\">A VISÃO DO BAILE</h2>",
+    "<p id=\"p193\">Foi num baile que a viste cercada<br/> De perfumes, de luz, de harmonia,<br/> Onde viva, impaciente alegria,<br/> Nos semblantes andava a saltar;<br/> E ella triste, abatida, indolente<br/> Entre as pompas da festa encantada,<br/> Co&#x27;a tristeza na face estampada,<br/> E infinita saudade no olhar.</p>",
+    "<p id=\"p194\">Ai! que luz! que expressão nesses olhos<br/> Quando instantes nos teus se cravaram!<br/> De repente em tropel acordaram<br/> Mil affectos no teu coração!<br/> E debalde a seu lado quizeste<br/> Revelar o que n&#x27;alma sentias,<br/> As palavras, a voz eram frias<br/> Para aquella infinita paixão.</p>",
+    "<p id=\"p195\">D&#x27;essa noite os instantes voaram,<br/> Entre amor, entre gloria e ventura,<br/> E no fim com que immensa ternura,<br/> Seu olhar para ti se volveu!<br/> É que havia chegado o momento<br/> De deixar essa estancia inundada<br/> Dos primeiros clarões da alvorada,<br/> Que já vinha rompendo no ceo</p>",
+    "<p id=\"p196\">Mas depois, quando o sol d&#x27;esse dia<br/> Desmaiava nas veigas virentes,<br/> Quando as aves soltavam gementes<br/> A voz doce nas balsas em flor,<br/> Não a viste assomar á janella,<br/> E sorrindo, mirar-te um instante?<br/> Não brilhava naquelle semblante,<br/> Um sublime reflexo de amor!?</p>",
+    "<p id=\"p197\">No sonoro recinto do templo<br/> Quando as preces sinceras subiam,<br/> Quando os hymnos sagrados se ouviam<br/> Aspirando suaves aos ceos,<br/> Não ouviste dizer-lhe: «Sou tua,<br/> Ante Deus, ante os olhos do mundo<br/> Que este affecto suave e profundo,<br/> Vem do ceo e é bemdicto de Deus!»</p>",
+    "<p id=\"p198\">Hoje pois, que na luz d&#x27;esses olhos,<br/> Nessas fontes de amor e candura,<br/> Encontraste na terra a ventura,<br/> Cuidas tu em deixal-a, e partir?<br/> Oh! não vês que é fatal o destino,<br/> Que chegou para ti essa hora<br/> De encontrar a mulher seductora<br/> Que te deve encantar o porvir?</p>",
+    "<p id=\"p199\">Ai, poeta, debalde procuras<br/> Esquecer a visão adorada;<br/> Ai! debalde! tua alma inspirada<br/> Outra igual neste mundo encontrou!<br/> São irmãs, e co&#x27;a mesma ternura<br/> Viverão abraçadas no mundo,<br/> Num affecto sincero e profundo<br/> A suprema vontade as juntou!</p>",
+    "<p id=\"p200\">31 de Março de 1857.</p>",
+    "<h2 id=\"p201\">XIX</h2>",
+    "<h2 id=\"p202\">RECEIOS</h2>",
+    "<p id=\"p203\">Ás vezes, quando a teu lado<br/> Comparo a expressão que outr&#x27;ora<br/> Tinha teu rosto adorado,<br/> Á sua expressão de agora...<br/> Não sei que tristeza vaga<br/> Que impressão sentida e funda,<br/> O meu coração esmaga!<br/> Oh! mas sei que a alma se inunda<br/> De uma subita amargura,<br/> De uma tal angustia e dor,<br/> Que toda a luz da ventura,<br/> Que me vem do teu amor<br/> Toda com ella se apaga!<br/> Loucuras serão, delirio<br/> D&#x27;este ardente imaginar;<br/> Serão, sim; mas o martyrio,<br/> Com que me sinto acabar,<br/> Só tem poder tua mão<br/> Para de todo o findar<br/> Neste oppresso coração!</p>",
+    "<p id=\"p204\">Setembro de 1855.</p>",
+    "<h2 id=\"p205\">XX</h2>",
+    "<h2 id=\"p206\">LEMBRAS-TE?</h2>",
+    "<p id=\"p207\">Lembras-te? frouxa expirava<br/> Aquella doce harmonia<br/> Que em nossas almas entrava.<br/> De uma luz tão resplendente<br/> Teu limpido olhar brilhava,<br/> Como a da aurora nascente,<br/> E aurora gentil sorria,<br/> No meigo azul de teus olhos<br/> Para raiar entre rosas<br/> Fragrantes e sem abrolhos.</p>",
+    "<p id=\"p208\">Quando mais tenue partiu<br/> A cadencia saudosa,<br/> Tua boca proferiu<br/> Não sei que cortadas fallas,<br/> Que o ouvido não sentiu,<br/> Porque vieste graval-as<br/> Com a voz do ceo no peito,<br/> Que a ti rendido e sujeito<br/> Anhelando t&#x27;as ouviu.</p>",
+    "<p id=\"p209\">Ao proferil-as, dormente<br/> O teu olhar descaíra,<br/> E em teu pallido semblante<br/> A expressão se reflectíra<br/> Dos affectos que agitavam<br/> A tua alma nesse instante.<br/> Ai! nesse instante do ceo,<br/> Que á terra breve fugíra,<br/> Que a elle inteiro volveu!</p>",
+    "<p id=\"p210\">No horisonte estremeciam,<br/> Ebrias de amor as estrellas,<br/> E teus olhos se fitavam<br/> Na luz scintillante d&#x27;ellas;<br/> É que no ceo procuravam<br/> O eterno d&#x27;aquelle instante<br/> Que na terra presentiam<br/> Que passaria inconstante.</p>",
+    "<p id=\"p211\">O alvor da nascente aurora,<br/> Que no horisonte assomava,<br/> Das estrellas desmaiava<br/> A viva luz, e inda agora,<br/> Tenho em minh&#x27;alma, querida,<br/> A expressão com que me olhaste<br/> Apontando para ella!<br/> É que essa aurora tão bella<br/> Não brilhava mais na vida!</p>",
+    "<p id=\"p212\">Janeiro de 1849.</p>",
+    "<h2 id=\"p213\">XXI</h2>",
+    "<h2 id=\"p214\">POIS SER PALLIDA É DEFEITO?</h2>",
+    "<p id=\"p215\">Pois ser pallida é defeito?<br/> E de todo o coração,<br/> Diz, pondo a mão sobre o peito,<br/> Que um rostosinho desfeito<br/> Não pode inspirar paixão?</p>",
+    "<p id=\"p216\">Ora diga: a rosa é bella<br/> Quando o sol lhe accende a cor,<br/> É bella sim, mas ao vel-a<br/> Desmaiar n&#x27;haste singela<br/> Não lhe inspira mais amor?</p>",
+    "<p id=\"p217\">Viçosa, fresca, orvalhada,<br/> De manhã é toda luz;<br/> Mas á tarde desmaiada,<br/> Co&#x27;a pallidez namorada,<br/> Oh! quanto mais nos seduz!</p>",
+    "<p id=\"p218\">Está convencida vejo,<br/> Deveras não, inda não?<br/> Pois se é todo o seu desejo<br/> Ser corada, dê-me um beijo,<br/> E verá se cora ou não!</p>",
+    "<p id=\"p219\">Porque esconde o rosto lindo?<br/> Santo Deus! descubra-o já!<br/> Aposto que vai sentindo<br/> Um certo rubor subindo...<br/> Ai! como corada está!</p>",
+    "<p id=\"p220\">Neste espelho, olhe-se agora,<br/> Veja bem que linda cor;<br/> Quando nasce a fresca aurora,<br/> A luz que a face lhe cora,<br/> Não tem mais vivo fulgor.</p>",
+    "<p id=\"p221\">Sorri-se a furto, bem vejo,<br/> Occulta o rosto na mão:<br/> Pois vamos, agora um beijo,<br/> Quem cumpriu o seu desejo,<br/> Não merece, diga, não?</p>",
+    "<p id=\"p222\">Junho de 1852.</p>",
+    "<h2 id=\"p223\">XXII</h2>",
+    "<h2 id=\"p224\">DEVER</h2>",
+    "<p id=\"p225\">Sê bem vinda estação melancolica!<br/> Sê bem vinda! minh&#x27;alma abatida,<br/> No teu seio procura essa vida,<br/> Que tão bella, e tão breve passou!<br/> Oh! são estes os campos formosos,<br/> É bem este o deserto mosteiro,<br/> Onde ouvíra o adeus derradeiro<br/> Que teu peito anhelante soltou!</p>",
+    "<p id=\"p226\">Já nas folhas do bosque frondoso<br/> Se desbota a risonha verdura,<br/> E co&#x27;a aragem que á tarde murmura,<br/> Vão caindo dispersas no chão.<br/> Já nos campos de todo cessaram,<br/> Os modilhos da ingenua avesinha,<br/> Que nas moitas espessas se aninha,<br/> Presentindo a invernosa estação.</p>",
+    "<p id=\"p227\">Que saudade na luz que desmaia,<br/> Nestes campos sem viço nem flores,<br/> Quando á tarde os incertos fulgores<br/> Do sol tibio resplendem no ceo!<br/> Que saudade na aragem agreste,<br/> Que deriva do cimo do monte,<br/> E no azul d&#x27;este vasto horisonte,<br/> Onde pallida a lua rompeu!</p>",
+    "<p id=\"p228\">Foi aqui nestas margens viçosas<br/> Hoje tristes, desertas, sombrias,<br/> Que sorriram os unicos dias,<br/> Para mim de ventura e de amor;<br/> Quando tu inspirada a meu lado<br/> Caminhavas com tremulo passo,<br/> E firmando-te alegre ao meu braço<br/> Davas graças da vida ao Senhor.</p>",
+    "<p id=\"p229\">Era aqui, junto á cruz mutilada,<br/> Aos extremos reflexos do dia<br/> Quando o sino da ermida se ouvia<br/> Dar signal da singela oração,<br/> Que tu vinhas prostrar-te soltando<br/> Com voz flebil a prece sentida,<br/> Pelo bem, pelo amor, pela vida,<br/> Dos que a sorte deixou na afflição.</p>",
+    "<p id=\"p230\">E depois nos meus olhos cravando<br/> Os teus olhos de pranto orvalhados<br/> Os protestos mil vezes jurados,<br/> Vinhas mais uma vez proferir;<br/> Nesse esforço baldado do espirito,<br/> Que nas frases da terra procura<br/> Expressar a celeste ventura,<br/> Que sómente se pode sentir.</p>",
+    "<p id=\"p231\">E pensar que este ceo de delicias<br/> Se acabou para nós na existencia!<br/> Que não temos mais nada que a essencia<br/> Da saudade que d&#x27;elle ficou!...<br/> Ver que a mão de um poder sobrehumano,<br/> Nos traz cegos do mesmo delirio,<br/> E votarmos a vida ao martyrio,<br/> Porque o mundo um fantasma creou!!</p>",
+    "<p id=\"p232\">Pois se Deus quiz ligar nossas almas,<br/> Se é fatal que ellas sejam unidas,<br/> Queres tu desprender duas vidas<br/> Que se acharam irmãs ao nascer?<br/> Vês que foi a suprema vontade<br/> Que as juntou num abraço divino,<br/> E ousas tu, desvairada e sem tino,<br/> Separal-as á voz do <em>dever</em>!</p>",
+    "<p id=\"p233\">O <em>dever</em>?! O dever mais sagrado<br/> E mais santo que temos no mundo,<br/> É mantermos o affecto profundo<br/> Que d&#x27;um sopro divino nasceu;<br/> Attentar contra a sua existencia,<br/> Debelar sem piedade essa vida,<br/> Não será como ser suicida<br/> E affrontar a vontade do ceo!?</p>",
+    "<p id=\"p234\">Sobre as aras de um templo mentido,<br/> Num altar pelos homens creado,<br/> Vais queimar quanto ha puro e sagrado,<br/> Por um falso julgar da razão!<br/> Sem pensar no teu crer insensato<br/> Que não póde jámais ser extincto,<br/> Este amor tão profundo que eu sinto<br/> E tu sentes co&#x27;a mesma paixão!<br/> ..................................</p>",
+    "<p id=\"p235\">Oh! de novo a meu lado, querida,<br/> Volve, em quanto no ceo e na terra,<br/> Nos agrestes perfumes da serra,<br/> A suave estação respirar!<br/> Volve pois, porque as veigas frondosas<br/> Não perderam de todo a verdura,<br/> E inda a mesma infinita ventura<br/> Neste sitio has de agora encontrar.</p>",
+    "<p id=\"p236\">Setembro de 1856.</p>",
+    "<h2 id=\"p237\">XXIII</h2>",
+    "<h2 id=\"p238\">Á morte da Ex.<sup>ma</sup> Sr.<sup>a</sup> D. M. Henriqueta de Campos Valdez</h2>",
+    "<p id=\"p239\">Bella, graciosa e timida,<br/> Na aurora da existencia<br/> Rosa de grata essencia<br/> Sorrias em botão!<br/> A luz do sol explendido<br/> Vinha inundar-te a frente,<br/> Suave e docemente<br/> Beijar-te a viração!</p>",
+    "<p id=\"p240\">Como os affectos intimos<br/> Da maternal ternura<br/> Enchiam de ventura,<br/> A tua vida em flor!<br/> E como a face candida<br/> Serena, reflectia<br/> A magica poesia<br/> D&#x27;ess&#x27;alma toda amor!</p>",
+    "<p id=\"p241\">Dos pensamentos lugubres,<br/> Das ambições da terra,<br/> Das maguas que ella encerra,<br/> Dos crimes que contém,<br/> Jámais a teu espirito<br/> Chegará o som profundo,<br/> Anjo descido ao mundo<br/> Só para amar o bem!</p>",
+    "<p id=\"p242\">Um dia, a immensa abobada,<br/> Azul e resplendente,<br/> Toldou-se de repente<br/> Ao sopro do tufão!<br/> Era o primeiro fremito,<br/> Nuncio da tempestade,<br/> Que vinha sem piedade<br/> Rosa, lançar-te ao chão.</p>",
+    "<p id=\"p243\">Ao ver abrir-se o tumulo<br/> Sorrias sem receio,<br/> E se a teus olhos veiu<br/> Funda expressão de dor,<br/> Foi quando a boca tremula<br/> Da mãe que te perdia,<br/> Á tua enfim se unia,<br/> Com mais profundo amor!</p>",
+    "<p id=\"p244\">Então, como ella, pallida,<br/> Soltando o extremo alento,<br/> Volveste num momento<br/> Á gloria perennal!<br/> E logo fria, gellida,<br/> Sem ter nem cor nem vida,<br/> Par&#x27;ceste adormecida,<br/> No seio maternal!</p>",
+    "<p id=\"p245\">Setembro de 1856.</p>",
+    "<h2 id=\"p246\">XXIV</h2>",
+    "<h2 id=\"p247\">PARISINA</h2>",
+    "<h2 id=\"p248\">A Pedro Jacome Corrêa</h2>",
+    "<p id=\"p249\">MEU CARO AMIGO.</p>",
+    "<p id=\"p250\">A idéa de emprehender a imitação d&#x27;este bello romance do autor do Child-Harold, devo-a ao meu amigo. A obra teria ficado em meio, se não fossem os desejos que manifestou de vel-a concluida. É por isto que tomo a liberdade de lh&#x27;a offerecer agora que vou dal-a ao publico.</p>",
+    "<p id=\"p251\">Chamo-lhe imitação, porque me parece mais modesto o titulo, posto não seja essa a opinião geral, nem talvez fosse a minha noutras circumstancias. Nesta porém, creio que mais distante ficaria do original, quanto mais escrupulosamente intentasse aproximar-me d&#x27;elle.</p>",
+    "<p id=\"p252\">Não sei se faço perceber bem a minha idéa: intendo que interpretar as obras do genio, é mais difficil do que imital-as de longe. A traducção deve ser a copia fiel; e como copiar os arrojos do maior poeta que tem tido este seculo?! Ainda assim procurei, quanto pude, seguir o pensamento predominante da composição, e conservar alguns toques da cor primitiva do quadro. Não sei se o alcancei. Se numa ou noutra passagem menos infeliz da minha tentativa o leitor sentir aquelle sabor particular que se encontra em todas as composições do grande poeta, dar-me-hei por satisfeito; se, como é mais provavel, nem isso houver conseguido, terei o castigo na indifferença publica. Com o que eu decerto conto é com a benevolencia do meu bom amigo para desculpar a insignificancia d&#x27;esta offerta ao</p>",
+    "<p id=\"p253\">Seu do coração</p>",
+    "<p id=\"p254\">Janeiro de 1857.</p>",
+    "<p id=\"p255\">Bulhão Pato.</p>",
+    "<h2 id=\"p256\">PARISINA</h2>",
+    "<h2 id=\"p257\">Imitação</h2>",
+    "<h2 id=\"p258\">I</h2>",
+    "<p id=\"p259\">É na hora, em que a voz bella e sentida<br/> Do meigo rouxinol, entre a folhagem<br/> Das balsas escondido, solta ao vento<br/> A saudosa canção do fim do dia:<br/> Hora solemne e grata em que os amantes<br/> Renovam mil protestos de ternura,<br/> De constancia e d&#x27;amor; em que o susurro<br/> Da fresca viração vai confundir-se<br/> Co&#x27;o murmurar da trepida corrente.<br/> De cristalino orvalho borrifadas,<br/> As vicejantes flores da campina<br/> Mais vivo aroma espargem no ambiente.<br/> Accendem-se no ceo milhões de estrellas,<br/> É mais escuro o azul á flor das vagas,<br/> E a verdura do bosque é mais sombria.<br/> Entre as trevas e a luz, o firmamento<br/> Jaz velado por languido crepusculo,<br/> Que rapido se esvai nos frouxos raios<br/> Da lua, despontando no horisonte.</p>",
+    "<h2 id=\"p260\">II</h2>",
+    "<p id=\"p261\">Mas não é para ouvir os doces carmes<br/> Do amoroso cantor, que Parisina<br/> Do palacio feudal ao parque desce;<br/> Nem para contemplar a luz brilhante<br/> Das tremulas estrellas, que divaga<br/> Por entre as sombras que diffunde a noite.<br/> Se procura um desvio na espessura,<br/> Não é para aspirar o vivo aroma<br/> Das matisadas flores; e se escuta,<br/> Não é de certo para ouvir das aguas<br/> O brando murmurar. Sons mais queridos<br/> Espera o seu ouvido nesse instante.<br/> Rangendo as folhas seccas denunciam<br/> Que se aproxima alguem: empallidece<br/> De susto e de prazer ao mesmo tempo.<br/> D&#x27;entre as ramas que a brisa doidejante<br/> De espaço a espaço agita, mansamente<br/> Parte emfim uma voz: é voz amiga;<br/> De subito o rubor lhe volta ás faces,<br/> E mais livre, porém não menos forte,<br/> Bate-lhe o coração no peito agora.<br/> Mais um momento só é já passado,<br/> Aos pés da bella jaz o cego amante.</p>",
+    "<h2 id=\"p262\">III</h2>",
+    "<p id=\"p263\">O ceo, a terra, os homens, quanto os cerca,<br/> Que lhes importa nesse doce instante?<br/> Tudo é nada a seus olhos deslumbrados<br/> Pelo fogo do amor; tudo se perde,<br/> Se confunde, e se esvai nesse delirio!<br/> Nos suspiros que vem do fundo d&#x27;alma,<br/> Nesses mesmos, respira tal ventura,<br/> Que, se fosse mais longa, dentro em pouco<br/> A vida ou a razão succumbiria!</p>",
+    "<p id=\"p264\">Oh! quem sente lavrar dentro do peito<br/> O fogo da paixão com tanto imperio,<br/> Não pensa na desgraça, nem se lembra<br/> Da curta duração de taes enganos!<br/> Ai! quantas vezes despertâmos antes<br/> De saber que não volta o mago sonho!!</p>",
+    "<h2 id=\"p265\">IV</h2>",
+    "<p id=\"p266\">Vão partir: vão deixar com passos lentos<br/> O encantado logar que presenceára<br/> O seu transporte em delirante crime.<br/> Vão partir: e apesar dos mil protestos,<br/> Da esperança que em breve hão de juntar-se,<br/> Dor profunda no peito lhes comprime<br/> Agora o coração, como se fosse<br/> Aquella a derradeira despedida.<br/> Parisina, cravando os olhos languidos<br/> No firmamento azul, treme, sentindo<br/> Que aquelle ceo não pode perdoar-lhe.<br/> Elle outra vez a cinge contra o peito;<br/> Um suspiro, um adeus, inda outro beijo,<br/> É forçoso partir, levando n&#x27;alma<br/> Os amargos, crueis presentimentos,<br/> Que de perto acompanham sempre o crime.</p>",
+    "<h2 id=\"p267\">V</h2>",
+    "<p id=\"p268\">Tranquillo no seu leito solitario,<br/> Hugo repousa, e pode sem receio<br/> Livremente soltar o pensamento.<br/> Porém ella descança a fronte pallida<br/> Das fadigas do amor, junto do esposo.<br/> Sonhando, em voz sumida solta um nome,<br/> E suppondo estreitar contra seu peito,<br/> Agitado e febril, o terno amante,<br/> Entre os braços comprime esse que dorme<br/> Agora ao lado seu. Subito acorda<br/> Á suave impressão do meigo abraço<br/> O esposo que se julga idolatrado,<br/> Até nos sonhos da adorada esposa!</p>",
+    "<h2 id=\"p269\">VI</h2>",
+    "<p id=\"p270\">Sobre o seu coração com quanto affecto<br/> Reclina aquella fronte encantadora!<br/> Com quanto afan procura ouvir as frases,<br/> Que de seus labios solta entrecortadas!<br/> Mas.... que ouviu? Santo Deus! Nesse momento,<br/> Azo, o altivo senhor, estremecêra<br/> Como tendo escutado a voz do archanjo!<br/> Oh! deve estremecer, porque a sentença,<br/> A sentença fatal que os seus ouvidos<br/> Acabam de escutar, vai despenhal-o<br/> Para sempre no abismo da desgraça!<br/> O nome que ella em sonhos proferíra,<br/> Que soára tremendo como a vaga,<br/> Quando arremeça aos concavos rochedos<br/> A debil prancha que sustenta o naufrago,<br/> Esse nome qual foi? O nome de Hugo;<br/> Hugo, o filho da pobre e linda Branca,<br/> Que o principe illudiu, e sem piedade<br/> Depois abandonou! Hugo, seu filho,<br/> Fructo innocente de um amor culpado!</p>",
+    "<h2 id=\"p271\">VII</h2>",
+    "<p id=\"p272\">Azo arranca o punhal, mas pára olhando-a!<br/> Quem podera immolar um ser tão bello?!<br/> Oh! ninguem! Apesar do negro crime,<br/> Da nefanda traição, faltam-lhe as forças,<br/> Ao contemplal-a assim adormecida.<br/> Nem a acorda sequer, mas por instantes<br/> No seu rosto encantado crava os olhos.<br/> Se de subito agora despertasse,<br/> A infeliz nesse olhar sentíra a morte!<br/> Pela fronte do principe traído,<br/> Frio corre o suor, e á luz da lampada<br/> Estremecem brilhando as grossas bagas.<br/> E ella dorme! Oh! mal sabe que os seus dias<br/> Nesse instante fatal foram contados!</p>",
+    "<h2 id=\"p273\">VIII</h2>",
+    "<p id=\"p274\">Assim que o sol desponta no horisonte,<br/> Azo corre a indagar pelos que o cercam,<br/> E as derradeiras provas apparecem.<br/> As aias da princeza, largo tempo<br/> Conniventes no crime, revelaram<br/> Quanto havia de occulto nesse drama.<br/> Não tem que duvidar! Azo, escutando<br/> A longa historia de tão negro crime,<br/> Sente em ondas subir-lhe o sangue ás faces,<br/> Que de profunda cholera se inflammam.</p>",
+    "<h2 id=\"p275\">IX</h2>",
+    "<p id=\"p276\">Na vasta sala do feudal palacio<br/> O orgulhoso Senhor da casa d&#x27;Éste,<br/> Sobre o purpureo throno está sentado.<br/> Nobres, pagens, soldados o circundam,<br/> Os olhos crava nos culpados ambos,<br/> Ambos jovens e bellos. Duros ferros<br/> Tem sujeitos os pulsos do mancebo,<br/> Que fôra brutalmente desarmado<br/> Por mercenarias mãos da nobre espada.<br/> Na presença de um pae é d&#x27;este modo<br/> Que deve, oh Christo, apresentar-se um filho?!<br/> Porém, Hugo infeliz, nesse momento,<br/> Tem de ouvir a sentença incontrastavel<br/> Dos labios paternaes, prestar ouvidos<br/> Á triste narração do seu opprobrio!<br/> E comtudo a expressão do nobre rosto,<br/> A distincta altivez conserva ainda!</p>",
+    "<h2 id=\"p277\">X</h2>",
+    "<p id=\"p278\">Pallida, sem alento e silenciosa,<br/> Aguarda Parisina nesse instante<br/> As palavras fataes. O seu destino<br/> Quão rapido mudou! Ha pouco ainda,<br/> D&#x27;aquelles olhos a celeste chamma<br/> Pelos salões doirados espargia<br/> A meiga seducção. Se nesses olhos<br/> Visse alguem borbulhar uma só lagrima,<br/> Mil cavalleiros da mais nobre estirpe,<br/> Arrancando da espada, a vingariam!<br/> Mas agora, infeliz! quantos a cercam,<br/> Mal disfarçam no rosto carregado<br/> A contida expressão do seu desprezo!<br/> E elle, o amante adorado da sua alma,<br/> Elle, oh Deus! que liberto por instantes,<br/> Por instantes que fosse, a houvera salvo,<br/> Jaz preso ao lado seu em duros ferros!<br/> Jaz ali, mas não vê que aquellas palpebras<br/> Onde outr&#x27;ora fugia a cor suave<br/> Da terna violeta, convidando<br/> A mil sequiosos, demorados beijos,<br/> Se entumecem, velando a vista immovel<br/> Das pupillas, nas quaes a dor intensa<br/> Accumula uma lagrima apoz outra!</p>",
+    "<h2 id=\"p279\">XI</h2>",
+    "<p id=\"p280\">Oh! por ella tambem, nesse momento,<br/> Derramára o infeliz amargo pranto,<br/> Se de tantos a vista a não cercasse.<br/> A dor que o devorava, parecia<br/> No mais intimo d&#x27;alma adormecida;<br/> A fronte macilenta e transtornada,<br/> Conservava-se altiva. Por mais forte,<br/> Mais acerbo que fosse o seu tormento,<br/> Não quizera humilhar-se na presença<br/> D&#x27;aquella multidão que o comtemplava.<br/> A companheira bella de infortunio,<br/> Não se atrevia a olhar. Ao recordar-se<br/> Das horas do passado, do seu crime,<br/> Da vingança de um pae, do seu destino,<br/> E sobre tudo do destino d&#x27;ella,<br/> Não ousava lançar sobre esse rosto<br/> A desvairada vista, receando<br/> Que, cedendo ao remorso, revelasse<br/> Quanto o seu coração fôra culpado.</p>",
+    "<h2 id=\"p281\">XII</h2>",
+    "<p id=\"p282\">Azo emfim sólta a voz:<br/> «Ha pouco ainda,<br/> Numa esposa e num filho resumia<br/> Toda a minha ventura neste mundo.<br/> A aurora dissipou tão bello sonho!<br/> Antes do pôr do sol, nem um nem outro<br/> Me devem pertencer. Quebrem-se embora,<br/> As ligações mais caras da minh&#x27;alma!<br/> Hugo! um padre te espera, e depois d&#x27;elle<br/> A justa punição do teu peccado.<br/> Ergue preces ao ceo antes que o lume<br/> Das estrellas se accenda no horisonte:<br/> Talvez te dê perdão. Mas neste mundo<br/> Não existe logar onde possâmos<br/> Nós ambos respirar. Adeus, não quero<br/> Assistir ao teu ultimo momento!<br/> Porém tu, fragil ser, ensanguentada<br/> Terás de vêr cair essa cabeça.<br/> Vai, traidora mulher; sobre a tua alma<br/> Pese o remorso da desgraça d&#x27;elle!<br/> Vai-te, adeus, e se podes, contemplando<br/> Este exemplo fatal, ter vida ainda,<br/> Gosa d&#x27;ella, que livre t&#x27;a concedo!»</p>",
+    "<h2 id=\"p283\">XIII</h2>",
+    "<p id=\"p284\">Velando a face pallida e sombria,<br/> Onde as veias inchando palpitavam,<br/> Como se o sangue em ondas refluisse<br/> Do coração á fronte, Azo ficára<br/> Callado longo tempo. Hugo, soltando<br/> Profunda, porém firme, a voz do peito,<br/> Roga ao pae que o escute alguns momentos.<br/> O principe em silencio lh&#x27;o concede:</p>",
+    "<p id=\"p285\">«Tu bem sabes que a morte não receio;<br/> Tinto em sangue mil vezes nas batalhas<br/> Me viste ao lado teu, onde mais forte,<br/> Mais travado e mortal, era o combate.<br/> Então deves lembrar-te que esta espada,<br/> Que ha pouco os teus escravos me arrancaram,<br/> Derramára mais sangue do que em breve<br/> Fará correr a mão do teu carrasco.<br/> Deste-me a vida; arrancas-m&#x27;a; que importa?<br/> Quite me deixas d&#x27;esse dote infame!<br/> Presente, viva tenho na memoria<br/> A injuria com que as faces affrontaste<br/> De minha pobre mãe; e a vil herança<br/> Que recebi no berço, inda me accende<br/> O semblante de cholera e vergonha.</p>",
+    "<p id=\"p286\">«No tumulo onde agora ella repousa,<br/> Irá juntar-se em breve o meu cadaver.<br/> Transido o peito seu por mil desgostos,<br/> Separada do corpo esta cabeça,<br/> Entre os mortos dirão até que ponto<br/> Foste amante fiel, pae carinhoso.</p>",
+    "<p id=\"p287\">«Ultragei-te, é verdade, mas bem sabes<br/> Que trocámos affronta por affronta.<br/> A mulher a que chamas tua esposa,<br/> Victima ingenua do teu fero orgulho,<br/> Não te lembras que fôra largo tempo<br/> Destinada a ser minha? Mas tu, vendo-a,<br/> Contemplando o seu rosto, desejaste-a,<br/> E para emfim provar que não podia<br/> Pertencer-me jámais ousaste affoito,<br/> Allegar o teu crime e a minha origem.</p>",
+    "<p id=\"p288\">«Era indigno de ser esposo d&#x27;ella!<br/> E porque?! Por que as leis não consentiam<br/> Que eu podesse aspirar ao throno d&#x27;Éste.<br/> E comtudo, se a mão da Providencia<br/> Me conservasse a vida, dentro em pouco<br/> Podéra conquistar de certo um nome<br/> Tão nobre como o teu. Tive uma espada,<br/> E sobeja ambição para elevar-me<br/> Com ella aos feitos de sonhada gloria.<br/> Bem sabes que as esporas mais brilhantes,<br/> Nem sempre as traz aquelle que nascêra<br/> Embalado na purpura, e que as minhas,<br/> O corcel que montava, por mil vezes<br/> Avante arremessaram dos mais nobres,<br/> Mais valentes senhores, quando, lembras-te?<br/> Carregando eu bradava: <em>Éste e victoria!</em><br/> O meu crime conheço, e não procuro<br/> Minoral-o, descança, nem tão pouco<br/> Implorar-te alguns dias de existencia,<br/> Rapidas horas que sem ser contadas<br/> Passarão sobre a pedra do meu tumulo!</p>",
+    "<p id=\"p289\">«Delirio, como foi o do passado,<br/> Não podia ser longo. A minha origem,<br/> O meu nome, não são de mancha isentos;<br/> Mas comtudo, apesar do teu orgulho,<br/> Regeitar perfilhar-me!... nesta face,<br/> Quaes olhos não verão que sou teu filho?<br/> A minh&#x27;alma tambem de ti procede!<br/> De ti, sim; por que tremes? de ti veiu<br/> O indomavel vigor do meu caracter.<br/> Não foi somente a vida que me deste,<br/> Porém quanto podia emfim tornar-me<br/> Em tudo igual a ti. Comtempla a obra<br/> Do teu culpado amor! Na semelhança,<br/> Semelhança fatal que vês no filho,<br/> Irada te castiga a Providencia!<br/> Est&#x27;alma não é pois a d&#x27;um bastardo,<br/> Como a tua não soffre a tyrannia.<br/> O passageiro sopro da existencia,<br/> Nunca em mais o presei do que tu proprio,<br/> Quando juntos na força do combate,<br/> A galope os corceis, a espada em punho,<br/> Por mil vezes nas renques do inimigo<br/> Rompendo a ferro frio penetramos.</p>",
+    "<p id=\"p290\">«O passado acabou, e dentro em pouco<br/> O futuro com elle irá juntar-se,<br/> «Mas oxalá que a mão do Omnipotente<br/> He houvesse dado a morte em taes instantes!</p>",
+    "<p id=\"p291\">«Era pouco deixar-me orfão no mundo<br/> Do affecto maternal; ousaste ainda<br/> Arrebatar-me a noiva! Mas que importa?<br/> Sou teu filho, conheço-o neste instante,<br/> E a sentença cruel que proferiste,<br/> Posto venha de ti, não posso agora,<br/> No fundo de minh&#x27;alma achal-a injusta.</p>",
+    "<p id=\"p292\">«No peccado nasci, morro na infamia;<br/> Por onde começou, termine a vida.<br/> Errando o filho, o pae tambem errára;<br/> Num, castigas os dois. Perante os homens<br/> Eu, quem sabe? serei o mais culpado,<br/> Porém Deus julgará entre nós ambos.»</p>",
+    "<h2 id=\"p293\">XIV</h2>",
+    "<p id=\"p294\">Cruzando as mãos no peito Hugo fizera<br/> Resoar os grilhões, e d&#x27;entre os chefes,<br/> Que a sala do palacio povoavam,<br/> Não houve um só, que ouvindo esse ruido<br/> Deixasse de tremer. Depois cravaram<br/> Sobre a fatal beldade a vista a um tempo.</p>",
+    "<p id=\"p295\">Parisina, infeliz! pallida e fria,<br/> Immovel como estatua de alabastro,<br/> Dissemos que assistíra á scena horrivel,<br/> Da perdição do amante. Os olhos fixos,<br/> Scintillantes, abertos, desvairados,<br/> Nem sequer por instantes se volveram.<br/> Nem uma vez as palpebras, cerrando-se,<br/> O fito olhar velaram; mas em torno<br/> Das pupillas azues, e resplendentes,<br/> Sem cessar se alargava o alvo circo!</p>",
+    "<p id=\"p296\">Uma lagrima a custo conglobada,<br/> Lentamente das palpebras saía,<br/> Tremendo sobre a franja das pestanas:<br/> Quem o sabe contar? nesse momento,<br/> Os que a viam, pasmavam, não podendo<br/> Crer que a olhos de humana creatura,<br/> Fosse dado verter tão grossas lagrimas!</p>",
+    "<p id=\"p297\">Quiz fallar, mas a voz morreu cortada:<br/> Comtudo no som cavo que soltára,<br/> Nesse longo suspiro, parecia<br/> Que vinha o coração; apoz instantes<br/> Tentára inda outra vez, porém debalde!<br/> Do mais fundo do peito a voz partira<br/> Num grito, num gemido prolongado,<br/> E depois como a pedra, como a estatua<br/> Derrubada da base, como tudo<br/> O que é de vida falto emfim caíra<br/> Digno emblema do tumulo da esposa,<br/> Do traído senhor da casa d&#x27;Éste!<br/> Porém não da mulher que sente n&#x27;alma<br/> O remorso do crime, e nelle segue<br/> Pelo ardor dos desejos instigada.</p>",
+    "<p id=\"p298\">Do lethargo fatal tornára em breve,<br/> Mas não para a razão; cada sentido<br/> Por dor intensa fôra aniquilado.<br/> Como das cordas do arco humedecidas<br/> Lassas da chuva, as settas disparadas<br/> Vão bater ao acaso, assim do cerebro<br/> As magoadas fibras só soltavam<br/> Desvairados, e vagos pensamentos.</p>",
+    "<p id=\"p299\">O passado, e porvir! Ermo o passado!<br/> Nas trevas do porvir apenas via<br/> Um sinistro clarão, de espaço a espaço,<br/> Semelhante ao do raio quando fende<br/> As nuvens conglobadas no horisonte,<br/> E cai sobre um logar deserto e triste.<br/> Gelada de terror sentia n&#x27;alma<br/> O peso do remorso; que existiam<br/> A vergonha, o peccado, na consciencia,<br/> Uma voz mal distincta lh&#x27;o lembrava;<br/> Que a morte estava ali pairando livida<br/> Sobre alguem, nesse instante o presentia.<br/> Sobre quem? Esquecera-o. Era a vida<br/> O sopro que seus labios respiravam?<br/> Era o ceo, era a terra, eram os homens,<br/> Que tinha ante seus olhos deslumbrados?<br/> Os homens, ou demonios que a miravam<br/> Com sinistra expressão? Eram os mesmos<br/> Cujo olhar noutro tempo revelava<br/> Tão suave, e profunda sympathia?<br/> Tudo era incerto e vago no seu animo,<br/> Receios, e esperanças insensatas;<br/> Agora um meigo riso, logo um pranto,<br/> E no seu desvairado pensamento,<br/> Cuidava ser aquelle um sonho horrivel<br/> No qual o coração se debatia.<br/> Porém d&#x27;elle, oh! debalde procurára<br/> Acordar a infeliz jámais na vida!</p>",
+    "<h2 id=\"p300\">XV</h2>",
+    "<p id=\"p301\">Na torre pardacenta do mosteiro,<br/> Balançam lentamente agora os sinos,<br/> E o som profundo e triste dentro d´alma,<br/> Desperta dolorosos sentimentos.<br/> Por aquelles que á sombra do cypreste,<br/> Repousam para sempre, ou dentro em pouco<br/> Terão de repousar, o canto funebre,<br/> Que ouvis neste momento se desprende.<br/> Na terra humida, e fria, eil-o de joelhos;<br/> Ante os olhos o cepo, ao lado um padre!<br/> Braços nus o carrasco attento espera<br/> Pelo instante fatal; certeiro e forte,<br/> Deve o golpe caír. Horrivel quadro!<br/> Mas comtudo ao redor avidamente,<br/> A turba silenciosa se reune,<br/> Para ver, Santo Deus! no cadafalso<br/> Por ordem de seu pae morrer um filho!</p>",
+    "<h2 id=\"p302\">XVI</h2>",
+    "<p id=\"p303\">É um&#x27;hora encantada a que precede<br/> O derradeiro adeus do sol explendido!<br/> Na pompa de seus raios fulgurantes,<br/> Parece escarnecer da scena horrivel<br/> Que se aproxima de seu termo agora.<br/> Curvado aos pés do monge, em voz sumida<br/> Hugo profere a derradeira prece,<br/> Prece contricta, humilde, fervorosa.<br/> Nessa fronte inclinada e pensativa<br/> Bate um raio de luz, porém mais vivo,<br/> Mais brilhante reflecte sobre a lamina,<br/> Que proxima da victima responde<br/> Por um forte, mas lugubre, reflexo.</p>",
+    "<p id=\"p304\">Como est&#x27;hora suprema é dolorosa!<br/> O crime fôra atroz, justo o castigo;<br/> Mas comtudo o supplicio nesse instante<br/> Faz gelar de terror quem o contempla!</p>",
+    "<h2 id=\"p305\">XVII</h2>",
+    "<p id=\"p306\">As orações extremas acabaram;<br/> O filho ao pae traidor, o audaz amante,<br/> Tudo emfim confessou. Rapidas tocam<br/> As horas no seu ultimo momento.<br/> As ondadas madeichas de cabello<br/> Já cairam no chão. O nobre manto<br/> Bordado pelas mãos de Parisina,<br/> Não deve acompanhal-o á sepultura.<br/> Tentam vendar-lhe o rosto, não consente<br/> Esta final affronta. O seu orgulho,<br/> Comprimido no mais intimo d&#x27;alma<br/> Pela expressão de fria indifferença,<br/> Acorda nesse instante, repellindo<br/> A mão do algoz que vem cobrir-lhe os olhos.</p>",
+    "<p id=\"p307\">«O meu sangue, culpado, é teu, pertence-te,<br/> Preso, algemado estou; co&#x27;a vista livre,<br/> Quero ao menos morrer: «Fere» e dizendo<br/> No logar do supplicio inclina a fronte.<br/> Ao proferir esta palavra: «Fere»<br/> Brilha o ferro no ar; silvando o golpe<br/> Cai rapido e fatal. Rola a cabeça,<br/> O corpo palpitante e transtornado,<br/> Pula envolto no pó, que bebe o sangue<br/> Saído em borbotões pelas arterias!</p>",
+    "<p id=\"p308\">Inda instantes os labios estremecem,<br/> Nos olhos inda fulge a luz da vida;<br/> Tudo emfim acabou! Morto sem pompas,<br/> Como deve morrer o homem culpado<br/> Que se arrepende no momento estremo,<br/> Elle o seu coração oppresso e triste<br/> A Deus sómente consagrou ness&#x27;hora.</p>",
+    "<p id=\"p309\">A imagem de seu pae, da propria amante<br/> O que eram á sua alma atribulada?<br/> Um sentimento das paixões terrestres<br/> Não viera turbar naquelle instante<br/> A pura contricção do seu espirito,<br/> A não ser quando expondo a fronte nua,<br/> Ao cutello do algoz quiz ver a morte.<br/> Era o unico adeus que proferira,<br/> Ás testemunhas do cruel supplicio.</p>",
+    "<h2 id=\"p310\">XVIII</h2>",
+    "<p id=\"p311\">A multidão gelada e silenciosa,<br/> Mal ousa respirar. Alguns gemidos<br/> Cortados, mas profundos, se escutaram;<br/> Nada mais, a não ser o som socturno<br/> Do cutello batendo sobre o cepo.</p>",
+    "<p id=\"p312\">Nada mais? houve um som, um grito horrivel,<br/> Estridulo, selvagem, semelhante<br/> Ao da mãe, que de um golpe repentino<br/> Vê cair a seus pés sem vida o filho!<br/> O grito de quem foi, de onde partiu?<br/> De um seio feminil, e mais terriveis<br/> Não os solta jámais o desespero!</p>",
+    "<h2 id=\"p313\">XIX</h2>",
+    "<p id=\"p314\">Hugo jaz no sepulchro, e Parisina<br/> Dissera acaso eterno adeus ao mundo,<br/> Refugiando sua alma atribulada<br/> No silencio da cella de um convento?<br/> O veneno, o punhal talvez seriam<br/> O severo castigo do seu crime?<br/> Ou succumbira emfim nesse momento,<br/> Em que vira brandir o duro ferro<br/> Sobre a adorada fronte? compassiva<br/> A mão da Providencia permittiu,<br/> Que ao quebrar-se em seu peito confrangido<br/> De angustia o coração, se terminasse<br/> Tambem com elle a fragil existencia?<br/> Não o soube ninguem. Aquella vida,<br/> Ai! de mim! acabára neste mundo<br/> Pela dor como a vida principia!</p>",
+    "<p id=\"p315\">Setembro de 1856.</p>",
+    "<h2 id=\"p316\">XXV</h2>",
+    "<h2 id=\"p317\">A VALSA</h2>",
+    "<p id=\"p318\">Venceste: sou teu, bem ves<br/> Quão facil foi a victoria!<br/> Cahi-te rendido aos pes.<br/> E sem disputar a gloria.<br/> Aos <em>golpes</em> da tua mão<br/> Expuz logo o coração!</p>",
+    "<p id=\"p319\">Venceste: sinto nas veias<br/> Correr o sangue agitado:<br/> Todo o fogo do passado<br/> Já nos sentidos me ateias.<br/> Submisso, humilde, sugeito<br/> Ao teu estranho poder<br/> Existe todo o meu ser!</p>",
+    "<p id=\"p320\">Em ti palpita o meu peito;<br/> E a razão que me delira,<br/> Em ti vive, em ti respira,<br/> Com teu imperio a rendeste;<br/> Sou teu: venceste, oh! venceste!</p>",
+    "<p id=\"p321\">Quanto tempo decorreu<br/> Desde aquell&#x27;hora maldita?<br/> Quanto tempo est&#x27;alma afflicta<br/> Na angustia se debateu,<br/> Sem que um sorriso, um olhar<br/> A viesse consolar!</p>",
+    "<p id=\"p322\">Em vão buscava no ceo<br/> As scintillantes estrellas;<br/> Não via em nenhuma d&#x27;ellas<br/> Nem formosura, nem lume,<br/> E no prado por mais bellas<br/> Que se ostentassem as flores,<br/> Para mim não tinham cores,<br/> Nem encantos, nem perfume!<br/> ..........................</p>",
+    "<p id=\"p323\">Uma tarde, era o sol posto,<br/> Vi-te assomar á janella;<br/> Depois inclinar o rosto<br/> Sobre a mão graciosa e bella,<br/> E contemplar fascinada,<br/> A natureza encantada.</p>",
+    "<p id=\"p324\">A aragem com brando alento<br/> Agitava os teus cabellos,<br/> E julguei nesse momento<br/> Ver-te á flor dos olhos bellos<br/> Estremecer cristalina<br/> Uma lagrima divina!</p>",
+    "<p id=\"p325\">Sobre o cimo flexuoso<br/> Do monte se reflectia<br/> Ainda o clarão saudoso<br/> Do brando expirar do dia,<br/> Quando afogueada rompeu<br/> A lua no azul do ceo.</p>",
+    "<p id=\"p326\">Teu seio battia inquieto,<br/> E eu senti no coração<br/> A chamma do antigo affecto<br/> Rebentar como um volcão!<br/> De repente os olhos teus<br/> Se volveram para os meus.<br/> Quizemos fallar, a voz<br/> Nenhum a poude soltar;<br/> Mas que não dissemos nós<br/> Naquelle inspirado olhar!...<br/> Uma só vez na existencia<br/> O diz a muda eloquencia!<br/> ........................<br/> ........................</p>",
+    "<p id=\"p327\">Entrei no baile! a alegria<br/> Saltava no teu semblante,<br/> Quando a valsa delirante<br/> Rompeu no vasto salão!<br/> Era aquella melodia,<br/> Que tanta vez a teu lado<br/> Me fez batter agitado<br/> De enthusiasmo o coração!<br/> Ergueste a fronte animada,<br/> E em teu rosto se trocou<br/> A pallidez namorada<br/> Pelo fogo da paixão!<br/> Como o teu olhar fallou<br/> Antes que dissesse a voz:<br/> «Oh! tua outra vez eu sou!»</p>",
+    "<p id=\"p328\">Depois no giro veloz<br/> Da dança vertiginosa,<br/> Como a tua voz formosa<br/> Sobresaltada tremia!<br/> Como em tua alma eu vivia!...<br/> É que nesse instante Deus<br/> Quiz unir as nossas vidas<br/> Por um amplexo dos ceos!</p>",
+    "<p id=\"p329\">No horisonte esmorecidas<br/> As estrellas desmaiavam<br/> Co&#x27;os resplendores da aurora<br/> Que já no ceo despontavam.<br/> Naquella encantada hora<br/> Expirou nos labios teus<br/> Um suspiro, e um adeus!<br/> Um adeus, que promettia...<br/> Mas quem pode revelar<br/> O que nelle se dizia!<br/> A aurora vinha a ráiar<br/> E os clarões da manhã fria<br/> Acaso viram jámais<br/> Tão felizes dois mortaes?<br/> .........................<br/> .........................</p>",
+    "<p id=\"p330\">Desde então ao teu poder,<br/> Submisso, humilde, sugeito<br/> Existe todo o meu ser.<br/> Em ti palpita o meu peito,<br/> E a razão que me delira,<br/> Em ti vive, em ti respira,<br/> Com teu imperio a rendeste,<br/> Sou teu: venceste, oh! venceste!</p>",
+    "<p id=\"p331\">Setembro da 1861.</p>",
+    "<h2 id=\"p332\">XXVI</h2>",
+    "<h2 id=\"p333\">RECORDAÇÕES</h2>",
+    "<p id=\"p334\">Como foi, e ha quanto tempo<br/> Que esse tão feliz momento,<br/> Da minha vida acabou?!<br/> Não sei, que importa? Era um dia<br/> Que o sol vivido inundava<br/> A luxuriante campina.<br/> Intensa, glacial frieza<br/> O coração me gelava,<br/> Quando subito sentira<br/> Um raio de luz divina<br/> Que minh&#x27;alma illuminou.<br/> Deslumbrado em vão buscava<br/> Ver donde essa luz partia,<br/> A mente me delirava<br/> Co&#x27;a ventura que sentia!</p>",
+    "<p id=\"p335\">Oh! depois vi claramente,<br/> Que de teu rosto innocente<br/> Partira o raio de luz,<br/> Tão suave e tão sereno,<br/> Como esse que nas pupillas,<br/> Azuladas e tranquillas<br/> Do anjo da nossa infancia<br/> Melancolico reluz!</p>",
+    "<p id=\"p336\">Parámos naquella estancia,<br/> Dize, lembras-te, Luiza,<br/> Como vinha fresca a brisa,<br/> E que suave fragrancia<br/> Rescendia a viração?<br/> Tu firmavas-te ao meu braço,<br/> E eu mal respirar podia<br/> Que não sei quê me opprimia,<br/> Mas com que doce oppressão!</p>",
+    "<p id=\"p337\">Parava, não de cançaço,<br/> Por que o peito mais valente,<br/> De mais vigor não se anima,<br/> Nem com mais força se sente<br/> Do que eu me sentia então!</p>",
+    "<p id=\"p338\">Foi fatal aquelle instante,<br/> Para ti fatal, embora,<br/> Tu viveste numa hora,<br/> Inteira toda uma vida<br/> Do mais delirante amor;<br/> Porque a tua alma, querida,<br/> Quando deveras se inflamma,<br/> Devora co&#x27;a sua chamma<br/> O prazer até á dor!</p>",
+    "<p id=\"p339\">Duas lagrimas brilhantes<br/> De teus olhos deslisaram,<br/> Quando nos meus se cravaram<br/> Formosos e scintillantes.<br/> A expressão que eu nelles via,<br/> Devêra ser semelhante<br/> Á que o justo vê no dia<br/> Do seu supremo juizo,<br/> Nos do anjo fulgurante<br/> Que lhe aponta o paraizo!</p>",
+    "<p id=\"p340\">Como foi que tal encanto<br/> A fatal mão do destino<br/> Para sempre nos quebrou!?<br/> Da noite o sombrio manto,<br/> O teu semblante divino<br/> A meus olhos occultou!</p>",
+    "<p id=\"p341\">Oh! não foi nesse momento,<br/> Porque inda no firmamento<br/> O lampejo d&#x27;uma estrella,<br/> As tuas pallidas faces<br/> De um reflexo illuminou,<br/> E inda um beijo, longo, ardente<br/> Na tua boca innocente<br/> A minha boca estampou!</p>",
+    "<p id=\"p342\">Oh! não foi!! Depois ainda,<br/> Na mesma noite encantada,<br/> Te vi fulgurante e linda,<br/> De brancas roupas trajada,<br/> No turbilhão delirante<br/> Do baile veloz passar;<br/> Inda ali tanta esperança,<br/> Tanto amor, tanta ventura,<br/> Veiu minh&#x27;alma inundar<br/> Inda ouvindo aquella valsa<br/> De enthusiasmo estremecemos,<br/> E desvairados corremos<br/> Ao som da doida cadencia.<br/> Oh! que fogo nesse instante<br/> Nos inflammava a existencia!!<br/> Eu cingia-te anhelante<br/> Entre meus convulsos braços,<br/> E com teus ligeiros passos<br/> Tu mal tocavas o chão!<br/> Aquella doce harmonia<br/> De instante a instante augmentava.<br/> Oh! como então nos battia<br/> Agitado o coração!<br/> Augmentava, e de repente,<br/> Como cortada torrente,<br/> A melodia parou;<br/> E nos meus braços, querida,<br/> Extenuada, abatida,<br/> Por momentos te deixou.</p>",
+    "<p id=\"p343\">A aurora vinha rompendo<br/> Quando teus olhos aos meus,<br/> Proferiam eloquentes<br/> Aquelle saudoso adeus.<br/> Ao longe o vasto Oceano,<br/> Da brisa fresca agitado,<br/> Ante nós bramia ufano.<br/> Tu, volveste horrorisado<br/> O rosto co&#x27;a vista d&#x27;elle!...<br/> É que em breve a todo o pano,<br/> O meu baixel correria<br/> Sobre aquellas ondas torvas,<br/> E de ti me apartaria!</p>",
+    "<p id=\"p344\">Janeiro de 1851.</p>",
+    "<h2 id=\"p345\">XXVII</h2>",
+    "<h2 id=\"p346\">SÊ FELIZ</h2>",
+    "<p id=\"p347\">Sê feliz! Hontem ainda<br/> Contemplando o teu semblante,<br/> Na sua innocencia infinda,<br/> Porém triste nesse instante,<br/> Roguei a Deus do mais fundo<br/> Mais puro do coração,<br/> Que uma lagrima, um desgosto,<br/> Uma sombra de amargura,<br/> Jámais viesse no mundo,<br/> Turbar teu candido rosto.</p>",
+    "<p id=\"p348\">Sê feliz: toda a ambição<br/> Que por ti minh&#x27;alma encerra<br/> É ver-te feliz na terra!<br/> Nada mais. O amor profundo,<br/> O mais violento embora,<br/> Tem sempre na vida um&#x27;hora<br/> De egoismo, e esta affeição,<br/> Que uma só vez na existencia<br/> No meu peito se accendeu,<br/> Que jámais se ha de extinguir,<br/> Tem a pureza do ceo,<br/> Proveiu da tua essencia!</p>",
+    "<p id=\"p349\">Se no presente ou porvir,<br/> Alguem que te encante a vida<br/> Existe ou tem de existir...<br/> Não terei zelos... Unida,<br/> Para sempre a outro affecto<br/> Passarás junto de mim,<br/> Embora, direi então:<br/> «Sê feliz: toda a ambição,<br/> Que por ti minh&#x27;alma encerra<br/> É ver-te feliz na terra!»</p>",
+    "<p id=\"p350\">E sabes?... ao Creador<br/> Dou graças por me haver dado<br/> Este puro sentimento<br/> Em vez do fogo do amor.<br/> Ai! se um dia, no momento<br/> De ver-te, te houvesse amado!...<br/> Se em vez da chamma suave,<br/> Que em meu coração se inflamma,<br/> Se ateasse aquella chamma,<br/> Se houvesse emfim rebentado<br/> Aquelle fatal volcão!...<br/> Ai! de mim! quanta amargura!<br/> Quanta angustia o coração<br/> Não teria já passado!<br/> Porem assim!... não, ai! não!<br/> Sê feliz: toda a ambição<br/> Que por ti minh&#x27;alma encerra,<br/> É ver-te feliz na terra!</p>",
+    "<p id=\"p351\">Maio de 1854.</p>",
+    "<h2 id=\"p352\">XXVIII</h2>",
+    "<h2 id=\"p353\">A FOLHA DESBOTADA</h2>",
+    "<p id=\"p354\">Volve folha desbotada,<br/> Outra vez á mão nevada<br/> Que do tronco te ceifou,<br/> Volve, e dize sem receio,<br/> Que te apertei contra o ceio,<br/> Que o meu olhar te adorou:</p>",
+    "<p id=\"p355\">Vai discreta confidente,<br/> Dize tudo quanto sente,<br/> E calla o meu coração!<br/> Vai, que a tua voz sentida,<br/> Ha de ser por ella ouvida<br/> Com ternura e compaixão.</p>",
+    "<p id=\"p356\">Dize que ao ver um instante<br/> Anuviado o seu semblante,<br/> Pensativo o seu olhar,<br/> De sobresalto e receio,<br/> Sinto o coração no seio<br/> De repente a palpitar!<br/> Que a sonhei antes de vel-a,<br/> Como bem fadada estrella,<br/> Mensageira do Senhor!<br/> Que ao vel-a a voz da consciencia<br/> Disse: É esta na existencia<br/> A tua estrella de amor!<br/> De amor puro, intenso, ardente,<br/> Mas que occulto eternamente<br/> No meu peito ficará!<br/> Que no infortunio nascido,<br/> Só commigo tem vivido,<br/> E commigo morrerá!</p>",
+    "<p id=\"p357\">Ai! folhinha desbotada!<br/> Outra vez á mão nevada<br/> Volve de quem te ceifou!<br/> Volve, e dize, sem receio,<br/> Que te apertei contra o seio,<br/> Que o meu olhar te adorou!</p>",
+    "<p id=\"p358\">Maio de 1854.</p>",
+    "<h2 id=\"p359\">XXIX</h2>",
+    "<h2 id=\"p360\">NUM ALBUM</h2>",
+    "<p id=\"p361\">Venham ver este retrato,<br/> E respondam se o pintor,<br/> Que desenhasse melhor,<br/> O tirava mais exacto.<br/> Eil-a! saltando da tela,<br/> Viva, inteira, palpitante!<br/> Pallido um pouco o semblante,<br/> A boca graciosa e bella,<br/> Quando o sorriso a desflora,<br/> É como a rosa da aurora<br/> Abrindo ao sopro de abril!<br/> É mais! é ver num momento,<br/> Quanto pode o pensamento<br/> Sonhar de casto e gentil!</p>",
+    "<p id=\"p362\">O cabello ondado e fino,<br/> Negro como a noite escura,<br/> Cai no collo alabastrino,<br/> E faz resair a alvura<br/> Do rosto fascinador.</p>",
+    "<p id=\"p363\">Os olhos... oh! neste instante,<br/> Tremo, hesito, não ha cor,<br/> Não ha luz por mais brilhante,<br/> Que possa emfim imitar<br/> O reflexo scintillante<br/> Da chamma do seu olhar!<br/> Chamma que ás vezes traidora,<br/> Se occulta na sombra escura,<br/> Á espera que chegue um&#x27;hora,<br/> Hora de morte ou ventura!,<br/> Em que possa deslumbrar,<br/> Com mais fogo e com mais vida,<br/> O desvairado que ousar,<br/> Miral-a sem recear,<br/> Pela ver assim sumida!</p>",
+    "<p id=\"p364\">Terminou?... e eu que julgava<br/> Cobrir-me de eterna gloria,<br/> Quando tanto me esmerava<br/> Na minha copia ideal!<br/> Agora que na memoria,<br/> (Ou antes no coração)<br/> Tenho vivo o original,<br/> Vejo bem que não ha mão,<br/> Por mais que saiba pintar,<br/> Capaz de estampar na tela<br/> A expressão graciosa e bella<br/> D&#x27;essa face, e d&#x27;esse olhar!</p>",
+    "<p id=\"p365\">Abril de 1859.</p>",
+    "<h2 id=\"p366\">XXX</h2>",
+    "<h2 id=\"p367\">ONDE SE ENCONTRA A VENTURA?</h2>",
+    "<p id=\"p368\">Onde se encontra a ventura,<br/> Esta encantada visão,<br/> Que tantas vezes procura,<br/> Mas debalde, o coração?<br/> Nas pompas da formosura?<br/> Nos esplendores da gloria?<br/> No poder de conquistar<br/> A mais difficil victoria<br/> Com o mais timido olhar?</p>",
+    "<p id=\"p369\">Oh! como então és feliz,<br/> Porque tudo te revela,<br/> Que não ha face mais bella,<br/> Nem existencia tecida<br/> De mais florído matiz!</p>",
+    "<p id=\"p370\">Porém responde, na vida,<br/> Quando tu passas radiante<br/> D&#x27;essa luz que emfim só Deus,<br/> Concede a um anjo dos seus!...<br/> Quando ouves a cada instante<br/> Dizer com voz anhelante:<br/> «Lá chega, lá passa, é ella,<br/> Que é tão feliz como é bella!»<br/> Uma sombra de amargura,<br/> Um sentimento profundo<br/> Não te opprime o coração<br/> E não te diz que a ventura<br/> Se não encontra no mundo?!</p>",
+    "<p id=\"p371\">Uma vez, sereno o ceo,<br/> Como os teus olhos brilhava!<br/> Airosa ante mim passava<br/> Essa forma, esse ideal<br/> Que não pode ser mortal!<br/> Atravez do raro veo,<br/> Que o semblante te encobria,<br/> Uma lagrima descia;<br/> Era de prazer ou dor!<br/> Oh! de angustia parecia,<br/> Pelo agitado tremor<br/> Com que o peito te battia!<br/> O mundo não sei se a via,<br/> Porque a meu lado exclamava:<br/> «Lá chega, lá passa, é ella,<br/> Que é tão feliz como é bella!»<br/> Mas quem sabe se acertava?!<br/> Porque a ventura real<br/> Se existe, é só no momento<br/> Em que livre o pensamento<br/> Se eleva ao mundo ideal!<br/> E noss&#x27;alma a outra unida,<br/> Foje á terra, se illumina<br/> De um raio de luz divina,<br/> E se esquece emfim da vida!</p>",
+    "<p id=\"p372\">Julho de 1859.</p>",
+    "<h2 id=\"p373\">XXXI</h2>",
+    "<h2 id=\"p374\">QUEM DIRÁ?</h2>",
+    "<p id=\"p375\">Quem dirá, vendo a expressão<br/> Que brilha no teu olhar,<br/> Que tu não tens coração?<br/> Bem haja a mão tutelar,<br/> Que á beira me suspendeu<br/> Do abismo da perdição!<br/> Que delirio foi o meu<br/> Naquelles tão curtos dias<br/> Que passei ao lado teu?</p>",
+    "<p id=\"p376\">Oh! como tu respondias<br/> Com o silencio eloquente<br/> Ás palavras que partiam<br/> Do meu coração ardente!<br/> E depois, se num momento<br/> Os labios já não podiam<br/> Expressar o sentimento,<br/> O fogo do meu affecto,<br/> Como o teu olhar inquieto<br/> A minh&#x27;alma interrogava<br/> E todo paixão jurava,<br/> Que era meu o teu amor!</p>",
+    "<p id=\"p377\">Oh! que dias de ventura!...<br/> Nos campos, abria a flor;<br/> Por entre a tenra verdura,<br/> Inda fraca, inda infantil,<br/> Se escutava a voz das aves<br/> Que saudavam abril.<br/> E tu, como ellas, ditosa,<br/> Ás suas notas suaves<br/> Juntavas a voz formosa!<br/> Ah! como eu vivia então!<br/> Como de novo sentia<br/> Rebentar no coração<br/> Essa infinita alegria<br/> Que nos desvaira a razão!</p>",
+    "<p id=\"p378\">Por quanto tempo durou<br/> O sonho que me encantava?<br/> Breve foi, maldicta a mão<br/> Que d&#x27;elle me despertou.<br/> Quando mais certo julgava<br/> Que era emfim minha a ventura,<br/> No momento em que acabava,<br/> De escutar dos labios teus<br/> Aquelle estremoso adeus!<br/> Adeus, que nesse momento<br/> Com a esperança sorria<br/> E tanto me promettia!...</p>",
+    "<p id=\"p379\">Foi, oh Deus! que de repente,<br/> Uma palavra maldicta,<br/> Fez que eu visse claramente,<br/> Cobrindo minh&#x27;alma afflicta<br/> De espessa nuvem sombria!<br/> ........................</p>",
+    "<p id=\"p380\">Quem dirá vendo a expressão<br/> Que brilha no teu olhar,<br/> Que tu não tens coração<br/> Ou tem-lo para enganar?!</p>",
+    "<p id=\"p381\">Abril de 1859.</p>",
+    "<h2 id=\"p382\">XXXII</h2>",
+    "<h2 id=\"p383\">UM BRINDE</h2>",
+    "<h2 id=\"p384\">(Improviso)</h2>",
+    "<p id=\"p385\">Amigos, á formosura<br/> Que nos cerca neste instante,<br/> Erga-se a taça escumante<br/> De purpurino licor.<br/> Vivo enthusiasmo rebente<br/> Agora de nossas almas,<br/> Caiam palmas sobre palmas<br/> Cada vez com mais ardor!</p>",
+    "<p id=\"p386\">Aqui floresce na horta<br/> A viçosa laranjeira,<br/> Corre o Champanhe e o Madeira<br/> Que offertara nivea mão,<br/> Aqui não chegam as garras<br/> De tanta velha leôa<br/> Que esfaimada por Lisboa<br/> Se atira a tanto leão.</p>",
+    "<p id=\"p387\">Aqui livre em nosso peitos<br/> Pula impaciente alegria,<br/> Porque ao sol de um bello dia<br/> Tudo vemos reflorir!<br/> Que importa pois que os ministros<br/> Resonem no parlamento,<br/> E que os homens de São Bento<br/> Nem sequer nos façam rir?</p>",
+    "<p id=\"p388\">Para nós sorri-se o mundo,<br/> Para nós a vida é esta,<br/> Hoje festa, amanhã festa,<br/> Gloria, encantos, illusões!<br/> Junto a nós temos as bellas<br/> Mais fragrantes do que as rosas,<br/> Longe... o mundo das preciosas,<br/> E o mundo dos papellões!</p>",
+    "<p id=\"p389\">Eia pois! á formosura<br/> Que me cerca neste instante<br/> Erga-se a taça escumante<br/> De purpurino licor.<br/> Vivo enthusiasmo rebente<br/> Agora de nossas almas,<br/> Caiam palmas sobre palmas<br/> Cada vez com mais ardor!</p>",
+    "<p id=\"p390\">Abril de 1859.</p>",
+    "<h2 id=\"p391\">XXXIII</h2>",
+    "<h2 id=\"p392\">AQUELLE DIA!</h2>",
+    "<p id=\"p393\">Jámais me ha de esquecer aquelle dia!<br/> Do meigo outono a pallida folhagem<br/> Inda os troncos do bosque revestia.<br/> Sereno estava o ceo; doce a bafagem;<br/> De toda a natureza<br/> Infinita saudade respirava;<br/> Mas por essa tristeza<br/> Feliz o coração se dilatava!</p>",
+    "<p id=\"p394\">Feliz, ai! tão feliz qu&#x27;inda á lembrança,<br/> D&#x27;esses dias de amor e de ventura,<br/> De paz e de esperança,<br/> Se anima, e vê sorrir na noite escura,<br/> Um reflexo da estrella resplendente<br/> Que uma vez lhe brilhou serena e pura;<br/> Inda a sombria nevoa do presente<br/> Se rarefaz, se esvai, e se illumina<br/> Tudo a seus olhos de uma luz divina!</p>",
+    "<p id=\"p395\">Oh! tu lembras-te bem d&#x27;aquelle dia!<br/> Nem o lento correr de tantos annos,<br/> Nem as tardias horas que vieram<br/> Depois cheias de amargos desenganos,<br/> O encanto desfizeram<br/> Da inspirada, divina poesia,<br/> Que elle continha em si, que elle nos deu,<br/> E nós guardmos como um dom do ceo!</p>",
+    "<p id=\"p396\">Era ermo o logar, ermo, mas bello!<br/> Profunda a solidão! De quando em quando,<br/> Escutava-se o cantico singelo,<br/> Da estrangeira avesinha que buscando<br/> O sol do nosso inverno,<br/> A voz desfalecida ia soltando<br/> Com saudades do <em>ninho seu paterno</em>.</p>",
+    "<p id=\"p397\">No extasi ideal do sentimento,<br/> Tu volvias os olhos silenciosa,<br/> Para o sereno azul do firmamento;<br/> E da boca formosa,<br/> Reprimir um suspiro em vão tentavas!<br/> É que nesse momento,<br/> Exausta a escala do prazer, anciosa<br/> Uma nota na dor emfim buscavas!</p>",
+    "<p id=\"p398\">Nas nossas almas existia um mundo<br/> De indefenito amor;<br/> Do pelago profundo<br/> Onde ruge o furor<br/> Insano, concentrado, atroz, maldicto,<br/> D&#x27;esta cruenta guerra<br/> Das ambições da terra,<br/> Nem uma maldição, um som, um grito<br/> Nos vinha perturbar!<br/> Era a amplidão do ceo, a solidão da serra,<br/> Ao longe... a voz do mar!<br/> Depois como se a mão da Providencia<br/> Inundasse meu ser naquelle instante<br/> Da luz de outra existencia,<br/> Julguei ter visto a origem fulgurante,<br/> De onde provém a chamma<br/> D&#x27;este immortal amor que nos inflamma!</p>",
+    "<p id=\"p399\">Á ideia então da morte<br/> Sentia-me sorrir; porque na hora,<br/> Que nol-a desse a sorte,<br/> Brilhava para nós serena e pura<br/> Essa immortal aurora,<br/> Que reluz nos umbraes da sepultura!<br/> Iriam nossas almas,<br/> Já livres de martirio,<br/> Colher as flores e mimosas palmas<br/> Que vicejam no empyreo!</p>",
+    "<p id=\"p400\">Tudo em fim acabou! a noite escura,<br/> Envolvera em seu manto aquelle dia!<br/> E de tanta poesia<br/> Que resta para nós? uma saudade,<br/> E a esperança que um dia essa ventura<br/> Nossa outra vez será na eternidade!</p>",
+    "<p id=\"p401\">Agosto de 1858.</p>",
+    "<h2 id=\"p402\">XXXIV</h2>",
+    "<h2 id=\"p403\">PARA RECITAR AO PIANO</h2>",
+    "<h2 id=\"p404\">(Primeira)</h2>",
+    "<p id=\"p405\">Era no outono quando a imagem tua<br/> A luz da lua seductora vi.<br/> Lembras-te ainda nessa noite Eliza,<br/> Que doce brisa suspirava ali?</p>",
+    "<p id=\"p406\">Toda de branco, em tua fronte bella,<br/> Rosa singela se ostentava então,<br/> Vi-te, e perdido de te ver buscava<br/> Se me apartava da gentil vizão!</p>",
+    "<p id=\"p407\">Era debalde; quanto mais te via,<br/> Mais me perdia delirante amor;<br/> Magicas fallas proferiste incerta,<br/> Toda coberta de infantil pudor!</p>",
+    "<p id=\"p408\">Tremulo, ancioso, quiz pedir-te um beijo<br/> Louco desejo pois fugir-te vi!<br/> Vendo-me triste para mim voltaste,<br/> Não me fallaste; mas eu bem senti!</p>",
+    "<p id=\"p409\">Fresca, arrobada de perfume a brisa,<br/> Lembras-te, Eliza? suspirava então;<br/> Tu nos meus braços reclinaste a frente,<br/> E meigamente me disseste: Não!</p>",
+    "<p id=\"p410\">Setembro de 1852.</p>",
+    "<h2 id=\"p411\">XXXV</h2>",
+    "<h2 id=\"p412\">(Segunda)</h2>",
+    "<p id=\"p413\">De luz, de encanto, de alegria infinda,<br/> Aquelle rosto seductor esplende,<br/> Brilha a ventura em sua face linda,<br/> E vivo fogo o seu olhar accende!</p>",
+    "<p id=\"p414\">Como a existencia para nós é bella<br/> Entre a verdura d&#x27;esta amena estancia!<br/> Aqui suspira a viração singela,<br/> E esparge a rosa virginal fragrancia.</p>",
+    "<p id=\"p415\">Livres, immunes neste doce enleio,<br/> Dos gratos dias do saudoso abril,<br/> Ouvir das aves o infantil gorgeio,<br/> Gosar da sombra do enredado til...</p>",
+    "<p id=\"p416\">Ella a meu lado, sobre os meus cravando,<br/> Aquelles olhos cuja densa rama,<br/> Agora occulta, logo vai deixando,<br/> Brilhar o fogo da traidora chamma!</p>",
+    "<p id=\"p417\">Se entro no baile onde o prazer se agita,<br/> Eil-a, a formosa, no veloz passar,<br/> Louca os seus olhos nos meus olhos fita,<br/> E mil affectos me traduz no olhar!</p>",
+    "<p id=\"p418\">De luz, de encanto, de alegria infinda,<br/> Aquelle rosto seductor esplende;<br/> Brilha a ventura em sua face linda,<br/> E o ceo no fogo que esse olhar accende!</p>",
+    "<p id=\"p419\">Abril de 1854.</p>",
+    "<h2 id=\"p420\">XXXVI</h2>",
+    "<h2 id=\"p421\">(Terceira)</h2>",
+    "<p id=\"p422\">Lembras-te, Elisa, quando a face pallida,<br/> Da casta lua despontou no ceo,<br/> E d&#x27;entre a balsa suspirada, e languida,<br/> Mavioso canto o rouxinol rompeu?</p>",
+    "<p id=\"p423\">Naquella noite em que o perfume vívido<br/> De mato agreste rescendia no ar,<br/> Em que as estrellas fulguravam timidas<br/> Nas doidas ondas do ceruleo mar!</p>",
+    "<p id=\"p424\">Lembras-te, dize, quando tu, mirando-me,<br/> Com todo o fogo de infantil paixão,<br/> Em voz sumida murmuravas: <em>Amo-te!</em><br/> E me apertavas docemente a mão!</p>",
+    "<p id=\"p425\">E que eu perdido de ventura olhando-te<br/> Da meiga lua ao divinal fulgor,<br/> Teu rosto de anjo contemplava estatico,<br/> Candida pompa de inspirado amor!</p>",
+    "<p id=\"p426\">Nesse momento fervorosa supplica<br/> Do intimo d´alma murmuraste a Deus,<br/> Que amor, que encanto nos teus olhos humidos,<br/> Quando os cravastes na amplidão dos ceos!</p>",
+    "<p id=\"p427\">Depois sentada nos degraus de marmore<br/> Sombra encantada, celestial visão,<br/> Que meigas fallas proferiste tremula,<br/> Que mil protestos me juraste então!</p>",
+    "<p id=\"p428\">Depois as rosas que animavam vívidas<br/> Teu bello rosto, desmaiar eu vi<br/> E vaga sombra de tristeza subita<br/> Cerrar-me forte o coração senti!</p>",
+    "<p id=\"p429\">Maio de 1853.</p>",
+    "<h2 id=\"p430\">XXXVII</h2>",
+    "<h2 id=\"p431\">CIUMES DO PASSADO</h2>",
+    "<p id=\"p432\">Quando teu rosto adorado,<br/> Da luz do amor se illumina,<br/> Resplandecente a meu lado,<br/> Não sabes por que anuviado<br/> O meu semblante se inclina?<br/> Por que um amargo sorriso<br/> Pelos meus labios deslisa,<br/> Quando teus labios, Luiza,<br/> Me proferem anhelantes,<br/> Tantos protestos de amor!<br/> É que minh&#x27;alma se opprime<br/> Á lembrança do passado,<br/> Em que já outro a teu lado<br/> Escutou essas palavras,<br/> Que me repetes agora<br/> Cada vez com mais ardor;<br/> E que esses mordidos beijos<br/> Que me perdem de ventura,<br/> Dados co&#x27;a mesma ternura<br/> Já perderam de desejos<br/> Neste mundo outro tambem!<br/> E tu não sabes, querida,<br/> Os zelos que me devoram,<br/> Á lembrança que na vida,<br/> Já quizeste a mais alguem?!</p>",
+    "<p id=\"p433\">Janeiro de 1851.</p>",
+    "<h2 id=\"p434\">XXXVIII</h2>",
+    "<h2 id=\"p435\">NUM ALBUM</h2>",
+    "<h2 id=\"p436\">(Improviso)</h2>",
+    "<p id=\"p437\">Se eu fôsse um vate inspirado,<br/> Cantor das rosas singelas,<br/> Ah! quantas coisas tão bellas<br/> Tinha aqui para dizer!<br/> Mas eu tenho horror á brisa,<br/> Odio ao prado, odio ás estrellas,<br/> E então aos vates das <em>ellas</em><br/> Nem sequer os posso ver.</p>",
+    "<p id=\"p438\">Tu tambem, posto que a vida<br/> Para ti sorria agora<br/> Como sorri uma aurora<br/> Dos puros dias de abril,<br/> Não morres pela açucena,<br/> Nem deliras contemplando<br/> A lua que vai passando<br/> <em>Pelos vastos ceos d&#x27;anil</em>.</p>",
+    "<p id=\"p439\">E inda bem que a Providencia<br/> Te livrou de tal abysmo;<br/> Ó terrivel romantismo,<br/> Quando has de um dia acabar?<br/> Eu conheço uma menina,<br/> Bella, gentil, seductora,<br/> Mas, meu Deus, é tão doutora<br/> Que se não pode aturar!</p>",
+    "<p id=\"p440\">Arranja umas taes carinhas,<br/> Toma umas taes posições,<br/> Falla em sonhos e illusões<br/> No seu romantico ardor!...<br/> Pois é pena, que é bonita,<br/> Talvez seja até formosa;<br/> Se não fosse <em>preciosa</em><br/> Era um ente encantador.</p>",
+    "<p id=\"p441\">Se lhe dizem que é feliz,<br/> Solta um suspiro profundo,<br/> Porque ninguem neste mundo<br/> Até hoje a comprehendeu!<br/> Salvo um ente idolatrado<br/> Porém esse... oh! desventura!<br/> Para a fria sepultura<br/> Na flor da vida desceu!</p>",
+    "<p id=\"p442\">Emfim, se alguem lhe protesta<br/> Que inda ha de viver tranquilla,<br/> Ergue em extasi a pupilla<br/> Pondo a mão no coração!<br/> Imagina o desgraçado<br/> Que tenha a louca mania<br/> De ir batter comsigo um dia<br/> Neste abysmo de paixão!</p>",
+    "<p id=\"p443\">Oh! Bem hajas tu que és bella,<br/> Gentil, graciosa, elegante;<br/> A alegria em teu semblante<br/> Co&#x27;a innocencia anda a saltar:<br/> Bem hajas tu que detestas<br/> Todos os vates das <em>ellas</em>,<br/> E as romanticas donzellas,<br/> Que andam sempre a declamar!</p>",
+    "<p id=\"p444\">Janeiro de 1862.</p>",
+    "<h2 id=\"p445\">XXXIX</h2>",
+    "<h2 id=\"p446\">AMOR E DUVIDA</h2>",
+    "<p id=\"p447\">Quando essa pallida frente<br/> Por momentos pensativa<br/> Cai ás vezes de repente,<br/> E se amortece a luz viva<br/> Que nos teus olhos resplende,<br/> Sinto que est&#x27;alma se accende<br/> De um fogo, de uma paixão,<br/> Que me desvaira a razão!</p>",
+    "<p id=\"p448\">A terrivel incerteza,<br/> Esta duvida constante,<br/> Desapparece um instante!<br/> Creio em ti:—foge a tristeza<br/> Que todo o meu ser domina;<br/> Torno á vida, e livre aspiro<br/> Num mundo que se illumina<br/> Da encantada luz do amor!<br/> Depois, se um flébil suspiro<br/> Vem de teus labios á flor,<br/> Oh! como então és amada!<br/> Como tens aos pés rendida<br/> Toda a força d&#x27;esta vida<br/> Que por ninguem foi domada!</p>",
+    "<p id=\"p449\">Mas é só por um instante!<br/> Volta depois a incerteza,<br/> Quando assume o teu semblante,<br/> Aquella glacial frieza,<br/> Que desalenta, que opprime,<br/> Que faz profunda tristeza,<br/> E destroe quanto é sublime!</p>",
+    "<p id=\"p450\">Um dia no firmamento<br/> O sol vívido brilhava,<br/> E a aragem com brando alento<br/> Entre as ramas suspirava!<br/> Era ali, naquelle val,<br/> Que parece destinado,<br/> Para esconder na espessura<br/> Os segredos da ventura!</p>",
+    "<p id=\"p451\">O coração agitado<br/> Nesse instante te pulsava,<br/> E uma tristeza mortal<br/> O semblante te anuviava.<br/> Allucinado buscava<br/> A causa d&#x27;onde nascia,<br/> Quando um gesto, uma expressão<br/> Me disse que eu só podia<br/> Tirar-t&#x27;a do coração!<br/> Sem mais ver, nem mais pensar<br/> Com que delirio a teus pés<br/> Me viste rendido então!...<br/> Quem podia duvidar<br/> Vendo a ingenua timidez<br/> Do teu inspirado olhar?!<br/> Os labios não revelaram<br/> O que havia em nossas vidas,<br/> Mas as vistas confundidas<br/> Com que eloquencia fallaram!<br/> Chegára a noite; do ceo<br/> Vi scintillar uma estrella;<br/> Era brilhante, e era bella,<br/> Mas um presagio mortal,<br/> Um cruel presentimento<br/> Me disse nesse momento:<br/> Não fites os olhos nella,<br/> Porque essa luz é fatal.<br/> Amanhã, espesso veo<br/> de nuveus ha de envolvel-a;<br/> E se de novo surgir<br/> Será para te illudir.</p>",
+    "<p id=\"p452\">E esta duvida cruel<br/> Este constante hesitar<br/> Quem m&#x27;o pode terminar<br/> Quem, senão um teu olhar?</p>",
+    "<p id=\"p453\">Junho de 1859.</p>",
+    "<h2 id=\"p454\">XL</h2>",
+    "<h2 id=\"p455\">NUM ALBUM</h2>",
+    "<p id=\"p456\">Não vês tu como inconstante<br/> Num instante,<br/> Ruge o sul, e turba o ceo,<br/> E que o mar, quedo, azulado,<br/> Brame irado,<br/> Sacudindo alto escarceo?</p>",
+    "<p id=\"p457\">Não tens visto na manhã,<br/> Flor louçã,<br/> Junto ás aguas rebentar,<br/> E á tarde, murcha, pendida,<br/> Já sem vida,<br/> Sem perfume, a desfolhar?</p>",
+    "<p id=\"p458\">Pois então queres, amiga,<br/> Que eu te diga<br/> Que o amor não é assim?<br/> Quando tudo empallidece,<br/> Se emmurchece,<br/> Se desbota, e morre emfim?!</p>",
+    "<p id=\"p459\">Essas illusões doiradas,<br/> Encantadas,<br/> Do primeiro albor da vida,<br/> São como a rosa louçã,<br/> Da manhã,<br/> Á tarde n&#x27;haste pendida;</p>",
+    "<p id=\"p460\">São como o ceo azulado,<br/> Que doirado<br/> Pelo sol de ameno dia,<br/> Se escurece de repente<br/> Tristemente<br/> Por uma nuvem sombria!</p>",
+    "<p id=\"p461\">E tu não queres, amiga,<br/> Que eu te diga<br/> Que o amor não é assim?<br/> Quando tudo empallidece,<br/> Se emmurchece,<br/> Se desbota, e morre emfim?!</p>",
+    "<p id=\"p462\">Agosto de 1848.</p>",
+    "<h2 id=\"p463\">XLI</h2>",
+    "<h2 id=\"p464\">SE CORAS NÃO CONTO.</h2>",
+    "<p id=\"p465\">Tu queres que eu conte um sonho que tive<br/> Não sei se acordado, não sei se a dormir?<br/> Foi todo singelo, foi todo innocente:<br/> Tu córas, sorriste, tens medo d&#x27;ouvir?</p>",
+    "<p id=\"p466\">Não córes, escuta, não fujas de mim,<br/> Que o sonho foi sonho de casta paixão:<br/> Já crês, não duvídas, verás como é lindo<br/> O sonho innocente do meu coração:</p>",
+    "<p id=\"p467\">Eu via em teus labios um meigo sorriso,<br/> Em tens olhos negros um terno mirar,<br/> Teu seio de neve a arfar docemente,<br/> Sentia nas faces o teu respirar.</p>",
+    "<p id=\"p468\">E tu não fallavas, mas eu entendia;<br/> E tu não fallavas, mas eu bem ouvi!<br/> Amor! na minh&#x27;alma a voz me dizia,<br/> E um beijo na fronte não sei se o senti.</p>",
+    "<p id=\"p469\">Já vês que o meu sonho foi sonho innocente;<br/> O resto eu te conto; como has de gostar!<br/> É todo singelo, de amores somente;<br/> Verás que ao ouvil-o não has de córar.</p>",
+    "<p id=\"p470\">Depois apertando teu corpo flexivel,<br/> Cingindo teu collo no braço a tremer,<br/> Ouvi uma falla, e o que ella dizia<br/> Agora acordado não posso eu dizer.</p>",
+    "<p id=\"p471\">Não posso contar-te, só pude sentil-a;<br/> Não posso contar-t&#x27;a senão a sonhar:<br/> No sonho innocente, no sonho d&#x27;amores,<br/> Do qual, duvidosa, julgavas córar.</p>",
+    "<p id=\"p472\">Não posso contar-t&#x27;a, nem sei se acordado<br/> O que ella dizia se póde entender;<br/> Eu sei que sonhando, pensei que era sonho,<br/> E agora acordado a não posso esquecer.</p>",
+    "<p id=\"p473\">Mas tu porque escondes a face córada?<br/> Não tem nada o sonho que faça córar,<br/> É todo singelo, é todo innocente;<br/> Que importa um abraço, se é dado a sonhar?</p>",
+    "<p id=\"p474\">Mas tu não te escondas, que eu fico em silencio;<br/> Não quero offender-te a casta isenção;<br/> Não torno a contar-te depois de acordado<br/> O sonho innocente do meu coração.</p>",
+    "<p id=\"p475\">Janeiro de 1847.</p>",
+    "<h2 id=\"p476\">XLII</h2>",
+    "<h2 id=\"p477\">ANJO E VIRGEM.</h2>",
+    "<p id=\"p478\">Virgem, que era o que sentias<br/> Quando ao vento desferias<br/> Essas frouxas harmonias<br/> De um incerto murmurar?<br/> Virgem, que era o que sentias<br/> Teu santo seio agitar?</p>",
+    "<p id=\"p479\">Achavas o mundo um ermo,<br/> Onde ao coração enfermo<br/> Dos horisontes sem termo<br/> Não vinha uma aura de amor?<br/> Achavas o mundo um ermo,<br/> Fertil só de fel e dor?</p>",
+    "<p id=\"p480\">Ou teu suspirar sentido<br/> Era por ver desmentido<br/> De amor o sonho querido,<br/> Que sonhaste, alma gentil?<br/> Ou teu suspirar sentido<br/> Foi dor ligeira, infantil?</p>",
+    "<p id=\"p481\">Era o teu anjo innocente<br/> Que passára mansamente<br/> A sorrir divinamente,<br/> Mas que outra vez não volveu?<br/> Era o teu anjo innocente,<br/> Que víras subir ao ceo?</p>",
+    "<p id=\"p482\">E ficaste pensativa<br/> Sobre esta terra captiva<br/> D&#x27;esperança, e d&#x27;amor esquiva,<br/> Coberta com veo de dó;<br/> E ficaste pensativa<br/> Ao ver-te perdida e só.</p>",
+    "<p id=\"p483\">Oh! esse tenue gemido<br/> Do seio teu despedido,<br/> Qual anhelito sumido<br/> Que a morte veiu cortar,<br/> Oh! esse tenue gemido,<br/> Que não pudeste occultar...</p>",
+    "<p id=\"p484\">Foi longo adeus de saudade<br/> Aos dias da tenra edade,<br/> Que envoltos na eternidade<br/> Ligeiros viste fugir;<br/> Foi longo adeus de saudade<br/> Ao teu primeiro sorrir!</p>",
+    "<p id=\"p485\">Do ceo á terra baixaste,<br/> E quando nella te achaste,<br/> Tristemente suspiraste<br/> Ao ver-te perdida e só;<br/> Do ceo á terra baixaste,<br/> Á terra de pranto e dó.</p>",
+    "<p id=\"p486\">Virgem, virgem, mal pensavas,<br/> Quando triste suspiravas,<br/> E num gemido enviavas<br/> Longo e doloroso adeus;<br/> Virgem, virgem, mal pensavas<br/> Que eras um anjo de Deus.</p>",
+    "<p id=\"p487\">Março de 1849.</p>",
+    "<h2 id=\"p488\">XLIII</h2>",
+    "<h2 id=\"p489\">A M.<sup>ME</sup> LOTTI</h2>",
+    "<h2 id=\"p490\">Na noite em que cedeu o producto do seu beneficio a favor de um asylo de infancia desvallida.</h2>",
+    "<p id=\"p491\">Canta oh! canta alma inspirada,<br/> Que jámais na tua vida<br/> Tiveste a fronte cingida<br/> Dos loiros que hoje vais ter.<br/> Canta: os prantos da orfandade,<br/> Á tua voz seductora,<br/> Se vão convertendo agora<br/> Em sorrisos de prazer!</p>",
+    "<p id=\"p492\">Oh! jámais em teus triumphos<br/> Quando erguendo o rosto altivo,<br/> A teus pés tinhas captivo<br/> O poder da multidão,<br/> Jámais sentiste no peito<br/> Entre o rumor delirante,<br/> Batter, como neste instante,<br/> De enthusiasmo o coração!</p>",
+    "<p id=\"p493\">Cada nota que desprendas<br/> Terá um eco no empyreo,<br/> Por que as palmas do martyrio<br/> Em rosas vais transformar.<br/> Oh! bem haja a Providencia<br/> Que na tua voz divina<br/> Poz a graça que fascina,<br/> E o condão de consolar!</p>",
+    "<p id=\"p494\">Quando no giro brilhante<br/> Da tua crescente gloria,<br/> Te venha um dia á memoria<br/> Esta noite triumphal,<br/> Pára, escuta, e docemente<br/> Sentirás no teu ouvido,<br/> Um murmurio agradecido<br/> De ternura filial.</p>",
+    "<p id=\"p495\">São elles os desherdados,<br/> Os que já sem lar paterno<br/> Erguem preces ao Eterno,<br/> E bençãos por teu amor;<br/> São elles a quem um dia<br/> Com teu inspirado canto<br/> Tornaste em sorriso o pranto,<br/> Em pura alegria a dor!</p>",
+    "<p id=\"p496\">1860.</p>",
+    "<h2 id=\"p497\">XLIV</h2>",
+    "<h2 id=\"p498\">PRIMAVERA</h2>",
+    "<p id=\"p499\">Contempla este ceo esplendido,<br/> Ouve aquellas melodias<br/> De tanta ingenua avesinha,<br/> Que alegre, os serenos dias<br/> Da primavera adivinha.</p>",
+    "<p id=\"p500\">Não vês a olaia? vaidosa!<br/> Só por vêr que a amendoeira,<br/> Mais cedo desabrochou,<br/> Vermelha como uma rosa,<br/> De repente se tornou.</p>",
+    "<p id=\"p501\">Oh! bem vinda primavera!<br/> Ao vêr o sorriso terno<br/> Da tua boca divina,<br/> O prado, o monte, a campina,<br/> Que o triste e gelado inverno<br/> Sem piedade devastou,<br/> Num momento se animou!</p>",
+    "<p id=\"p502\">Em teu regaço a abundancia,<br/> Esperançosa floresce;<br/> Á sombra de teus verdores,<br/> Entre a suave fragrancia<br/> De tuas variadas flores,<br/> Contente o pobre adormece.</p>",
+    "<p id=\"p503\">E tu, minha vida, ao vêr-te<br/> Sósinha a meu lado agora,<br/> Nesta estação, nesta hora,<br/> Neste encantado logar,<br/> Á sombra d&#x27;essa verdura<br/> Onde frouxa a luz desmaia,<br/> Ante o mar que além suspira<br/> Na loira areia da praia,<br/> Não vês que a razão delira,<br/> Que dentro do coração<br/> Não cabe tanta ventura?!</p>",
+    "<p id=\"p504\">Falta a vida, sim, a vida,<br/> Para esta alegria immensa,<br/> Das nossas almas, querida!<br/> Viva, ardente, pura, intensa,<br/> Nesses olhos brilha a chamma<br/> Do amor que tua alma incerra;<br/> Alma que ao sopro de Deus<br/> Em divino amor se inflamma,<br/> Alma que veiu dos ceos,<br/> E que não cabe na terra.</p>",
+    "<p id=\"p505\">Fugaz, tranzitorio, vão,<br/> Será para nós o encanto<br/> Que nos enche neste instante<br/> De ventura o coração?</p>",
+    "<p id=\"p506\">Será! que importa? constante<br/> Virá depois a saudade,<br/> Abraçar essas memorias<br/> De infinda felicidade;<br/> Como ao templo aonde as glorias,<br/> De paz, de amor, de alegria,<br/> Se celebraram um dia,<br/> Mas templo que ao chão tombou,<br/> Se abraça a hera viçosa,<br/> Reveste as pobres ruinas,<br/> Amparando carinhosa<br/> Esse resto que ficou!</p>",
+    "<p id=\"p507\">Uma lagrima extremece,<br/> Vem de teus olhos á flor!<br/> Minha vida, esquece, esquece,<br/> Que póde haver na existencia<br/> Momentos de acerba dor!<br/> O sopro da Providencia,<br/> Vivo está, vivo respira,<br/> Neste ceo desassombrado,<br/> Na corrente que suspira,<br/> Neste cantico inspirado,<br/> Que as aves soltam no val,<br/> E d&#x27;elle provém a essencia<br/> Do nosso amor immortal!</p>",
+    "<p id=\"p508\">Contempla o vasto horisonte<br/> Que o sol vivido illumina;<br/> Olha as flores da campina;<br/> Escuta as aguas da fonte;<br/> Respira esta aragem pura,<br/> Embalsamada, e suave;<br/> Ouve o cantico d&#x27;essa ave,<br/> Que improvisa na espessura!</p>",
+    "<p id=\"p509\">Recolhe n&#x27;alma o perfume,<br/> D&#x27;esta encantada poesia.<br/> D&#x27;este sol, d&#x27;esta alegria,<br/> Que em torno de nós fulgura,<br/> E responde, minha vida,<br/> Se a nossa alma neste instante<br/> Póde com tanta ventura!</p>",
+    "<p id=\"p510\">Abril de 1856.</p>",
+    "<h2 id=\"p511\">XLV</h2>",
+    "<h2 id=\"p512\">VOLTAS</h2>",
+    "<h2 id=\"p513\">(Improviso)</h2>",
+    "<p id=\"p514\">Entre as flores da campina<br/> Correm uns certos rumores.<br/> Que tu, rosa purpurina,<br/> És a inveja das mais flores.<br/> F. C. M.</p>",
+    "<p id=\"p515\">És rosa, bem vês; o aroma<br/> Que do teu seio rescende,<br/> A cor que a folha te accende,<br/> A inveja que ao rosto assoma<br/> De todas as outras flores,<br/> Não t&#x27;o diz, quando no prado,<br/> Aos primeiros resplendores<br/> Do sol que tem despontado,<br/> Ergues a fronte singela,<br/> Mas ah! quão graciosa e bella?!</p>",
+    "<p id=\"p516\">O lyrio que á sombra nasce,<br/> Quando te sente e te aspira,<br/> Não sabes como delira!!<br/> Não tens visto tanta vez<br/> Naquella timida face<br/> Redobrar a pallidez?<br/> E o rouxinol namorado<br/> Que, assim que a lua derrama<br/> Seu doce clarão no val<br/> Por entre a viçosa rama,<br/> Desprende a voz immortal<br/> Improvisando inspirado<br/> O seu hymno nupcial<br/> Á noiva que Deus lhe ha dado!</p>",
+    "<p id=\"p517\">Por quem suspira anhelante?<br/> Por quem trémulo se inclina<br/> Sobre a veia cristalina?<br/> Quem procura nesse instante?<br/> —És tu, rosa purpurina!</p>",
+    "<p id=\"p518\">És tu, sim; porém a cor<br/> Que tinhas tão viva outr&#x27;ora,<br/> Porque a vais perdendo agora?<br/> Dize, oh rosa, a occulta dor<br/> Que te faz tão tristemente<br/> Pender a encantada frente!</p>",
+    "<p id=\"p519\">Agora entre as outras flores<br/> Correm uns certos rumores...<br/> Quaes são, não sei; mas ouvi<br/> Que as mais bellas da campina<br/> (Por quem és tão invejada)<br/> Quando hoje chamam por ti,<br/> Dizem—rosa namorada,<br/> E não—rosa purpurina.</p>",
+    "<p id=\"p520\">12 de Maio de 1860.</p>",
+    "<h2 id=\"p521\">XLVI</h2>",
+    "<h2 id=\"p522\">LELIA</h2>",
+    "<h2 id=\"p523\">O POETA</h2>",
+    "<p id=\"p524\">Musa: o dia rompeu chuvoso e frio,<br/> Eu não tenho um real, nem tu tão pouco,<br/> Que és pobre como Job; por conseguinte<br/> Que havemos de fazer?</p>",
+    "<h2 id=\"p525\">A MUSA</h2>",
+    "<p id=\"p526\">Ficar em casa,<br/> Discutindo as miserias d&#x27;este mundo.<br/> Apraz-te a idéa? Vamos, meu poeta,<br/> Em que estás a pensar?</p>",
+    "<h2 id=\"p527\">O POETA</h2>",
+    "<p id=\"p528\">Numa aventura.</p>",
+    "<h2 id=\"p529\">A MUSA</h2>",
+    "<p id=\"p530\">Não se póde contar?</p>",
+    "<h2 id=\"p531\">O POETA</h2>",
+    "<p id=\"p532\">De certo póde.</p>",
+    "<h2 id=\"p533\">A MUSA</h2>",
+    "<p id=\"p534\">Nesse caso aproxima-te do lume,<br/> Accende este charuto, e principia.</p>",
+    "<h2 id=\"p535\">O POETA</h2>",
+    "<p id=\"p536\">Ha dois annos, um dia, ou mais exacto,<br/> Uma noite em que a lua resvalava<br/> No firmamento azul, em que os modilhos<br/> Do inspirado cantor da primavera<br/> D&#x27;entre a balseira em flor se desprendiam,<br/> Achava-me aspirando a branda aragem<br/> Sentado no portal de uma vivenda<br/> Da modesta apparencia, e collocada<br/> Num sitio encantador. Naquella noite,<br/> De que me hei de lembrar eternamente,<br/> Tinham vindo esperar-me de emboscada<br/> Alguns contrabandistas do parnazo,<br/> D&#x27;entre os quaes destacava a face lívida<br/> De certo esguio e pesaroso vate<br/> Que te inspira notavel sympathia.<br/> Fugi! elles ficaram declamando<br/> As primeiras estrophes de uma nenia!</p>",
+    "<p id=\"p537\">Vinha rompendo abril: como já disse,<br/> Sereno estava o ceo, doce a bafagem,<br/> E a rosa, a favorita, a bella noiva,<br/> Por quem o rouxinol desde a alvorada<br/> Solta a voz em prodigios de harmonia,<br/> Corando abria o pudibundo seio<br/> Aos doces carmes do adorado amante.</p>",
+    "<p id=\"p538\">Passado pouco tempo esta cabeça<br/> Começára a enredar-se em mil chimeras.<br/> De repente uma voz sonora e fresca<br/> Chegara ao meu ouvido. Era tão simples,<br/> Tão suave, tão meiga a melodia,<br/> Tão infantil a voz! Voltei os olhos,<br/> E descobri um vulto na janella.<br/> Que figura ideal! alta, mas fragil,<br/> Como hastesinha de um arbusto novo.<br/> A innocencia e virtude respiravam<br/> Naquelle rosto candido e formoso.<br/> Numa das mãos firmada a face tímida,<br/> E na outra a madeixa loira escura<br/> Que vinha em pittoresco desalinho<br/> Espargir-se nos hombros de alabastro.</p>",
+    "<p id=\"p539\">Como o cantor da selva que inspirado<br/> Improvisava no florido bosque,<br/> Cantava ella tambem; ave innocente,<br/> Juntava mais um trilo ao hymno eterno,<br/> Que aos pés de Deus a natureza erguia.<br/> Oh! quão feliz seria quem no mundo<br/> Alcançasse as primicias d&#x27;aquella alma!<br/> Lembrei-me de as colher, e decidi-me<br/> A apparecer-lhe no seguinte dia.<br/> Com effeito assim fiz.</p>",
+    "<p id=\"p540\">Era sol posto:<br/> Cançada de correr pela campina,<br/> Tinha vindo sentar-se pensativa<br/> Nos degraus de uma cruz que se elevava<br/> No adro estreito de modesta ermida.<br/> Chegava emfim ess&#x27;hora em que saudosa<br/> A mente se dilata em magos sonhos;<br/> Hora em que alma absorta em gostos intimos<br/> Perde a consciencia do exterior da vida.<br/> Diversas nuvemsinhas esmaltavam<br/> Para o lado do poente o firmamento.<br/> O bronze deu signal d&#x27;<em>Ave-Maria</em>.<br/> Ella ergueu-se, e depois, firmando os joelhos<br/> Sobre os degraus da cruz, soltou dos labios<br/> A singela oração; passado instantes,<br/> A pomba estremeceu, mas de alegria.<br/> A viva chamma de amoroso affecto<br/> Brilhou no puro azul d&#x27;aquelles olhos,<br/> Quando nos meus attentos se fitaram;<br/> E um sorriso de angelica ternura<br/> Entreabrira os seus labios purpurinos.<br/> Eu peguei-lhe nas mãos alvas de neve,<br/> Que estremeciam apertando as minhas,<br/> E pronunciei mansinho estas palavras:</p>",
+    "<p id=\"p541\">—«Sim, sou eu, que tu tens visto,<br/> Tanta vez naquelles sonhos<br/> Bellos, candidos, risonhos,<br/> Da tua idade infantil.<br/> És minha. Sou teu. A vida<br/> Para nós vai ser agora<br/> Mais alegre do que a aurora,<br/> Mais florída do que Abril!</p>",
+    "<p id=\"p542\">Oh! que longas confidencias<br/> Nos esperam nestes prados!<br/> Que dias tão descuidados!<br/> Que instantes de tanto amor!<br/> Buscando ao crescer do dia<br/> Entre o bosque a sombra densa,<br/> Sentindo a alegria immensa<br/> Do sol, do campo e da flor!</p>",
+    "<p id=\"p543\">És minha: do ceo proveiu<br/> O poder que a ti me prende,<br/> Mas diverso fogo accende<br/> O teu e meu coração:<br/> Tu no mundo és a innocencia,<br/> Eu sou na terra a poesia;<br/> Tu dás-me a tua alegria,<br/> Eu dou-te a minha paixão!</p>",
+    "<p id=\"p544\">Dou-te as sombras da tristeza<br/> Que acertam sobre teu rosto,<br/> Como as sombras do sol posto<br/> Na rosa agreste do val.<br/> Recebes num meigo abraço<br/> Meu profundo sentimento,<br/> E dás-me o contentamento<br/> Do teu seio virginal.»—</p>",
+    "<p id=\"p545\">Indisivel prazer brilhou nas faces<br/> Da ingenua virgem, quando ouviu as fallas<br/> Que ancioso proferi, e com ternura<br/> Disse, cravando em mim seus olhos bellos:</p>",
+    "<p id=\"p546\">—«Orphã de paes, só tenho neste mundo<br/> Apenas uma irmã; nós habitamos<br/> Naquella casa que d&#x27;aqui se avista<br/> Entre a verdura d&#x27;esse val ameno.<br/> Já mil vezes em sonhos encantados<br/> Eu ouvi tua voz, vi tua imagem.<br/> Agora emfim és meu e para sempre.<br/> Não é verdade? dize.»—perguntava<br/> Com extremo, firmando-se ao meu braço.</p>",
+    "<p id=\"p547\">Os pallidos clarões do astro saudoso<br/> Despontavam no ceo; por entre as ramas<br/> A aragem susurrava brandamente,<br/> E o rouxinol occulto nas balseiras<br/> Soltava algumas rapidas volatas,<br/> Experimentando a voz que dentro em pouco<br/> Iria improvisar o hymno da noite.<br/> Caminhámos ao longo da alameda<br/> Que terminava em frente da vivenda<br/> Onde Lelia (era este o nome d&#x27;ella)<br/> Passára os dias da ditosa infancia.<br/> Á entrada do portal dei de repente<br/> Com a vista no pallido semblante<br/> De uma bella mulher. Cumprimentei-a.<br/> Ergueu-se e veiu a nós sorrindo alegre.</p>",
+    "<p id=\"p548\">—«É Julia, minha irmã»—me disse Lelia.<br/> Segundei um rasgado cumprimento,<br/> A que ella respondeu com a gentileza<br/> De uma senhora de elevada classe.<br/> Convidou-me a subir, eu dei-lhe o braço,<br/> E acceitei promptamente este convite,<br/> No que fiz um chapado disparate!</p>",
+    "<p id=\"p549\">«Tibia luz, temperada para amantes,»<br/> Illuminava uma pequena sala,<br/> Onde o luxo e bom gosto respiravam.<br/> Em primeiro logar é necessario<br/> Que eu te faça um retrato a largos traços<br/> (Como agora se diz) da encantadora<br/> E provocante dona d&#x27;essa casa,</p>",
+    "<p id=\"p550\">Era alta, sorriso malicioso,<br/> Boca fresca, e vermelha como a rosa,<br/> (É velha a imagem mas é sempre boa!)<br/> Cabello basto, fino, muito escuro,<br/> Olhos da mesma cor, e quasi sempre<br/> Por doce morbidez meio cerrados.<br/> Quando porém ás vezes dardejavam<br/> Por entre a negra sombra das pestanas<br/> Um só raio da luz que os inflammava...<br/> Ai d&#x27;aquelle que ousava descuidado<br/> Mirar de leve essa traidora chamma!</p>",
+    "<p id=\"p551\">Que te direi do pé pequeno e curvo,<br/> Que na estreita prisão de uma botinha<br/> De setim preto estava clausurado?<br/> Não sei; mas sei que ao vel-o me esquecêra<br/> A poesia da lua e das estrellas,<br/> Do Tejo de cristal, da mansa brisa,<br/> De tudo o mais que tenho por mil vezes,<br/> Estafado em mau verso e peior prosa,<br/> Para só contemplar os mil encantos,<br/> Que tinha aquelle pé!</p>",
+    "<p id=\"p552\">E a pobre Lelia,<br/> A meiga apparição que nos meus braços<br/> Tinha vindo entregar-se sem receio,<br/> Onde estava? calada e pensativa,<br/> Contemplando o meu rosto, onde subia<br/> O sangue accezo em ondas de desejos.</p>",
+    "<p id=\"p553\">Em presença d&#x27;aquella peccadora,<br/> Esqueceu-me de todo o sentimento<br/> Que me inspirára o anjo de innocencia.<br/> Sou poeta; bem sabes que os poetas<br/> Não são de certo os entes mais constantes!<br/> Depois a essa mulher!... Oh! quem no mundo<br/> Podera resistir? Se nesse instante<br/> A visses no <em>fauteuil</em> reclinada!<br/> O vestido entre <em>roxo e cor de rosa</em>,<br/> Apesar da invasão das <em>crinolines</em>,<br/> Deixava perceber divinas fórmas.<br/> No cabello uma rosa perfumada,<br/> E no turgido seio, que ondulava<br/> Atravez da finissima cambraia,<br/> Viçoso ramo de singelas flores.</p>",
+    "<p id=\"p554\">Ella viu a impressão que produzira<br/> No pobre peccador que a contemplava,<br/> E descerrando a boca num sorriso<br/> Quiz fallar, mas a voz morreu nos labios,<br/> E a eloquencia do olhar disse-me tudo.</p>",
+    "<p id=\"p555\">Pouco a pouco nas faces desmaiadas<br/> Se accendêra o rubor; nos olhos negros<br/> Scintillou por instantes uma lagrima,<br/> «Precursora de languido deliquio».<br/> Meiga, sonora então, como seria<br/> A voz do archanjo que descesse á terra,<br/> Junto a mim murmurou a voz de Lelia:</p>",
+    "<p id=\"p556\">—«Vou deixar-te; amanhã, no mesmo sitio,<br/> Á mesma hora, de novo nos veremos;<br/> Vou resar a oração que me ensinára,<br/> Minha mãe quando eu era pequenina.<br/> Vou resal-a por ti!»—Oh! por instincto;<br/> A innocencia fugia do peccado.<br/> Quiz seguil-a tambem, mas por encanto,<br/> Por encanto fatal, senti-me preso<br/> Ao supremo poder d&#x27;aquelles olhos<br/> Que nos meus se reviam com ternura.</p>",
+    "<p id=\"p557\">De novo aquelle pé que me perdera,<br/> Se firmou num pequeno tamborete,<br/> E d&#x27;essa vez deixando a descuberto,<br/> Um fragmento de perna, que faria<br/> Morrer de desespero uma andaluza.</p>",
+    "<p id=\"p558\">Esvaeceu-se então completamente<br/> A meus olhos o anjo da candura,<br/> Das commoções divinas, da virtude,<br/> E achei-me só, perdido, face a face<br/> Ante o demonio das paixões terrestres!<br/> Dei-lhe a mão, e senti num paroxismo<br/> De desejo e de amor fugir a vida.</p>",
+    "<p id=\"p559\">Quando a razão voltou, como o murmurio<br/> Da fresca viração da primavera,<br/> O sopro perfumado de seus labios<br/> Vinha affagar-me docemente a fronte.<br/> Os anneis do cabello ondado e negro,<br/> Espargindo-se, avaros procuravam<br/> Occultar-me da vista aquelle seio!<br/> Impaciente os affasto devorando,<br/> Num beijo, em mil, um mundo de delicias!<br/> Oh! como então no peito me pulava<br/> O coração vaidoso e triumphante!</p>",
+    "<p id=\"p560\">No languido quebranto que succede<br/> Ao febril desvario dos sentidos,<br/> Julia estava a meu lado; amortecida,<br/> Por entre densa rama das pestanas,<br/> Partia a luz das languidas pupillas.<br/> Desmaiára de amor a rosa esplendida,<br/> E voltava de novo áquella face,<br/> A pallidez do lyrio das campinas.</p>",
+    "<p id=\"p561\">Abatida e indolente, erguêra a fronte;<br/> Caminhámos os dois para a janella:<br/> Os primeiros clarões da madrugada,<br/> Vinham rompendo já no firmamento.<br/> Chegava emfim a hora, era forçoso<br/> Dizer adeus á seductora imagem!</p>",
+    "<h2 id=\"p562\">II</h2>",
+    "<p id=\"p563\">...................................<br/> ...................................<br/> ...................................<br/> Casta filha do ceo, pura innocencia,<br/> Como o sorriso alegre de teus labios<br/> Me torna aos dias da ditosa infancia,<br/> E me faz existir algumas horas<br/> No doce enlevo de passados sonhos!</p>",
+    "<p id=\"p564\">Quantas vezes porém ao ver-te, ó rosa,<br/> Nas agruras da terra, eu te contemplo<br/> Com viva compaixão! Tão facilmente<br/> Se evapora o perfume de teu seio,<br/> Se perde o viço de teu meigo rosto!<br/> Caes subito no chão pallida e triste!<br/> E porque? porque o sopro envenenado<br/> Do mundo te crestou. Alheia ao crime,<br/> És fulminadada pelos crimes de outros!</p>",
+    "<p id=\"p565\">Eram estes, ó musa, os pensamentos<br/> Que vinham em tropel ao meu espirito,<br/> Quando estava disposto a dirigir-me<br/> Ao sitio que na vesp&#x27;ra me indicára<br/> A ingenua irmã da tentadora Julia.<br/> Começava a morder-me na consciencia<br/> O remorso de haver atraiçoado<br/> Aquelle anjo de amor e de candura.<br/> Nisto sinto parar um trem á porta;<br/> Olho, e vejo saltar de uma caleche,<br/> Elegante e veloz como a gazella,<br/> A minha irresistivel peccadora.<br/> Quantos protestos até&#x27;li fizera,<br/> Só com sentir-lhe a voz se evaporaram!<br/> Corro á porta, ella sóbe, e com ternura<br/> Aos meus tremulos braços se arremeça:</p>",
+    "<p id=\"p566\">—«Tardavas tanto!... as horas d&#x27;este dia<br/> Não terminavam nunca!... vim buscar-te;<br/> Perdoa se fiz mal; mas o desejo<br/> De te ver e abraçar era tão forte...<br/> Vamos dar um passeio pelo campo,<br/> E depois... serás meu, e eu serei tua!»—</p>",
+    "<p id=\"p567\">Terminado este rapido discurso,<br/> Mas cabal, eloquente, e peremptorio,<br/> Peguei no meu chapeo, e em continente<br/> Descemos e partimos na caleche.<br/> Não podes duvidar que possuia<br/> A mais commoda amante d&#x27;este mundo.</p>",
+    "<p id=\"p568\">Quando o carro passou pelo Chiado,<br/> Mais de vinte lunetas se assestaram<br/> A um tempo sobre nós; e é bem provavel<br/> Que mais de vinte bocas honradoras<br/> Me ficassem na sombra remordendo;<br/> Tanto melhor; é bom ser invejado.</p>",
+    "<p id=\"p569\">Oh! que tarde de Abril! O sol, baixando,<br/> Illuminava de clarões suaves<br/> O firmamento azul; nos verdes prados<br/> A flor estremecendo de alegria<br/> Aos doces beijos da travessa aragem,<br/> Como offrenda enviava ao ceo propicio<br/> A pura essencia do virgineo seio.</p>",
+    "<p id=\"p570\">Scintillava o prazer nos olhos negros<br/> Da mulher que apesar de peccadora<br/> Era bella, oh! tão bella como os anjos<br/> Que o tentador Satan despenha ao mundo!<br/> Formosuras fataes qu&#x27;inda conservam<br/> Na fórma o que é do ceo para illudir-nos!</p>",
+    "<p id=\"p571\">Ai de nós se encarâmos descuidados<br/> A morbida expressão de certas frontes,<br/> Onde a candura nos occulta o crime!</p>",
+    "<p id=\"p572\">Alva era a face da elegante Julia;<br/> Vivo o rubor que lhe animava os labios;<br/> Adoravel a tinta fugitiva<br/> Que lhe tocava levemente as palpebras;<br/> Muda a boca; no olhar toda a eloquencia!</p>",
+    "<p id=\"p573\">Entrámos na allameda. Era sol posto.<br/> Ao chegarmos á porta, appareceu-me<br/> Um personagem que d&#x27;ali saía,<br/> Baixo, gordo, roliço, impertigado,<br/> Sorriso de barão, cara opulenta,<br/> E ar de um homem contente de si proprio.</p>",
+    "<p id=\"p574\">—«É de certo barão ou brasileiro.»—<br/> —«Brasileiro e barão»—disse-me Julia.<br/> —«Visita d&#x27;esta casa ha muito tempo?»—<br/> —«Ha muito tempo sim»—respondeu ella<br/> Com certa hesitação—«Não lhe fallaste?»—<br/> —«Felizmente escapei de tal desgraça!»—</p>",
+    "<p id=\"p575\">Subi; cheguei á sala; ella deixou-me<br/> Por algum tempo só junto á janella.<br/> Sentei-me a respirar o vivo aroma<br/> Da fresca viração da noite amena.<br/> Mudára tudo em mim completamente:<br/> Resfriára-se o fogo dos desejos,<br/> E o sentimento despontava n&#x27;alma!</p>",
+    "<p id=\"p576\">Vaporosa, ideal, dentro de pouco<br/> A meus olhos surgíra uma figura<br/> Cuja forma gentil me arrebatava!<br/> No purissimo azul dos olhos castos,<br/> Tremiam, scintillando, algumas lagrimas;<br/> O sorriso, gelado á flor dos labios,<br/> Como gela o sorriso da virtude<br/> Quando pára assustada ante o peccado.<br/> Tirando a corôa de virgineas flores,<br/> Que lhe cingia a fronte immaculada,<br/> Olhára para mim! Oh! Deus supremo!<br/> A expressão d&#x27;esse olhar era a do anjo<br/> Ao contemplar um infeliz na terra!<br/> Depois, soltando a voz, estas palavras<br/> Com doçura e tristeza proferíra:</p>",
+    "<p id=\"p577\">—«Parto, e deixo-te no mundo!<br/> Fujo, timida innocencia,<br/> Ouvindo o rumor profundo<br/> D&#x27;esta agitada existencia!</p>",
+    "<p id=\"p578\">Vi-te um dia; era na hora<br/> Em que a briza é mais saudosa,<br/> Em que a luz do sol descora,<br/> E dá mais perfume a rosa!</p>",
+    "<p id=\"p579\">Est&#x27;alma toda candura,<br/> Á tua alma se rendia;<br/> E com que immensa ternura<br/> Os teus protestos ouvia!</p>",
+    "<p id=\"p580\">Protestos de um coração<br/> Que sem susto, e sem tremor,<br/> Respondia co&#x27;a traição<br/> Ás provas do meu amor!</p>",
+    "<p id=\"p581\">A grinalda qui&#x27;inda vês<br/> Nesta fronte desbotada,<br/> Vai cair-te em breve aos pés,<br/> Mas vai cair desfolhada!</p>",
+    "<p id=\"p582\">Na minha ingenua innocencia,<br/> Aspiro tambem ao ceo,<br/> Como aspira a grata essencia<br/> Da flor que no val nasceu!</p>",
+    "<p id=\"p583\">Fragil flor que em pura aurora,<br/> Vendo o sol sorrindo, amou;<br/> Mas d&#x27;esse amor numa hora<br/> O vivo fogo a matou!»—</p>",
+    "<p id=\"p584\">A voz emmudeceu. O olhar sereno<br/> Sobre mim se cravou com mais ternura!<br/> Era Lelia, ou seria a imagem d&#x27;ella<br/> Que eu tinha ante meus olhos deslumbrados?<br/> Tudo era incerto e vago no meu animo,<br/> Como é vaga a impressão d&#x27;um bello sonho!<br/> Aureola de luz resplandecente<br/> Veiu então inundar aquella fronte.<br/> Reconheci emfim, oh! era Lelia,<br/> Que desprendêra a voz, que proferíra<br/> Com tão profundo affecto aquellas fallas!<br/> A seus pés nesse instante allucinado<br/> Num extasi de amor me precipito,<br/> Repetindo anhelante estas palavras:</p>",
+    "<p id=\"p585\">—«Resurge outra vez das sombras<br/> Da tristeza em que vivia<br/> Est&#x27;alma, é toda alegria,<br/> Volve á tua alma infantil.<br/> És minha. Sou teu. A vida<br/> Para nós vai ser agora<br/> Mais risonha do que a aurora,<br/> Mais florída do que abril!</p>",
+    "<p id=\"p586\">Oh! se um dia, desvairado,<br/> Ouzei trair-te, innocente,<br/> Como o remorço pungente<br/> Te veiu depois vingar!<br/> Como agora, arrependido,<br/> O meu coração procura<br/> Dar-te emfim quanta ventura,<br/> Quanto amor se pode dar!»—</p>",
+    "<p id=\"p587\">Nesse momento uma infernal risada<br/> Me fez estremecer. Subito acordo<br/> Da suave impressão do mago sonho,<br/> E que vejo ante mim?! uma figura<br/> Ironica e fatal! Era o Diabo!<br/> Tranzido de terror em vão procuro<br/> Meus olhos desviar d&#x27;aquelles olhos,<br/> Cuja sinistra luz me fascinava!<br/> Suspendendo na mão livida e fria<br/> A mesma c&#x27;roa de virginias flores,<br/> Que eu tinha visto na graciosa fronte<br/> Da celeste visão que me encantára,<br/> Disse emfim com satanica ironia:<br/> —«Olha: é esta a grinalda immaculada,<br/> Da tua ingenua e seductora Lelia!<br/> Agora, aqui a tens; custou cem libras,<br/> Não ha muito, ao rotundo brasileiro<br/> Que viste á porta d&#x27;esta nobre casa!<br/> Julia commigo contractára a venda.<br/> Se vens mais cedo um&#x27;hora inda podias<br/> Das garras do falcão salvar a pomba!»—</p>",
+    "<p id=\"p588\">Não ouvi nada mais: tinha perdido<br/> A consciencia da vida nesse instante!</p>",
+    "<p id=\"p589\">Quando, e como acordei d&#x27;aquelle estado,<br/> Não t&#x27;o posso dizer; sei que a meus olhos<br/> O espirito infernal se convertêra<br/> Na figura gentil de um bello moço<br/> Alto, airoso, elegante, e delicado.<br/> —«Olha bem para mim, tornou sorrindo;<br/> Inda te inspira horror o meu aspecto?<br/> Já vês, meu caro amigo, que o Demonio<br/> Não é sempre tão feio como o pintam.»—<br/> —«<em>Vade retro Satan</em>»—disse eu, buscando<br/> Uma pequena cruz que havia muito<br/> Costumava trazer pendente ao peito,<br/> E já forte de mim ia mostral-a,<br/> Quando, oh Deus! me lembrei que nessa tarde<br/> A mão fallaz de Julia m&#x27;a roubára.<br/> Puz os olhos no chão desalentados;<br/> O remorso cruel naquelle instante<br/> A turvada consciencia me pungia!<br/> —«Deixa escrupulos vãos, pobre poeta!<br/> Olha em roda dos teus, encara o mundo,<br/> Como o deve encarar quem tem bom senso.</p>",
+    "<p id=\"p590\">Eu cheguei de Paris, e tinha medo<br/> De perder o meu tempo nesta terra;<br/> Mas, ah! que me enganei! tenho comprado<br/> Um par de figurões quasi de graça!<br/> Cantas a rosa, o nardo, a madre-silva,<br/> Nunca tens um real, ó desgraçado!<br/> Não faças versos mais; faze politica;<br/> Improvisa um jornal; morde, abespinha,<br/> Sem consciencia e sem dó, a honra alheia!<br/> Hoje quiz apalpar a culta imprensa,<br/> Famosa instituição que me tem dado<br/> Ha tempos para cá milhares d&#x27;almas.<br/> Entre um grupo de illustres publicistas,<br/> Quasi todos catões, foi-me indicado<br/> O primeiro catão dos nossos dias.<br/> Uma palavra só fôra bastante<br/> Para tudo explicar entre nós ambos.<br/> Homem da situação, ou mais exacto,<br/> Homem das situações, sabe de quanto<br/> Se agita em torno a si nesta republica.<br/> O que mais me espantou foi que no mundo<br/> Podesse haver mortal tão venturoso!<br/> Pasmam todos ao vêr o que elle come<br/> Desde a meza do opr&#x27;ario á meza opipara,<br/> De opulento negreiro ou potentado<br/> De mais alto valor se acaso existe!<br/> Póde zumbir a inveja em volta d&#x27;elle,<br/> Morder-lhe a fama a cavilosa intriga,<br/> Exaltado rugir o odio implacavel,<br/> Nada d&#x27;isto consegue perturbal-o,<br/> Nem cortar-lhe o seu acto digestivo!<br/> É nedio, é luzidiu, é recebondo,<br/> Como um gallo capão! Perdoa a imagem.<br/> Crava os olhos attentos neste exemplo<br/> De solida moral; segue as pizadas<br/> Deste egrejeo varão, e eu te asseguro<br/> Que has de em breve alcançar um nome illustre.<br/> Tudo agora me corre ás maravilhas;<br/> Nunca pensei que em terra tão pequena<br/> Se podessem fazer tão bons negocios.<br/> Hoje fui contratar com certa empreza<br/> De um moderno jornal que se atirava,<br/> Como lobo esfaimado, ao ministerio.<br/> Era o mimo, era a flor, era o portento<br/> Da incorrupta e briosa mocidade!<br/> Essa, comprei-a então por attacado;<br/> Escaparam só dois, pobres diabos,<br/> Que nunca hão de passar da cepa torta!<br/> Que dia tão feliz! a toda a pressa<br/> Fui depois assistir ao desembarque<br/> De um nobre titular, victima imbelle,<br/> Do veneno infernal da torpe inveja.<br/> O honrado cidadão vinha entregar-se<br/> Nas mãos severas da imparcial justiça.<br/> Fazia gosto vêr a comitiva<br/> Dos invictos heroes que o circundavam.<br/> Algum ranço burguez inda entre dentes<br/> Se atrevêra a dizer que não passava<br/> De um cadímo ladrão o illustre conde;<br/> E se eu não chego a tempo, era filado<br/> Quando saltasse ao caes por quatro guitas.<br/> Vê tu pois quanto póde o meu imperio!<br/> Com raras excepções, a livre imprensa<br/> Não soltou nem sequer uma palavra!</p>",
+    "<p id=\"p591\">É tempo de voltar á bella Julia:<br/> Esta linda mulher era beata<br/> Da esplendida edicção que existe agora.<br/> Encontrei-a uma vez num dia santo<br/> De grande devoção, quando acabava<br/> De pôr aos pés de um padre os seus peccados.<br/> Lelia vinha a seu lado; o porte ingenuo,<br/> A singela espressão d&#x27;esta innocente,<br/> Soprou-me o fogo de infernaes desejos.<br/> Como vês, é distincto o meu aspecto,<br/> E apesar do terror que ao mundo inspiro,<br/> Muitas mulheres ha que intimamente<br/> Se agradam mais de mim que dos janotas.<br/> Oh! que austeras virtudes nesse dia<br/> Me caíram nas mãos! Lelia, embebida<br/> Nas suas orações, passou, cravando<br/> Com modestia no chão os olhos bellos.<br/> Não fez reparo em mim; mais forte ainda,<br/> Me ficára a vaidade remordendo.<br/> Lembrei-me então da irmã como instrumento<br/> Para alcançar o fim que ambicionava.<br/> Por entre o raro veo que lhe encobria<br/> O rosto seductor, de espaço a espaço<br/> Se viam scintillar os olhos negros<br/> Com mais fogo e mais luz do que as estrellas<br/> Quando as nuvens do ceo se rarefazem.<br/> (A imagem é vulgar, porém confessa<br/> Que tu proprio tens feito outras peores.)<br/> Ella olhou para mim, aproximei-me,<br/> Fallei-lhe e respondeu. Na mesma tarde<br/> Perfeito accôrdo havia entre nós ambos.<br/> Precisava ostentar-lhe á luz do mundo<br/> O esplendido poder dos seus encantos.<br/> Tudo pois lhe alcancei: casa opulenta,<br/> Joias, vestidos, trens apparatosos,<br/> Quanto emfim dá realce á formosura,<br/> Lhe augmenta a seducção e a faz mais bella.<br/> Nada d&#x27;isto porém causára effeito<br/> No joven coração da casta Lelia.<br/> Olhava para a irmã como assustada,<br/> Quando a via ostentar tanta grandeza.<br/> Por mil vezes tentei ver se podia<br/> Aproximar-me d&#x27;ella; era impossivel.<br/> Adivinhas porque? trazia ao peito<br/> Pendente a cruz que a mãe lhe havia dado<br/> Pouco antes de soltar o extremo alento.<br/> Quando na flor da vida e da innocencia<br/> Vejo a meu lado encauta formosura,<br/> Oh! como sou feliz!—ninguem no mundo<br/> Presa tanto como eu uma alma ingenua,<br/> Mas é para a perder! Desculpa ao menos<br/> Em nome da franqueza este teu servo.</p>",
+    "<p id=\"p592\">Um sacerdote ancião que alem habita,<br/> Naquella ermida que d&#x27;aqui se avista,<br/> Teima em não m&#x27;a deixar; tu só podias<br/> Ajudar-me a vencer nesta batalha.<br/> Inda ha pouco menti quando te disse<br/> Ser tarde já para salvar a pomba.<br/> É tempo ainda, oh! vae! Colhe as primicias<br/> D&#x27;aquelle coração que te idolatra.<br/> Tudo é luz, seducção, amor, encanto,<br/> Na voz, no olhar, na languida ternura<br/> Da rosa virginal que tu despresas!<br/> Anhelantes te esperam já seus labios,<br/> O seu peito infantil por ti suspira,<br/> No ouvido sente a voz dos teus protestos,<br/> O subito rubor lhe affronta as faces!<br/> Não a vês hesitar, tremer, fugir-te,<br/> Acercar-se outra vez, sorrir a furto,<br/> Escondendo nas mãos a fronte bella?<br/> De novo inda luctar, mas já sem forças<br/> Caír por fim num languido deliquio?<br/> Oh! corre a ser feliz nos braços d&#x27;ella!»—<br/> Um momento depois d&#x27;estas palavras,<br/> Em doce consonancia extranhas vozes<br/> De improviso romperam neste canto:</p>",
+    "<p id=\"p593\">—«Seja a breve passagem da vida<br/> Uma serie de ardentes delirios;<br/> Quem procura colher os martyrios<br/> Quando existem as rosas em flor?</p>",
+    "<p id=\"p594\">Venturosos ergâmos as taças<br/> Onde brilha o licor purpurino,<br/> E soltemos as vozes num hymno<br/> Consagrado aos deleites do amor!</p>",
+    "<p id=\"p595\">Vem poeta: as tristezas do mundo<br/> Não comprimem jámais nossas almas;<br/> Nós cercâmos de flórdais palmas<br/> A existencia votada ao prazer!</p>",
+    "<p id=\"p596\">O que importa que a noite succeda<br/> Aos sorrisos do astro diurno?<br/> Para nós o seu manto nocturno<br/> Mil delicias nos torna a trazer!»—</p>",
+    "<p id=\"p597\">Apossou-se de mim o immundo espirito.<br/> —«Sou teu, ó tentador, emfim lhe disse;<br/> Ao teu fatal poder entrego est&#x27;alma!<br/> Dize, dize, onde está essa que eu vejo,<br/> Mas que procuro em vão cingir nos braços!»—<br/> —«Onde está? vais sabel-o, e num momento<br/> A seus pés cairás ebrio de gosto!»—</p>",
+    "<p id=\"p598\">Ao secreto aposento onde jazia<br/> A virgem dos meus sonhos, me dirige<br/> O torpe embaidor. Entro em delirio,<br/> E ardendo em chammas de brutaes desejos,<br/> No casto ninho onde vivia a pomba!<br/> De repente uma luz serena e branda<br/> Veiu alegrar as trevas da minh&#x27;alma.<br/> Outra vez á razão volto, e que vejo!<br/> Ante mim venerando sacerdote,<br/> Pondo-me ao peito a cruz que nessa tarde<br/> A enganadora Julia me roubára.<br/> Lelia, a seu lado, com as mãos erguidas,<br/> E os olhos postos no sagrado emblema,<br/> Estas doces palavras me dizia:</p>",
+    "<p id=\"p599\">—«Deixou-te o negro espirito!<br/> Feliz de novo agora,<br/> Sorri tua alma em extasi<br/> Ao ver a pura aurora,<br/> Da qual sómente é nuncia<br/> Na terra a humilde cruz!<br/> Só ella, eterno simbolo<br/> De amor e de piedade,<br/> Brilha no mundo esplendida,<br/> E diz á humanidade:<br/> Surge das trevas lugubres;<br/> Ascende á etherea luz!</p>",
+    "<p id=\"p600\">Só ella quando rapida<br/> A morte nos alcança,<br/> Diffunde em nossos animos<br/> O lume da esperança,<br/> Que nos descobre a patria<br/> Da gloria perennal!</p>",
+    "<p id=\"p601\">Perde a tristeza o tumulo;<br/> O sepulcral cipreste,<br/> Deixando o aspecto funebre,<br/> De flores se reveste!<br/> Soam divinos canticos<br/> Em coro angelical!</p>",
+    "<p id=\"p602\">Oh! quem podéra pintar<br/> A expressão que nesse instante<br/> Tinha o candido semblante<br/> Do meu anjo tutelar!</p>",
+    "<p id=\"p603\">Como a pomba da arca santa<br/> Que um dia á terra desceu,<br/> Vinha dizer-me: Acabaram<br/> As tempestades do ceo!</p>",
+    "<p id=\"p604\">Deixa o mundo, antro medonho<br/> Onde sómente fulgura<br/> Nas curtas horas de um sonho<br/> A branda luz da ventura!</p>",
+    "<p id=\"p605\">Verás a meu lado agora<br/> Sorrir eternos amores,<br/> Como sorriem as flores,<br/> Á luz da punicia aurora!»—</p>",
+    "<p id=\"p606\">Julguei-me nesse instante transportado<br/> Á mansão do Senhor. Caindo em extasi,<br/> Disse, rompendo em delicioso pranto:</p>",
+    "<p id=\"p607\">—«Em nome d&#x27;esta cruz, ó doce imagem,<br/> Jura que para sempre has de ser minha.»—<br/> —«Juro»—disse ella então. Nesse momento<br/> Aproximou-se a nós o sacerdote,<br/> Cuja fronte senil resplendecia<br/> Co&#x27;a luz celeste que illumina o justo;<br/> E unindo as nossas mãos, com voz solemne<br/> A sacrosanta benção proferíra!</p>",
+    "<p id=\"p608\">Aqui termina, ó musa, a minha historia.<br/> Acordei do meu sonho, e depois d&#x27;elle<br/> Tenho visto o demonio algumas vezes;<br/> Não menos vezes a traidora Julia;<br/> Porem Lelia, a gentil graciosa virgem,<br/> A predilecta noiva da minh&#x27;alma,<br/> Essa apenas em sonhos me apparece!</p>",
+    "<p id=\"p609\">Maio de 1862.</p>",
+    "<h2 id=\"p610\">XLVII</h2>",
+    "<h2 id=\"p611\">HYMNO DA INFANCIA DESVALIDA</h2>",
+    "<p id=\"p612\">Desherdados no berço de heranças,<br/> Desvalidos dos braços de mãe,<br/> Quem nos cérca o viver de esperanças,<br/> Nos educa, nos veste, e mantem?</p>",
+    "<h2 id=\"p613\">CORO</h2>",
+    "<p id=\"p614\">O Bom Deus que proteje a innocencia,<br/> De quem são nossos cantos de amor;<br/> Desherdada é sómente a existencia,<br/> Do infeliz que descrê do Senhor!</p>",
+    "<p id=\"p615\">Onde o bem? Onde o mal? nós no mundo<br/> Como iremos a vida encontrar?<br/> Neste valle enredado e profundo<br/> Quem nos ha de o caminho apontar?</p>",
+    "<p id=\"p616\">O Bom Deus que proteje a innocencia,<br/> De quem são nossos cantos de amor;<br/> Desherdada é sómente a existencia,<br/> Do infeliz que descrê do Senhor!</p>",
+    "<p id=\"p617\">Quem virá ser-nos pae na orphandade?<br/> Consolar nossos dias de dor?<br/> Circundar-nos depois noutra edade,<br/> De delicias, de sonhos, de amor?</p>",
+    "<p id=\"p618\">O Bom Deus que proteje a innocencia,<br/> De quem são nossos cantos de amor;<br/> Desherdada é sómente a existencia,<br/> Do infeliz que descrê do Senhor!</p>",
+    "<p id=\"p619\">Dos thesouros de affecto que encerra<br/> Entre vós maternal coração,<br/> Quem vos faz a nós orphãos na terra,<br/> Repartir d&#x27;esse affecto um quinhão?</p>",
+    "<p id=\"p620\">O bom Deus que proteje a innocencia,<br/> De quem são nossos cantos de amor;<br/> Desherdada é sómente a existencia,<br/> Do infeliz que descrê do Senhor!</p>",
+    "<p id=\"p621\">E esse affecto ideal que illumina<br/> O existir de um reflexo do ceo,<br/> Que a soffrer e que a amar nos ensina,<br/> Quem no peito materno o accendeu?</p>",
+    "<p id=\"p622\">O Bom Deus que proteje a innocencia,<br/> De quem são nossos cantos de amor;<br/> Desherdada é sómente a existencia,<br/> Do infeliz que descrê do Senhor!</p>",
+    "<p id=\"p623\">Mas nós crêmos, sentimos, amâmos,<br/> A Deus grande na terra e nos ceos,<br/> E do intimo da alma exclamâmos:<br/> Gloria a Deus! Gloria a Deus! Gloria a Deus!</p>",
+    "<p id=\"p624\">1850.</p>",
+    "<h2 id=\"p625\">XLVIII</h2>",
+    "<h2 id=\"p626\">GRATIDÃO E SAUDADE</h2>",
+    "<h2 id=\"p627\">(Recitada no Theatro)</h2>",
+    "<p id=\"p628\">De candidos sonhos, de luz, e de flores,<br/> Cercada a existencia começa a sorrir;<br/> Alegre o presente nos falla de amores,<br/> De amores nos falla brilhante o porvir!</p>",
+    "<p id=\"p629\">Depois no horisonte sereno, e risonho,<br/> Carregam-se as sombras, perturba-se a luz,<br/> Esvae-se a ventura veloz como um sonho,<br/> Que apenas instantes na vida reluz!</p>",
+    "<p id=\"p630\">Assim penetrando no mundo das artes,<br/> Ao tímido lume de frouxo clarão,<br/> Olhava, e só via por todas as partes,<br/> A meiga esperança sorrindo em botão!</p>",
+    "<p id=\"p631\">De lyrios e rosas grinalda fragrante,<br/> Cuidei mais ainda: cuidei vêl-a ahi;<br/> Nos braços a aperto, convulsa, anhelante,<br/> Aos labios a levo, na fronte a cingi!</p>",
+    "<p id=\"p632\">Foi breve este sonho de amor, e de encanto;<br/> Acordo, e procuro debalde uma flor;<br/> Inundam-se os olhos de angustia e de pranto,<br/> Ao ver que só restam espinhos e dor!</p>",
+    "<p id=\"p633\">Só restam espinhos das pallidas rosas,<br/> A quem pobre artista não ousa pedir<br/> Os loiros frangrantes, as palmas viçosas,<br/> Que a fronte de genio só devem cingir!</p>",
+    "<p id=\"p634\">Só restam espinhos? ai, não! Se a ventura,<br/> Não quiz que durasse tão meiga illusão,<br/> Em paga deixou-me no peito a doçura.<br/> De terna, suave, leal <em>gratidão</em>!</p>",
+    "<p id=\"p635\">Que a voz do mais fundo, mais intimo d&#x27;alma,<br/> Sincera tributa nest&#x27;hora o dever!<br/> Embora outras palmas morressem,—a palma<br/> De gratas memorias não póde morrer!</p>",
+    "<p id=\"p636\">Desfeitos os sonhos, fanadas as flores,<br/> Quebrado o encanto da pura illusão,<br/> Que resta ao artista?—espinhos e dores,<br/> Saudades! mais nada no seu coração!</p>",
+    "<p id=\"p637\">Saudades da gloria, da luz, da ventura,<br/> Dos magicos sonhos, presente dos ceos,<br/> Saudades que attestam a funda amargura,<br/> Que sente ao dizer-vos agora um adeus!</p>",
+    "<p id=\"p638\">1853.</p>",
+    "<h2 id=\"p639\">XLIX</h2>",
+    "<h2 id=\"p640\">Diante do tumulo de Salvador Corrêa de Sá (Visconde d&#x27;Asseca) e de sua filha.<sup><a href=\"#p646\">1</a></sup></h2>",
+    "<p id=\"p641\">«Não sabe o que é padecer,<br/> Quem o filhinho que adora<br/> Não viu ainda morrer!»<br/> (A. Garrett)</p>",
+    "<p id=\"p642\">—«Bem sei que era exilio a terra<br/> Para ti, anjo do ceo!<br/> Porém, filha, abandonar-me<br/> Quando toda a minha vida<br/> Era a luz d&#x27;um olhar teu!<br/> Ouvir essa voz infante,<br/> Ver a impaciente alegria<br/> De teu candido semblante!</p>",
+    "<p id=\"p643\">«Deixar-me assim na existencia<br/> Triste, só, desamparado,<br/> Aquella flor de innocencia!<br/> Que lhe fiz? tinha-a cercado<br/> De quanto amor neste mundo<br/> Pela mão da Providencia<br/> A peito de homem foi dado!<br/> Oh! que affecto tão profundo!<br/> E tu pudeste partir?<br/> Pois não tiveste piedade<br/> D&#x27;esta solemne amargura,<br/> D&#x27;esta infinita saudade?<br/> Vi-te inda olhar-me, e sorrir,<br/> Erguer os olhos aos ceos,<br/> No instante de proferir,<br/> O fatal e extremo adeus!...<br/> ...........................<br/> ...........................</p>",
+    "<p id=\"p644\">«Oh! volve outra vez a mim,<br/> Desce á terra, anjo do ceo,<br/> Vem dar-me a ventura emfim!<br/> ...........................<br/> ...........................<br/> Olha: o vivo sol de Abril<br/> Já nestes campos rompeu;<br/> As rosas desabroxaram;<br/> O rouxinol desprendeu<br/> A voz em saudosos cantos;<br/> Os sitios onde passaram<br/> Os teus descuidados annos,<br/> Não os vês cheios de encantos?<br/> São estes! a mesma fonte,<br/> Ferve alem; naquelle outeiro<br/> O mesmo casal alveja;<br/> As ramas do verde olmeiro,<br/> Dão sombra á modesta igreja<br/> Onde tu vinhas resar,<br/> Quando o som da Ave-Maria,<br/> N&#x27;hora meiga do sol posto,<br/> De vaga melancolia<br/> Toldava teu bello rosto!<br/> Tudo o mesmo!?... esta inscripção!...<br/> Este nome!... anjo do ceo,<br/> Este nome, filha, é teu!!<br/> Oh! meu Deus, por compaixão,<br/> Na mesma pedra singela,<br/> Juntae o meu nome ao d&#x27;ella!»—<br/> ...............................<br/> ...............................<br/> ...............................<br/> E Deus ouviu a oração...<br/> O mesmo tumulo encerra<br/> Filha e pae. Na mesma lousa<br/> Onde repousam na terra,<br/> Uma lagrima saudosa<br/> Vem hoje depôr tambem<br/> A esposa, a viuva, a mãe!</p>",
+    "<p id=\"p645\">1854.</p>",
+    "<p id=\"p646\"><a href=\"#p640\"><sup>1</sup></a> Quem tratou de perto Salvador Corrêa de Sá (Visconde d&#x27;Asseca) conheceu um dos caracteres mais nobres da nossa terra. Estes versos dedicados á sua memoria são um testemunho de saudade bem humilde, mas bem sincero. Um dia o braço da Providencia arrebatou-lhe uma filha, anjo que principiava a abrir as azas candidas, e que subindo ao ceo levava o coração d&#x27;aquelles que lhe haviam dado o ser. Em breve ao lado do estreito tumulo onde ella repousava ia juntar-se o cadaver do pae!</p>",
+    "<h2 id=\"p647\">L</h2>",
+    "<h2 id=\"p648\">CANÇÃO DOS PIRATAS</h2>",
+    "<h2 id=\"p649\">(Traduzido do Corsario de Byron)</h2>",
+    "<p id=\"p650\">Sobre as ondas do mar azul ferrete,<br/> Sem limites são nossos pensamentos,<br/> E como as ondas nossas almas livres,<br/> Por quanto alcança a doidejante briza<br/> Cobrindo a vaga de fervente escuma<br/> Nós temos uma patria! Eis os dominios<br/> Onde fluctua o pavilhão que é nosso,<br/> Sceptro a que devem humilhar-se todos!<br/> Turbulenta e selvagem quando passa!<br/> Da lucta ao ocio em taes alternativas<br/> A vida para nós tem mil encantos!<br/> Mas estes, oh! quem póde descrevel-os?<br/> Não serás tu, escravo dos deleites,<br/> Tu, que ao ver-te no cimo inconsistente<br/> Das alterosas vagas desmaiáras!<br/> Não serás tu, vaidoso aristocráta,<br/> Educado no vicio e na opulencia,<br/> Tu que nem pódes repousar no somno,<br/> Nem achar attractivos nos prazeres.<br/> Oh! quem póde no mundo compr&#x27;endel-os?<br/> A não ser o incançavel peregrino,<br/> D&#x27;estes plainos que ficam sem vestigios;<br/> Do qual o coração affeito aos p&#x27;rigos<br/> Pula orgulhoso em delirante jubilo<br/> Quando se vê sobre o revolto abismo!<br/> Só elle présa a lucta pela lucta<br/> E espera ancioso a hora do combate.<br/> Quando o fraco esmorece apenas sente<br/> No mais profundo do agitado seio<br/> A esperança que vívida desponta<br/> E o fogo da Coragem que se accende!<br/> Não nos assusta a morte, oh! não; comtanto<br/> Que a nossos pés succumba o inimigo,<br/> E comtudo mais triste que o repouso<br/> Inda parece a morte! mas embora,<br/> Embora, oh! póde vir! ao esperál-a<br/> Vai-se exhaurindo a essencia d&#x27;esta vida;<br/> E quando ella se acaba, pouco importa!<br/> Caír pela doença, ou pela espada!<br/> Haja um ente que prese inda algum resto<br/> D&#x27;existencia senil! viva aspirando<br/> Sobre o leito da dor um ar pesado,<br/> Erguendo a custo a trémula cabeça!<br/> Para nós são as relvas florescentes!<br/> Emquanto ess&#x27;alma expira lentamente,<br/> Foge a toda a pressão d&#x27;um salto a nossa!<br/> Possa ainda ufanar-se esse cadaver,<br/> Da cova estreita e do marmoreo tumulo<br/> Que a vaidade dos seus lhe consagrára!<br/> São raras, mas sinceras, nossas lagrimas,<br/> Quando o oceano, abrindo-se, sepulta<br/> No vasto seio os nossos camaradas!<br/> Inda mesmo no meio dos banquetes<br/> Funda tristeza nos rebenta d&#x27;alma<br/> Quando a purpurea taça erguendo aos labios<br/> A memoria dos nossos corôamos.<br/> E o seu breve epithaphio é redigido,<br/> Ao por do sol do dia da batalha,<br/> Ao dividir as presas da victoria,<br/> Quando a exclamam os rudes vencedores<br/> Com a fronte anuviada de saudades:<br/> Ai, de nós! como os bravos que morreram<br/> Folgariam ditosos nesta hora!</p>",
+    "<p id=\"p651\">Julho de 1861.</p>",
+    "<h2 id=\"p652\">LI</h2>",
+    "<h2 id=\"p653\">NUM ALBUM</h2>",
+    "<h2 id=\"p654\">Onde o meu amigo e joven poeta, D. Thomaz de Mello, tinha escripto uns versos.</h2>",
+    "<p id=\"p655\">No reverso da folha onde escrevo,<br/> Um cantor jovenil pulsa a lyra,<br/> E magoado, e sentido, suspira,<br/> Com saudosas memorias d&#x27;amor!</p>",
+    "<p id=\"p656\">Na cadencia da lettra singela,<br/> Qual murmurio de branda corrente,<br/> Transparece sua alma innocente,<br/> Toda vida, perfume, e calor!</p>",
+    "<p id=\"p657\">Variegado, risonho, brilhante,<br/> Inda agora na flor da innocencia<br/> Vendo o mundo, sorri-lhe a existencia<br/> Atravez do seu prisma gentil:</p>",
+    "<p id=\"p658\">Cuida extinctas ficções encantadas,<br/> Crê perdido o seu sonho d&#x27;amores,<br/> Julga vêr desbotadas as flores<br/> Que adornavam sua harpa infantil!...<br/> ................................</p>",
+    "<p id=\"p659\">Ai! poeta! ai de ti! que saudade,<br/> Que saudade tão funda e sentida<br/> Has de ter d&#x27;esses annos da vida,<br/> Quando os vires ao longe ficar!</p>",
+    "<p id=\"p660\">Que saudade tão funda do tempo<br/> Em que tinhas sentido saudade,<br/> Has de ter quando a triste orfandade<br/> Dos affectos tua alma enluctar!</p>",
+    "<p id=\"p661\">Ouve pois joven bardo que a lyra<br/> Pulsas hoje com tanta amargura;<br/> De illusões, de poesia e ventura,<br/> Enche agora teus annos em flor.</p>",
+    "<p id=\"p662\">Que são estes ephemeros sonhos,<br/> Os que vem derramar grata essencia<br/> Sobre a tarde da nossa existencia<br/> Dar-lhes vida, perfume, e calor!</p>",
+    "<p id=\"p663\">Agosto de 1854.</p>",
+    "<h2 id=\"p664\">LII</h2>",
+    "<h2 id=\"p665\">Á memoria da Ex.<sup>ma</sup> Sr. D. Maria Gertrudes Manuel da Cunha.</h2>",
+    "<p id=\"p666\">Na hora melancolica,<br/> Do despedír do dia,<br/> Quando se escuta o cantico,<br/> Ou extranha melodia,<br/> Que na deveza languido<br/> Desprende o rouxinol;</p>",
+    "<p id=\"p667\">Quando desponta pallida<br/> No firmamento a lua,<br/> E que inda incerta e trémula,<br/> No mar azul fluctua<br/> Co&#x27;a viva cor da purpura<br/> A frouxa luz do sol!...</p>",
+    "<p id=\"p668\">Quem passe pelo tumulo<br/> Que encerra a virgem bella,<br/> Quebre o silencio tetrico<br/> A orar prece singela<br/> Por essa que a existencia<br/> Deixára inda em botão!</p>",
+    "<p id=\"p669\">Por ella!? ai, não! a supplica<br/> Ao nosso Deus erguida,<br/> Seja por quem, perdendo-a,<br/> Perdeu parte da vida,<br/> E que no mundo estatico<br/> A filha busca em vão!</p>",
+    "<p id=\"p670\">Ella este val de lagrimas<br/> Abandonou, subindo<br/> Ao ceo que lhe era patria!...<br/> Ella, feliz, sorrindo,<br/> Brilha no mundo ethereo<br/> Ao lado do Senhor!</p>",
+    "<p id=\"p671\">Por nós, oh, sombra angelica,<br/> Implora a Deus piedade!<br/> Anjo das azas candidas,<br/> Consola a saudade,<br/> D&#x27;aquelles que, adorando-te,<br/> Te viram morta em flor!</p>",
+    "<p id=\"p672\">Outubro de 1852.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "A HELENA"
+    },
+    {
+      "paragraph": 18,
+      "title": "I"
+    },
+    {
+      "paragraph": 19,
+      "title": "A CONVALESCENTE NO OUTONO"
+    },
+    {
+      "paragraph": 36,
+      "title": "II"
+    },
+    {
+      "paragraph": 37,
+      "title": "FELIZ DE AMOR!"
+    },
+    {
+      "paragraph": 44,
+      "title": "III"
+    },
+    {
+      "paragraph": 45,
+      "title": "VAES PARTIR!"
+    },
+    {
+      "paragraph": 54,
+      "title": "IV"
+    },
+    {
+      "paragraph": 55,
+      "title": "A JULIA"
+    },
+    {
+      "paragraph": 56,
+      "title": "(Da Paquita)"
+    },
+    {
+      "paragraph": 67,
+      "title": "V"
+    },
+    {
+      "paragraph": 68,
+      "title": "IMPROVISO"
+    },
+    {
+      "paragraph": 73,
+      "title": "VI"
+    },
+    {
+      "paragraph": 74,
+      "title": "A UM RETRATO"
+    },
+    {
+      "paragraph": 94,
+      "title": "VII"
+    },
+    {
+      "paragraph": 95,
+      "title": "QUIEN NO AMA, NO VIVE"
+    },
+    {
+      "paragraph": 100,
+      "title": "VIII"
+    },
+    {
+      "paragraph": 101,
+      "title": "AMANHÃ!"
+    },
+    {
+      "paragraph": 108,
+      "title": "ANJO CAÍDO"
+    },
+    {
+      "paragraph": 114,
+      "title": "X"
+    },
+    {
+      "paragraph": 115,
+      "title": "PIEDADE!"
+    },
+    {
+      "paragraph": 118,
+      "title": "XI"
+    },
+    {
+      "paragraph": 119,
+      "title": "BELLEZA E MORTE"
+    },
+    {
+      "paragraph": 125,
+      "title": "XII"
+    },
+    {
+      "paragraph": 126,
+      "title": "ORAÇÃO DA MANHÃ"
+    },
+    {
+      "paragraph": 127,
+      "title": "Á filha do meu amigo Magalhães Coutinho"
+    },
+    {
+      "paragraph": 136,
+      "title": "XIII"
+    },
+    {
+      "paragraph": 137,
+      "title": "CARIDADE"
+    },
+    {
+      "paragraph": 138,
+      "title": "Á Ex.ma Sr.a Viscondessa d'Asseca"
+    },
+    {
+      "paragraph": 145,
+      "title": "XIV"
+    },
+    {
+      "paragraph": 146,
+      "title": "BELLA SEM CORAÇÃO"
+    },
+    {
+      "paragraph": 154,
+      "title": "XV"
+    },
+    {
+      "paragraph": 155,
+      "title": "PERDOASTE!"
+    },
+    {
+      "paragraph": 161,
+      "title": "XVI"
+    },
+    {
+      "paragraph": 162,
+      "title": "TRES RETRATOS"
+    },
+    {
+      "paragraph": 163,
+      "title": "(Num album)"
+    },
+    {
+      "paragraph": 177,
+      "title": "XVII"
+    },
+    {
+      "paragraph": 178,
+      "title": "ADEUS"
+    },
+    {
+      "paragraph": 191,
+      "title": "XVIII"
+    },
+    {
+      "paragraph": 192,
+      "title": "A VISÃO DO BAILE"
+    },
+    {
+      "paragraph": 201,
+      "title": "XIX"
+    },
+    {
+      "paragraph": 202,
+      "title": "RECEIOS"
+    },
+    {
+      "paragraph": 205,
+      "title": "XX"
+    },
+    {
+      "paragraph": 206,
+      "title": "LEMBRAS-TE?"
+    },
+    {
+      "paragraph": 213,
+      "title": "XXI"
+    },
+    {
+      "paragraph": 214,
+      "title": "POIS SER PALLIDA É DEFEITO?"
+    },
+    {
+      "paragraph": 223,
+      "title": "XXII"
+    },
+    {
+      "paragraph": 224,
+      "title": "DEVER"
+    },
+    {
+      "paragraph": 237,
+      "title": "XXIII"
+    },
+    {
+      "paragraph": 238,
+      "title": "Á morte da Ex.ma Sr.a D. M. Henriqueta de Campos Valdez"
+    },
+    {
+      "paragraph": 246,
+      "title": "XXIV"
+    },
+    {
+      "paragraph": 247,
+      "title": "PARISINA"
+    },
+    {
+      "paragraph": 248,
+      "title": "A Pedro Jacome Corrêa"
+    },
+    {
+      "paragraph": 256,
+      "title": "PARISINA"
+    },
+    {
+      "paragraph": 257,
+      "title": "Imitação"
+    },
+    {
+      "paragraph": 258,
+      "title": "I"
+    },
+    {
+      "paragraph": 260,
+      "title": "II"
+    },
+    {
+      "paragraph": 262,
+      "title": "III"
+    },
+    {
+      "paragraph": 265,
+      "title": "IV"
+    },
+    {
+      "paragraph": 267,
+      "title": "V"
+    },
+    {
+      "paragraph": 269,
+      "title": "VI"
+    },
+    {
+      "paragraph": 271,
+      "title": "VII"
+    },
+    {
+      "paragraph": 273,
+      "title": "VIII"
+    },
+    {
+      "paragraph": 275,
+      "title": "IX"
+    },
+    {
+      "paragraph": 277,
+      "title": "X"
+    },
+    {
+      "paragraph": 279,
+      "title": "XI"
+    },
+    {
+      "paragraph": 281,
+      "title": "XII"
+    },
+    {
+      "paragraph": 283,
+      "title": "XIII"
+    },
+    {
+      "paragraph": 293,
+      "title": "XIV"
+    },
+    {
+      "paragraph": 300,
+      "title": "XV"
+    },
+    {
+      "paragraph": 302,
+      "title": "XVI"
+    },
+    {
+      "paragraph": 305,
+      "title": "XVII"
+    },
+    {
+      "paragraph": 310,
+      "title": "XVIII"
+    },
+    {
+      "paragraph": 313,
+      "title": "XIX"
+    },
+    {
+      "paragraph": 316,
+      "title": "XXV"
+    },
+    {
+      "paragraph": 317,
+      "title": "A VALSA"
+    },
+    {
+      "paragraph": 332,
+      "title": "XXVI"
+    },
+    {
+      "paragraph": 333,
+      "title": "RECORDAÇÕES"
+    },
+    {
+      "paragraph": 345,
+      "title": "XXVII"
+    },
+    {
+      "paragraph": 346,
+      "title": "SÊ FELIZ"
+    },
+    {
+      "paragraph": 352,
+      "title": "XXVIII"
+    },
+    {
+      "paragraph": 353,
+      "title": "A FOLHA DESBOTADA"
+    },
+    {
+      "paragraph": 359,
+      "title": "XXIX"
+    },
+    {
+      "paragraph": 360,
+      "title": "NUM ALBUM"
+    },
+    {
+      "paragraph": 366,
+      "title": "XXX"
+    },
+    {
+      "paragraph": 367,
+      "title": "ONDE SE ENCONTRA A VENTURA?"
+    },
+    {
+      "paragraph": 373,
+      "title": "XXXI"
+    },
+    {
+      "paragraph": 374,
+      "title": "QUEM DIRÁ?"
+    },
+    {
+      "paragraph": 382,
+      "title": "XXXII"
+    },
+    {
+      "paragraph": 383,
+      "title": "UM BRINDE"
+    },
+    {
+      "paragraph": 384,
+      "title": "(Improviso)"
+    },
+    {
+      "paragraph": 391,
+      "title": "XXXIII"
+    },
+    {
+      "paragraph": 392,
+      "title": "AQUELLE DIA!"
+    },
+    {
+      "paragraph": 402,
+      "title": "XXXIV"
+    },
+    {
+      "paragraph": 403,
+      "title": "PARA RECITAR AO PIANO"
+    },
+    {
+      "paragraph": 404,
+      "title": "(Primeira)"
+    },
+    {
+      "paragraph": 411,
+      "title": "XXXV"
+    },
+    {
+      "paragraph": 412,
+      "title": "(Segunda)"
+    },
+    {
+      "paragraph": 420,
+      "title": "XXXVI"
+    },
+    {
+      "paragraph": 421,
+      "title": "(Terceira)"
+    },
+    {
+      "paragraph": 430,
+      "title": "XXXVII"
+    },
+    {
+      "paragraph": 431,
+      "title": "CIUMES DO PASSADO"
+    },
+    {
+      "paragraph": 434,
+      "title": "XXXVIII"
+    },
+    {
+      "paragraph": 435,
+      "title": "NUM ALBUM"
+    },
+    {
+      "paragraph": 436,
+      "title": "(Improviso)"
+    },
+    {
+      "paragraph": 445,
+      "title": "XXXIX"
+    },
+    {
+      "paragraph": 446,
+      "title": "AMOR E DUVIDA"
+    },
+    {
+      "paragraph": 454,
+      "title": "XL"
+    },
+    {
+      "paragraph": 455,
+      "title": "NUM ALBUM"
+    },
+    {
+      "paragraph": 463,
+      "title": "XLI"
+    },
+    {
+      "paragraph": 464,
+      "title": "SE CORAS NÃO CONTO."
+    },
+    {
+      "paragraph": 476,
+      "title": "XLII"
+    },
+    {
+      "paragraph": 477,
+      "title": "ANJO E VIRGEM."
+    },
+    {
+      "paragraph": 488,
+      "title": "XLIII"
+    },
+    {
+      "paragraph": 489,
+      "title": "A M.ME LOTTI"
+    },
+    {
+      "paragraph": 490,
+      "title": "Na noite em que cedeu o producto do seu beneficio a favor de um asylo de infancia desvallida."
+    },
+    {
+      "paragraph": 497,
+      "title": "XLIV"
+    },
+    {
+      "paragraph": 498,
+      "title": "PRIMAVERA"
+    },
+    {
+      "paragraph": 511,
+      "title": "XLV"
+    },
+    {
+      "paragraph": 512,
+      "title": "VOLTAS"
+    },
+    {
+      "paragraph": 513,
+      "title": "(Improviso)"
+    },
+    {
+      "paragraph": 521,
+      "title": "XLVI"
+    },
+    {
+      "paragraph": 522,
+      "title": "LELIA"
+    },
+    {
+      "paragraph": 523,
+      "title": "O POETA"
+    },
+    {
+      "paragraph": 525,
+      "title": "A MUSA"
+    },
+    {
+      "paragraph": 527,
+      "title": "O POETA"
+    },
+    {
+      "paragraph": 529,
+      "title": "A MUSA"
+    },
+    {
+      "paragraph": 531,
+      "title": "O POETA"
+    },
+    {
+      "paragraph": 533,
+      "title": "A MUSA"
+    },
+    {
+      "paragraph": 535,
+      "title": "O POETA"
+    },
+    {
+      "paragraph": 562,
+      "title": "II"
+    },
+    {
+      "paragraph": 610,
+      "title": "XLVII"
+    },
+    {
+      "paragraph": 611,
+      "title": "HYMNO DA INFANCIA DESVALIDA"
+    },
+    {
+      "paragraph": 613,
+      "title": "CORO"
+    },
+    {
+      "paragraph": 625,
+      "title": "XLVIII"
+    },
+    {
+      "paragraph": 626,
+      "title": "GRATIDÃO E SAUDADE"
+    },
+    {
+      "paragraph": 627,
+      "title": "(Recitada no Theatro)"
+    },
+    {
+      "paragraph": 639,
+      "title": "XLIX"
+    },
+    {
+      "paragraph": 640,
+      "title": "Diante do tumulo de Salvador Corrêa de Sá (Visconde d'Asseca) e de sua filha.1"
+    },
+    {
+      "paragraph": 647,
+      "title": "L"
+    },
+    {
+      "paragraph": 648,
+      "title": "CANÇÃO DOS PIRATAS"
+    },
+    {
+      "paragraph": 649,
+      "title": "(Traduzido do Corsario de Byron)"
+    },
+    {
+      "paragraph": 652,
+      "title": "LI"
+    },
+    {
+      "paragraph": 653,
+      "title": "NUM ALBUM"
+    },
+    {
+      "paragraph": 654,
+      "title": "Onde o meu amigo e joven poeta, D. Thomaz de Mello, tinha escripto uns versos."
+    },
+    {
+      "paragraph": 664,
+      "title": "LII"
+    },
+    {
+      "paragraph": 665,
+      "title": "Á memoria da Ex.ma Sr. D. Maria Gertrudes Manuel da Cunha."
+    }
+  ],
+  "paragraphCount": 673,
+  "wordCount": 20983,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "25840",
+    "url": "https://www.gutenberg.org/ebooks/25840",
+    "edition": "Lisboa, Typographia da Sociedade Typographica Franco-Portugueza, 1862.",
+    "transcriptionCredits": "Pedro Saborano e Online Distributed Proofreading Team"
+  },
+  "description": "Versos de Bulhão Pato, de Bulhão Pato. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Versos de Bulhão Pato, de Bulhão Pato. Leitura online, PDF e EPUB.",
+  "pdfPages": 152,
+  "downloads": {
+    "pdf": {
+      "filename": "Versos_De_Bulhao_Pato_Bulhao_Pato.pdf",
+      "bytes": 1194791,
+      "sha256": "379288765c9805d3f6c6456d63613508d8182ca8ad7a2aec1a7bb63ee26a65e9"
+    },
+    "epub": {
+      "filename": "Versos_De_Bulhao_Pato_Bulhao_Pato.epub",
+      "bytes": 869661,
+      "sha256": "f2cf123aebe70fbd1442b572cd1397c8ec8d119754181cbcae92fd03d359e705"
+    }
+  }
+}

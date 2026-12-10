@@ -1,0 +1,835 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "sonetos",
+  "title": "Sonetos",
+  "originalTitle": "Sonetos",
+  "author": "Antero de Quental",
+  "language": "pt-PT",
+  "collection": "Poesia",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-sonetos-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sonetos-20261210/",
+  "titlePage": {
+    "title": "Sonetos",
+    "author": "Antero de Quental",
+    "collection": "Poesia",
+    "genre": "Poesia",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": ""
+  },
+  "technical": [
+    "<b>Sonetos · Antero de Quental</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Poesia.",
+    "Edição-fonte: Porto, Imprensa Portugueza. A folha da coleção indica 1881 e a folha de rosto interior indica 1880.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/ebooks/19046\">Project Gutenberg, eBook n.º 19046</a>.",
+    "Transcrição: Rita Farinha e Online Distributed Proofreading Team.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">HOMO</h2>",
+    "<p id=\"p1\">Nenhum de vós ao certo me conhece,<br/> Astros do espaço, ramos do arvoredo,<br/> Nenhum adivinhou o meu segredo,<br/> Nenhum interpretou a minha prece…</p>",
+    "<p id=\"p2\">Ninguem sabe quem sou… e mais, parece<br/> Que ha dez mil annos já, neste degredo,<br/> Me vê passar o mar, vê-me o rochedo<br/> E me contempla a aurora que alvorece…</p>",
+    "<p id=\"p3\">Sou um parto da Terra monstruoso;<br/> Do humus primitivo e tenebroso<br/> Geração casual, sem pae nem mãe…</p>",
+    "<p id=\"p4\">Mixto infeliz de trevas e de brilho,<br/> Sou talvez Satanaz;—talvez um filho<br/> Bastardo de Jehová;—talvez ninguem!</p>",
+    "<h2 id=\"p5\">DISPUTA EM FAMILIA</h2>",
+    "<p id=\"p6\">Dixit insipiens in corde suo: non est Deus.</p>",
+    "<h2 id=\"p7\">I</h2>",
+    "<p id=\"p8\">Sae das nuvens, levanta a fronte e escuta<br/> O que dizem teus filhos rebellados,<br/> Velho Jehovah de longa barba hirsuta,<br/> Solitario em teus Ceus acastellados:</p>",
+    "<p id=\"p9\">«—Cessou o imperio emfim da força bruta!<br/> Não soffreremos mais, emancipados,<br/> O tyranno, de mão tenaz e astuta,<br/> Que mil annos nos trouxe arrebanhados!</p>",
+    "<p id=\"p10\">Emquanto tu dormias impassivel,<br/> Topámos no caminho a liberdade<br/> Que nos surriu com gesto indefinivel…</p>",
+    "<p id=\"p11\">Já provámos os fructos da verdade…<br/> Ó Deus grande, ó Deus forte, ó Deus terrivel,<br/> Não passas duma van banalidade!—»</p>",
+    "<h2 id=\"p12\">II</h2>",
+    "<p id=\"p13\">Mas o velho tyranno solitario,<br/> De coração austero e endurecido,<br/> Que um dia, de enjoado ou distrahido,<br/> Deixou matar seu filho no Calvario,</p>",
+    "<p id=\"p14\">Surriu com rir extranho, ouvindo o vario<br/> Tumultuoso côro e alarido<br/> Do povo insipiente, que, atrevido,<br/> Erguia a voz em grita ao seu sacrario:</p>",
+    "<p id=\"p15\">«—Vanitas vanitatum! (disse). É certo<br/> Que o homem vão medita mil mudanças,<br/> Sem achar mais do que erro e desacerto.</p>",
+    "<p id=\"p16\">Muito antes de nascerem vossos paes<br/> Dum barro vil, ridiculas creanças,<br/> Sabia eu tudo isso… e muito mais!—»</p>",
+    "<h2 id=\"p17\"><em>MORS-AMOR</em></h2>",
+    "<p id=\"p18\">Esse negro corcél cujas passadas<br/> Escuto em sonhos, quando a sombra desce,<br/> E, passando a galope, me apparece<br/> Da noite nas fantasticas estradas,</p>",
+    "<p id=\"p19\">Donde vem elle? Que regiões sagradas<br/> E terriveis cruzou, que assim parece<br/> Tenebroso e sublime, e lhe estremece<br/> Não sei que horror nas crinas agitadas?</p>",
+    "<p id=\"p20\">Um cavalleiro de expressão potente,<br/> Formidavel, mas placido no porte,<br/> Vestido de armadura reluzente,</p>",
+    "<p id=\"p21\">Cavalga a féra extranha sem temor.<br/> E o corcél negro diz: «Eu sou a Morte!»<br/> Responde o cavalleiro: «Eu sou o Amor!»</p>",
+    "<h2 id=\"p22\"><em>Á VIRGEM SANTISSIMA</em></h2>",
+    "<p id=\"p23\">(Cheia de Graça, Mãe de Misericordia)</p>",
+    "<p id=\"p24\">Num sonho todo feito de incerteza,<br/> De nocturna e indizivel anciedade,<br/> É que eu vi teu olhar de piedade<br/> E (mais que piedade) de tristeza…</p>",
+    "<p id=\"p25\">Não era o vulgar brilho da belleza,<br/> Nem o ardor banal da mocidade…<br/> Era outra luz, era outra suavidade,<br/> Que até nem sei se as ha na natureza…</p>",
+    "<p id=\"p26\">Um mistico sofrer… uma ventura<br/> Feita só do perdão, só da ternura<br/> E da paz da nossa hora derradeira…</p>",
+    "<p id=\"p27\">Ó visão, visão triste e piedosa!<br/> Fita-me assim calada, assim chorosa…<br/> E deixa-me sonhar a vida inteira!</p>",
+    "<h2 id=\"p28\"><em>ELOGIO DA MORTE</em></h2>",
+    "<p id=\"p29\">Morrer é ser iniciado.</p>",
+    "<p id=\"p30\">Anthologia grega.</p>",
+    "<h2 id=\"p31\">I</h2>",
+    "<p id=\"p32\">Altas horas da noite, o Inconsciente<br/> Sacode-me com força, e acórdo em susto.<br/> Como se o esmagassem de repente,<br/> Assim me pára o coração robusto.</p>",
+    "<p id=\"p33\">Não que de larvas me povôe a mente<br/> Esse vacuo nocturno, mudo e augusto,<br/> Ou forceje a rasão por que afugente<br/> Algum remorso, com que encara a custo…</p>",
+    "<p id=\"p34\">Nem fantasmas nocturnos visionarios,<br/> Nem desfilar de espectros mortuarios,<br/> Nem dentro em mim terror de Deus ou Sorte…</p>",
+    "<p id=\"p35\">Nada! o fundo dum poço, humido e morno,<br/> Um muro de silencio e treva em torno,<br/> E ao longe os passos sepulcraes da Morte.</p>",
+    "<h2 id=\"p36\">II</h2>",
+    "<p id=\"p37\">Na floresta dos sonhos, dia a dia,<br/> Se interna meu dorido pensamento…<br/> Nas regiões do vago esquecimento<br/> Me conduz, passo a passo, a fantasia…</p>",
+    "<p id=\"p38\">Atravesso, no escuro, a nevoa fria<br/> Dum mundo estranho, que povôa o vento…<br/> E meu queixoso e incerto sentimento<br/> Só das visões da noite se confia.</p>",
+    "<p id=\"p39\">Que misticos desejos me enlouquecem?<br/> Os abismos do Nírvana apparecem<br/> A meus olhos, na muda immensidade!</p>",
+    "<p id=\"p40\">Nesta viagem pelo ermo espaço,<br/> Só busco o teu encontro e o teu abraço,<br/> Morte! irman do Amor e da Verdade!</p>",
+    "<h2 id=\"p41\">III</h2>",
+    "<p id=\"p42\">Eu não sei quem tu és—mas não procuro<br/> (Tal é minha confiança) devassal-o.<br/> Basta sentir-te ao pé de mim, no escuro,<br/> Entre as fórmas da noite, com quem falo.</p>",
+    "<p id=\"p43\">Atravez do silencio frio e obscuro<br/> Teus passos vou seguindo, e, sem abalo,<br/> No cairel dos abismos do Futuro<br/> Me inclino á tua voz, para sondal-o.</p>",
+    "<p id=\"p44\">Por ti me engolfo no nocturno mundo<br/> Das visões da região innominada,<br/> A ver se fixo o teu olhar profundo…</p>",
+    "<p id=\"p45\">Fixal-o, comprehendel-o, basta uma hora,<br/> Funerea Beatriz de mão gelada…<br/> Mas unica Beatriz consoladora!</p>",
+    "<h2 id=\"p46\">IV</h2>",
+    "<p id=\"p47\">Longo tempo ignorei (mas que cegueira<br/> Me trazia este espirito enublado!)<br/> Quem fosses tu, que andavas a meu lado,<br/> Noite e dia, impassivel companheira…</p>",
+    "<p id=\"p48\">Muitas vezes, é certo, na canceira,<br/> No tedio extremo dum viver maguado,<br/> Para ti levantei o olhar turbado,<br/> Invocando-te, amiga derradeira…</p>",
+    "<p id=\"p49\">Mas não te amava então nem conhecia:<br/> Meu pensamento inerte nada lia<br/> Sobre essa muda fronte, austera e calma.</p>",
+    "<p id=\"p50\">Luz intima, afinal, alumiou-me…<br/> Filha do mesmo pae, já sei teu nome,<br/> Morte, irman coeterna da minha alma!</p>",
+    "<h2 id=\"p51\">V</h2>",
+    "<p id=\"p52\">Que nome te darei, austera imagem,<br/> Que avisto já num angulo da estrada,<br/> Quando me desmaiava a alma prostrada<br/> Do cansaço e do tedio da viagem?</p>",
+    "<p id=\"p53\">Em teus olhos vê a turba uma voragem,<br/> Cobre o rosto e recua apavorada…<br/> Mas eu confio em ti, sombra vellada,<br/> E cuido perceber tua linguagem…</p>",
+    "<p id=\"p54\">Mais claros vejo, a cada passo, escritos,<br/> Filha da noite, os lemmas do Ideal,<br/> Nos teus olhos profundos sempre fitos…</p>",
+    "<p id=\"p55\">Dormirei no teu seio inalteravel,<br/> Na communhão da paz universal,<br/> Morte libertadora e inviolavel!</p>",
+    "<h2 id=\"p56\">VI</h2>",
+    "<p id=\"p57\">Só quem teme o Não-ser é que se assusta<br/> Com teu vasto silencio mortuario,<br/> Noite sem fim, espaço solitario,<br/> Noite da Morte, tenebrosa e augusta…</p>",
+    "<p id=\"p58\">Eu não: minh&#x27;alma humilde mas robusta<br/> Entra crente em teu atrio funerario:<br/> Para os mais és um vacuo cinerario,<br/> A mim surri-me a tua face adusta.</p>",
+    "<p id=\"p59\">A mim seduz-me a paz santa e inefavel,<br/> E o silencio ideal do Inalteravel,<br/> Que involve o eterno amor no eterno lucto.</p>",
+    "<p id=\"p60\">Talvez seja peccado procurar-te,<br/> Mas não sonhar comtigo e adorar-te,<br/> Não-ser, que és o Ser unico absoluto.</p>",
+    "<h2 id=\"p61\"><em>DIVINA COMEDIA</em></h2>",
+    "<p id=\"p62\">(Ao Dr. José Falcão)</p>",
+    "<p id=\"p63\">Erguendo os braços para o ceu distante<br/> E invectivando os deuses invisiveis,<br/> Os homens clamam:—«Deuses impassiveis,<br/> A quem serve o destino triumphante,</p>",
+    "<p id=\"p64\">Porque é que nos creastes?! Incessante<br/> Corre o tempo e só géra, inextinguiveis,<br/> Dôr, peccado, illusão, luctas horriveis,<br/> Num turbilhão cruel e delirante…</p>",
+    "<p id=\"p65\">Pois não era melhor na paz clemente<br/> Do nada e do que ainda não existe,<br/> Ter ficado a dormir eternamente?</p>",
+    "<p id=\"p66\">Porque é que para a dôr nos evocastes?»<br/> Mas os deuses, com voz ainda mais triste,<br/> Dizem:—«Homens! porque é que nos creastes?»</p>",
+    "<h2 id=\"p67\"><em>NO TURBILHÃO</em></h2>",
+    "<p id=\"p68\">No meu sonho desfilam as visões,<br/> Espectros dos meus proprios pensamentos,<br/> Como um bando levado pelos ventos,<br/> Arrebatado em vastos turbilhões…</p>",
+    "<p id=\"p69\">Numa espiral, de estranhas contorsões,<br/> E donde sáem gritos e lamentos,<br/> Vejo-os passar, em grupos nevoentos,<br/> Distingo-lhes, a espaços, as feições…</p>",
+    "<p id=\"p70\">—Fantasmas de mim mesmo e da minha alma,<br/> Que me fitaes com formidavel calma,<br/> Levados na onda turva do escarceo,</p>",
+    "<p id=\"p71\">Quem sois vós, meus irmãos e meus algozes?<br/> Quem sois, visões miserrimas e atrozes?<br/> Ai de mim! ai de mim! e quem sou eu?!…</p>",
+    "<h2 id=\"p72\"><em>QUIA AETERNUS</em></h2>",
+    "<p id=\"p73\">(A Joaquim de Araujo)</p>",
+    "<p id=\"p74\">Não morreste, por mais que o brade á gente<br/> Uma orgulhosa e van philosophia…<br/> Não se sacode assim tão facilmente<br/> O jugo da divina tyrania!</p>",
+    "<p id=\"p75\">Clamam em vão, e esse triunfo ingente<br/> Com que a Razão—coitada!—se inebria,<br/> É nova forma, apenas, mais pungente,<br/> Da tua eterna, tragica ironia.</p>",
+    "<p id=\"p76\">Não, não morreste, espectro! o Pensamento<br/> Como dantes te encara, e és o tormento<br/> De quantos sobre os livros desfalecem.</p>",
+    "<p id=\"p77\">E os que folgam na orgia impia e devassa<br/> Ai! quantas vezes, ao erguer a taça,<br/> Param, e estremecendo, impalidecem!</p>",
+    "<h2 id=\"p78\"><em>MORS LIBERATRIX</em></h2>",
+    "<p id=\"p79\">Na tua mão, sombrio cavalleiro,<br/> Cavalleiro vestido de armas prêtas,<br/> Brilha uma espada, feita de comêtas,<br/> Que rasga a escuridão, como um luzeiro.</p>",
+    "<p id=\"p80\">Caminhas no teu curso aventureiro,<br/> Todo involto na noite que projectas…<br/> Só o gladio de luz com fulvas bétas<br/> Emerge do sinistro nevoeiro.</p>",
+    "<p id=\"p81\">—«Se esta espada que empunho é coruscante,<br/> (Responde o negro cavalleiro-andante)<br/> É porque esta é a espada da Verdade.</p>",
+    "<p id=\"p82\">Firo, mas salvo… Prostro e desbarato,<br/> Mas consólo… Subverto, mas resgato…<br/> E, sendo a Morte, sou a Liberdade.»</p>",
+    "<h2 id=\"p83\"><em>O INCONSCIENTE</em></h2>",
+    "<p id=\"p84\">O espectro familiar que anda comigo,<br/> Sem que podesse ainda ver-lhe o rosto,<br/> Que umas vezes encaro com desgosto<br/> E outras muitas ancioso espreito e sigo,</p>",
+    "<p id=\"p85\">É um espectro mudo, grave, antigo,<br/> Que parece a conversas mal disposto…<br/> Ante esse vulto ascetico e composto<br/> Mil vezes abro a bôca… e nada digo.</p>",
+    "<p id=\"p86\">Só uma vez ousei interrogal-o:<br/> —«Quem és (lhe perguntei com grande abalo),<br/> Fantasma a quem odeio e a quem amo?</p>",
+    "<p id=\"p87\">—Teus irmãos (respondeu), os vãos humanos,<br/> Chamam-me Deus, ha mais de dez mil annos…<br/> Mas eu por mim não sei como me chamo…</p>",
+    "<h2 id=\"p88\"><em>CONSULTA</em></h2>",
+    "<p id=\"p89\">(A Alberto Sampaio)</p>",
+    "<p id=\"p90\">Chamei em volta do meu frio leito<br/> As memorias melhores de outra idade,<br/> Fórmas vagas, que ás noites, com piedade,<br/> Se inclinam, a espreitar, sobre o meu peito…</p>",
+    "<p id=\"p91\">E disse-lhes:—No mundo immenso e estreito<br/> Valia a pena, acaso, em anciedade<br/> Ter nascido? dizei-mo com verdade,<br/> Pobres memorias que eu ao seio estreito…</p>",
+    "<p id=\"p92\">Mas ellas perturbaram-se—coitadas!<br/> E empalideceram, contristadas,<br/> Ainda a mais feliz, a mais serena…</p>",
+    "<p id=\"p93\">E cada uma dellas, lentamente,<br/> Com um surriso intimo, pungente,<br/> Me respondeu:—Não, não valia a pena!</p>",
+    "<h2 id=\"p94\"><em>ESPIRITUALISMO</em></h2>",
+    "<h2 id=\"p95\">I</h2>",
+    "<p id=\"p96\">Como um vento de morte e de ruina,<br/> A Duvida soprou sobre o universo.<br/> Fez-se noite de subito, immerso<br/> O mundo em densa e algida neblina.</p>",
+    "<p id=\"p97\">Nem astro já reluz, nem ave trina,<br/> Nem flôr surri no seu aéreo berço.<br/> Um veneno sutil, vago, disperso,<br/> Empeçonhou a criação divina.</p>",
+    "<p id=\"p98\">E, no meio da noite monstruosa,<br/> Do silencio glacial, que paira e estende<br/> O seu sudario, donde a morte pende,</p>",
+    "<p id=\"p99\">Só uma flôr humilde, misteriosa,<br/> Como um vago protesto da existencia,<br/> Desabroxa no fundo da consciencia.</p>",
+    "<h2 id=\"p100\">II</h2>",
+    "<p id=\"p101\">Dorme entre os gelos, flôr immaculada!<br/> Luta, pedindo um ultimo clarão<br/> Aos soes que ruem pela immensidão,<br/> Arrastando uma aureola apagada…</p>",
+    "<p id=\"p102\">Em vão! Do abismo a bôca escancarada<br/> Chama por ti na gélida amplidão…<br/> Sobe do poço eterno, em turbilhão,<br/> A treva primitiva conglobada…</p>",
+    "<p id=\"p103\">Tu morrerás tambem. Um ai supremo,<br/> Na noite universal que envolve o mundo,<br/> Ha de echoar, e teu perfume extremo</p>",
+    "<p id=\"p104\">No vacuo eterno se esvahirá disperso,<br/> Como o alento final dum moribundo,<br/> Como o ultimo suspiro do Universo.</p>",
+    "<h2 id=\"p105\"><em>ANIMA MEA</em></h2>",
+    "<p id=\"p106\">Estava a Morte ali, em pé, diante,<br/> Sim, diante de mim, como serpente,<br/> Que dormisse na estrada e de repente<br/> Se erguesse sob os pés do caminhante.</p>",
+    "<p id=\"p107\">Era de vêr a funebre bacchante!<br/> Que torvo olhar! que gesto de demente!<br/> E eu disse-lhe: «Que buscas, impudente,<br/> Loba faminta, pelo mundo errante?»</p>",
+    "<p id=\"p108\">—Não temas, respondeu (e uma ironia<br/> Sinistramente estranha, atroz e calma,<br/> Lhe torceu cruelmente a bôca fria).</p>",
+    "<p id=\"p109\">Eu não busco o teu corpo… Era um tropheu<br/> Glorioso demais… Busco a tua alma—<br/> Respondi-lhe: «A minha alma já morreu!»</p>",
+    "<h2 id=\"p110\"><em>ESTOICISMO</em></h2>",
+    "<p id=\"p111\">Tu que não crês, nem amas, nem esperas,<br/> Espirito de eterna negação,<br/> Teu halito gelou-me o coração<br/> E destroçou-me da alma as primaveras…</p>",
+    "<p id=\"p112\">Atravessando regiões austeras,<br/> Cheias de noite e cava escuridão,<br/> Como num sonho mau, só oiço um não<br/> Que eternamente echôa entre as esféras…</p>",
+    "<p id=\"p113\">—Porque suspiras, porque te lamentas,<br/> Cobarde coração? Debalde intentas<br/> Oppôr á Sorte a queixa do egoísmo…</p>",
+    "<p id=\"p114\">Deixa aos timidos, deixa aos sonhadores<br/> A esperança van, seus vãos fulgores…<br/> Sabe tu encarar sereno o abismo!</p>",
+    "<h2 id=\"p115\"><em>O CONVERTIDO</em></h2>",
+    "<p id=\"p116\">(A Gonçalves Crespo)</p>",
+    "<p id=\"p117\">Entre os filhos dum seculo maldito<br/> Tomei tambem logar na impia meza,<br/> Onde, sob o folgar, geme a tristeza<br/> Duma ancia impotente de infinito.</p>",
+    "<p id=\"p118\">Como os outros, cuspi no altar avito<br/> Um rir feito de fel e de impureza…<br/> Mas, um dia, abalou-se-me a firmeza,<br/> Deu-me rebate o coração contricto!</p>",
+    "<p id=\"p119\">Erma, cheia de tedio e de quebranto,<br/> Rompendo os diques ao represo pranto,<br/> Virou-se para Deus minha alma triste!</p>",
+    "<p id=\"p120\">Amortalhei na fé o pensamento,<br/> E achei a paz na inercia e esquecimento…<br/> Só me falta saber se Deus existe!</p>",
+    "<h2 id=\"p121\"><em>SEPULTURA ROMANTICA</em></h2>",
+    "<p id=\"p122\">Ali, onde o mar quebra, num cachão<br/> Rugidor e monotono, e os ventos<br/> Erguem pelo areal os seus lamentos,<br/> Ali se hade enterrar meu coração.</p>",
+    "<p id=\"p123\">Queimem-no os sóes da adusta solidão,<br/> Na fornalha do estio, em dias lentos;<br/> Depois, no hinverno, os sopros violentos<br/> Lhe revolvam em torno o árido chão…</p>",
+    "<p id=\"p124\">Até que se desfaça e, já tornado<br/> Em impalpavel pó, seja levado<br/> Nos turbilhões que o vento levantar…</p>",
+    "<p id=\"p125\">Com suas lutas, seu cançado anceio,<br/> Seu louco amor, dissolva-se no seio<br/> Desse infecundo, desse amargo mar!</p>",
+    "<h2 id=\"p126\"><em>LOGOS</em></h2>",
+    "<p id=\"p127\">(Ao sr. D. Nicolas Salmeron)</p>",
+    "<p id=\"p128\">Tu, que eu não vejo, e estás ao pé de mim<br/> E o que é mais, dentro em mim—que me rodeias<br/> Com um nimbo de afectos e de ideias,<br/> Que são o meu principio, meio e fim…</p>",
+    "<p id=\"p129\">Que extranho ser és tu (se és ser) que assim<br/> Me arrebatas comtigo e me passeias<br/> Em regiões inominadas, cheias<br/> De incanto e de pavor… de não e sim…</p>",
+    "<p id=\"p130\">És um reflexo apenas da minha alma,<br/> E em vez de te encarar com fronte calma<br/> Sobresalto-me ao vêr-te, e tremo e exoro-te…</p>",
+    "<p id=\"p131\">Falo-te, calas… calo, e vens atento…<br/> És um pai, um irmão, e é um tormento<br/> Ter-te a meu lado… és um tyranno, e adoro-te!</p>",
+    "<h2 id=\"p132\"><em>IGNOTUS</em></h2>",
+    "<p id=\"p133\">Onde te escondes? Eis que em vão clamamos,<br/> Suspirando e erguendo as mãos em vão!<br/> Já a voz enrouquece e o coração<br/> Está cançado—e já desesperamos…</p>",
+    "<p id=\"p134\">Por ceu, por mar e terras procuramos<br/> O Espirito que enche a solidão,<br/> E só a propria voz na immensidão<br/> Fatigada nos volve… e não te achamos!</p>",
+    "<p id=\"p135\">Ceus e terra, clamai, aonde? aonde?—<br/> Mas o Espirito antigo só responde,<br/> Em tom de grande tedio e de pezar:</p>",
+    "<p id=\"p136\">—Não vos queixeis, ó filhos da anciedade,<br/> Que eu mesmo, desde toda a eternidade,<br/> Tambem me busco a mim… sem me encontrar!</p>",
+    "<h2 id=\"p137\"><em>NO CIRCO</em></h2>",
+    "<p id=\"p138\">(A João de Deus)</p>",
+    "<p id=\"p139\">Muito longe daqui, nem eu sei quando,<br/> Nem onde era esse mundo, em que eu vivia…<br/> Mas tão longe… que até dizer podia<br/> Que emquanto lá andei, andei sonhando…</p>",
+    "<p id=\"p140\">Porque era tudo ali aério e brando,<br/> E lucida a existencia amanhecia…<br/> E eu… leve como a luz… até que um dia<br/> Um vento me tomou, e vim rolando…</p>",
+    "<p id=\"p141\">Cahi e achei-me, de repente, involto<br/> Em luta bestial, na arena féra,<br/> Onde um bruto furor bramia solto.</p>",
+    "<p id=\"p142\">Senti um monstro em mim nascer nessa hora,<br/> E achei-me de improviso feito féra…<br/> —É assim que rujo entre leões agora!</p>",
+    "<h2 id=\"p143\"><em>NÍRVANA</em></h2>",
+    "<p id=\"p144\">Para além do Universo luminoso,<br/> Cheio de fórmas, de rumor, de lida,<br/> De forças, de desejos e de vida,<br/> Abre-se como um vácuo tenebroso.</p>",
+    "<p id=\"p145\">A onda desse mar tumultuoso<br/> Vem ali expirar, esmaecida…<br/> Numa immobilidade indefinida<br/> Termina ali o ser, inerte, ocioso…</p>",
+    "<p id=\"p146\">E quando o pensamento, assim absorto,<br/> Emerge a custo desse mundo morto<br/> E torna a olhar as coisas naturaes,</p>",
+    "<p id=\"p147\">Á bella luz da vida, ampla, infinita,<br/> Só vê com tédio, em tudo quanto fita,<br/> A illusão e o vasio universaes.</p>",
+    "<h2 id=\"p148\"><em>TRANSCENDENTALISMO</em></h2>",
+    "<p id=\"p149\">(Ao sr. J. P. Oliveira Martins)</p>",
+    "<p id=\"p150\">Já socega, depois de tanta lucta,<br/> Já me descança em paz o coração.<br/> Cahi na conta, emfim, de quanto é vão<br/> O bem que ao Mundo e á Sorte se disputa.</p>",
+    "<p id=\"p151\">Penetrando, com fronte não enxuta,<br/> No sacrario do templo da Illusão,<br/> Só encontrei, com dôr e confusão,<br/> Trevas e pó, uma materia bruta…</p>",
+    "<p id=\"p152\">Não é no vasto mundo—por immenso<br/> Que elle pareça á nossa mocidade—<br/> Que a alma sacia o seu desejo intenso…</p>",
+    "<p id=\"p153\">Na esféra do invisivel, do intangivel,<br/> Sobre desertos, vacuo, soledade,<br/> Vôa e paira o espirito impassivel!</p>",
+    "<h2 id=\"p154\">NOTA</h2>",
+    "<p id=\"p155\">Publicados, no decurso de alguns annos, nos jornaes a <em>Harpa</em> e a <em>Renascença</em>, os Sonetos do sr. Anthero de Quental foram recebidos pelos entendedores por fórma tal, que julgamos fazer uma coisa agradavel aos assignantes daquelles jornaes, e ao publico em geral colligindo agora, no primeiro volume da Bibliotheca da Renascença, aquelles Sonetos, juntamente com alguns outros, do mesmo caracter e estilo, dispersos por varias publicações, e pondo desta fórma ao alcance dos apreciadores a serie completa dos Sonetos philosophicos até hoje produzidos pelo grande poeta das <em>Odes Modernas</em>, depois do apparecimento da segunda edição deste livro.</p>",
+    "<p id=\"p156\">A Red. da <em>Renascença</em>.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "HOMO"
+    },
+    {
+      "paragraph": 5,
+      "title": "DISPUTA EM FAMILIA"
+    },
+    {
+      "paragraph": 7,
+      "title": "I"
+    },
+    {
+      "paragraph": 12,
+      "title": "II"
+    },
+    {
+      "paragraph": 17,
+      "title": "MORS-AMOR"
+    },
+    {
+      "paragraph": 22,
+      "title": "Á VIRGEM SANTISSIMA"
+    },
+    {
+      "paragraph": 28,
+      "title": "ELOGIO DA MORTE"
+    },
+    {
+      "paragraph": 31,
+      "title": "I"
+    },
+    {
+      "paragraph": 36,
+      "title": "II"
+    },
+    {
+      "paragraph": 41,
+      "title": "III"
+    },
+    {
+      "paragraph": 46,
+      "title": "IV"
+    },
+    {
+      "paragraph": 51,
+      "title": "V"
+    },
+    {
+      "paragraph": 56,
+      "title": "VI"
+    },
+    {
+      "paragraph": 61,
+      "title": "DIVINA COMEDIA"
+    },
+    {
+      "paragraph": 67,
+      "title": "NO TURBILHÃO"
+    },
+    {
+      "paragraph": 72,
+      "title": "QUIA AETERNUS"
+    },
+    {
+      "paragraph": 78,
+      "title": "MORS LIBERATRIX"
+    },
+    {
+      "paragraph": 83,
+      "title": "O INCONSCIENTE"
+    },
+    {
+      "paragraph": 88,
+      "title": "CONSULTA"
+    },
+    {
+      "paragraph": 94,
+      "title": "ESPIRITUALISMO"
+    },
+    {
+      "paragraph": 95,
+      "title": "I"
+    },
+    {
+      "paragraph": 100,
+      "title": "II"
+    },
+    {
+      "paragraph": 105,
+      "title": "ANIMA MEA"
+    },
+    {
+      "paragraph": 110,
+      "title": "ESTOICISMO"
+    },
+    {
+      "paragraph": 115,
+      "title": "O CONVERTIDO"
+    },
+    {
+      "paragraph": 121,
+      "title": "SEPULTURA ROMANTICA"
+    },
+    {
+      "paragraph": 126,
+      "title": "LOGOS"
+    },
+    {
+      "paragraph": 132,
+      "title": "IGNOTUS"
+    },
+    {
+      "paragraph": 137,
+      "title": "NO CIRCO"
+    },
+    {
+      "paragraph": 143,
+      "title": "NÍRVANA"
+    },
+    {
+      "paragraph": 148,
+      "title": "TRANSCENDENTALISMO"
+    },
+    {
+      "paragraph": 154,
+      "title": "NOTA"
+    }
+  ],
+  "paragraphCount": 157,
+  "wordCount": 2662,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "19046",
+    "url": "https://www.gutenberg.org/ebooks/19046",
+    "edition": "Porto, Imprensa Portugueza. A folha da coleção indica 1881 e a folha de rosto interior indica 1880.",
+    "transcriptionCredits": "Rita Farinha e Online Distributed Proofreading Team"
+  },
+  "description": "Sonetos, de Antero de Quental. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Sonetos, de Antero de Quental. Leitura online, PDF e EPUB.",
+  "pdfPages": 21,
+  "downloads": {
+    "pdf": {
+      "filename": "Sonetos_Antero_De_Quental.pdf",
+      "bytes": 1076933,
+      "sha256": "82e55c75d0a33b4e04a2e23182bd8d5871e0cb74f4927baf5d77558405a08d84"
+    },
+    "epub": {
+      "filename": "Sonetos_Antero_De_Quental.epub",
+      "bytes": 851771,
+      "sha256": "b06143c6fcd9b00ed66dcd26581c6d55c544c126c568db08833015788b559018"
+    }
+  }
+}

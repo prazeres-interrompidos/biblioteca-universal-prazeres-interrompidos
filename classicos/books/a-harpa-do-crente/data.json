@@ -1,0 +1,1347 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "a-harpa-do-crente",
+  "title": "A Harpa do Crente",
+  "originalTitle": "A Harpa do Crente",
+  "author": "Alexandre Herculano",
+  "language": "pt-PT",
+  "collection": "Poesia",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-a-harpa-do-crente-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-harpa-do-crente-20261210/",
+  "titlePage": {
+    "title": "A Harpa do Crente",
+    "author": "Alexandre Herculano",
+    "collection": "Poesia",
+    "genre": "Poesia",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": ""
+  },
+  "technical": [
+    "<b>A Harpa do Crente · Alexandre Herculano</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Poesia.",
+    "Edição-fonte: Lisboa, Typographia da Sociedade Propagadora dos Conhecimentos Uteis, primeira série, 1838.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/ebooks/22742\">Project Gutenberg, eBook n.º 22742</a>.",
+    "Transcrição: Pedro Saborano.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">A Semana Sancta.</h2>",
+    "<h2 id=\"p1\">A S. Ex.<sup>a</sup> O MARQUEZ DE RESENDE.</h2>",
+    "<p id=\"p2\"><em>Em testemunho de amisade e veneração</em></p>",
+    "<p id=\"p3\">Offerece o Auctor.</p>",
+    "<h2 id=\"p4\">A Semana Sancta.</h2>",
+    "<p id=\"p5\">Der Gedanke Gott weckt einen<br/>furchterlichem Nachbar auf,<br/>sein Name heisst Richter.</p>",
+    "<p id=\"p6\"><em>Schiller.</em></p>",
+    "<h2 id=\"p7\">I.</h2>",
+    "<p id=\"p8\">Tibio o sol entre as nuvens do occidente<br/>Já lá se inclina ao mar. Grave e solemne<br/>Vai a hora da tarde!--O oeste passa<br/>Mudo nos troncos da lameda antiga,<br/>Que já borbulha á voz da primavera:<br/>O oeste passa mudo, e cruza a porta<br/>Ponteaguda do templo, edificado<br/>Por mãos rudes de avós, em monumento<br/>De uma herança de fé, que nos legaram,<br/>A nós seus netos, homens de alto esforço,<br/>Que nos rimos da herança, e que insultamos<br/>A cruz e o templo e a crença de outras eras:<br/>Nós, homens fortes, servos de tyrannos,<br/>Que sabemos tão bem rojar seus ferros<br/>Sem nos queixar, menospresando a Patria<br/>E a liberdade, e o combater por ella.<br/><br/>Eu não!--eu rujo escravo; eu creio e espero<br/>No Deus das almas generosas, puras,<br/>E os despotas maldigo.--Entendimento<em>Bronco</em>, lançado em seculo fundido<br/>Na servidão de goso ataviada,<br/>Creio que Deus é Deus, e os homens livres!</p>",
+    "<h2 id=\"p9\">II.</h2>",
+    "<p id=\"p10\">Oh sim!--rude amador de antigos sonhos,<br/>Irei pedir aos tumulos dos velhos<br/>Religioso enthusiasmo, e canto novo<br/>Hei-de tecer, que os homens do futuro<br/>Entenderão:--um canto escarnecido<br/>Pelos filhos dest&#x27; épocha mesquinha,<br/>Em que vim peregrino a vêr o mundo,<br/>E chegar a meu termo, e repousar-me<br/>Depois á sombra de um cypreste amigo.</p>",
+    "<h2 id=\"p11\">III.</h2>",
+    "<p id=\"p12\">Passa o vento os do portico da Igreja<br/>Esculpidos umbraes: correndo as naves<br/>Sussurrou, sussurrou entre as columnas<br/>De gothico lavor: no orgam do coro<br/>Veio em fim murmurar e esvaecer-se.<br/><br/>Mas porque sôa o vento?--Está deserto,<br/>Silencioso ainda o sacro templo:<br/>Nenhuma voz humana ainda recorda<br/>Os hymnos do Senhor. A natureza<br/>Foi a primeira em celebrar seu nome<br/>Neste dia de lucto e de saudade!<br/>Trévas da quarta feira eu vos saudo!<br/>Negras paredes, velhas testemunhas<br/>De todas essas orações de mágoa,<br/>Ou esperança, ou gratidão, ou sustos,<br/>Depositados ante vós nos dias<br/>De uma crença fervente, hoje enlutadas<br/>De mais escuro dó, eu vos saudo!<a href=\"#p51\">A loucura da cruz não morreu toda</a>Apoz dezoito seculos!--Quem chore<br/>Do sofrimento o Heróe existe ainda.<br/>Eu chorarei--que as lagrymas são do homem--<br/>Pelo Amigo do povo, assassinado<br/>Por tyrannos, e hypocritas, e turbas<br/>Envilecidas, barbaras, e servas.</p>",
+    "<h2 id=\"p13\">IV.</h2>",
+    "<p id=\"p14\">Tu, Anjo do Senhor, que accendes o estro;<br/>Que no espaço entre o abysmo e os ceus vagueas,<br/>D&#x27;onde mergulhas no oceano a vista;<br/>Tu que do trovador na mente arrojas<br/>Quanto ha nos ceus esperançoso e bello,<br/>Quanto ha no inferno tenebroso e triste,<br/>Quanto ha nos mares magestoso e vago,<br/>Hoje te invoco!--oh vem!--lança em minha alma<br/>A harmonia celeste e o fogo e o genio,<br/>Que dêm vida e vigor a um carme pio.</p>",
+    "<h2 id=\"p15\">V.</h2>",
+    "<p id=\"p16\">A noite escura desce: o sol de todo<br/>Nos mares se afogou: a luz dos mortos,<br/>Dos brandões o clarão fulgura ao longe,<br/>No cruzeiro somente e em volta da ara:<br/>E pelas naves começou ruído<br/>De compassado andar. Fiéis acodem<br/>A visitar o Eterno, e ouvir queixumes<br/>Do vate de Sion. Em breve os monges<br/>Lamentosas canções aos ceus erguendo,<br/>Sua voz unirão á voz desse orgam,<br/>E os sons e os écchos reboaráõ no templo.<br/>Mudo o côro depois, neste recinto<br/>Dentro em bem pouco reinará silencio,<br/>O silencio dos tumulos, e as trevas<br/>Cubrirão por esta área a luz escassa<br/>Despedida das lampadas, que pendem<br/>Ante os altares, bruxuleando frouxas.<br/>Imagem da existencia!--Em quanto passam<br/>Os dias infantís, as paixões tuas,<br/>Homem, qual então és, são debeis todas:<br/>Cresceste:--ei-las torrente, em cujo dorso<br/>Sobrenadam a dor, e o pranto, e o longo<br/>Gemido do remorso, a qual lançar-se<br/>Vai, com rouco estridor, no antro da morte,<br/>Lá onde é tudo horror, silencio, noite.<br/>Da vida tua instantes florescentes<br/>Foram dous, e não mais: as cãas e rugas,<br/>Breve, rebate de teu fim te deram.<br/>Tu foste apenas som, que o ar ferindo<br/>Se esvaíu pelo espaço immensuravel.<br/><br/>E a casa do Senhor ergueu-se!--o ferro<br/>Cortou a penedia; e o canto enorme.<br/>Polido alveja alli no espesso panno<br/>Do muro collossal, que ha visto as eras<br/>Velhas chegar, e adormecer-lhe ao lado:<br/>A faia e o sobro no caír rangeram<br/>Sob o machado: a trave affeiçoou-se;<br/>Lá na cimo pousou: restruge ao longe<br/>De martellos fragor, e eis ergue o templo,<br/>Por entre as nuvens, bronzeadas grimpas.<br/><br/>Homem, do que és capaz! Tu, cujo alento,<br/>Se esváe, como da cerva a leve pista<br/>No pó se apaga ao respirar da tarde,<br/>Do seio dessa terra em que és estranho<br/>Saír fazes as moles seculares,<br/>Que por ti, morto, fallem: dás na idéa<br/>Eterna duração ás obras tuas!<br/>Tua alma é immortal, e a prova a déste!</p>",
+    "<h2 id=\"p17\">VI.</h2>",
+    "<p id=\"p18\">Anoiteceu:--nos claustros resoando<br/>As pisadas dos monges ouço: eis entram;<br/>Eis se curvaram para o chão beijando<br/>O pavimento, a pedra: oh sim, beijai-a!<br/>Igual vos cubrirá a cinza um dia,<br/>Talvez em breve--e a mim. Consolo ao morto<br/>É a pedra do tumulo. Se-lo-ia<br/>Mais se do justo só a herança fora;<br/>Mas tambem ao malvado é dada a campa.<br/><br/>E o criminoso dormirá quieto<br/>Entre os bons sotterrado!--Oh não! em quanto<br/>No templo ondeam silenciosas turbas,<br/>Exultarão do abysmo os moradores,<br/>Vendo o hypocrita vil, mais ímpio que elles,<br/>Que escarnece do Eterno, e a si se engana;<br/>Vendo o que julga que orações apagam<br/>Vicios e crimes, e o motejo e o riso<br/>Dado em resposta ás lagrymas do pobre;<br/>Vendo os que nunca ao infeliz soltaram<br/>De consolo palavra, ou de esperança:<br/>Sim:--malvados tambem hão-de pisar-lhes<br/>Os frios restos que separa a terra,<br/>Um punhado de terra, a qual os ossos<br/>Destes ha-de cubrir em tempo breve,<br/>Como cubriu os seus, qual vai sumindo<br/>Nos mysterios da campa a humanidade.<br/><br/>Porém a turba esvae-se: ermam bem poucos<br/>Do templo na amplidão: só lá no fundo<br/>De affumada capella, o justo as preces<br/>Ergue pio ao Senhor, as preces puras<br/>De um coração que espera, e não mentidas<br/>De labios de impostor, que engana as turbas<br/>Com seu meneio hypocrita, calcando<br/>Na alma lodosa da blasphemia o grito.<br/>Então exultarão os bons, e o ímpio,<br/>Que passou, tremerá. Em fim, de vivos,<br/>Da voz, do respirar o som confuso<br/>Vem-se verter no sussurrar das praças,<br/>E pela galilé só ruge o vento.<br/>Em trevas não ficou silenciosas<br/>O sagrado recinto: os candieiros,<br/>No gelado ambiente ardendo a custo,<br/>Espalham debeis raios que reflectem<br/>Das pedras pela alvura; o negro mocho,<br/>Companheiro do morto, horrido pio<br/>Solta lá da cornija; pelas fendas<br/>Dos sepulchros deslisa um fumo espesso,<br/>Ondêa pela nave--esvái-se: um longo<br/>Suspiro não se ouviu!--Olhai! lá se erguem<br/>De umas espectros palidos, medonhos,<br/>A quem baço clarão da luz dos mortos<br/>Ainda custa a soffrer:--eis de outras surgem<br/>Radiosos espiritos que o premio<br/>Da virtude, nos ceus, hão recebido:<br/>Alli treme ante o pobre o rico, e o forte<br/>Ante o humilde, que nelle os olhos fita<br/>Severo:--oh que tormento! infernaes dores<br/>São doces para o máu, a par do aspecto<br/>Do bom, que mudo lhe recorda os crimes.<br/>Ai!--nem paz cabe nos mortos! Entre as campas<br/>Ainda habita o remorso. Embalde, espectro,<br/>Te curvas ante as aras que insultaste:<br/>Debalde imploras o perdão celeste.<br/>Expiraste: o perdão morreu comtigo.<br/>Infeliz para sempre, a mão levanta<br/>A essa fronte gelada; entre teus olhos<br/>De azulado fulgor ampla rajada<br/>Toca--eterno signal que no perverso<br/>Do cherubim da morte a dextra estampa:<br/>Toca-a... Deus reprovou-te; a herança tua<br/>Volveu-se em maldicção: luz de esperança<br/>Para ti apagou-se: o abysmo evoca<br/>O filho seu; despenha-te no abysmo!</p>",
+    "<h2 id=\"p19\">VII.</h2>",
+    "<p id=\"p20\">Vaga meditação onde arrojaste<br/>Minha imaginação!--ás horas mortas<br/>De alta noite, no templo solitario,<br/>E em congresso de mortos, quando o espanto<br/>Os resguarda co&#x27;as azas acurvadas<br/>Da vista do que vive!--Alli corria<br/>Minha mente, qual vaga a mente do homem,<br/>Que em febre ardente desvairou por sonhos,<br/>Onde se ajunctam troços de existencias,<br/>Em nebuloso quadro; ou como ondea,<br/>Entre a esperança e o susto, o moribundo,<br/>A quem do passamento o véu já cinge<br/>A amarellada fronte, e a quem já pesam<br/>Sobre os olhos as palpebras, que affrouxa<br/>Do anjo da morte o resonante grito.</p>",
+    "<h2 id=\"p21\">VIII.</h2>",
+    "<p id=\"p22\">Mas troa a voz do monge, e no meu seio<br/>O coração bateu. Eia, retumbem<br/>Pela abobada aguda os sons dos psalmos,<br/>Que em dia de afflicção<a href=\"#p55\">ignoto vate Teceu</a>, banhado em dôr: talvez foi elle<br/>O primeiro cantor que em varias cordas,<br/>Á sombra das palmeiras da Idumea,<br/>Soube entoar melodioso um hymno.<br/>Deus inspirava então os trovadores<br/>Do seu povo querido, e a Palestina,<br/>Rica dos meigos dons da natureza,<br/>Tinha o sceptro tambem do enthusiasmo.<br/>Virgem o genio ainda, o estro puro<br/>Louvava Deus somente, á luz da aurora,<a href=\"#p58\">E ao esconder-se o sol entre as montanhas De Bethoron</a>:--agora o genio é morto<br/>Para o Senhor, e os cantos dissolutos<br/>Do lodoso folguedo os ares rompem,<br/>Ou sussurram por paços de tyrannos,<br/>Assellados de putrida lisonja,<br/>Por preço vil, como o cantor que os tece.</p>",
+    "<h2 id=\"p23\">IX.</h2>",
+    "<p id=\"p24\"><em><a href=\"#p61\">O Psalmo.</a></em></p>",
+    "<p id=\"p25\">Quanto é grande o meu Deus!... Té onde chega<br/>      O seu poder immenso!<br/>Elle abaixou os ceus, desceu, calcando<br/>      Um nevoeiro denso.<br/>Dos cherubins nas azas radiosas<br/>      Sentado elle voou:<br/>E sobre turbilhões de rijo vento<br/>      O mundo rodeou.<br/>Se lança á terra o olhar, a terra treme,<br/>      E os mares assustados<br/>Bramem ao longe, e os montes lançam fumo,<br/>      Da sua mão tocados.<br/>Se pensou no Universo, ei-lo patente<br/>      Todo perante o Eterno:<br/>Se o quiz, o firmamento os seios abre,<br/>      Abre os seios o inferno.<br/>Dos olhos do Senhor, homem, se podes,<br/>      Esconde-te um momento:<br/>Vê onde encontrarás logar que fique<br/>      Da sua vista isento:<br/>Sobe aos ceus, transpõe mares, busca o abysmo,<br/>      Lá teu Deus has-de achar;<br/>Elle te guiará, e a dextra sua<br/>      Lá te ha-de sustentar:<br/>Desce á sombra da noite, e no seu manto<br/>      Involver-te procura;<br/>Mas as trévas para elle não são trévas;<br/>      Nem é a noite escura.<br/>No dia do furor, em vão buscáras<br/>      Fugir ante o Deus forte,<br/>Quando do arco tremendo, irado, impelle<br/>      Setta em que pousa a morte.<br/>Mas o que o teme dormirá tranquillo<br/>      No dia extremo seu,<br/>Quando na campa se rasgar da vida<br/>      Das illusões o véu.</p>",
+    "<h2 id=\"p26\">X.</h2>",
+    "<p id=\"p27\">Callou-se o monge: sepulchral silencio<br/>Á sua voz seguiu-se:<a href=\"#p78\">e um som soturno De orgam partiu-o</a>; som que assemelhava<br/>O suspiro saudoso, e os ais de filha,<br/>Que chora solitaria o páe, que dorme<br/>Seu ultimo, profundo e eterno somno.<br/>Harmonias depois soltou mais doces<br/>O instrumento suave; e ergueu-se o canto,<br/>O lamentoso canto do propheta,<br/>Da patria sobre o fado. Elle, que o víra,<br/>Sentado entre ruinas, contemplando<br/>Seu avíto esplendor, seu mal presente,<br/>A quéda lhe chorou: lá na alta noite,<a href=\"#p81\">Modulando o Nebel</a>, via-se o vate<br/>Nos derrubados porticos, abrigo<a href=\"#p84\">Do immundo stellio</a> e gemedora poupa,<br/>Extasiado--e a lua scintillando<br/>Na sua calva fronte, onde pesavam<br/>Annos e annos de dor: ao venerando<br/>Nas encovadas faces fundos regos<br/>Tinham aberto as lagrymas: ao longe,<a href=\"#p87\">Nas margens do Kedron, a rãa grasnando</a>Quebrava a paz dos tumulos. Que tumulo<br/>Era Sion!--o vasto cemiterio<br/>Dos fortes de Israel. Mais venturosos<br/>Que seus irmãos, morreram pela patria;<br/>A patria os sepultou dentro em seu seio:<br/>Elles, em Babylonia, as mãos em ferros,<br/>Passam de escravos miseranda vida,<br/>Que Deus pesou seus crimes, e, ao pesá-los,<br/>A dextra lhe vergou. Não mais no templo<br/>A nuvem repousára, e os ceus de bronze<br/>Dos prophetas aos rogos se amostravam,<a href=\"#p90\">O vate de Anathoth</a> a voz soltára<a href=\"#p93\">Entre o povo infiel, de Eloha em nome:</a>Ameaças, promessas, tudo inutil;<br/>De ferro os corações não se dobraram.<br/>Vibrou-se a maldicção: bem como um sonho<br/>Jerusalem passou: sua grandesa<br/>Somente existe em derrocadas pedras.<br/>O vate de Anathoth, sobre seus restos,<br/>Com tal lamento se doeu da patria:<br/>Canto de morte alçou: da noite as larvas<br/>O som lhe ouviram: squallido esqueleto,<br/>Rangendo os ossos, d&#x27;entre a hera e musgos<br/>Do portico do templo erguia um pouco,<br/>Alvejando, a caveira:--era-lhe alivio<br/>Do sagrado cantor a voz suave<br/>Desferida ao luar, triste, no meio<br/>Da vasta solidão que o circumdava:<br/>O propheta gemeu: não era o estro,<br/>Ou o vivido júbilo que outrora<a href=\"#p96\">Inspirára Moysés:</a> o sentimento<br/>Fui sim pungente do silencio e morte,<br/>Que da patria lhe fez sobre o cadaver<br/>A elegia da noite erguer, e o pranto<br/>Derramar da esperança e da saudade.</p>",
+    "<h2 id=\"p28\">XI.</h2>",
+    "<p id=\"p29\"><em><a href=\"#p99\">A Lamentação.</a></em></p>",
+    "<p id=\"p30\">Como assim jaz e solitaria e quêda<br/>Esta cidade outrora populosa!<br/>Qual viuva ficou e tributaria<br/>      A senhora das gentes.<br/>Chorou durante a noite: em pranto as faces<br/>Sosinha, entregue á dôr, nas penas suas<br/>Ninguem a consolou: os mais queridos<br/>      Contrarios se volveram.<br/>As amplas ruas de Sion são ermas,<br/>E cubertas de relva: os sacerdotes<br/>Gemem: as virgens pallidas suspiram<br/>      Involtas na amargura.<br/>Dos filhos de Israel nas cavas faces<br/>Está pintada a macilenta fome;<br/>Mendigos vão pedir, pedir a estranhos,<br/>      Um pão de infamia eivado.<br/>O tremulo ancião, de longe, os olhos<br/>Volta a Jerusalem, della fugindo;<br/>Vê-a, suspira, cáe, e em breve expira<br/>      Com seu nome nos labios.<br/>Que horror!--as proprias mães os seus filhinhos<br/>Despedaçaram: barbaras quaes tygres,<br/>Os sanguinosos membros palpitantes<br/>      No ventre sepultaram.<br/>Grande Deus, nosso opprobrio olha piedoso!<br/>Cessa de Te vingar! Vê-nos escravos,<br/>Servos de servos em paiz estranho;<br/>      Adoça nossos males!<br/>Acaso serás Tu sempre inflexivel?<br/>Esquecèste de todo a nação tua?<br/>O pranto dos hebreus não Te commove?<br/>      És surdo a seus lamentos?</p>",
+    "<h2 id=\"p31\">XII.</h2>",
+    "<p id=\"p32\">Doce era a voz do velho: o som do Nablo<br/>Sonoro: o ceu sereno: clara a terra<br/>Pelo brando fulgor do astro da noite:<br/>E o propheta parou: erguidos tinha<br/>Os olhos para o ceu, onde buscava<br/>Um raio de esperança e de conforto:<br/>E elle calára já, e ainda os ecchos,<br/>Entre as minas sussurrando, ao longe<br/>Iam os sons levar de seus queixumes.</p>",
+    "<h2 id=\"p33\">XIII.</h2>",
+    "<p id=\"p34\">Chôro piedoso, o chôro consagrado<br/>Ás desditas dos seus. Honra ao propheta!<br/>Oh margens do Jordão, paiz tão lindo,<br/>Que fostes e não sois, tambem suspiro<br/>Doído vos consagro!--Assim fenecem<br/>Imperios, reinos, solidões tornados!...<br/>Não:--nenhum deste modo: o peregrino<br/>Pára em Palmyra e pensa: o braço do homem<br/>A sacudiu á terra, o fez dormissem<br/>O seu ultimo somno os filhos della--<br/>E elle o veio dormir pouco mais longe:<br/>Mas se chega a Sion treme, enxergando<br/>Seus lacerados restos. Pelas pedras,<br/>Aqui e alli dispersas, ainda escripta<br/>Parece vêr-se uma inscripção de agouros,<a href=\"#p118\">Bem como aquella que aterrou um ímpio</a>Quando, no meio de ruidosa festa,<br/>Blasphemava dos ceus, e mão ignota<br/>O dia extremo lhe apontou de crimes.<br/>A maldicção do Eterno está vibrada<br/>Sobre Jerusalem!--Quanto é terrivel<br/>A vingança de Deus! O Israelita,<br/>Sem patria, e sem abrigo, vagabundo,<br/>Odio dos homens, neste mundo arrasta<br/>Uma existencia mais cruel que a morte,<br/>E que vem terminar a morte e inferno.<br/>Desgraçada nação!--aquelle solo<br/>Onde manava o mel, onde o carvalho,<br/>O cedro e a palma o verde, ou claro ou torvo,<br/>Tão grato á vista, em bosques misturavam:<br/>Onde o lyrio e a cecem nos prados tinham<br/>Crescimento espontaneo entre as roseiras,<a href=\"#p122\">Hoje, campo de lagrymas, só cria Humilde musgo de escalvados cerros.</a></p>",
+    "<h2 id=\"p35\">XIV.</h2>",
+    "<p id=\"p36\"><a href=\"#p125\">Ide vós a Mambré</a>:--lá, bem no meio<br/>De um valle, outrora de verdura ameno,<br/>Erguia-se um carvalho magestoso:<br/>Debaixo de seus ramos, largos dias<br/>Abrahão repousou:<a href=\"#p128\">na primavera Vinham os moços adornar-lhe o tronco</a>De capellas cheirosas de boninas,<br/>E corêas gentis traçar-lhe em roda.<br/>Nasceu com o orbe a planta veneravel,<br/>Viu passar gerações, julgou seu dia<br/>Final fosse o do mundo, e quando airosa<br/>Por entre as densas nuvens se elevava,<br/>Mandou o Nume aos aquilões rugíssem.<br/>Ei-la por terra! As folhas, pouco a pouco,<br/>Murcharam-se caíndo, e o rei dos bosques<br/>Servio do pasto aos tragadores vermes:<br/>Deus estendeu a mão:--no mesmo instante<br/>A vinha se mirrou: juncto aos ribeiros<br/>Da Palestina os platanos frondosos<br/>Não mais cresceram, como d&#x27;antes, bellos:<br/>O armento, em vez de relva, achou nos prados<br/>Somente ingratas, espinhosas urzes.<a href=\"#p131\">No Golgotha plantada, a Cruz clamára</a>Justiça: a seu clamor horrido espectro<a href=\"#p134\">No Moriah sentou-se</a>; era seu nome<br/>Assolação--e despregando um grito,<br/>Caíu com longo som de um povo a campa.<br/>Assim a herança de Judah, outrora<br/>Grata ao Senhor, existe só nos ecchos<br/>Do tempo que já foi, e que ha passado<br/>Como hora de prazer entre desditas.<br/><br/>Minha Patria onde existe?<br/>                  É lá somente!<br/><br/>Oh lembrança da Patria acabrunhada<br/>Um suspiro tambem tu me has pedido:<br/>Um suspiro arrancado aos seios d&#x27;alma<br/>Pela offuscada gloria, e pelos crimes<br/>Dos homens que ora são, e pelo opprobrio<br/>Da mais illustre das nações da terra!<br/><br/>A minha triste Patria era tão bella,<br/>E forte, e virtuosa! e ora o guerreiro<br/>E o sabio e o homem bom acolá dormem,<br/>Acolá, nos sepulchros esquecidos,<br/>Que a seus netos infames nada contam<br/>Da antiga honra e pudor e eternos feitos.<br/><br/>O escravo portuguez agrilhoado<br/>Carcomir-se-lhes deixa juncto ás lousas<br/>Os decepados troncos desse arbusto,<br/>Por mãos delles plantado á liberdade,<br/>E por tyrannos derrubado em breve,<br/>Quando patrias virtudes se acabaram,<br/>Como um sonho da infancia.<br/>                        O vil escravo<br/>Immerso em vicios, em bruteza e infamia<br/>Não erguerá os macerados olhos<br/>Para esses troncos, que destroem vermes<br/>Sobre as cinzas de heróes, e, acceso em pejo,<br/>Não surgirá jámais?--Não ha na terra<br/>Coração portuguez, que mande um brado<br/>De maldicção atroz, que vá cravar-se<br/>Na vigilia e no somno dos tyrannos,<br/>E envenenar-lhes o prazer nos braços<br/>Das prostitutas vís, e em seus banquetes<br/>De embriaguez, lançar fel e amarguras?<br/><br/>Não!--Bem como um cadaver já corrupto,<br/>A nação se dissolve: e em seu lethargo<br/>O povo, involto na miseria, dorme.</p>",
+    "<h2 id=\"p37\">XV.</h2>",
+    "<p id=\"p38\">Oh, talvez, como o vate, ainda algum dia<br/>Terei de erguer á Patria hymno de morte,<br/>Sobre seus mudos restos vagueando!<br/>Sobre seus restos?--Nunca! Eterno, escuta<br/>Minhas preces e lagrymas:--se em breve,<br/>Qual jaz Sion, jazer deve Ulissea:<br/>Se o anjo do exterminio ha-de riscá-la<br/>Do meio das nações, que d&#x27;entre os vivos<br/>Risque tambem meu nome, e não me deixe<br/>Na terra vaguear, orpham de Patria.</p>",
+    "<h2 id=\"p39\">XVI.</h2>",
+    "<p id=\"p40\">Cessou da noite a grão solemnidade<br/>Consagrada á tristeza, e a memorandas<br/>Recordações:--os monges se prostraram<br/>A face unida á pedra: a mim, a todos<br/>Correm dos olhos lagrymas suaves<br/>De compuncção. Atheu, entra no templo;<br/>Não temas esse Deus, que os labios negam,<br/>E o coração confessa: a corda do arco<br/>Da vingança, em que a morte se debruça<br/>Frouxa está; Deus é bom; entra no templo.<br/>Tu para quem a morte ou vida é fórma,<br/>Fórma sómente de mais puro barro,<br/>Que nada crês, mas nada esperas, olha,<br/>Olha o conforto do christão: se o calis<br/>Da amargura a provar os ceus lhe deram,<br/>Elle se consolou: balsamo sancto<br/>Dentro no coração a fé lhe entorna<br/>&quot;Deus piedade terá!&quot;--Eis seu gemido:<br/>Porque a esperança lhe sussurra emtorno:<br/>&quot;Aqui--ou lá--a Providencia é justa.&quot;<br/><br/>Atheu, a quem o mal fizera escravo,<br/>Teu futuro qual é? Quaes são teus sonhos?<br/>No dia da afflicçâo emmudeceste<br/>Ante o espectro do mal. E a quem alçaras<br/>O gemente clamor?--Ao mar, que as ondas<br/>Não altera por ti?--Ao ar, que some<br/>Pela sua amplidão as queixas tuas?<br/>Aos rochedos alpestres, que não sentem,<br/>Nem sentir podem teu gemido inutil?<br/>Tua dôr, teu prazer existem, passam,<br/>Sem porvir, sem passado, e sem sentido.<br/>Nas angustias da vida, o teu consolo<br/>O suicidio é só, que te promette<br/>Rica messe de goso, a paz do nada!--<br/>E ai de ti, se buscaste, em fim, repouso,<br/>No limiar da morte indo assentar-te!<br/>Alli grita uma voz no ultimo instante<br/>Do passamento: a voz atterradora<br/>Da<em>Consciencia</em> é ella: e has-de escutá-la<br/>Mau grado teu: e tremerás em sustos,<br/>Desesperado aos ceus erguendo os olhos<br/>Irados, de travez, amortecidos--<br/>Aos ceus, cujo caminho a Eternidade<br/>Co&#x27;a vagarosa mão te vai cerrando,<br/>Para guiar-te á solidão das dores,<br/>Onde maldigas teu primeiro alento,<br/>Onde maldigas teu extremo arranco,<br/>Onde maldigas a existencia e a morte.</p>",
+    "<h2 id=\"p41\">XVII.</h2>",
+    "<p id=\"p42\">Calou tudo no templo: o ceu é puro:<br/>A tempestade ameaçadora dorme.<br/>No espaço immenso os astros scintillantes<br/>O Rei da creação louvam com hymnos,<br/>Não ouvidos por nós, nas profundezas<br/>Do nosso abysmo. E aos cantos do Universo,<br/>Ante milhões de estrellas, que recamam<br/>O firmamento, ajunctará seu canto<br/>Mesquinho trovador?--Que vale uma harpa<br/>Mortal, no meio da harmonia etherea,<br/>No concerto da noite? Oh, no silencio,<br/>Eu pequenino verme irei sentar-me<br/>Aos pés da Cruz, nas trévas do meu nada.<br/>Assim se apaga a lampada nocturna<br/>Ao despontar do sol o alvor primeiro:<br/>Por entre a escuridão deu claridade,<br/>Mas do dia ao nascer, que já rutila,<br/>As torrentes de luz vertendo ao longe,<br/>Da lampada o clarão sumiu-se inutil<br/>Nesse fulgido mar, que inunda a terra.</p>",
+    "<p id=\"p43\"><em>Lisboa</em>--1829.</p>",
+    "<h2 id=\"p44\">NOTAS.</h2>",
+    "<h2 id=\"p45\">NOTAS.</h2>",
+    "<p id=\"p46\">Eis o poema da minha mocidade: são os unicos versos que conservo desse tempo, em que nada neste mundo deixava para mim de respirar poesia. Se hoje me dissessem: faze um poema de quinhentos versos ácerca da Semana Sancta, eu olharia ao primeiro aspecto esta proposição como um absurdo: entretanto eu mesmo ha nove annos realizei esse absurdo. Não é esta a primeira das minhas contradiccções, e espero em Deus, e na minha sincera consciencia, que não seja a ultima.</p>",
+    "<p id=\"p47\">Quando compuz estes versos, ainda eu possuia toda a vigorosa ignorancia da juventude; ainda eu cria conceber toda a magnificencia do grande drama do christianismo, e que a minha harpa estava affinada para cantar um tal objecto. Enganava-me; a Semana Sancta do poeta não saíu semelhante á Semana Sancta da Religião. O que é esta, de feito?--Um poema representado, um drama, cuja essencia é um facto universal, o maior de todos; o que veio mudar idéas, civilisação, e destinos do genero humano inteiro. Tinha eu forças para o tractar? Não por certo; porque até hoje só houve um Klopstock; talvez só um haverá até a consummação dos seculos.</p>",
+    "<p id=\"p48\">Assim, eu corri as memorias do passado, e as esperanças do fucturo; chorei sobre Jerusalem, e sobre a minha patria; subi aos ceus, e desci aos infernos; saudei o sol, e as trévas da noite; em tudo, e em toda a parte busquei inspirações, menos onde as devia buscar; por que acima da minha comprehensão estava o meu objecto--a redempção, e as suas consequencias. Foi disto justamente que eu não tractei; e era disto que eu devia tractar, se o podesse ou soubesse fazer.</p>",
+    "<p id=\"p49\">Porque, pois, não acompanharam estes versos os outros da primeira mocidade no caminho da fogueira! Porque publíco um poema falho na mesmissima essencia da sua concepção!</p>",
+    "<p id=\"p50\">Porque tenho a consciencia de que ha ahi poesia; e porque não ha poeta, que, tendo essa consciencia, consinta de bom grado em deixar nas trévas o fructo das suas vigilias.</p>",
+    "<h2 id=\"p51\"><a href=\"#p12\">[Pag. 9.]</a></h2>",
+    "<p id=\"p52\"><em>A loucura da Cruz não morreu toda</em></p>",
+    "<p id=\"p53\">&quot;Verbum enim Crucis pereuntibus quidem stultitia est&quot;.</p>",
+    "<p id=\"p54\"><em>Paul. Ad Corinth. 1.--1.</em></p>",
+    "<h2 id=\"p55\"><a href=\"#p22\">[Pag. 15.]</a></h2>",
+    "<p id=\"p56\"><em>ignoto vate</em><em>Teceu</em></p>",
+    "<p id=\"p57\">Ainda que os Psalmos se attribuam geralmente a David, ha ácerca disso muita incertesa, e o que, ao menos, parece indubitavel é que alguns lhe não pertencem, por fallarem no captiveiro de Babylonia, e trazerem allusões a épochas mais recentes. Verdade é que se chegou a crer heretica semelhante opinião; mas os Padres gregos, e com elles Sancto Hilario, e S. Jeronymo, julgam absurdo attribui-los todos a David. Esdras voltando do captiveiro foi quem reuniu estes hymnos, e nessa collecção é provavel fizesse entrar todas os poesias hebraicas deste genero lyrico e religioso.</p>",
+    "<h2 id=\"p58\"><a href=\"#p22\">[Pag. 16.]</a></h2>",
+    "<p id=\"p59\"><em>E ao esconder-se o sol entre as montanhas De Bethoron</em></p>",
+    "<p id=\"p60\">Bethoron inferior, cidade situada perto de Gadara ou Gazara e de Bethel, e todas ellas em uma serie de montanhas no extremo da Tribu de Ephraim, ao occidente de Jerusalem. Cumpre não a confundir com a outra Bethoron ou Bethra, a quatro milhas de Jerusalem para o norte, no caminho de Sichem ou Naplusa.</p>",
+    "<h2 id=\"p61\"><a href=\"#p24\">[Pag. 16.]</a></h2>",
+    "<p id=\"p62\"><em>O Psalmo.</em></p>",
+    "<p id=\"p63\">Commota est, et contremuit terra: fundamenta montium conturbata sunt, et commota sunt, quoniam iratus est eis.</p>",
+    "<p id=\"p64\">Ascendit fumus in ira ejus: et ignis à facie ejus exarsit: carbones succensi sunt ab eo.</p>",
+    "<p id=\"p65\">Inclinavit coelos et descendit: et caligo sub pedibus ejus.</p>",
+    "<p id=\"p66\">Et ascendit super cherubim, et volavit: volavit super pennas ventorum.</p>",
+    "<p id=\"p67\"><em>Psalm. 17--v. 8--9--10--11.</em></p>",
+    "<p id=\"p68\">Quò ibo a spiritu tuo? et quò à facie tua figiam?--</p>",
+    "<p id=\"p69\">Si ascendero in coelum, tu illic es: si descendero in infernum, ades.</p>",
+    "<p id=\"p70\">Si sumpsero pennas meas diluculo, et habitavero in extremis maris:</p>",
+    "<p id=\"p71\">Etenim illuc manus tua deducet me: et tenebit me dextera tua.</p>",
+    "<p id=\"p72\">Et dixi: Forsitan tenebrae conculcabunt me: et nox illuminatio mea in deliciis meis.</p>",
+    "<p id=\"p73\">Quia tenebrae non obscurabuntur a te, et nox sicut dies illuminabitur: sicut tenebrae ejus, sicut et lumen ejus.</p>",
+    "<p id=\"p74\"><em>Psalm. 138--v. 7--8--9--10--11--12.</em></p>",
+    "<p id=\"p75\">------- arcum suum tetendit et paravit illum.</p>",
+    "<p id=\"p76\">Et in eo paravit vasa mortis, sagittas suas ardentibus effecit.</p>",
+    "<p id=\"p77\"><em>Psalm. 7--v. 13--14.</em></p>",
+    "<h2 id=\"p78\"><a href=\"#p27\">[Pag. 18.]</a></h2>",
+    "<p id=\"p79\"><em>------ e um som soturno Do orgam partiu-o:</em></p>",
+    "<p id=\"p80\">O orgam é um instrumento propriissimo para acompanhar os hymnos religiosos. Os protestantes, apartando-se da communhão romana, e fazendo voltar o culto quasi á simplicidade primitiva, conservaram nos seus templos este instrumento, cujos sons melodiosos, e ao mesmo tempo severos, se adaptam tão bem ás idéas que suscitam os cantos da Igreja. O primeiro orgam, que se viu no occidente da Europa, foi o que mandou, em 758, Constantino Copronymo, imperador de Constantinopola, a Pepino, pae de Carlos-Magno. Depois o seu uso se tomou quasi exclusivo nos templos.</p>",
+    "<h2 id=\"p81\"><a href=\"#p27\">[Pag. 18.]</a></h2>",
+    "<p id=\"p82\"><em>Modulando o Nebel</em></p>",
+    "<p id=\"p83\">O <em>Nebel</em>, que os gregos traduzem por <em>Psalterion</em> ou <em>Nablon</em>, era entre os hebreus um instrumento proprio da musica religiosa, como entre os christãos o orgam. A sua fórma triangular, e o ser instrumento de cordas, fez com que na Vulgata se vertesse a palavra hebraica <em>Nebel</em>, umas vezes por lyra, outras por cythara, sem ser nenhuma das duas cousas. Veja-se a Dissertação de Calmet ácerca da musica dos hebreus.</p>",
+    "<h2 id=\"p84\"><a href=\"#p27\">[Pag. 18.]</a></h2>",
+    "<p id=\"p85\"><em>Do immundo Stellio</em></p>",
+    "<p id=\"p86\">O Stellio é o lagarto da 1.<sup>a</sup> especie, ou a salamandra de Lacepede. <em>Stellio</em> manibus nititur et moratur in aedibus regis. <em>Prov. 30 v. 28</em>--Migale, et chamaeleon, et <em>stellio</em>, et lacerta, et talpa. <em>Levit. 11--v. 30.</em></p>",
+    "<h2 id=\"p87\"><a href=\"#p27\">[Pag. 19.]</a></h2>",
+    "<p id=\"p88\"><em>Nas margens do Kedron a rãa grasnando</em></p>",
+    "<p id=\"p89\">A torrente de <em>Kedron</em>, que passa entre Jerusalem e o monte Olivete, ao oriente da cidade, sécca inteiramente no estio, e no hynverno as suas aguas são torvas e avermelhadas. D&#x27;ahi o seu nome, que sôa como--<em>torrente da tristeza</em>--. Alguem lhe chamou--<em>torrente dos cedros</em>, tomando a palavra hebraica <em>Kedron</em> pelo plural grego <em>Kedron</em>.</p>",
+    "<h2 id=\"p90\"><a href=\"#p27\">[Pag. 19.]</a></h2>",
+    "<p id=\"p91\"><em>O vate de Anathoth</em></p>",
+    "<p id=\"p92\">Jeremias era natural de Anathoth cidade sacerdotal na Tribu de Benjamim.--Verba Jeremiae filii Helciae, de sacerdotibus qui fuerunt in Anathoth, in terra Benjamim. <em>Jer. 1--1.</em></p>",
+    "<h2 id=\"p93\"><a href=\"#p27\">[Pag. 19.]</a></h2>",
+    "<p id=\"p94\"><em>Entre o povo infiel, de Eloha em nome</em></p>",
+    "<p id=\"p95\"><em>Eloha</em> ou <em>Elah</em>--Nome de Deus em hebraico, ou antes chaldaico, e palavra assás commum na Biblia. O auctor do Genesis usa do plural <em>Elohim</em> ou <em>Elahim</em> para significar, ora o <em>Deus uno</em>, ora os deuses dos pagãos. Consulte-se Volney, <em>Recherches sur l&#x27;histoire ancienne.</em> Cap. 17.</p>",
+    "<h2 id=\"p96\"><a href=\"#p27\">[Pag. 19.]</a></h2>",
+    "<p id=\"p97\"><em>Inspirára Moysés</em></p>",
+    "<p id=\"p98\">Allusão ao cantico depois da passagem do mar roxo.</p>",
+    "<h2 id=\"p99\"><a href=\"#p29\">[Pag. 20.]</a></h2>",
+    "<p id=\"p100\"><em>A Lamentação.</em></p>",
+    "<p id=\"p101\">Quomodo sedet sola civitas plena populo!--Facta est quasi vidua Domina Gentium: princeps provinciarum facta est sub tributo.</p>",
+    "<p id=\"p102\">Plorans ploravit in nocte, et lachrymae ejus in maxillis ejus: non est qui consoletur eam ex omnibus caris ejus: omnes amici ejus spreverunt eam, et facti sunt ei inimii.</p>",
+    "<p id=\"p103\">Viae Sion lugent, eò quod non sint, qui veniant ad solemnitatem: omnes portae ejus destructae: sacerdotes ejus gementes: virgines ejus squallidae, et ipsa oppressa amaritudine.</p>",
+    "<p id=\"p104\"><em>Threni c. 1--v. 1--2--4.</em></p>",
+    "<p id=\"p105\">Omnis populus ejus gemens, et quaerens panem: dederunt pretiosa quaeque piro cibo ad refocilandum animam.</p>",
+    "<p id=\"p106\"><em>C. 1--v. 11.</em></p>",
+    "<p id=\"p107\">A Egypto dedimus manum, et Assyriis ut saturaremur pane.</p>",
+    "<p id=\"p108\"><em>Oratio Jerem. 6.</em></p>",
+    "<p id=\"p109\">Jacuerunt in terra foris puer, et senex.</p>",
+    "<p id=\"p110\"><em>Threni c.--v. 21.</em></p>",
+    "<p id=\"p111\">Manus mulierum misericordium coxerunt filios suos: facti sunt cibus earum in contritione filiae populi mei.</p>",
+    "<p id=\"p112\"><em>Thren. 4.--v. 10.</em></p>",
+    "<p id=\"p113\">Recordare Domine quid acciderit nobis: intuere et respice opprobrium nostrum.</p>",
+    "<p id=\"p114\">Haereditas nostra versa est ad alienos; domus nostrae ad extraneos.</p>",
+    "<p id=\"p115\">Servi dominati sunt nostri: non fuit qui redimeret de manu eorum.</p>",
+    "<p id=\"p116\">Quare in perpetuum oblivisceris noatri? derelinques nos in longitudine dierum?</p>",
+    "<p id=\"p117\"><em>Orat. Jer. v. 1--2--8--10.</em></p>",
+    "<h2 id=\"p118\"><a href=\"#p34\">[Pag. 22.]</a></h2>",
+    "<p id=\"p119\"><em>Bem como aquella que atterrou um ímpio.</em></p>",
+    "<p id=\"p120\">Baltasar rex facit grande convivium optimatibus suis mille; et unusquisque secundùm suam bibebat aetatem. Praecepit ergo jam temulentus ut afferrentur vasa aurea et argentea, quae asportaverat Nabuchodonosor pater ejus de templo, quod fuit in Jerusalem, ut biberent in eis rex et optimates ejus, uxoresque ejus, et concubinae. Tunc allata sunt vasa aurea et argentea, quae asportaverat de templo, quod fuerat in Jerusalem: et biberunt in eis rex, et optimates ejus, uxores et concubinae illius. Bibebant vinum el laudabant deos suos aureos, et argenteos, aereos, terreos, ligneosque et lapideos. In eadem hora aparuerunt digiti, quasi manus hominis scribentis contra candelabrum in superficie parietis aulae regiae: et rex aspiciebat articulos manus scribentis. Tunc facies regis commutata est, et cogitationes ejus conturbabant eum; et compages renum ejus solvebantur, et genua ejus ad se invicem collidebantur. Haec est autem scriptura, quae digesta est: <em>Mane</em>, <em>Thecel</em>, <em>Phares</em>. Et haec est interpretatio sermonis: <em>Mane</em>: numeravit Deus regnum tuum et complevit illud. <em>Thecel</em>: appensus es in statera, et inventus es minus habens. <em>Phares</em>: divisum est regnum tuum, et datum est Medis, et Persis.</p>",
+    "<p id=\"p121\"><em>Danielis Proph. c. 5--v. 1 a 6--25 a 28.</em></p>",
+    "<h2 id=\"p122\"><a href=\"#p34\">[Pag. 23.]</a></h2>",
+    "<p id=\"p123\"><em>Hoje, campo de lagrymas, só cria Humilde musgo de escalvados cerros.</em></p>",
+    "<p id=\"p124\">Varios passos, cem vezes citados, de Tacito e de outros escriptores gravissimos da antiguidade, nos provam que a Judea foi um paiz feracissimo. Os viajantes modernos no-la descrevem como uma região arida e inculta. O despotismo, que ha seculos tem opprimido a Syria, e a rapacidade dos arabes; são em grande parte causa da aniquilação da agricultura na Palestina; porém a sua esterilidade não se póde attribuir, por certo, a uma causa politica. Os sectarios do Crucificado não podem deixar de vêr neste phenomeno os effeitos da maldicção de Deus sobre a terra que bebeu o sangue do <em>Filho do Homem</em>.</p>",
+    "<h2 id=\"p125\"><a href=\"#p36\">[Pag. 23.]</a></h2>",
+    "<p id=\"p126\"><em>Ide vós a Mambré:</em></p>",
+    "<p id=\"p127\">O valle de Mambré estava situado juncto de Kariath-Arbé [Hebron] na tribu de Judah, e ao Meio-dia de Jerusalem. O carvalho ou terebintho de Abrahão, que, segundo o testemunho de S. Jeronymo, ainda existia no tempo de Constantino, o tornava notavel. Ácerca desta arvore célebre existem muitas tradições entre os Judeus; e até para os christãos dos primeiros seculos era o valle de Mambré um logar de devoção e romagem. Sozomeno nos descreve o <em>Valle de Terebintho</em> como um sitio de festivas reuniões, e foi a sua narração quem suscitou este pedaço de Poema.</p>",
+    "<h2 id=\"p128\"><a href=\"#p36\">[Pag. 23.]</a></h2>",
+    "<p id=\"p129\"><em>na primavera Vinham os moços adornar-lhe o tronco</em></p>",
+    "<p id=\"p130\">Aqui [em Mambré] ha um logar que hoje chamam Terebintho, distante de Chebron, que lhe fica ao meio-dia, 15 stadios, e de Jerusalém quasi 250.--Os habitantes deste sitio, no tempo do estio, fazem uma feira a que concorrem os vizinhos do valle, e ainda povos mais remotos, como os Palestinos, os Arabes, e os Phenicios. <em>Sozom. Histor. Eccles.</em></p>",
+    "<h2 id=\"p131\"><a href=\"#p36\">[Pag. 24.]</a></h2>",
+    "<p id=\"p132\"><em>No Golgotha plantada a cruz clamára</em></p>",
+    "<p id=\"p133\">O monte Golgotha ou Calvario foi o logar onde crucificaram J. C.--Esta palavra significa: <em>Logar onde repousam os craneos dos mortos.</em></p>",
+    "<h2 id=\"p134\"><a href=\"#p36\">[Pag. 24.]</a></h2>",
+    "<p id=\"p135\"><em>No Moriah sentou-se:</em></p>",
+    "<p id=\"p136\">O monte Moriah, onde estava o templo de Salomão, levantava-se no meio de Jerusalem, e ficava-lhe ao norte o monte Sion. Diz-se que neste logar estivera Abrahão para sacrificar seu filho.--<em>Calmet Diction.</em></p>",
+    "<h2 id=\"p137\">A HARPA DO CRENTE.</h2>",
+    "<h2 id=\"p138\">TENTATIVAS POETICAS</h2>",
+    "<h2 id=\"p139\">PELO</h2>",
+    "<h2 id=\"p140\">AUCTOR</h2>",
+    "<h2 id=\"p141\">DA</h2>",
+    "<h2 id=\"p142\">VOZ DO PROPHETA.</h2>",
+    "<p id=\"p143\">SEGUNDA SERIE.</p>",
+    "<p id=\"p144\">LISBOA--1838<br/> NA TYP. DA SOCIEDADE PROPAGADORA DOS CONHECIMENTOS UTEIS.<br/> <em>Rua direita do Arsenal--n.</em><em><sup>o</sup></em><em> 55.</em></p>",
+    "<h2 id=\"p145\">A Arrabida.</h2>",
+    "<h2 id=\"p146\">A RODRIGO DA FONSECA MAGALHÃES,</h2>",
+    "<h2 id=\"p147\">ORNAMENTO DA TRIBUNA PORTUGUEZA,</h2>",
+    "<p id=\"p148\"><em>Em testemunho da sincera amizade,</em></p>",
+    "<p id=\"p149\">Offerece o Auctor.</p>",
+    "<h2 id=\"p150\">A Arrabida.</h2>",
+    "<h2 id=\"p151\">[1830.]</h2>",
+    "<h2 id=\"p152\">I.</h2>",
+    "<p id=\"p153\">Salve, oh valle do sul, saudoso e bello!<br/>Salve, oh terra de paz, deserto sancto,<br/>Onde não chega o sussurrar das turbas!<br/>Sólo sagrado a Deus, podesse o bardo<br/>Ser um dos teus, e não voltar ao mundo!</p>",
+    "<h2 id=\"p154\">II.</h2>",
+    "<p id=\"p155\">Suspira o vento no alamo frondoso;<br/>As aves soltam matutino canto;<br/>Late o lebreu na encosta, e o mar sussurra<br/>Nos rochedos da concava bahia:<br/>Eis o ruido de ermo!--Ao longe o negro,<br/>Insondado oceano, e o ceu ceruleo<br/>Se abraçam no horizonte: immensa imagem<br/>Da eternidade e do infinito, salve!</p>",
+    "<h2 id=\"p156\">III.</h2>",
+    "<p id=\"p157\">Oh, como surge magestosa e bella,<br/>Com viço da creação, a naturesa,<br/>No solitario valle!--E o leve insecto,<br/>E a relva, e os matos, e a fragrancia pura<br/>Das boninas da encosta estão contando<br/>Mil saudades de Deus, que os ha lançado,<br/>Com mão profusa, no regaço ameno<br/>Da solidão, onde se esconda o justo.<br/><br/>E lá campeam no alto das montanhas<br/>Os escalvados pincaros, severos,<br/>Quaes guardadores de um logar que é sancto:<br/>Atalaias que ao longe o mundo observam,<br/>Cerrando até o mar o ultimo abrigo<br/>Da crença viva, da oração piedosa,<br/>Que se ergue a Deus de labios innocentes.<br/><br/>Sobre esta scena o sol verte em torrentes<br/>Da manhan o clarão; a brisa esvae-se<br/>Por esses matos de alecrim florído,<br/>Embalsamando o ar de brando aroma:<br/>O rocío da noite á rosa agreste<br/>No seio derramou frescor suave,<br/>E &#x27;inda existencia lhe dará um dia!<br/><br/>Formoso ermo do sul, outra vez, salve!</p>",
+    "<h2 id=\"p158\">IV.</h2>",
+    "<p id=\"p159\">Negro, esteril rochedo, que contrastas,<br/>Na mudez tua, o placido sussurro<br/>Das arvores do valle, que verdecem,<br/>Ricas d&#x27;encantos, co&#x27;a estação propicia;<br/>Suavissimo aroma, que manando<br/>Das variegadas flores, derramadas<br/>Na sinuosa encosta da montanha,<br/>Do altar da solidão subindo aos ares,<br/>És digno incenso ao Creador erguido;<br/>Livres aves, vós filhas da espessura,<br/>Que só teceis da natureza os hymnos;<br/>O que crê, o cantor, que foi lançado,<br/>Estranho ao mundo, no bulicio delle,<br/>Vem saudar-vos, sentir um goso puro,<br/>Dos homens esquecer paixões e opprobrio,<br/>E vêr, sem ver-lhe a luz prestar a crimes,<br/>O sol, e uma só vez pura saudar-lha.<br/><br/>Comvosco eu sou maior: mais longe a mente<br/>Pelos seios dos céus se immerge livre,<br/>E se desprende de mortaes memorias<br/>Na solidão solemne, onde, incessante,<br/>Em cada pedra, em cada flor se escuta<br/>Do Sempiterno a voz, e vê-se impressa<br/>A dextra sua em multiforme quadro.</p>",
+    "<h2 id=\"p160\">V.</h2>",
+    "<p id=\"p161\">Escalvado penedo, que repousas<br/>Lá no cimo do monte, ameaçando<br/>Ruina ás matas de alecrim e murta,<br/>Que nesta encosta ondeam, meneadas<br/>Pelo vento do sul, foste já lindo,<br/>Já te cubriram cespedes virentes;<br/>Mas o tempo voou, e nelle involta<br/>A tua formosura: as grossas chuvas,<br/>Despedidas das nuvens, se arrojaram<br/>Sobre ti, oh rochedo, arrebatando<br/>A terra e o viço, que te ornava o cimo.<br/>Eis-te nú esqueleto!--o sol queimou-te:<br/>Tua alvura passou: tão negro és hoje,<br/>Quanto de mar erguido escuras vagas.<br/><br/>Cáveira da montanha, ossada immensa,<br/>É tua campa o ceu: sepulchro o valle<br/>Um dia te será. Quando sentires<br/>Rugir com som medonho a terra ao longe,<br/>Na expansão dos volcões, e o mar bramindo,<br/>Lançar á praia vagalhões cruzados;<br/>Tremer-te a larga base, e sacudir-te<br/>Do vasto dorso, o fundo deste valle<br/>Te váe servir de tumulo: e os carvalhos<br/>Do mundo primogenitos, e os freixos,<br/>Arrastados por ti lá da collina,<br/>Comtigo hão-de jazer.--De novo a terra<br/>Te cubrirá o dorso sinuoso:<br/>Outra vez sobre ti nascendo os lyrios,<br/>Do seu puro candor hão-de adornar-te:<br/>E tu, ora medonho, e nú, e triste,<br/>Ainda bello serás, vestido e alegre.<br/><br/>Mais que o homem feliz!--Quando eu no valle<br/>Dos tumulos cair; quando uma pedra<br/>Os ossos me esmagar, se me fôr dada,<br/>Não mais reviverei: não mais meus olhos<br/>Verão o pôr do sol, em dia estivo,<br/>Se em turbilhões de purpura, que ondeam<br/>Pelo extremo dos céus sobre o occidente,<br/>Váe provar que um Deus ha a estranhos povos,<br/>E alem das ondas tremulo sumir-se;<br/>Nem, quando, lá do cimo das montanhas,<br/>Com torrentes de luz inunda as veigas:<br/>Nem mais verei o refulgir da lua<br/>No irrequieto mar, na paz da noite,<br/>Por horas em que véla o criminoso,<br/>A quem íntima voz rouba o socego,<br/>E em que o justo descança, ou, solitario,<br/>Ergue ao Senhor um hiymno harmonioso.</p>",
+    "<h2 id=\"p162\">VI.</h2>",
+    "<p id=\"p163\">Hontem, sentado n&#x27;um penhasco, e perto<br/>Das aguas, então quêdas, do oceano,<br/>Eu tambem o louvei, sem ser um justo:<br/>E meditei--e a mente extasiada<br/>Deixei correr pela amplidão das ondas.<br/><br/>Como abraço materno, era suave<br/>A aragem fresca do caír das trévas,<br/>Em quanto, involta em gloria, a clara lua<br/>Sumia em seu fulgor milhões d&#x27;estrellas.<br/>Tudo calado estava: o mar somente<br/>As harmonias da creação soltava,<br/>Em seu rugido; e o freixo do deserto<br/>Se agitava, gemendo e murmurando,<br/>Ante o sopro de oeste:--alli dos olhos<br/>O pranto me correu, sem que o sentisse,<br/>E aos pés de Deus se derramou minha alma.</p>",
+    "<h2 id=\"p164\">VII.</h2>",
+    "<p id=\"p165\">Oh, que viesse o que não crê, comigo,<br/>Á vecejante Arrabida, de noite,<br/>E se assentasse aqui sobre estas fragas,<br/>Escutando o sussurro incerto e triste<br/>Das movediças ramas, que povoa<br/>De saudade e de amor nocturna brisa;<br/>Que visse a lua, o espaço oppresso de astros,<br/>E ouvisse o mar soando:--elle chorára,<br/>Qual eu chorei, as lagrymas do goso,<br/>E adorando o Senhor detestaria<br/>De uma sciencia van seu vão orgulho.</p>",
+    "<h2 id=\"p166\">VIII.</h2>",
+    "<p id=\"p167\">É aqui neste valle, ao qual não chega<br/>Humana voz e o tumultuar das turbas,<br/>Onde o nada da vida sonda livre<br/>O coração, que busca ir abrigar-se<br/>No futuro, e debaixo do amplo manto<br/>Da piedade de Deus: aqui serena<br/>Vem a imagem da campa, como a imagem<br/>Da patria ao desterrado: aqui, solemne,<br/>Brada a montanha, memorando a morte.<br/><br/>Essas penhas, que, lá no alto da encosta,<br/>Negras, despidas, dormem solitarias,<br/>Parecem imitar da sepultura<br/>O aspecto melancholico, e o repouso<br/>Tão desejado do que em Deus confia.<br/>Bem semelhante á paz, que se ha sentado<br/>Por seculos, alli, nas serranias,<br/>É o silencio do adro, onde reunem<br/>Os cyprestes e a cruz o céu e a terra.<br/><br/>Como tu vens cercado de esperança,<br/>Para o innocente, oh placido sepulchro!<br/>Juncto das tuas bordas pavorosas<br/>O perverso recúa horrorisado:<br/>Após si volve os olhos; na existencia<br/>Deserto árido só descobre ao longe,<br/>Onde a virtude não deixou um trilho.<br/>Mas o justo chegando á meta extrema,<br/>Que separa de nós a eternidade,<br/>Transpoem-a sem temor, e em Deus exulta.<br/>O infeliz e o feliz lá dormem ambos,<br/>Tranquillamente: e o trovador mesquinho,<br/>Que peregrino vagueou na terra,<br/>Sem encontrar um coração de fogo,<br/>Que o entendesse, a patria de seus sonhos,<br/>Ignota, por lá busca; e quando as eras<br/>Vierem juncto ás cinzas collocar-lhe<br/>Tardios louros, que escondêra a inveja,<br/>Elle não erguerá a mão mirrada,<br/>Para os cingir na regelada fronte.<br/>Justiça, gloria, amor, saudade, tudo,<br/>Ao pé da sepultura, é som perdido<br/>De harpa eolia esquecida em brenha ou selva:<br/>O despertar um pae, que saborea,<br/>Entre os braços, da morte o extremo somno,<br/>Já não é dado ao filial suspiro:<br/>Em vão o amante, alli, da amada sua<br/>De rosas sobre a c&#x27;roa debruçado,<br/>Rega de amargo pranto as murchas flores<br/>E a fria pedra: a pedra é sempre fria,<br/>E para sempre as flores se murcharam,</p>",
+    "<h2 id=\"p168\">IX.</h2>",
+    "<p id=\"p169\">Bello ermo! eu hei-de amar-te, em quanto est&#x27;alma,<br/>Aspirando o futuro além da vida,<br/>E um halito dos ceus, gemer, atada<br/>Á columna do exilio, a que se chama,<br/>Em lingua vil e mentirosa, o mundo.<br/>Eu hei-de amar-te, oh valle, como um filho<br/>Dos sonhos meus. A imagem do deserto<br/>Guarda-la-hei no coração, bem juncto<br/>Com minha fé, meu unico thesouro.<br/><br/>Qual pomposo jardim de verme illustre,<br/>Chamado rei ou nobre, ha-de comtigo<br/>Comparar-se, oh deserto?--Aqui não cresce<br/>Em vaso de alabastro a flor captiva,<br/>Ou arvore educada, por mão do homem,<br/>Que lhe diga: és escrava: e erga um ferro,<br/>E lhe decepe os troncos. Como é livre<br/>A vaga do oceano, é livre no ermo<br/>A bonina rasteira, e o freixo altivo:<br/>Não lhes diz: nasce aqui, ou lá não cresças:<br/>Humana voz. Se baqueou o freixo,<br/>Deus o mandou; se a flor pendida murcha,<br/>É que o rocio não desceu de noite,<br/>E da vida o Senhor lhe nega a vida.<br/><br/>Ceu livre, terra livre, e livre a mente,<br/>Paz íntima, e saudade, mas saudade<br/>Que não doe, que não mirra, e que consola<br/>São as riquezas do ermo, onde sorriem<br/>Das procellas do mundo os que o deixaram.<br/><br/>Ahi, na branda encosta, hontem de noite,<br/>Alvejava por entre as azinheiras<br/>Do solitario a habitação tranquilla:<br/>E eu vagueei por lá: patente estava<br/>O pobre alvergue do eremita humilde,<br/>Onde jazia o filho da esperança,<br/>Sob as azas de Deus, á luz dos astros,<br/>Em leito, duro sim, não de remorsos,<br/>Oh, com quanto socego o bom do velho<br/>Dormia!--A leve aragem lhe ondeava<br/>As raras cãas na fronte, onde se lia<br/>A bella historia de passados annos.<br/>De alto choupo atravez passava um raio<br/>Da lua--astro de paz, astro que chama<br/>Os olhos para o ceu, e a Deus a mente--<br/>E em luz pallida as faces lhe banhava:<br/>E talvez neste raio o Pae celeste<br/>Da patria eterna lhe enviava a imagem,<br/>Que o sorriso dos labios lhe fugia,<br/>Como se um sonho de ventura e gloria<br/>Na terra de antemão o consolasse.<br/>E eu comparei o solitario obscuro<br/>Ao inquieto filho das cidades;<br/><br/>Comparei o deserto silencioso<br/>Ao perpétuo ruido que sussurra<br/>Pelos palacios do abastado e nobre,<br/>Pelos paços dos reis; e condoí-me<br/>Do cortesão suberbo, que só cura<br/>De honras, haveres, gloria, que se compram<br/>Com maldicções e perennal remorso.<br/>Gloria!--A sua qual é?--Pelas campinas,<br/>Cubertas de cadaveres, regadas<br/>De negro sangue, elle segou seus louros;<br/>Louros que vão cingir-lhe a fronte altiva,<br/>Ao som do choro da viuva, e do orpham;<br/>Ou, dos sustos senhor, em seu delirio,<br/>Os homens--seus irmãos--flagella e opprime.<br/>Lá o filho do pó se julga um nume,<br/>Porque a terra o adorou: o desgraçado<br/>Pensa, talvez, que o verme dos sepulchros<br/>Nunca se ha-de chegar, para traga-lo,<br/>Ao banquete da morte, imaginando<br/>Que uma lagem de marmore, que esconde<br/>O cadaver do grande, é mais duravel<br/>Do que esse chão sem inscripção, sem nome,<br/>Por onde o oppresso, o misero, procura<br/>O repouso, e se atira aos pés do throno<br/>Do Omnipotente, a demandar justiça<br/>Contra os fortes do mundo--os seus tyrannos.</p>",
+    "<h2 id=\"p170\">X.</h2>",
+    "<p id=\"p171\">Oh cidade, cidade, que trasbordas<br/>De vicios, de paixões, e de amarguras!<br/>Tu lá estás, na tua pompa involta,<br/>Suberba prostituta, alardeando<br/>Os theatros, e os paços, e o ruido<br/>Das carroças dos nobres, recamadas<br/>De ouro e prata, e os praseres de uma vida<br/>Tempestuosa, e o tropear contínuo<br/>Dos férvidos ginetes, que alevantam<br/>O pó e o lodo cortesão das praças;<br/>E as gerações corruptas de teus filhos<br/>Lá se revolvem, qual montão de vermes<br/>Sobre um cadaver putrido!--Cidade,<br/>Branqueado sepulchro, que misturas<br/>A opulencia, a miseria, a dôr e o goso,<br/>Honra, infamia, pudor, e impudicicia,<br/>Ceu e inferno, que és tu?--Escarneo ou gloria<br/>Da humanidade?--O que o souber que o diga!<br/><br/>Bem negra avulta aqui, na paz do valle,<br/>A imagem desse povo, que reflue<br/>Das moradas á rua, á praça, ao templo,<br/>Que a noite sorve, e que vomita o dia,<br/>Que ri, e chora, e folga, e geme, e morre,<br/>Que adora Deus, e que o pragueja, e o teme;<br/>Absurdo mixto de baixesa extrema<br/>E de extrema ousadia; vulto enorme,<br/>Ora aos pés de um vil despota estendido,<br/>Ora surgindo, e arremessando ao nada<br/>As memorias dos seculos que foram;<br/>E depois sobre o nada adormecendo.<br/><br/>Vê-lo, rico de opprobrio, ir assentar-se<br/>Em joelhos, nos atrios dos tyrannos,<br/>Onde, entre o lampejar de armas de servos,<br/>O servo popular adora um tigre?<br/>Esse tigre é o idolo do povo!<br/>Saudae-o; que elle o manda: abençoae-lhe<br/>O ferreo sceptro: ide folgar em roda<br/>De cadafalsos, povoados sempre<br/>De victimas illustres, cujo arranco<br/>Seja como harmonia, que adormente,<br/>Em seus terrores, o senhor das turbas.<br/>Passae depois. Se a mão da Providencia<br/>Esmigalhou a fronte á tyrannia;<br/>Se o déspota caíu, e está deitado<br/>No lodaçal da sua infamia, a turba<br/>Lá vai buscar o sceptro dos terrores,<br/>E diz--é meu--; e assenta-se na praça;<br/>E involta em roto manto, e julga e reina.<br/>Se um ímpio, então, na affogueada boca<br/>De volcão popular sacode um facho,<br/>Eis o incendio que muge, e a lava sobe,<br/>E referve, e trasborda, e se derrama<br/>Pelas ruas além: clamor retumba<br/>De anarchia impudente, e o brilho de armas<br/>Pelo escuro transluz, como um presagio<br/>De assolação; e se amontoam vagas<br/>Desse mar d&#x27;abjecção, chamado o vulgo;<br/>Desse vulgo, que ao som de infernaes hymnos,<br/>Cava fundo da Patria a sepultura,<br/>Onde, abraçando a gloria do passado<br/>E do futuro a ultima esperança,<br/>As esmaga comsigo, e ri morrendo.<br/><br/>Tal és cidade, licenciosa ou serva!<br/>Outros louvem teus paços sumptuosos,<br/>Teu ouro, teu poder:--sentina impura<br/>Da corrupção, eu não serei teu bardo!</p>",
+    "<h2 id=\"p172\">XI.</h2>",
+    "<p id=\"p173\">Cantor da solidão, eu me hei sentado<br/>Juncto do verde cespede do valle;<br/>E a paz de Deus do mundo me consola.<br/><br/>Avulta aqui, e alveja, entre o arvoredo,<br/>Um pobre conventinho. Homem piedoso<br/>O alevantou ha seculos, passando,<br/>Como orvalho do ceu, por este sitio,<br/>De virtudes depois tão rico e fertil.<br/>Como um pae de seus filhos rodeado,<br/>Pelos matos do outeiro o vão cercando<br/>Os tugurios de humildes eremitas,<br/>Onde o cilicio e a compuncção apagam<br/>Da lembrança de Deus passados erros<br/>Do peccador, que reclinou a fronte<br/>Penitente no pó. O sacerdote<br/>Dos remorsos lhe ouviu as amarguras;<br/>E perdoou-lhe, e consolou-o em nome<br/>Do que espirando perdoava, o Justo<br/>Que entre os humanos não achou piedade.<br/><br/>Religião! do misero conforto,<br/>Abrigo extremo de alma, que ha mirrado<br/>O longo agonisar de uma saudade,<br/>Da deshonra, do exilio, ou da injustiça,<br/>Tu consolas aquelle, que ouve o verbo,<br/>Que renovou o corrompido mundo,<br/>E que mil povos pouco a pouco ouviram.<br/>Nobre, plebeu, dominador, ou servo,<br/>O rico, o pobre, o valoroso, o fraco,<br/>Da desgraça no dia ajoelharam<br/>No limiar do solitario templo.<br/>Ao pé desse portal, que veste o musgo,<br/>Encontrou-os chorando o sacerdote,<br/>Que da serra descia á meia-noite,<br/>Pelo sino das preces convocado:<br/>Ahi os viu ao despontar do dia,<br/>Sob os raios do sol, ainda chorando.<br/>Passados mezes, o burel grosseiro,<br/>O leito de cortiça, e a fervorosa<br/>E contínua oração foram cerrando<br/>Nos corações dos miseros as chagas,<br/>Que o mundo sabe abrir, mas que não cura.<br/>Aqui, depois, qual halito suave<br/>Da primavera, lhes correu a vida,<br/>Até sumir-se no adro do convento,<br/>Debaixo de uma lagem tosca e humilde,<br/>Sem nome, nem palavra, que recorde<br/>O que a terra abrigou no somno extremo.<br/><br/>Eremiterio antigo, oh se podesses<br/>Dos annos que lá vão contar a historia;<br/>Se ora, á voz do cantor, possivel fosse<br/>Transsudar desse chão, gelado e mudo,<br/>O mudo pranto, em noites dolorosas,<br/>Por naufragos do mundo derramado<br/>Sobre elle, e aos pés da cruz!... se vós podesseis,<br/>Broncas pedras, fallar, o que dirieis!<br/><br/>Quantos nomes mimosos da ventura,<br/>Convertidos em fabula das gentes,<br/>Despertariam o eccho das montanhas,<br/>Se aos negros troncos do sobreiro antigo<br/>Mandasse o Eterno sussurrar a historia<br/>Dos que vieram desnudar-lhe o cepo,<br/>Para um leito formar, onde velassem<br/>Da magoa, ou do remorso as longas noites!<br/>Aqui veio talvez buscar asylo<br/>Um poderoso, outr&#x27;ora anjo da terra,<br/>Despenhado nas trévas do infortunio:<br/>Aqui, talvez, gemeu o amor trahido,<br/>Ou pela morte convertido em cancro<br/>De infernal desespero: aqui soaram<br/>Do arrependido os ultimos gemidos,<br/>Depois da vida derramada em gosos,<br/>Depois do goso convertido em tedio.<br/>Mas quem foram?--Na terra, onde deixaram<br/>Suas vestes mortaes, nenhum vestigio<br/>Resta dos nomes seus.--E isso que importa,<br/>Se Deus os viu; se as lagrymas dos tristes<br/>Elle contou, para as pagar com gloria?<br/><br/>Ainda em curvo outeiro, ao fim da senda,<br/>Que dos montes além conduz ao valle,<br/>Sobre o marco de pedra a cruz se eleva,<br/>Como um pharol de vida, em mar de escolhos:<br/>Ao christão infeliz acolhe no ermo,<br/>E consolando-o, diz-lhe: a patria tua<br/>É lá no ceu:--abraça-te comigo:<br/>Juncto della esses homens, que passaram<br/>Acurvados na dôr, as mãos ergueram<br/>Para o Deus, que perdoa, e que é conforto<br/>Dos que aos pés deste symbolo da esp&#x27;rança<br/>Vem derramar seu coração afflicto:<br/>É do deserto a historia a cruz e a campa;<br/>E sobre tudo o mais pousa o silencio.</p>",
+    "<h2 id=\"p174\">XII.</h2>",
+    "<p id=\"p175\">Feliz da terra, os monges não maldigas;<br/>Do que em Deus confiou não escarneças!--<br/>Folgando segue a trilha, que ha juncado,<br/>Para teus pés, de flores a fortuna,<br/>E sobre a morta crença, em paz descança.<br/>Que mal te faz, que goso vae roubar-te<br/>O que ensanguenta os pés nas bravas urzes,<br/>E sobre a fria pedra encosta a fronte?<br/>Que mal te faz uma oração erguida,<br/>Nas solidões, por voz sumida e frouxa,<br/>E que, subindo aos céus, só Deus escuta?<br/>Oh, não insultes lagryimas alheias,<br/>E deixa a fé ao que não tem mais nada!...<br/><br/>E se estes versos te contristam--rasga-os.<br/>Teus menestreis te venderão seus hymnos,<br/>Nos banquetes opiparos, em quanto<br/>O negro pão repartirá comigo,<br/>Seu trovador, o pobre anachoreta,<br/>Que não te inveja as ditas, como aos bardos<br/>Do prazer dissoluto eu não invejo<br/>Essas crôas, que ás vezes cingem frontes,<br/>Onde, por baixo, se escreveu--<em>Infamia!</em>--</p>",
+    "<h2 id=\"p176\">A Voz.</h2>",
+    "<h2 id=\"p177\">A Voz.</h2>",
+    "<p id=\"p178\">É tão suave ess&#x27;hora,<br/>Em que nos foge o dia,<br/>E em que suscita a lua<br/>Das ondas a ardentia;<br/><br/>   Se em alcantís marinhos<br/>Nas rochas assentado,<br/>O trovador medita,<br/>Em sonhos enleiado!<br/><br/>   O mar azul se encrespa<br/>Co&#x27; a vespertina brisa,<br/>E no casal da serra<br/>A luz já se divisa.<br/><br/>   E tudo em roda cala,<br/>Na praia sinuosa,<br/>Salvo o som do remanso,<br/>Quebrando em furna algosa.<br/><br/>   Alli folga o poeta<br/>Nos desvarios seus;<br/>E nessa paz que o cerca<br/>Bemdiz a mão de Deus.<br/><br/>   Mas despregou seu grito<br/>A alcyone gemente,<br/>E nuvem pequenina<br/>Ergueu-se no occidente;<br/><br/>   E sóbe, e cresce, e immensa,<br/>Nos ceus negra fluctua,<br/>E o vento das procellas<br/>Já varre a fraga nua.<br/><br/>   Turba-se o vasto oceano,<br/>Com horrido clamor:<br/>Do vagalhão nas ribas<br/>Expira o vão furor.<br/><br/>   E do poeta a fronte<br/>Cubriu véu de tristesa:<br/>Partiu-se á luz do raio<br/>Seu hymno á naturesa.<br/><br/>   Feia alma lhe vagava<br/>Um negro pensamento,<br/>Da alcyone ao gemido,<br/>Ao sibillar do vento.<br/><br/>   Era blasphema idéa,<br/>Que triumphava em fim:<br/>Mas voz soou ignota,<br/>Que lhe dizia assim:<br/><br/>   &quot;Cantor, esse queixume<br/>Da nuncia das procellas,<br/>E as nuvens, que te roubam<br/>Myriadas de estrellas;<br/><br/>   E o fremito dos euros,<br/>E o estourar da vaga,<br/>Na praia, que revolve,<br/>Na rocha, onde se esmaga;<br/><br/>   Onde espalhava a brisa<br/>Sussurro harmonioso,<br/>Em quanto do ether puro<br/>Descia o sol radioso,<br/><br/>   Typo da vida do homem,<br/>É do universo a vida;<br/>Depois do afan repouso,<br/>Depois da paz a lida.<br/><br/>   Se ergueste a Deus um hymno<br/>Em dia de amargura;<br/>Se te amostraste grato<br/>Nos dias de ventura,<br/><br/>   Seu nome não maldigas,<br/>Quando se turba o mar:<br/>No Deus, que é pae, confia,<br/>Do raio ao scintilar.<br/><br/>   Elle o mandou:--a causa<br/>Disso o universo ignora--<br/>E mudo está:--seu nume,<br/>Como o universo, adora!&quot;</p>",
+    "<p id=\"p179\">Oh sim: torva blasphemia<br/>Não manchará seu canto!<br/>Brama procella embora;<br/>Pese sobre elle o espanto;<br/><br/>   Que de su&#x27; harpa os hymnos<br/>Derramará o bardo,<br/>Aos pés de Deus, qual oleo<br/>De recendente nardo.</p>",
+    "<p id=\"p180\"><em>Leça da Palmeira 1835</em></p>",
+    "<h2 id=\"p181\">A Victoria e a Piedade.</h2>",
+    "<h2 id=\"p182\">A Victoria e a Piedade.</h2>",
+    "<p id=\"p183\">Eu nunca fiz soar meu canto humilde<br/>        Nos paços dos senhores:<br/>Eu jámais consagrei hymno mentido<br/>        Da terra aos oppressores.<br/>Mal haja o trovador que vae sentar-se<br/>        Á porta do abastado,<br/>O qual com ouro paga a alhêa infamia,<br/>        O cantico aviltado.<br/>O filho das canções, da gloria o bardo<br/>        Não manchou o alaude;<br/>O ingenho seu ha consagrado á Patria;<br/>        Seu canto é da virtude.<br/>Ingenho!--dom dos ceus, consolo ao triste<br/>        Nos dias de afflicção,<br/>Qual solto vento em areal deserto,<br/>        Livres teus cantos são.<br/>No despontar da vida, do infortunio<br/>        Murchou-me o sopro ardente:<br/>Pela terra natal, na flor dos dias,<br/>        Eu suspirei ausente.<br/>O solo do desterro, ah, quanto ingrato<br/>        É para o foragido;<br/>Ennevoado o ceu; arido o prado;<br/>        O rio adormecido!<br/>Eu lá chorei, na idade da esperança,<br/>        Da patria a dura sorte:<br/>Esta alma encaneceu;--e antes de tempo<br/>        Ergueu hymnos á morte.<br/>E que infeliz ha hi, a quem não ria<br/>        Da sepultura a imagem?<br/>Alli é que se afferra o porto amigo,<br/>        Depois de ardua viagem.<br/><br/>Mas, quando o pranto me queimava as faces,<br/>        O pranto da saudade,<br/>Deus escutou dos profugos as preces,<br/>        Teve de nós piedade.<br/>Armas!--bradaram do desterro os filhos:<br/>        Bem-disse-os o Senhor:<br/>E vencer ou morrer juncto com elles<br/>        Jurou o trovador.<br/>Pelas vagas do mar correndo affoutos,<br/>        Á gloria nos votámos;<br/>E, nos campos nataes, pendão invicto<br/>        Os livres, nós, plantámos.<br/>Fanatismo, ignorancia, odio fraterno;<br/>        De fogo céus toldados;<br/>A fome, a peste, o mar avaro, as hostes<br/>        De innumeros soldados;<br/>Um futuro sem raio de esperança;<br/>        Ouvir o vão lamento<br/>De infante, a vida incerta conduzido<br/>        Por mão do soffrimento;<br/>Comprar com sangue o pão, com sangue o fogo<br/>        Em regelado inverno;<br/>Eis contra o que, por mezes de amargura,<br/>        Nos fez luctar o inferno.<br/>Mas constancia e valor tudo ha vencido:<br/>        Ganhou-se eterna gloria;<br/>E dos tyrannos apesar, colhemos<br/>        Os louros da victoria.<br/><br/>Teça-se, pois, o cantico subido<br/>        Aos fortes vencedores.<br/>Livres somos!--Sumiram-se qual fumo<br/>        Da Patria os oppressores.<br/>Sobre essa encosta, sobranceira aos campos,<br/>        De sangue ainda impuros,<br/>Onde o canhão troou, por mais de um anno,<br/>        Contra invenciveis muros,<br/>Eu, tomando o alaúde, irei sentar-me;<br/>        Pedir inspirações<br/>A amiga noite, o genio que me ensina<br/>        Suavissimas canções.<br/><br/>Reina em silencio a lua, o mar não brame,<br/>        Os ventos nem bafejam.....<br/>Mas que ossadas são estas, que na encosta,<br/>        Aqui e alli, alvejam?<br/>Esses?--São ossos vís, que não resguarda<br/>        O sussurrar da gloria;<br/>Herdeiros só das maldicções das gentes,<br/>        Das maldicções da historia:<br/>São os restos dos homens, que luctaram,<br/>        Valentes no seu crime,<br/>Contra nós, contra a mão da Providencia,<br/>        Que os maus derruba e opprime.<br/>Mas quem porá padrão que aos evos conte,<br/>        Seus feitos derradeiros!<br/>Quem dirá--aqui dormem portuguezes;<br/>        Aqui dormem guerreiros--?<br/>Quem virá na alta noite erguer por elles<br/>        Resas de salvação?<br/>Quem ousará pedir para o vencido<br/>        Um ai de compaixão?<br/>Virão, acaso, alevantar seus filhos<br/>        O pranto solitario,<br/>Pelo que lhes legou de avós o nome<br/>        Involto em vil sudario?<br/>Será a esposa, que lhes cubra as cinzas<br/>        Com oração piedosa?<br/>Não!--nenhuma ousará dizer, chorando,<br/>        Eu fui do escravo esposa.<br/>Será a amante?--Em tremedaes a pura<br/>        Rosa nascer não sabe:<br/>A mais bella paixão não é de servos;<br/>        Vil goso só lhes cabe.<br/>De mãe o amor tentára, unicamente,<br/>        Sobre os corpos gelados,<br/>Vir chorar a esperança, em flor colhida,<br/>        De seus annos cansados:<br/>Mas o espanto lh&#x27;o veda, e o rouco grito<br/>        Do rude velador;<br/>Da noite os medos; de armas, já sem donos,<br/>        Nas trévas o esplendor.<br/><br/>Quem, pois, consolará gementes sombras,<br/>        Que ondeam juncto a mim?<br/>Quem seu perdão da Patria implorar ousa,<br/>        Seu perdão de Elohim?<br/>Eu:--o christão:--o trovador do exilio,<br/>        Contrario em guerra crua,<br/>Mas que não sei cuspir o fel da affronta<br/>        Sobre uma ossada nua.<br/>O misero pastor desceu dos montes,<br/>        Abandonando o gado,<br/>Para as armas vestir, dos céus em nome,<br/>        Por phariseus chamado.<br/>De um Deus de paz hypocritas ministros<br/>        Os tristes enganaram:<br/>Foram elles, não nós, que estas caveiras<br/>        Aos vermes consagraram.<br/>Maldicto sejas tu, monstro do inferno,<br/>        Que do Senhor no templo,<br/>A virtude insultando, ao crime incitas,<br/>        Dás do furor o exemplo!<br/>Sobre os restos da Patria, tu bem creste<br/>        Folgar de nosso mal,<br/>E, sobre as cinzas de cidade illustre,<br/>        Soltar riso infernal.<br/>Tu, no teu coração insipiente,<br/>        Disseste--Deus não ha!--<br/>Elle existe, malvado!--e nós vencemos:<br/>        Treme.... que tempo é já.<br/>Mas esses, cujos ossos espalhados<br/>        No campo da peleja<br/>Jazem, exoram a piedade nossa;<br/>        Piedoso o livre seja!<br/>Eu pedirei a paz dos inimigos,<br/>        Mortos como valentes,<br/>Ao Deus nosso juiz, ao que distingue<br/>        Culpados de innocentes.<br/>Perdoou, expirando, o Filho do Homem<br/>        Aos seus perseguidores:<br/>Perdão, tambem, ás cinzas de infelizes!<br/>        Perdão--oh vencedores!<br/>Não insulteis o morto. Elle ha comprado<br/>        Bem caro o esquecimento,<br/>Vencido adormecendo em morte ignobil,<br/>        Sem dobre ou monumento.<br/>Que resta aos desditosos?--Somno eterno,<br/>        Da Patria a maldicção,<br/>A justiça de Deus, tremenda, ignota,<br/>        E a humana execração.<br/>Mas nós, saibamos esquecer os odios<br/>        De guerra lamentavel;<br/>É generoso o forte, e deixa ao fraco<br/>        O ser inexoravel.<br/>Oh, perdão para aquelle, a quem a morte<br/>        No seio agasalhou!<br/>Elle é mudo:--pedi-lo já não póde;<br/>        O da-lo a nós deixou.<br/>Da lei a espada puna o criminoso,<br/>        Que vê a luz dos céus:<br/>O que legou á terra o pó da terra,<br/>        Julga-lo cabe a Deus.<br/>E vós, meus companheiros, que não vistes<br/>        Nossa inteira victoria,<br/>Não precisaes do trovador o canto;<br/>        Vosso nome é da historia.<br/>Eu do vencido consolei a sombra;<br/>        Eu perdoei por vós.<br/>Filhos da infamia os desgraçados eram;<br/>        Ricos de gloria nós.</p>",
+    "<p id=\"p184\"><em>Porto--Agosto de 1833</em></p>",
+    "<h2 id=\"p185\">NOTA.</h2>",
+    "<p id=\"p186\">Este fragmento, que segue, e que servirá para intelligencia dos precedentes versos, pertence a um livro já todo escripto no entendimento, mas de que só alguns capitulos estão trasladados ao papel. A guerra da restauração de 1832 a 1833 é o acontecimento mais espantoso e mais poetico deste Seculo. Entre os soldados de D. Pedro havia poetas: militava comnosco o Auctor de <em>D. Branca</em>, do <em>Camões</em>, de <em>João Minimo</em>; o Sr. Lopes de Lima, e outros: mas a politica engodou todos os ingenhos, e levou-os comsigo. Os homens de bronze, os sete mil de Mindello não tiveram um cantor; e apenas eu, o mais obscuro de todos, salvei em minha humilde prosa, uma diminuta porção de tanta riquesa poetica. Oxalá que esse mesmo trabalho, ainda que de pouca valia, não fique esmagado e sumido debaixo do Leviathan da politica. Todos nós temos vendido a nossa alma ao espirito immundo do Jornalismo. E o mais é que poucos conhecem uma cousa: que polilica de poetas vale, por via de regra, tanto como poesia de politicos.</p>",
+    "<p id=\"p187\"><em>Fragmento.</em></p>",
+    "<p id=\"p188\">O combate da antevespera estava ainda vivo na minha imaginação: eu cria vêr ainda os cadaveres dos meus amigos e camaradas, espalhados ao redor do fatal reducto, em que estava assentado: ainda me soavam nos ouvidos o seu clamor de enthusiasmo ao accommette-lo, o sibillar das ballas, o grito dos feridos, o som das armas caindo-lhes das mãos, o gemido doloroso e longo da sua agonia, o estertor de moribundos, e o arranco final do morrer. Os dentes me rangeram de cólera, e a lagryma envergonhada de soldado me escorregou pelas faces. O Porto estava descercado; mas quantos valentes cairam nesse dia! Eu ia amaldiçoar os cadaveres dos vencidos, que ainda por ahi jaziam; porém pareceu-me que elles se alevantavam e me diziam:--Lembra-te de que tambem fomos soldados: lembra-te de que fomos vencidos!--E eu bem sabia que inferno lhes devia ter sido, no momento de expirarem, as idéas de soldado e de vencimento, conglobadas n&#x27;uma só, como tremenda e indelevel ignominia, estampada na fronte do que ia transpor os umbraes do outro mundo. Então oreí a Deus por elles: antes de irmão de armas eu tinha sido christão; e Jesu-Christo perdoára, entre as affrontas da Cruz, aos seus assassinos. A idéa de perdão parecia me consolava da perda de tantos e tão valentes amigos. Havia nessa idéa torrentes de poesia; e eu te devi então, oh crença do Evangelho, talvez a melhor das minhas pobres canções.</p>",
+    "<p id=\"p189\">(<em>Da Minha Mocidade--Poesia e Meditação Cap....</em>)</p>",
+    "<h2 id=\"p190\">A HARPA DO CRENTE.</h2>",
+    "<h2 id=\"p191\">TENTATIVAS POETICAS</h2>",
+    "<h2 id=\"p192\">PELO</h2>",
+    "<h2 id=\"p193\">AUCTOR</h2>",
+    "<h2 id=\"p194\">DA</h2>",
+    "<h2 id=\"p195\">VOZ DO PROPHETA.</h2>",
+    "<p id=\"p196\">TERCEIRA SERIE.</p>",
+    "<p id=\"p197\">LISBOA--1838<br/> NA TYP. DA SOCIEDADE PROPAGADORA DOS CONHECIMENTOS UTEIS.<br/> <em>Rua direita do Arsenal--n.</em><em><sup>o</sup></em><em> 55.</em></p>",
+    "<h2 id=\"p198\">Deus.</h2>",
+    "<h2 id=\"p199\">Deus.</h2>",
+    "<p id=\"p200\">Nas horas do silencio--á meia-noite--<br/>        Eu louvarei o Eterno!<br/>Ouçam-me a terra, e os mares rugidores,<br/>        E os abysmos do inferno.<br/>Pela amplidão dos céus meus cantos soem,<br/>        E a lua prateada<br/>Pare no gyro seu, em quanto pulso<br/>        Esta harpa, a Deus sagrada.<br/><br/>Antes de tempo haver, quando o infinito<br/>        Media a eternidade,<br/>E só do vacuo as solidões enchia<br/>        De Deus a immensidade,<br/>Elle existiu--em sua essencia involto;<br/>        E, fóra delle, o nada:<br/>No seio do Creador a vida do homem<br/>        Estava ainda guardada:<br/>Ainda então do mundo os fundamentos<br/>        Na mente se escondiam<br/>Do Omnipotente, e os astros fulgurantes<br/>        Nos céus não se volviam.<br/><br/>Eis o Tempo, o Universo, o Movimento<br/>        Das mãos sáe do Senhor:<br/>Surge o sol, banha a terra, e desabrocha<br/>        Uma primeira flor:<br/>Sobre o invisivel eixo range o globo:<br/>        O vento o bosque ondêa:<br/>Retumba ao longe o mar: da vida a força<br/>        A naturesa ancêa!<br/><br/>Quem, dignamente, oh Deus, ha-de louvar-te,<br/>        Ou cantar teu poder?<br/>Quem dirá de Teu braço as maravilhas,<br/>        Fonte de todo o ser,<br/>No dia da creação; quando os thesouros<br/>        Da neve amontoaste;<br/>Quando da terra nos mais fundos valles<br/>        As aguas encerraste?!<br/><br/>E eu onde estava, quando o Eterno os mundos,<br/>        Com dextra poderosa,<br/>Fez, por lei immutavel, se librassem<br/>        Na mole ponderosa?<br/>Onde existia então? No typo immenso<br/>        Das gerações futuras;<br/>Na mente do meu Deus. Louvor a Elle<br/>        Na terra e nas alturas!<br/><br/>Oh, quanto é grande o Rei das tempestades,<br/>        Do raio, e do trovão!<br/>Quão grande o Deus, que manda, em secco estio,<br/>        Da tarde a viração!<br/>Por sua Providencia nunca, embalde,<br/>        Zumbiu minimo insecto;<br/>Nem volveu o elephante, em campo esteril,<br/>        Os olhos, inquieto.<br/>Não deu Elle á avezinha o grão da espiga,<br/>        Que ao ceifador esquece;<br/>Do norte ao urso o sol da primavera,<br/>        Que o reanima e aquece?<br/>Não deu Elle á gazella amplos desertos,<br/>        Ao cervo o bosque ameno,<br/>Ao flamingo os paues, ao tigre um antro,<br/>        No prado ao touro o feno!<br/>Não mandou Elle ao mundo, em lucto e trévas,<br/>        Consolação e luz?<br/>Acaso, em vão, algum desventurado<br/>        Curvou-se aos pés da cruz?<br/>A quem não ouve Deus? Sómente ao ímpio,<br/>        No dia da afflicção,<br/>Quando pesa sobre elle, por seus crimes,<br/>        Do crime a punição.<br/><br/>Homem, ente immortal, que és tu perante<br/>        A face do Senhor?<br/>És a junça do brejo, harpa quebrada<br/>        Nas mãos do trovador!<br/>Olha o negro pinheiro, campeando<br/>        Dos Alpes entre a neve:<br/>Quem arranca-lo de seu throno ousára,<br/>        Quem destruir-lhe a seve?<br/>Ninguem! Mas ai do abeto, se o seu dia<br/>        Extremo Deus mandou!<br/>Lá correu o aquilão: fundas raizes<br/>        Aos ares lhe assoprou.<br/>Suberbo, sem temor, saíu na margem<br/>        Do caudaloso Nilo,<br/>O corpo monstruoso ao sol voltando,<br/>        Medonho crocodilo.<br/>De seus dentes em roda o susto móra:<br/>        Vê-se a morte assentada<br/>Dentro em sua garganta, se descerra<br/>        A boca affogueada.<br/>Qual duro arnez de intrepido guerreiro<br/>        É seu dorso escamoso;<br/>Como os ultimos ais de um moribundo<br/>        Seu grito lamentoso:<br/>Fumo e fogo respira quando irado:--<br/>        Porém, se Deus mandou,<br/>Qual do norte impellida a nuvem passa,<br/>        Assim elle passou!<br/><br/>Teu nome ousei cantar!--Perdoa, oh Nume;<br/>        Perdoa ao teu cantor!<br/>Dignos de ti não são meus frouxos cantos;<br/>        Mas são cantos de amor.<br/>Embora vís hypocritas te pintem<br/>        Qual barbaro tyranno;<br/>Mentem, por dominar, com ferreo sceptro,<br/>        O vulgo cego e insano.<br/>Quem os crê é um ímpio!--Arrecear-te<br/>        É maldizer-te, oh Deus:<br/>É o throno dos despotas da terra<br/>        Ir collocar nos céus.<br/>Eu, por mim, passarei entre os abrolhos<br/>        Dos males da existencia<br/>Tranquillo, e sem terror, á sombra posto<br/>        Da tua Providencia.</p>",
+    "<p id=\"p201\"><em>Plymouth--Setembro de 1831.</em></p>",
+    "<h2 id=\"p202\">A Tempestade.</h2>",
+    "<h2 id=\"p203\">A ANTÓNIO FELICIANO DE CASTILHO.</h2>",
+    "<p id=\"p204\"><em>Alma affinada pelas harpas de anjos; Rei das canções--entenderás meu hymno!</em></p>",
+    "<p id=\"p205\">O Auctor.</p>",
+    "<h2 id=\"p206\">A Tempestade.</h2>",
+    "<p id=\"p207\">Sibilla o vento:--os torreões de nuvens<br/>        Pesam nos densos ares:<br/>Ruge ao largo a procella, e encurva as ondas<br/>        Pela extensão dos mares:<br/>A immensa vaga ao longe vem correndo,<br/>        Em seu terror involta;<br/>E, d&#x27;entre as sombras, rapidas centelhas<br/>        A tompestade sólta.<br/>Do sol, no occaso, um raio derradeiro,<br/>        Que, apenas fulge, morre,<br/>Escapa á nuvem, que, appressada e espessa,<br/>        Para apaga-lo corre.<br/>Tal nos affaga em sonhos a esperança,<br/>        Ao despontar do dia,<br/>Mas, no acordar, lá vem a consciencia<br/>        Dizer que ella mentia.<br/><br/>As ondas negro-azues se conglobaram;<br/>        Serras tornadas são,<br/>Contra as quaes outras serras, que se arqueam,<br/>        Bater, partir-se vão.<br/><br/>Oh tempestade!--eu te saudo! oh nume,<br/>        Da naturesa açoite!<br/>Tu guias os bulcões, do mar princesa;<br/>        E é teu vestido a noite!<br/>Quando no pinheiral, entre o granizo,<br/>        Ao sussurrar das ramas,<br/>Vibrando sustos, pavorosa ruges,<br/>        E assolação derramas,<br/>Quem porfiar comtigo, então, ousara<br/>        Da gloria e poderio;<br/>Tu que fazes gemer pendido o cedro,<br/>        Turbar-se o claro rio?<br/><br/>Quem me dera ser tu, por balouçar-me<br/>        Das nuvens nos castellos,<br/>E vêr dos ferros meus, em fim, quebrados<br/>        Os rebatidos élos!<br/>Eu rodeára, então, o globo inteiro:<br/>        Eu sublevára as aguas:<br/>Eu dos volcões, com raios accendêra<br/>        Amortecidas fráguas:<br/>Do robusto carvalho e sobro antigo<br/>        Accurvaria as frontes;<br/>Com furacões, os areaes da Lybia<br/>        Converteria em montes:<br/>Pelo fulgor da lua, lá do norte<br/>        No polo me assentára,<br/>E víra prolongar-se o gelo eterno,<br/>        Que o tempo amontoára.<br/>Alli eu solitario, eu rei da morte,<br/>        Erguêra meu clamor,<br/>E dissera: sou livre, e tenho imperio:<br/>        Aqui, sou eu senhor!<br/><br/>Quem se poderá erguer, como estas vagas,<br/>        Em turbilhões incertos;<br/>E correr, e correr--troando ao longe--<br/>        Nos liquidos desertos!<br/>Mas entre membros de lodoso barro<br/>        A mente presa está!....<br/>Ergue-se em vão aos céus:--precipitada,<br/>        Rapido, em baixo dá.<br/><br/>Oh morte!--amiga morte!--é sobre as vagas,<br/>        Entre escarceus erguidos,<br/>Que eu te invoco, pedindo-te feneçam<br/>        Meus dias aborridos:<br/>Quebra duras prisões, que a naturesa<br/>        Lançou a esta alma ardente;<br/>Que ella possa voar, por entre os orbes,<br/>        Aos pés do Omnipotente:<br/>Sobre a nau, que me estreita, a prenhe nuvem<br/>        Desça, e estourando a esmague;<br/>E a grossa proa, dos tufões ludibrio,<br/>        Solta, sem rumo vague!<br/><br/>Porém, não!--Dormir deixa os que me cercam<br/>        O somno do existir:<br/>Deixa-os; vãos sonhadores de esperanças<br/>        Nas trévas do porvir.<br/>Dôce mãe do repouso--extremo abrigo<br/>        De um coração oppresso--<br/>Que ao ligeiro prazer, á dor cançada<br/>        Negas no seio accesso,<br/>Não despertes--oh não--os que abominam<br/>        Teu amoroso aspeito;<br/>Febricitantes, que se abraçam, loucos,<br/>        Com seu dorido leito!<br/>Tu, que ao misero ris com rir tão meigo,<br/>        Calumniada morte;<br/>Tu, que entre os braços teus lhe dás azilo<br/>        Contra o furor da sorte;<br/>Tu que esperas ás portas dos senhores;<br/>        Do servo ao limiar;<br/>E eterna corres, peregrina, a terra,<br/>        E as solidões do mar,<br/>Deixa, deixa sonhar ventura os homens;<br/>        Já filhos teus nasceram:<br/>Um dia acordarão desses delirios,<br/>        Que tão gratos lhes eram.<br/>E eu, que vélo na vida,--e já não sonho,<br/>        Nem gloria, nem ventura;<br/>Eu, que esgotei tão cedo, até as fezes,<br/>        O calis da amargura;<br/>Eu, vagabundo e pobre, e aos pés calcado<br/>        De quanto ha vil no mundo,<br/>Morrer sentindo inspirações de bardo,<br/>        Do coração no fundo;<br/>Sem achar sobre a terra uma harmonia<br/>        De alma, que a minha entenda;<br/>Porque seguir, curvado ante a desgraça,<br/>        Esta espinhosa senda?<br/><br/>Torvo o oceano vae!--Qual dobre soa<br/>        Fragor da tempestade;<br/>Psalmo de mortos, que retumba ao longe;<br/>        Grito da eternidade!....<br/><br/>Pensamento infernal!--Fugir cobarde<br/>        Ante o destino iroso?<br/>Lançar-me, involto em maldicções celestes,<br/>        No abysmo tormentoso?<br/>Nunca!--Deus poz-me aqui para apurar-me<br/>        Nas lagrymas da terra;<br/>Guardarei minha estancia attribulada,<br/>        Com meu desejo em guerra.<br/>O fiel guardador terá seu premio,<br/>        O seu repouso, em fim;<br/>E atalaiar o sol de um dia extremo<br/>        Virá outro apoz mim.<br/>Herdarei o morrer!--Como é suave<br/>        Benção de pae querido,<br/>Será o despertar; vêr meu cadaver,<br/>        Vêr o grilhão partido.<br/><br/>Um consolo, entretanto, resta ainda<br/>        Ao pobre velador:<br/>Deus lhe deixou, nas trévas da existencia,<br/>        Doce amisade e amor.<br/>Tudo o mais é Sepulchro, branqueado<br/>        Por embusteira mão;<br/>Tudo o mais vãos prazeres, que só trazem<br/>        Remorso ao coração.<br/>Passarei minha noite a luz tão meiga,<br/>        Até o amanhecer;<br/>Até que suba á patria do repouso,<br/>        Onde não ha morrer.</p>",
+    "<p id=\"p208\"><em>A bordo da Juno, na Bahia da Biscaya--Março de 1853.</em></p>",
+    "<h2 id=\"p209\">O Soldado.</h2>",
+    "<h2 id=\"p210\">O Soldado.</h2>",
+    "<h2 id=\"p211\">I.</h2>",
+    "<p id=\"p212\">Veia tranquilla e pura<br/>Do meu paterno rio:<br/>Dos campos, que elle rega,<br/>Mansissimo armentio:<br/><br/>Rocío matutino:<br/>Prados tao deleitosos:<br/>Valles, que assombram selvas<br/>De sinceiraes frondosos:<br/><br/>Terra da minha infancia:<br/>Tecto de meus maiores:<br/>Meu breve jardimzinho:<br/>Minhas pendidas flores:<br/><br/>Harmonioso e sancto<br/>Sino do presbyterio:<br/>Cruzeiro venerando<br/>Do humilde cemiterio,<br/><br/>Onde os avós dormiram,<br/>E dormirão os paes;<br/>Onde eu talvez não durma,<br/>Nem rese, talvez, mais:<br/><br/>Eu vos saúdo!--E o longo<br/>Suspiro amargurado<br/>Vos mando.--É quanto póde<br/>Mandar pobre soldado.<br/><br/>Sobre as cavadas ondas<br/>Dos mares procellosos,<br/>Por vós já fiz soar<br/>Meus cantos dolorosos.<br/><br/>Na proa resonante<br/>Eu me assentava mudo,<br/>E aspirava ancioso<br/>O vento frio e agudo;<br/><br/>Porque em meu sangue ardia<br/>A febre da saudade,<br/>Febre que só minora<br/>Sopro de tempestade;<br/><br/>Mas que se irrita, e cresce,<br/>Quando é tranquillo o mar;<br/>Quando da Patria o céu<br/>Céu puro vem lembrar,<br/><br/>Quando, lá no occidente,<br/>A nuvem vaporosa<br/>A frouxa luz da tarde<br/>Tinge de côr de rosa;<br/><br/>Quando, qual globo em brasa,<br/>O sol vermelho crece,<br/>E paira sobre as aguas,<br/>E em fim desapparece;<br/><br/>Quando no mar se estende<br/>Manto de negro dó;<br/>Quando ao quebrar do vento,<br/>Noite e silencio é só;<br/><br/>Quando sussurram meigas<br/>Ondas que a nau separa,<br/>E a rapida ardentia<br/>Em torno a sombra aclara.</p>",
+    "<h2 id=\"p213\">II.</h2>",
+    "<p id=\"p214\">Eu já ouvi, de noite,<br/>No pinheiral fechado,<br/>Um fremito soturno<br/>Passando o vento irado:<br/><br/>Assim o murmurio<br/>Do mar, fervendo á prôa,<br/>Com o gemer do afflicto,<br/>Sumido, accorde soa:<br/><br/>E o scintillar das aguas<br/>Gera amargura e dôr,<br/>Qual lampada, que pende<br/>No templo do Senhor,<br/><br/>Lá pela madrugada,<br/>Se o oleo lhe escacêa,<br/>E a espaços expirando,<br/>Affrouxa e bruxulêa.</p>",
+    "<h2 id=\"p215\">III.</h2>",
+    "<p id=\"p216\">Bem abundante messe<br/>De pranto, e de saudade,<br/>O foragido errante<br/>Colhe na soledade!<br/><br/>Para o que a patria perde<br/>É o universo mudo;<br/>Nada lhe ri na vida;<br/>Móra o fastio em tudo;<br/><br/>No meio das procellas;<br/>Na calma do oceano;<br/>No sopro do galerno,<br/>Que enfuna o largo panno;<br/><br/>E no entestar co&#x27;a terra<br/>Por abrigado esteiro;<br/>E no pousar á sombra<br/>Do tecto do estrangeiro.<br/><br/>E essas memorias tristes<br/>Minha alma laceraram;<br/>E a senda da existencia<br/>Bem agra me tornaram:<br/><br/>Porém nem sempre ferreo<br/>Foi meu destino escuro;<br/>Sulcou de luz um raio<br/>As trévas do futuro:<br/><br/>Do meu paiz querido<br/>A praia ainda beijei;<br/>E o velho castanheiro<br/>No valle ainda abracei!<br/><br/>Nesta alma regelada<br/>Surgiu ainda o goso;<br/>E um sonho lhe sorriu<br/>Fugaz, mas amoroso.<br/><br/>Oh, foi sonho da infancia<br/>Desse momento o sonho!<br/>Paz e esperança vinham<br/>Ao coração tristonho.<br/><br/>Mas o sonhar que monta<br/>Se passa, e não conforta?<br/>Minh&#x27;alma deu em terra,<br/>Como se fosse morta,<br/><br/>Foi a esperança nuvem,<br/>Que o vento some á tarde.<br/>Facho de guerra acceso<br/>Em labaredas arde!<br/><br/>Do fratricidio a luva<br/>Irmão a irmão lançára;<br/>E o grito:<em>ai do vencido!</em>Nos montes retumbára.<br/><br/>As armas se hão cruzado:<br/>O pó mordeu o forte:<br/>Caiu: dorme tranquillo:<br/>Deu-lhe repouso a morte.<br/><br/>Ao menos, nestes campos<br/>Sepulchro conquistou;<br/>E o adro do estrangeiro<br/>Seus ossos não tragou.<br/><br/>Elle herdará, ao menos,<br/>Aos seus honrado nome:<br/>Paga de curta vida<br/>Ser-lhe-ha largo renome.</p>",
+    "<h2 id=\"p217\">IV.</h2>",
+    "<p id=\"p218\">E a balla sibillando,<br/>E o trom da artilharia,<br/>E a tuba clamorosa,<br/>Que os peitos accendia;<br/><br/>E as ameaças torvas,<br/>E os gritos de furor,<br/>E desses, que expiravam,<br/>Som cavo de estertor;<br/><br/>E as pragas do vencido,<br/>Do vencedor o insulto,<br/>E a palidez do morto,<br/>Nu, sanguento, insepulto,<br/><br/>Eram um cháos de dores,<br/>Em convulsão horrivel,<br/>Sonho de accesa febre,<br/>Scena tremenda e incrivel!<br/><br/>E suspirei:--nos olhos<br/>Me borbulhava o pranto;<br/>E a dor, que trasbordava,<br/>Pediu-me infernal canto.<br/><br/>Oh, sim!--maldisse o instante,<br/>Em que buscar viera,<br/>Por entre as tempestades,<br/>A terra em que nascêra.<br/><br/>Que é, em fraternas lides,<br/>Um canto de victoria?<br/>É um prazer mesquinho;<br/>É triumphar sem gloria.<br/><br/>Maldicto era o triumpho,<br/>Que rodeava o horror,<br/>Que me tingia tudo<br/>De sanguinosa côr!<br/><br/>Então olhei saudoso<br/>Para o sonoro mar;<br/>Da nau do vagabundo<br/>Meigo me riu o arfar.<br/><br/>De desespero um brado<br/>Soltou, impio, o poeta.<br/>Perdão!--chegára o misero<br/>Da desventura á meta.</p>",
+    "<h2 id=\"p219\">V.</h2>",
+    "<p id=\"p220\">Terra infame!--de servos aprisco,<br/>Mais chamar-me teu filho não sei:<br/>Desterrado, mendigo serei;<br/>De outra terra meus ossos serão!<br/><br/>Mas a escravo, que pugna por ferros,<br/>Que herdará só maldicta memoria,<br/>Renegando da terra sem gloria,<br/>Nunca mais darei nome de irmão!<br/><br/>Largo o mundo ahi &#x27;stá ante o livre;<br/>Que este mundo é a patria do forte:<br/>Sobre os plainos gelados do norte,<br/>Luz do sol tambem mana do céu:<br/><br/>Tambem lá se erguem montes, e o prado<br/>De boninas, em maio, se veste;<br/>Tambem lá se menêa um cypreste<br/>Sobre o corpo que á terra desceu!<br/><br/>Que me importa o carvalho da encosta?<br/>Que me importa da fonte o ruido?<br/>Que me importa o saudoso gemido<br/>Da rollinha sedenta de amor?<br/><br/>Que me importam outeiros cubertos<br/>Da verdura da vinha, no estio?<br/>Que me importa o remanso do rio,<br/>E, na calma, da selva o frescor?<br/><br/>Que me importa o perfume dos campos,<br/>Quando passa de tarde a bafagem,<br/>Que se embebe, na sua passagem,<br/>Na fragrancia da flor do alecrim?<br/><br/>Que me importa? Pergunta do inferno!<br/>É meu berço!--A minh&#x27;alma está lá!<br/>Que me importa?.... esta boca o dirá?!<br/>Maldicção, maldicção sobre mim!<br/><br/>Combatamos!--O ferro se cruze,<br/>Assobie o pelouro nos ares;<br/>Estes campos convertam-se em mares,<br/>Onde o sangue se possa beber!<br/><br/>Larga a valla!--que, apoz a peleja,<br/>Nós e elles seremos unidos!<br/>Lá, vingados, e do odio esquecidos,<br/>Paz faremos.... depois do morrer!</p>",
+    "<h2 id=\"p221\">VI.</h2>",
+    "<p id=\"p222\">Assim, entre amarguras,<br/>Me delirava a mente!--<br/>E o sol ía fugindo<br/>No termo do occidente.<br/><br/>E os fortes lá jaziam<br/>Co&#x27;a face ao céu voltada;<br/>Sorria a noite aos mortos,<br/>Passando socegada.<br/><br/>Porém, a noite delles<br/>Não era a que passava!<br/>Na eternidade a sua<br/>Corria, e não findava.<br/><br/>Contrarios ainda ha pouco,<br/>Irmãos em fim lá eram!<br/>O seu thesouro de odio,<br/>Mordendo o pó, cederam.<br/><br/>No limiar da morte,<br/>Assim tudo fenece!<br/>Inimisades callam,<br/>E até o amor esquece!<br/><br/>Meus dias rodeados<br/>Foram de amor outr&#x27;ora;<br/>E nem um vão suspiro<br/>Terei, morrendo, agora:<br/><br/>Nem o apertar da dextra<br/>Ao desprender da vida:<br/>Nem lagryma fraterna<br/>Sobre a feral jazida.<br/><br/>Meu derradeiro alento<br/>Não colherão os meus?<br/>Por minha alma atterrada<br/>Quem pedirá a Deus?<br/><br/>Ninguem!--Aos pés o servo<br/>Meus restos calcará;<br/>E o riso do despreso<br/>Vaidoso soltará.<br/><br/>O sino luctuoso,<br/>Não lembrará meu fim:<br/>Preces, que o morto affagam,<br/>Não se erguerão por mim!<br/><br/>O filho dos desertos,<br/>O lobo carniceiro<br/>Ha-de escutar alegre<br/>Meu grito derradeiro!<br/><br/>Oh morte!--o somno teu<br/>Só é somno mais largo:<br/>Porém, na juventude,<br/>É o dormi-lo amargo.<br/><br/>Quando na vida nasce<br/>Essa mimosa flor,<br/>Como a cecem suave,<br/>Delicioso amor:<br/><br/>Quando a mente accendida<br/>Crê na ventura e gloria:<br/>Quando o presente é tudo,<br/>É inda nada a memoria;<br/><br/>Deixar a cara vida,<br/>Então, é doloroso;<br/>E o moribundo á terra<br/>Lança um olhar saudoso.<br/><br/>A taça da existencia<br/>No fundo fezes tem;<br/>Mas os primeiros tragos<br/>Doces--bem doces--vem.<br/><br/>E eu morrerei agora,<br/>Sem abraçar os meus,<br/>Sem jubiloso um hymno<br/>Alevantar aos céus?<br/><br/>Morrer!--E isso que importa?<br/>Final suspiro, ouvi-lo<br/>Ha-de a patria. Na terra<br/>Eu dormirei tranquillo.<br/><br/>Dormir?--Só dorme o frio<br/>Cadaver, que não sente;<br/>A alma vôa, e se abriga<br/>Aos pés do Omnipotente.<br/><br/>Tambem eu para o throno<br/>Accorrerei do Eterno:<br/>Crimes não são meu dote;<br/>Erros não pune o inferno.<br/><br/>E vós entes queridos,<br/>Entes que tanto amei,<br/>Dando-vos liberdade<br/>Contente acabarei.<br/><br/>Por mim livres chorar<br/>Vós podereis um dia,<br/>E ás cinzas do soldado<br/>Erguer memoria pia.</p>",
+    "<p id=\"p223\"><em>Porto--Julho de 1832.</em></p>",
+    "<h2 id=\"p224\">D. Pedro.</h2>",
+    "<h2 id=\"p225\">D. Pedro.</h2>",
+    "<p id=\"p226\">Pela encosta do Libano, rugindo,<br/>        O nóto furioso<br/>Passou um dia, arremessando á terra<br/>        O cedro mais frondoso;<br/>Assim te sacudiu da morte o sopro<br/>        Do carro da victoria,<br/>Quando, ebrio de esperanças, tu sorrias,<br/>        Filho caro da gloria.<br/>Se, depois de procella em mar de escolhos,<br/>        A combatida nave<br/>Vê terra e o vento abranda, o porto aferra,<br/>        Com jubilo suave.<br/>Tambem tu demandaste o céu sereno,<br/>        Depois de uma ardua lida:<br/>Deus te chamou:--o premio recebeste<br/>        Dos meritos da vida.<br/>Que é esta? Um ermo de espinhaes cortado,<br/>        D&#x27;onde foge o prazer:<br/>Para o justo ella existe além da campa:<br/>        Teme o ímpio o morrer.<br/><br/>Plante-se a acacia, o symbolo do livre,<br/>        Juncto ás cinzas do forte:<br/>Elle foi rei--e combateu tyrannos--<br/>        Chorae, chorae-lhe a morte!<br/>Regada pelas lagrymas de um povo,<br/>        A planta crescerá;<br/>E á sombra della a fronte do guerreiro<br/>        Placida pousará.<br/>Essa fronte das ballas respeitada,<br/>        Agora a traga o pó:<br/>Do valente, do bom, do nosso Amigo<br/>        Restam memorias só;<br/>Mas estas, entre nós, com a saudade<br/>        Perennes viverão,<br/>Em quanto, á voz de patria e liberdade,<br/>        Ancear um coração.<br/>Nas orgias de Roma, a prostituta,<br/>        Folga, vil oppressor:<br/>Folga com os hypocritas do Tibre;<br/>        Morreu teu vencedor.<br/>Involto em maldicções, em susto, em crimes<br/>        Fugiste, desgraçado:<br/>Elle, subindo ao céu, ouviu só queixas,<br/>        E um choro não comprado:<br/>Encostado na borda do sepulchro,<br/>        O olhar atraz volveu,<br/>As suas obras contemplou passadas,<br/>        E em paz adormeceu:<br/>Os teus dias tambem serão contados,<br/>        Covarde foragido;<br/>Mas será de remorso tardo e inutil<br/>        Teu ultimo gemido:<br/>Do passamento o calis lhe adoçaram<br/>        Uma filha, uma esposa:<br/>Quem, tigre cru, te cercará o leito,<br/>        N&#x27;essa hora pavorosa?<br/>Deus, tu és bom:--e o virtuoso em breve<br/>        Chamas ao goso eterno,<br/>E o ímpio deixas saciar de crimes,<br/>        Para o sumir no inferno?<br/>Alma gentil, que assim nos has deixado,<br/>        Entregues á alta dôr,<br/>Anjo das préces nos serás, perante<br/>        O throno do Senhor:<br/>E quando, cá na terra, o poderoso<br/>        As Leis aos pés calcar,<br/>Juncto do teu sepulchro irá o oppresso<br/>        Seus males deplorar;<br/>Assim, no Oriente, de Alboquerque ás cinzas<br/>        O desvalido indiano<br/>Mais de uma vez foi demandar vingança<br/>        De um despota inhumano.<br/><br/>Mas quem ousára á patria tua e nossa<br/>        Curvar nobre cerviz?<br/>Quem roubará ao lusitano povo<br/>        Um povo ser feliz?<br/><br/>Ninguem! Por tua gloria os teus soldados<br/>        Juram livres viver.<br/>Ai do tyranno que primeiro ousasse<br/>        Do voto escarnecer!<br/>N&#x27;esse abraço final, que nos legaste,<br/>        Legaste o genio teu:<br/>Aqui--no coração--nós o guardámos;<br/>        Teu genio não morreu.<br/>Jaz em paz: essa terra, que te esconde,<br/>        O monstro abominado<br/>Só pisará ao baquear sobre ella<br/>        Teu ultimo soldado.<br/><br/>Eu tambem combati:--nas patrias lides<br/>        Tambem colhi um louro:<br/>O prantear o Companheiro extincto<br/>        Não me será desdouro.<br/>Para o Sol do Oriente outros se voltem,<br/>        Calor e luz buscando:<br/>Que eu pelo bello Sol, que jaz no occaso,<br/>        Cá ficarei chorando.</p>",
+    "<p id=\"p227\"><em>Porto--Novembro de 1834.</em></p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "A Semana Sancta."
+    },
+    {
+      "paragraph": 1,
+      "title": "A S. Ex.a O MARQUEZ DE RESENDE."
+    },
+    {
+      "paragraph": 4,
+      "title": "A Semana Sancta."
+    },
+    {
+      "paragraph": 7,
+      "title": "I."
+    },
+    {
+      "paragraph": 9,
+      "title": "II."
+    },
+    {
+      "paragraph": 11,
+      "title": "III."
+    },
+    {
+      "paragraph": 13,
+      "title": "IV."
+    },
+    {
+      "paragraph": 15,
+      "title": "V."
+    },
+    {
+      "paragraph": 17,
+      "title": "VI."
+    },
+    {
+      "paragraph": 19,
+      "title": "VII."
+    },
+    {
+      "paragraph": 21,
+      "title": "VIII."
+    },
+    {
+      "paragraph": 23,
+      "title": "IX."
+    },
+    {
+      "paragraph": 26,
+      "title": "X."
+    },
+    {
+      "paragraph": 28,
+      "title": "XI."
+    },
+    {
+      "paragraph": 31,
+      "title": "XII."
+    },
+    {
+      "paragraph": 33,
+      "title": "XIII."
+    },
+    {
+      "paragraph": 35,
+      "title": "XIV."
+    },
+    {
+      "paragraph": 37,
+      "title": "XV."
+    },
+    {
+      "paragraph": 39,
+      "title": "XVI."
+    },
+    {
+      "paragraph": 41,
+      "title": "XVII."
+    },
+    {
+      "paragraph": 44,
+      "title": "NOTAS."
+    },
+    {
+      "paragraph": 45,
+      "title": "NOTAS."
+    },
+    {
+      "paragraph": 51,
+      "title": "[Pag. 9.]"
+    },
+    {
+      "paragraph": 55,
+      "title": "[Pag. 15.]"
+    },
+    {
+      "paragraph": 58,
+      "title": "[Pag. 16.]"
+    },
+    {
+      "paragraph": 61,
+      "title": "[Pag. 16.]"
+    },
+    {
+      "paragraph": 78,
+      "title": "[Pag. 18.]"
+    },
+    {
+      "paragraph": 81,
+      "title": "[Pag. 18.]"
+    },
+    {
+      "paragraph": 84,
+      "title": "[Pag. 18.]"
+    },
+    {
+      "paragraph": 87,
+      "title": "[Pag. 19.]"
+    },
+    {
+      "paragraph": 90,
+      "title": "[Pag. 19.]"
+    },
+    {
+      "paragraph": 93,
+      "title": "[Pag. 19.]"
+    },
+    {
+      "paragraph": 96,
+      "title": "[Pag. 19.]"
+    },
+    {
+      "paragraph": 99,
+      "title": "[Pag. 20.]"
+    },
+    {
+      "paragraph": 118,
+      "title": "[Pag. 22.]"
+    },
+    {
+      "paragraph": 122,
+      "title": "[Pag. 23.]"
+    },
+    {
+      "paragraph": 125,
+      "title": "[Pag. 23.]"
+    },
+    {
+      "paragraph": 128,
+      "title": "[Pag. 23.]"
+    },
+    {
+      "paragraph": 131,
+      "title": "[Pag. 24.]"
+    },
+    {
+      "paragraph": 134,
+      "title": "[Pag. 24.]"
+    },
+    {
+      "paragraph": 137,
+      "title": "A HARPA DO CRENTE."
+    },
+    {
+      "paragraph": 138,
+      "title": "TENTATIVAS POETICAS"
+    },
+    {
+      "paragraph": 139,
+      "title": "PELO"
+    },
+    {
+      "paragraph": 140,
+      "title": "AUCTOR"
+    },
+    {
+      "paragraph": 141,
+      "title": "DA"
+    },
+    {
+      "paragraph": 142,
+      "title": "VOZ DO PROPHETA."
+    },
+    {
+      "paragraph": 145,
+      "title": "A Arrabida."
+    },
+    {
+      "paragraph": 146,
+      "title": "A RODRIGO DA FONSECA MAGALHÃES,"
+    },
+    {
+      "paragraph": 147,
+      "title": "ORNAMENTO DA TRIBUNA PORTUGUEZA,"
+    },
+    {
+      "paragraph": 150,
+      "title": "A Arrabida."
+    },
+    {
+      "paragraph": 151,
+      "title": "[1830.]"
+    },
+    {
+      "paragraph": 152,
+      "title": "I."
+    },
+    {
+      "paragraph": 154,
+      "title": "II."
+    },
+    {
+      "paragraph": 156,
+      "title": "III."
+    },
+    {
+      "paragraph": 158,
+      "title": "IV."
+    },
+    {
+      "paragraph": 160,
+      "title": "V."
+    },
+    {
+      "paragraph": 162,
+      "title": "VI."
+    },
+    {
+      "paragraph": 164,
+      "title": "VII."
+    },
+    {
+      "paragraph": 166,
+      "title": "VIII."
+    },
+    {
+      "paragraph": 168,
+      "title": "IX."
+    },
+    {
+      "paragraph": 170,
+      "title": "X."
+    },
+    {
+      "paragraph": 172,
+      "title": "XI."
+    },
+    {
+      "paragraph": 174,
+      "title": "XII."
+    },
+    {
+      "paragraph": 176,
+      "title": "A Voz."
+    },
+    {
+      "paragraph": 177,
+      "title": "A Voz."
+    },
+    {
+      "paragraph": 181,
+      "title": "A Victoria e a Piedade."
+    },
+    {
+      "paragraph": 182,
+      "title": "A Victoria e a Piedade."
+    },
+    {
+      "paragraph": 185,
+      "title": "NOTA."
+    },
+    {
+      "paragraph": 190,
+      "title": "A HARPA DO CRENTE."
+    },
+    {
+      "paragraph": 191,
+      "title": "TENTATIVAS POETICAS"
+    },
+    {
+      "paragraph": 192,
+      "title": "PELO"
+    },
+    {
+      "paragraph": 193,
+      "title": "AUCTOR"
+    },
+    {
+      "paragraph": 194,
+      "title": "DA"
+    },
+    {
+      "paragraph": 195,
+      "title": "VOZ DO PROPHETA."
+    },
+    {
+      "paragraph": 198,
+      "title": "Deus."
+    },
+    {
+      "paragraph": 199,
+      "title": "Deus."
+    },
+    {
+      "paragraph": 202,
+      "title": "A Tempestade."
+    },
+    {
+      "paragraph": 203,
+      "title": "A ANTÓNIO FELICIANO DE CASTILHO."
+    },
+    {
+      "paragraph": 206,
+      "title": "A Tempestade."
+    },
+    {
+      "paragraph": 209,
+      "title": "O Soldado."
+    },
+    {
+      "paragraph": 210,
+      "title": "O Soldado."
+    },
+    {
+      "paragraph": 211,
+      "title": "I."
+    },
+    {
+      "paragraph": 213,
+      "title": "II."
+    },
+    {
+      "paragraph": 215,
+      "title": "III."
+    },
+    {
+      "paragraph": 217,
+      "title": "IV."
+    },
+    {
+      "paragraph": 219,
+      "title": "V."
+    },
+    {
+      "paragraph": 221,
+      "title": "VI."
+    },
+    {
+      "paragraph": 224,
+      "title": "D. Pedro."
+    },
+    {
+      "paragraph": 225,
+      "title": "D. Pedro."
+    }
+  ],
+  "paragraphCount": 228,
+  "wordCount": 13074,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "22742",
+    "url": "https://www.gutenberg.org/ebooks/22742",
+    "edition": "Lisboa, Typographia da Sociedade Propagadora dos Conhecimentos Uteis, primeira série, 1838.",
+    "transcriptionCredits": "Pedro Saborano"
+  },
+  "description": "A Harpa do Crente, de Alexandre Herculano. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "A Harpa do Crente, de Alexandre Herculano. Leitura online, PDF e EPUB.",
+  "pdfPages": 95,
+  "downloads": {
+    "pdf": {
+      "filename": "A_Harpa_Do_Crente_Alexandre_Herculano.pdf",
+      "bytes": 1208334,
+      "sha256": "becc66c4f3535d22ac869f422c8da340b23182c7950663954997ffe07bde9033"
+    },
+    "epub": {
+      "filename": "A_Harpa_Do_Crente_Alexandre_Herculano.epub",
+      "bytes": 923574,
+      "sha256": "577b67dbe25b2129fe518455cc424e16e24d4f61bbf7f02db297a3d88c09a1cd"
+    }
+  }
+}
