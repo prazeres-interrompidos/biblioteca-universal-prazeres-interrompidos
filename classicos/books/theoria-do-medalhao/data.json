@@ -1,0 +1,315 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "theoria-do-medalhao",
+  "title": "Theoria do Medalhão",
+  "originalTitle": "Theoria do Medalhão",
+  "author": "Machado de Assis",
+  "language": "pt-BR",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-theoria-do-medalhao-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-theoria-do-medalhao-20261210/",
+  "titlePage": {
+    "title": "Theoria do Medalhão",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "genre": "Conto",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": "Um livro, um conto"
+  },
+  "technical": [
+    "<b>Theoria do Medalhão · Machado de Assis</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Contos. Coleção especial «Um livro, um conto».",
+    "Edição-fonte: Papeis Avulsos, Rio de Janeiro, Lombaerts &amp; C., 1882.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/57001/pg57001-images.html#THEORIA_DO_MEDALHAO\">Project Gutenberg, eBook n.º 57001</a>.",
+    "Transcrição: Laura Natal Rodrigues &amp; Marc D&#x27;Hooghe at FreeLiterature.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">THEORIA DO MEDALHÃO</h2>",
+    "<p id=\"p1\">DIALOGO</p>",
+    "<p id=\"p2\">—Estás com somno?</p>",
+    "<p id=\"p3\">—Não, senhor.</p>",
+    "<p id=\"p4\">—Nem eu; conversemos um pouco. Abre a janella. Que horas são?</p>",
+    "<p id=\"p5\">—Onze.</p>",
+    "<p id=\"p6\">—Sahiu o ultimo conviva do nosso modesto jantar. Com que, meu peralta, chegaste aos teus vinte e um annos. Ha vinte e um annos, no dia 5 de agosto de 1854, vinhas tu á luz, um pirralho de nada, e estás homem, longos bigodes, alguns namoros...</p>",
+    "<p id=\"p7\">—Papai...</p>",
+    "<p id=\"p8\">—Não te ponhas com denguices, e fallemos como dous amigos sérios. Fecha aquella porta; vou dizer-te cousas importantes. Senta-te e conversemos. Vinte e um annos, algumas apolices, urn diploma, pódes entrar no parlamento, na magistratura, na imprensa, na lavoura, na industria, no commercio, nas lettras ou nas artes. Ha infinitas carreiras diante de ti, Vinte e um annos, meu rapaz, formam apenas a primeira syllaba do nosso destino. Os mesmos Pitt e Napoleão, apezar de precoces, não foram tudo aos vinte e um annos. Mas, qualquer que seja a profissão da tua escolha, o meu desejo é que te faças grande e illustre, ou pelo menos notavel, que te levantes acima da obscuridade commum. A vida, Janjão, é uma enorme loteria; os premios são poucos, os mallogrados innumeros, e com os suspiros de uma geração é que se amassam as esperanças de outra. Isto é a vida; não ha planger, nem imprecar, mas aceitar as cousas integralmente, com seus onus e precalços, glorias e desdouros, e ir por diante.</p>",
+    "<p id=\"p9\">—Sim, senhor.</p>",
+    "<p id=\"p10\">—Entretanto, assim como é de boa economia guardar um pão para a velhice, assim tambem é de boa pratica social acautellar um officio para a hypothese de que os outros falhem, on não indemnisem sufificientemente o esforço da nossa ambição. É isto o que te aconselho hoje, dia da tua maioridade.</p>",
+    "<p id=\"p11\">—Creia que lhe agradeço; mas que officio, não me dirá?</p>",
+    "<p id=\"p12\">—Nenhum me parece mais util e cabido que o de medalhão. Ser medalhão foi o sonho da minha mocidade; faltaram-me, porém as instrucções de um pai, e acabo como vês, sem outra consolação e relevo moral, alem das esperanças que deposito em ti. Ouve-me bem, meu querido filho, ouve-me e entende. És moço, tens naturalmente o ardor, a exhuberancia, os improvisos da idade; não os rejeites, mas modera-os de modo que aos quarenta e cinco annos possas entrar francamente no regimen do aprumo e do compasso. O sabio que disse: «a gravidade é um mysterio do corpo», definiu a compostura do medalhão. Não confundas essa gravidade com aquella outra que, embora resida no aspecto, é um puro reflexo ou emanação do espirito; essa é do corpo, tão sómente do corpo, um signal da natureza ou uin geito da vida. Quanto á edade de quarenta e cinco annos...</p>",
+    "<p id=\"p13\">—É verdade, porque quarenta e cinco annos?</p>",
+    "<p id=\"p14\">—Não é, como podes suppôr, ura limite arbitrario, filho do puro capricho; é a data normal do phenomeno. Geralmente, o verdadeiro medalhão começa a manifestar-se entre os quarenta o cinco e cincoenta annos, comquanto alguns exemplos se dêm eutre os cincoenta e cinco e os sessenta; mas estes são raros. Ha-os tambem de quarenta annos, e outros mais precoces, de trinta e cinco e de trinta; não são, todavia, vulgares. Não fallo dos de vinte e cinco annos: esse madrugar é privilegio do genio.</p>",
+    "<p id=\"p15\">—Entendo.</p>",
+    "<p id=\"p16\">—Venhamos ao principal. Uma vez entrado na carreira, deves pôr todo o cuidado nas idéas que houveres de nutrir para uso alheio e proprio. O melhor será não as ter absolutamente; cousa que entenderás bem, imaginando, por exemplo, um actor defraudado do uso de um braço. Elle pode, por um milagre de artificio, dissimular o defeito aos olhos da platéa; mas era muito melhor dispor dos dous. O mesmo se dá com as idéas; póde-se, com violencia, abafal-as, escondel-as até á morte; mas nem essa habilidade é commum, nem tão constante esforço conviria ao exercicio da vida.</p>",
+    "<p id=\"p17\">—Mas quem lhe diz que eu....</p>",
+    "<p id=\"p18\">—Tu, meu filho, se me não engano, pareces dotado da perfeita inopia mental, conveniente ao uso deste nobre officio. Não me refiro tanto á fidelidade com que repetes numa sala as opiniões ouvidas n&#x27;uma esquina, e vice-versa, porque esse facto, posto indique certa carencia de idéas, ainda assim póde não passar de uma traição da memoria. Não; refiro-me ao gesto correcto e perfilado com que usas expender francamente as tuas sympathias ou antipathias ácerca do córte de um collete, das dimensões de um chapéu, do ranger ou calar das botas novas. Eis ahi um symptoma eloquente, eis ahi uma esperança. No entanto, podendo acontecer que, com a edade, venhas a ser affligido de algumas idéas proprias, urge apparelhar fortemente o espirito. As idéas são de sua natureza expontaneas e subitas; por mais que as sofremos, ellas irrompem e precipitam-se. Dahi a certeza com que o vulgo, cujo faro é extremamente delicado, distingue o medalhão completo do medalhão incompleto.</p>",
+    "<p id=\"p19\">—Creio que assim seja; mas um tal obstaculo é invencivel.</p>",
+    "<p id=\"p20\">—Não é; ha um meio; é lançar mão de um regimen debilitante, ler compendios de rhetorica, ouvir certos discursos, etc. O voltarete, o dominó e o whist são remedios approvados. O whist tem até a rara vantagem de acostumar ao silencio, que é a fórma mais accentuada da circumpecção. Não digo o mesmo da natação, da equitação e da gymnastica, embora ellas façam repousar o cerebro; mas por isso mesmo que o fazem repousar, restituem-lhe as forças e a actividade perdidas. O bilhar é excellente.</p>",
+    "<p id=\"p21\">—Como assim, se tambem é um exercicio corporal?</p>",
+    "<p id=\"p22\">—Não digo que não, mas ha cousas em que a observação desmente a theoria. Se te aconselho excepcionalmente o bilhar é porque as estatisticas mais escrupulosas mostram que tres quartas partes dos habituados do taco partilham as opiniões do mesmo taco. O passeio nas ruas, mormente nas de recreio e parada é utilissimo, com a condição de não andares desacompanhado, porque a solidão é officina de idéas, e o espirito deixado a si mesmo, embora no meio da multidão, póde adquirir uma tal ou qual actividade.</p>",
+    "<p id=\"p23\">—Mas se eu não tiver á mão um amigo apto e disposto a ir commigo?</p>",
+    "<p id=\"p24\">—Não faz mal; tens o valente recurso de mesclar-te aos pasmatorios, em que toda a poeira da solidão se dissipa. As livrarias, ou por causa da atmosphera do logar, ou por qualquer outra razão que me escapa, não são propicias ao nosso fim; e, não obstante, ha grande conveniencia em entrar por ellas, de quando em quando, não digo ás occultas, mas ás escancaras. Pódes resolver a difficuldade de um modo simples: vai alli fallar do boato do dia, da anecdota da semana, de um contrabando, de uma calumnia, de um cometa, de qualquer cousa, quando não prefiras interrogar directamente os leitores habituaes das bellas chronicas de Mazade: 75 por cento desses estimaveis cavalheiros repetir-te-hão as mesmas opiniões, e uma tal monotonia é grandemente saudavel. Com este regimen, durante oito, dez, dezoito mezes—supponhamos dous annos,—reduzes o intellecto, por mais prodigo que seja, á sobriedade, á disciplina, ao equilibrio commum. Não trato do vocabulario, porque elle está sub-entendido no uso das idéas; ha de ser naturalmente simples, tibio, apoucado, sem notas vermelhas, sem cores de clarim...</p>",
+    "<p id=\"p25\">—Isto é o diabo! Não poder adornar o estylo, de quando em quando....</p>",
+    "<p id=\"p26\">—Podes; podes empregar umas quantas figuras expressivas, a hydra de Lerna, por exemplo, a cabeça de Meduza, o tonel das Danaides, as azas de Icaro, e outras, que romanticos, classicos e realistas empregam sem desar, quando precisam d&#x27;ellas. Sentenças latinas, ditos historicos, versos celebres, brocardos juridicos, maximas, é de bom aviso trazel-os comtigo para os discursos de sobremesa, do felicitação, ou de agradecimento. <em>Caveant, consules</em> é um excellente fecho de artigo politico; o mesmo direi do <em>Si vis pacem para bellum.</em> Alguns costumam renovar o sabor de uma citação intercalando-a n&#x27;uma phrase nova, original e bella, mas não te aconselho esse artificio: seria desnaturar-lhe as graças vetustas. Melhor do que tudo isso, porem, que afinal não passa de mero adorno, são as phrases feitas, as locuções convencionaes, as formulas consagradas pelos annos, incrustadas na memoria individual e publica. Essas formulas têm a vantagem de não obrigar os outros a um esforço inutil. Não as relaciono agora, mas fal-o-hei por escripto. De resto, o mesmo officio te irá ensinando os elementos d&#x27;essa arte difficil de pensar o pensado. Quanto á utilidade de um tal systema, basta figurar uma hypothese. Faz-se uma lei, executa-se, não produz effeito, subsiste o mal. Eis ahi uma questão que póde aguçar as curiosidades vadias, dar ensejo a um inqurrito pedantesco, a uma collecta fastidiosa de documentos e observações, analyse das causas provaveis, causas certas, causas possiveis, um estudo infinito das aptidões do sujeito reformado, da natureza do mal, da manipulação do remedio, das circumstancias da applicação; materia, enfim, para todo nm andaime de palavras, conceitos, e desvarios. Tu poupas aos teus semelhantes todo esse immenso aranzel, tu dizes simplesmente: Antes das leis, reformemos os costumes!—E esta phrase synthetica, transparente, limpida, tirada ao peculio commum, resolve mais depressa o problema, entra pelos espiritos como um jorro subito de sol.</p>",
+    "<p id=\"p27\">—Vejo por ahi que vosmecê condemna toda e qualquer applicação de processos modernos.</p>",
+    "<p id=\"p28\">—Entendamo-nos. Condemno a applicação, louvo a denominação. O mesmo direi de toda a recente terminologia scientifica; deves decoral-a. Com quanto o rasgo peculiar do medalhão seja uma certa attitude de deus Termino, e as sciencias sejam obra do movimento humano, como tens de ser medalhão mais tarde, convém tomar as armas do teu tempo. E de duas uma:—ou ellas estarão usadas e divulgadas d&#x27;aqui a trinta annos, ou conservar-se-hão novas: no primeiro caso, pertencem-te de fôro proprio; no segundo, podes ter a coquetice de as trazer, para mostrar que tambem és pintor. De outiva, com o tempo, irás sabendo a que leis, casos e phenomenos responde toda essa terminologia; porque o methodo de interrogar os proprios mestres e officiaes da sciencia, nos seus livros, estudos e memorias, além de tedioso e cançativo, traz o perigo de inocular ideas novas, e é radicalmente falso. Accresce que no dia em que viesses a assenhoriar-te do espirito d&#x27;aquellas leis e formulas, serias provavelmente levado a empregal-as com um tal ou qual comedimento, como a costureira—esperta e afreguezada,—que, segundo um poeta, classico,</p>",
+    "<p id=\"p29\">Quanto mais panno tem, mais poupa o córte,<br/> Menos monte alardea de retalhos;</p>",
+    "<p id=\"p30\">e este phenomeno, tratando-se de um medalhão, é que não seria scientifico.</p>",
+    "<p id=\"p31\">—Upa, que a profissão é difficil.</p>",
+    "<p id=\"p32\">—E ainda não chegamos ao cabo.</p>",
+    "<p id=\"p33\">—Vamos a elle.</p>",
+    "<p id=\"p34\">—Não te fallei ainda dos beneficios da publicidade. A publicidade é uma dona loureira e senhoril, que tu deves requestar á força, de pequenos mimos, confeitos, almofadinhas, cousas miudas, que antes exprimem a constancia do affecto do que o atrevimento e a ambição. Que D. Quixote solicite os favores della mediante acções heroicas ou custosas, é um sestro proprio d&#x27;esse illustre lunatico. O verdadeiro medalhão tem outra politica. Longe de inventar um <em>Tratado scientifico da creação dos carneiros</em>, compra um carneiro e dá-o aos amigos sob a fórma de um jantar, cuja noticia não pode ser indifferente aos seus concidadãos. Uma noticia traz outra; cinco, dez, vinte vezes põe o teu nome ante os olhos do mundo. Commissões ou deputações para felicitar um agraciado, um benemerito, um forasteiro, tem singulares merecimentos, e assim as irmandades e associações diversas, sejam mythologicas, cynegeticas ou coreographicas. Os successos de certa ordem, embora de pouca monta, podem ser trazidas a lume, comtanto que ponham em relevo a tua pessoa. Explico-me. Se caires de um carro, sem outro damno, além do susto, é util mandal-o dizer aos quatro ventos, não pelo facto em si, que é insignificante, mas pelo effeito de recordar um nome caro ás affeições geraes. Percebeste?</p>",
+    "<p id=\"p35\">—Percebi.</p>",
+    "<p id=\"p36\">—Essa é publicidade constante, barata, facil, de todos os dias; mas ha outra. Qualquer que seja a theoria das artes, é fora de duvida que o sentimento da familia, a amisade pessoal e a estima publica instigam á reproducção das feições de um homem amado ou benemerito. Nada obsta a que sejas objecto de uma tal distincção, principalmente se a sagacidade dos amigos não achar em ti repugnancia. Em semelhante caso, não só as regras da mais vulgar polidez mandam aceitar o retrato ou o busto, como seria desasado impedir que os amigos o expuzessem em qualquer casa publica. Dessa maneira o nome fica ligado á pessoa; os que houverem lido o teu recente discurso (supponhamos) na sessão inaugural da União dos Cabellereiros, reconhecerão na compostura das feições o autor dessa obra grave, em que a «alavanca do progresso» e o «suor do trabalho», vencem as «fauces hiantes» da miseria. No caso de que uma commissão te leve á casa o retrato, deves agradecer-lhe o obsequio com um discurso cheio de gratidão e um copo d&#x27;agua: é uso antigo, razoavel e honesto. Convidarás então os melhores amigos, os parentes, e, se fôr possível, uma ou duas pessoas de representação. Mais. Se esse dia é um dia de gloria ou regosijo, não vejo que possas, decentemente, recusar um lugar á mesa aos <em>reporters</em> dos jornaes. Em todo o caso, se as obrigações desses cidadãos os retiverem n&#x27;outra parte, podes ajudal-os de certa maneira, redigindo tu mesmo a noticia da festa; e, dado que por um tal ou qual escrupulo, aliás desculpavel, não queiras com a propria mão annexar ao teu nome os qualificativos dignos delle, incumbe a noticia a algum amigo ou parente.</p>",
+    "<p id=\"p37\">—Digo-lhe que o que vosmecê me ensina não é nada facil.</p>",
+    "<p id=\"p38\">—Nem eu te digo outra cousa. É difficil, como tempo, muito tempo, leva annos, paciencia, trabalho, e felizes os que chegam a entrar na terra promettida! Os que lá não penetram, engole-os a obscuridade. Mas os que triumpham! E tu triumpharás, crê-me. Verás cahir as muralhas de Jerichó ao som das trompas sagradas. Só então poderás dizer que estás fixado. Começa nesse dia a tua phase de ornamento indispensavel, de figura obrigada, de rotulo. Acabou-se a necessidade de farejar occasiões, commissões, irmandades; ellas virão ter contigo, com o seu ar pesadão e crú de substantivos desadjectivados, e tu serás o adjectivo dessas orações opacas, o <em>odorifero</em> das flores, o <em>anilado</em> dos <em>céus</em>, o <em>prestimoso</em> dos cidadãos, o <em>noticioso</em> e <em>succulento</em> dos relatorios. E ser isso é o principal, porque o adjectivo é a alma do idioma, a sua porção idealista e metaphysica. O substantivo é a realidade nua e crua, é o naturalismo do vocabulario.</p>",
+    "<p id=\"p39\">—E parece-lhe que todo esse officio é apenas um sobresalente para os <em>deficits</em> da vida?</p>",
+    "<p id=\"p40\">—De certo; não fica excluida nenhuma outra actividade.</p>",
+    "<p id=\"p41\">—Nem politica?</p>",
+    "<p id=\"p42\">—Nem politica. Toda a questão é não infringir as regras e obrigações capitaes. Podes pertencer a qualquer partido, liberal ou conservador, republicano ou ultramontano, com a clausula unica de não ligar nenhuma idéa especial a esses vocábulos, e reconhecer-lhe sómente a utilidade do <em>scibboleth</em> biblico.</p>",
+    "<p id=\"p43\">—Se for ao parlamento, posso occupar a tribuna?</p>",
+    "<p id=\"p44\">—Podes e deves; é um modo de convocar a attenção publica. Quanto á materia dos discursos, tens á escolha:—ou os negocios miudos, ou a metaphysica politica, mas prefere a metaphysica. Os negocios miudos, força é confessal-o, não desdizem d&#x27;aquella chateza de bom tom, propria de um medalhão acabado; mas, se poderes, adopta a metaphysica;—é mais facil e mais attrahente. Suppõe que desejas saber porque motivo a 7<sup>a</sup> companhia de infantaria foi transferida de Uruguayana para Cangussú; serás ouvido tão sómente pelo ministro da guerra, que te explicará em dez minutos as razões d&#x27;esse acto. Não assim a metaphysica. Um discurso de metaphysica politica apaixona naturalmente os partidos e o publico, chama os apartes e as respostas. E depois não obriga a pensar e descobrir. N&#x27;esse ramo dos conhecimentos humanos tudo está achado, formulado, rotulado, encaixotado; é só prover os alforges da memoria. Em todo caso, não transcedas nunca os limites de uma invejavel vulgaridade.</p>",
+    "<p id=\"p45\">—Farei o que puder. Nenhuma imaginação?</p>",
+    "<p id=\"p46\">—Nenhuma; antes faze correr o boato de que um tal dom é infimo.</p>",
+    "<p id=\"p47\">—Nenhuma philosophia?</p>",
+    "<p id=\"p48\">—Entendamo-nos: no papel e na lingua alguma, na realidade nada. «Philosophia da historia,» por exemplo, é uma locução que deves empregar com frequencia, mas prohibo-te que chegues a outras conclusões que não sejam as já achadas por outros. Foge a tudo que possa cheirar a reflexão, originalidade, etc., etc.</p>",
+    "<p id=\"p49\">—Também ao riso?</p>",
+    "<p id=\"p50\">—Como ao riso?</p>",
+    "<p id=\"p51\">—Ficar serio, muito serio...</p>",
+    "<p id=\"p52\">—Conforme. Tens um um genio folgasão, prasenteiro, não has de sofreal-o nem eliminal-o; pódes brincar e rir alguma vez. Medalhão não quer dizer melancolico. Um grave póde ter seus momentos de expansão alegre. Sómente,—e este ponto é melindroso...</p>",
+    "<p id=\"p53\">—Diga.</p>",
+    "<p id=\"p54\">—Somente não deves empregar a ironia, esse movimento ao canto da boca, cheio do mysterios, inventado por algum grego da decadencia, contrahido por Luciano, transmittido a Swift e Voltaire, feição propria dos scepticos e desabusados. Não. Usa antes a chalaça, a nossa boa chalaça amiga, gorducha, redonda, franca, sem biocos, nem véus, que se mette pela cara dos outros, estala com uma palmada, faz pular o sangue nas veias, e arrebentar de riso os suspensorios. Usa a chalaça. Que é isto?</p>",
+    "<p id=\"p55\">—Meia noite.</p>",
+    "<p id=\"p56\">—Meia noite? Entras nos teus vinte e dois annos, meu peralta; estás definitivamente maior. Vamos dormir, que é tarde. Rumina bem o que te disse, meu filho. Guardadas as proporções, a conversa d&#x27;esta noite vale o<em> Principe</em> de Machiavelli. Vamos dormir.</p>",
+    "<p id=\"p57\">FIM DA THEORIA DO MEDALHÃO</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "THEORIA DO MEDALHÃO"
+    }
+  ],
+  "paragraphCount": 58,
+  "wordCount": 2858,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "57001",
+    "url": "https://www.gutenberg.org/cache/epub/57001/pg57001-images.html#THEORIA_DO_MEDALHAO",
+    "edition": "Papeis Avulsos, Rio de Janeiro, Lombaerts & C., 1882.",
+    "transcriptionCredits": "Laura Natal Rodrigues & Marc D'Hooghe at FreeLiterature"
+  },
+  "description": "Theoria do Medalhão, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Theoria do Medalhão, de Machado de Assis. Leitura online, PDF e EPUB.",
+  "pdfPages": 15,
+  "downloads": {
+    "pdf": {
+      "filename": "Theoria_Do_Medalhao_Machado_De_Assis.pdf",
+      "bytes": 968553,
+      "sha256": "1c3d6fabf3cbe8f092cfb0775b3386fb11b7767a5b7c8acfb1e3a70dcbe82e89"
+    },
+    "epub": {
+      "filename": "Theoria_Do_Medalhao_Machado_De_Assis.epub",
+      "bytes": 777021,
+      "sha256": "4834f979690902a4780f71972d7a53dfecb472ae9208b9942f5541ee01dde134"
+    }
+  }
+}

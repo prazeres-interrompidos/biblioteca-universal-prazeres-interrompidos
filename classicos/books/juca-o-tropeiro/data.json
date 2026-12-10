@@ -1,0 +1,2152 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "juca-o-tropeiro",
+  "title": "Juca, o Tropeiro",
+  "originalTitle": "Juca, o Tropeiro",
+  "author": "Visconde de Taunay",
+  "language": "pt-BR",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-juca-o-tropeiro-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-juca-o-tropeiro-20261210/",
+  "titlePage": {
+    "title": "Juca, o Tropeiro",
+    "author": "Visconde de Taunay",
+    "collection": "Contos",
+    "genre": "Conto",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": "Um livro, um conto"
+  },
+  "technical": [
+    "<b>Juca, o Tropeiro · Visconde de Taunay</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Contos. Coleção especial «Um livro, um conto».",
+    "Edição-fonte: Historias Brazileiras, Rio de Janeiro, B. L. Garnier, 1874. Na folha de rosto, o autor assina Sylvio Dinarte.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/62525/pg62525-images.html#JUCA_O_TROPEIRO\">Project Gutenberg, eBook n.º 62525</a>.",
+    "Transcrição: Rita Farinha e Online DistributedProofreading Team.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Na edição de 1874, o autor assina Sylvio Dinarte.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">JUCA, O TROPEIRO</h2>",
+    "<h2 id=\"p1\">ADVERTENCIA</h2>",
+    "<p id=\"p2\">A autoria da presente narração pertence mais a um ex-sargento de voluntarios de Minas, que nos disse haver conhecido de perto o personagem que n’ella figura, do que á nossa penna.</p>",
+    "<p id=\"p3\">O que fizémos foi desbastar o correr da historia de incidentes por demais longos, de innumeros termos familiares, e sobretudo de locuções chulas e sertanejas que podião por vezes parecer inconvenientes. Havendo comtudo reconhecido a originalidade e força de colorido d’essa linguagem, e desejando conservar ainda um que da ingenua, mas pitoresca expressão do narrador, resultou uma cousa esquesita, nem como era quando contada pelo ex-sargento, nem como devéra ser, sahida da mão de quem se atira a escrever para o publico.</p>",
+    "<p id=\"p4\">Batemos de arrependido nos peitos.</p>",
+    "<h2 id=\"p5\">JUCA, O TROPEIRO</h2>",
+    "<h2 id=\"p6\">I</h2>",
+    "<p id=\"p7\">Devéras, camaradas, Juca Ventura, filho de Minas Geraes e tropeiro desde em menino, era um companheirão, alegre e estimado, como nenhum outro nas tropas que costumam botar cargas para Goyaz e Matto Grosso e trabalhar n’aquelles sertões brutos.</p>",
+    "<p id=\"p8\">Noute e dia estava prompto para rir, folgar e sustentar uma boa prosa, no que não havia quem lhe posesse o pé adiante.</p>",
+    "<p id=\"p9\">Ninguem sabia como elle cantar chulas, armar um cururú, repinicar na viola ou contar historias, umas gaiatas que fazião estourar de riso, outras de bruxas e mandingueiros que deixavão a gente toda arripiada e sem vontade mais de pregar olho.</p>",
+    "<p id=\"p10\">Uma só cousa o aborrecia. Era quando lhe faltava o serviço, mas isso era tão raro que bem poucos poderião dizer tel-o visto calado e amofinado.</p>",
+    "<p id=\"p11\">Não havia capataz que o não desejasse em sua tropa, porque não era só de lingoa que elle fazia bichas.</p>",
+    "<p id=\"p12\">Não, senhor. Quando chegava a hora de trabalho grosso, não se contava um, por mais pintado que fosse, que deitasse mais barro á parede. Lá isso de atalhar uma cangalha, de lidar com volumes, arrôxar a sobrecarga, acolheirar animaes ou pêal-os, sangral-os, remexer pastos, arrumar no pouso as cargas, arranjal-as nos ranchos bem cobertinhas com os ligaes por causa da chuva e da humidade, era elle mestre e tudo n’um sopro. Emquanto o diabo esfregava um olho, Juca Ventura já tinha feito muita cousa.</p>",
+    "<p id=\"p13\">E forte de saude que parecia de ferro. Zombava das maleitas e sezões, cortando por todo o tempo rios cheios e cruzando <em>pantános</em> sem o menor medo de <em>maldades</em>. Nunca se lembrára de ter tomado mesinhas e beberagens, e dizia com gabolice que chegaria ao fim da vida sem dar o pulso a cirurgião nenhum, nem se quer para saber do que morria.</p>",
+    "<p id=\"p14\">Tambem quando elle ia atraz do seu lóte de bestas, onze animaes gordos de encher o olho, e que se derreava na sella com o chicóte de couro crú apoiado na coxa, abria o peito á inspiração e lá ia por essas estradas de Christo, cantando alto e afinado, contente como um ricaço e cheio de si como se tivesse o rei na barriga.</p>",
+    "<p id=\"p15\">Debalde o vento levantava uma <em>polvadeira</em> immensa que lhe avermelhava a camisa e lhe grudava o cabello ao casco da cabeça, debalde a chuva o molhava até os ossos, debalde o sol parecia querer lhe assar a cara e as mãos e derreter o chão, nada mudava, nem um nadinha, o seu genio brincador, nem fazia parar a sua força de trabalho e expediente.</p>",
+    "<p id=\"p16\">Chegado que fosse ao pouso e não havia um só n’esses fundões de Goyaz e Matto Grosso que elle deixasse de conhecer como se em cada um d’elles houvéra nascido e lá passado annos inteiros—chegado ao pouso e acommodados os seus animaes, se havia matalotagem farta, comia que mettia gosto, se não havia, lá tomava uns bochechos d’agoa e ferrava n’um somno gostoso como tudo.</p>",
+    "<p id=\"p17\">Mas ninguem se fiasse muito n’esse somno. Qualquer barulho, por menor que fosse, o punha logo de pé: n’isso vencia o cachorro mais desconfiado e podia até dar sóta e basto a ganços, que são bichos de natural vigilante.</p>",
+    "<p id=\"p18\">Tambem se era preciso, passava muito a gosto a noute em claro: e no dia seguinte estava lépido e bem disposto, como se não houvéra novidade.</p>",
+    "<p id=\"p19\">Quantas vezes tinha elle deixado de fechar os olhos a contar aos camaradas historias do sertão ou a fazer gemer a viola em cantorias e caterêtes?</p>",
+    "<p id=\"p20\">Nem havia conta.</p>",
+    "<p id=\"p21\">E com tal não padecia o serviço: nem capataz nenhum se gabava de o haver pilhado a cochilar.</p>",
+    "<p id=\"p22\">Não era rapaz de brigas e mexericos: sabia dar-se ao respeito e se não andava com os chefes e superiores a mostrar os dentes em risótas, nem por isso era carrancudo e malcriado.</p>",
+    "<p id=\"p23\">Na sua guaiáca havia sempre alguma pratinha de sobresalente para não parecer unhas de fome e mofino quando tinha de pagar a pinga aos companheiros da carreira.</p>",
+    "<p id=\"p24\">Nunca se mettia em pandegas grossas, nem em jogatinas de estouro; mas ninguem o podia alcunhar de enjoado, porque nos dias de mareta era boa perna para o pagode.</p>",
+    "<p id=\"p25\">Engraçado e farçola n’isso fazia figas, tanto assim que as raparigas dos povoados, quando chegava alguma tropa, ião perguntar noticias de Juca Ventura, pelo que não faltava quem levasse a mal aquellas fallas de pura amisade.</p>",
+    "<p id=\"p26\">É porque n’este mundo de Deus ha muita lingoa maldizente que quer botar malicia em tudo, malicia que só existe no juizo enviezado e falso dos falladores.</p>",
+    "<p id=\"p27\">Juca Ventura, é certo, brincava com as moças das villas e povoações, algumas até bem bonitas; mas era negocio de simples palavreado, e nenhuma d’ellas poderia com verdade dizer que o ouvira fallar de amor, ou fazer alguma promessa.</p>",
+    "<p id=\"p28\">Não, senhor! Quem tal dissesse, mentiria como um perdido.</p>",
+    "<p id=\"p29\">Se o tropeiro era estimado, não erão só raparigas novinhas que lhe mostravão agrado e sympathias; as velhas tambem lhe querião bem e quando elle cruzava por diante de qualquer casa da estrada, não havia quem deixasse de o saudar com boas maneiras e franqueza.</p>",
+    "<p id=\"p30\">E a razão era uma.</p>",
+    "<p id=\"p31\">É que não se passava uma viagem ou do sertão para o mar ou de lá para cá, em que elle viesse de mãos abanando. Sempre trazia alguma lembrança para as suas conhecidas, ora uma cousa, ora outra, e houve até occasião em que deu de presente uns córtes de fazenda fina e algumas jardas de fita muito vistosa e larga.</p>",
+    "<p id=\"p32\">E depois não querião que fosse estimado!</p>",
+    "<p id=\"p33\">Fizessem os invejosos como elle: tratassem a todos conforme os seus merecimentos. Mas por estes mundos afóra não falta quem metta a catana nos mais sem ter meios de praticar, já não se quer melhor, mas até igual.</p>",
+    "<p id=\"p34\">E porque havia Juca Ventura de andar pelos caminhos a arrastar a aza e a fazer pé de alferes pelos pousos, como se fôra algum rufião mal intencionado que botasse a perder as coitadinhas sem experiencia?</p>",
+    "<p id=\"p35\">Nada, Juca o tropeiro havia já dado o coração á uma pessoa; e quando um homem de vergonha estima devéras uma mulher, esse amor não consente outro: é o unico na vida.</p>",
+    "<p id=\"p36\">Nem havia mais segredo.</p>",
+    "<p id=\"p37\">Só não sabia quem não queria, que em Uberaba é que morava aquella moça, que se chamava Balbina do Canto, porque o pai, sapateiro de officio e já fallecido, havia morado n’uma esquina de becco, que ella era rapariga de truz, morena, mas corada, de muito proposito e composição e de quem lingoa nenhuma tinha tido a pouca vergonha de dizer a mais pequena cousa.</p>",
+    "<p id=\"p38\">Quem é que não sabia d’isso?...</p>",
+    "<p id=\"p39\">Quem é que não conhecia a mãe d’ella, D. Cula<a href=\"#p503\">[21]</a>, senhora capaz de revirar com um peteléco o patife que quizesse vir se engraçar com a filha?</p>",
+    "<p id=\"p40\">Fosse lá algum mariola dizer que a Babita tinha cabellos pretos como aza da graúna e tão compridos que passavão alem do quadril talvez um palmo, olhos que mechião com a gente só no revirado, nariz pequeno, boquinha como se acabasse de comer pitangas, fosse dizer que a sua cintura era de maribondo, o seu andar engraçado e faceiro como andar de moça da côrte, e havia de ter que fazer com a velha, boa pessoa no trato quando estava para conversas, mas zangada de uma vez nos dias de seus azeites.</p>",
+    "<p id=\"p41\">E querem vêr?</p>",
+    "<p id=\"p42\">Uma tarde, a menina estava tomando fresco n’uma janella e D. Cula cozendo perto de outra, por detraz da rotula fechada, porque a casa tinha duas janellas e uma porta, por signal que tão juntinhas que não davão para um portão largo. N’isto passa um mocinho, filho de um capitão da guarda nacional e, tirando-se de seus cuidados, pedio, nem mais nem menos, um beijinho ao jambo corado—assim chamou o desavergonhado a carinha da moça.</p>",
+    "<p id=\"p43\">Babita recuou toda vexada, mas quem pulou como uma çuçuarana foi D. Cula.</p>",
+    "<p id=\"p44\">Sem pensar no que fazia, passou a mão n’um cabo de vassoura, escancarou a porta e cahio de pauladas no costado do engraçado que não foi um brinquedo. Em vão o moço quiz fugir, em vão resistir; só parou a sóva quando o páo se quebrou e por cima levou elle com os pedaços na cara.</p>",
+    "<p id=\"p45\">E lá se foi o gaiato sem chapéo e com a nizia rota, acompanhado de uma vaia de conta que lhe passárão uns meninos da vizinhança e tres camaradas de tropa que assistirão áquelle merecido castigo.</p>",
+    "<p id=\"p46\">Tambem depois d’esse, ninguem mais se lembrou de dizer graçolas a Babita, bem que todos os dias ella fosse tomando cada vez mais corpo e ficando de pôr agoa na boca.</p>",
+    "<p id=\"p47\">Tinha n’esse tempo dezesete annos, e já déra de tábua a tres pessoas de consideração.</p>",
+    "<p id=\"p48\">D. Cula lhe fallára com verdade e muito assento, mostrando que era preciso tomar estado, que ella nem sempre havia de estar n’este mundo para dar-lhe amparo, que emfim mais valia uma rapariga mal casada do que bem requestada.</p>",
+    "<p id=\"p49\">Porque não havia ella de aceitar o Chico Luiz, que estava já arranjado em seus negocios, tanto assim que tinha sociedade com o Tinôco, de quem a principio fôra caixeiro? Homem de meia idade, mas de boa figura, procedêra sempre como pessoa de bem que merece dos outros amizade e confiança.</p>",
+    "<p id=\"p50\">—Mas, mamãe, objectava Babita, elle é emboaba.</p>",
+    "<p id=\"p51\">—E que tem isso, filha de minha alma? D’essa gente sahem bons maridos. Depois ha tanto tempo que está na terra, que nem parece filho da outra banda.</p>",
+    "<p id=\"p52\">—Não quero este, murmurava a rapariga.</p>",
+    "<p id=\"p53\">—Pois bem, continuava D. Cula, você não quiz este por ser portuga. Mas porque disse não ao João Grande, lá da Casa Branca?</p>",
+    "<p id=\"p54\">—Ora, um socó... e depois zarôlho...</p>",
+    "<p id=\"p55\">—Zarôlho, sim, mas é apatacado. O pae tem botica e ninguem dirá que seja moço feio de todo. Outras mais pintadas do que você, Babita, não hão de torcer o nariz, quando elle as procurar para casamento. Agora me diga o Mané Quetano, tambem é zarôlho? Rapaz tão bom, tão socegado e de familia limpa! O pae, que Deus haja, era aqui n’esta cidade, quando ella não passava de villa, um graúdo, um tutú. Esperto como elle só...</p>",
+    "<p id=\"p56\">—Então o filho não sahio ao pae... é um bocó.</p>",
+    "<p id=\"p57\">D. Cula costumava então abanar a cabeça.</p>",
+    "<p id=\"p58\">—Minha filha, dizia ella sentenciosamente, permitta Deus Nosso Senhor Jesus Christo, que você não tire de tudo isso motivos de se arrepender. Querer fazer boca de ouro e ter feijão preto e carne secca para comer, são cousas que não vão juntas. Cada um deve pedir a Deus aquillo que basta para a sua posição. Não vá depois lhe acontecer como á Maria do Frajado, a coitada, que do meu tempo andou se fazendo de enjoada e, afinal, quando quiz casar, já não achou com quem. Morreu velha e levou palma e capella em cima do caixão. E não foi das mais infelizes, porque tem se visto muitas cousas que fazem a gente ficar sem pinga de sangue nas veias, só em pensar n’ellas.</p>",
+    "<p id=\"p59\">Babita rematava taes conversas que muito se repetião com este estrebilho:</p>",
+    "<p id=\"p60\">—Deixe estar, mamãesinha, eu hei de me casar.</p>",
+    "<p id=\"p61\">Quando Juca Ventura procurou travar conhecimento na casa, D. Cula se mostrou meio carrancuda. O rapaz tinha modos direitos e a sua fama era boa; mas ella não era mulher de se fiar em apparencias e na voz dos outros.</p>",
+    "<p id=\"p62\">Fez cara de poucos amigos e observou de parte a filha.</p>",
+    "<p id=\"p63\">Vio que Babita corava de cada vez que o moço, todo aceiado e faceiro, passava por diante da janella e comprimentava com muito respeito as pessoas que lá estivessem: vio que elle cruzava por demais n’aquellas paragens, e ficou aborrecida, não por ser elle tropeiro, mas por poderem as suas passadas dar na vista dos outros e trazer fallatorios.</p>",
+    "<p id=\"p64\">Juca Ventura não vinha francamente tocar em negocios de casorio, e a menina parecia estar se inclinando muito por elle.</p>",
+    "<p id=\"p65\">D. Cula, pilhando-a uma vez a seguir com os olhos o tropeiro por entre as frestas da rótula, chamou-a a contas, mas com toda a prudencia, porque era pessoa de experiencia e bem sabia que com mulheres <em>enrabichadas</em><a href=\"#p504\">[22]</a>, não se deve apertar muito.</p>",
+    "<p id=\"p66\">—Vem cá, filha, disse ella, parece que por esta rua anda muito um sugeito que quer se engraçar com você.</p>",
+    "<p id=\"p67\">—Eu não sei, respondeu Babita com susto que pareceu de máo agouro á mãe.</p>",
+    "<p id=\"p68\">—Ah! estou que você não reparou, mas eu cá ainda tenho bons olhos. Quando um moço gosta sériamente de uma rapariga que lhe póde servir de mulher diante de Deus e dos homens, sem ter que se <em>avexar</em> de ninguem, deve vir com sinceridades e não fazendo modos de inquietar o descanso dos outros....</p>",
+    "<p id=\"p69\">—Mas ninguem me anda <em>desinquietando</em>, interrompeu Babita meio arrufuda.</p>",
+    "<p id=\"p70\">—Máo, pensou lá comsigo D. Cula, a menina está mordida...</p>",
+    "<p id=\"p71\">E alto continuou:</p>",
+    "<p id=\"p72\">—Eu não me refiro a você: fallo no geral... e, já que estou com a mão na massa, quero lhe dar alguns conselhos. Os homens, minha filha, são muito enganadores e do que menos se importam é da honra e do socego das mulheres. Deitão uns olhos de peixe morto, revirão o coração de uma probresinha e, quando não a atirão de uma vez no caminho da perdição, mettem na boca do mundo que ella é assim, é assada e não sei mais o que. A cousa começa sempre por brincadeira: a gente olha sem pensar em mal: acha graça no namôro e depois, minha cara, quando menos se cuida sente-se cá dentro no peito uma afflicção, um tormento que não pára nem de dia nem de noute. Então se a mulher não tiver juizo, não sabe mais o que ha de fazer. Tudo é soffrimento tudo é enjôo e desgosto, menos a vista do tentador. E elle a se rir e como cobra traiçoeira esperando de longe com a boca aberta, que a rãsinha se chegue por si mesma...</p>",
+    "<p id=\"p73\">Babita durante todo esse sermão em que a mãe contava talvez uma historia do que outr’ora se havia dado com ella, estava sem saber onde pôr os olhos, toda vendida e com as maçãs do rosto vermelhas que nem bagas de aroeira.</p>",
+    "<p id=\"p74\">A final, sem dizer palavra, mas abrindo n’um pranto de chôro, atirou-se ao collo da mãe, escondendo a cara com as mãos.</p>",
+    "<p id=\"p75\">D. Cula não mostrou a menor admiração: pelo contrario beijou com muito carinho a testa da filha.</p>",
+    "<p id=\"p76\">—Eu bem sabia, disse ella, que você já não era como dantes. Mas não se afflija. Aquelle moço tem bom nome, e eu vou me entender com elle. O peior era você querer esconder que o seu coração já tinha acordado.</p>",
+    "<p id=\"p77\">—Mamãe, balbuciou Babita, não... sei... como... foi... Mas ninguem desconfia.</p>",
+    "<p id=\"p78\">—É sempre assim, secundou D. Cula. A gente está desprevenida e da noute para o dia fica-se outra e presa para toda a vida. O tal rapaz é tropeiro: não digo que seja bom officio, mas tambem não é de fazer vergonha a ninguem. Quem trabalha é sempre merecedor. Nós por nosso lado não somos filhos de capitão-mór, nem de juizes de fóra; o que podemos desejar é que seja de familia limpa, porque graças á Nossa Senhora Santissima, e a S. Joaquim avô de Nosso Senhor, você conheceu o seu pae, que Deus lhe dê a gloria, e nós dous, elle, hoje no reino do céo e eu cá n’este valle de lagrimas, tambem tivemos esta felicidade, tudo assentado nos livros do Revm. Vigario; d’ahi para cima não posso dizer mais, mas emfim nem todos podem dizer tanto...</p>",
+    "<p id=\"p79\">Foi então que D. Cula se metteu n’um sipoal de palavreado, d’onde só sahio quando lhe faltou a respiração.</p>",
+    "<p id=\"p80\">Em todo o caso, ella no dia seguinte se embrulhou na sua manta de sahir, uma manta côr de fundo de garrafa que lhe ia até os pés e que tinha na altura dos hombros umas especies de dragonas de retroz preto, fincou um pente alto no cocuruto da cabeça, e lá foi ter ao rancho onde estava de pouso a tropa de Juca Ventura.</p>",
+    "<p id=\"p81\">Justamente tinha este de madrugadinha partido com o seu lóte de bestas para esperar os companheiros d’ahi a vinte legoas no caminho de Goyaz.</p>",
+    "<p id=\"p82\">—E quando estará de volta? perguntou meio descorada D. Cula.</p>",
+    "<p id=\"p83\">—Quem sabe se d’aqui a dous pares de semanas, respondeu um outro tropeiro.</p>",
+    "<p id=\"p84\">Ao voltar para a casa, a coitada da mãe ia remechendo no seu espirito cousas bem tristes. Havia sido o que ella suppunha: o tal sujeito era como os outros. E a sua Babita, a Babita do seu coração, já enamorada, não ia soffrer, se magoar, ficar magra e doente, e quem podia dizer o que mais?</p>",
+    "<p id=\"p85\">Malditos homens que vem bolir por maldade com as mocinhas e pôr as casas de familia em dobadoura!</p>",
+    "<p id=\"p86\">D. Cula não disse á filha a verdade.</p>",
+    "<p id=\"p87\">Contou que Juca Ventura tinha partido, com effeito, mas não sem que ella lhe dissesse duas palavrinhas.</p>",
+    "<p id=\"p88\">—E então? perguntou a moça com receio.</p>",
+    "<p id=\"p89\">—Então elle ficou muito admirado e meio corrido, quando vio que eu estava corrente com as suas passadas, mas, fallando com franqueza, não pude saber se elle quer bem ou não a você.</p>",
+    "<p id=\"p90\">—Quer, mamãe, quer! exclamou Babita pegando logo fogo. Tenho toda certeza.</p>",
+    "<p id=\"p91\">—É bom não pensar assim... Emfim elle ha de voltar, e saberemos então se é o que você julga d’elle, ou se não passa de um marióla que hei de pôr a tinir como aquelle filho do capitãosinho.</p>",
+    "<p id=\"p92\">N’isto parou a conversa, e durante muitas e muitas semanas não se fallou n’aquella casa em Juca Ventura.</p>",
+    "<p id=\"p93\">A mocinha estava um pouco macambuzia: não chegava á janella e não queria sahir, mas comia com vontade e não parecia começar a ficar magra.</p>",
+    "<p id=\"p94\">Durante este tempo, o nosso tropeiro seguia o seu caminho, jururú e abatido. Se cantava, era com uma vóz abafada que fazia ainda mais triste a solidão.</p>",
+    "<p id=\"p95\">Estava apaixonado ás direitas, e a casa de D. Cula e o rosto da namorada não lhe sahião da memoria.</p>",
+    "<p id=\"p96\">Quantos suspiros lhe rebentavam do peito! Era uma cousa sem conta, e se no serviço não afrôxava é porque só no trabalho achava algum consolo.</p>",
+    "<p id=\"p97\">E lá ia cantando, improvisando na toada do cateretê:</p>",
+    "<p id=\"p98\">Babita, meu bem Babita,</p>",
+    "<p id=\"p99\">Babita do coração,</p>",
+    "<p id=\"p100\">Tem pena de minhas penas,</p>",
+    "<p id=\"p101\">Senão morro de paixão.</p>",
+    "<p id=\"p102\">Passarinho que tem aza</p>",
+    "<p id=\"p103\">Depressa vôa ao seu bem.</p>",
+    "<p id=\"p104\">Aza não tenho, nem tenho</p>",
+    "<p id=\"p105\">Quem me possa querer bem.</p>",
+    "<p id=\"p106\">Desgraçado do tropeiro,</p>",
+    "<p id=\"p107\">Minha sina é só gemer:</p>",
+    "<p id=\"p108\">Meu destino caminhar,</p>",
+    "<p id=\"p109\">Caminhar até morrer.</p>",
+    "<p id=\"p110\">Chaga viva em mim abrio</p>",
+    "<p id=\"p111\">Teu olhar, mulher querida.</p>",
+    "<p id=\"p112\">Mas de ti eu não me queixo,</p>",
+    "<p id=\"p113\">Pois adoro essa ferida.</p>",
+    "<p id=\"p114\">Tenhão os <em>rezes</em> seus palacios</p>",
+    "<p id=\"p115\">Ouro e mais prata infinita,</p>",
+    "<p id=\"p116\">Eu só quero d’este mundo</p>",
+    "<p id=\"p117\">Ser querido de Babita.</p>",
+    "<p id=\"p118\">Mas, coitado, porque choro?</p>",
+    "<p id=\"p119\">Quem m’ouvir póde n’este ermo?</p>",
+    "<p id=\"p120\">Se o meu canto não tem écho,</p>",
+    "<p id=\"p121\">Meu tormento não tem termo.</p>",
+    "<p id=\"p122\">Ó rochedos, montes, valles</p>",
+    "<p id=\"p123\">Ó campinas tão floridas,</p>",
+    "<p id=\"p124\">Compaixão deveis sentir</p>",
+    "<p id=\"p125\">D’essas mágoas tão crescidas!...</p>",
+    "<p id=\"p126\">N’essa versalhada é que Juca Ventura desaffogava o peito, de modo que todos sabião por quem ficára preso o tropeiro modelo.</p>",
+    "<p id=\"p127\">Á noute, ao redor da fogueira, elle espantava os seus males, e a viola chorava nos dedos do namorado. Os companheiros ficavão caladinhos a ouvir o cantor, cuja vóz ia longe que era cousa de pasmar.</p>",
+    "<p id=\"p128\">Ventura me chamão todos,</p>",
+    "<p id=\"p129\">Desgraça devem chamar.</p>",
+    "<p id=\"p130\">Pois aquella a quem adoro</p>",
+    "<p id=\"p131\">Não me quer <em>a mim</em> amar.</p>",
+    "<p id=\"p132\">Sou tropeiro, não sou rico</p>",
+    "<p id=\"p133\">Casas não tenho, nem ouro;</p>",
+    "<p id=\"p134\">Mas no peito tenho honra,</p>",
+    "<p id=\"p135\">E não sou filho de mouro.</p>",
+    "<p id=\"p136\">No braço tenho <em>talento</em><a href=\"#p505\">[23]</a></p>",
+    "<p id=\"p137\">Na cara tenho vergonha,</p>",
+    "<p id=\"p138\">Não vivo de comer bichos</p>",
+    "<p id=\"p139\">No lôdo como cegonha.<a href=\"#p506\">[24]</a></p>",
+    "<p id=\"p140\">Ai! se apaga em mim a vida!</p>",
+    "<p id=\"p141\">Sinto já que vou morrer.</p>",
+    "<p id=\"p142\">Mas não sei se chóre ou não</p>",
+    "<p id=\"p143\">Por agora perecer.</p>",
+    "<p id=\"p144\">Pois embóra eu <em>seje</em> moço,</p>",
+    "<p id=\"p145\">Por effeito da paixão</p>",
+    "<p id=\"p146\">Com certeza hei de findar</p>",
+    "<p id=\"p147\">Nas funduras do sertão.</p>",
+    "<p id=\"p148\">N’estas cantigas passava Ventura a noute e já o brazeiro se apagára, e já as barras do dia riscávão os lados do nascente, e elle ainda ficava de vióla na mão, tocando e verseando.</p>",
+    "<p id=\"p149\">Tambem a primeira cousa que fez, quando se apeou em Uberaba, foi logo procurar vêr a quem lhe tinha inspirado tanta quadrinha bonita.</p>",
+    "<p id=\"p150\">O caso foi que, como geralmente se diz, encontrou-se a ronda com a patrulha.</p>",
+    "<p id=\"p151\">Mal elle apontava na rua, sahio-lhe pela frente D. Cula com um ar muito agradavel e cheio de riso.</p>",
+    "<p id=\"p152\">Ventura quiz voltar, não poude e parou.</p>",
+    "<p id=\"p153\">A esse tempo já a mãe de Babita o tinha saudado com muito boas maneiras, perguntando noticias da saude e da ultima viagem e mais outras cousas.</p>",
+    "<p id=\"p154\">Ventura ia respondendo meio engasgado, mas ficou passado de uma vez quando, conversa puchando conversa, D. Cula o convidou para descansar em sua casa.</p>",
+    "<p id=\"p155\">O moço no acto de se sentar já não estava muito em si, mas quando vio entrar na sala a rapariga por quem suspirava tanto, perdeu de todo a cabeça.</p>",
+    "<p id=\"p156\">Não soube mais dizer uma palavra.</p>",
+    "<p id=\"p157\">Se queria fallar, sentia um nó na garganta; se queria ficar calado, vinha-lhe a comixão de fallar.</p>",
+    "<p id=\"p158\">Então passou-se uma cousa de deixar a qualquer pasmado. Foi que no fim de sua visita, uma visita de medico, elle pedio a mão de Babita, que Babita ficou muito corada, mas disse sim, que a mãe de Babita chorou algumas lagrimas e que consentio e poz-se a fallar muito e a contar casos e mais casos, dando de lingoa que era de pôr tonto a um homem de juizo, quanto mais a um namorado!</p>",
+    "<p id=\"p159\">Elle levantou-se cambaleando.</p>",
+    "<p id=\"p160\">Era noivo da rapariga mais bonita de Uberaba!...</p>",
+    "<p id=\"p161\">A noticia correu logo a cidade, como se fosse novidade chegada do Rio de Janeiro. Uns approvarão muito, outros acharão a cousa má, outros emfim nada disserão, no que fizerão melhor do que os que se mettião a abelhudos.</p>",
+    "<p id=\"p162\">Os que approvavão, mostravão que as idades dos noivos estavão muito combinadas e achavão direito que um pobre casasse com uma pobre e outras cousas mais.</p>",
+    "<p id=\"p163\">Os que empurravão, a tesoura, dizião que o officio de tropeiro era baixo e por demais andejo, sendo assim o casal obrigado a viver sempre separado. E a final em que mãos ia cahir uma menina tão bem parecida? Nas de um camarada de tropa...</p>",
+    "<p id=\"p164\">Alto lá, minha gente! Fallem quanto puderem, intromettão-se na vida e nos interesses dos outros como melhor quizerem, mas por amor á verdade não digão que o noivo não merecia a noiva. Isto nunca!</p>",
+    "<p id=\"p165\">Não era Ventura um rapaz sacudido, de 25 annos, olhos rasgados, côr morena, bigodes finos, boca bem feita, e barba sempre penteada? Não tinha elle cabellos cheios de anneis? Erão grossos, é certo, mais isso era do pó da estrada, e esse pó dava signal de que elle trabalhava para ganhar honradamente o pão de cada dia.</p>",
+    "<p id=\"p166\">Fallassem, uns por bem, outros por mal, de sua pobreza, mas não tivessem susto de qualidade nenhuma. A sua familia, sua sogra, mulher e filhos, se Deus lh’os mandasse, nunca havião de ser pesados a ninguem. Graças aos céos, braços não lhe faltavão para sustentar a sua gente, e, se até então ainda não tinha ajuntado bom dinheiro, é que como solteiro botava fóra tudo que ganhava e não fazia conta do futuro.</p>",
+    "<p id=\"p167\">Agora o caso mudava de figura, e para prova é que elle tratou logo de preparar um montesinho de prata já com vista nos gastos dos papeis de casamento e tudo o mais, além dos presentes que se dão n’aquella occasião.</p>",
+    "<p id=\"p168\">Emfim quer os moradores quizessem, quer não, Babita e Ventura erão noivos, tinhão já o sim de D. Cula, a unica que podia n’aquelle negocio serrar de cima, e com o favor de Deus e das leis d’este Imperio do Brasil que S. M. D. Pedro I nos deu, estavão contentes como se tivessem ganho o reino do céo.</p>",
+    "<p id=\"p169\">O casorio ficou marcado para d’ahi a 3 mezes, quando o tropeiro voltasse de uma viagem que tinha de fazer até a cidade de S. Paulo e que já estava paga.</p>",
+    "<p id=\"p170\">No momento da despedida os noivos chorarão como dous perdidos; mas no coração lhes ficava a quentura da felicidade.</p>",
+    "<p id=\"p171\">D’ahi a tres mezes!...</p>",
+    "<h2 id=\"p172\">II</h2>",
+    "<p id=\"p173\">No tempo marcado voltou Ventura mais <em>amorudo</em> do que quando partira e com as mãos cheias de presentes. D. Cula ganhou um vestido de muito boa seda e Babita uma joia de ouro verdadeiro.</p>",
+    "<p id=\"p174\">Sim, senhor! não era falsificado. O boticario que entendia de ourives o disse, e o que sabia da boca d’elle era que nem palavra de Evangelho, pelo menos ninguem o tinha pilhado ainda em mentiras.</p>",
+    "<p id=\"p175\">Emquanto o noivo estava viajando, Babita não ficou de mãos abanando. Tinha cozido todo o seu enxoval e arranjado com os dedinhos o vestido do casamento, que a mulher do commandante superior da guarda nacional fez o favor de cortar e acertar, porque era uma senhora muito estimavel. Tambem a cousa parecia uma maravilha de feitio e assentada.</p>",
+    "<p id=\"p176\">Mas o que é o destino da gente!</p>",
+    "<p id=\"p177\">Foi senão quando por este tempo Uberaba poz-se n’uma dobadoura que ninguem na terra se lembrava de cousa igual. Uberaba tão socegadinha! Longe de tudo e de todos no meio de seus sertões!</p>",
+    "<p id=\"p178\">Não se fallava senão em guerra!</p>",
+    "<p id=\"p179\">Juca Ventura desde S. Paulo viéra ouvindo contar que o Imperio do Brazil estava n’uma pendencia muito grossa com uma republica chamada do Paraguay, que havia muito fogo de parte a parte, gente e mais gente partia para fóra, que muitos ião por gosto, outros a páo e corda, que o recrutamento roncava feio e forte e os rapazes andavão disparando para os matos, mas como ninguem veio mexer com a vida d’elle e lhe perguntar quantos annos tinha, seguio socegado o seu caminho do interior, sem se occupar com as novidades, a vir se casar, unica cousa que lhe importava n’este mundo.</p>",
+    "<p id=\"p180\">Eis que encontra na sua cidade a mesma revolução, o mesmo reboliço.</p>",
+    "<p id=\"p181\">Parece que os negocios não ião bem. O governo da côrte tinha posto nos jornaes que todos devião combater, que a guarda nacional havia de marchar, que era a occasião da gente mostrar a sua coragem e uma lenga-lenga muito grande, tudo para levantar voluntarios.</p>",
+    "<p id=\"p182\">Minas Geraes, só Minas devia dar seis mil soldados. Imaginem!</p>",
+    "<p id=\"p183\">Ora Minas é muito grande e tem bastante gente, mas onde é que se ia buscar tanto povo de uma vez para pôr de arma ao hombro! Esses homens lá de cima que governão os outros ás vezes não pensão com juizo. Era uma exigencia por demais.</p>",
+    "<p id=\"p184\">Alem d’isto todos sabião que tinhão marchado de S. Paulo e de Ouro-Preto duas forças grandes para se juntarem em Uberaba, e d’ahi seguirem para os lados de Mato-Grosso, que os inimigos tinhão tomado á força e onde estavão fazendo selvajarias sem conta nos brazileiros que cortava o coração só de ouvir fallar.</p>",
+    "<p id=\"p185\">Tudo isto não bastava.</p>",
+    "<p id=\"p186\">Dous dias depois da chegada de Ventura, espalhou-se na cidade que os guardas nacionaes ião ser reunidos, que muitos havião de seguir com a expedição, que quem desertasse era logo fuzilado e um bando de historias capazes de assustar os mais valentes.</p>",
+    "<p id=\"p187\">As familias andavão com o coração na mão e com toda a razão, porque não tardou muito e ahi chegarão uns officiaes de 1.ª linha para juntar tropa e ensinar o manejo de arma.</p>",
+    "<p id=\"p188\">Então é que foi susto!</p>",
+    "<p id=\"p189\">No meio de todo esse barulho, Babita não tinha um momento de descanço. Juca Ventura era guarda nacional, ainda solteiro: estava na flôr dos annos e podia ser chamado.</p>",
+    "<p id=\"p190\">—Ah! meu Deus, dizia ella toda em pranto, e se você tiver de marchar?</p>",
+    "<p id=\"p191\">—Não marcho, não, respondia o tropeiro para lhe dar algum socego.</p>",
+    "<p id=\"p192\">A mocinha perguntava abaixando a voz:</p>",
+    "<p id=\"p193\">—Então você deserta?</p>",
+    "<p id=\"p194\">—Isso nunca! retrucava Juca, nunca fugi de cousa nenhuma! Mas tenho certeza de que não vou. Não me chamão. Você verá...</p>",
+    "<p id=\"p195\">Esta certeza durou pouco tempo.</p>",
+    "<p id=\"p196\">Um bello dia o commandante superior da guarda nacional mandou-lhe por um cabo de esquadra aviso, ordenando que chegasse n’aquella mesma hora ao palacio da camara municipal, e ahi, não só a elle, como a mais quinze companheiros fez uma falla meio gaguejada em que disse que era preciso ir acabar com o inimigo, que os brazileiros nunca tinham sido vencidos, que a gente de Uberaba ia ganhar um nome illustre, que todos haviam de voltar com vida e bom dinheiro no bolso, que o Brazil contava com os seus filhos, etc., etc., e depois de toda essa perlenga acabou dando vivas ao Imperador e á Constituição, no que foi acompanhado com muito barulho por outros homens de casaca reunidos a um lado da sala.</p>",
+    "<p id=\"p197\">Mas ahi é que cabia bem uma pergunta?</p>",
+    "<p id=\"p198\">Porque é que aquelle commandante superior não marchava tambem para a guerra? Então só lá devião ir os pobres soldados para chuchar bala como terra em pó, e os coroneis e mais officiaes de dragonas cheias a se deixarem ficar muito a gosto e só enchendo as bochechas com patriotadas?</p>",
+    "<p id=\"p199\">Nada: isso era máo, devéras. Se havia essa necessidade, como diziam, então que todos se sacrificassem.</p>",
+    "<p id=\"p200\">O pequeno quando vê o grande sahir de seus commodos e mostrar boa vontade, supporta tudo com cara alegre, não assim a empurrar-se gente para obedecer ao governo e mettido na tóca caladinho!...</p>",
+    "<p id=\"p201\">Assim tambem pensava Juca Ventura, mas elle não disse patavina, e sem demora foi mandado para o quartel, uma casa de paredes altas e vigiada que parecia uma cadeia.</p>",
+    "<p id=\"p202\">Ali já estavão reunidos uns sessenta homens meios assarapantados que todos os dias ouviam fallas e mais fallas do commandante d’aquelle deposito—um major de linha, mandado de proposito da côrte para ensinar recrutas.</p>",
+    "<p id=\"p203\">Mas o major debalde punha os bófes de fóra: não havia influencia nenhuma.</p>",
+    "<p id=\"p204\">Juca Ventura só viu caras muito <em>jururús</em>.</p>",
+    "<p id=\"p205\">Quando Babita teve conhecimento do que succedêra ao noivo, cahiu n’um desmaio que poz D. Cula tonta; depois as duas choraram juntas até não terem mais lagrimas nos olhos.</p>",
+    "<p id=\"p206\">Uma carta do coitado ainda mais aggravou as dôres. Via-se bem que elle queria se fazer de forte, mas que estava por seu lado desanimado.</p>",
+    "<p id=\"p207\">Então D. Cula poz o seu capote comprido e lá se foi ao quartel para ver se trocava alguma palavra com o rapaz, mas não pôde entrar, porque na porta estava um cabo de esquadra de olho arregalado e muito atrevido que passeava como um rei, de um lado para outro, segurando na mão uma espada desembainhada. Quando a boa da velha foi se chegando para mais perto, elle gritou—Passe de largo!—com uma voz de lobis-homem.</p>",
+    "<p id=\"p208\">Isto contou ella á filha, mas não lhe disse que ouvira o cabo fallar n’uma guerra que houve no tempo de dantes em que elle com mais dois companheiros tinha destroçado quatorze castelhanos, que não era homem de brincadeira e que cortaria pelo meio todos aquelles que quizessem sahir do quartel sem passe do senhor major.</p>",
+    "<p id=\"p209\">Foi o que elle prometteu fazer e quando fallava alisava o bigode com raiva e rangia os dentes como porco do matto.</p>",
+    "<p id=\"p210\">Homens assim é que deviam ir para a guerra, já que gostavam tanto da historia, e não uns pobres moços socegados que tinham suas familias ou estavam em vesperas de formar casa. Fosse lá o <em>tres contra quatorze</em><a href=\"#p507\">[25]</a>, mas não uns guardas nacionaes que nunca haviam feito mal a ninguem.</p>",
+    "<p id=\"p211\">Eram estas as reflexões de D. Cula, reflexões, que ella não passou a ninguem, porque não gostava de metter o bedelho nos negocios geraes, entendendo com razão que as mulheres, quando se atiram a discursar nestas e n’outras cousas, dizem por força desacertos.</p>",
+    "<p id=\"p212\">Passou-se um bom par de dias até que a boa senhora podesse trocar lingua com Juca o tropeiro. Elle estava socegado, e entretanto bastante murcho, não que o dissesse, mas pela cara logo se via isso.</p>",
+    "<p id=\"p213\">O recado que elle deu para Babita não acabava mais de comprido, mas em duas palavras queria dizer <em>amor para sempre</em>.</p>",
+    "<p id=\"p214\">Por esse tempo os guardas nacionaes fechados e trancadinhos no que se chamava quartel e que já continha uns centos de pessoas, receberam uma bandeira novinha em folha, toda bordada a ouro, cousa em fim muito rica e vistosa.</p>",
+    "<p id=\"p215\">Houve muita pancadaria de musica, muito foguete do ar, estouros de bombas, e fallatorios compridos e cheios de enthusiasmo.</p>",
+    "<p id=\"p216\">O commandante superior tomou novamente a palavra e disse que com o contingente mineiro a guerra havia por força de acabar, que Uberaba ia dessa feita para a historia, que todos deviam marchar com a maior alegria e que aquelles que desertassem haviam de receber castigo de Deos e dos homens. Mas o espertalhão não prometteu dar o exemplo e tomar parte nos perigos e honrarias. Isto fiava-se mais fino.</p>",
+    "<p id=\"p217\">Fallaram em seguida o major de 1.ª linha e o cirurgião, ambos com muito fogo, e no fim do seu palavreado, todos romperam em vivas ao Brazil, e morras ao Paraguay, que a casa parecia querer vir abaixo.</p>",
+    "<p id=\"p218\">O cabo <em>tres contra quatorze</em> já com algumas garrafas de cerveja no bucho, esbugalhava uns olhos muito graúdos e fazia com os dentes tal barulho que semelhava não um caitetú, mas uma vara inteira de porcos. Elle pedia a um recruta, vindo na vespera da Bagagem e que estava tremendo de susto, que fosse buscar oito ou dez castelhanos, armados de lança e espada, para vêr como n’um instantinho os havia de cortar em pedaços miudos.</p>",
+    "<p id=\"p219\">Acabados os discursos, cada guarda nacional, chamado por uma lista de nomes, veiu jurar por baixo da bandeira e com a mão aberta sobre os Santos Evangelhos em como havia de defender até a morte o Imperador e a Constitução e nunca desamparar o seu posto de honra.</p>",
+    "<p id=\"p220\">Quem disse o juramento foi Juca Ventura e, a fallar a verdade, n’esse momento o coração lhe tremeu dentro do peito. Os companheiros diziam <em>sim, sim</em>, mas eram uns <em>sim</em> muito chochinhos que em muitos parecia mais um soluço do que uma promessa que só Deos podia quebrar.</p>",
+    "<p id=\"p221\">Depois retirarão-se os convidados; apagou-se a illuminação—meia duzia de lanternas de papel—e o quartel ficou todo ás escuras, guardado por uma sentinella que chorava baixinho e pelos roncos de <em>tres contra quatorze</em>.</p>",
+    "<p id=\"p222\">O valente cabo de esquadra ao entornar os ultimos cópos deixou-se cahir na porta estirado a fio comprido, como que para impedir com o seu corpo a escapúla de algum medroso.</p>",
+    "<p id=\"p223\">Na grande sala que servia de tarimba tudo era silencio e trevas.</p>",
+    "<p id=\"p224\">Juca Ventura, depois de dar um suspiros arrancados do fundo d’alma, pegou a dormir e a sonhar com Babita.</p>",
+    "<p id=\"p225\">De repente alguem o puxou por um braço.</p>",
+    "<p id=\"p226\">—Que ha de novo? perguntou o mineiro ainda tonto de somno.</p>",
+    "<p id=\"p227\">—Falle baixo, murmurou alguem.</p>",
+    "<p id=\"p228\">—Mas o que ha? replicou o outro abaixando a voz.</p>",
+    "<p id=\"p229\">—Somos nós, responderão quasi que ao mesmo tempo cinco ou seis mas tão baixinho que parecia um sopro.</p>",
+    "<p id=\"p230\">Erão alguns guardas nacionaes, todos filhos de Uberaba.</p>",
+    "<p id=\"p231\">—Juca, continuou um d’elles, nós viemos convidar <em>vancê</em> para abrir campo. Parece que o negocio vai ficando sério e que chegou a hora de cada um cuidar em si.</p>",
+    "<p id=\"p232\">Ventura respondeu com um gemido abafado.</p>",
+    "<p id=\"p233\">—Ah! rapazes, minha intenção era essa, mas agora...</p>",
+    "<p id=\"p234\">—Agora, o que?</p>",
+    "<p id=\"p235\">—Agora não posso.</p>",
+    "<p id=\"p236\">—E porque?</p>",
+    "<p id=\"p237\">—A sorte não quiz. Jurei com a mão posta no livro sagrado, e decididamente hei de ir por estas terras afóra. Deos Nosso Senhor me dê coragem...</p>",
+    "<p id=\"p238\">Houve silencio no grupo.</p>",
+    "<p id=\"p239\">—Mas... então, disse com hesitação um d’elles, <em>vancê</em>... não vá... dar parte de nós...</p>",
+    "<p id=\"p240\">—Deos me livre! respondeo Ventura. Cada qual tome o rumo que quizer. Eu não jurei que havia de guardar os outros, mas só de levar o meu vulto a defender o Brasil.</p>",
+    "<p id=\"p241\">E, cobrindo a cabeça, voltou-se para para o outro lado.</p>",
+    "<p id=\"p242\">De manhã vio-se que havião desertado quinze guardas nacionaes e que a sentinella do portão tinha tambem batido a linda plumagem.</p>",
+    "<p id=\"p243\">Mas eis que na cidade entrárão n’um dia de sol claro, umas machinas exquisitas, canos feitos de bronze, assentes em grandes rodas e acompanhados de um trem pesado, tudo puchado por muitas juntas de bois.</p>",
+    "<p id=\"p244\">Essa machinada vinha com muito barulho e pôz em reboliço todos os moradores.</p>",
+    "<p id=\"p245\">—Que é isto? Que não é? perguntavão elles porque nunca tinhão visto artilharias.</p>",
+    "<p id=\"p246\">Babita com os olhos razos d’agua, vio passar pelas janellas da casa aquella procissão capaz de metter medo aos mais valentes e soube que aquelles canudos ião para Matto-Grosso para fazer fogo nos paraguayos.</p>",
+    "<p id=\"p247\">—Meus Santos do Paraiso, exclamou D. Cula pondo as mãos de admirada, que peccado atirar em christãos com bacamartes d’esses!</p>",
+    "<p id=\"p248\">Na noute da chegada da artilharia desertárão de pancada quarenta guardas nacionaes, e ninguem mais lhes poz o olho emcima.</p>",
+    "<p id=\"p249\"><em>Tres contra quatorze</em> andava damnado e gritava, no meio da praça da matriz, que aquillo era uma pouca vergonha e que elle só com um cacete curto era bastante para dar conta de todos os moradores de uma cidade tão medrosa e—com perdão da palavra—safada, assim dizia o cabo de esquadra.</p>",
+    "<p id=\"p250\">Pouco tempo depois chegou de Ouro Preto a brigada mineira que foi acampar no Cachimbo, a uma legua de Uberaba, brigada luzida, linda mesmo e capaz de influir a preás do campo... mas qual!... de noute fugirão mais vinte dos aquartelados.</p>",
+    "<p id=\"p251\">Só ficarão Juca Ventura e dous companheiros.</p>",
+    "<p id=\"p252\">Ah! Quanto custára a tropeiro resistir à correnteza do exemplo e deixar-se estar quietinho quando os mais abrião pernas e ião cuidar da vida! Quanta coragem para dizer «não» á Babita que todos os dias, todos lhe mandava recados que fugisse, que não fosse tolo, que ella não podia mais viver assim e era noiva de um ingrato, e não sei o que mais, e mil cousas e ditos de fazer sangrar o coração.</p>",
+    "<p id=\"p253\">Mas elle tinha jurado!</p>",
+    "<p id=\"p254\">Quando no quartel não restarão senão tres homens, o commandante superior, não se fiando n’elles, mandou trancafial-os sem crime nem culpa na cadêa. Queria ao menos segurar bem esses ultimos.</p>",
+    "<p id=\"p255\">Ventura baixou a cabeça e lá foi indo.</p>",
+    "<p id=\"p256\">Já então havião chegado umas forças de S. Paulo e estava marcado o dia 4 de Julho de 1865 para a partida de toda a expedição que devia se internar pelo sertão bravio á procura do inimigo.</p>",
+    "<p id=\"p257\">Na vespera d’aquelle dia terrivel, Babita veiu despedir-se do noivo que estava como um desgraçado galé encostado ás grades da cadêa.</p>",
+    "<p id=\"p258\">—Ah! minha amada, disse Ventura pegando-lhe na mão, isto é que é ser <em>desinfeliz</em> de uma vez!...</p>",
+    "<p id=\"p259\">—A culpa é de <em>vassuncê</em>, respondeu a moça soluçando.</p>",
+    "<p id=\"p260\">—Mas se eu puz a mão no livro sagrado e jurei!... Foi destino...</p>",
+    "<p id=\"p261\">—Eu não posso, interrompeu D. Cula, dizer que <em>vassuncê</em> faz mal... entretanto...</p>",
+    "<p id=\"p262\">—O que devemos fazer, disse o coitado depois de uma pausa em que todos os tres choravam, é não perder a coragem... Eu vou para a guerra, é verdade; mas isso não quer dizer que já esteja defunto. Hei de voltar com toda a certeza, e então seremos felizes para sempre... Tenho o meu amor para me salvar. Agora, Babita, eu lhe peço uma cousa: seja sempre fiel ao seu noivo. Quanto a mim lhe juro pelas sete chagas de Nosso Senhor Jesus Christo que, na batalha ou no descanço, não haverá uma só hora que eu deixe de pensar em quem tanto quero.</p>",
+    "<p id=\"p263\">E, voltando-se para D. Cula, acrescentou:</p>",
+    "<p id=\"p264\">—Agora a senhora leve a sua filha, porque não parece bem me vêrem chorar como se fosse um fracalhão. Tenham fé no que digo: eu hei de voltar...</p>",
+    "<p id=\"p265\">Babita soluçava como uma criança.</p>",
+    "<p id=\"p266\">No dia seguinte, as forças da expedição abalaram do acampamento do Cachimbo.</p>",
+    "<p id=\"p267\">Foi uma cousa bonita.</p>",
+    "<p id=\"p268\">Os batalhões estavam unidos uns aos outros, todos bem fardados; o bronze das peças de artilharia faiscava aos raios do sol; as musicas tocavam o hymno nacional, e as cornetas faziam uma charamellada de pôr surda uma pessoa.</p>",
+    "<p id=\"p269\">D. Cula e sua filha tinham ido dizer adeus a Juca Ventura e para isso caminharam a pé e de madrugadinha, ainda escurão, legua e meia, distancia da cidade ao acampamento.</p>",
+    "<p id=\"p270\">O tropeiro, pobrezinho, em lugar de sua roupa costumeira, já estava mettido n’uma grande blusa militar e ás costas trazia uma mochila que havia de ter bom peso, além da espingarda e do mais.</p>",
+    "<p id=\"p271\">Quando elle apertou pela ultima vez Babita nos braços, disse-lhe a modo de consolo.</p>",
+    "<p id=\"p272\">—Não sou assim mesmo dos mais caiporas. Botaram-me no batalhão mineiro: estou rodeado de patricios e conheço bem o sertão. Não é isto que me assusta.</p>",
+    "<p id=\"p273\">E, com um suspiro, concluiu baixinho:</p>",
+    "<p id=\"p274\">—Ah! se eu não tivesse jurado!</p>",
+    "<p id=\"p275\">O signal de marcha soou, e Juca Ventura partiu de arma ao hombro e com passo dobrado.</p>",
+    "<h2 id=\"p276\">III</h2>",
+    "<p id=\"p277\">Contar tudo o que o tropeiro soffreu na expedição de Matto-Grosso, fôra contar o que todos, desde o commandante das forças até o ultimo soldado, soffreram, e é cousa de encher livros e livros.</p>",
+    "<p id=\"p278\">Basta dizer que mal se entrou no sertão, começou-se a padecer de fome, que desde então acompanhou sempre e sempre toda aquella gente, como se fizesse parte da bagagem, e fosse cousa indispensavel, ora apertando devéras, ora menos forte, mas ali prompta á toda a hora para apparecer, quando menos se cuidasse.</p>",
+    "<p id=\"p279\">Agora fallando com o coração na mão, foi preciso muita paciencia, muita confiança em Deos para não se desanimar de uma vez e querer antes morrer do que aturar tanta calamidade. Sem gabolice, o batalhão 17 de Voluntarios de Minas, é que dava o exemplo ao resto da expedição. Era uma rapaziada toda limpa; officiaes muito bons, amigos de seus soldados, e commandante meio zangado mas justiceiro e cheio de disciplina. Devéras fazia gosto servir n’esse corpo.</p>",
+    "<p id=\"p280\">Juca Ventura tinha sido bom camarada de tropa; foi excellente soldado, porque, antes de tudo, era um homem que queria sempre cumprir com a sua obrigação Logo na sahida de Uberaba foi feito cabo de esquadra e como sabia ler e escrever corrente, no Coxim, passou a furriel.</p>",
+    "<p id=\"p281\">Por um pouco mais chegava a sargento, mas, além delle ser pouco <em>imbicioneiro</em>, não se ageitava em riscar mappas do dia e relações de mostra.</p>",
+    "<p id=\"p282\">No que era mestre, era em gaiatar, mais para distrahir os outros, do que por gosto de galhofa. Na verdade não se esquecia um minuto de sua bonita noiva: escrevia a ella cartas muito compridas e, emquanto houve correio, recebia, lá de vez em vez, respostas muito amorudas do punho de D. Cula, mas do coração de Babita.</p>",
+    "<p id=\"p283\">Depressa, porém, desse gostinho devia se <em>desmamar</em>, porque não houve mais estafetas e até officiaes de posto graúdo ficárão seis e mais mezes sem poder receber uma só letra de suas familias, todas moradoras na Côrte do Rio de Janeiro, de muita consideração e apatacadas.</p>",
+    "<p id=\"p284\">Lá nos <em>pantános</em> de Miranda, quando a expedição foi se metter no tijuco até o pescoço é que houve dias da gente duvidar da bondade de Deus.</p>",
+    "<p id=\"p285\">Cruz! Foi o diabo. Christãos ficaram atolados no lodo que de lá nunca mais sahiram.</p>",
+    "<p id=\"p286\">Morria <em>goyanada</em> aos punhados, não que sejam mofinos de animo, pelo contrario no fogo são bons devéras, mas, fanadinhos de corpo, sahiam da fartura para cahir na miseria, e isto lhes dava na fraqueza.</p>",
+    "<p id=\"p287\">Para mostrar o que foi aquella travessia, 50 leguas de alagadiços e tremedaes, que era mesmo um Mar de Hespanha, basta dizer que do Coxim sahiram mais de 3,000 homens sadios e ao Tabôco só chegárão pouco mais de dois mil, quasi todos agorentados.</p>",
+    "<p id=\"p288\">Juca Ventura não tivera a menor molestia, não que se poupasse ao trabalho, mas porque era de seu natural resistir ás epidemias. Isso para o serviço foi sempre dos melhores e de machado em punho para derrubar arvores e fazer pontes ou de fouce para a faxina era um grande.</p>",
+    "<p id=\"p289\">Tambem os officiaes o tinhão em muita estimação e nos acampamentos só se ouvia gritar: «Furriel Ventura, vai fazer isto. Furriel Ventura, vai fazer aquillo.» E elle de boa vontade sempre, quando os companheiros estavão quebrados de cansaço, obedecia aos seus superiores, não só do seu corpo, como de outros batalhões.</p>",
+    "<p id=\"p290\">O commandante de sua companhia, o Sr. capitão Juca Duarte, que morreo, coitado, em Miranda todo inchado, moço tão bom que até os soldados choravão quando o ião carregando no caixão, queria muito ao furriel, assim como o Sr. major Juca Borges, que depois veio a commandar o batalhão e era muito valente e, segundo a gazeta, se afogou ha pouco no Araguaya de Goyaz.</p>",
+    "<p id=\"p291\">Era um homem muito alegre esse major e tratava bem os soldados, e tambem um capitão, quasi criança, chamado Sr. capitão Enoch, e mais o Sr. Tenente Tobias, Sr. tenente Raymundo e outros muitos.</p>",
+    "<p id=\"p292\">Por isso fazia gosto servir n’aquelle batalhão. O commandante Enéas era homem sério e meio carrancudo, mas não deixava perecer a sua gente de máos tratos e injustiças.</p>",
+    "<p id=\"p293\">A força de Matto-Grosso entrou na villa de Miranda onde soffreo muito de molestias exquisitas que levarão uma <em>machina</em> de officiaes e soldados ao cemiterio; depois foi para Nioac, que outros chamão Anhuac, e é lugar bonito e sadio; desceo para a colonia de Miranda; desceo ainda para o Apa e ahi entrou no Paraguay, assim com ares de quem queria engulir aquella terra toda.</p>",
+    "<p id=\"p294\">Quanto tempo já se tinha passado desde a sahida de Uberaba! Mais de dous annos...</p>",
+    "<p id=\"p295\">E carta de Babita, nem sombra. Tambem só chegava uma ou outra, isso mesmo para a gente lá de cima, e sahida do Rio de Janeiro e outras cidades que valem alguma cousa.</p>",
+    "<p id=\"p296\">Ventura não desanimava, mas, para fallar a verdade, já não escrevia mais. Que é de papel para no fundo de sertões brutos estar riscando finezas, quando muitas centenas de legoas separão os namorados?</p>",
+    "<p id=\"p297\">Se a expedição tinha soffrido para chegar ao Apa, quando ella se vio sem gado nem mantimentos e teve que recuar de um lugar chamado Invernada da Laguna, parece que tudo quanto é desgraça se juntou para fazer a gente ter saudades dos tempos de dantes.</p>",
+    "<p id=\"p298\">Que calamidades, meu Deos!</p>",
+    "<p id=\"p299\">Inimigo era o menos, e Juca Ventura fez pagar caro a muito castelhano de blusa vermelha o incommodo de vir os procurar tão longe, mas o cholera, mas a fome, mas o fogo na macega do campo, as chuvas, os aguaceiros, o sol de rachar, os rios todos cheios, a falta de caminhos, cruz! era de quebrantar a coragem de um Roldão.</p>",
+    "<p id=\"p300\">Tanto soffrimento ao mesmo tempo só se vê uma vez em cem annos, e quem escapou d’aquella feita póde dizer que tomou passagem para a eternidade, mas não embarcou por ser afilhado da sorte.</p>",
+    "<p id=\"p301\">Juca Ventura nos dias de maior desespero ainda achava occasião de dizer a sua gaitadasinha, mais já a sua prosa não alegrava a ninguem: tudo andava muito jururú e murcho, porque se via quasi a morte estar voando por cima da cabeça da gente, matando este, matando aquelle, aquelle outro e assombrando a todos.</p>",
+    "<p id=\"p302\">D’ahi a pouco até nem houve outro remedio senão deixar jogados no meio do campo como carniça mais de duzentos companheiros a morrerem de cholera e de ferimentos.</p>",
+    "<p id=\"p303\">E os ouvidos ouvião aquelles gritos sem ficarem surdos, e o coração batia, mas parecia pedra ou páo porque nada sentia.</p>",
+    "<p id=\"p304\">É que n’aquella hora cada qual cuidava em si e só tratava de salvar o vulto.</p>",
+    "<p id=\"p305\">Os bons e fortes se encostavão aos bons, e a expedição vinha rolando as suas miserias, caminhando quanto podia.</p>",
+    "<p id=\"p306\">Lá se foi o Sr. coronel Camisão que commandava aquella tropa toda, lá se foi o Sr. tenente-coronel Juvencio, e de nada lhes valêrão as divisas de ouro bem grossas que tinhão no braço.</p>",
+    "<p id=\"p307\">Era mesmo um <em>despotismo</em> de morte, e nem se livrou quem estava já affeito a aquelles lugares malvados e de pestes e forão batendo a bota o pratico Francisco Lopes e o filho d’elle, por signal que ião deixando os brasileiros no sertão que ninguem conhecia, nem tinha ainda cruzado, e d’onde não havia de escapar um só ao menos para vir contar onde é que paravão os ossos dos outros.</p>",
+    "<p id=\"p308\">Mas Deos foi servido mandar que morressem, um no dia, o outro na hora em que a columna pisou terreno conhecido. Olhe que foi um milagre!</p>",
+    "<p id=\"p309\">Afinal, depois de toda aquella barulhada, morre d’aqui, morre d’acolá, chegou-se a salvamento, tudo muito porco, muito magro e esfarrapado, mas emfim ainda com vida e vontade de saber o que era passar um pouco melhorzinho do que naquella desgraça.</p>",
+    "<p id=\"p310\">Foi no Canuto.</p>",
+    "<p id=\"p311\">Os paraguayos nos deixarão de cansados e voltarão lá para as suas tócas: nós então, fizemos acampamento perto de um rio grande, o Aquidauana, que só uma força assim de agoa é que podia acabar com a sugidade que todos, soldados e officiaes, trazião no corpo e na roupa.</p>",
+    "<p id=\"p312\">Ahi o major José Thomaz, que tinha tomado o commando, disse n’uma ordem do dia que os inimigos estavão <em>anarchisados</em><a href=\"#p508\">[26]</a> com a nossa retirada, que os batalhões tinhão feito maravilha e que a historia havia de fallar nos soldados de Matto-Grosso e um bando mais de cousas.</p>",
+    "<p id=\"p313\">Quando Juca Ventura ouvio o sargento da companhia estar lendo toda aquella escripta, disse para os outros:</p>",
+    "<p id=\"p314\">—Olhe, gente custou caro este recado, mas afinal chegou.</p>",
+    "<p id=\"p315\">E os outros se rirão, porque já estava passado o perigo, mas devéras o furriel tinha razão. Mais de mil e seiscentos homens forão ao Apa cheios de vida e <em>talento</em><a href=\"#p509\">[27]</a> e, em menos de mez e meio, de lá voltarão só uns setecentos, cobertos de bicharia e esfarrapados que parecia uma tropa de ladrões do mato.</p>",
+    "<p id=\"p316\">Não, aquillo foi de mais!</p>",
+    "<p id=\"p317\">Depois d’essas passadas, Juca Ventura foi com o batalhão para Cuyabá, d’ahi desceu para o Paraguay, ainda entrou em fogo, e foi acampar no Humaytá, que outr’ora fez barulho no mundo, mas que era então uma barranca de rio.</p>",
+    "<p id=\"p318\">Cinco annos lá se tinhão ido depois que elle sahira de Uberaba, e, ha mais de quatro, não recebêra uma cartinha de Babita, uma noticia se quer.</p>",
+    "<p id=\"p319\">Mas <em>porém</em> o rapaz era de palavra e não houve, neste tempo todo, um só dia, uma só hora, em que o seu pensamento não fizesse viagem até a cidade em que morava a namorada.</p>",
+    "<p id=\"p320\">Afinal, como tudo tem um fim neste mundo, a guerra acabou.</p>",
+    "<p id=\"p321\">O batalhão n. 17 voltou para o Rio de Janeiro: houve muita festa; discursos como terra, gritaria, e, o que valia mais, cada voluntario recebeu uma boa bolada de cobres na pagadoria da Côrte.</p>",
+    "<p id=\"p322\">Juca Ventura que tinha uns fardamentos atrazados e certas differenças de soldo, de uma assentada metteu no bolso trezentos mil réis do premio de voluntario da patria e setecentos e picos do resto.</p>",
+    "<p id=\"p323\">Mais de um conto de réis em notas, sahidas fresquinhas da caixa do governo!</p>",
+    "<p id=\"p324\">Então o batalhão seguiu para Ouro Preto por Juiz de Fóra, e, por toda a parte onde passava havia muito discurso, havia festa a valer e tudo o mais.</p>",
+    "<p id=\"p325\">Um dia, emfim, cada um teve licença de tomar o rumo de sua casa.</p>",
+    "<p id=\"p326\">Foi um dia grande aquelle!...</p>",
+    "<p id=\"p327\">Juca Ventura montou a cavallo para voltar a Uberaba, assim com modos de passarinho que achou a porta da gaiola aberta e lá vai pelos ares afóra, tonto de alegria e cantando como um maluco. A saude do tropeiro era sempre a mesma: pouca differença fazia no rosto, mas nas maneiras era mais compassado e orgulhoso.</p>",
+    "<p id=\"p328\">Tambem estava com o peito cheio de medalhas de campanha e ganhara até o habito da Rosa.</p>",
+    "<p id=\"p329\">Tinha honras de capitão!</p>",
+    "<p id=\"p330\">Oh! como elle foi rapido por aquellas estradas! Não perguntou noticias a ninguem.</p>",
+    "<p id=\"p331\">O coração lhe batia socegado e só o que queria era chegar, chegar depressa...</p>",
+    "<p id=\"p332\">Foi n’um dia de sol bonito que entrou em Uberaba, a 15 de Julho de 1870 e frechou direitinho para a casa da noiva.</p>",
+    "<p id=\"p333\">Á porta, estava sentada uma mulher com uma criancinha no collo.</p>",
+    "<p id=\"p334\">Quando Juca Ventura parou defronte, ella deu um grito forte, levantou-se e correu para dentro como uma douda.</p>",
+    "<p id=\"p335\">Era Babita!</p>",
+    "<h2 id=\"p336\">IV</h2>",
+    "<p id=\"p337\">Juca Ventura apeou do cavallo tremulo e assombrado.</p>",
+    "<p id=\"p338\">Sem saber pelo que, suava frio e estava com os olhos escuros.</p>",
+    "<p id=\"p339\">Mas fazendo-se de forte, gritou como quem queria parecer alegre, mas não estava:</p>",
+    "<p id=\"p340\">—Ó de casa, ó minha gente!</p>",
+    "<p id=\"p341\">Ninguem lhe respondeu.</p>",
+    "<p id=\"p342\">Elle então entrou na sala.</p>",
+    "<p id=\"p343\">Nada estava mudado: erão as mesmas cadeiras, o mesmo sofá velho, uma imagem do Menino Jesus entre dous vasinhos com flôres, tudo como ha cinco annos passados.</p>",
+    "<p id=\"p344\">Ventura bateu palmas.</p>",
+    "<p id=\"p345\">Ninguem lhe respondeu ainda.</p>",
+    "<p id=\"p346\">Oh! Era caso de pensar.</p>",
+    "<p id=\"p347\">O nosso homem assarampatado empurrou a porta do interior... nem viv’alma na varanda: correu a casa toda, nada.</p>",
+    "<p id=\"p348\">Mas estava claro que alli ha pouco tinha estado gente que havia fugido ás carreiras.</p>",
+    "<p id=\"p349\">Decididamente succedêra alguma novidade graúda.</p>",
+    "<p id=\"p350\">Juca Ventura sentio a boca lhe amargar. Padecia que nem um condemnado á forca, mas como não era precipitado em seus juizos, não quiz logo cuidar em mal.</p>",
+    "<p id=\"p351\">—Talvez Babita não me conhecesse logo, pensou elle, e tomasse um susto.</p>",
+    "<p id=\"p352\">N’estas idéas sahio da casa.</p>",
+    "<p id=\"p353\">Lá fóra fazia um sol valente. Um sugeito passava rente com as casas para apanhar um pouco de sombra.</p>",
+    "<p id=\"p354\">Juca perguntou-lhe se conhecia D. Cula.</p>",
+    "<p id=\"p355\">—Cheguei de pouco da Formiga, lhe respondeu o cujo, por isso não a conheço, mas sei que a filha d’ella é casada com o Chico Luiz, o Emboaba.</p>",
+    "<p id=\"p356\">Como Juca Ventura não saltou ás guélas do sugeito que lhe deu aquella noticia, ou como não cahio no chão morto para todo o sempre, é o que elle mesmo não sabe.</p>",
+    "<p id=\"p357\">Sentia mil soffrimentos, maiores a um tempo do que todos os de Mato-Grosso e por cima uma vergonha tão grande que a sua cara ardia como se fosse uma fogueira.</p>",
+    "<p id=\"p358\">Tudo estava perdido!</p>",
+    "<p id=\"p359\">Tudo!</p>",
+    "<p id=\"p360\">Elle que só tinha vivido com a lembrança d’aquella mulher, elle que vinha cheio de amor, limpo de miserias, depois de ter dado conta de sua obrigação, elle que tinha ganho as suas medalhas, as suas fitas para enfeitar a sua noiva, e agora vinha encontrar o lugar que lhe pertencia já tomado, e em vez de um coração para o affagar e estimar, a traição e o pouco caso?!</p>",
+    "<p id=\"p361\">Ah! porque a sórte não o atirou como tantos outros nos campos do Apa para ser degollado pelos paraguayos?</p>",
+    "<p id=\"p362\">De que lhe servia a vida?</p>",
+    "<p id=\"p363\">A sua felicidade cahia toda em pedaços, como casa velha de taipa em dia de furacão.</p>",
+    "<p id=\"p364\">Que restava fazer?</p>",
+    "<p id=\"p365\">Nada... nada mais!</p>",
+    "<p id=\"p366\">E vingar-se?... porque é que o valente que vinha da guerra não havia de tirar despique do desprezo de uma mulher?</p>",
+    "<p id=\"p367\">Isso lá, não. Babita podia dispôr de si, dar o corpo e o coração a quem quizesse; mas elle o bravo de 17º. de voluntarios de Minas precisava se desaffrontar.</p>",
+    "<p id=\"p368\">Tremessem os desalmados que havião brincado com a honra do tropeiro!</p>",
+    "<p id=\"p369\">Com isso tudo a lhe ferver no sangue, <em>amontou</em> Juca a cavallo e foi <em>sestear</em> n’um rancho fóra da cidade.</p>",
+    "<p id=\"p370\">Não se tinha espalhado a noticia da chegada d’elle, senão é de crer que se fizessem em Uberaba alguns festejos e que o commandante superior da guarda nacional o viesse abraçar á vista de todos.</p>",
+    "<p id=\"p371\">Mas para abraços não estava elle.</p>",
+    "<p id=\"p372\">Parecia uma onça que acaba de cahir n’um fojo.</p>",
+    "<p id=\"p373\">Não tocou no prato que lhe puzerão na mesa, mas, com o queixo encostado na mão, estava carrancudo como um tigre preto, e os seus olhos faiscavão. Na cintura tinha uma garrucha de dous canos carregada e um facão-punhal.</p>",
+    "<p id=\"p374\">Quando o sol vinha cahindo, vermelho e grande, Juca sahio do rancho, mas as pernas lhe tremião.</p>",
+    "<p id=\"p375\">Queria pisar firme e não podia.</p>",
+    "<p id=\"p376\">É que nunca fôra assassino e agora ia matar!</p>",
+    "<p id=\"p377\">Caminhou a pé para a cidade e muitas vezes teve que se sentar á beira da estrada pela affrontação em que vinha.</p>",
+    "<p id=\"p378\">O coração quasi que lhe saltava pela boca.</p>",
+    "<p id=\"p379\">Ah! Babita! Babita! Que lhe tinha feito aquelle homem para você o tratar assim? Pois não póde haver uma só mulher no mundo que tenha fidelidade?</p>",
+    "<p id=\"p380\">E o certo é que lá ia Juca Ventura, já com ares de matador, quando podia entrar no lugar de seu nascimento, de cabeça bem levantada e estufando o peito em que estava escripta a sua historia de soldado! E todos o havião de festejar e até adular!...</p>",
+    "<p id=\"p381\">Mas não... O destino assim não quiz.</p>",
+    "<p id=\"p382\">Apparecião as primeiras casas da cidade quando o pobre coitado sentou-se n’um matacão de barro duro a um lado da estrada, á espera que a noute fechasse.</p>",
+    "<p id=\"p383\">Do sol já só se via uma beiradinha e estava um calor de rachar. Lá no nascente umas nuvens côr de chumbo parecião estar ameaçando a terra, e de quando em quando um relampago fuzilava no meio d’ellas.</p>",
+    "<p id=\"p384\">Juca Ventura olhava para aquelle lado e pensava que assim estava o seu coração, faiscando, faiscando, mas que tambem d’ahi a bocadinho um raio havia de ferir a quem menos cuidava.</p>",
+    "<p id=\"p385\">Um barulho de passos lhe chamou a attenção.</p>",
+    "<p id=\"p386\">Era um homem branco, de meia idade e bem <em>limpo</em><a href=\"#p510\">[28]</a>, que tinha um ar sério e muita composição no andar.</p>",
+    "<p id=\"p387\">Quando Juca Ventura lhe poz os olhos em cima, como que virou-se em pedra.</p>",
+    "<p id=\"p388\">Depois fez um esforço grande sacudindo a tontura, sacou da cintura a pistola e pulou para a frente do outro como uma onça pintada.</p>",
+    "<p id=\"p389\">A sua boca deu um uivo.</p>",
+    "<p id=\"p390\">—O emboaba!</p>",
+    "<p id=\"p391\">Se Chico Luiz, pois era elle, não tivesse a tempo lhe agarrado no braço, era um homem morto.</p>",
+    "<p id=\"p392\">E ficarão os dous, um olhando para o outro, bons pares de minutos: Juca Ventura com olhos de engolir um christão vivo, Chico Luiz muito senhor de si e de sangue frio.</p>",
+    "<p id=\"p393\">—Portuga do diabo, gritou Ventura sempre com o braço preso, você sabe quem eu sou?</p>",
+    "<p id=\"p394\">—Sei, respondeu o emboaba muito sereno, é um soldado brasileiro, não é um matador.</p>",
+    "<p id=\"p395\">O modo por que estas palavras cahirão da boca de Chico Luiz e o seu proposito fizerão um abalo tão forte no voluntario que elle ficou branco como cêra.</p>",
+    "<p id=\"p396\">—Sim, retrucou elle, nunca fui assassino, mas agora vou ser...</p>",
+    "<p id=\"p397\">—Ao menos deixe eu me defender. Na guerra você fazia assim...</p>",
+    "<p id=\"p398\">—Não; todos vocês hão de morrer como cachorros. Todos... porque cuspirão na minha cara.</p>",
+    "<p id=\"p399\">—Juca Ventura, você tem o direito de me matar, isso eu reconheço: mas a mais ninguem, ouvio? O unico culpado sou eu.</p>",
+    "<p id=\"p400\">A cada palavra que Chico Luiz dizia, o tropeiro como que sentia o coração ficar frio. Quiz puchar pelo braço, mas a mão do portuguez se não apertava com força, segurava com firmeza.</p>",
+    "<p id=\"p401\">—Sim, continuou elle parando a todo instantinho e com os olhos prégados nos do seu inimigo, eu vim até cá ter com você, sem armas, sem um páo sequer, e lhe dizer atire em mim, porque n’esta historia desgraçada ninguem mais póde ser acusado... Agora...</p>",
+    "<p id=\"p402\">E, de repente soltando o braço de Ventura, apresentou o peito:</p>",
+    "<p id=\"p403\">—Aqui estou, disse, faça fogo. Execute a sua vingança!</p>",
+    "<p id=\"p404\">O modo era de quem estava preparado para morrer n’aquelle instante mesmo.</p>",
+    "<p id=\"p405\">Juca levantou a pistola, mas depois recuou uns passos, como que vexado e murmurando:</p>",
+    "<p id=\"p406\">—Eu nunca matei ninguem assim...</p>",
+    "<p id=\"p407\">—Pois bem, secundou Chico Luiz d’essa feita muito depressa, eu quero defender não a mim, mas a uma pessoa que em tudo isto tem tanta culpa como N. S. da Conceição...</p>",
+    "<p id=\"p408\">E como Ventura fizesse um gesto de raiva:</p>",
+    "<p id=\"p409\">—Sim, exclamou elle com força, eu juro pela minha salvação eterna, Babita é innocente; Babita resistio quanto poude a este casamento, Babita não se esqueceu um só momento de seu noivo; chorou todas as lagrimas do seu coração; foi fiel quanto poude á sua promessa.</p>",
+    "<p id=\"p410\">O portuguez fallava com sotaque lá da sua terra, mas fallava como quem diz a verdade. Cada um de seus ditos era uma punhalada em cheio no peito de Ventura.</p>",
+    "<p id=\"p411\">—Mas então, bramio elle, ella foi enganada?</p>",
+    "<p id=\"p412\">—Não, respondeu com energia Chico Luiz.</p>",
+    "<p id=\"p413\">—Que aconteceu pois?</p>",
+    "<p id=\"p414\">—Se você quizer me ouvir, eu lhe abrirei o meu coração; se não, dispare já esta garrucha que está engatilhada, mas tenha certeza que ha de vir dia em que o sangue que hoje cahir se levantará a gritar: Sua mão deu cabo de gente innocente!</p>",
+    "<p id=\"p415\">E a voz de Chico Luiz ficou de quem estava pedindo uma cousa muito grande.</p>",
+    "<p id=\"p416\">—Você me ouve? perguntou elle ainda.</p>",
+    "<p id=\"p417\">Houve um silencio de metter medo. A sórte d’aquelle homem estava se decidindo.</p>",
+    "<p id=\"p418\">—Falle, disse por fim Juca Ventura muito abatido e pondo ao cinto a garrucha depois de ter abaixado de vagarinho o cão.</p>",
+    "<p id=\"p419\">—Eu direi poucas palavras, começou logo o outro. Você partio para Mato-Grosso e só houve noticia certa de sua pessoa por uns seis mezes. Depois passarão-se annos inteiros, e ninguem sabia onde parava e qual o seu fim. Babita, coitada, perguntava, indagava de um e de outro, escrevia muita carta, punha tudo no correio e a chorar dia e noute que era uma cousa por demais. No fim de tres annos chegou, parece que desertado, a Uberaba um soldado do 17º de voluntarios que disse que conhecia muito a você, que você tinha morrido ha mais de um anno e até elle tinha carregado o seu caixão. Nós todos então fomos ouvir uma missa por sua alma, e Babita esteve entre a vida e a morte um mez inteiro. Correu muito tempo. N’isso chegou outro soldado que tambem deu a você por morto e enterrado. Já ninguem tinha duvida. Foi então que eu, apezar de ter levado de táboa já uma vez, me apresentei de novo para casar com ella. N’esse tempo D. Cula estava de cama; pedia muito a filha que aceitasse; ella resistio, resistio, eu instei; todos os dias ia lá; fiz muitos quartos quando a minha sogra ficou a sahir d’este mundo. Então Babita, para obedecer, eu sei bem, a quem todos já fazião na cova, casou-se commigo haverá uns dez mezes. Esta é a verdade.</p>",
+    "<p id=\"p420\">E acrescentou:</p>",
+    "<p id=\"p421\">—Agora estou ás suas ordens.</p>",
+    "<p id=\"p422\">Juca Ventura, emquanto Chico Luiz fallava no tempo em que um gato passa por cima de um brazeiro, estava calado e mais sombrio do que a noute que vinha chegando.</p>",
+    "<p id=\"p423\">As suas sobrancelhas estavão tão apertadas que formavão uma só linha na testa.</p>",
+    "<p id=\"p424\">Elle via que tudo aquillo era certo, mas queria poder não acreditar.</p>",
+    "<p id=\"p425\">—Ah! já sei, retrucou elle como que chasqueando, vocês todos enganárão a Babita. Foi você quem inventou a <em>embromação</em> da minha morte.</p>",
+    "<p id=\"p426\">—Pela alma de minha mãi eu lhe juro que não! Caia ella no inferno se eu estiver mentindo. A cidade inteira ouviu aquelles soldados... E depois olhe para mim, e veja se sou capaz disso...</p>",
+    "<p id=\"p427\">Sem querer, Juca Ventura levantou os olhos e fitou o portuguez.</p>",
+    "<p id=\"p428\">O seu ar tinha tanta sinceridade que a convicção entrou no fundo do coração do tropeiro: mas elle ficou mudo com a cabeça cahida sobre o peito...</p>",
+    "<p id=\"p429\">Já era quasi noite fechada, e se não escurecêra de todo é que no céo havia umas nuvensinhas vermelhas que aos poucos ião perdendo as côres.</p>",
+    "<p id=\"p430\">Os dous homens estavão calados.</p>",
+    "<p id=\"p431\">De repente Chico Luiz disse com voz muite suave:</p>",
+    "<p id=\"p432\">—Você me perdôa?</p>",
+    "<p id=\"p433\">Juca Ventura estremeceu todo.</p>",
+    "<p id=\"p434\">—Ah! exclamou elle com a boca encrespada de amargura, não bastou a você, portuga de desgraças, me tomar a <em>minha</em> noiva, me arrancar o coração, pisar com pé de chumbo na minha felicidade, matar para sempre a minha alegria, quer tambem o meu perdão?...</p>",
+    "<p id=\"p435\">—Quero, atalhou Chico Luiz com força. Você é homem de honra, é homem de bem, eu tambem sou. Da conversa de hoje é que vai sahir o futuro da mulher que nós dois amamos, da mulher que ainda ama a você, Ventura, mas que me pertence <em>a mim</em>. Eu fallo aos seus sentimentos. Aqui lhe peço de joelhos...</p>",
+    "<p id=\"p436\">—Não, não!</p>",
+    "<p id=\"p437\">—Perdão, perdão. Eu quero ou morrer de sua mão, ou que você me dê o seu perdão. Nossa Senhora abrande o seu coração... Tem pena de minha mulher, tem pena de meu filho!...</p>",
+    "<p id=\"p438\">E Chico Luiz, no meio da estrada, se atirou de joelhos aos pés de Juca Ventura, mas com tanta dignidade que ninguem havia de vêr n’aquelle acto, não uma baixeza ou medo, mas uma <em>menagem</em> á desgraça do tropeiro.</p>",
+    "<p id=\"p439\">—Levante-se, homem, disse em fim com muita pausa Ventura... Eu... vou pensar.</p>",
+    "<p id=\"p440\">E depois de novo silencio, acrescentou com esforço.</p>",
+    "<p id=\"p441\">—Se... amanhã eu... apparecer na... sua casa... então... é signal que... para mim... o passado, passado. Se... eu não fôr lá... é que parti para nunca... mais ouvir fallar... em Uberaba... e na gente que aqui mora.</p>",
+    "<p id=\"p442\">E acenando com a mão, sumiu-se, sem dizer mai-palavra, na escuridão da noite...</p>",
+    "<p id=\"p443\">No dia seguinte Juca Ventura fez ás claras a sua entrada na cidade de Uberaba.</p>",
+    "<p id=\"p444\">Isso foi um alarma nunca visto e pelo ar com que todos olhavão para elle, conhecia que era a pura verdade tudo o que Chico Luiz lhe tinha dito. Parecião encarar alguem que sahia da cova para fazer cousas do arco da velha.</p>",
+    "<p id=\"p445\">Tudo botava uns ólhos arregalados, e espantadiços. Muitas velhas já fazião cruzes pelo que ia succeder sem falta, e alguns que muito a tôa tinhão raiva do portuguez, só porque os negocios lhe corrião bem, lá no coração sentião certa alegria, apezar de estarem a dizer por toda a parte que o delegado de policia devia estar alerta se não quizesse vêr uma desgraça feia.</p>",
+    "<p id=\"p446\">Os modos de Ventura pozerão os bibilhoteiros de queixo cabido. Começou a fallar que já sabia desde muito que a Babita tinha se casado, mas que não se admirava disso, porque tinha corrido a <em>rodella</em> de sua morte, e mais isto e mais aquillo e tanta cousa com socego tão grande que não se sabia o que pensar se era disfarce ou não.</p>",
+    "<p id=\"p447\">Mais ainda cresceo o espanto, quando, depois do furriel ter-se apresentado, como militar, ás autoridades que o receberão muito bem, o abraçárão e o fizerão sentar, foi elle com sol alto parar á porta do emboaba.</p>",
+    "<p id=\"p448\">Chico Luiz estava então no balcão de sua loja de negocio, e nem de proposito, a casa estava cheia de freguezia que nada lhe comprava, é preciso notar.</p>",
+    "<p id=\"p449\">Juca Ventura <em>desapeou</em> meio branco. O outro ficou um tanto amarello, mas se adiantou a encontrar quem vinha entrando.</p>",
+    "<p id=\"p450\">—Seja louvado Nosso Senhor Jesus Christo que o traz a esta casa, disse o portuga estendendo a mão.</p>",
+    "<p id=\"p451\">O tropeiro mal a tocou.</p>",
+    "<p id=\"p452\">—Para sempre seja louvado, respondeu pausado e muito serio.</p>",
+    "<p id=\"p453\">E accrescentou.</p>",
+    "<p id=\"p454\">—Eu venho visitar a sua familia, D. Cula e a filha della.</p>",
+    "<p id=\"p455\">Houve um silencio grande.</p>",
+    "<p id=\"p456\">Chico Luiz desviou o corpo, e apontando para dentro:</p>",
+    "<p id=\"p457\">—Póde entrar, disse. Esta casa lhe pertence. A minha sogra e mulher hão de vêr com gosto um conhecido antigo e amigo.</p>",
+    "<p id=\"p458\">E deixou que Juca Ventura entrasse sósinho.</p>",
+    "<p id=\"p459\">Na salinha junto á loja estavão D. Cula e ao lado Babita, a bella e chorada Babita, com o filhinho no collo, como se fosse bandeira de misericordia.</p>",
+    "<p id=\"p460\">Ventura ficou de pé, branco como cêra. As duas mulheres, que de tudo sabião, tinhão os olhos pregados no chão e choravão sem fazer barulho.</p>",
+    "<p id=\"p461\">—Bons... dias... minhas... senhoras, saudou o tropeiro parando em cada palavra.</p>",
+    "<p id=\"p462\">Ninguem lhe respondeu.</p>",
+    "<p id=\"p463\">—D. Cula, disse de repente Ventura, eu perdôo a vocês todos... No meu coração só guardo uma cousa: é tristeza para sempre.</p>",
+    "<p id=\"p464\">Babita deu um soluço de desespero.</p>",
+    "<p id=\"p465\">Ventura chegou-se para ella.</p>",
+    "<p id=\"p466\">Baixinho, mas com muita doçura lhe perguntou:</p>",
+    "<p id=\"p467\">—E você é feliz?</p>",
+    "<p id=\"p468\">—Chico... Luiz... é... o... pae de meu filho.</p>",
+    "<p id=\"p469\">—Babita, D. Cula, disse por fim o tropeiro, não fiquem me querendo mal... Adeos, adeos!</p>",
+    "<p id=\"p470\">As duas coitadas abaixarão a cabeça e chorarão até não poder mais.</p>",
+    "<p id=\"p471\">Já então Juca havia sahido e, ao despedir-se do portuguez, lhe apertou uma outra vez a mão.</p>",
+    "<p id=\"p472\">Dous mezes depois o tropeiro tinha tornado a tomar o emprego do outro tempo, mas já não era o mesmo <em>de dantes</em>. Calado sempre, só achava gosto no trabalho.</p>",
+    "<p id=\"p473\">A ninguem mais contava historias, a ninguem fazia festas e mostrava amizade. Não se mettia com pessoa alguma, nem queria que se mettessem com a vida d’elle.</p>",
+    "<p id=\"p474\">Uma vez, porém, sahio do sério.</p>",
+    "<p id=\"p475\">Desafiado por um camarada, que tanto tinha de forte como de malcriado, e que se lembrou de fallar da Babita, foi acima d’elle e lhe deu tanta pancada que por pouco não o mandou para o outro mundo.</p>",
+    "<p id=\"p476\">Desde esse dia, não ha quem se lembre de mecher com Juca Ventura.</p>",
+    "<p id=\"p477\">Uma só cousa ainda lhe agrada um tanto: é cantar alto quando vai tocando o seu lóte de bestas, mas essas mesmas cantorias são tão tristes que a gente vê bem claro que alguma cousa o está consumindo e minando por dentro.</p>",
+    "<p id=\"p478\"><em>Longes</em> terras viajei</p>",
+    "<p id=\"p479\">Padeci muito na vida.</p>",
+    "<p id=\"p480\">E o Deus de compaixão</p>",
+    "<p id=\"p481\">Não me quer findar a lida.</p>",
+    "<p id=\"p482\">Faço força para ter</p>",
+    "<p id=\"p483\">Paciencia, meu senhor:</p>",
+    "<p id=\"p484\">Mas debalde aperto o peito</p>",
+    "<p id=\"p485\">Atravez rompe-me a dôr.</p>",
+    "<p id=\"p486\">Coração, meu coração,</p>",
+    "<p id=\"p487\">Á razão porque não cedes?</p>",
+    "<p id=\"p488\">Se não ha poder no mundo</p>",
+    "<p id=\"p489\">Que te dê o que tu pedes...</p>",
+    "<p id=\"p490\">Porque, pois, tanto affligir?</p>",
+    "<p id=\"p491\">Palpitar com violencia?</p>",
+    "<p id=\"p492\">O destino já fallou</p>",
+    "<p id=\"p493\">E foi falla sem clemencia.</p>",
+    "<p id=\"p494\">Golpes duros contra mim</p>",
+    "<p id=\"p495\">Desfechou sorte perjura,</p>",
+    "<p id=\"p496\">Mas, cruel, deixou-me o nome,</p>",
+    "<p id=\"p497\">Por chacóta, de Ventura.</p>",
+    "<p id=\"p498\">Sim, ventura hei de emfim ter</p>",
+    "<p id=\"p499\">Quando a morte apparecer.</p>",
+    "<p id=\"p500\">Sim, ventura sentirei,</p>",
+    "<p id=\"p501\">Quando me sentir morrer.</p>",
+    "<p id=\"p502\">FIM DE JUCA, O TROPEIRO.</p>",
+    "<p id=\"p503\"><a href=\"#p39\">[21]</a> Diminutivo familiar de Clotilde em todo o interior.</p>",
+    "<p id=\"p504\"><a href=\"#p65\">[22]</a> Apaixonadas.</p>",
+    "<p id=\"p505\"><a href=\"#p136\">[23]</a> Talento em linguagem sertaneja é força, robustez.</p>",
+    "<p id=\"p506\"><a href=\"#p139\">[24]</a> Já se vê que a necessidade da rima é que levava o nosso cantor a esses disparates.</p>",
+    "<p id=\"p507\"><a href=\"#p210\">[25]</a> O cabo de esquadra de que se trata existiu com effeito e tinha aquelle honroso e singular appellido. Mandado de Uberaba a reunir-se ás forças expedicionarias de Matto Grosso, portou-se sempre com muita coragem e falleceu de cholera morbus em fins de maio de 1867. <em>Tres contra quatorze</em> havia sido, pelo que contava elle, uma sua façanha praticada na guerra do Rio Grande do Sul, durante a luta dos <em>farrapos</em>.</p>",
+    "<p id=\"p508\"><a href=\"#p312\">[26]</a> Desmoralisados.</p>",
+    "<p id=\"p509\"><a href=\"#p315\">[27]</a> Fortaleza.</p>",
+    "<p id=\"p510\"><a href=\"#p386\">[28]</a> Vestido.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "JUCA, O TROPEIRO"
+    },
+    {
+      "paragraph": 1,
+      "title": "ADVERTENCIA"
+    },
+    {
+      "paragraph": 5,
+      "title": "JUCA, O TROPEIRO"
+    },
+    {
+      "paragraph": 6,
+      "title": "I"
+    },
+    {
+      "paragraph": 172,
+      "title": "II"
+    },
+    {
+      "paragraph": 276,
+      "title": "III"
+    },
+    {
+      "paragraph": 336,
+      "title": "IV"
+    }
+  ],
+  "paragraphCount": 511,
+  "wordCount": 11739,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "62525",
+    "url": "https://www.gutenberg.org/cache/epub/62525/pg62525-images.html#JUCA_O_TROPEIRO",
+    "edition": "Historias Brazileiras, Rio de Janeiro, B. L. Garnier, 1874. Na folha de rosto, o autor assina Sylvio Dinarte.",
+    "transcriptionCredits": "Rita Farinha e Online DistributedProofreading Team"
+  },
+  "description": "Juca, o Tropeiro, de Visconde de Taunay. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Juca, o Tropeiro, de Visconde de Taunay. Leitura online, PDF e EPUB.",
+  "pdfPages": 50,
+  "downloads": {
+    "pdf": {
+      "filename": "Juca_O_Tropeiro_Visconde_De_Taunay.pdf",
+      "bytes": 1204268,
+      "sha256": "ebe9231e58d647b62b4d8614e7428ee5b4090ce37b3e8ef05d0f0f6dbe69dbe5"
+    },
+    "epub": {
+      "filename": "Juca_O_Tropeiro_Visconde_De_Taunay.epub",
+      "bytes": 951208,
+      "sha256": "b41d9e6df992c5089bb6c1d4c76276fe94f92249db034bbdde837682220e5770"
+    }
+  }
+}

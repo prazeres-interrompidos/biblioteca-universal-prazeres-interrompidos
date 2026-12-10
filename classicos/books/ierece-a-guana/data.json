@@ -1,0 +1,1540 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "ierece-a-guana",
+  "title": "Ierecê a Guaná",
+  "originalTitle": "Ierecê a Guaná",
+  "author": "Visconde de Taunay",
+  "language": "pt-BR",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-ierece-a-guana-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-ierece-a-guana-20261210/",
+  "titlePage": {
+    "title": "Ierecê a Guaná",
+    "author": "Visconde de Taunay",
+    "collection": "Contos",
+    "genre": "Conto",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": "Um livro, um conto"
+  },
+  "technical": [
+    "<b>Ierecê a Guaná · Visconde de Taunay</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Contos. Coleção especial «Um livro, um conto».",
+    "Edição-fonte: Historias Brazileiras, Rio de Janeiro, B. L. Garnier, 1874. Na folha de rosto, o autor assina Sylvio Dinarte.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/62525/pg62525-images.html#IERECE_A_GUANA\">Project Gutenberg, eBook n.º 62525</a>.",
+    "Transcrição: Rita Farinha e Online DistributedProofreading Team.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Na edição de 1874, o autor assina Sylvio Dinarte.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">IERECÊ A GUANÁ<br/> EPISODIO</h2>",
+    "<p id=\"p1\">Pourquoi quitter notre île? En ton île étrangère,</p>",
+    "<p id=\"p2\">Les cieux sont-ils plus beaux? A-t’on moins de douleur?</p>",
+    "<p id=\"p3\">...</p>",
+    "<p id=\"p4\">Reste, ó jeune étranger! Reste, et je serai belle...</p>",
+    "<p id=\"p5\">Mais tu n’aimes qu’un temps, comme notre hirondelle.</p>",
+    "<p id=\"p6\">Moi, je t’aime, comme je vis.</p>",
+    "<p id=\"p7\">Victor Hugo—<em>A Taitiana</em> (Ballada).</p>",
+    "<p id=\"p8\">Savais-je s’il était des malheureux au monde?</p>",
+    "<p id=\"p9\">Ah! Combien je le sens, quand tu ne m’aimes plus!</p>",
+    "<p id=\"p10\">Chamfort.</p>",
+    "<h2 id=\"p11\">IERECÊ A GUANÁ</h2>",
+    "<h2 id=\"p12\">CAPITULO I</h2>",
+    "<p id=\"p13\">Em meiados do anno de 1861, o vaporsinho <em>Alpha</em>, sahindo da capital da provincia de Matto-Grosso, desceu para Corumbá, e, por ordem do presidente de então, o coronel Antonio Pedro de Alencastro, demandou a fóz do rio Mondego ou Miranda, cuja corrente foi cortando aguas acima para conhecer das condições de sua navegabilidade durante a estação secca até a villa de Miranda, a qual assenta na margem direita e a mais de 40 legoas do ponto em que o volumoso e revolto caudal faz barra no grande Paraguay. Cumprida a commissão sem grande estorvo, poude o fumegante barco atracar junto á barranca da povoação, alvoroçando repentinamente de alegria e perturbando de modo nunca visto o costumado e natural socego d’aquella distante localidade.</p>",
+    "<p id=\"p14\">Nucleo mais povoado de toda a immensa zona que, sob a denominação de districto de Miranda, se estende ao sul da provincia desde o rio Piquiry até o Apa e o Paraná, n’esse tempo gozava a villa de fóros de importancia que nem as febres endemicas em determinados periodos do anno, nem o desenvolvimento rapido de Nioac, situado a 25 legoas mais ao sul, havião podido lhe tirar.</p>",
+    "<p id=\"p15\">Tambem os seus habitantes, deixando-se levar por um sentimento de exageração, não vião razões para lhe negar o pomposo titulo de <em>cidade</em>, justificado senão pelo estado de prosperidade que tinha então, ao menos em vista do engrandecimento que lhe podião garantir, em futuro não muito remoto, as suas relações, já de annos iniciadas, com as provincias de S. Paulo e Paraná por meio dos rios Ivinheima, Brilhante e Nioac de um lado, e Miranda do outro.</p>",
+    "<p id=\"p16\">A villa tinha, além d’isso, tradições historicas que erão repetidas com desvanecimento.</p>",
+    "<p id=\"p17\">Pelo que dizião, os seus alicerces descansavão sobre os destroços do forte Xeres, levantado em passadas éras pelos hespanhóes como paradeiro á influencia portugueza consolidada, no centro d’aquelles sertões, em Camapuan e que, arrazado em 1580, foi substituido por outro em que fluctuavão as quinas do dominio legal.</p>",
+    "<p id=\"p18\">Entretanto, apezar d’esse passado tal ou qual illustre e das promessas do futuro, varios e influentes partidarios contava a idéa, aliás justa e sensata, da necessidade de se mudar a séde da cabeça do districto para outro qualquer ponto menos exposto á acção deleteria das febres intermittentes que as enchentes e transbordamentos do rio annualmente trazião e que atacavão não só os recem-chegados e visitantes de passagem, como muitos dos que podião se suppôr acclimados e, ás vezes até, alguns dos mais antigos moradores.</p>",
+    "<p id=\"p19\">Os lugares indigitados para essa mudança erão Pedra Branca, poucas legoas acima, e a Forquilha, ainda além e na confluencia dos rios Miranda e Nioac.</p>",
+    "<p id=\"p20\">Com effeito, quanto mais se fugisse da costa do Paraguay, baixa e sujeita ás inundações e, conservando a regalia de desimpedida navegação, se procurassem as terras altas proximas á serra de Maracajú e que se ligão aos ubertosos campos de Vaccaria, cujo progresso era já uma realidade, mais largos horizontes se abririão para a villa, libertando-a dos inconvenientes que lhe davão a reputação de reconhecida insalubridade. N’esse caso, nenhuma indicação reunia com fundado motivo mais adhesões do que a da Forquilha, bella e elevada planicie assente no entroncamento de duas correntes, cujo accesso á canôas grandes e carregadas era facil e já aproveitado.</p>",
+    "<p id=\"p21\">Como que para difficultar, porém, a realisação de tão conveniente deslocamento e desanimar os mais ardentes propugnadores da medida, não fazia muitos mezes antes da chegada do <em>Alpha</em>, havião sido lançadas no lugar da antiga palissada a que devia a villa o appellido de <em>forte</em>, as bases de um grande quartel, edificação que, concluida, tornou-se sem contestação uma obra notavel n’aquelles afastados termos e foi em 1866 vandalicamente incendiada pelos paraguayos por occasião de se retirarem do districto para operar a sua concentração na fronteira.</p>",
+    "<p id=\"p22\">Voltando, no entretanto, ao que diziamos em começo, o apparecimento de um vapor causava immenso contentamento no seio da população de Miranda pelas consequencias que necessariamente havia de produzir aquella viagem de ensaio, prova cabal de que o rio, ainda na vazante, prestava-se á franca navegação muito além da bôca do seu confluente o Aquidauana, até onde havião subido os presidentes Delamare e Alencastro, este ultimo em 1860 no <em>Jaurú</em>, que é de calado não pequeno.</p>",
+    "<p id=\"p23\">Os filhos da provincia de Matto-Grosso têm todos o espirito muito inclinado para as transacções commerciaes e n’ellas desenvolvem o seu genio naturalmente activo, e tão atilado quão desconfiado.</p>",
+    "<p id=\"p24\">Tambem muitos já fallavão de ir buscar carregamentos de negocio a Cuyabá e na previsão de lucros proveitosos entregavão-se á mais expansiva alegria.</p>",
+    "<p id=\"p25\">Por toda a parte a agitação era grande.</p>",
+    "<p id=\"p26\">Nos ares atroavão de continuo innumeros foguetes; o sino da matriz com festivos repiques parecia querer rachar de contente e o povo, depois de se ter agglomerado nas duas ruas convergentes á praça da igreja, havia se encaminhado todo para a margem do rio, tomando a estrada que, com extensão de quasi meia legoa, vai ter ao lugar emphaticamente chamado—o porto—e que não passa de uma rampa mal cavada na barranca.</p>",
+    "<p id=\"p27\">No tempo das cheias, essa estrada aberta na matta do Miranda desapparece, invadida pelas agoas que vêm então lamber o limiar das primeiras casas da villa, mas n’aquella occasião era uma larga avenida de chão um tanto lodoso e ensombrada por magnifico arvoredo.</p>",
+    "<p id=\"p28\">Entre os grupos dos que conversavão animadamente a caminharem para o <em>porto</em>, circulava tambem a noticia da vinda de dous officiaes de engenheiros, incumbidos, pelo que se dizia, de ir até Nioac e mesmo ao Apa, afim de verificarem qual o estado da fronteira que já n’esse tempo tinha soffrido senão insultos directos da parte dos nossos vizinhos paraguayos, pelo menos os effeitos de sua cada vez mais decidida altaneria.</p>",
+    "<p id=\"p29\">Estava ainda recente a desagradavel impressão do modo insolente por que um commandante do forte Bella Vista, no Apa, tratára o piquete brazileiro que fôra, como era de praxe, rondar a região limitrophe, e, na opinião de todos, convinha, para que não se repetissem taes scenas e outras peiores, como em 1850—em que uma força estrangeira, sem respeito á linha divisoria, pisou terras nossas para aprisionar a familia do mineiro Gabriel Lopes—começar tambem a franzir o sobr’olho a vizinhos tão carrancudos e desagradaveis.</p>",
+    "<p id=\"p30\">N’essa época, já proxima da invasão que o dictador do Paraguay Lopez ideava, raros erão, comtudo, aquelles que, nos mais chegados lugares da fronteira, suppuzessem possivel uma guerra provocada pela republica confinante.</p>",
+    "<p id=\"p31\">Sabia-se que o regimen d’aquelle paiz singular era despotico e que se achava militarisado com grande rigor de disciplina, mas ignoravão-se os innumeros recursos de que dispunha e os aprestos formidaveis que accumulava com tenções hostis ao Brazil, havendo crença geral de que o seu affastamento systematico da communhão das nações era produzido pela politica tacanha e mal concebida dos directores de um povo, que, por habitos arreigados de obediencia e tranquillidade, era feliz a seu modo, e queria viver em paz.</p>",
+    "<p id=\"p32\">Ao passo que de nosso lado se tranquillisava o espirito publico com essas supposições quasi erigidas em certeza e com a convicção de que bastarião providencias de ordem secundaria para manter o Paraguay na orbita do respeito que nos era devido, intelligentes emissarios do dictador havião já percorrido de norte a sul toda a provincia de Matto-Grosso e estudado com especialidade o territorio que mais de prompto teria de experimentar os effeitos do humor bellicoso e conquistador de Solano Lopez.</p>",
+    "<p id=\"p33\">Em todo o caso, apezar do socego de que gozava o districto, é certo que a chegada de dous profissionaes com aquella commissão de caracter militar indicava que o governo central, fiando-se nas boas relações que entre as duas nações parecia não deverem de tão cedo soffrer québra, cuidava comtudo de attender para as suas fronteiras, cuja tranquillidade e segurança influião directamente no desenvolvimento agricola de toda aquella zona.</p>",
+    "<p id=\"p34\">No <em>Alpha</em> viéra com effeito, não dous, mas um official de engenheiros, esse mesmo com incumbencia puramente civil, visto como só devia ir observar os progressos de Nioac e levantar o traçado do caminho que liga aquella nascente colonia ao porto de Santa Rosalinda, no rio Brilhante, até onde já tinha subido um vapor partido de Itapúra, na provincia de S. Paulo. Quanto ao companheiro com que esse official viéra de Cuyabá, não tinha posição alguma militar, nem trouxera encargo que desempenhar.</p>",
+    "<p id=\"p35\">Chamava-se este Alberto Monteiro e viajava por méra distracção. Homem no pleno vigor dos annos, e bastante rico para satisfazer os seus caprichos, emprehendera extensas viagens por simples distracção e pelo prazer do movimento, percorrendo paizes uns após outros como <em>turista</em> e á maneira de Victor Jacquemont, que, a pretexto de estudar a flora do Thibet, fez tão curiosas e engraçadas peregrinações pelo interior da Asia.</p>",
+    "<p id=\"p36\">O modo por que elle viéra ter ao districto de Miranda não era dos mais naturaes.</p>",
+    "<p id=\"p37\">Achando-se n’um bello dia aborrecido do Rio de Janeiro, comprou passagem para Montevidéo, passou lá um mez, transportou-se para Buenos-Ayres, onde se demorou algumas semanas e, tomado de curiosidade pelo que dizião do Paraguay, subio até Assumpção, que, no fim de poucas horas, ficou peremptoriamente julgada e qualificada sem appellação de acanhada, monotona e estupida.</p>",
+    "<p id=\"p38\">—Estar em Assumpção, pensou Alberto, obriga-me a ir até Cuyabá.</p>",
+    "<p id=\"p39\">E, firmando n’este argumento contestavel a necessidade de continuar a viagem fluvial, sulcou rio acima o Paraguay e, n’uma tarde de calor intenso, foi desembarcar na capital de Matto-Grosso.</p>",
+    "<p id=\"p40\">Arrepender-se logo do que acabava de executar era sempre o primeiro movimento do nosso viajante; por isso a elle mesmo não causou espanto o desgosto que experimentou ao pôr pé em terra.</p>",
+    "<p id=\"p41\">—Que idéa estrambotica, exclamou elle com despeito, vir ter a uma terra, onde nem sequer ha hoteis!... Não ha remedio senão ir pedir hospedagem ao Sr. capitão de engenheiros Freitas....</p>",
+    "<p id=\"p42\">E procurando nos bolsos uma carta de recommendação de que se munira em Assumpção, sacou-a para lêr o sobrescripto e poder se orientar.</p>",
+    "<p id=\"p43\">—Julio Freitas de Miranda, murmurou elle, largo da Mandioca n. 10.</p>",
+    "<p id=\"p44\">Minutos depois batia á casa indicada, cuja porta foi-lhe aberta por um sympathico moço, a propria pessoa a quem o recommendavão.</p>",
+    "<p id=\"p45\">—Poucas relações tenho, disse o official correndo os olhos pela carta, com quem me escreve, mas sinceramente acolho quem me traz a apresentação com a maior satisfação e cordialidade.</p>",
+    "<p id=\"p46\">—E esta sua franqueza, replicou Alberto, lendo no rosto de Freitas a confirmação de suas palavras, me agrada sobremodo.</p>",
+    "<p id=\"p47\">—Pois então entre, e trate-me desde já senão como amigo, pelo menos como camarada.... Onde estão as suas cargas?</p>",
+    "<p id=\"p48\">—No porto.... Devo comtudo lhe dizer quem sou....</p>",
+    "<p id=\"p49\">—Não ha mister. Pelo seu ar vê-se logo que é um cavalheiro....</p>",
+    "<p id=\"p50\">—Pelo menos o meu nome é indispensavel....</p>",
+    "<p id=\"p51\">—Ah! respondeu o outro sorrindo-se, tanto mais que a carta de recommendação nem sequer lembrou-se d’isso. É um cheque ao portador.... O senhor chama-se meu hospede, até que eu lhe saiba outro nome.</p>",
+    "<p id=\"p52\">Com acolhimento tão franco e espontaneo, impossivel era que Alberto não sentisse desvanecerem-se as primeiras impressões de máo humor. Tambem d’ahi a pouco conversavão os dous como se o conhecimento datasse dos dias de infancia.</p>",
+    "<p id=\"p53\">Para o homem acostumado a viajar nada custa menos do que a immediata familiarisação. Qualquer com quem elle esteja uma hora e que lhe mostre algum agrado no rosto e tratamento, constitue-se logo companheiro muito estimado: outro com quem passe um dia inteiro é quasi um intimo, e se houver então uma semana de convivencia, o recem-conhecido transforma-se em amigo de data mui remota.</p>",
+    "<p id=\"p54\">Eis por que Alberto Monteiro em pouco tempo tornou-se inseparavel de Julio Freitas, o qual por seu lado fazia todos os esforços para tornar a estada do novo amigo em Cuyabá a mais agradavel possivel.</p>",
+    "<p id=\"p55\">—Esta cidade, dizia Julio ao terminar umas considerações sobre Matto-Grosso, não é aborrecida, muito pelo contrario; mas é sempre uma cidade de provincia. O seu aspecto vasto e a sua animação sorprendem o espirito de quem chega e não conta deparar com povoação tão importante e, pode-se assim dizer sem exageração, tão civilisada no meio de immensos desertos, mas aqui, como aliás em quasi todo o Brazil, vive-se por demais debaixo da influencia da côrte. Ha bonitas mulheres, bem conversadas; dão-se brilhantes bailes; ha tal ou qual sociabilidade; o commercio tem alguma actividade; não ha falta nem de intelligencia, nem de espirito, mas só se sente verdadeira vida quando chega a mala do Rio de Janeiro. É o sol benefico que mandou um raiosinho de luz e de calor para o seu quasi esquecido planeta. Este sentimento de abandono e de desterro é que me fez sempre desejar ardentemente sahir d’aqui, mas afianço-lhe que o meu contentamento pela volta, que está muito proxima, não é de todo isento de certo aperto de coração.... e entretanto nada me prende particularmente a Cuyabá....</p>",
+    "<p id=\"p56\">—De modo que se houvesse algum liame, você não deixaria mais esta terra?</p>",
+    "<p id=\"p57\">—Com toda a certeza! Por isso é que ella passa por ser perigosa, e, como fallo a pessoa novata, recommendo-lhe que fuja das causas que o podem reter para sempre n’este canto do mundo.</p>",
+    "<p id=\"p58\">—Mas quaes são ellas? perguntou Alberto sorrindo-se.</p>",
+    "<p id=\"p59\">—Dizem todos que ellas se encerrão principalmente na meiguice das mulheres, nas cabeças de pacús e caudas de pirapitangas. Trate, pois, se não quer encalhar em Cuyabá, de olhar pouco para o sexo fragil e de não provar das extremidades d’aquelles dous peixes senão com muita reserva e cautela.</p>",
+    "<p id=\"p60\">Se houve e ha com effeito esse risco para quem se demora na capital de Matto-Grosso, Alberto soube tão bem resguardar-se, que quando, mez e meio depois, Julio Freitas annunciou-lhe o seu embarque no vapor <em>Alpha</em> com destino á villa de Miranda e a sua digressão pelo districto, antes de seguir definitivamente para o Rio de Janeiro, achou-se prompto para partir e muito satisfeito com tão breve retirada.</p>",
+    "<p id=\"p61\">—E sabe que mais? Quero acompanhal-o no seu passeio ás terras de Miranda e Nioac....</p>",
+    "<p id=\"p62\">—Mas é cousa muito rapida e incommoda....</p>",
+    "<p id=\"p63\">—Não importa....</p>",
+    "<p id=\"p64\">—Gastarei pouco mais de mez para ir até Santa Rosalinda no Brilhante e voltar a Corumbá.</p>",
+    "<p id=\"p65\">—Assim mesmo tenho tempo de sobra para vêr os indios e estar com elles. Vir a Matto-Grosso e não conviver algumas semanas com os seus amaveis aborigenes, é falta imperdoavel em viajante de meu quilate....</p>",
+    "<p id=\"p66\">—Você não vê todos os dias Cayapós e Guanás?</p>",
+    "<p id=\"p67\">—Estes não me servem. Estão já modificados pelo nosso modo de viver; demais <em>aportuguezados</em>, já que não posso dizer <em>abrazileirados</em>. Em Miranda encontrarei o que desejo e, mettido em alguma aldêa, pilharei <em>la nature chez elle</em>.</p>",
+    "<p id=\"p68\">—Você, disse Julio sorrindo-se, vai se dedicar á anthropologia, não é? São estudos que agradão á muita gente, sem que por isso a sciencia adiante um passo....</p>",
+    "<p id=\"p69\">Eis explicada a razão por que se achava Alberto Monteiro na villa de Miranda e fazia tambem seus preparativos para uma viagem ás terras altas.</p>",
+    "<p id=\"p70\">Partirão os dous moços por uma fria madrugada, montados em bons animaes e acompanhados de tres soldados do corpo de cavallaria de Matto-Grosso que devião lhes servir de camaradas. Boa porção de mantimentos em bruacas ás costas de um valente burro de carga, redes, uma barraca de campanha, pequenas malas contendo alguma roupa, erão condições para com muita commodidade alcançar o povoado de Nioac, aliás pouco distante aos olhos de quem está acostumado a viajar por terra.</p>",
+    "<p id=\"p71\">Os arredores da villa de Miranda são baixos e apaulados, cobertos, não raras vezes em vasta extensão, de <em>piripiris</em>, juncos que mergulhão as raizes n’agoa ou no lodo e morrem na época dos grandes calores. Entretanto, logo ás primeiras legoas, verifica o viajante, já pela natureza da vegetação, já pelos córtes e margens elevadas em que correm os regatos, que o sólo vai gradualmente se levantando.</p>",
+    "<p id=\"p72\">Passado o corrego de Betemigo, a duas legoas da povoação, a estrada alarga e parece um caminho macadamisado, tamanha é a quantidade de seixinhos rolados que lhe salpicão o leito. De uma e outra banda estende-se vistoso o cerrado: ha muito <em>umbú</em> que embalsama os ares com a fragrancia de suas flôres, grande cópia de <em>jatahys</em>, de <em>piquís</em>, cujos fructos amarello-avermelhados são tão bonitos, e de <em>mangabeiras</em> que nos mezes de Dezembro e Janeiro vergão ao peso dos saborosos e rubicundos pomos.</p>",
+    "<p id=\"p73\">O terreno vai sendo cada vez mais alto e ascende como a lomba de uma serrania, cuja vertente d’esse lado é muito suave e estendida.</p>",
+    "<p id=\"p74\">Ás vezes repentina quebrada rompe a monotonia do <em>cerrado</em> e deixa que a vista ganhe espaço para a esquerda. Então dilata-se o horizonte, e vêem-se campos ondeados, que sóbem como gradis de um gigantesco amphitheatro até a fita da estrada: em baixo, ao longe, uma linha tortuosa e escura de matta indica um grande rio, e no fundo, emmoldurando aquella bella paisagem, ergue-se altanada serra, corôada de pincaros escalvados e talhados de um modo tão sorprendedor, quão grandioso.</p>",
+    "<p id=\"p75\">O caudal é o limpido e correntoso Aquidauana que serpêa a procurar o Mondego; a serra, a de Maracajú que em alguns pontos parece lavrada pela mão de caprichoso genio empenhado em imitar com proporções colossaes castellos, baluartes e outras construcções que tambem com pedra levantão os fracos mortaes.</p>",
+    "<p id=\"p76\">Ha trechos do caminho em que, á direita e á esquerda, abatem-se as terras. Então, de um lado, para o Norte, melhor se accentuão os accidentes que esboçámos, e do outro, ao Sul, abrem-se campinas extensissimas sem outro córte mais na sua uniforme expansão do que um ou outro capão de matto em encontro pronunciado de declives, onde se mantenha com persistencia a humidade precisa para o desenvolvimento de vegetação mais vigorosa.</p>",
+    "<p id=\"p77\">A estrada é secca, e as patas dos animaes batem de continuo na pedra solta e roliça que forra o chão.</p>",
+    "<p id=\"p78\">—Devéras, exclamava amiudadamente Alberto colhendo as redeas ao animal para comtemplar com mais demora aquellas lindas perspectivas, vale a pena vir até cá só por ver tudo isto! É soberbo!... admiravel!</p>",
+    "<p id=\"p79\">Depois do corrego de Eponadigo<a href=\"#p343\">[1]</a>, o <em>cerrado</em> fica mais fechado, de modo que o viajante caminha em aléa encoberta dos raios de sol por grandes arvores, algumas das quaes até são madeiras de lei, como o <em>jatahy</em> e o <em>vinhatico</em>.</p>",
+    "<p id=\"p80\">O ar alli é puro, e a brisa sopra constante e quente, escandescida que foi pela reverberação dos campos desabrigados de Camapuan.</p>",
+    "<p id=\"p81\">Em meio do segundo dia de viagem, Alberto sentio-se incommodado e no pouso teve febre bastante violenta.</p>",
+    "<p id=\"p82\">—Eis uma novidade, disse elle a tiritar com o accesso, para quem, ha muitos annos, não tem tido molestia. O que porém me acontece agora é uma homenagem devida ao malefico clima de Miranda. Resignemo-nos, pois.</p>",
+    "<p id=\"p83\">Na manhã seguinte, depois de uma noute calma, estava elle bem disposto de espirito, mas com o corpo alquebrado. Tomára uma beberagem de <em>quina do campo</em> que um dos soldados lhe havia preparado e transpirára muito.</p>",
+    "<p id=\"p84\">Á mesma hora da vespera, a febre reappareceo, com muito mais intensidade d’essa vez.</p>",
+    "<p id=\"p85\">Estavão então os dous viajantes no <em>Agaxi</em><a href=\"#p344\">[2]</a>, corrego que atravessa o aldeamento dos kinikináos, a meia legoa para lá da estrada, e procurarão a sombra de um grande grupo de palmeiras buritys para descansarem.</p>",
+    "<p id=\"p86\">Alberto delirava um pouco e tremia a ponto de balançar a rede que lhe havião promptamente armado. Á tarde, cahio em grande prostração e só se reanimou quando o frescor da noute veio suavisar o calor abrazador que fizera durante todo o dia.</p>",
+    "<p id=\"p87\">—Você, disse-lhe Julio Freitas, não póde decididamente continuar a viajar sem incorrer na pécha de imprudente, tanto menos justificavel quanto não ha dever que o obrigue a proseguir. Deixe a sua idéa de indios para mais tarde e volte amanhã mesmo para a villa. Com duas dóses de sulfato de quinina desapparecerão com certeza estes accessos, e eu, dentro em poucas semanas, estou de volta a Miranda.</p>",
+    "<p id=\"p88\">—Mas não ha, a pequena distancia d’aqui, um aldeamento?</p>",
+    "<p id=\"p89\">—Sim, de kinikináos, gente muito mansa e sympathica. Se você estivesse de saude, eu lhe proporia uma visita ao Agaxi, mas no estado em que se acha, é de prudencia regressar quanto antes.</p>",
+    "<p id=\"p90\">Com esse alvitre, depois de reluctar um pouco, concordou Alberto, que de manhã acompanhou Julio Freitas por um quarto de legoa na estrada de Nioac, e, lhe dando então apertado abraço, voltou ao pouso onde esperou tranquillo pela hora do accesso que, se foi pontual como um inglez, pelo menos não veio com a costumada violencia.</p>",
+    "<p id=\"p91\">Ao cessar a febre, experimentou elle um bem estar, uma robustez toda especial que lhe parecerão prenuncio certo de total restabelecimento.</p>",
+    "<p id=\"p92\">—Não se fie n’isso, lhe disse Florindo, o soldado que Julio deixára ao amigo para camarada, <em>ansim</em> é que são as maleitas. Mas <em>vossuncê</em> não <em>percisa</em> para sarar ir até a <em>cidade</em>; fique uns pares de dias na aldêa e os ares de lá sacodem a <em>maldade</em> do seu corpo.</p>",
+    "<p id=\"p93\">—Applaudo a idéa, replicou Alberto. Talvez até me entregue aos cuidados de algum velho kinikináo formado em medicina na escola da natureza e da experiencia.</p>",
+    "<p id=\"p94\">Com essa nova intenção montou o moço a cavallo e, em vez de tomar a estrada de Miranda e dar o rosto ao sol que descambava já, enveredou á direita por uma trilha batida que, segundo dizia Florindo, levava com pouca distancia ao aldeamento dos indios.</p>",
+    "<p id=\"p95\">O matto foi se tornando mais fechado, depois abrio em clareiras quasi regulares, formando o que se chama <em>potreiros</em>, denominação muito popularisada pela guerra do Paraguay. Uma d’essas abertas, maior em dimensões, era cortada a meio por um corrego encachoeirado, cujas agoas crystallinas acompanhava densa e dupla orla de buritys e taquarussús.</p>",
+    "<p id=\"p96\">Não se podia encontrar retiro mais lindo, situação mais aprazivel e socegada.</p>",
+    "<p id=\"p97\">—Que bello canto do mundo para a gente viver tranquilla e esquecida, exclamou Alberto.</p>",
+    "<p id=\"p98\">E, voltando-se para o camarada:</p>",
+    "<p id=\"p99\">—Aquellas casas que vejo ali, perguntou elle, são já da aldêa?</p>",
+    "<p id=\"p100\">—Nhôr-não, respondeo Florindo: aqui móra o velho Morevi, kinikináo muito meu conhecido e que é <em>mandingueiro</em>.</p>",
+    "<p id=\"p101\">As tres casinhas, ou melhor choupanas, de que fallava o moço, assentavão n’uma elevação de terreno e dominavão todo aquelle restricto valle. Feitas de pouco e cobertas de palmas de carandá, erão rectangulares, de frente muito baixa e com uma fenda estreita no meio que lhes servia de porta. Diante da mais espaçosa d’ellas, um bambú, ornado de comprido trapo vermelho a ondular no tope, indicava a morada de algum indio de importancia, capitão sem duvida ou então <em>padre</em>, que exerce as funcções de sacerdote cumulativamente com as de medico e de prestigiador.</p>",
+    "<p id=\"p102\">Os viajantes se adiantarão sem demora e forão recebidos com a maior benevolencia por um idoso kinikináo que sentado á porta levantou-se com a presteza que lhe permittião as cansadas juntas. Nú da cintura para cima, tinha uma especie de saia que lhe descia aos calcanhares, toda ornada de vidrilhos e contas de côr. O rosto, pescoço e tronco estavão sarapintados de desenhos e cortados de linhas vermelhas e pretas feitas com o succo do urucú e do genipapo, mas aquelles signaes, destinados principalmente a incutir terror nos que o fitassem, se conseguião disfarçar a côr de tijolo queimado da pelle, nem de leve modificavão a expressão natural de timidez e bondade que caracterisa em geral a physionomia dos indios guanás e kinikináos.</p>",
+    "<p id=\"p103\">Nem sequer parecia possuido da importancia que a sua posição de feiticeiro devêra lhe angariar, pois sem a menor hesitação estendeo a mão a Florindo e saudou-o com provas até de respeito.</p>",
+    "<p id=\"p104\">—<em>Unatiti?</em><a href=\"#p345\">[3]</a> perguntou rindo-se e mostrando uns dentes alvissimos e ponteagudos, ao passo que duas linhas de urucú e genipapo, acompanhando o enrugamento da pelle, formavão dous circulos ao redor da boca.</p>",
+    "<p id=\"p105\">O soldado respondeo tambem em lingua chané<a href=\"#p346\">[4]</a> e explicou-lhe que aquelle companheiro era <em>capitão</em><a href=\"#p347\">[5]</a> e pretendia ir até a aldêa para curar-se de sezões.</p>",
+    "<p id=\"p106\">—<em>Quixauó!</em> exclamou Morevi, <em>carineti tchikiiti</em>.<a href=\"#p348\">[6]</a></p>",
+    "<p id=\"p107\">Como a tarde vinha já descendo, decidio Alberto pousar ao menos uma noute n’aquelle bello lugar, pelo que encarregou Florindo de obter a posse de uma das choupanas o que se conseguio sem a menor difficuldade, tanto mais quanto na occasião não tinha ella occupante. Na outra morava uma india de meia idade, cujos filhinhos robustos e gentis podião attrahir as vistas de um homem branco e artista de coração.</p>",
+    "<p id=\"p108\">A installação fez-se com presteza. Depois de bem varrido o chão de barro batido, forão as ligeiras cargas do viajante depositadas a um canto e a sua rede suspensa ás traves mais grossas que servião de mourões á palhoça.</p>",
+    "<p id=\"p109\">Morevi recebeo logo em paga de sua amabilidade um punhado de sal, que elle embrulhou cautelosamente como preciosidade inestimavel.</p>",
+    "<p id=\"p110\">Mas quando ao sal já recolhido addiccionou-se um vistoso collar de vidrilho e contas de ouro que devia lhe ornar o encarquilhado pescoço, então a sua gratidão não conheceo limites e despegou-lhe, depois de muito gesto comico, a lingoa n’uma catadupa de palavras quasi sem nexo, umas em seu idioma, outras em portuguez estropeado.</p>",
+    "<p id=\"p111\">—Este <em>lavrado</em><a href=\"#p349\">[7]</a> não é para mim, disse elle afinal mais calmo a Florindo, é para a minha neta. Ella foi á aldêa grande e d’aqui a um <em>nadinha</em> estará batendo de volta.</p>",
+    "<p id=\"p112\">Pouco depois, com effeito, appareceo alguem á entrada da clareira, para lá do corrego.</p>",
+    "<p id=\"p113\">—É Ierecê<a href=\"#p350\">[8]</a>, exclamou Morevi apontando para aquelle lado, é a minha neta!</p>",
+    "<p id=\"p114\">E os seus olhos já apagados pelas sombras da velhice brilharão de orgulho.</p>",
+    "<p id=\"p115\">Vinha se approximando uma mulher de altura regular e pórte elegante. Ao chegar á corrente abaixou-se e encheo vagarosamente uma vazilha de carregar agoa que trazia á cabeça, assente em volumosa rodilha. Depois adiantou-se sem acanhamento, acostumada como estava a vêr gente de Miranda na aldêa dos indios seus patricios.</p>",
+    "<p id=\"p116\">Trazia todo o corpo embrulhado n’um panno alvissimo, a que chamão <em>julata</em> e que, preso por volta muito apertada logo abaixo dos seios, desce até os calcanhares, e mostrava ter quando muito quinze annos idade da plenitude de mocidade e belleza n’aquellas localidades em que o desenvolvimento da puberdade, já de per si precoce, é quasi sempre apressado.</p>",
+    "<p id=\"p117\">Seo rosto de formosura singular houvera em qualquer parte do mundo prendido as vistas. Se a fronte era estreita, os olhos um tanto obliquos e as sobrancelhas pouco arqueadas, em compensação os cilios compridos e bastos fazião realçar o brilho dos negros iris; o nariz tinha uma rectidão caucasica; os labios parecião tintos de carmim e a cabelleira negrejante, bem que aspera, espargia-se por um collo e seios admiraveis de contorno e de pureza. Para completar o typo de uma bella moça nem sequer lhe faltavão pés e mãos de uma pequenez e delicadeza dignas de cuidadosa attenção.</p>",
+    "<p id=\"p118\">A tez, muito lisa e fina, na côr approximava-se á do chocolate desmaiado em leite, tão desmaiado que quando qualquer impressão mais viva ia entender-lhe com o coração, as suas faces se accendião vivas de rubor.</p>",
+    "<p id=\"p119\">O que, porém, mais prompto e doce sobresalto causava em que para ella deitasse os olhos, era, em vez da apathia estampada geralmente no rosto das mulheres de sua raça, a expressão de meiguice e tristeza que lhe pairava na physionomia.</p>",
+    "<p id=\"p120\">A admiração de Alberto, ao vêr tão formosa creatura, não passou despercebida do velho avô que com isso pareceo sentir viva satisfação, partilhada de resto pela neta, quando ella cingio o pescoço com o collar que lhe havião dado. Olhou então curiosa e agradecida para aquelle estrangeiro e sorrio-se para elle, deixando vêr no encrespar dos mimosos labios uns dentesinhos alvos e agudos, como dentes de maracaiá.</p>",
+    "<p id=\"p121\">—Sua neta é kinikináo? perguntou Alberto.</p>",
+    "<p id=\"p122\">—<em>Acó</em>, respondeo Morevi, <em>pae tchoronó-unó</em>, filha tambem: mãe só <em>koinukunó</em>.<a href=\"#p351\">[9]</a></p>",
+    "<p id=\"p123\">—É muito bonita! exclamou o moço com sinceridade.</p>",
+    "<p id=\"p124\">O velho abanou a cabeça para confirmar aquelle juizo enthusiastico e tomou um ar benevolo e philosophico, de homem já alheio á paixão e que deixou á mocidade o direito de sentir aquellas commoções.</p>",
+    "<p id=\"p125\">—Você quer Ierecê para sua mulher? perguntou elle com alguma pausa e gravidade. Hade lhe dar comida e roupa.</p>",
+    "<p id=\"p126\">Alberto vacillou, mas Morevi, sem esperar pela resposta, pegou-lhe na dextra e, abrindo-a, n’ella collocou a delicada mão da neta, ao passo que murmurava umas palavras cabalisticas, com os olhos meio cerrados.</p>",
+    "<p id=\"p127\">Ierecê não fôra consultada e durante a ceremonia perfunctoria que a ligava, segundo os costumes de sua gente, a aquelle homem desconhecido por um laço que não ella, mas só elle, podia romper, mostrou-se completamente indifferente.</p>",
+    "<p id=\"p128\">Uma só cousa a occupava: era o collar de contas de ouro que no seu peito os ultimos raios de sol illuminavão de pontosinhos scintillantes como que a desferirem chispas, que lhe aguilhoavão docemente a feminil vaidade.</p>",
+    "<h2 id=\"p129\">CAPITULO II</h2>",
+    "<p id=\"p130\">A primeira semana correo para Alberto alegre e animada. Desapparecêra de todo a febre, e elle se sentia como que retemperado pelo socego do retiro em que vivia.</p>",
+    "<p id=\"p131\">De manhã muito cedo sahia para a caça e só voltava quando o sol ia alto e que o calor apertava, trazendo sempre pesada enfiada de passaros, uns notaveis pelo tamanho, outros pela plumagem.</p>",
+    "<p id=\"p132\">A essa hora, Ierecê tinha por costume esperal-o com uma cestinha de fructas da terra, bananas, mamões e jaracatiás, ou outros mais incultos como o mureci dos cerrados, a marmelada do campo, a guabiroba ou a uvaia, que, apezar do sabor agreste agradão bastante ao paladar.</p>",
+    "<p id=\"p133\">Apenas chegada a caça, a india a depennava com ésmero antes de entregal-a aos cuidados de Florindo que tomára a si o preparo da comida, no que mostrava algum talento bem que usasse, para os misteres da cozinha, da gordura geralmente empregada em Matto-Grosso: a graxa de boi.</p>",
+    "<p id=\"p134\">Á tarde, depois de abundante e sã refeição, Alberto ia conversar com Morevi e tomar lições de lingoa chané, com cujas palavras mais notaveis procurava coordenar um ligeiro vocabulario.</p>",
+    "<p id=\"p135\">Se, entretanto, o principiante mostrava alguns progressos, erão todos elles devidos ás indicações de Ierecê que se admirava muito dos esforços que aquelle branco empregava para vir a fallar como se fôra indio.</p>",
+    "<p id=\"p136\">Ella parecia um tanto triste, indifferente sobretudo.</p>",
+    "<p id=\"p137\">Na choupana ao lado, o avô continuava em suas praticas de devoção e vivia completamente estranho ao casal.</p>",
+    "<p id=\"p138\">No fim da primeira semana de estada no Hetagati<a href=\"#p352\">[10]</a>—assim se chamava o lugar—foi o soldado Florindo despachado para a villa de Miranda, afim de, com a necessaria discrição, ir buscar alguns meios de conforto, fructos seccos, conservas, diversos córtes de fazendas e tudo quanto podesse ser de mais immediata necessidade para a estada e alguma demora n’aquelle local.</p>",
+    "<p id=\"p139\">Entre os objectos encommendados, não forão esquecidas duas garrafas de agoardente de canna e varias braças de bom fumo goyano que erão destinadas ao complacente Morevi.</p>",
+    "<p id=\"p140\">Com a chegada de uma peça de chita franceza, Ierecê deixou o trajo nacional e primitivo e cobrio o esbelto corpo de um vestidinho que Alberto deo-se ao trabalho de cortar e preparar, dirigindo o trabalho da costureira, tão desageitada em seus movimentos, quão impaciente por terminar e poder envergar aquella roupagem nova.</p>",
+    "<p id=\"p141\">Não perdeo ella, com isso, em graça; pelo contrario, mais alta e vistosa parecia com a saia escorrida e a camisinha alva que lhe cahia dos hombros, repellida pela rebeldia dos seios.</p>",
+    "<p id=\"p142\">Seo genio era a realisação fiel do que exprimia logo a physionomia: muita brandura, tristeza e alguma curiosidade.</p>",
+    "<p id=\"p143\">A principio Ierecê considerára Alberto como um ente de natureza superior, a quem devia obediencia céga, emquanto lhe servisse de méro passatempo; depois foi-se possuindo de admiração e sobretudo reconhecimento ao vêl-o tão occupado de tudo quanto podesse lhe realçar a natural belleza ou agradar ao seu espirito.</p>",
+    "<p id=\"p144\">Como ella se contemplava ao espelho, radiante de orgulho e alegria, quando aquelle <em>portuguez</em><a href=\"#p353\">[11]</a>, de fronte alva e espaçosa, lhe arranjava com singular paciencia os abundantes cabellos, formando caprichosos e sempre novos penteados?!</p>",
+    "<p id=\"p145\">Como ouvia attenta, com os bellos olhos arregalados e a boquinha entre-aberta de admiração, as narrações, umas reaes, outras phantasticas que elle á tarde lhe contava, quando, deitados ambos sobre a relva diante da choupana, vião o sol se esconder por detraz da matta e a noute subir da terra para os céos?!</p>",
+    "<p id=\"p146\">N’essa hora, tudo é tristeza para a alma que as sombras da natureza parece quererem tambem invadir. Entretanto era quando o coração de Ierecê pulsava com mais segurança e calma, embóra o pio aterrado da jaó acordasse melancolicos os échos da floresta, embóra o bacuráo atirasse aos ares as plangentes notas da aspera garganta.</p>",
+    "<p id=\"p147\">A sua faceirice natural e innocente era ajudada por intelligencia vivida e pela delicadeza de instinctos: assim para logo desterrou do rosto e braços as pinturas que costumava traçar com urucú e genipapo; deixou de cuspinhar, como fazem a cada momento os indios e de comer rapida e vorazmente, empenhando-se emfim por merecer applauso pelo abandono prompto d’este ou d’aquelle habito menos conforme com o modo de viver civilisado.</p>",
+    "<p id=\"p148\">Além d’isso, apenas foi avisada por Alberto, occultou com modestia os seios, trazendo sempre diante do peito um lenço preso á cintura por duas pontas e atado pelas outras ao pescoço.</p>",
+    "<p id=\"p149\">O que era bom e poetico, ella conservava; assim, frequentemente entretecia capellas e collares de flores para os cabellos e braços e todos os dias renovava a elegante palma ou a folha de samambaia mimosa que, segura por delgado cordão, lhe acariciava a fronte como verdejante pennacho.</p>",
+    "<p id=\"p150\">Em principio Ierecê a custo sahia do silencio: depois, observando a bondade com que a tratava Alberto, arriscou algumas palavras em chané, logo após em portuguez, e não tardou muito que ficasse garrula a mais não poder, papagueando o dia inteiro, ora em sua lingua, ora na outra, que ella entendia perfeitamente, por isso que fôra criada na aldêa do Bom Conselho, perto de Albuquerque, onde recebêra das mãos do missionario frei Marianno de Bagnaia as aguas do baptismo e o nome christão de Sylvana.</p>",
+    "<p id=\"p151\">Das praticas e orações religiosas que aquelle virtuoso capuchinho lhe ensinára na aula de catechismo, só conservára o signal da cruz, symbolo que nunca deixava de fazer pela manhã ou á noute, quando ia se deitar.</p>",
+    "<p id=\"p152\">Uma vez quebrada a barreira de constrangimento que a separava de Alberto, nasceo no espirito da india o desejo de tornar-se agradavel e bemquista. Então por uma combinação de cuidados graciosos e lembranças felizes, ora ornava o interior da choupana de flores e de festões de folhas, ora contava historias de sua tribu, n’um portuguez muito atravessado e custoso, ora trabalhava com afinco em tecer uma faixa com desenhos de variegadas côres para ser atada á cintura de quem a possuia, ora porfim mostrava-se repentinamente amuada para logo voltar ás boas com um excesso nunca visto de momices e caricias.</p>",
+    "<p id=\"p153\">Não raras vezes, ao esperar o moço que voltava de suas excursões pela matta, occultava-se Ierecê por traz de alguma arvore possante e cahia de chofre sobre elle com o fim de assultal-o.</p>",
+    "<p id=\"p154\">Erão então gargalhadas francas, sonoras, argentinas, como solta um peito que não sente cuidados.</p>",
+    "<p id=\"p155\">Em começo, a india mal deixava os arredores da choupana, chegando quando muito até o ribeirão. Depois alongou os passeios, só com o fim de ir apanhar passaros que tivessem pennas mais formosas e brilhantes do que os que trazia o caçador. Com visgo natural que tirava da mangabeira para armar arapucas e com bagas de succo inebriante, conseguia ella agarral-os vivos, e voltava, então, pulando de contente deposital-os nas mãos de Alberto depois de ligar-lhes as azas ao corpo por meio de uma embira larga.</p>",
+    "<p id=\"p156\">Era de vêr-se o seo ar de importancia e ufania, um arsinho seductor, irresistivel.</p>",
+    "<p id=\"p157\">Se havia prazer em prender os mimosos volateis, maior, sem comparação possivel, experimentava ella quando Alberto lhe pedia a liberdade para os prisioneiros.</p>",
+    "<p id=\"p158\">Soltal-os era uma festa que se fazia quasi sempre á tarde, com luz bastante para que os passarinhos podessem ir buscar os seus pousos de querencia. Ierecê os ia beijando com carinho, ao passal-os um por um a Alberto, que era quem desatava o cordel que lhes impedia o vôo.</p>",
+    "<p id=\"p159\">O animalsinho disparava palpitante de medo com direcção á matta, e Ierecê seguia-o quanto podia com a vista, descansando, ao volver a cabeça, os olhos carregados de amor n’aquelle mancebo tão bondadoso para com todos os filhos da natureza.</p>",
+    "<p id=\"p160\">Os dias correrão rapidos, e, bem que Alberto começasse a achar a vida que levava um tanto monotona, não podia eximir-se da satisfação suave que em todos produz a extrema quietação. Entretanto, ao observar os progressos da paixão que accendêra no peito da indigena, sem querer entristecia-se e procurava arredar da lembrança a necessidade de em breve dar fim áquella ligação passageira.</p>",
+    "<p id=\"p161\">O amor de Ierecê era inventivo. Tudo quanto podesse sorrir ao espirito do moço, tratava ella, na medida de suas forças, de conseguir logo: plantas raras e curiosas, ou que lhe parecião tal; mineraes coloridos, conchas do rio e insectos, objectos emfim mais ou menos approximados pela côr e fórma a qualquer outro que Alberto houvesse fitado com mais attenção e que immediatamente a ella servia de typo para as amorosas pesquizas.</p>",
+    "<p id=\"p162\">Então como se pagava de um olhar de agradecimento, de um sorriso, um gesto?! Seos olhos inquietos estudavão a impressão que a physionomia do mancebo lhe havia de denunciar.</p>",
+    "<p id=\"p163\">As narrações que Alberto fazia da vida e dos esplendores do Rio de Janeiro excitavão-lhe vivamente a imaginação. A descripção do trajo das mulheres e da mudança continua das modas sobretudo a encantava de um modo singular.</p>",
+    "<p id=\"p164\">—Ah! se eu tivesse tudo aquillo! disse ella uma vez com fundo suspiro.</p>",
+    "<p id=\"p165\">—Você quer ir para lá? perguntou-lhe o moço.</p>",
+    "<p id=\"p166\">—Nhôr-não: Ierecê ficava feia perto das <em>portuguezas</em> tão alvas e bonitas. Eu nasci para o matto. Depois na cidade minha gente morre toda de bexigas.</p>",
+    "<p id=\"p167\">Florindo dava-se muito bem com a india: ella o ajudava no preparo da comida; ia buscar fogo; corria a encher no ribeirão a bilha d’agua; respigava para a cozinha gravetos bem seccos, tudo com tamanha espontaneidade que o soldado, apezar da fleugma natural, deixava-se levar a lhe querer muito bem, o que manifestava a Alberto, respeitando na mulher a posição do seu camarada.</p>",
+    "<p id=\"p168\">—Ó vossa senhoria,<a href=\"#p354\">[12]</a> dizia elle, esta <em>dona</em> parece mesmo, com sua licença, filha de feiticeiro. Nunca vi uma creatura, com perdão da palavra, de melhores modos. Prende deveras o coração da gente.</p>",
+    "<p id=\"p169\">Alberto Monteiro jamais se sentira, senão tão feliz, pelo menos tão calmo. Nada lhe perturbava a paz do espirito, e como a saúde voltára completa, vivia sem consciencia exacta do tempo que passava.</p>",
+    "<p id=\"p170\">A paizagem que o cercava era restricta, mas amena. Densa cintura de matta virgem limitava logo o horizonte; em compensação, porém, os olhos erão obrigados a parar demoradamente nos grupos de buritys e taquarussús que acompanhavão o percurso do corrego e que mais se condensavão em torno de uma bacia larga e natural em que as agoas se espraiavão sobre um fundo de areias prateadas.</p>",
+    "<p id=\"p171\">Ahi era o banho de Ierecê.</p>",
+    "<p id=\"p172\">Ás vezes, alta noute, o velho Morevi rompia o silencio do valle com um canto lugubre, cortado de notas agúdas e desafinadas. Para essas barulhentas vigilias é que se trajava do modo em que o encontrára Alberto no dia de sua chegada a Hetagati: sáia toda enfeitada de lentejoulas, presa á cintura por um talim bordado a contas de côr e corpo riscado de urucú e genipapo. Os complementos de sua vestimenta sacerdotal erão um espanador grande de pennas de ema, ornado de desenhos caprichosos e um chocalho que sacudia pausadamente, ao passo que percorria, a avançar e recuar, um couro sem pello estendido diante da porta.</p>",
+    "<p id=\"p173\">Erão as conferencias do feiticeiro com o <em>acauan</em>, especie de gavião pequeno que solta guinchos finos, accentuando as syllabas que lhe derão o nome—a-ca-uán—passaro agoureiro no dizer dos indios e com cujas consultas podem os padres descortinar o futuro.</p>",
+    "<p id=\"p174\">De madrugada, o canto de Morevi soffria uma parada longa: de repente ouvia-se muito ao longe o grito do milhafre a que o velho respondia com voz de supplica afim de chamal-o para mais perto. Assim parecia acontecer. Os pios vinhão se tornando cada vez mais distinctos e afinal os ares estrugião com um estridente hymno de triumpho em que o rouquejar do velho casava-se com o vozear do passaro adivinho.</p>",
+    "<p id=\"p175\">Ahi começavão as revelações.</p>",
+    "<p id=\"p176\">Alberto, a principio, pela singularidade da cousa e pela perfeição com que era imitado o gritar do acauan, foi observar o velho e ouvir-lhe as descompassadas cantigas; entretanto, ao depois, ficava impaciente por ser interrompido no melhor do somno.</p>",
+    "<p id=\"p177\">Ierecê, então, foi ter com o avô e taes argumentos empregou, apoiados em dadivas e promessas, que nunca mais aquella grita dissonante perturbou a tranquillidade das noutes. Se continuarão as consultas ao acauan, forão sem duvida feitas com toda a modestia em voz muito baixinha, para não incommodar o <em>portuguez</em>.</p>",
+    "<p id=\"p178\">Em compensação, se, para socego dos ouvidos, calava-se Morevi, a netinha cantava melodias de sua nação, sempre no mesmo tom e com as mesmas notas, mas com voz tão suave e pura, que ouvil-a conciliava um somno doce e enervador. Ella cantava como cantão os passarinhos que para unica musica tem só duas ou tres modulações que Deos lhes poz na garganta para o seu passatempo... mas assim mesmo não agrada tanto ouvil-os?!</p>",
+    "<p id=\"p179\">Quando Alberto lhe pedia alguma canção, Ierecê cheia de alegria, mas tolhida de vexame, principiava toda a corar e a empallidecer, balbuciando e murmurando: depois, firmava a voz e desprendia do peito notas repassadas de uma ternura indizivel e que vibravão como partidas das cordas do coração.</p>",
+    "<p id=\"p180\">Era, com effeito, o pobre coração que estremecia e alçava preces de amor a quem o captivára.</p>",
+    "<p id=\"p181\">Uma noute, o luar era brilhante: tudo resplandecia de luz branda e azulada.</p>",
+    "<p id=\"p182\">A matta, ao redor, formava uma linha escura, e o ribeirão parecia desdobrar-se em laminas de prata. Pontos scintillantes corôavão a folhagem compacta das palmeiras, por entre cujos troncos a luz, coando vivamente, estendia pelo chão compridas sombras que semelhavão columnas derrubadas por terra.</p>",
+    "<p id=\"p183\">Ierecê preparára uma sorpresa.</p>",
+    "<p id=\"p184\">Fôra, de manhã, á aldêa do Agaxi convidar diversas indias kinikináos para virem passar a noute no Hetagati.</p>",
+    "<p id=\"p185\">Á hora aprazada, chegarão de facto seis bellas raparigas, vestidas com a tradicional <em>julata</em> que lhes deixava descobertos os seios pequenos e empinados. O typo era o mesmo que o de Ierecê; mas esta, no meio das companheiras, parecia uma deusa cercada de nymphas. Tinha pórte mais altivo, physionomia mais expressiva e intelligente.</p>",
+    "<p id=\"p186\">Alberto, ao vêr chegar o gentil bando, adiantou-se ao seu encontro.</p>",
+    "<p id=\"p187\">A guaná o mostrou com orgulho, e, tomando pela mão a visitante que lhe pareceo mais bella, caminhou para o mancebo: então, entre risonha e medrosa, disse-lhe que d’ora avante se considerava vencida em formosura e cedia o seu lugar a quem mais o merecia.</p>",
+    "<p id=\"p188\">A recusa immediata não mostrou offender a kinikináo e mais exaltou a alegria de Ierecê.</p>",
+    "<p id=\"p189\">Um dos caracteristicos das raças selvaticas é estarem os seus individuos sempre dispostos para comer. Foi por isso que, havendo Florindo sido avisado de antemão e preparado lauta refeição de porco do matto, palmito amargoso e pirão de milho, poderão as recem-chegadas sem demora satisfazer a sofreguidão do appetite.</p>",
+    "<p id=\"p190\">Acabada a ceia, forão todas ao corrego e banharão-se com grande e festivo ruido.</p>",
+    "<p id=\"p191\">Já então havia Ierecê espalhado diante da choupana uma ramagem fresca e odorifera, sobre a qual estendeu um panno alvo, afim que Alberto se deitasse, e mais a gosto podesse assistir aos dansados que ella e as companheiras ião executar.</p>",
+    "<p id=\"p192\">Morevi deo o signal batendo n’um tambor de pelle de anta e entoou uma canção de andamento vivo.</p>",
+    "<p id=\"p193\">Ao ouvirem as primeiras pancadas, as indias se puzerão em linha e n’essa disposição avançárão e recuárão diversas vezes com passo fingidamente tropego: depois, soltando as mãos, compozerão varias figuras ou em grupos de tres, ou correndo em circulo umas atraz das outras, antes de reformarem a linha primitiva. De vez em quando uma d’ellas parava e unia a sua voz á do rouquenho cantor para animar o dansado que se accelerava e mais calor e vivacidade tomava com os gestos elegantes e posições voluptuosas, quasi lubricas, das bailarinas.</p>",
+    "<p id=\"p194\">Depois da dansa, cantarão todas juntas um côro, que peccava, não pelo afinado das vozes, mas pela falta absoluta de variedade, razão pela qual Florindo observou com graça que aquella musica havia de agradar muito quando a gente estivesse a dormir.</p>",
+    "<p id=\"p195\">Á hora em que o cruzeiro vai virando no céo, Ierecê deo por finda a funcção.</p>",
+    "<p id=\"p196\">Alberto se distrahira mediocremente, mas julgou caso de polidez e justa condescendencia mostrar-se plenamente satisfeito e divertido.</p>",
+    "<p id=\"p197\">Quem não cabia em si de contente era a guaná. Sem contestação dansára com mais graça do que as outras, provocando sempre os applausos do branco, cujos sentimentos de delicadeza começava a comprehender e a partilhar, tanto assim que não deixou ninguem vir dormir na sua choupana e foi levar as visitantes a fazerem companhia pelo resto da noute ao velho Morevi.</p>",
+    "<p id=\"p198\">Este não teve remedio senão ceder lugar ás jovens kinikináos e, puxando para fóra o couro que lhe servia de leito, dormio sem mais ceremonia ao relento.</p>",
+    "<p id=\"p199\">De manhã, antes que o sol rompesse, retirárão-se as indias, levando os presentes que mais podião lhes agradar: sal, chitas, espelhos, contas, agulhas, e os restos do banquete da vespera.</p>",
+    "<p id=\"p200\">Ierecê foi acompanhal-as até certo ponto do caminho, mas não quiz chegar até a aldêa.</p>",
+    "<p id=\"p201\">No entretanto os dias e as semanas havião passado, e Alberto não dava mostras de perceber isso.</p>",
+    "<p id=\"p202\">—Sabe V. S., perguntou-lhe um dia Florindo, quanto tempo faz que estamos aqui?</p>",
+    "<p id=\"p203\">—Talvez um mez, não é?</p>",
+    "<p id=\"p204\">—Já lá vão dous, rectificou o soldado.</p>",
+    "<p id=\"p205\">Foi com verdadeiro espanto que Alberto verificou ser exacta a conta.</p>",
+    "<p id=\"p206\">—Mas então, disse elle, Julio Freitas ha muito deve estar de volta!... Como é que não appareceo por cá?</p>",
+    "<p id=\"p207\">—É que o Sr. capitão frechou direitinho de Nioac para Miranda pelo Lalima. Fazia V. S. na <em>cidade</em> e foi para lá em rumo certo.</p>",
+    "<p id=\"p208\">—Então de Nioac ha outro caminho que não este?</p>",
+    "<p id=\"p209\">—De Nioac, nhôr-não. Da Forquilha, dez legoas mais <em>arriba</em>. Ahi ha uma estrada que vai de parelha com o rio Miranda.</p>",
+    "<p id=\"p210\">—O que você diz é certo. Julio Freitas deve estar á minha espera. É preciso que eu chegue até a villa. Amanhã.... talvez....</p>",
+    "<p id=\"p211\">No dia seguinte o projecto de partida não se realisou.</p>",
+    "<p id=\"p212\">—Não irei eu mesmo, disse Alberto para o soldado. Você é quem seguirá para Miranda montado no meu animal. Entenda-se com o Sr. capitão, diga-lhe que estou de saúde e peça que, se poder, dê uma chegada até cá. Se não, eu lá estarei n’estes dias proximos.</p>",
+    "<p id=\"p213\">O camarada, á noutinha, preparou uma passóca para a viagem.</p>",
+    "<p id=\"p214\">—Quem é que vai embóra? perguntou-lhe Ierecê vendo-o occupado n’aquelle mister.</p>",
+    "<p id=\"p215\">—Eu, respondeo Florindo, tenho que dar um pulo até a <em>cidade</em>.</p>",
+    "<p id=\"p216\">A india ficou sobresaltada; muitas vezes fez a mesma pergunta e ouvio a mesma resposta.</p>",
+    "<p id=\"p217\">Sem saber ainda pelo que, o seu coração se apertava de tristeza e um presentimento doloroso agitava-lhe a alma.</p>",
+    "<p id=\"p218\">Tambem mal poude dormir e, abrazada de insolita agitação, debalde foi por vezes pedir ás agoas do corrego refrigerio para o calor e o mal estar que não lhe permittião quietação.</p>",
+    "<p id=\"p219\">Uma cousa impedio a partida de Florindo: foi o apparecimento matutino de Julio Freitas a cavallo, acompanhado de um morador da villa.</p>",
+    "<p id=\"p220\">Elle deo grandes brados ao avistar Alberto.</p>",
+    "<p id=\"p221\">—Então, Sr. anachoreta das duzias, escondido n’este lindo retiro e os outros com cuidados de sua pessoinha!</p>",
+    "<p id=\"p222\">Os dous amigos se abraçárão affectuosamente.</p>",
+    "<p id=\"p223\">—Quando cheguei a Miranda, disse Julio, ha quasi uma semana, fiquei pasmo de não encontrar a você. Pedi noticias suas, não m’as souberão dar.... Então suspeitei que podesse ter dado fundo na aldêa dos kinikináos e vim em pessoa arrancal-o, morto ou vivo, de seus estudos anthropologicos..... E as febres?</p>",
+    "<p id=\"p224\">—Ha muito que já se forão....</p>",
+    "<p id=\"p225\">—Mas tudo aqui é lindo! exclamou o recem-chegado com expansão. Que soberbos boritys! Você é um verdadeiro artista. Emquanto eu corria campos batidos de um sol abrazador e caminhava sem tregoa, sua senhoria, deitado á sombra dos taquarussús, deixava o tempo correr mansamente como as aguas d’aquelle bello corrego! Não ha vida melhor. Que diz, Sr. João Faustino? Ah! deixe lhe dar o conhecimento d’este amigo de Miranda. É um morador da villa, pessoa que estimo muito e que conheço desde Cuyabá.</p>",
+    "<p id=\"p226\">Alberto apertou a mão do apresentado, homem de meia idade, rosto moreno, physionomia amena e franca.</p>",
+    "<p id=\"p227\">—O Sr. Faustino, continuou Julio, acompanhou-me até cá, porque vem contractar uns indios para irem trabalhar na sua fazenda do Rodrigo. É um optimo companheiro para a folia e para o perigo, homem com quem se póde contar.</p>",
+    "<p id=\"p228\">Quando ao almoço Alberto apresentou Ierecê ao seu amigo e a João Faustino, estes não poderão occultar a admiração que lhes causava a venustade da india.</p>",
+    "<p id=\"p229\">—É uma bella mulher! murmurou Julio a meia voz. Palavra de honra, Alberto teve faro.</p>",
+    "<p id=\"p230\">—Você é da aldêa? perguntou Faustino a Ierecê em lingua chané que elle fallava com perfeição.</p>",
+    "<p id=\"p231\">—Não, respondeo ella, sou de Albuquerque: desde que estou aqui, os <em>paratudos</em><a href=\"#p355\">[13]</a> já derão flôr cinco vezes.</p>",
+    "<p id=\"p232\">Se a india produzio aquella impressão de sorpresa, homenagem inequivoca á sua formosura, por seu turno recebeo um choque immenso. De momento percebeo que aquelles homens vinhão lhe roubar o ente a quem ella prezava n’este mundo só, acima de tudo.</p>",
+    "<p id=\"p233\">Poz-se attenta a ouvir a conversa, e qualquer duvida ainda possivel, qualquer esperança que podesse affagar, fugio-lhe para logo do espirito.</p>",
+    "<p id=\"p234\">—Então, Alberto, dizia Julio Freitas, a sua vida tem sido um paraiso....</p>",
+    "<p id=\"p235\">—Passei bem...</p>",
+    "<p id=\"p236\">—Pois, meu amigo, não ha bem que não se acabe. N’estes dias devemos todos partir de Miranda. Não sei se você quer ficar.... Ah! a proposito, trago-lhe uma carta do Rio de Janeiro.... Quer vêr que a perdi!... Não; está aqui: fui pescal-a na mala que por acaso chegou de Cuyabá, de modo que a data não póde ser muito antiga.</p>",
+    "<p id=\"p237\">Alberto abrio a carta que lhe passára o amigo, e uma nuvem correo-lhe pelo rosto.</p>",
+    "<p id=\"p238\">—Tenho más noticias, disse elle, dos meus negocios na Côrte. O banqueiro em que tenho algum dinheiro está, pelo que me escrevem, um tanto abalado...</p>",
+    "<p id=\"p239\">—Com mil bombas! exclamou Julio, o caso não é de brinquedo! A sua presença é indispensavel e quanto antes...</p>",
+    "<p id=\"p240\">—Sim, concordou Alberto distrahidamente, preciso partir.</p>",
+    "<p id=\"p241\">Ierecê ouvira tudo com rosto impassivel, mas dentro d’alma parecia-lhe que a sua hora de morrer vinha chegando.</p>",
+    "<p id=\"p242\">Durante o dia Alberto, com algum constrangimento, confessou a Julio Freitas e a João Faustino que sentia bastante desgosto, quasi remorsos, em deixar Ierecê. Leval-a, era impossivel, elle bem via, mas tambem abandonal-a de chofre...</p>",
+    "<p id=\"p243\">—Entretanto, objectou Freitas com algum calor, você não póde ficar aqui anniquilado!... Fôra quasi um crime!...</p>",
+    "<p id=\"p244\">—De certo, porém...</p>",
+    "<p id=\"p245\">—São cousas que acontecem todo os dias... Demorar a resolução é que é máo...</p>",
+    "<p id=\"p246\">—Depois, ponderou João Faustino, convém lembrar-se que os indios esquecem depressa. Ierecê poderá ficar sentida uma semana, duas, se tanto; depois consolar-se-ha... é...</p>",
+    "<p id=\"p247\">—É a lei universal, concluio philosophicamente Julio Freitas.</p>",
+    "<p id=\"p248\">Alberto nada replicou.</p>",
+    "<p id=\"p249\">—Se eu tivesse, disse elle por fim, ao menos alguem que olhasse para esta pobre creatura, lhe désse de vez em quando alguma cousa para a sua subsistencia...</p>",
+    "<p id=\"p250\">—Pois aqui está o João Faustino, respondeu Freitas. Ninguem melhor do que elle se incumbirá de tudo...</p>",
+    "<p id=\"p251\">—E com a maior satisfação, confirmou o outro. Estou completamente ao seu dispor para tudo quanto fôr do seu serviço....</p>",
+    "<p id=\"p252\">—Obrigado... agradeço a sua boa vontade e aceito os seus offerecimentos sinceros... Sobre o mais, conversaremos com vagar em Miranda.</p>",
+    "<p id=\"p253\">—Em todo o caso, annunciou Julio Freitas, volto amanhã para a villa. No fim de poucos dias parte de lá o vapor, e não podemos perder uma occasião d’essas...</p>",
+    "<p id=\"p254\">—Pois bem, concordou Alberto, partão vocês, eu ficarei mais uns dias, e no domingo estarei em Miranda.</p>",
+    "<p id=\"p255\">—Sem falta? perguntou João Faustino sorrindo-se.</p>",
+    "<p id=\"p256\">—Infallivelmente...</p>",
+    "<p id=\"p257\">—Veja se vai perder o vapor... depois não teria outro remedio senão descer em <em>igarité</em> para Corumbá... viagem vagarosa e massante....</p>",
+    "<p id=\"p258\">—Não... eu partirei no <em>Alpha</em>, afiançou Alberto.</p>",
+    "<p id=\"p259\">De manhã Julio de Freitas e Faustino se despedirão.</p>",
+    "<p id=\"p260\">Ierecê mostrou-se completamente alheia áquellas novidades, mas, quando vio os visitantes partidos, olhou para Alberto com tamanha angustia, tanta expressão que este ficou todo perturbado.</p>",
+    "<p id=\"p261\">—Que tem você? perguntou elle.</p>",
+    "<p id=\"p262\">—Nada, respondeu a india...</p>",
+    "<p id=\"p263\">—Você está doente?</p>",
+    "<p id=\"p264\">—O corpo não está, mas isto está ficando...</p>",
+    "<p id=\"p265\">E apontou para o coração, accrescentando.</p>",
+    "<p id=\"p266\">—E para sempre.</p>",
+    "<p id=\"p267\">Depois tornou-se silenciosa.</p>",
+    "<p id=\"p268\">Á hora da refeição recusou comer e com a approximação da tarde tornou-se muito agitada. Ia e vinha do corrego para a choupana a passo lento e com o ar de completa distracção. Debalde Alberto procurou gracejar com ella: nem se quer um sorriso melancolico desdobrou-lhe os labios contrahidos. Tinha os olhos seccos e brilhantes.</p>",
+    "<p id=\"p269\">A noute não lhe trouxe lenitivo: pelo contrario mais augmentou-lhe o desassocego: por vezes sahio para fóra da palhoça e respirou sofrega o ar frio da madrugada.</p>",
+    "<p id=\"p270\">Havia um luar tristonho de mingoante: o valle estava frôxamente illuminado e ao longe ouvião-se os <em>quero-queros</em> que gritavão nas matas do Aquidauána.</p>",
+    "<p id=\"p271\">O coração de Ierecê confrangeo-se ainda mais. A certeza de que uma grande desgraça estava imminente sobre a sua cabeça a acabrunhava.</p>",
+    "<p id=\"p272\">Voltou para a choupana e parou perto da rede em que dormia Alberto.</p>",
+    "<p id=\"p273\">Ahi ficou por largo tempo perplexa; depois tocou levemente no hombro do moço e acordou-o.</p>",
+    "<p id=\"p274\">—Então, disse ella, <em>unái</em><a href=\"#p356\">[14]</a> vai-se embóra?</p>",
+    "<p id=\"p275\">Sua voz era tão fraca que mal se ouvia no silencio da noute, e entretanto quanto esforço assim mesmo lhe custára essa pergunta!</p>",
+    "<p id=\"p276\">—Preciso partir, Ierecê, respondeu-lhe Alberto sentando-se na rede.</p>",
+    "<p id=\"p277\">—Forão aquelles homens máos que vierão buscar <em>unái</em>.</p>",
+    "<p id=\"p278\">—Não. Eu devia mesmo ir para o Rio.</p>",
+    "<p id=\"p279\">—E que será de Ierecê?</p>",
+    "<p id=\"p280\">Alberto não poude de prompto acudir á interrogação.</p>",
+    "<p id=\"p281\">Estava vacillante.</p>",
+    "<p id=\"p282\">—Ierecê, disse a final, ficará aqui. Hade sempre se lembrar de mim. Deixo ordem a João Faustino para que o seu avô tenha dinheiro e roupa....</p>",
+    "<p id=\"p283\">—E <em>unái</em>, perguntou ella, parando em cada palavra, nunca mais hade voltar?</p>",
+    "<p id=\"p284\">—Volto....</p>",
+    "<p id=\"p285\">Ierecê abanou a cabeça e suspirou profundamente.</p>",
+    "<p id=\"p286\">De manhã a sua physionomia estava toda alterada. A mão pesada da dôr havia pousado sobre o seu rosto e, tirando-lhe o colorido das faces, traçára circulos rôxeados ao redor dos olhos.</p>",
+    "<p id=\"p287\">Durante todo o seguinte dia, apezar das rogativas e até ordens imperiosas de Alberto, ella nada comeu. Acocorada em um canto estava sombria. Parecia doente; teve um pouco de febre.</p>",
+    "<p id=\"p288\">Como tal situação tornava-se penosa para Alberto, decidio elle partir antes do dia em que pretendêra sahir do Hetagati.</p>",
+    "<p id=\"p289\">Communicou, pois, a Morevi que na manhã seguinte fazia-se de viagem.</p>",
+    "<p id=\"p290\">O velho não mostrou o menor abalo nem desgosto: pelo contrario desejou-lhe toda a sorte de felicidades pelo regresso e cobrio-o de bençãos quando soube que tudo quanto continha o rancho ao lado viria a pertencer-lhe desde logo. Com a posse de duas redes, alguns cobertores, espingardas, polvora e chumbo, pelles, facões, um par de tamancos e varias notas de papel-moeda, julgou-se o estimavel feiticeiro senhor de riquezas inexgotaveis e na obrigação de manifestar ruidosamente o maior reconhecimento a quem se despedia por modo tão generoso.</p>",
+    "<p id=\"p291\">Não foi sem beijar repetidas vezes a mão de Alberto, que Morevi deixou-o montar a cavallo.</p>",
+    "<p id=\"p292\">Ierecê tinha se ausentado.</p>",
+    "<p id=\"p293\">O mancebo, depois de despachar o camarada Florindo, disse com os olhos um adeos eterno áquelle recanto e fazendo um gesto amigavel ao velho, partio á hora em que o sol ia quasi chegando ao pino.</p>",
+    "<p id=\"p294\">Seguia elle pela trilha que levava á estrada geral, quando n’uma das voltas vio Ierecê mais adiante sentada n’um tronco de arvore cahida e á sua espera.</p>",
+    "<p id=\"p295\">Ella levantou-se empallidecendo muito; quiz correr, mas não poude e deixou que o cavalleiro se approximasse mais. Então chegou-se tremula e, encostando a cabeça á côxa de Alberto, ficou por um pouco immovel apertando de encontro aos labios a mão do seu amado, ao passo que lentamente lhe descia pelas faces uma lagrima, uma unica, mas de fogo que devorava para sempre a alegria do seu rosto, como lava ardente de vulcão a abrir sulco fundo e devastador.</p>",
+    "<p id=\"p296\">—<em>Biónne</em><a href=\"#p357\">[15]</a>, disse-lhe o moço sinceramente commovido.</p>",
+    "<p id=\"p297\">—<em>Pehehêvo</em><a href=\"#p358\">[16]</a>, respondeo ella, <em>pehehêvo</em>!</p>",
+    "<p id=\"p298\">Levantou então os olhos e contemplou ainda uma vez aquelle que ia deixar para nunca mais vêr; depois voltou as costas e com passo vagaroso tomou rumo de sua choupana tão cheia de seducções ha dias, agora deserta.... deserta....</p>",
+    "<p id=\"p299\">Para a sua dôr immensa, nem sequer tinha, como india que era, o balsamo das lagrimas, esse orvalho das almas malferidas.</p>",
+    "<p id=\"p300\">Alberto tocou o cavallo com energia. D’ahi a dous dias chegou á villa de Miranda.</p>",
+    "<h2 id=\"p301\">CAPITULO III</h2>",
+    "<p id=\"p302\">Julio Freitas se occupára activamente do regresso, e, como o vapor <em>Alpha</em> estivesse prompto para seguir viagem, veio a presença de Alberto dispensar outra qualquer demora.</p>",
+    "<p id=\"p303\">—Quanto mais depressa melhor, pensava elle depois de dar a João Faustino as instrucções relativas ao valle do Hetagati.</p>",
+    "<p id=\"p304\">A lembrança de Ierecê opprimia-lhe o espirito, como se houvera praticado uma acção má. Não era propriamente paixão o que sentia por aquella india, mas uma immensa commiseração acompanhada de verdadeira amizade.</p>",
+    "<p id=\"p305\">Tres dias se passarão na villa empregados nos cuidados da partida. Na manhã seguinte o vapor levantava ferro.</p>",
+    "<p id=\"p306\">Á tarde estava Alberto conversando com João Faustino á porta da casa d’este, uma das raras cobertas de telha, na rua da Matriz, quando avistou um velho e uma mulher que vinhão quasi a arrastar-se pelo caminho, prostrados de fadiga.</p>",
+    "<p id=\"p307\">Erão Morevi e Ierecê, cobertos de pó, arfando de cansaço e de fraqueza.</p>",
+    "<p id=\"p308\">Correr ao encontro da infeliz rapariga, abraçal-a e leval-a para o interior da casa em que se achava foi o que fez Alberto com a maior espontaneidade, sem hesitação nem vexame, apezar de haver espectadores que podessem o censurar.</p>",
+    "<p id=\"p309\">O velho, banhado de suor, anniquilado, deixára-se cahir pesadamente no chão ao pé da porta.</p>",
+    "<p id=\"p310\">Alberto quiz ralhar com Ierecê, mas achou-a tão mudada, que não teve animo. Ella tinha as faces encovadas e tremia de frio e emoção.</p>",
+    "<p id=\"p311\">—Que farei, Sr. Faustino? perguntou o moço querendo tomar sério conselho n’aquella contingencia.</p>",
+    "<p id=\"p312\">—Parta, disse-lhe este com firmeza. Esta coitadinha mostra dedicar-lhe uma affeição verdadeira, mas por isso ficará o Sr. retido n’estes sertões? E por quanto tempo? Não ha rapariga que não tenha passado por transes d’esses, mulheres da mais alta sociedade e fortuna, quanto mais estas infelizes que se apegão logo a quem as trata com carinho. Leval-a para o Rio de Janeiro fôra para o Sr. causa de incommodo e de continuo vexame. Além d’isso os encantos de Ierecê que agora podem parecer irresistiveis, perderão muito, caso não se offusquem de todo, comparados que sejão com as bellezas que a arte e a civilisação fazem realçar. As suas relações que aqui erão muito licitas e naturaes tornar-se-ião em qualquer outra parte impossiveis e motivo justo de escandalo. Parta! Escrever-lhe-hei de vez em quando, mostrando-lhe que cumpri exactamente com todas as suas ordens.</p>",
+    "<p id=\"p313\">Á noutinha a india comeo um pouco, depois de muito instada. O avô porém precipitou-se sobre a comida e devorou-a como se houvesse jejuado todos aquelles dias passados.</p>",
+    "<p id=\"p314\">A final chegou a hora da partida.</p>",
+    "<p id=\"p315\">Ierecê foi até o porto de rio Miranda e deitou um olhar de cólera concentrada para o navio que lhe roubava o amante.</p>",
+    "<p id=\"p316\">Parecia, comtudo, calma.</p>",
+    "<p id=\"p317\">Alberto, não querendo chamar sobre si a attenção da gente que acudira a vêr o embarque, occupava-se activamente de suas cargas; antes porém de saltar na canoinha que o ia levar ao <em>Alpha</em> já sobre rodas no meio do rio, chegou-se a Ierecê, apertou-a ao peito rapidamente mas com força e, retendo a custo as lagrimas, depositou-a nos braços de Morevi.</p>",
+    "<p id=\"p318\">Ella tinha perdido os sentidos, e quando uma filha das selvas e da inculta natureza desmaia, é que a dôr a esmagou com mão de ferro n’um paroxismo horrivel; é que o seu coração estalou n’uma contracção de agonia e a sua alma entrou em duvida se era ou não chegada a hora de sahir d’aquelle corpo para ir buscar outro mundo, outros destinos.</p>",
+    "<p id=\"p319\">Cinco mezes depois de sua chegada ao Rio de Janeiro, Alberto Monteiro recebeo da mala de Cuyabá uma carta extensa que, datada da villa de Miranda, logo ás primeiras linhas o abalou fortemente.</p>",
+    "<p id=\"p320\">Era de João Faustino.</p>",
+    "<p id=\"p321\">«Meu amigo, dizia elle, as minhas previsões forão infelizmente erroneas. Ierecê, a bella virgem do Agaxi, já não existe.</p>",
+    "<p id=\"p322\">«Pouco tempo depois d’ella sahir d’aqui, tive necessidade de chegar ao Lauiad e como o desvio da estrada era insignificante, fiz uma visita ao valle de Hetagati.</p>",
+    "<p id=\"p323\">«Nem de proposito. Vinha eu assistir á morte d’aquella bella creatura. Quando assomei á porta do seu <em>rancho</em><a href=\"#p359\">[17]</a>, ella deo um grito de jubilo e, reconhecendo-me logo, fez gesto de querer levantar-se da rêde em que estava deitada.</p>",
+    "<p id=\"p324\">«Sua magreza era extrema.</p>",
+    "<p id=\"p325\">«Fiquei tanto mais sorprehendido, quanto ella se mostrára, á sahida da villa, tranquilla e resignada.</p>",
+    "<p id=\"p326\">«—<em>Unái</em> volta? perguntou-me ella com anciedade que me cortou o coração.</p>",
+    "<p id=\"p327\">«Julgei de caridade mentir.</p>",
+    "<p id=\"p328\">«—Elle me mandou dizer que já tinha partido do Rio de Janeiro.</p>",
+    "<p id=\"p329\">«Um sorriso melancolico entreabio-lhe os esbranquiçados labios, e os seus olhos empanados ainda podérão fulgir.</p>",
+    "<p id=\"p330\">«Depois não disse mais palavra.</p>",
+    "<p id=\"p331\">«Perguntei ao velho Morevi como chegára Ierecê áquelle estado em tão curto prazo. Contou-me então que desde a volta ao Hetagati, a sua neta não quizéra ou não pudéra mais nem dormir nem tomar alimento. Uma tristeza sombria a acabrunhava, e febre surda mas continua lhe minava as fontes da vida. Debalde, como feiticeiro, conferenciára elle com o acauán; debalde, como sacerdote, cantára noutes seguidas; debalde, como medico, chupára o lugar em que batia o coração para ir cuspir n’uma cova distante o terrivel mal—a nada cedêra a molestia mortal.</p>",
+    "<p id=\"p332\">«—O <em>portuguez</em>, disse-me em voz baixa Morevi, levou a alma d’ella.</p>",
+    "<p id=\"p333\">«Observei Ierecê: poucas horas tinha que viver.</p>",
+    "<p id=\"p334\">«Estava como que adormecida, arfando um pouco. De vez em quando parecia querer sorrir.</p>",
+    "<p id=\"p335\">«Ao meio dia abrio de repente uns olhos espantados, pedio agoa e expirou, pronunciando em voz, mais e mais baixa, um nome que o senhor hade conhecer.</p>",
+    "<p id=\"p336\">«—Alber...to... Al...ber...to!</p>",
+    "<p id=\"p337\">«Vendo-a morta, prohibi que Morevi se entregasse ás expansões de dôr tumultuosa como usa a gente de sua nação, de modo que aquelles uivos e gritos selvaticos com que os chanés pranteão a morte dos parentes, não perturbarão o socego do valle em que tanto havia soffrido um coração.</p>",
+    "<p id=\"p338\">«Antes de chegar a noute, enrolei o corpo d’aquella bella mulher na rede e enterrei-o no chão do rancho, conforme ella desejára e poucos dias antes pedira ao seu avô.</p>",
+    "<p id=\"p339\">«Fiz uma cruz e finquei-a á cabeceira da sepultura.</p>",
+    "<p id=\"p340\">«Ierecê tinha o direito de descansar amparada pelo symbolo da religião do Deos, cujos labios sagrados perdoarão a aquelles que havião durante a vida amado muito.»</p>",
+    "<p id=\"p341\">Alberto Monteiro chorou largo tempo, e ainda hoje a recordação do amor de Ierecê ennuvia-lhe o espirito e constringe dolorosamente o seu coração.</p>",
+    "<p id=\"p342\">FIM DE IERECÊ A GUANÁ</p>",
+    "<p id=\"p343\"><a href=\"#p79\">[1]</a> Como em geral todas as denominações de lugares do districto de Miranda, é este nome de origem guaycurú e significa—<em>bando de trairas</em>.</p>",
+    "<p id=\"p344\"><a href=\"#p85\">[2]</a> Agaxi é corrupção da palavra <em>Euagaxigo</em>, que quer dizer—<em>bando de capivaras</em>.</p>",
+    "<p id=\"p345\"><a href=\"#p104\">[3]</a> Está muito bom?</p>",
+    "<p id=\"p346\"><a href=\"#p105\">[4]</a> Esta lingoa serve com ligeiras alterações para as quatro tribus em que se divide a nação chané: terenos, laianos kinikináos e guanás.</p>",
+    "<p id=\"p347\"><a href=\"#p105\">[5]</a> Titulo de respeito entre todos os indios do Brasil.</p>",
+    "<p id=\"p348\"><a href=\"#p106\">[6]</a> Coitado! Está doente de febres!</p>",
+    "<p id=\"p349\"><a href=\"#p111\">[7]</a> Em Matto-Grosso chama-se lavrado a enfeites de ouro.</p>",
+    "<p id=\"p350\"><a href=\"#p113\">[8]</a> Estrella, em dialecto guaná.</p>",
+    "<p id=\"p351\"><a href=\"#p122\">[9]</a> Não. A filha do guaná é guaná. A mãe é que era kinikináo.</p>",
+    "<p id=\"p352\"><a href=\"#p138\">[10]</a> Taquaral.</p>",
+    "<p id=\"p353\"><a href=\"#p144\">[11]</a> Em Matto-Grosso todos os que não são indios são chamados portuguezes.</p>",
+    "<p id=\"p354\"><a href=\"#p168\">[12]</a> Em Matto Grosso é um modo muito usual de interpellar as pessoas de importancia. Ás vezes dizem simplesmente: ó senhoria!</p>",
+    "<p id=\"p355\"><a href=\"#p231\">[13]</a> O paratudo, no districto de Miranda, é uma arvore que annualmente se cobre de flores grandes e amarellas. Os indios contão os annos pela época da florescencia.</p>",
+    "<p id=\"p356\"><a href=\"#p274\">[14]</a> Quer dizer—senhor. Entre os indios é um tratamento de muito respeito.</p>",
+    "<p id=\"p357\"><a href=\"#p296\">[15]</a> —Adeos.</p>",
+    "<p id=\"p358\"><a href=\"#p297\">[16]</a> —Adeos. A differença entre as duas palavras provém de que a primeira é a despedida de quem parte e a outra a saudação de quem fica.</p>",
+    "<p id=\"p359\"><a href=\"#p323\">[17]</a> Em Matto-Grosso toda a casa de palha é chamada <em>rancho</em>.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "IERECÊ A GUANÁ EPISODIO"
+    },
+    {
+      "paragraph": 11,
+      "title": "IERECÊ A GUANÁ"
+    },
+    {
+      "paragraph": 12,
+      "title": "CAPITULO I"
+    },
+    {
+      "paragraph": 129,
+      "title": "CAPITULO II"
+    },
+    {
+      "paragraph": 301,
+      "title": "CAPITULO III"
+    }
+  ],
+  "paragraphCount": 360,
+  "wordCount": 10673,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "62525",
+    "url": "https://www.gutenberg.org/cache/epub/62525/pg62525-images.html#IERECE_A_GUANA",
+    "edition": "Historias Brazileiras, Rio de Janeiro, B. L. Garnier, 1874. Na folha de rosto, o autor assina Sylvio Dinarte.",
+    "transcriptionCredits": "Rita Farinha e Online DistributedProofreading Team"
+  },
+  "description": "Ierecê a Guaná, de Visconde de Taunay. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Ierecê a Guaná, de Visconde de Taunay. Leitura online, PDF e EPUB.",
+  "pdfPages": 45,
+  "downloads": {
+    "pdf": {
+      "filename": "Ierece_A_Guana_Visconde_De_Taunay.pdf",
+      "bytes": 1159012,
+      "sha256": "b338b6ea910975c2804bee36460674b13117bffd71bc40d62d537885c5ce1805"
+    },
+    "epub": {
+      "filename": "Ierece_A_Guana_Visconde_De_Taunay.epub",
+      "bytes": 924667,
+      "sha256": "a5f3ead092b1504bd85a0aa7146454f0a6132b3e53e2b770852185bae52eac1d"
+    }
+  }
+}

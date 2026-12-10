@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "anecdota-do-cabriolet",
+  "title": "Anecdota do cabriolet",
+  "originalTitle": "Anecdota do cabriolet",
+  "author": "Machado de Assis",
+  "language": "pt-BR",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-anecdota-do-cabriolet-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-anecdota-do-cabriolet-20261210/",
+  "titlePage": {
+    "title": "Anecdota do cabriolet",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "genre": "Conto",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": "Um livro, um conto"
+  },
+  "technical": [
+    "<b>Anecdota do cabriolet · Machado de Assis</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Contos. Coleção especial «Um livro, um conto».",
+    "Edição-fonte: Reliquias de Casa Velha, Rio de Janeiro e Paris, H. Garnier, 1906.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/67935/pg67935-images.html#Anecdota_do_cabriolet\">Project Gutenberg, eBook n.º 67935</a>.",
+    "Transcrição: Rita Farinha, Alberto Manuel Brandão Simões e Online Distributed Proofreading Team.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">Anecdota do cabriolet</h2>",
+    "<p id=\"p1\">—<em>Cabriolet</em> está ahi, sim, senhor, dizia o preto que viera á matriz de S. José chamar o vigario para sacramentar dous moribundos.</p>",
+    "<p id=\"p2\">A geração de hoje não viu a entrada e a saida do <em>cabriolet</em> no Rio de Janeiro. Tambem não saberá do tempo em que o <em>cab</em> e o <em>tilbury</em> vieram para o rol dos nossos vehiculos de praça ou particulares. O <em>cab</em> durou pouco. O <em>tilbury</em>, anterior aos dous, promette ir á destruição da cidade. Quando esta acabar e entrarem os cavadores de ruinas, achar-se-ha um parado, com o cavallo e o cocheiro em ossos, esperando o freguez do costume. A paciencia será a mesma de hoje, por mais que chova, a melancolia maior, como quer que brilhe o sol, porque juntará a propria actual á do espectro dos tempos. O archeologo dirá cousas raras sobre os tres esqueletos. O <em>cabriolet</em> não teve historia; deixou apenas a anecdota que vou dizer.</p>",
+    "<p id=\"p3\">—Dous! exclamou o sacristão.</p>",
+    "<p id=\"p4\">—Sim, senhor, dous: nhã Annunciada e nhô Pedrinho. Coitado de nhô Pedrinho! E nhã Annunciada, coitada! continuou o preto a gemer, andando de um lado para outro, afflicto, fóra de si.</p>",
+    "<p id=\"p5\">Alguem que leia isto com a alma turva de duvidas, é natural que pergunte se o preto sentia devéras, ou se queria picar a curiosidade do coadjuctor e do sacristão. Eu estou que tudo se póde combinar neste mundo, como no outro. Creio que elle sentia devéras: não descreio que anciasse por dizer alguma historia terrivel. Em todo caso, nem o coadjuctor nem o sacristão lhe perguntavam nada.</p>",
+    "<p id=\"p6\">Não é que o sacristão não fosse curioso. Em verdade, pouco mais era que isso. Trazia a parochia de cór; sabia os nomes ás devotas, a vida dellas, a dos maridos e a dos paes, as prendas e os recursos de cada uma, e o que comiam, e o que bebiam, e o que diziam, os vestidos e as virtudes, os dotes das solteiras, o comportamento das casadas, as saudades das viuvas. Pesquizava tudo; nos intervallos ajudava a missa e o resto. Chamava-se João das Mercês, homem quarentão, pouca barba e grisalho, magro e meão.</p>",
+    "<p id=\"p7\">—Que Pedrinho e que Annunciada serão esses? dizia comsigo, acompanhando o coadjuctor.</p>",
+    "<p id=\"p8\">Embora ardesse por sabel-os, a presença do coadjuctor impediria qualquer pergunta. Este ia tão calado e pio, caminhando para a porta da egreja, que era força mostrar o mesmo silencio e piedade que elle. Assim foram andando. O <em>cabriolet</em> esperava-os; o cocheiro desbarretou-se, os vizinhos e alguns passantes ajoelharam-se, emquanto o padre e o sacristão entravam e o vehiculo enfiava pela rua da Misericordia. O preto desandou o caminho a passo largo.</p>",
+    "<p id=\"p9\">Que andem burros e pessoas na rua, e as nuvens no ceu, se as ha, e os pensamentos nas cabeças, se os tem. A do sacristão tinha-os varios e confusos. Não era ácerca de <em>Nosso-Pae</em>, embora soubesse adoral-o, nem da agua benta e do hyssope que levava; tambem não era ácerca da hora,—oito e quarto da noite,—aliás, o ceu estava claro e a lua ia apparecendo. O proprio <em>cabriolet</em>, que era novo na terra, e substituia neste caso a sege, esse mesmo vehiculo não occupava o cerebro todo de João das Mercês, a não ser na parte que pegava com nhô Pedrinho e nhâ Annunciada.</p>",
+    "<p id=\"p10\">—Ha de ser gente nova, ia pensando o sacristão, mas hóspeda em alguma casa, de certo, porque não ha casa vasia na praia, e o numero é da do commendador Brito. Parentes, serão? Que parentes, se nunca ouvi...? Amigos, não sei; conhecidos, talvez, simples conhecidos. Mas então mandariam <em>cabriolet</em>? Este mesmo preto é novo na casa; ha de ser escravo de um dos moribundos, ou de ambos.</p>",
+    "<p id=\"p11\">Era assim que João das Mercês ia cogitando, e não foi por muito tempo. O <em>cabriolet</em> parou á porta de um sobrado, justamente a casa do commendador Brito, José Martins de Brito. Já havia algumas pessoas em baixo com velas, o padre e o sacristão apearam-se e subiram a escada, acompanhados do commendador. A esposa deste, no patamar, beijou o annel ao padre. Gente grande, creanças, escravos, um borborinho surdo, meia claridade, e os dous moribundos á espera, cada um no seu quarto, ao fundo.</p>",
+    "<p id=\"p12\">Tudo se passou, como é de uso e regra, em taes occasiões. Nhô Pedrinho foi absolvido e ungido, nhâ Annunciada tambem, e o coadjuctor despediu-se da casa para tornar á matriz com o sacristão. Este não se despediu do commendador sem lhe perguntar ao ouvido se os dous eram parentes seus. Não, não eram parentes, respondeu Brito; eram amigos de um sobrinho que vivia em Campinas; uma historia terrivel... Os olhos de João das Mercês escutaram arregaladamente estas duas palavras, e disseram, sem falar, que viriam ouvir o resto,—talvez naquella mesma noite. Tudo foi rapido, porque o padre descia a escada, era força ir com elle.</p>",
+    "<p id=\"p13\">Foi tão curta a moda do <em>cabriolet</em> que este provavelmente não levou outro padre a moribundos. Ficou-lhe a anecdota, que vou acabar já, tão escassa foi ella, uma anecdota de nada. Não importa. Qualquer que fosse o tamanho ou a importancia, era sempre uma fatia de vida para o sacristão, que ajudou o padre a guardar o pão sagrado, a despir a sobrepeliz, e a fazer tudo mais, antes de se despedir e sair. Saiu, emfim, a pé, rua acima, praia fóra, até parar á porta do commendador.</p>",
+    "<p id=\"p14\">Em caminho foi evocando toda a vida daquelle homem, antes e depois da commenda. Compoz o negocio, que era fornecimento de navios, creio eu, a familia, as festas dadas, os cargos parochiaes, commerciaes e eleitoraes, e daqui aos boatos e anecdotas não houve mais que um passo ou dous. A grande memoria de João das Mercês guardava todas as cousas, maximas e minimas, com tal nitidez que pareciam da vespera, e tão completas que nem o proprio objecto delles era capaz de as repetir eguaes. Sabia-as como o Padre-Nosso, isto é, sem pensar nas palavras; elle resava tal qual comia, mastigando a oração, que lhe saía dos queixos sem sentir. Se a regra mandasse rezar tres duzias de Padre-Nossos seguidamente, João das Mercês os diria sem contar. Tal era com as vidas alheias; amava sabel-as, pesquisava-as, decorava-as, e nunca mais lhe saiam da memoria.</p>",
+    "<p id=\"p15\">Na parochia todos lhe queriam bem, porque elle não enredava nem maldizia. Tinha o amor da arte pela arte. Muita vez nem era preciso perguntar nada. José dizia-lhe a vida de Antonio e Antonio a de José.</p>",
+    "<p id=\"p16\">O que elle fazia era ratificar ou rectificar um com outro, e os dous com Sancho, Sancho com Martinho, e vice-versa, todos com todos. Assim é que enchia as horas vagas, que eram muitas. Alguma vez, á propria missa, recordava uma anecdota da vespera, e, a principio, pedia perdão a Deus; deixou de lh&#x27;o pedir quando reflectiu que não falhava uma só palavra ou gesto do santo sacrificio, tão consubstanciados os trazia em si. A anecdota que então revivia por instantes, era como a andorinha que atravessa uma paizagem. A paizagem fica sendo a mesma, e a agua, se ha agua, murmura o mesmo som. Esta comparação, que era delle, valia mais do que elle pensava, porque a andorinha, ainda voando, faz parte da paizagem, e a anecdota fazia nelle parte da pessoa; era um dos seus actos de viver.</p>",
+    "<p id=\"p17\">Quando chegou á casa do commendador, tinha desfiado o rosario da vida deste, e entrou com o pé direito para não sair mal. Não pensou em sair cedo, por mais afflicta que fosse a occasião, e nisto a fortuna o ajudou. Brito estava na sala da frente, em conversa com a mulher, quando lhe vieram dizer que João das Mercês perguntava pelo estado dos moribundos. A esposa retirou-se da sala, o sacristão entrou pedindo desculpas e dizendo que era por pouco tempo; ia passando e lembrára-se de saber se os enfermos tinham ido para o ceu,—ou se ainda eram deste mundo. Tudo o que dissesse respeito ao commendador seria ouvido por elle com interesse.</p>",
+    "<p id=\"p18\">—Não morreram, nem sei se escaparão; quando menos, ella creio que morrerá, concluiu Brito.</p>",
+    "<p id=\"p19\">—Parecem bem mal.</p>",
+    "<p id=\"p20\">—Ella, principalmente; tambem é a que mais padece da febre. A febre os pegou aqui em nossa casa, logo que chegaram de Campinas, ha dias.</p>",
+    "<p id=\"p21\">—Já estavam aqui? perguntou o sacristão, pasmado de o não saber.</p>",
+    "<p id=\"p22\">—Já; chegaram ha quinze dias,—quatorze. Vieram com o meu sobrinho Carlos e aqui apanharam a doença...</p>",
+    "<p id=\"p23\">Brito interrompeu o que ia dizendo; assim pareceu ao sacristão, que poz no semblante toda a expressão de pessoa que espera o resto. Entretanto, como o outro estivesse a morder os beiços e a olhar para as paredes, não viu o gesto de espera, e ambos se detiveram calados. Brito acabou andando ao longo da sala, emquanto João das Mercês dizia comsigo que havia alguma cousa mais que febre. A primeira idéa que lhe acudiu, foi se os medicos teriam errado na doença ou no remedio; tambem pensou que podia ser outro mal escondido, a que deram o nome de febre para encobrir a verdade. Ia acompanhando com os olhos o commendador, emquanto este andava e desandava a sala toda, apagando os passos para não aborrecer mais os que estavam dentro. De lá vinha algum murmurio de conversação, chamado, recado, porta que se abria ou fechava. Tudo isso era cousa nenhuma para quem tivesse outro cuidado; mas o nosso sacristão já agora não tinha mais que saber o que não sabia. Quando menos, a familia dos enfermos, a posição, o actual estado, alguma pagina da vida delles, tudo era conhecer algo, por mais arredado que fosse da parochia.</p>",
+    "<p id=\"p24\">—Ah! exclamou Brito estacando o passo.</p>",
+    "<p id=\"p25\">Parecia haver nelle o desejo impaciente de referir um caso,—a «historia terrivel», que annunciára ao sacristão, pouco antes; mas nem este ousava pedil-a, nem aquelle dizel-a, e o commendador pegou a andar outra vez.</p>",
+    "<p id=\"p26\">João das Mercês sentou-se. Viu bem que em tal situação cumpria despedir-se com boas palavras de esperança ou de conforto, e voltar no dia seguinte; preferiu sentar-se e aguardar. Não viu na cara do outro nenhum signal de reprovação do seu gesto; ao contrario, elle parou defronte e suspirou com grande cançaço.</p>",
+    "<p id=\"p27\">—Triste, sim, triste, concordou João das Mercês. Boas pessoas, não?</p>",
+    "<p id=\"p28\">—Iam casar.</p>",
+    "<p id=\"p29\">—Casar? Noivos um do outro?</p>",
+    "<p id=\"p30\">Brito confirmou de cabeça. A nota era melancolica, mas não havia signal da historia terrivel annunciada, e o sacristão esperou por ella. Observou comsigo que era a primeira vez que ouvia alguma cousa de gente que absolutamente não conhecia. As caras, vistas ha pouco, eram o unico signal dessas pessoas. Nem por isso se sentia menos curioso. Iam casar... Podia ser que a historia terrivel fosse isso mesmo. Em verdade, atacados de um mal na vespera de um bem, o mal devia ser terrivel. Noivos e moribundos...</p>",
+    "<p id=\"p31\">Vieram trazer recado ao dono da casa; este pediu licença ao sacristão, tão depressa que nem deu tempo a que elle se despedisse e saisse. Correu para dentro, e lá ficou cincoenta minutos. Ao cabo, chegou á sala um pranto suffocado; logo após, tornou o commendador.</p>",
+    "<p id=\"p32\">—Que lhe dizia eu, ha pouco? Quando menos, ella ia morrer; morreu.</p>",
+    "<p id=\"p33\">Brito disse isto sem lagrimas e quasi sem tristeza. Conhecia a defunta de pouco tempo. As lagrimas, segundo referiu, eram do sobrinho de Campinas e de uma parenta da defunta, que morava em Mata-porcos. Dahi a suppôr que o sobrinho do commendador gostasse da noiva do moribundo foi um instante para o sacristão, mas não se lhe pegou a idéa por muito tempo; não era forçoso, e depois se elle proprio os acompanhára... Talvez fosse padrinho de casamento. Quiz saber, e era natural,—o nome da defunta. O dono da casa,—ou por não querer dar-lh&#x27;o,—ou porque outra idéa lhe tomasse agora a cabeça,—não declarou o nome da noiva, nem do noivo. Ambas as causas seriam.</p>",
+    "<p id=\"p34\">—Iam casar...</p>",
+    "<p id=\"p35\">—Deus a receberá em sua santa guarda, e a elle tambem, se vier a expirar, disse o sacristão cheio de melancolia.</p>",
+    "<p id=\"p36\">E esta palavra bastou a arrancar metade do segredo que parece anciava por sair da boca do fornecedor de navios. Quando João das Mercês lhe viu a expressão dos olhos, o gesto com que o levou á janella, e o pedido que lhe fez de jurar,—jurou por todas as almas dos seus que ouviria e calaria tudo. Nem era homem de assoalhar as confidencias alheias, mórmente as de pessoas gradas e honradas, como era o commendador. Ao que este se deu por satisfeito e animado, e então lhe confiou a primeira metade do segredo, a qual era que os dous noivos, criados juntos, vinham casar aqui quando souberam, pela parenta de Mata-porcos, uma noticia abominavel...</p>",
+    "<p id=\"p37\">—E foi...? precipitou-se em dizer João das Mercês, sentindo alguma hesitação no commendador.</p>",
+    "<p id=\"p38\">—Que eram irmãos.</p>",
+    "<p id=\"p39\">—Irmãos como? Irmãos de verdade?</p>",
+    "<p id=\"p40\">—De verdade; irmãos por parte de mãe. O pae é que não era o mesmo. A parenta não lhes disse tudo nem claro, mas jurou que era assim, e elles ficaram fulminados durante um dia ou mais...</p>",
+    "<p id=\"p41\">João das Mercês não ficou menos espantado que elles; dispoz-se a não sair dalli sem saber o resto. Ouviu dez horas, ouviria todas as demais da noite, velaria o cadaver de um ou de ambos, uma vez que pudesse juntar mais esta pagina ás outras da parochia, embora não fosse da parochia.</p>",
+    "<p id=\"p42\">—E vamos, vamos, foi então que a febre os tomou...?</p>",
+    "<p id=\"p43\">Brito cerrou os dentes para não dizer mais nada. Como, porém, o viessem chamar de dentro, acudiu depressa, e meia hora depois estava de volta, com a nova do segundo passamento. O choro, agora mais franco, posto que mais esperado, não havendo já de quem o esconder, trouxera a noticia ao sacristão.</p>",
+    "<p id=\"p44\">—Lá se foi o outro, o irmão, o noivo... Que Deus lhes perdôe! Saiba agora tudo, meu amigo. Saiba que elles se queriam tanto que alguns dias depois de conhecido o impedimento natural e canonico do consorcio, pegaram em si e, fiados em serem apenas meios irmãos e não irmãos inteiros, metteram-se em um <em>cabriolet</em> e fugiram de casa. Dado logo o alarme, alcançámos pegar o <em>cabriolet</em> em caminho da Cidade Nova, e elles ficaram tão pungidos e vexados da captura que adoeceram de febre e acabam de morrer.</p>",
+    "<p id=\"p45\">Não se póde escrever o que sentiu o sacristão, ouvindo-lhe este caso. Guardou-o por algum tempo, com difficuldade. Soube os nomes das pessoas pelo obituario dos jornaes, e combinou as circumstancias ouvidas ao commendador com outras. Emfim, sem se ter por indiscreto, espalhou a historia, só com esconder os nomes e contal-a a um amigo, que a passou a outro, este a outros, e todos a todos. Fez mais; metteu-se-lhe em cabeça que o <em>cabriolet</em> da fuga podia ser o mesmo dos ultimos sacramentos; foi á cocheira, conversou familiarmente com um empregado, e descobriu que sim. Donde veiu chamar-se a esta pagina a «anecdota do <em>cabriolet</em>.»</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "Anecdota do cabriolet"
+    }
+  ],
+  "paragraphCount": 46,
+  "wordCount": 2464,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "67935",
+    "url": "https://www.gutenberg.org/cache/epub/67935/pg67935-images.html#Anecdota_do_cabriolet",
+    "edition": "Reliquias de Casa Velha, Rio de Janeiro e Paris, H. Garnier, 1906.",
+    "transcriptionCredits": "Rita Farinha, Alberto Manuel Brandão Simões e Online Distributed Proofreading Team"
+  },
+  "description": "Anecdota do cabriolet, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Anecdota do cabriolet, de Machado de Assis. Leitura online, PDF e EPUB.",
+  "pdfPages": 13,
+  "downloads": {
+    "pdf": {
+      "filename": "Anecdota_Do_Cabriolet_Machado_De_Assis.pdf",
+      "bytes": 1008135,
+      "sha256": "d202991e5d668fc62416e89d1b12203303f0dddc709e30e78009161f0d490e3c"
+    },
+    "epub": {
+      "filename": "Anecdota_Do_Cabriolet_Machado_De_Assis.epub",
+      "bytes": 804643,
+      "sha256": "a97d1c7e406ceae483b9b53ed2d5344e434c5e8d90c5855057b4b814ec706bb7"
+    }
+  }
+}

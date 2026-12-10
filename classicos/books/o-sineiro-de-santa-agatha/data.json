@@ -1,0 +1,627 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "o-sineiro-de-santa-agatha",
+  "title": "O Sineiro de Santa-Agatha",
+  "originalTitle": "O Sineiro de Santa-Agatha",
+  "author": "Fialho de Almeida",
+  "language": "pt-PT",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-o-sineiro-de-santa-agatha-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-sineiro-de-santa-agatha-20261210/",
+  "titlePage": {
+    "title": "O Sineiro de Santa-Agatha",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "genre": "Conto",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": "Um livro, um conto"
+  },
+  "technical": [
+    "<b>O Sineiro de Santa-Agatha · Fialho de Almeida</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Contos. Coleção especial «Um livro, um conto».",
+    "Edição-fonte: Aves Migradoras, Lisboa, Livraria Clássica Editora, 1922.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/22622/pg22622-images.html#page071\">Project Gutenberg, eBook n.º 22622</a>.",
+    "Transcrição: Ricardo F. Diogo, Christine P. Travers e theOnline Distributed Proofreading Team / Ricardo F. Diogo, Christine P. Travers e Online Distributed Proofreading Team.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">O SINEIRO DE SANTA-AGATHA</h2>",
+    "<p id=\"p1\">Ha quinze annos, vespera de Natal, n&#x27;uma noite bem frigida e chuvosa, ia eu em jornada através das serras, caminho da minha aldeia, a fim de consoar, conforme a velha usança, no aconchego patriarchal da familia: quando a sege que me levava estalou com fracasso, desabando em bocados pelo chão. A custo pudéra salvar-me do destroço, que a sege velha e de correias, sobre duas grandes rodas esculptadas, esbarrondara de chofre contra um amontoado de penedos, e o cocheiro contuso em muitas partes do corpo, era quasi impotente para sustar os galgões dos cavallos sacudidos pelo terror da derrocada. No meio das trevas, áquella hora, sob a chuva sibilante, como encontrar agasalho?</p>",
+    "<p id=\"p2\">Era no mais cerrado das brenhas. Lugubres penedias estacavam por toda a banda.</p>",
+    "<p id=\"p3\">Asperas montanhas pareciam vir a despenhar-se sobre as gargantas estreitas da passagem. E nem a mais dubia fogueira de pastores, casinholo de coutada, voz ou campanario, revelando a proximidade de creatura humana! A muito custo podemos remover do caminho as bagagens e destroços da pesada traquitana, eu, o cocheiro e mais um velho creado que me seguia a cavallo.</p>",
+    "<p id=\"p4\">Com fortes brados, aos quatro ventos do campo, fomos chamando alguem que alli vivesse; mas nem sequer latidos de cão logramos saccar das goelas carbonosas da noite. Sempre aquelle ruido prostrado, regular, desesperante, da chuva nas urzes e pinheiros anões, que o vento trazia e levava no mesmo agreste rythmo, como o jogo uniforme de uma joeira que joeirasse d&#x27;alto, bagos d&#x27;agua frigidos, e crueis.</p>",
+    "<p id=\"p5\">Por infelicidade, o cocheiro não era do sitio, e mal sabia dizer d&#x27;aquelles caminhos incertos. Beja inda talvez ficasse a nove leguas d&#x27;ali. Os cavallos extenuados não queríam marchar. E olhavamo-nos interdictos, á luz da pobre lanterna que por milagre escapára ao desastre.</p>",
+    "<p id=\"p6\">Emfim, já nos decidiamos a ficar por baixo das azinheiras, n&#x27;algum abrigo escavado da montanha, quando se ouviram badaladas de sino distinctamente.</p>",
+    "<p id=\"p7\">—Graças a Deus! exclamei eu todo alegre, que vamos ter guarida no passal do bom padre ou eremitão que d&#x27;aquelle campanario nos está chamando. Onde é, cocheiro?</p>",
+    "<p id=\"p8\">O homem esteve sem responder um bocado. Era um alemtejão supersticioso, tostado, leal, e gigantesco.</p>",
+    "<p id=\"p9\">—Aquillo, senhor, disse alfim o colosso, fica por traz de cerros que levam vinte horas a galgar a um homem. De noite, sempre os sons parecem mais perto, e enganam uma pessoa nas contas que deita.</p>",
+    "<p id=\"p10\">—Bom! mas que sino é aquelle? Convento, freguezia, castello ou casa do diabo?</p>",
+    "<p id=\"p11\">Vi o rapaz benzer-se com um movimento brusco, e lentamente ir contando, que era o sino de Santa-Agatha, ruinaria maior que uma cidade, com quatro torres dominando as chapadas dos montes, e casarões aonde ninguem tinha ido desde que houvera lá fogo.—Ninho de demonios e malfeitores! Em <em>trinta e tres</em>, a guerra civil correra lá, farejando as riquezas do culto—as freiras tinham debandado pelas serras, com os seus habitos brancos e os seus rostinhos macerados—por quatro dias as chammas lamberam os sanctuarios—e diz que duas ou tres religiosas, entrevaditas, centenarias, se deixaram morrer nas suas cellas, cantando psalmos, por não haverem já parentes e amigos, em cujo seio ir acabar. Agora só voltava ao mosteiro algum maltez perseguido, ou pessoa empenhada em roubar cantarias, alguma porta de carvalho, e restos d&#x27;alfaias sepultas nos entulhos.</p>",
+    "<p id=\"p12\">Lentamente então, como um fumo d&#x27;incenso que oscilla subindo pelas incertezas penumbrosas da neve, assim a lenda se formára e fôra condensando, detalhando, subindo em espiras poeticas, dos claustros gothicos da velha abbadia. E o cocheiro accrescentou:</p>",
+    "<p id=\"p13\">—Pelos modos, os diabos dizem lá missa a deshoras, com mitras que nem bispos!</p>",
+    "<p id=\"p14\">—Venha essa lanterna, disse eu sem mais ouvir. Meia ração d&#x27;aguardente e tabaco! Vossês abriguem-se ahi como poderem, que eu já volto!</p>",
+    "<p id=\"p15\">—Mas onde é que o senhor vae?</p>",
+    "<p id=\"p16\">—Ora essa! á abbadia. Tocou-se á missa: o diabo já deve ter subido ao altar. O cocheiro ainda quiz accumular obstaculos; até que vendo-os sem resultado, apontou-me o caminho provavel do mosteiro, lá longe, sobre as altas serranias, a cujo sopé se tinha desmantelado a nossa berlinda de viagem.</p>",
+    "<p id=\"p17\">Pondo-me a caminho, confesso, foram-me os primeiros passos bem duros. O terreno pedregoso abria fendas onde os pés se enterravam em lama; tufos d&#x27;esteva e piorno vedavam a passagem, circumdavam-me, prendiam-me o fato, ou vinham dar-me bofetadas nas faces com as suas mãos pegajosas. E assim fui mais d&#x27;uma hora, tropeçando d&#x27;um lado e cahindo d&#x27;outro, pelo espinhaço lugubre da cordilheira. Entanto as nuvens desdobravam-se, menos espessas, correndo, té que uma claridade de lua velada poude orientar-me na marcha.</p>",
+    "<p id=\"p18\">Alguns corpos avançados da ruinaria começaram alfim a mostrar-se, pequenas capellas com arcos gothicos, sombras esguias de cyprestes, casarões onde bulia a herva açoitada pelo vento... Dez passos além, achei-me n&#x27;uma alpendroada vasta de pedra, toda em arcarias de capiteis mutilados. Ao centro murmurava uma fonte, cahida ás gottas sobre uns restos de tanque esculpido; e via-se um portico ao fundo, com feixes de columnelos, e nichos de apostolos em oração.</p>",
+    "<p id=\"p19\">Mais dois passos e entrava na igreja. Parte da abobada tinha já cahido. Arcarias altas, flexuosas, em series parallelas d&#x27;uma extensão desmedida, iam até ao sanctuario. No parapeito d&#x27;um ou outro pulpito, pendiam tapetes de hera—e por um bocado de muralha derrubada via-se o claustro, contrafortes, arcos butantes, rendas de janellas manuelinas, estatuas partidas, e montões de pedras lavradas que a vegetação damninha ia vestindo, engolfando, no labyrintho das suas teimosas grinaldas.</p>",
+    "<p id=\"p20\">Lentamente, emquanto marchava entre as maninhas plantas da serra, eu fôra evocando da nevoenta penumbra das minhas reminiscencias d&#x27;infancia, a lenda que tantas vezes tinha ouvido contar, pelo inverno, quando finda a ceia os pastores e couteiros vinham fazer circuito comnosco, de roda do brasido, na cozinha abobadada da herdade, cujas chaminés se erguiam dos tectos, como duas torres quadradas de solar.</p>",
+    "<p id=\"p21\">Lembrava-me de ter ouvido a minha avó, como a abbadia fôra uma das mais venerandas casas de reclusão de todo o reino, successivamente enriquecida pelos reis, visita de prelados, e refugio de muitas princezas e bastardas que alli dormiam o ultimo somno, nos seus jazigos de pedra, de cujos nichos a velhice alluira figuras e inscripções.</p>",
+    "<p id=\"p22\">Apesar das enormissimas riquezas que as religiosas mandavam repartir pelas gafarias e misericordias da provincia, a regra impunha ás monjas uma pobreza frigidissima. Dormiam n&#x27;uma tabua, as pobres servas, sem enxergão nem cobertura, e com uma pedra tosca por cabeceira. E vivendo de hervas e legumes, sem mais tempero que um fio d&#x27;azeite e um punhado de sal, ellas appareciam na estamenha branca das tunicas, afiladas na sua espiritualisação perpetua de prece, antes como umas sombras de loucas, espectros de mal soffridas angustias, marchando nos claustros em genuflexões de extaticas, e como dobradas ao peso das camandulas e das orações. Um velho Papa da idade gothica doara então o mosteiro de reliquias, compadecido por austeridade tamanha d&#x27;enclausura, e permittindo que as monjas pudessem dar-se a glutonaria mundana d&#x27;um cordeiro guisado, na ceia do Natal, sob a condição expressa de ser branco e acabado de nascer.</p>",
+    "<p id=\"p23\">Sempre na minha lembrança, desde então, tinha ficado aquella humilde historia das freiritas, dormindo em tarimbas de castanho, e jantando couves de azeite e sal. No collegio, muita vez, punha-me a fazer esforços para me representar a figura benevola d&#x27;aquelle santo Papa da idade gothica, risonho sem duvida e encarquilhado, com o seu barretinho de purpura, e um grande annel de turqueza, concedendo ás filhas de Santa-Agatha o cordeiro branco para a consoada do Natal. Vinham-me aquellas coisas n&#x27;um fundo de fantasia, para assim dizer bysantino, sem perspectiva aerea, com o nimbo de oiro nas cabeças, e pregas miudinhas no bocatel das roupagens—e tão longe do nosso tempo! tão longe do nosso espirito que eu acabava sempre por sorrir á inverosimilhança das legendas contadas por minha avó.</p>",
+    "<p id=\"p24\">Todos os annos na herdade, depois de se haver dito a ladainha diante do presépe armado no oratorio, com grande pompa de vellas accesas, cobertas de sêda, paineis de santos, flôres, amuletos e <em>cearinhas</em> de trigo grelado em pratos da India, ás escuras, durante os vinte e cinco longos dias de uma lua—todos os annos, á hora de servir a espetada de lombo de porco com migas, da ceia do Natal, quando já tudo se assentára em volta da mesa, eu me não esquecia de inquirir.</p>",
+    "<p id=\"p25\">—Avó. Se o cordeiro de Santa-Agatha estará tenro e capaz de ser manducado pelas freiritas sem dentes?...</p>",
+    "<p id=\"p26\">Lá me sorria a bôa velha, com uma expressão de melancholia que eu n&#x27;esse tempo não era capaz de interpretar. E á direita d&#x27;ella marcando intervallo na mesa, um talher inactivo aguardava meu avô, que fazia já onze annos de fallecido quando eu tocava os dezeseis.</p>",
+    "<p id=\"p27\">Ai! esse talher era a grande nota solemne da ceia, o symbolo sacrosanto do espirito de familia, perpetuando o respeito do nome através das revoluções da idade. O copo estava cheio, o guardanapo desdobrado, e chegado á mesa o tamborete.</p>",
+    "<p id=\"p28\">A todo o instante ia entrar na sala o phantasma do velho lavrador, com a sua matilha de galgas argelinas, e uma d&#x27;aquellas grandes risadas que elle dava, em nos vendo felizes a todos.</p>",
+    "<p id=\"p29\">Ceia de Natal! Ceia de Natal! Não seria eu, não, que d&#x27;aquella vez havia de começar cantigas ao Deus-menino, ante o presépe da nossa casa <em>das Torres</em>.</p>",
+    "<p id=\"p30\">Nem iria assentar-me, tão pouco, entre meus irmãos, partilhando a espetada de lombo no meio da gralhada das creanças, e dos sainetes dos pastores e maioraes. Oh como o frio da montanha me fazia agora lembrado o <em>madeiro do Natal</em>, tão escrupulosamente escolhido entre os troncos mais corpulentos das cathedralescas médas d&#x27;azinho da nossa provincia; o <em>madeiro</em> que as comadres vão vêr a casa das comadres e cuja enormidade d&#x27;alguma fórma passa por luxo e synthetisa a abundancia da casa! Ceia de Natal! Ceia de Natal! N&#x27;aquella noite de cordealidade, tão intima na vida do campo alemtejano, em que o primogenito da familia tem obrigação de consagrar aos creados o primeiro <em>toast</em> da ceia, a minha ausencia, eu bem n&#x27;a via! trazendo lagrimas aos olhos de minha mãe, e longos annos permanecendo archivada entre as tristezas do seu amantissimo coração.—Paciencia! dizia eu, deixando os meus olhos correr por cima da phantastica decoração de ruinas, como quem busca fixar a realidade no meio das oscillações que a sombra despregava das arcarias.</p>",
+    "<p id=\"p31\">Cessára a chuva de todo, e o vento que ennovelava os castellos de nuvens, muito baixas, vinha depois marrar com ellas de encontro ás fragas da cordilheira.</p>",
+    "<p id=\"p32\">Torvos luaceiros cardavam sobre as coisas, aspectos pardos e monacaes, d&#x27;esse tom vago, inquietador, inexplicavel, que permitte á imaginação de agigantar o que apenas entrevê.</p>",
+    "<p id=\"p33\">E assim dirieis que se alongavam na noite os butareus das quatro torres, e que os boqueirões da treva mastigavam, e como lanças tremiam os columnelos do templo, espetando na abobada imaginarias cabeças; emquanto patrulhas de cyprestes paravam a escutar, se áquella hora rastejaria no mosteiro um infinitesimo de vida, só que fosse. A primeira coisa que notei, foi que não estava só, porque ao raspar d&#x27;um phosphoro para accender o cachimbo, pude lobrigar na portaria vultos de gente acocorada.</p>",
+    "<p id=\"p34\">Pouco a pouco, os meus olhos afizeram-se a destrinçar na sombra os objectos; e entrei a bispar vultos pequenos, corcovados, que surgiam por todas as bandas da serra, vagarosos, cosidos ás pedras, derreados do caminho, e arrastando sapatos de trabalho, com gorros nos olhos e capotes negros sobre os hombros.</p>",
+    "<p id=\"p35\">Pelas encostas, longe, perto, muitas luzinhas deslocavam-se em direitura ao mosteiro, como fanaes guiando a um conclave outros tantos conspiradores.</p>",
+    "<p id=\"p36\">Duas ou tres cadeirinhas entram no adro, buscando a sombra dos arcos com uma cautela apavorada, e aos hombros de homens, que pelo rastejo dos passos e lentidão dos meneios, ia jurar tinham passado os oitenta annos. Em poz das liteiras, mulas brancas trazendo mulheres embiocadas em ponches... jumentinhos de trabalho com gente que tossia... e até n&#x27;uma especie d&#x27;esquife, um vulto entre roupas dava grandes gemidos, quando os portadores oscillavam mais bruscamente a padiola em que o traziam.</p>",
+    "<p id=\"p37\">Muito embuçado na capa, eu ia-me approximando da turba, corcovado e arrastando os passos como os outros; e já sem medo, pois não podia ser capitania de ladrões aquella gente assim misturada de invallidos. Quando de repente, patas de cavallos fizeram estrupida nas lages, e eu vi fazer-se um movimento simultaneo em todos os magotes, para acorrerem ao encontro dos cavalleiros. Eram quatro. E dois d&#x27;elles, que porventura seriam os juvenis da cavalgata, a julgar pela ligeireza com que apearam, tinham vindo ajudar o que ficára sobre a cella, aguardando que o desmontassem da mulla branca onde viera escarranchado.</p>",
+    "<p id=\"p38\">Era este um grande velho de cabellos compridos, em ligeiros flocos por baixo d&#x27;um chapeirão d&#x27;ecclesiastico, envolto n&#x27;uma capa com romeira de lontra, e de quem todo o mundo se acercava para lhe beijar a mão. Caminhando, espargia bençãos sobre as cabeças curvadas á sua passagem. Aprumava com esforço a grande figura biblica e severa, em cujas linhas fulgurava como um relampago genial d&#x27;estatuaria, e em cujos gestos calmos rescendia a solemnidade d&#x27;um apostolo enviado a remir d&#x27;um captiveiro.</p>",
+    "<p id=\"p39\">Tinham acceso entretanto algumas tochas, cujos clarões deixavam vêr a fisionomia de aquella assembléa extravagante. Oh minha cabeça esvaida de cansaço! Eu não posso affirmar lucidamente se acaso era sonho o que se estava passando: tão extraordinarias visões me tiveram estarrecido na formidavel sombra do templo. Lembro-me que o sino tocou de novo. Era um som funebre e longinquo de <em>gong</em>, espargindo na noite um terror de evocação; alguma coisa como a voz do tempo, chamando os homens a um ajuste de contas definitivo.</p>",
+    "<p id=\"p40\">Pelas arcarias do claustro, que eu avistára por entre a derrocada d&#x27;um muro, vinha marchando uma procissão de monjas lentas, mirradas, pequeninas, cambaleantes, e tão brancas e diaphanas á luz das tochas, que ellas pareciam ter acordado n&#x27;aquelle instante dos seus sepulchros, transpondo os seculos á voz expiadora do <em>gong</em>. Entre os véos cahiam-lhe os cabellos, mais alvos do que a neve, e das suas sandalias batendo as pedras do claustro, vinha um som baço de sepulturas vasias, sepulturas com fome, chamando por aquelles destroços de santas, d&#x27;onde a alma parecia ter voado, através das divinisações augustas do martyrio.</p>",
+    "<p id=\"p41\">Poucas eram: mas vagarosamente a procissão ia crescendo no percurso, ao clarão bruxuleante das luzes; porque a todo o instante a turba se abria para deixar passar uma velhinha segurando uma tocha entre as mãos descarnadas. Alguem lhe tirára o capote de cima dos hombros, e da cabeça o bioco de burel que a encapuchava. E surgia assim, daquella lugubre crosta, uma monjasinha branca de Santa-Agatha, cingida na estamenha da ordem, o véo de nodosa e rude grossaria... e que a pequeninos passos de centenaria, oscillando a trémula cabeça, lá ia enfileirar-se no préstito, com as suas rugas cheias d&#x27;eternidade.</p>",
+    "<p id=\"p42\">A esse tempo, a enorme basilica rompia violentamente da sombra, ampla, majestosa, cheia de mysterios e esplendores, mesmo assim na ruinaria das suas esculpturas e rendas ogivaes. E prolongava-se em crepusculos doces, além das naves, pelos rasgões da derrocada, ondeava á oscillação das luzes, parecendo expandir-se, como outro&#x27;ra, num grande hausto d&#x27;uncção fervorosa e fé christã.</p>",
+    "<p id=\"p43\">Em cada recanto, cada arco, por todos aquelles nichos, pelas capellas, diante dos baixos-relevos e das estatuas, agora bruxuleavam lampadas, cirios, fogueiras, luzes bizarras de fachos, cuja vermelhidão tingia de sangue os caprichos manuelinos da architectura.</p>",
+    "<p id=\"p44\">Em face a gigantescos lampadarios de prata e oiro, pendentes da cupula arruida em cachos de lumes lividos, o altar-mór appareceu de subito n&#x27;uma aureola de pompas, damascos, flôres e vasos de oiro cravejados de pedraria. O frontal todo de lhamas, faiscava entre a fumarada dos thuribulos, as grandes flôres de purpura emmaranhadas no estofo, em cuja trama buliam bruscos formigueiros de diamantes, saphiras e esmeraldas. E por cima na abobada, a noite errava, espavorida dos fogos que oscillavam cá em baixo, nas inquietações do vento. E ao rumor das rezas accordavam as aves nocturnas nos seus ninhos: pombas e francelhos voejando de friso em friso, grandes corvos sinistros partindo em bandos das rosaceas, encandeados co&#x27;a luz, tornando a vir, tornando a ir... Pensarieis que regressavam das tumbas, os espiritos das monjas, e se iam familiarisando ás ruinas, e conhecendo n&#x27;ellas o maravilhoso sanctuario doutro tempo.</p>",
+    "<p id=\"p45\">—Meu senhor, disse uma voz.</p>",
+    "<p id=\"p46\">A vista das monjas, a multidão cahira de joelhos, tocada de veneração por aquellas creaturas celestes, mumias da fé catholica, que a oração transfigurára até á innocencia ideal dos serafins.</p>",
+    "<p id=\"p47\">Tosca e triturante, a estamenha lhes cingia a esqualidez das ossadas: vinha na frente a abbadessa, de báculo e mitra, com uma capa de brocado, sob o pallio d&#x27;uma riqueza estonteadora. As mais seguiam duas a duas, acocoradas quasi pela idade, e guardando não obstante uma especie de aerea graça da infancia, através da caricatura d&#x27;aquelle cerimonial complicado. Em todas, o olhar extincto, como um brasido nas cinzas, perdera a incandescencia entre as macerações da vida ascética. E d&#x27;entre a mortalha alvacenta das vestes, cada vulto sêcco vos lembraria um violoncello com todas as cordas partidas, de haver tocado, longos annos, a symphonia pathetica da dôr.</p>",
+    "<p id=\"p48\">O que dissera, <em>meu senhor</em>, puxou-me de banda: era um embuçado d&#x27;estatura pequena, gestos aduncos, e botas molles.</p>",
+    "<p id=\"p49\">Levou-me para detraz da escadaria d&#x27;um pulpito. Engolfamo-nos por um portello baixo e tenebroso, em cujo trevo marinhava, luctando, na frialdade limosa da pedra, uma caterva horrivel de grotescos. E como transpunhamos o portello, o homem tirou da capa uma lanterna. Vi então diante de mim um velhito lesto, pequeno, azougado, os olhos debruados de purpura, e com um grande nariz pendido como um monco, até encontrar a aresta d&#x27;um queixo arqueado como a prôa d&#x27;um saveiro. Dirieis que as duas pontas iam tentar brava guerreia: a do nariz embirrando com a do queixo, a do queixo não sentindo lá grande sympathia pela do nariz. Mas felizmente interpunha-se a bocca, sentinella vigilante daquella discordia d&#x27;appendices, e que mesmo sem dentes, intervinha, mordendo o que primeiro rompesse as hostilidades.</p>",
+    "<p id=\"p50\">—Que quer dizer toda esta mascarada? disse eu.</p>",
+    "<p id=\"p51\">O velho olhava para mim com um riso estupido de bobo. Tinha um barretinho de sêda no craneo, grandes orelhas espalmadas aos lados dos olhos, a bocca em meia lua e um collar de barba dura, direita, branco sujo, prestava-lhe a caricatura demoniaca d&#x27;um bode, á luz fumosa da lanterna. Foi pelo corredor aos saltinhos, e eu seguia-o tomado de um espanto sem saber por que.</p>",
+    "<p id=\"p52\">Ao fundo começava uma escaleira aberta na muralha, tortuosa, falhada nos degraus, e obstruida por grandes pedregulhos. E o velho começou a subil-a, levando a lanterna na mão. Como a escadaria era de volta acanhada, e o passo de espira excessivamente baixo e deprimido, forçoso nos era de subir corcovados, porque não fendessemos o craneo d&#x27;encontro ao rebordo dos degraus superiores. Fomos tropeçando assim nas pedras soltas e alluidas, partindo as unhas nas junturas da muralha—elle sinistro, lesto, arqueado, escorregando, pulando certo quatro e cinco degraus d&#x27;uma vez; eu agarrado ás pregas da sua capa e á morna viscosidade das suas mãos, cujas unhas se me cravavam na carne, como os dentes metalicos d&#x27;uma pinça.</p>",
+    "<p id=\"p53\">—Afinal não me explicou que diabo vem fazer aqui toda esta familia.</p>",
+    "<p id=\"p54\">Elle sorriu-se. Tambem d&#x27;esta vez não fizera caso da minha pergunta.</p>",
+    "<p id=\"p55\">E eu começava a não vêl-o com olhos lisonjeiros.</p>",
+    "<p id=\"p56\">A escada não tinha fim, caracolando sempre nas trévas humidas, onde passava o voejar dos morcegos, os guinchos dos ratos, e toda a sorte de sopros e rizadas maléficas.</p>",
+    "<p id=\"p57\">O ultimo trago d&#x27;aguardente acaba de se me sumir nas profundezas da goela. E valha a verdade, eu ia perdendo um pouco a noção justa das coisas. Fórmas, rumores, simples idéas e suggestões me lançavam de roda, n&#x27;uma sarabanda de incoherencias.</p>",
+    "<p id=\"p58\">Dir-se-hia nos iamos sequestrando, pouco a pouco, ao mundo normal e quotidiano, com os seus phenomenos e leis eternamente as mesmas, para invadirmos não sei que exotica região onde tudo era diverso: a atmosphera e a luz, as figuras, as sensações, e as naturaes affinidades de ser a ser.</p>",
+    "<p id=\"p59\">Por instantes, quando o homemzinho passava na luzerna do luar lançada por alguma fresta da torre, eu ia jurar que elle mudava de figura, á proporção que ia subindo. Já não tinha na cabeça o solidéu de sêda preta. As suas orelhas avantajavam-se aos lados dos olhos despegando-se-lhe do craneo como as dos morcegos, em grandes pregas cobertas de cabellos. E deixei de ouvir o rumor dos seus passos, emtanto que a subida se tornava vertiginosa, inquietadora, embriagante. Cada vez os degraus me pareciam mais estreitos, o passo de espira mais apertado, e o caracol de pedra mais asphyxiante. E nas trévas da torre, emquanto eu ouvia os resfollegos do velho saltando os degraus com furias de possesso, um ar denso e gorduroso forçava-me o cavername do peito a centuplicar d&#x27;inspirações, como n&#x27;um paroxismo de syncope.—Ar! Ar!</p>",
+    "<p id=\"p60\">A minha cabeça rolava entre vertigens: via moscas de fogo saltarem-me por diante dos olhos. E era como se cada um dos meus sentidos, estando separado de mim, não pudesse ou não quizesse procurar-me sensações nitidas e exactas—tanto as coisas que eu tocava me pareciam differentes. Larvas de gelo, escorregadias, sem fórma, tocavam-me nas mãos <em>shake-hands</em> bruscos. Abria então a bocca para gritar que me acudissem: e percebia que elle voltava logo a cabeça, porque sentia, positivamente eu sentia na cara o caustico dos seus olhos dilatados nas trévas, acobardando a minha alma varada d&#x27;um inexplicavel calafrio. Até que emfim chegamos a uma especie de sala rasgada de porticos, por onde a lua entrava. E rompemos n&#x27;ella como o estampido d&#x27;uma granada: o velho indo cahir de bruços no pavimento, e eu por cima d&#x27;elle, n&#x27;uma exaltação furiosa—a ponto de por cinco minutos rolarmos no chão corpo a corpo, engalfinhados, como se algum de nós pretendesse esquartejar o companheiro. Prestes porém o lesto demonio se me escapulira das mãos, e sem uma palavra, deixando a capa, correra aos varandins da torre a debruçar-se.</p>",
+    "<p id=\"p61\">A sala era grande, com varandins d&#x27;esculptura aberta, que pareciam bordar uma antiga renda de cruzes de Malta e folhagens, sobre o azul pallido do céo.</p>",
+    "<p id=\"p62\">Uma floresta de cordas, mastros, travessões e guindastes, emmaranhava o ambiente e corria de banda a banda. Pendiam sinos dos porticos, negros, immoveis, suspensos, como aves de rapina dormitando... mil tamanhos, mil formatos, uns grandes, outros pequenos, bojudos estes, aquelles campanulados... E na cupula toda aberta de lucarnas até á flexa, a zunida do vento fazia uma especie de côro em surdina, instrumentado a risadas e pequenos silvos de mangação.</p>",
+    "<p id=\"p63\">O velho fizera um gesto. Uma badalada profunda sacudiu de chofre a ruinaria inteira, dos alicerces ás grimpas, e foi-se alargando pela cordilheira, attenuando, extinguindo, n&#x27;uma vibração magnifica de sonoridade.</p>",
+    "<p id=\"p64\">Terrífico e supremo era o accento d&#x27;aquella lingua de cyclope, que o pulmão de bronze insufflára, no seu vagar prophetico, e que retalhava o silencio da noite como um echo da vida eterna, soado através da impenitencia dos homens.</p>",
+    "<p id=\"p65\">Outra badalada mais forte, e outra, e outra ainda. Crucitando d&#x27;assombro, os bandos de corvos fugiam por todos os lados. E as massas de sonoridade precipitavam-se nos ares, desgrenhando uma procella de bramidos, e como um apocalypse prégado ao universo estarrecido a nossos pés. Para fazer dobrar alguns d&#x27;aquelles grandes sinos, o velho trepava aos varandins e supportes, desdenhando as vertigens da altura: e eu via-o marinhar então pelas cordagens, correr como um gato ao longo dos cabrestantes, suspender-se, desapparecer, cabriolar, suffocado, e insistindo, e voltando, n&#x27;um jogo macabro d&#x27;esforços, que ainda mais lhe accentuava a contornadura demoniaca que elle tinha.</p>",
+    "<p id=\"p66\">A cada manobra do velho, era como se as badaladas me fossem batidas em cheio, no coração, derramando-se-me em crises d&#x27;angustia por toda a rede dos nervos convulsivados. Foi n&#x27;este estado que eu corri direito a elle, e pude agarrar-lhe as pernas no momento em que o maldito se preparava a descrever nos ares uma arrojada espiral, como Quasimodo, abraçando pela cinta o reboleiro maior do carrilhão.</p>",
+    "<p id=\"p67\">Ao mesmo tempo, começava a produzir-se um phenomeno extraordinario. Seria illusão dos meus sentidos?... effeitos da minha sensibilidade doentia, que perdendo o caracter proprio, se mutilára, exaltára, para rolar depois nas phantasmagorias verdes da loucura? Mas affigurava-se-me que uma especie de vida magnetica ia atravessando as ruinas, como se a falla dos sinos houvesse resuscitado no edificio o genio hostil que alli reinava, e este agora reagisse, contra o germen christão que os nocturnos visitantes todos os annos insistiam em replantar no sanctuario.</p>",
+    "<p id=\"p68\">Aquillo era evidente, pulsava na pedra, rumorejava na esfusiada dos ventos, cahia em gottas das arestas e das folhagens parasitas.</p>",
+    "<p id=\"p69\">A principio disse commigo—é uma vertigem do meu espirito exasperado pelas extravagancias da viagem, uma perturbação do alcool que eu ingeri em dóses abusivas... O velho fizera-me frenetico... Os meus nervos estavam carregados de fluido... Porém já na egreja me ferira esta percepção de movimentos disfarçados, esta matinada occulta da sombra contra a luz, esta suspeita de bruxaria latente.</p>",
+    "<p id=\"p70\">Tinha-me rido d&#x27;aquilo—Ora adeus! Estou sonhando. E agora, Jesus! não era engano. A sarabanda macabra rompia.</p>",
+    "<p id=\"p71\">Muros e escaninhos começavam a debater-se n&#x27;uma lucta mysteriosa de encantamentos.</p>",
+    "<p id=\"p72\">Em cada molecula, em cada penumbra, em cada vôo, a energia decompunha-se em fluidos antagonicos; um que tinha saudades do velho culto, e era mesquinho em quantidade; outro que assoberbava o primeiro, e se declarára no campo adversario. Mesmo, esta sombria batalha toldava-me a cabeça, estava patente á minha alma, obscurecia-me a razão; e o meu proprio corpo vibrava d&#x27;ella, e eu sentia em mim os dois guerreiros buscando derribar-se a golpes d&#x27;espadão. Não, não era engano! Andava tudo, falava tudo, mexia tudo, e tudo parecia sentir, deliberar e ter vontade. Dos baixos relêvos brotavam gestos, mimicas, summulas de dialogos...</p>",
+    "<p id=\"p73\">Iam falar as boccas das estatuas. Os velhos doutores resuscitando os velhos schismas. Velhos demonios trucidando as ingenuidades da fé no carnaval das velhas ironias. Muitos santos pretendiam mesmo disputar com os demonios.</p>",
+    "<p id=\"p74\">N&#x27;um baixo relêvo da <em>Ceia</em>, a figura do Christo ergueu-se e bateu com força na meza, colerico por um apostolo se rir, quando elle, sagrando o calix, disse do vinho—<em>este é o meu sangue</em>!</p>",
+    "<p id=\"p75\">Debaixo dos pés da Madona, renasciam as cabeças da serpente, á medida que ella as esmagava.</p>",
+    "<p id=\"p76\">E uma circulação impetuosa girava nas arterias da pedra, insufflando vida ás columnatas, fazendo palpitar as rendas das ogivas, e dando apoplexia ás faces das cariatides.</p>",
+    "<p id=\"p77\">—Velho! Velho! exclamei eu fóra de mim, deitando-lhe as mãos ás goelas. Quem és tu? Fala! D&#x27;onde vens? Que queres de mim?</p>",
+    "<p id=\"p78\">Já a raiva me escumava nos cantos da bocca. A minha gana seria esmagar-lhe a cabeça d&#x27;encontro ás pedras da muralha. Porque eu via n&#x27;elle o médium da farandola macabra que ia na egreja. Eram obra sua os tregeitos dos monstros esculpidos nas columnatas, o riso mau dos demonios-morcegos nos frisos manuelinos do côro; emfim, o exaspero do Christo, no baixo relêvo da <em>Ceia</em>—e todos os fremitos, todos os sôpros, todas as oppressões, todas as desconfianças, todas as risadas, que eu ouvia, que eu sentia, e passavam por mim o visco do seu contacto asqueroso.</p>",
+    "<p id=\"p79\">Á sua voz obedeciam aquelles milhões e milhões de forças occultas e satanicas: e elle tinha o dom d&#x27;arrastar na espira lôbrega dos seus maleficios, o desgraçado que se lhe approximasse.</p>",
+    "<p id=\"p80\">Oh, não era ausencia d&#x27;energia physica que me impedia de o acabar—elle era magro, ossoso, quasi decrepito... Mas a sua vista dava-me um embaraço! Com o mais ligeiro impulso eu poderia derribal-o. Mas um assombro terrivel, um pavor inexplicavel, uma fascinação que eu não sabia definir, amordaçavam-me, faziam de mim um destroço de captivo em poz d&#x27;aquelle tenebroso e phantastico vencedor.</p>",
+    "<p id=\"p81\">A essa hora, na egreja, tudo estava a postos. Pela abobada cahida, eu pudéra vêr, a nossos pés, o côro profundo, sobre uma massa amarellenta de pilastras fasciadas de relêvos. D&#x27;alli surgiam á luz dos brandões, as primeiras bancadas de carvalho, com logares separados, onde cada figura de monja apparecia dobrada sobre a estante do livro de rezas.</p>",
+    "<p id=\"p82\">Na grande cadeira gothica da abbadessa, a meio do côro, duas vellas faziam brilhar o baculo de oiro, uma mitra mexia ás vezes sobre uma cabecinha pellada de centenaria—e para traz a sombra invadia tudo, e via-se na parede uma rosacea sem vidros, por onde entrava, poeirenta e diaphana, uma grande cheia de luar. Depois a egreja enorme, com as esculpturas mutiladas, as rendas em bocados pelo chão, os nichos, muitos, desertos, e os jogos e caprichos da luz e da sombra, forjando effeitos de scenographia formidavel, de cujo tumulto, ao fundo, o altar mór destacava n&#x27;uma apotheose de magnificencias, entre a fumarada do incenso, e os vôos dos pombos espavoridos.</p>",
+    "<p id=\"p83\">O velho reaccendeu a lanterna. Havia ao centro da casa uma especie de grande cravo de castanho, com teclas de cobre oxidado, aonde vinham ter as cordagens de toda aquella sinalhada. Com gesto placido elle conduziu-me ao teclado, sobre cuja arca depuzera a lanterna escancarada. E desenrolando um grosso manuscripto de musica, pol-o na estante, e fez-me signal a que me assentasse n&#x27;um monte de cordas que estava perto.</p>",
+    "<p id=\"p84\">A musica era torturadamente escripta, coberta de emendas, intercalada de referencias á margem.</p>",
+    "<p id=\"p85\">É obra sua? perguntei eu. Elle fez que sim com a cabeça. E começou; já o arcebispo ao altar dizia o <em>orate</em>, e soava nos mosaicos da basilica o rumor dos que ajoelhavam.</p>",
+    "<p id=\"p86\">Ahi começa o velho a fazer soar o carrilhão, e eu já sinto outra vez os meus pavores tomarem fórma, e as minhas angustias irem cavalgando extravagantes bruxarias. Cada vez mais á roda dos meus sentidos, fosforeja e zumbe esta encarniçada lucta dos dois fluidos antagonicos, que a pouco e pouco se depuram, quando a minha percepção lhe consegue fixar a transcendencia.</p>",
+    "<p id=\"p87\">Um revindica o culto das florestas, das aguas e dos rochedos. É a grande alma pagã da natureza, que impulsiona os mundos d&#x27;uma vida extraordinaria, e tem voz, no bramido das vagas, e faz as flôres e os archipelagos, e chispa das rochas que o ferro morde, e chora lagrimas de leite nas folhas arrancadas da figueira. É o mais antigo, é o mais forte: e a todo o transe elle tenta reconquistar o solo, com a audacia heroica d&#x27;um régulo expulso de dominios seus. Tem a symbolica dos antigos mystérios, o outro. E bisonho e tenebroso, desceu do outeiro onde uma noite uns soldados estavam crucificando um vagabundo. Prégando jejuns e penitencias, emquanto ia fazendo da cobardia uma virtude, e não sei que refrigerio da morte, gritava ao mundo—venho destruir a obra da Mulher. E por entre o unisono das harpas, na choral dos serafins, ouve-se o alarido dos que na fogueira escruciam, e os latins do inquisidor que os manda morrer em nome da misericórdia celeste.</p>",
+    "<p id=\"p88\">—Velho!</p>",
+    "<p id=\"p89\">Repara bem, como até na gralhada dos sinos parece evidenciar-se a batalha das duas legiões. Aquelles sinos além são pela egreja; mas aquell&#x27;outros aposthasiaram e insurgiram-se.</p>",
+    "<p id=\"p90\">As mesmas tuas mãos de maestro ferindo o teclado, parecem obedecer a dois musicos diversos, degladiando-se sem quebrança de rythmo, n&#x27;uma especie de sabbat artistico, alternativamente piedoso e diabolico. Por momentos, tudo isto se me afigura symptoma d&#x27;alguma psychopathia bizarra, evolucionada no exaspero mental que esta noite em mim produziu.</p>",
+    "<p id=\"p91\">Faço esforços de rehaver a minha antiga serenidade, ponho-me a vêr se coordeno as minhas faculdades d&#x27;analyse e de critica, e se restabeleço a limpidez do meu juizo, a sangue frio.</p>",
+    "<p id=\"p92\">—Eu é que <em>sou talvez duplo</em>, e não a maneira de ser das fórmas que me circundam.</p>",
+    "<p id=\"p93\">As minhas operações mentaes é que estão fraccionadas e desparallelas, como se a fouce do cerebro me não dividisse o esferoide em dois ovulos estrictamente iguaes, senão o houvesse desigualmente bipartido, lobulo maior, lobulo mais pequeno... e cada um derivando em modos de ser incompativeis.</p>",
+    "<p id=\"p94\">Porém esta hypothese eriça-me os cabellos. Adeus harmonia de funccionalismo mental! Falta d&#x27;obediencia a uma mesma força coordenadora e dirigente! Para cada metade do meu corpo, uma contenção vital diversa da outra, energia differente, outro caracter, outra impulsão...</p>",
+    "<p id=\"p95\">Actividades parciaes, cerebrações avulsas, acordariam n&#x27;esses varios districtos do meu encephalo sem rei, nem roque, chocando as suas indoles sobranceiras, como pequenos despotas em gran-ducados rivaes. A dualidade surgiria por fim d&#x27;esse chaos encephalico, como uma terrivel dupla vergontea de loucura: venho a dizer, dois individuos n&#x27;um corpo, discutindo, acotovellando-se, perseguindo-se, um contrariando a vontade ao outro, annulando este os esforços d&#x27;aquelle: e nenhum deixando dormir nem descançar o companheiro. Mas é isto. Positivamente é isto—estes dois maus irmãos que juraram anniquilar-se d&#x27;um golpe: fratricidas que a mesma impulsão vae arrastando de roda um do outro, á espera do instante em que possam beber-se o sangue. Um d&#x27;elles fraco, cheio de mysticismos poeticos e visualidades atravessadas de inquietações. Timido, nasceu comigo, é filho de minha mãe, uma devota. Mas o outro foi crescendo nos livros, o estudo inoculou-lhe audacia, a arte agigantou-lhe as dimensões, n&#x27;este momento elles barafustam, e eu cuido que estremece pela basilica toda, este tragico drama que apenas se me debate nos nervos, e ensanguenta os musculos da cabouqueira que eu trago sobre os hombros.</p>",
+    "<p id=\"p96\">Por consequencia estou doido. Um pavor gelado invade-me o peito.</p>",
+    "<p id=\"p97\">Estendo para o altar os braços supplicantes. E o velho continúa a sua musica grandiosa, indifferente a tudo o mais, emquanto no altar celebra missa o arcebispo.</p>",
+    "<p id=\"p98\">A execução d&#x27;essa musica parece absorvel-o e mirral-o como um galope d&#x27;annos desgraçados.</p>",
+    "<p id=\"p99\">A primeira investida é confusa, o velho treme de medo, correm-lhe lágrimas na cara, quatro e quatro, e murmura não sei que palavras cabalisticas. Eil-o se endireita e recomeça.</p>",
+    "<p id=\"p100\">E pouco a pouco a minha alma abre as asas e suspende-se n&#x27;um paiz lilaz de supremos extasis acusticos.</p>",
+    "<p id=\"p101\">Já a riqueza dos timbres e a gracilidade dos motivos me fazem esquecer que seja um carrilhão de sinos que eu escuto. Alguma coisa da potencia orchestral do orgão, profunda, gothica, lithurgica, mas mais unida, mais colossal, mais grandiosa, se evola d&#x27;essas campanulas de bronze que faz soar no meio das serras o mais prodigioso maestro do mundo. O carrilhão faz-se voz da architectura de repente, e o desdobramento na musica dos caprichos floreteados na pedra pelo cinzel—tanto os meios d&#x27;expressão se centuplicam e vão fasciando de originaes melodias, arrancos trágicos e indomáveis rouquejos de paixão.</p>",
+    "<p id=\"p102\">A voz de cada sino presta uma inflexão, uma emoção á voz da cathedral que desperta e vive como um ser perplexo e gigantesco: e d&#x27;aquellas resonancias que a mão do artista humanisára, como interpretando um estado d&#x27;alma doloroso, a angustia d&#x27;uma raça, cahiam tristezas, desprendiam-se adeuses, voavam recordações... recordações de vozes ouvidas n&#x27;outro tempo, na bocca d&#x27;alguem que eu, valha a verdade, já não sabia dizer quem fosse.</p>",
+    "<p id=\"p103\">Vamos ao <em>Credo</em>. O carrilhão centuplica o enxame instrumental de grupos harmonicos, e é o momento em que o universo une a bocca á poeira, para afirmar essa fé que elle tanta vez terá sentido esmorecer no coração. Oh, a musica do velho era uma grande opera de effeitos supremos, onde a alma se banhava aspirando ao mysterio d&#x27;um ideal celeste e inaccessivel. Vinha d&#x27;ella uma intensidade de dôr heroica que dava soluços á melodia unanime dos motivos symphonicos; desencadeando-se em rajadas no badalar dos grandes sinos. A principio era uma coisa lenta, que se apagava como um rythmo de reza, de nave em nave.</p>",
+    "<p id=\"p104\">Era uma grande litania de humildes, cortada por algum soluço afflictivo, e em cuja penumbra se apercebiam circulos d&#x27;almas cada vez mais vastos, n&#x27;uma paisagem de ballada, livida e nocturna.</p>",
+    "<p id=\"p105\">Outros soluços vão repercutindo o dobre d&#x27;aquella angustia suprema, n&#x27;um côro trágico de sessenta seculos de soffrimentos.</p>",
+    "<p id=\"p106\">Já o effeito cresce, desencadeia-se, rebenta. Ha gritos funebres, insurreições apenas suffocadas, roucas ladainhas que chegam de longe pedindo socorro...</p>",
+    "<p id=\"p107\">Ai! n&#x27;essa apotheose de crença espiritual, por vezes a estridencia dos brados faz suspeitar o terror em vez da luminosa confiança que deita a cabeça no regaço da fé, e a imposição feroz d&#x27;um credo absurdo, em vez de simples doutrina conciliante ao caracter, e inteiramente suave ao coração. E o offertorio passa, a campainha do acolyto annuncia o <em>Sanctus</em>, e o sacrificio da missa principia.</p>",
+    "<p id=\"p108\">Emtanto que no meio d&#x27;aquellas instrumentações picturaes do carrilhão, d&#x27;onde o mysterio da missa se ennubla e desenvolve, sempre o pensamento musical podia seguir-se, com a pureza d&#x27;um psalmo; tão limpido, que eu cerrava os beiços de medo que o meu halito embaciar pudesse, a crystallinidade d&#x27;aquelle adoravel motivo.</p>",
+    "<p id=\"p109\">Mas da bocca dos sinos, como d&#x27;uma cornucopia emborcada, vão golfando inumeraveis turbilhões d&#x27;espiritos fatuos, sylphos de carrilhão, vibrações tornadas fórma que vão e vem, sobem e descem, cabriolam, zigzagueam, rolando, partindo, tornando a ir, e diffundindo-se nos longes em grandes circulos concentricos, onde as figuras se perdem emfim, n&#x27;uma bruma côr de cinza. Todos são excessivamente pequenos, com uma multidão de caras differentes, pequeninos braços, pequeninas pernas, que se agitam n&#x27;uma quantidade de mimicas pittorescas. Apenas escapados dos sinos, eil-os correm uns ao encontro dos outros, larvas do medonho, embryões do pesadello, conforme a imanação sonora d&#x27;onde procedem: e agarrando-se pelos hombros, continuam nos ares a fantastica batalha que eu assignalára já para cada atomo das ruinas. Cada vez mais, cada vez mais, esses milhares de anões parecem recrudescer das sinistras gargantas do bronze, e bem depressa elles foram tantos, que faziam uma espécie de exhalação fumosa interposta aos meus olhos e os objectos, que se alongava depois n&#x27;uma grande lingua, rapida e turbilhonante, ascendendo na flecha audaz do campanario.</p>",
+    "<p id=\"p110\">Já a torre estava cheia d&#x27;aquellas larvas cúpidas do som, sedentas de lucta, phreneticas de movimento, em cuja carcassa podiam vêr-se todas as espécies de caras, idades, sexos e configurações. Tinham umas a côr verde das folhagens; eram as mais numerosas e as que mais robustamente cabriolavam. Mas outras eram pardas, alongadas, noctiluzentes, com a vibratilidade dos vermes e a cabeçorra disforme dos peixes-sapos. Havia-as corcundas, havia-as tortas, havia-as barbudas. Encarquilhadas, hydropicas, leprosas.</p>",
+    "<p id=\"p111\">Em figura de rato, em figura de sapo, em figura de morcego... e mesmo certas pareciam esqueletos d&#x27;aves antediluvianas, marchando aos pinchos, com um grande bico maior que o corpo, direito, espesso, que não podiam erguer da melancholica postura em que o levavam pendurado. Tinham asas quasi todas; algumas eram armadas de espinhos, outras traziam capuzes sobre os olhos, o breviario na manga e camandulas á cintura: e até muitas, brandindo fachos, corriam através da batalha, pondo um clarão de sangue em todo esse pavoroso arraial de maleficios.</p>",
+    "<p id=\"p112\">E as que nasciam iam empurrando as que já eram adultas.</p>",
+    "<p id=\"p113\">Crescia a chusma atropellando-se, comprimindo-se: até que não cabendo na torre, cahiam pelos varandins, aos milhares, ou esmagadas contra a parede ahi seccavam e por fim desappareciam. Na debandada, um panico lhes convulsionava ainda mais os pequeninos membros, e de rustilhão precipitavam-se, agarradas umas ás outras, e dispersando-se em circulos, quando já as suas figuras pareciam ganhar d&#x27;aptidão o que iam perdendo em nitidez de contornos. Pelo céo, aquelles circuitos simulavam fortes migrações de passaros cinzentos, cerrando os seus exercitos até aos confins do horizonte.</p>",
+    "<p id=\"p114\">E mal os sinos paravam, havia um claro turbilhão de mostrengos... só um ou outro mirrava, n&#x27;uma asfixia de silencio, lentamente, pingando ás gottas no chão que o consumia, ou ficava cabriolando nas cordas em piruetas de acrobata, ou pouzado n&#x27;um ferro, arésta, teia d&#x27;aranha, entrava a balouçar-se monotonamente, até agonizar de todo e desfazer-se.</p>",
+    "<p id=\"p115\">—Oh Deus! Deus grande, Deus omnipotente e misericordioso! ampara, por quem és, a minha fé, e não deixes apagar na loucura a bruxuleante luz da minha razão.</p>",
+    "<p id=\"p116\">Quando o arcebispo ergue a hostia, e sôa em concavo pela igreja, o bater das mãos contricto sobre os peitos, porque é que este musico soluça, errando a vista pelos angulos da torre, á procura d&#x27;alguem que alli não está? E a sua figurinha de satyro arrepela-se, lugubre e grotesca, como a d&#x27;um macaco que tivesse por dentro a alma contricta d&#x27;um christão. Já as pombas volitam de novo sob a cupula, brancas, purissimas, adejando outra vez pacificadas, quando os ultimos turbilhões de mostrengos se despregam dos sinos mudos, esfusiando pelas ogivas, sob os lategos da uncção celeste que se irradia da hostia, feita carne, e do vinho do calix, feito sangue.</p>",
+    "<p id=\"p117\">No momento, o <em>benedictus</em> segue, e o carrilhão murmura de mansinho, como n&#x27;um unisono de violinos e harpas, a mais suave <em>preghiera</em> que o perdão do Senhor haja inspirado a um penitente. Manso e manso, os seraphins de pedra unem as mãos, batendo as asas de jubilo, com os seus typos frustes de creanças, em cujas cabelleiras se accende um oiro fosco d&#x27;aureolas; e das partidas lyras arrancam, com os seus dedos, vagos preludios de um mysticismo fluido, vaporoso, que embriaga d&#x27;extase, e em equivalencia approximarieis dos mais recatados perfumes de jasmim e de nardo, violeta e rosa branca, vaporizando-se de corollas abertas no claro-escuro d&#x27;um claustro, e que á noite espargissem suggestões de bemaventurança, na cella virginal d&#x27;uma noviça.</p>",
+    "<p id=\"p118\">Sim! n&#x27;esse preludio do velho, chora talvez a imploração d&#x27;um crime antigo, expiado em annos de supplicas nunca ouvidas, e centuplicando d&#x27;eloquencia, através do tempo, té que afinal a tortura do musico excede os limites d&#x27;expressão concedida ao homem, e iguala e imita a eloquencia de Deus, para, confundida n&#x27;ella, coagir o Monarcha dos céos a perdoar. Tudo n&#x27;este supremo instante a solicita, os fieis que voltam a face para o carrilhão que os arrebata, as esculpturas, as pombas, e o arcebispo emfim que ao dar a benção, estende para a torre o braço tremulo, e absolve d&#x27;um gesto o extranho musico.</p>",
+    "<p id=\"p119\">Limpo de nevoas todo o céo de dezembro esmaecia, d&#x27;uma pureza elysea incomparavel—e argentea a lua rola, espalhando ao redor madeixas claras, como uma cabeça morta de <em>baby</em>, á procura do tronco, pelos valles, antes que o gallo da missa solte o seu primeiro apello, para o baptismo de Jesus feito creança.</p>",
+    "<p id=\"p120\">Na poeira do luar, pelos rasgões da rosacea, um turbilhão de seraphins rompe na igreja, brancos de marmore, nascendo da nuvem como uma geração espontanea de caritas bochechudas, boccas em flexa, olhos de saphira, e o tom chlorotico, translucido, que participa do paraiso e da tumba, e no qual poderá lêr-se, mau grado a espiritualização da eterna estancia, essa infinita nostalgia dos pequeninos seres arrancados ao calor dos seios maternaes.</p>",
+    "<p id=\"p121\">Por um instante, palpita sobre o côro alada tromba, como uma emigração de passaros radiosos, pyrilampos, borboletas, que oscilla e se desloca na fumarada argentea do astro, turbilhonando em rodopios d&#x27;apotheose: depois do que converge á torre, e pelos varandins enfia, n&#x27;uma espiral de sonho alvinitente. Mas é um exercito que lentamente baixa o vôo, silencioso, rufado apenas, no <em>frou-frou</em> das asitas quasi imperceptiveis. A alguns mal se lhes lobriga a cabeça, envoltos como voam, nas suas camisotas de nuvem; outros inquietos, não podem estar poizados muito tempo em qualquer ponto, e n&#x27;um phrenesi de movimento, mexem, debicam, bolem no teclado dos sinos, nas esculpturas, chamando-se, vindo em chusma rir de um monstro ou cariatide, arrepellando-se os cabellos uns aos outros, jogando as escondidas por traz das heras que abraçam a muralha, de roda dos varandins, pelas cordagens—e até um que escorregou nas lageas, ficou de bruços, choramingando, com birra, á espera de que alguem o fosse levantar.</p>",
+    "<p id=\"p122\">Os mais robustos então descolam do pavimento uma das lageas, a um canto, e acocorados na terra, escavam com as unhas uma toca.</p>",
+    "<p id=\"p123\">Pela segunda vez, o gallo da missa gritou da cupula, e elles, que o escutam, precipitam com furia o seu trabalho, a fim de que a tarefa esteja prompta antes que a ave solte o seu terceiro grito de alarme.</p>",
+    "<p id=\"p124\">Bem depressa ha um buraco fundo no chão da grande sala, e—oh surpresa!—aparece um pé, um microscopico pésito de creança roxo de frio, inteiriçado: e logo depois do pé uma pernita, o tronco, uma cabeça... Já a curiosidade impertiga a pequenada, que se achega e acocora, em circuito cingindo-se pelos pescoços, n&#x27;uma profusão de momos espantados.</p>",
+    "<p id=\"p125\">O pequenino cadaver está descoberto, e cada qual n&#x27;elle procura insuflar o ligeiro filete vital que em si conduz. Uns lhe aquecem as mãos com seus beijitos leves como abelhas, outros lhe sopram das palpebras a vilissima terra que lh&#x27;as come, emquanto muitos lhe fabricam uma samarra, com os pedaços que arrancam ás suas proprias vestimentas.</p>",
+    "<p id=\"p126\">Emfim, a creancita ressurge, esfrega os olhos—dois ou tres calafrios passam de manso á flôr da sua epiderme opaca e ecchymosada—e a vida nasce, ha movimentos, pequenos haustos, suspiros... mas sempre á roda do pescoço um vergão negro estrangula-a, estygma de infamia paterna, que o velho encara estralejando os dentes, n&#x27;um terror confuso de assassino. Pela terceira vez o gallo canta, e triumphante, o turbilhão de seraphins levanta vôo, ascendendo pelo céo, n&#x27;uma espiral de nevoas côr de rosa.</p>",
+    "<p id=\"p127\">Porém de repente, o pequenito recorda-se, volta a cabeça, estende os braços para o musico que de rastos avança, desesperado, por não lhe poder tomar as mãositas protectoras. Oh, era tempo! Ha já cem annos que elle assim vagabundea nas ruinas, sem repouso esse sineiro que amara uma abbadessa; e annos e annos desfilam, e sempre a terra a recusar sepultura ao amante, e sempre a colera de Deus a expungir da sua gloria, o monstro que assassinára o filho, no proprio dia em que elle foi nascido. Annos e annos o miseravel tentara apaziguar a colera do Eterno, vindo á missa do gallo da abbadia, interpretar pela musica do carrilhão fantastico as escruciadoras angustias da sua alma lassa, atormentada, mas ainda no fim d&#x27;estes esforços o céo que redimia a creança, como se não julgasse bastante a expiação do pae, abandonava-o!</p>",
+    "<p id=\"p128\">Surdo, maldito, o desespero começa a babar-lhe da bocca, imprecações incoherentes. De novo o carrilhão blasphemo, vomita das campanulas de bronze, a sua bruxaria macabra de mostrengos. Os ultimos fieis arrastam as sapatas no adro, e pela montanha as luzitas descem ondulosas, hesitantes, como um bailado de pyrilampos.</p>",
+    "<p id=\"p129\">Agora um, outro ao depois, os lampadarios se extinguem diante das capelas: o altar-mór não phosphoreja mais as suas rutilancias d&#x27;estofo e pedrarias: o arcebispo foi-se, as monjas voltaram talvez aos seus sepulchros, porque as procuro em balde nos cadeirões do côro, pela egreja e nos claustros, á chamma dos ultimos archotes que lambem de sangue os gestos das estatuas, as arcarias confusas, os baixos relêvos e os nichos.</p>",
+    "<p id=\"p130\">Deito os meus olhos de roda, espavoridos, e ha risadinhas, voejos, as heras trepam em grossas lianas, que se abraçam nos columnellos da torre, e prolongadas, tenazes, n&#x27;uma luxuria contorcida de serpentes, alastram as suas pernadas entre as pedras, como uma avançada de exercito que em nome da natureza, toma posse do terreno que lhe havia sido usurpado. O terror dá-me epilepsias de fuga, d&#x27;uma vertigem, d&#x27;uma raiva! e precipito-me na escada, ás escuras, sem mais ouvir os queixumes do musico, que as vegetações vão sugando, assimilando em si, absorvendo, n&#x27;uma troncagem monstruosa de figueira.</p>",
+    "<p id=\"p131\">Chego á igreja, quebrado pelas brutalidades d&#x27;essa queda espiral de oitenta metros. E atraz de mim não ouço mais que a floresta a esbravejar, tomando posse da ruina, e os estalidos da cantaria que rebenta, escarvada pela violencia das raizes que esconjuntam a architectura a punhaladas de ciume. Agarro um facho, em bramidos, delirante d&#x27;um medo que centuplica as minhas ancias de vida livre, em meio dos campos: e ao acaso, entre os cyprestes, pelo claustro, os risos guiam-me: bem depressa descubro uma luz vaga, coando-se por baixo d&#x27;uma porta baixa e carcomida. Dentro ha rumores, leves <em>frou-frous</em> de sêda que se acamam, tinir de pratos... E no phrenesi medonho que me agita, deito os hombros á porta—a porta voa, e uma orgia d&#x27;espectros patenteia-se, n&#x27;uma luz glauca em que as figuras mergulham, confundidas, alongando as roupagens pardacentas. A principio eu não pude destrinçar as lugubres carcassas, uma a uma, mas já a minha vista insiste sobre as fórmas... ha um festim servido sobre a mesa, flôres que se desfazem em poeira; e n&#x27;um brilho d&#x27;enterro as tochas ardem, mostrando á roda esqueletos de monjas, a devorar co&#x27;as mandibulas descarnadas, e cardeaes, marquezas, gentis-homens, que entre si permutam toda a casta de motetes dulcerosos.</p>",
+    "<p id=\"p132\">E mais distante, á luz do fogo que enrubesce na chaminé de pedra armoriada, o senhor arcebispo tange um violão, meneando a calva emquanto a abbadessa ergue os seus vestidos veneraveis, para esboçar o primeiro passo do minuete, acordado nas cordas do instrumento.</p>",
+    "<p id=\"p133\">—Rompe a manhã! grita o creado aos meus ouvidos.</p>",
+    "<p id=\"p134\">Esfrego os olhos.</p>",
+    "<p id=\"p135\">A nevoa esfarrapa chuveiros na montanha. É dia claro. Uma caleça nova nos aguarda. E o sineiro da abbadia? A gente sempre sonha cada asneira!(Voltar ao Conteúdo)</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "O SINEIRO DE SANTA-AGATHA"
+    }
+  ],
+  "paragraphCount": 136,
+  "wordCount": 8039,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "22622",
+    "url": "https://www.gutenberg.org/cache/epub/22622/pg22622-images.html#page071",
+    "edition": "Aves Migradoras, Lisboa, Livraria Clássica Editora, 1922.",
+    "transcriptionCredits": "Ricardo F. Diogo, Christine P. Travers e theOnline Distributed Proofreading Team / Ricardo F. Diogo, Christine P. Travers e Online Distributed Proofreading Team"
+  },
+  "description": "O Sineiro de Santa-Agatha, de Fialho de Almeida. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "O Sineiro de Santa-Agatha, de Fialho de Almeida. Leitura online, PDF e EPUB.",
+  "pdfPages": 32,
+  "downloads": {
+    "pdf": {
+      "filename": "O_Sineiro_De_Santa_Agatha_Fialho_De_Almeida.pdf",
+      "bytes": 1105837,
+      "sha256": "d0ae8ac14dc94377ce19388e7896fecf27b120e84f36c0ac2c1cd6a6dbdac503"
+    },
+    "epub": {
+      "filename": "O_Sineiro_De_Santa_Agatha_Fialho_De_Almeida.epub",
+      "bytes": 874974,
+      "sha256": "c83b05ed194707e2af4a46f59451c4c9b2f9423fa1a058a27201ec03fec67bc2"
+    }
+  }
+}

@@ -1,0 +1,1587 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "o-retrato-de-venus",
+  "title": "O Retrato de Venus",
+  "originalTitle": "O Retrato de Venus",
+  "author": "Almeida Garrett",
+  "language": "pt-PT",
+  "collection": "Poesia",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-o-retrato-de-venus-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-retrato-de-venus-20261210/",
+  "titlePage": {
+    "title": "O Retrato de Venus",
+    "author": "Almeida Garrett",
+    "collection": "Poesia",
+    "genre": "Poesia",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": ""
+  },
+  "technical": [
+    "<b>O Retrato de Venus · Almeida Garrett</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Poesia.",
+    "Edição-fonte: O retrato de Venus e estudos de historia litterária, 3.ª edição, Porto, Ernesto Chardron, 1884.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/69423/pg69423-images.html#O_RETRATO_DE_VENUS2\">Project Gutenberg, eBook n.º 69423</a>.",
+    "Transcrição: Rita Farinha e Online Distributed Proofreading Team.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">O RETRATO DE VENUS</h2>",
+    "<h2 id=\"p1\">ADVERTENCIA</h2>",
+    "<p id=\"p2\"><em>Fui sempre muito pouco amigo de dar satisfações. Porém ésta minha repugnancia não é filha de presumpção, nem de orgulho. De todo o meu coração o digo, e todos os que me conhecem, o sabem. Nascem da persuasão, em que estou, de que a justificação d’uma cousa está na maneira por que essa cousa se faz. E applicando ésta generalidade ás composições litterarias, cada vez me convenço mais que os prologos, prefacios, avisos a leitores, etc. nada fazem, nem fizeram, nem farão nunca ao conceito que da obra se fórma.</em></p>",
+    "<p id=\"p3\"><em>E principio foi este, por que na faxada do meu poema não puz tal ceremonia. Revendo-o porem agora, examinando este</em> Ensaio, <em>e conhecendo-lhe infindos defeitos, que me tinham escapado; sendo-me impossivel emenda-los; resolvo-me a dar</em> satisfação; <em>não para pretender justifica-los, e salvar-me da crítica com subtilezas, e argucias; mas para fazer confissão pública d’elles.</em></p>",
+    "<p id=\"p4\"><em>Se me é licito porem dizer duas palavras em meu abono, direi que tanto o poema, como as notas, e ensaio são da minha infancia poetica; são compostos na idade de dezasette annos. Isto não é impostura: sobejas pessoas ha hi, que m’o viram começar, e acabar então. É certo que desde esse tempo ategora, em que conto quasi vinte e dous, por tres vezes o tenho corrigido; e até submettido á censura de pessoas doutas, e de conhecida philologia, como foi o Excellentissimo Senhor</em> S. Luiz, <em>que me honrou a mim, e a este opusculo com suas correcções. Mas todos estes cuidados não puderam (emquanto a mim) tirar-lhe o vicio do nascimento.</em></p>",
+    "<p id=\"p5\"><em>Eis aqui a minha confissão geral. Os que me absolverem ficar-lhes-hei muito obrigado; os que não quizerem, paciencia; não me mato por isso. Comecei esta obrinha por desenfado: acabei-a por divertimento: publico-a por amor das artes: se me criticarem, rio-me, e não fico mal com ninguem.</em></p>",
+    "<h2 id=\"p6\">O RETRATO DE VENUS<br/>POEMA</h2>",
+    "<p id=\"p7\"><em>.... while it pursues</em><br/> <em>Things unnattempted yet in prose, or rhyme.</em></p>",
+    "<p id=\"p8\">Milt. <em>Parad. loste</em>: book I. V. 15.</p>",
+    "<h2 id=\"p9\">CANTO PRIMEIRO</h2>",
+    "<p id=\"p10\">Doce mãe do universo, ó Natureza,<br/> Alma origem do ser, germe da vida,<br/> Tu, que matizas de verdor mimoso<br/> Na estação do prazer o monte, o prado,<br/> E á voz fagueira de celeste gôso<br/> De multimodos entes reproduzes<br/> A variada existencia, e lh’a prolongas;<br/> Que, no fluido immenso legislando,<br/> Libras sem conto ponderosos mundos,<br/> Que na ellipse invariavel rotam fixos,<br/> Ó alma do universo, ó Natureza,<br/> Teus sacros penetraes em vôo ardido<br/> Busco, rasgo-lhe o véo, prescruto, e vejo<br/> Insondaveis mysterios: puro, e simples<br/> Nunca ouvidas canções na lyra entôo.<br/> Nua d’enfeites vãos a face amena<br/> Tu volve ao mundo, que te ignora errado.<br/> Qual és, qual foste, qual te apura os mimos<br/> A arte engenhosa, tu lhe amostra e ensina.</p>",
+    "<p id=\"p11\">Como é dado aos mortaes bellezas tuas<br/> C’o divino pincel, co’as magas tintas<br/> Estremar com primor, colher-lhe o bejo,<br/> Sem donosas ficções meu canto ensine.</p>",
+    "<p id=\"p12\">Ficções!... E aureas ficções desdenha o sabio?<br/> A douta, a mestra antiguidade o diga.<br/> Não; fabula gentil, volve a meus versos;<br/> Orna-me a lyra c’os festões de rosas,<br/> Que ás margens colhes da Castalia pura:<br/> Flores, que outr’ora de Epicuro ao vate<br/> C’o austero assumpto lhe entrançaste amenas,<br/> Essas no canto me desparze agora.</p>",
+    "<p id=\"p13\">Venus, Venus gentil! Mais doce, e meigo<br/> Soa este nome, ó Natureza augusta.<br/> Amores, graças, revoae-lhe emtorno,<br/> Cingi-lhe a zona, que enfeitiça os olhos;<br/> Que inflamma os corações, que as almas rende.<br/> Vem, ó Cypria formosa, oh! vem do Olympo,<br/> Vem c’um mago surrir, c’um terno bejo<br/> Fazer-me vate, endeusar-me a lyra.</p>",
+    "<p id=\"p14\">E quanto pódes c’um surriso, ó Venus!<br/> Jove, que empunhe o temeroso raio;<br/> Neptuno as ondas tempestuoso agite;<br/> Torvo Sumano desenfreie as furias...<br/> Se dos olhos gentis, dos labios meigos<br/> Desprender um surriso a Idalia deusa,<br/> Rendido é Jove, o mar, o Averno, o Olympo.</p>",
+    "<p id=\"p15\">Mas quanto é bello, é grato o vencimento,<br/> Se á dor suave do pungir fagueiro,<br/> Da ferida se encontra amigo balsamo,<br/> E nos olhos da linda vencedora<br/> Do ardimento o perdão brando se accolhe!<br/> Tu, Marte, o dize, o Cyprio moço, o Teucro;<br/> E vós, que ousais na terra imitar numes,<br/> Que do summo prazer rompendo arcanos,<br/> N’um momento gosais da eternidade.</p>",
+    "<p id=\"p16\">Emquanto nas lidadas officinas,<br/> Forjando o raio vingador dos numes,<br/> Vive o coxo marido sem receios,<br/> Ja deslembrado da traidora rede;<br/> Do Cynireo mancebo entre os abraços,<br/> Jaz a espôsa gentil ennamorada.<br/> Nas languidas pupillas lhe transluze<br/> O prazer divinal, que a opprime, e anceia;<br/> Nos inflammados bejos, nas caricias,<br/> No palpitar do seio voluptuoso,<br/> No lascivo apertar dos braços niveos,<br/> Nos olhos, em que a luz quasi se extingue,<br/> Na interrompida voz, que balbucia,<br/> Nos derradeiros ais, que desfalecem...<br/> Quem do prazer não reconhece a deusa<br/> No excesso do prazer quasi espirando?<br/> Surri-lhe ao lado o filho de travesso,<br/> E d’entre o myrtho as candidas pombinhas<br/> C’o estremecido arrulho a dona imitam.</p>",
+    "<p id=\"p17\">Ah! se o gôsto supremo a um deus não peja,<br/> Porquê mesquinhas leis nos vedam barbaras<br/> Tam suave pecar, doce delicto,<br/> Antes virtude, que natura ensina!<br/> Dest’arte as breves horas decorriam<br/> Aos alheados, férvidos amantes;<br/> E vezes tres rotára o disco argenteo<br/> Trivia gentil, semque no Olympo, ou Lemnos<br/> A espôsa de Vulcano apparecesse.<br/> Ja na etherea mansão vagos juizos<br/> Maliciosos forma a inveja, a intriga;<br/> E surriso maligno ás deusas todas,<br/> Do marido infeliz excita o fado.</p>",
+    "<p id=\"p18\">Em zelosa vingança affana e freme<br/> O despeitoso Marte; corre, voa,<br/> E em busca da infiel vagueia o mundo.<br/> Coxeando o segue o malfadado espôso,<br/> Dos antigos errores esquecido:<br/> Tal é, paixão zelosa, o teu imperio!</p>",
+    "<p id=\"p19\">Eis do somno d’amor espavoridos,<br/> Os dous amantes c’o ruido accordam.<br/> De pavor esmorece o joven timido;<br/> Por elle anceia a carinhosa amante,<br/> Descuidosa de si; geme, soluça.<br/> E do amado na dor, sua dor recresce.<br/> Que fará?... vacillante... Adonis... Marte...<br/> O espôso... Ideias, que alma lhe confundem!<br/> Com o amante ficar, morrer com elle?<br/> Defender com seu peito o peito amado?<br/> E salval-o é possivel d’esta sorte?<br/> Deixa-lo?... Fera ideia!... Ir as suspeitas<br/> Dos numes dissipar com sua presença?<br/> Que! deixa-lo! o seu bem! Venus a Adonis!<br/> Tanto não póde a mesma divindade.</p>",
+    "<p id=\"p20\">Mas este só lhe resta unico meio:<br/> É forçoso: comsigo ao carro o sobe;<br/> Voa a Paphos, e ás Graças lisongeiras<br/> O precioso pinhor saudosa entrega,<br/> Que n’um basto rosal mimoso o guardem,<br/> Velem sempre por elle, té que aos deuses<br/> Se esvaeça o furor. Subito ao Olympo,<br/> Composto o vulto, serenando os olhos,<br/> N’um momento chegou: mago atractivo<br/> Que lhe spira dos labios, das pupillas,<br/> Do todo encantador, odios, suspeitas<br/> Desfaz, esquece em animos divinos:<br/> Tam pouco, ó bellas, persuadir-nos, custa!</p>",
+    "<p id=\"p21\">Arde voltar ao suspirado asylo;<br/> Mas teme a vejam desconfiados olhos;<br/> E em tanto Adonis geme, e o seu tormento<br/> Mais que o proprio penar lhe punge n’alma.<br/> Disenhos volve... Alfim um lhe suscita<br/> Novo a mente engenhosa: ei-lo abraçado.</p>",
+    "<p id=\"p22\">Jaz muito alem do tormentorio cabo,<br/> (Sempiterno brasão da Lusa gloria)<br/> Em não sabido mar, jamais sulcado,<br/> Ilha aprazivel, deliciosa, e breve.<br/> A mão dos homens destruidora, e barbara,<br/> Mimos da creação não lhe estragára.<br/> A seu grado crescia o bosque, a selva;<br/> Vecejava sem leis o prado ameno;<br/> D’alvas pedrinhas pelo leito amigo<br/> Se espreguiçava o crystalino arroio,<br/> Sem temer que impia dextra ouse perversa,<br/> No brando curso interromper-lhe as aguas.<br/> Prêsas não gemem fugitivas Nayas,<br/> Nem Dryades gentis feridas choram:<br/> Sem arte a natureza era inda a mesma.<br/> No mais escuro do copado bosque<br/> Ternas suspiram maviosas rôlas;<br/> E em mais alegres sons, prazer mais ledo,<br/> A meiga ave d’amor no arrulho exprime.<br/> Outro vivente algum a aura fagueira<br/> Não ousa respirar. Silencio eterno<br/> Impera na soidão, dobra-lhe encantos.</p>",
+    "<p id=\"p23\">Tam suave mansão nem mesmo os numes<br/> No ceo conhecem. Da ternura a deusa,<br/> Só Venus sabe do recanto ameno.<br/> Tu, do universo creador principio,<br/> Venus! oh mãe d’amor, oh mãe de tudo!<br/> Que amor é tudo, que só tu com elle,<br/> Ambos creastes e regeis o mundo,<br/> Que a natureza sois, ou ella é vossa:<br/> Cypria, Cypria gentil, pódes acaso<br/> Ignorar uma só das obras tuas?</p>",
+    "<p id=\"p24\">«Mãe, (lhe diz, entre alegre e malicioso,<br/> Mas compassivo, o filho), «nessa ignota<br/> «Ilha do Indico mar...»—Um doce bejo<br/> O concelho pagou.—Subito parte.<br/> Lá chega; e nova se difunde a vida<br/> Na solitaria estancia; em novos germes<br/> O deleite, o prazer renascem, pulam.</p>",
+    "<p id=\"p25\">Quam doces d’antemão gosou delicias<br/> A mui fagueira deusa! O sitio ameno<br/> Extasiada contempla. «Oh! quam ditosos<br/> (Clamou) «seremos! Ignorado, occulto,<br/> Ó doce amante, viverás sem medo.<br/> Aqui, no seio da ventura e gôso,<br/> Nos meus braços...» Parou suspensa, e geme:<br/> Cruel lembrança lhe assomou na mente;<br/> Agros deveres, perfidas suspeitas,<br/> Quantas vezes do amante hão de aparta-la!<br/> Suspira: as rosas do prazer se esvaem<br/> Das lindas faces niveas. Pensativa,<br/> Melancolica, e triste... (Eis fausto agouro!)<br/> Estremecido arrulho alvas pombinhas<br/> Deram á sestra mão. Ah! sim: é elle:<br/> Amor, apoz a mãe, veio ajuda-la.</p>",
+    "<p id=\"p26\">«Filho (co’a voz lhe diz, que impera em Jove,<br/> Que tam suave rege a natureza),<br/> «Tu me feriste; não accuso o golpe:<br/> Amo, adoro esse ferro, que me punge,<br/> Que na chaga, que abriu, doçura entorna;<br/> Só quero, só te peço (que não peja<br/> De implorar-te soccorro a mãe ferida)<br/> Derradeira mercê: oh! deixa um pouco<br/> D’humanos corações facil conquista:<br/> Cesse qualquer amor quando ama Venus.<br/> A culta Europa rapido discorre,<br/> E a progenie d’Apollo, almos, divinos,<br/> Os pintores me traze aqui n’um ponto.</p>",
+    "<p id=\"p27\">Pasmou c’o rôgo inesperado o numen:<br/> A causa inquire. «Ah! não: (lhe torna a deusa)<br/> Não cumpre ainda revelar-t’a, ó filho;<br/> Cubra o véo do mysterio o doce intento.»</p>",
+    "<p id=\"p28\">Mal disse: e o raio mais veloz não rue<br/> Da rubra dextra do Tonante irado,<br/> Do que a tuba dos candidos amores<br/> Á voz da deusa fende os ares liquidos.<br/> Quaes voam de Minerva ao sabio clima,<br/> Hoje torpe, e servil c’o bruto imperio:<br/> Quaes á augusta senhora do universo;<br/> Senhora, emquanto Roma era inda Roma:<br/> Quaes ao paiz do mysterioso Etrusco:<br/> Á formosa Bolonha, á gran Veneza;<br/> Grande emquanto reinou sobre o Oceano:<br/> Quaes á suberba Gallia, á Iberia, a Lysia;<br/> Que de Lysia tambem, tam cara ás musas,<br/> Da poesia a rival, a irman tem filhos.</p>",
+    "<p id=\"p29\">De toda a parte a obedecer contentes<br/> Correm ao mando de Cyprina bella,<br/> Da natura em despeito, homens creadores,<br/> Prometheus, que á materia informe e bruta<br/> C’o divino pincel dão fórma, e vida;<br/> Erguem da campa gerações extinctas;<br/> Plantam copados, que enfloream, bosques;<br/> Co’a viva historia os homens eternisam;<br/> E, fitando no ceo audazes vistas,<br/> Aos pasmados sentidos apresentam<br/> Visivel, sem rebuço a divindade.</p>",
+    "<p id=\"p30\">Da fertil em prodigios, d’alta Grecia<br/> O pae d’arte divina, Apelles marcha,<br/> Thimante, Zeuxis, e Parrhasio, e quantos<br/> A culta Grecia, a deliciosa Roma<br/> Famosos produziu em sec’los d’ouro.<br/> Cimabúe famoso apoz caminha,<br/> Que as esfriadas cinzas animando<br/> Do engenho, do talento, o faxo vívido<br/> Fez na Europa brilhar, e abriu de novo<br/> O caminho gentil da natureza<br/> Do barbaro furor fechado, ha muito.</p>",
+    "<p id=\"p31\">Aos golpes crebros, incessantes, duros<br/> Da ferrea mão do avaro despotismo,<br/> Sem fôrças, sem vigor jazia, ha muito,<br/> A misera Bysancio. Em surda guerra<br/> Fallaz superstição d’infames bonzos,<br/> Fanatismo cruel, bifronte, e iniquo,<br/> Hypocrisia vil, perfida e dobre,<br/> Ruina infausta lhe apressava, e morte.<br/> Ávidos sorvos de Roman cubiça,<br/> Da Latina ambição, riquezas, pompa<br/> Roubado haviam insaciaveis, féros<br/> De Constantino á côrte. Espessa nuvem<br/> De negros vicios, de perversos crimes<br/> Pousou medonha sobre os tristes netos<br/> Degenerados, vis d’um povo illustre.<br/> Crestadas, sêcas pelo sôpro ardente<br/> Da tyrannia atroz definham, morrem<br/> Apesinhadas as virtudes candidas;<br/> Ao cûmulo chegou desdita, opprobrio<br/> Dos fados teus, ó Grecia. Eis ante as portas<br/> Da famosa cidade, audaz, suberbo<br/> Musulmano feroz, Mahomet se ostenta.<br/> Monstros, que o sangue do mesquinho povo<br/> Impios bebestes, ah! tremei, que é elle:<br/> Austero açoite das celestes iras<br/> Sobre vós descarrega a mão divina.<br/> Bonzos, no centro aos claustros profanados<br/> Embalde a frente d’horridas maldades<br/> Carregada escondeis: lá vai, lá chega;<br/> Sobre as aras d’um deus, a um deus, que ousastes,<br/> Incençando-o, offender, lá vos immola.</p>",
+    "<p id=\"p32\">Artes, sciencias, a guarida extrema,<br/> Perdeste’-a em fim: voltai, fugí; que Hesperia<br/> Os carinhosos braços vos estende.<br/> Ei-las: oh! folga, venturosa Europa.<br/> Lá cai a pouco e pouco em terra o throno<br/> Da barbara ignorancia: as trevas do êrro<br/> Vai accossando da verdade o faxo.</p>",
+    "<p id=\"p33\">Arte divina, magica pintura,<br/> Foragida tambem, thesouros, mimos<br/> Vens espalhar na mui ditosa Italia.<br/> Italia! oh! folga: Raphaeis ja pulam.</p>",
+    "<p id=\"p34\">FIM DO CANTO PRIMEIRO</p>",
+    "<h2 id=\"p35\">CANTO SEGUNDO</h2>",
+    "<p id=\"p36\">Mas eis, distinctos esquadrões formando,<br/> As escholas assomam; reina entre ellas<br/> Vivaz emulação, que gera os sabios:<br/> Vão-lhe na frente os affamados chefes,<br/> Que a patria honraram c’o pincel divino.</p>",
+    "<p id=\"p37\">No bello antigo modelando as graças,<br/> Que em mais sabio pincel, mais bellas surgem,<br/> A frente airosa sobre erguendo ás outras,<br/> Vem tribu excelsa dos Romãos pintores.<br/> Deram-lhe o grau supremo ardua sciencia<br/> Das attitudes, d’expressão, verdade,<br/> De audaz composição, nobre elegancia,<br/> O correcto desenho, e puro, e grave,<br/> E quanto inspira Apollo ás almas grandes,<br/> Em extasi sublime altas ideias.<br/> É filho seu (que mais sobeja glória!)<br/> Raphael, o divino, o mestre, o numen<br/> Da moderna pintura, eterno brilho,<br/> Que os Apelles offusca, e Roma, e Grecia;<br/> Que, as barreiras transpondo á natureza,<br/> Olhou de face a face a divindade,<br/> E as glórias do Thabôr fez ver ao Tybre,<br/> E aos d’arte amantes desejar com Pedro<br/> Junto ao prodigio habitação ditosa.<a href=\"#p55\">[1]</a></p>",
+    "<p id=\"p38\">Julio o mestre imitou, foi digno d’elle:<br/> Forte, ardida expressão lhe anima os traços,<br/> Que ás proficuas lições dão glória e lustre.</p>",
+    "<p id=\"p39\">Em cêrca aos muros da gentil Parthénope,<br/> Onde aprimora a natureza os mimos,<br/> E a voz do creador soou mais bella,<br/> Onde, entre montes de sulphureas cinzas,<br/> Umas sobre outras, as cidades jazem,<br/> E a rôdo os d’atro fogo horridos rios<br/> A poeticas ficções dão ser terrivel;<br/> Alli, silencio eterno ergueu severo<br/> Religiosa mansão; firmou-lhe as bases<br/> Austera, descarnada penitencia.<br/> Sobre as azas do ingenho, á voz d’um numen,<br/> Vigoroso, expressivo Spanholeto,<br/> Lá foste, e a assomos do pincel terrivel<br/> Em longas vestes surgem, pulam, vivem<br/> Fatidicos anciãos; ás portas velam<br/> Da estancia outr’ora silenciosa, e sancta.<br/> E quando atroz, hypocrita veneno,<br/> Lavrando a furto sob o sacco, e cinza,<br/> Os muros profanou, que ergueu virtude,<br/> Inda no mesto panno afflictos suam;<br/> E a gloria do pintor fulge entre o crime.<a href=\"#p56\">[2]</a></p>",
+    "<p id=\"p40\">Fostes, como elle, heroes da arte divina,<br/> Polidoro gentil, vivaz Fattore,<br/> Saliente Caravaggio, que exprimiste,<br/> Senão bella, fiel a natureza.</p>",
+    "<p id=\"p41\">Nobre, altivo Cortona, quanto vivem<br/> Scenas famosas da nascente Roma!<br/> Nas mães trementes, pallidas filhinhas,<br/> Ve como a mesma dôr redobra encantos!<br/> E o fero aspeito dos Quirinos Martes,<br/> Onde a furto da glória amor scintilla!<br/> Ah! proximo o prazer vai dar ao mundo<br/> Prodigios de valor, extremos d’honra,<br/> Prole Romana... Eis o universo em ferros.<a href=\"#p57\">[3]</a></p>",
+    "<p id=\"p42\">Amavel, terno Sacchi, a ti surriram<br/> Do mago cinto de Erycina as graças;<br/> Meigos, suaves dons te esparzem n’alma,<br/> Que nos quadros gentis reflectem doces.<br/> Belligero Cerquozzi avulta aos olhos<br/> Brandir no panno, lampejar mil ferros,<br/> E aos roucos sons da sanguinosa guerra,<br/> Entre as phalanges baralhadas rôtas,<br/> Entre abysmos d’horror alçar-se a morte.<a href=\"#p58\">[4]</a></p>",
+    "<p id=\"p43\">Quam magos fulgem divinaes, sublimes,<br/> Maratti encantador, facil Giordano,<br/> Mimoso Dolce, e vós, que á nova Roma<br/> Ingenhos tantos, insondaveis, grandes,<br/> Por guerreiros tropheos, suberbos róstros,<br/> Triumphos cem do ovante Capitolio,<br/> Dais, se menos viril, menos heroico,<br/> Ornamento gentil, belleza, encantos.</p>",
+    "<p id=\"p44\">Ja de acurvados reis não brilha o fasto<br/> Da escravidão contentes; não se antolha<br/> Em cada senador um nume, um Jove.<br/> Ja nas praças, nos templos não campeiam<br/> Os despojos do mundo; o Circo, o Fóro,<br/> Prodigios d’arte, da opulencia, e luxo,<br/> Da barbara ignorancia ás mãos cederam.<br/> Cheio de Livio o viajante absorto<br/> Não ve do Capitolio a frente erguida<br/> Torreada avultar com ferros cento,<br/> Não ve povo d’heroes girar-lhe entôrno;<br/> Da inesp’rada mudança pasma, e geme,<br/> E no centro de Roma a Roma busca.<br/> Porem, se amiga mão lhe guia os passos,<br/> Se o Vaticano e mil prodigios nota,<br/> Que do antigo explendor moderam fama;<br/> Então Roma conhece, então venera<br/> Nobres resquicios de gloriosos évos.</p>",
+    "<p id=\"p45\">Taes da moderna Roma os filhos iam<br/> Por travesso menino conduzidos;<br/> E d’altiva belleza ornada a frente,<br/> A magestosa, Florentina eschola<br/> De perto os segue: no atrevido ensejo<br/> Parece disputar-lhe o grau supremo.<br/> Co’a sublime expressão, desenho ardido,<br/> Gigantesca maneira, audaz, mas bella,<br/> Se antolha ennobrecer a natureza.<br/> Brandas graças d’amor, ternura, encantos<br/> Feroz desdenha; só lhe avulta á mente<br/> O nobre, a pompa da ideal grandeza.</p>",
+    "<p id=\"p46\">Não foi sobre o Synai mais formidavel,<br/> Que d’Angelo entre as mãos, Moysés terrivel;<br/> Nem lá no extremo, derradeiro dia<br/> Julgamento final será mais horrido.<br/> C’o deus, que o peito vos perturba, anceia,<br/> Mais pavorosas não rugís, Sibylas.<br/> Da mão nervosa cada traço é raio,<br/> Que espanta os olhos, que deslumbra a mente;<br/> Que enxofrado clarão, medonhas larvas<br/> Em todo o horror do Averno ostenta horrivel;<br/> Que, se um deus pinta, é do castigo o numen,<br/> Que em longa geração pune um só crime,<br/> O deus, que no deserto, entre os relampagos,<br/> Entre o rouco estampido das trombetas,<br/> Pela voz do trovão legisla ao mundo.<br/> Eis, desdobrando hydraulicos segredos,<br/> E as mechanicas leis com sabia dextra<br/> Movendo a seu sabor, á glória sua,<br/> Vinci tam caro aos reis, de o ser tam digno,<br/> Seu correcto, purissimo desenho,<br/> Engenhoso compor o eleva aos astros,<br/> Aos astros, onde fôra em vôo ardido<br/> Os pinceis escolher, buscar as tintas,<br/> Com que d’ultima ceia debuxára<br/> Amor, transportes, mysteriosas scenas.<br/> Ah! gire o teu prodigio o mundo inteiro;<br/> E de grado a razão cede ao mysterio.</p>",
+    "<p id=\"p47\">Côres roubando á natureza, e mimos,<br/> Bello como ella, o inimitavel Porta<br/> Ao gelado silencio de ermo claustro<br/> Chamou das nove irmans o chôro arguto.<br/> Urbino o conheceu; e o sceptro augusto<br/> Curvou ante elle; e, confundindo os raios,<br/> Os dous d’alma pintura astros brilhantes,<br/> Sem negro eclypse, scintillaram juntos.</p>",
+    "<p id=\"p48\">Vens, ó Sarto, apoz elle, ameno, e brando;<br/> Vens, Peruzzi gentil, fertil Pantorma,<br/> Que ao nobre assômo do pincel nervoso,<br/> C’o doce encanto das mimosas tintas<br/> Fizeste a Raphael, a Buonarrotti<br/> D’arte a coroa estremecer na frente.<br/> Sec’los famosos d’Alexandre, e Augusto<br/> Na Italia renovou macio Allori;<br/> E as meigas cores do pincel Lombardo<br/> Quasi Ciogli usurpára ao grão Corregio.</p>",
+    "<p id=\"p49\">Ah! veda a musa, e pequenez do ingenho<br/> Seguir-vos todos, divinaes pintores:<br/> Segura a fama vossa alteia a frente,<br/> E o vate ao longe vos contempla os vôos.</p>",
+    "<p id=\"p50\">Gentil Bolonha, que na Europa barbara<br/> O faxo das sciencias accendeste,<br/> Que o Gothico stupor tiraste ás artes,<br/> E as cinzas da virtude apesinhadas<br/> Por sanctos crimes de sagrados monstros<br/> C’um Benedicto consolaste em Roma,<br/> Eis vem dignos de ti, teus sabios filhos,<br/> Numerosa familia, antiga e nobre,<br/> Que o mel das graças delibando férvida<br/> Em quantas flores produzíra Apollo,<br/> Nobre desenho modelou no antigo,<br/> Á natura usurpou vivaz belleza,<br/> E o mago, o puro dos gentis contornos,<br/> A verdade, a expressão, o rico d’ordem,<br/> E o colorido inimitavel, bello,<br/> Que emparelha com a arte a natureza.</p>",
+    "<p id=\"p51\">Assim brilhou divino o gran Corregio,<br/> Assim Francia gentil, assim Mantegna,<br/> E Bolognese vigoroso, e forte;<br/> E tu, que o terno amor, e seus encantos,<br/> Simplices graças da natura virgem,<br/> Da innocencia infantil o mimo, os jogos,<br/> As singelas beldades exprimiste<br/> No mavioso pincel, mavioso Albano.<br/> Nem deslembre de Guido a fertil mente,<br/> Talento universal, vago, mas bello...</p>",
+    "<p id=\"p52\">C’a expressão de Zampieri ordem, nobreza,<br/> Ve d’Agnese gentil a ardua constancia<br/> Como os p’rigos desdenha, e ve risonha<br/> Ja do ferro do algoz pender-lhe a morte.<br/> Ferino aspeito dos ministros barbaros,<br/> Da augusta religião viril triumpho<br/> Aos engolfados olhos se apresenta,<br/> E, arrebatando o esp’rito a deus, ao vate,<br/> Um prodigio a prodigios amontoa.<br/> Ve Guerccino tambem, que ora nervoso,<br/> Ora sombrio, e fero, e terno outr’ora,<br/> Mas sempre encantador, em cada rasgo<br/> C’um portento de mais a arte enriquece.<br/> Qual vira a Palestina o pae dos crentes<a href=\"#p59\">[5]</a><br/> De fe, de submissão dar nobre exemplo;<br/> Tal vive no pincel, tal inda avulta<br/> Co’as veneraveis cans, e honrado aspeito.<br/> Misero velho! desgraçado infante!<br/> Que! tu mesmo, infeliz! co’a mão paterna<br/> Hasde cortar-lhe o fio á tenra vida,<br/> Unica esp’rança de cançados annos,<br/> De mui doces promessas? Como... ai triste!<br/> Oh! como voltará sem elle á tenda?<br/> Com que olhos fitará maternos olhos?<br/> Com que voz lhe dirá?... Mas parte: e a dextra<br/> Ja, ja quasi... Suspende: um deus o ordena;<br/> Um deus é pae tambem: suspende o crime:<br/> São leis da natureza as leis divinas;<br/> Em premio da tua fe recebe o filho.</p>",
+    "<p id=\"p53\">Ah! se ao nome Lombardo é pouco tanto;<br/> Eis triplice ornamento á patria, ao mundo,<br/> Doutos Caraccis, que o divino ingenho,<br/> Ou co’a dextra gentil ornando a Italia,<br/> Ou dando á juventude almos preceitos<br/> Da arte formosa, perpetuando-a aos évos,<br/> Nova, estremada lhe augmentáram glória.</p>",
+    "<h2 id=\"p54\">NOTAS DE RODAPÉ:</h2>",
+    "<p id=\"p55\"><a href=\"#p37\">[1]</a> A transfiguração de Raphael.</p>",
+    "<p id=\"p56\"><a href=\"#p39\">[2]</a> Quadros dos prophetas por Spanholeto, na Cartucha de Napoles.</p>",
+    "<p id=\"p57\"><a href=\"#p41\">[3]</a> O roubo das Sabinas por Cortona.</p>",
+    "<p id=\"p58\"><a href=\"#p42\">[4]</a> Pintor de batalhas.</p>",
+    "<p id=\"p59\"><a href=\"#p52\">[5]</a> O sacrificio de Isach, quadro famoso de Guerccino.</p>",
+    "<p id=\"p60\">FIM DO CANTO SEGUNDO</p>",
+    "<h2 id=\"p61\">CANTO TERCEIRO</h2>",
+    "<p id=\"p62\">Musa, deixemos a mansão terrestre,<br/> Sobre o infido elemento estende os vôos.<br/> Eis sobre as ondas c’o pincel divino<br/> Maga pintura, legislando ás vagas,<br/> Enfreia as iras de Neptuno indomito.<br/> Ve d’Adria o gôlpho tempestuoso, e fero<br/> Á voz da liberdade agrilhoado.<br/> Surge do seio das domadas aguas<br/> A cidade gentil: pasmou de ve-la,<br/> E corou de vergonha a natureza.<br/> E a mão do creador, ao ver confusos,<br/> Baralhados antigos elementos,<br/> Se ao homem, que os trocou, não dera a vida,<br/> Quasi, quasi um rival temêra nelle.<br/> Alli, fugindo aos clamorosos brados,<br/> Ao jugo, á servidão da tyrannia,<br/> Homens, poucos, mas homens, começaram<br/> Com ância a defender sacros direitos.<br/> Emporio foi depois do rico Oriente,<br/> E do alado leão tremeu gran tempo<br/> O atrevido colosso Mussulmano.<br/> Hoje (ideias de dor, lembrança amarga!)<br/> Da poppa olhando o navegante ao longe:<br/> «Veneza aquella foi»—exclama, e geme;<br/> E segue a esteira das cortadas ondas.</p>",
+    "<p id=\"p63\">Veneza foi: compridas, longas eras<br/> Foi a patria d’heroes, foi mãe de sabios;<br/> E as dadivosas musas lhe outorgaram<br/> Egregios filhos, que o talento, as vidas<br/> Á formosa sciencia consagraram;<br/> Que imitando fieis a natureza,<br/> Olhos seduzem, e deleitam alma,<br/> Que nos toques graciosos, na belleza<br/> Da gentil invenção, doce magia<br/> Do claro-escuro, rico invento d’arte,<br/> Aos mais sabios pinceis não cedem nada.</p>",
+    "<p id=\"p64\">Deusa, acode á avidez, que o vate enleia,<br/> Fere nas cordas da estremada lyra<br/> Dos famosos varões o nome e os dotes:<br/> Dize a Ticiano, dize quaes natura<br/> Lhe entornou dadivosa encantos simples,<br/> Que, ou arte ignoram, ou subtis a escondem;<br/> Ja d’humanas feições transsumpto exacto,<br/> Ja co’as nativas côres exprimindo<br/> No ingenhoso pincel tudo o que existe.</p>",
+    "<p id=\"p65\">Adriades gentís, oh! vinde, as frentes<br/> Coroadas de dor, na campa avara<br/> Humido pranto derramar saudoso!<br/> Ai do triste mancebo! o fado iniquo,<br/> Só por chora-lo, o concedêra ao mundo!<br/> Oh! com quanta expressão, nobre altiveza<br/> Castel-franco brilhou, fulgiu mais que homem!<br/> E tam breve lhe deu a sorte a vida!<br/> E no fuso cruel a Parca dura<br/> Um fio tam gentil fiou tam curto!</p>",
+    "<p id=\"p66\">Oh! suspendei as lagrimas formosas:<br/> Longa carreira os ceos marcaram próvidos<br/> Aos dous Bellinis, venerandos chefes<br/> Da nomeada eschola; á glória vossa<br/> Vivem padrões eternos; Piombo illustre,<br/> Que a fama ousou balancear d’Urbino;<br/> Pordenone inventor, de quem Ticiano<br/> Temeu roubadas as divinas côres;<br/> Completo Palma, a quem mostrou natura<br/> Sempre formoso o variado aspeito;<br/> Animado Bassano verdadeiro;<br/> Fertil, e vivo Tintoreto rapido;<br/> E tu, Paulo gentil, delicias, mimo<br/> Dos voluptuosos olhos da donzella;<br/> (Mui grato enlêvo do insoffrido amante)<br/> Qual Verona folgou com seu Catullo,<br/> Tal comtigo: mil graças, mil encantos<br/> Sem mysterio, sem véo te deu, lhe dera<br/> Nua de pompas vans, a natureza:<br/> Seu renome inda vive; e o teu com elle,<br/> Emque lhe péze á inveja, e seus furores,<br/> Hade eterno brilhar. Assim raivosas,<br/> Frustradas gralhas invejosas grasnam<br/> Á ave olympia de Jove; e entanto os vôos<br/> Ella ao sol remontando, as mofa, e burla.</p>",
+    "<p id=\"p67\">Porem mais longe da rinhosa Hesperia<br/> Voltemos a attenção: ve como em Flandres,<br/> Scena outr’ora infeliz da glória Franca,<br/> Da Cypria deusa demandando a estancia<br/> Vai turba immensa dos rivaes d’Italia.<br/> As graças naturaes, singellas, puras<br/> Á porfia a accompanham: não se enfeita<br/> Por suas mãos a simples natureza:<br/> Em loução desalinho bella, e nua<br/> Mimos lhe outorga, que ella só conhece,<br/> Que a vós é dado só, magos pintores,<br/> Com arte ignota do universo ao resto<br/> No pincel exprimir fiel, divino.<br/> Prodigios fallem de Van-Eick famoso,<br/> Do correcto, vivaz, firme Duréro;<br/> Dize-o por todos; se inda alguem no mundo<br/> Ignora tanto, que te ignore os dotes;<br/> Fertil, brilhante, verdadeiro Rubens.<br/> Rubens! Oh nome! Ó filhas de Memoria,<br/> Vós, que no Pindo entre o verdor mimoso<br/> Lhe bafejastes divinal espirito,<br/> Quando, librado sobre as azas d’ouro<br/> De sublime, elevada allegoria,<br/> Viu, pintou... Ah! fez mais: creou, deu vida<br/> A chymericos entes, vãos, mas bellos,<br/> Que o vivo imaginar lhe debuxara.<br/> Quam doce, e meiga a enternecida Venus<br/> Com suspiros, com ais, com ternos bejos<br/> Tenta a furia applacar, retter nos braços<br/> Gradivo impaciente! Olha do monstro<br/> O torvo gesto, o faxo sanguinoso...<br/> Ella!... a guerra cruel! a horrivel frente<br/> Co’a máscara da glória esconde ao numen,<br/> E o veneno lethal lhe infunde n’alma.<br/> Lá baqueia de Jano o templo augusto;<br/> As artes, as sciencias calca o monstro;<br/> E a d’auradas espigas, rubros pomos<br/> Gentil coroa á agricultura arranca.<br/> Ternura, horror, assolação, belleza<br/> Com portentosa mão juntaste, ó Rubens.<a href=\"#p82\">[6]</a></p>",
+    "<p id=\"p68\">Quam bello é na expressão Vaén correcto!<br/> Hólbein sublime, vigoroso, nobre!<br/> Van-Rin saliente, harmonioso, e doce!<br/> Quam firme é Wanderwérff singello, e puro!<br/> E tu, mimoso Van-Dernér, que em Gnido<br/> Bebeste as graças, possuiste os risos.</p>",
+    "<p id=\"p69\">Ah! ja cançada se me affrouxa a lyra:<br/> Rouca, e sem voz mal associa ás cordas<br/> Difficeis nomes de estremados mestres.<br/> Um por tantos direi; e o nome illustre<br/> Te baste, ó Flandria, a coroar-te a gloria:<br/> O bello, o simples, verdadeiro, e grande,<br/> Do mestre a obra maior, Vandick insigne.</p>",
+    "<p id=\"p70\">Mas, qual ruido, que tumulto, ó musas,<br/> Do Pindo a sacra paz impio disturba?<br/> Quanto vivem!... Que heroes da patria raios!<br/> Armas! guerra! o furor! o sangue! a morte!<br/> Destrôço! horror! assolações! ruinas!<br/> Eis dos Alpes franqueado o gêlo eterno;<br/> Nada resiste: c’o rugido extremo<br/> Baqueia exangue de Pyrene a fera.<br/> Co’a Europeia ruina Africa nuta,<br/> Asia treme; e nas praias de Colombo<br/> A fugitiva liberdade apporta.<br/> A longes terras se accolheu Minerva,<br/> Sem rumo as artes desgrenhadas fogem,<br/> A Roma de Catão, d’Augusto a Roma<br/> Não é de Pio a effeminada côrte;<br/> E em vez d’um Fabio tardador, d’um Quincio,<br/> D’um Bruto, um Manlio; prostituta prole<br/> No deshonrado Capitolio avulta.</p>",
+    "<p id=\"p71\">Quem, bellezas d’Italia, hade amparar-vos?<br/> Quem!... Animos cobrai; volvei sem medo<br/> Artes, sciencias: já no Sena ovante<br/> O proprio vencedor no seio amigo<br/> Vos accolhe, e accarinha, e no alto alcaçar<br/> Augusto solio perenal vos ergue.<br/> No Sena ovante (oh do porvir assombro!)<br/> Em quanto os filhos seus, terror do mundo,<br/> Raios desferem, que o universo atterram;<br/> Renasce mais gentil, vive mais fúlgido<br/> O sec’lo de Luiz; succede á velha,<br/> Á pedante Sorbona, almo Instituto.<br/> Eis novos Raphaeis, arte divina!</p>",
+    "<p id=\"p72\">Não lamentes Poussin, Gallia ditosa,<br/> De Mignard, e Blanchard divinas côres,<br/> De Lebrun a expressão, fieis costumes,<br/> Paizagens de Lorrain, maga ternura<br/> Do voluptuoso, encantador Santerre,<br/> Grandioso stylo do vivaz Subleyras:<br/> Teus modernos heroes excedem tudo;<br/> E ao seio da opulencia amamentados,<br/> Á voz da glória redobrando exforços,<br/> Talvez irão com denodado arrôjo<br/> Do solio d’arte derribar a Italia.</p>",
+    "<p id=\"p73\">Se, entre barbaras mãos gemendo outr’ora,<br/> Devêste a Belisario a vida, ó Roma;<br/> Se das furias crueis d’horrida guerra<br/> O juramento te isentou d’Horacios;<br/> Se quanto foste em gloriosas quadras<br/> A um necessario roubo, á paz, que o segue,<br/> Ao ferro audaz de Romulo devêste;<a href=\"#p83\">[7]</a><br/> Treme d’elles agora, treme, ó Roma;<br/> Que no heroico pincel David illustre<br/> As cinzas lhe animou; marcham por elle<br/> Tua fama a conquistar, roubar teus louros:<br/> De Urbino, e Buonarrotti o throno prostram;<br/> Eis campeia David!—Não longe d’elle<br/> O terno Girodet, suave, e brando,<br/> Que, do Meschacebeu vingando as margens,<br/> C’o vate insigne emparelhou nos vôos,<br/> E na pasmada Europa ergueu d’Americo<br/> As pomposas florestas, e a nobreza,<br/> Ornamento feroz d’um mundo virgem:<br/> Que os encantos d’amor, e os seus furores,<br/> O podêr da virtude, e os seus exforços<br/> Dignos d’elle exprimiu, e fez de novo<br/> Olhos sensiveis afogar em pranto.</p>",
+    "<p id=\"p74\">Eis á voz de Gérard das campas rompem<br/> Extinctas gerações: Saturno as azas<br/> Indignado encolheu, e a prêsa antiga<br/> Viu roubar-lh’a o pincel, quebrar-lhe os éllos<br/> Da impreterivel, perenal cadeia.</p>",
+    "<p id=\"p75\">Ruge fremente o mar, bramindo, e ronca<br/> Nas oucas rocas, nas quebradas fragas<br/> Do tormentorio mar... Lá se ergue ingente,<br/> E immenso troa o colossal gigante.<br/> Treme d’entôrno o mar, e a terra, e o mundo;<br/> E a voz, que os polos com fragor desloca,<br/> Pela primeira vez á gente Lusa<br/> Pallida imprime a sensação do medo.<br/> Só impavido, um só, Vasco lhe arrosta:<br/> Pasma a ousadia d’um mortal a um nume.</p>",
+    "<p id=\"p76\">Oh lagrimas d’Ignez, sangue innocente,<br/> Correi, correi do milagroso panno;<br/> E em lagrimas de sangue o applauso eterno<br/> Aos vates recebei, aos vates ambos.<br/> Oh Gérard! oh Camões! qual mão divina<br/> Vos uniu, vos juntou? Oh! folga, ó patria!<br/> E tu, Sousa immortal, grata homenagem<br/> Recebe eterna da mui grata Elysia.<a href=\"#p84\">[8]</a></p>",
+    "<p id=\"p77\">Ve nas mãos de Guérin qual geme e anceia<br/> Pincel, que hervou na dor, que embebe em pranto,<br/> Que incestos, crimes (de Trezena horrores)<br/> C’o Euripides Francez disputa ainda.<br/> Quem de pavor, de compaixão não gela<br/> Ao ver nas murchas, esmyrradas faces<br/> Da bella ainda, miseranda Phedra<br/> Surgir do panno, que as conter mal póde,<br/> D’um criminoso amor, violencia, e fogo?<a href=\"#p85\">[9]</a></p>",
+    "<p id=\"p78\">Guerreira a mente de Vernet fulmina<br/> Os raios de Mavorte, o horror das armas;<br/> E sobre os quadros de Le-Gros famoso<br/> Os manes folgam de Rollin, Voltaire.</p>",
+    "<p id=\"p79\">Mas tanta glória inda não basta, ó Francos,<br/> Para o completo, universal triumpho:<br/> Que no Ibero pincel inda refulge<br/> O nome de Ribera, o de Murillo,<br/> E duvida d’Albion mosqueada fera,<br/> Vaidosa d’West, conceder-te a palma;<br/> Inda lhes guardam justiçosas musas<br/> No bifido Parnaso um grau distincto.</p>",
+    "<p id=\"p80\">Assim quando no ceu, callada a noute,<br/> Candida brilha sup’rior Diana,<br/> Se com menos fulgor, astros com tudo,<br/> Gentis avultam nitidas estrellas.</p>",
+    "<h2 id=\"p81\">NOTAS DE RODAPÉ:</h2>",
+    "<p id=\"p82\"><a href=\"#p67\">[6]</a> Quadro allegorico da guerra por R.</p>",
+    "<p id=\"p83\"><a href=\"#p73\">[7]</a> Quadros celebres de David.</p>",
+    "<p id=\"p84\"><a href=\"#p76\">[8]</a> Celebres pinturas de Gérard na edição dos Lusiadas pelo Sr. José Maria de Sousa.</p>",
+    "<p id=\"p85\"><a href=\"#p77\">[9]</a> Pinturas de Guérin tiradas de Racine.</p>",
+    "<p id=\"p86\">FIM DO CANTO TERCEIRO</p>",
+    "<h2 id=\"p87\">CANTO QUARTO</h2>",
+    "<p id=\"p88\">Eia! colhamos as cançadas vélas,<br/> Musa: o filhinho da amorosa Venus<br/> Ja pelos ares liquidos se entranha,<br/> E ledo corre co’as donosas tribus<br/> Dos illustres rivaes da natureza.<br/> Da Europa toda ja voaram férvidos<br/> Da voz ennamorada ao som fagueiro,<br/> Só Lysia falta... A minha Lysia, ó Venus!<br/> A patria dos heroes, a mãe dos vates,<br/> A patria de Camões, do teu Filinto!<br/> Onde a voz de Bocage, a voz de Gomes<br/> Sempre em teu nome resoou na lyra!<br/> Onde a teu culto, mais que em Roma, ou Grecia,<br/> Em cada coração se eleva um templo!<br/> Lysia, de Venus esqueceram filhos!<br/> Ah! volve os olhos immortaes, divinos,<br/> Aos seculos remotos; ve no Tejo<br/> Como entre as sombras da ignorancia Gothica<br/> Brilham nas trevas Lusitanas tintas;<br/> Ve do gran Manoel na épocha d’ouro<br/> Sobre as bellas irmans como se eleva<br/> A divinal pintura; ve mais perto,<br/> Em quanto geme c’o ferrenho jugo<br/> A flor, a augusta das nações princeza,<br/> Erguer das ruinas sobranceira a frente;<br/> E alfim nas quadras que marcara o fado<br/> Ao brio Lusitano extremo exforço;<br/> Calcando a juba de Leões gryfanhos,<br/> Parando ás Aguias remontados voos,<br/> Como á porfia sobre o Tejo e Douro<br/> Apelles mil e mil revivem, fulgem;<br/> Brilha o Luso pincel... Ah! se aura amiga<br/> Continúa a soprar... Não; ferrea pésa<br/> A mão do despotismo, opprime, esmaga,<br/> Destroe renovos das mimosas artes.</p>",
+    "<p id=\"p89\">Mas qual ouço confuso borborinho!<br/> E sois vós! Ah! perdoa, alma Erycina:<br/> O teu povo fiel tu bem conheces;<br/> Nem chama-lo cumpria: é-lhe sagrada,<br/> Inviolavel lei um teu desejo.<br/> Ei-lo corre: que luz, que ethereo brilho<br/> De louro e rosas lhe engrinalda as frentes!</p>",
+    "<p id=\"p90\">Olha entre a nevoa de allongados évos,<br/> De atroz barbaridade embrutecidos,<br/> Como Alvaro rebrilha, um Nuno, um Annes,<br/> E do energico Vasco a fertil mente;<br/> E Duarte, e Gomes tam famosos ambos,<br/> Tam caros ao gran rei, Manoel ditoso.<br/> Ve do illustre Resende a mão facunda,<br/> Trocando a penna, que mandara aos évos<br/> Os feitos dignos de perenne historia,<br/> Pelo arguto pincel; o sabio Carlos,<br/> Que ao divino Correggio usurpa as cores;<br/> Dias, que á patria transportara ovante<br/> O mel, e as graças dos famosos mestres;<br/> Harmonioso Christovão, claro Sanches,<br/> Que os monarchas d’Europa inteira vira<br/> D’honras, de bens, accumulá-lo anciosos.</p>",
+    "<p id=\"p91\">Eis sobre as azas de elevado arrojo<br/> Vinga altivo Campello o cume erguido<br/> Dos montes de Judá. La surge, e avulta<br/> No mysterioso panno um deus, um homem.<br/> Pasmou a natureza ao ver confusos<br/> No seio maternal o pae e o filho.<br/> Mago pintor lhe renovou prodigios;<br/> E aos tormentos d’um deus tremeu de novo<br/> A longa serie dos criados mundos.<a href=\"#p117\">[10]</a><br/> Sensiveis corações, vinde espelhar-vos<br/> Nos ternos quadros, que sagrou virtude;<br/> Vinde á sombra do vate, ao seio augusto<br/> Da sancta religião, da mãe caroavel<br/> De humanas afflições verter o pranto:<br/> Vinde; e entre a dor vos surgirão prazeres,<br/> Prazeres do Christão, doçuras d’alma.<br/> Quanta glória Fernando ao sabio mestre,<br/> Quantos louros grangeou! Lopes sublime<br/> Juntou d’Urbino aos expressivos rasgos<br/> A ardideza gentil d’Angelo altivo.<br/> Vasques douto, e regrado os traços mede<br/> No exacto petipé da natureza.<br/> E tu, Leonor, d’entre a nobreza e fasto,<br/> Origens sempre de brutal inercia,<br/> Soubeste ás artes levantar o espirito.</p>",
+    "<p id=\"p92\">Qual do Luso pincel nos fastos vive.<br/> Hollanda creador! Deusas do Pindo,<br/> Eis novo esmêro vosso, invento novo!<br/> Vastos arcanos da pintura se abrem,<br/> Accumulam-se a rodo almos tesouros;<br/> Graças lhe admira o árbitro da Europa,<br/> E na boca dos reis louvores fulgem.<br/> Hollanda venturoso! Ah! de tuas ditas<br/> Taes as menores são: mais déste ás musas,<br/> Mais a ti, ao teu nome, á patria, ao mundo<br/> No filho, o grande filho, a glória nossa,<br/> Mimo ao patrio pincel do numen louro.</p>",
+    "<p id=\"p93\">Cedendo á voz d’um deus, que o chama a nome,<br/> O Cicero Africano erros abjura;<br/> Sancto prelado o omnipotente invoca,<br/> E d’agua exulta candido Agustinho.<br/> Portento d’expressão, viva faisca<br/> Do lume eterno, que lhe ardeu na mente.<br/> Vate!... Ah! não vate: um anjo, um deus te guia,<br/> Move o arguto pincel na sabia dextra.<br/> Do Olympo eis surge a magestade, a pompa;<br/> Olha d’Ambrosio o venerando aspeito,<br/> Os olhos, onde em goso alma trasborda,<br/> D’Agustinho a humildade, e o gesto vívido,<br/> Onde a força transluz d’activa mente,<br/> Da eloquencia viríl, saber profundo.<a href=\"#p118\">[11]</a></p>",
+    "<p id=\"p94\">Pereira natural, severo e forte<br/> O terrivel pincel por entre ruinas,<br/> Entre chammas e horror meneia ardido.<br/> De novo a cinzas reduzida Troia<br/> Por elle foi; por elle Pyrro ingente<br/> C’o faxo assolador vagou por Illion.<br/> Antolha ouvir-se em pavidos lamentos<br/> O confuso ulular da mãe, que espira,<br/> E no extremo bocejo aperta os filhos,<br/> Do pae tremente, que a rugosa face<br/> Entre o seio da filha esconde, e geme,<br/> E quizera morrer no doce amplexo.<br/> O crepitar das estridentes chammas,<br/> O baquear dos templos, dos palacios,<br/> E quantas vozes de terror, d’espanto,<br/> Quantas scenas d’horror cantaram vates<br/> Nas Gregas cordas, Mantuana lyra.<a href=\"#p119\">[12]</a></p>",
+    "<p id=\"p95\">Elementos, cedei-lhe ao mago encanto<br/> Das vozes do pincel! Stridentes rompem<br/> Com ruidoso estampido as cataratas;<br/> Confunde a natureza a essencia, os termos,<br/> Na face do universo impera a morte,<br/> Mysterioso baixel ao longe avulta;<br/> E de novo o castigo formidavel<br/> Os olhos da razão cega d’espanto.<a href=\"#p120\">[13]</a></p>",
+    "<p id=\"p96\">Olha como apoz elle vem seguindo<br/> Valle expressivo, delicado e grande,<br/> Nobre Gonçalves, entendido e ornado,<br/> Rebello audaz, o Buonarrotti Luso,<br/> E as do patrio pincel divinas Saphos,<br/> Ayalla, e Guadalupe, e Ritte, e Browne,<br/> E Luiza gentil, que os sabios tempos<br/> Ao Porto renovou da Grega Aspasia.</p>",
+    "<p id=\"p97\">Fastoso monumento d’alta Iberia,<br/> Voragem, golphão, que absorveste os rios<br/> Do precioso metal, que a ti correram<br/> Do Chily, e Potozi, das Indias duas,<br/> Soberbo Escurial, onde se aninham,<br/> Sob apparente sacco o vicio, o crime,<br/> Tu de Claudio por mim celebra o nome,<br/> Do Camões da pintura, a quem deveste<br/> De teus ornatos o maior, mais bello.</p>",
+    "<p id=\"p98\">Nem sorva o Lethes de confuso olvido<br/> Victorino engraçado, André mimoso,<br/> Verdadeiro Apparicio, simples Barros,<br/> Vivaz Alexandrino, destro Senna,<br/> Barreto original, brando Oliveira,<br/> E tu, Rocha correcto, ameno e vívido,<br/> Que obscuras scenas da marinha Pathmos,<br/> E o confuso vêdor nos exprimiste.<br/> Olhos em alvo, mysteriosos seguem<br/> Prophetico furor, que o volve e agita.<br/> Na dextra a penna mal segura fórma<br/> Nunca entendidas, enredadas notas.<a href=\"#p121\">[14]</a></p>",
+    "<p id=\"p99\">Terra fertil d’heroes, solo fecundo,<br/> Salve! Eis novo clarão, eis novos louros<br/> Sobre a frente gentil pululam, vivem!<br/> Eis do patrio esplendor eterna gloria,<br/> Raios de Lysia, que a remotas praias,<br/> Do magico pincel nas azas d’Iris<br/> Levaram em triumpho o Tejo e Douro,<br/> Dous Vieiras! Não ousa a minha lyra<br/> Dotes brilhantes numerar nas cordas:<br/> Assaz por meu silencio o dizem, cantam<br/> Lysia, Hesperia, Britania, Europa, o mundo.</p>",
+    "<p id=\"p100\">Dest’arte á voz da meiga Cytherea,<br/> D’amor guiados, sobre as azas do éstro,<br/> Rapidos voam num momento, e chegam:<br/> Pasmam de vêr a face á natureza,<br/> Tam bella e simples qual na infancia ao mundo;<br/> Os bosques entram: no matiz do prado<br/> Vão com delicia apascentando os olhos.</p>",
+    "<p id=\"p101\">Eis outeiro gentil se eleva á dextra;<br/> Sobre elle... Assombro quem já viu, que iguale<br/> Dos illustres varões subito assombro?<br/> Amor, o mesmo amor parou de espanto,<br/> De maravilha subita cortado.<br/> Sobre altas se ergue Doricas columnas<br/> De fino jaspe cupula suberba.<br/> Brilha c’o azul do ceo linda saphira<br/> Nos capiteis, nas bases. Das cornijas<br/> Scintilla em fogo do carbunculo a chamma.<br/> Mimos, riquezas de pomposo fausto,<br/> Quantas com larga mão semeou profusas<br/> Nas entranhas da terra a natureza,<br/> Na vastidão dos mares; tudo aos olhos<br/> Extasiados se ostenta. Riu do encanto,<br/> E a causa do prodigio amor conhece:<br/> Entra; e apoz elle os estremados chefes.</p>",
+    "<p id=\"p102\">Languidamente o braço repousado<br/> Nos hombros niveos do formoso Adonis,<br/> Ei-la ao encontro a deusa da ternura<br/> Lhes sai, e assim lhes falla: «Ésta, que vêdes,<br/> Consagrada ao prazer, mansão ditosa,<br/> Ergueu á minha voz a natureza.<br/> De per si se puliu, lavrou-se o marmor,<br/> E se entalharam gemmas. N’um instante<br/> Meu doce intento completado houvera,<br/> Se o que vós só podeis, dar-lhe eu pudera.<br/> Frio, e sem vida não me falla ao peito,<br/> Não falla ao coração todo esse esmêro.<br/> Oh! cortai-lhe a mudez, dai-lhe existencia,<br/> E c’o mago pincel tornai-o á vida.»</p>",
+    "<p id=\"p103\">Disse: e a divina voz do ouvido aos peitos<br/> Chammas d’estro, e de ingenho accende aos vates;<br/> E em breve espaço divinaes assomos<br/> D’aqui, d’alli se apinham. Clio alteia<br/> Com portentosa mão contados feitos;<br/> Alem da natureza o vôo erguido<br/> Alça a maga, gentil Alegoria;<br/> Desalinhada, rustica beldade,<br/> Singella, e pura a Paizagem doce<br/> Sem mysterio, sem véo candida ostenta.</p>",
+    "<p id=\"p104\">Ja vida é tudo; satisfeita a deusa<br/> Vai alfim completar os seus intentos;<br/> E c’um meigo surrir, c’um doce agrado,<br/> Que vale tanto, que enamora tudo,<br/> Assim lhes falla a carinhosa Venus:<br/> «Vinde, ó filhos; que um nome tam suave<br/> Vossos dotes merecem; vinde: e a empresa,<br/> Que na mente revolvo, effeituai-me.<br/> Não mando, peço... (Ah! d’uma bella o rogo<br/> Quanto mais vale, que uma lei d’um nume!)<br/> Retratai-me, ó pintores.» Nisto a deusa<br/> O mimoso sendal, ja pouco avaro<br/> Do thesouro, despiu. Quantas bellezas,<br/> Que divinos encantos não descobrem,<br/> Não pesquizam, não vem avidos olhos!<br/> Sonhos da phantasia, ah! não sois nada!<br/> Guindado imaginar, ideal belleza,<br/> É frouxo o vôo, limitado o arrôjo;<br/> Não tenteis franquear mysterios tantos.</p>",
+    "<p id=\"p105\">Cai das mãos o pincel, sem que o percebam,<br/> Aos pintores na vista embevecidos;<br/> No Olympo os deuses, ignorando a causa,<br/> De insolito prazer sentem banhar-se.<br/> A natureza inteira revolveu-se;<br/> Sonhada Pythagorica harmonia<br/> Nas espheras soôu mais branda e doce.<br/> Aos entes todos pelas veias lavra<br/> O incentivo do gosto: gemem ternas,<br/> Que ha pouco uivaram, pelo bosque as feras;<br/> Arrulharam d’amor meigas pombinhas;<br/> Correu á esposa o nadador salgado;<br/> E nos olhos da amante leu ditoso<br/> O constante amador perdão á culpa;<br/> Á doce culpa tam querida e bella!</p>",
+    "<p id=\"p106\">Ah! muitas vezes não descubras, Venus,<br/> Magos encantos; ou verás que em breve<br/> Á força de prazer se extingue o mundo.</p>",
+    "<p id=\"p107\">Ja do extasi accordada um pouco a turba<br/> Dos vates se prepara ao doce emprego.</p>",
+    "<p id=\"p108\">Tintas fornece amor, pinceis as graças;<br/> E eis no panno avultando a pouco e pouco<br/> Assomos divinaes!... É ella... é Venus!<br/> Eis a fórma gentil do corpo airoso<br/> Salta, deslisa o fundo apavonado;<br/> Roseos descurvam, se arredondam braços;<br/> Ondeiam n’alva frente as tranças d’ebano;<br/> Doce brilham d’amor os olhos meigos,<br/> Os meigos olhos, que prazer scintillam,<br/> Que o facho accendem dos desejos soffregos,<br/> E contra o debil resistir do pejo<br/> Do atrevido mancebo a audacia imploram.<br/> Nas lindas faces purpureia a rosa,<br/> Que insensivel esvai na côr de neve;<br/> Surri nos labios o delirio, o encanto,<br/> Que importuna razão tam doce affasta,<br/> Que ávidos bejos, deliciosos, ternos,<br/> Annuncios de prazer, mutuam fervidos.<br/> Despontam no alvo, crystallino collo<br/> Os arcanos d’amor, que anceiam d’elle,<br/> Que a furto ousaste, mui ditoso Anchises,<br/> Nas trevas do prazer palpar ardido;<br/> Formosos pomos, que ao pastor Idalio<br/> Pelo tam cubiçado outr’ora déste...<br/> Déste; que bem o sei: (não te envergonhes)<br/> Era pobre o pastor, e os seus thesouros<br/> Juno lhe franqueou, seus mimos Pallas:<br/> Sem troca tam gentil tu não vencêras.</p>",
+    "<p id=\"p109\">Mas quanto voa nas mui sabias dextras<br/> O divino pincel! Que eburneas fórmas<br/> Voluptuosas surgir das tintas vejo!<br/> Que exactas, lindas proporções esbeltas!<br/> Que norma tam gentil as regra, as mede!</p>",
+    "<p id=\"p110\">Ja, por milagre de Cyprina, é prompta<br/> N’um momento a grande obra. Ei-los de novo<br/> Á vista do retrato absortos, raptos,<br/> E, novos Pygmaliões, por elle anceiam.</p>",
+    "<p id=\"p111\">De transportada a deusa ao doce amante<br/> Nas mãos a entrega; e: «Esta (lhe diz) conserva<br/> Copia fiel da tua amada Venus.<br/> Com ella, ausente, ó caro, te consola,<br/> Quando longe de ti me retiverem<br/> Crueis deveres, perfidas suspeitas.»<br/> Admira o joven a belleza, as graças<br/> Do mimoso traslado; beja, e rega<br/> Com lagrimas d’amor qual um, qual outra.</p>",
+    "<p id=\"p112\">Co’elle, em quanto viveu, sempre abraçado<br/> As poucas horas, que ficava ausente,<br/> Mitigava a saudade: e quando a morte<br/> O mancebo infeliz roubou sem pejo,<br/> No templo a deusa o collocou de Paphos,<br/> E longas eras recebeu d’amantes<br/> Ternas off’rendas, amorosos votos.</p>",
+    "<p id=\"p113\">Alli, quando natura se empenhára<br/> Em dar-te ao mundo, carinhosa Annalia,<br/> Um e um copiou meigos encantos,<br/> Que, ó minha Venus, te compõe, te adornam.<br/> Alli, olhos no quadro, os teus formosos<br/> Estremada rasgou; alli as faces<br/> De neve, e rosas coloriu divinas;<br/> Alli risonha boca, onde contino<br/> Foi aninhar-se amor, te abriu mimosa;<br/> Alli o collo d’alabastro puro;<br/> Os lacteos pomos, que devoram bejos<br/> Do faminto amador; lisas columnas,<br/> Que sustentam avaras mil segredos;<br/> Segredos, que... Perdoa: eis-me calado.</p>",
+    "<p id=\"p114\">Volve a meus versos, compassiva amante,<br/> Benignos olhos: para ti voando,<br/> Da critica mordaz censuras fogem:<br/> Se accolheres o rude offertamento,<br/> Serão meus versos, como tu, divinos.</p>",
+    "<p id=\"p115\">FIM DO ULTIMO CANTO</p>",
+    "<h2 id=\"p116\">NOTAS DE RODAPÉ:</h2>",
+    "<p id=\"p117\"><a href=\"#p91\">[10]</a> Quadros da paixão de Ch. por Campello.</p>",
+    "<p id=\"p118\"><a href=\"#p93\">[11]</a> Quadro do baptismo de S. Agustinho.</p>",
+    "<p id=\"p119\"><a href=\"#p94\">[12]</a> Quadro da destruição de Troia.</p>",
+    "<p id=\"p120\"><a href=\"#p95\">[13]</a> Quadro do diluvio.</p>",
+    "<p id=\"p121\"><a href=\"#p98\">[14]</a> Quadro de S. João, escrevendo o Apocalypse.</p>",
+    "<h2 id=\"p122\">NOTAS</h2>",
+    "<h2 id=\"p123\">Notas ao canto primeiro</h2>",
+    "<p id=\"p124\">«<em>Alma origem do ser, germe da vida.</em>»</p>",
+    "<p id=\"p125\">..... Per te quoniam genus omne animantum<br/> Concipitur, visitque exortum lumina solis;<br/> ......................................<br/> ....... tibi suaves dedala tellus<br/> Summittit flores.</p>",
+    "<p id=\"p126\">Lucret. <em>de rer. nat.</em> Lib. I.</p>",
+    "<p id=\"p127\">«<em>Que na ellipse invariavel rotam fixos.</em>»</p>",
+    "<p id=\"p128\">Todos sabem, que tal é a orbita, que todos os planetas descrevem.</p>",
+    "<p id=\"p129\">«<em>Qual és, qual foste, qual te appura os mimos</em><br/><em> A arte engenhosa.</em>»</p>",
+    "<p id=\"p130\">Artes repertæ sunt, docente natura.</p>",
+    "<p id=\"p131\">Cic. <em>de leg.</em> Lib. I, 8.</p>",
+    "<p id=\"p132\">«<em>Como é dado aos mortaes bellezas tuas.</em>»</p>",
+    "<p id=\"p133\">Platão, fallando da musica, diz: (<em>De republ.</em>) que se não deve conceituar pelo prazer, nem preferir a que não tem outro objecto, senão o prazer; mas a que em si contiver a similhança da <em>bella natureza</em>. Esta sentença é perfeitamente applicavel á pintura. E tal é d’ha muito a opinião de todos os rhetoricos e philologos. (Vid. Aristot., Le Batteux, Laharpe, Lemercier, etc.) Não nos enganemos porém com esta—<em>natureza bella</em>.—Nem só aquillo que tem <em>bellas</em> e lindas fórmas, é <em>bello</em>; e nem tudo aquillo, que as tem, o é. Boileau o declara manifestamente, e o prova:</p>",
+    "<p id=\"p134\">Il n’est point de serpent, ni de monstre odieux,<br/> Qui, par l’art imité, ne puisse plaire aux yeux.<br/> D’un pinceau délicat l’artifice agréable<br/> Du plus affreux objet fait un objet aimable.</p>",
+    "<p id=\"p135\">Boileau: <em>Art. Poet.</em> Chant 3.</p>",
+    "<p id=\"p136\">«<em>A mestra, a sabia antiguidade o diga.</em>»</p>",
+    "<p id=\"p137\">Quid virtus, et quid sapientia possint<br/> Utile proposuit nobis exemplar.</p>",
+    "<p id=\"p138\">Horat. <em>Ep.</em> II, L. I.</p>",
+    "<p id=\"p139\">......... Fabularum cur sit inventum genus,<br/> Brevi docebo. Servitus obnoxia... etc.</p>",
+    "<p id=\"p140\">Phoedr. Lib. III, prolog.</p>",
+    "<p id=\"p141\">«<em>Não: fabula gentil, volve a meus versos.</em>»</p>",
+    "<p id=\"p142\">......... Et, s’il est vrai, que la fable autrefois<br/> Sut á tes fiers accents mêler sa douce voix;<br/> Si sa main délicate orna ta tête altière;<br/> Si son ombre embellit les traits de ta lumière,<br/> Avec moi sur tes pas permets-lui de marcher.<br/> Pour orner tes attraits, et non pour les cacher.</p>",
+    "<p id=\"p143\">Voltaire: <em>Henr.</em> Chant I.</p>",
+    "<p id=\"p144\">Cosia egro fanciul porgiamo aspersi<br/> Di soave licor gl’orli del vaso, etc.</p>",
+    "<p id=\"p145\">Tasso: <em>Gerusalem</em> Canto I, stanz. 3.</p>",
+    "<p id=\"p146\">«<em>....... O Cyprio moço, o Teucro.</em>»</p>",
+    "<p id=\"p147\">Adonis, filho de Cyniras, rei do Chypre (<em>Cyprum</em>) Anchises, Troiano etc.</p>",
+    "<p id=\"p148\">Achises conjugio Veneris dignate superbo.</p>",
+    "<p id=\"p149\">Virg. <em>A En.</em> Lib. 2.</p>",
+    "<p id=\"p150\">«<em>Em quanto nas lidadas officinas.M</em>»</p>",
+    "<p id=\"p151\">Retumbam nas <em>lidadas officinas</em><br/> Echos gostosos das nascentes almas,<br/> Que novos corpos a habitar caminham.</p>",
+    "<p id=\"p152\">Filint. Elys. <em>Ode a Venus</em> (Tom. 5).</p>",
+    "<p id=\"p153\">«<em>C’o estremecido arrulho a dona imitam.</em>»</p>",
+    "<p id=\"p154\">Presentem ja no <em>estremecido arrulho</em><br/> Os propinquos prazeres.</p>",
+    "<p id=\"p155\">Filint. Elys. ibid.</p>",
+    "<p id=\"p156\">«<em>Porque mesquinhas leis nos vedam barbaras</em><br/><em> Tam suave pecar......</em>»</p>",
+    "<p id=\"p157\">Si il peccar è si dolce,<br/> E’l non peccar si necessario; ò troppo<br/> Imperfetta natura,<br/> Che repugni ala legge!<br/> O troppo dura legge,<br/> Che la natura offendi!</p>",
+    "<p id=\"p158\">Guarini: <em>past fld.</em></p>",
+    "<p id=\"p159\">Se este crime é tam doce,<br/> Se tanto fugir delle é necessario;<br/> Imperfeita parece a natureza,<br/> Que fraca á lei repugna,<br/> Ou lei muito severa,<br/> Que a natureza offende.</p>",
+    "<p id=\"p160\"><em>Traducç. de</em> Thom. Joaq. Gonzaga.</p>",
+    "<p id=\"p161\">«<em>E do amado na dor, sua dor recresce.</em>»</p>",
+    "<p id=\"p162\">Che l’esempio del dolore<br/> È un stimolo maggiore,<br/> Che richiama a sospirar.</p>",
+    "<p id=\"p163\">Metastaz: <em>Artass.</em> atto I.</p>",
+    "<p id=\"p164\">«<em>Dos antigos errores esquecido.</em>»</p>",
+    "<p id=\"p165\">Errores é usado por Camões no sentido de—<em>longas, e desvairadas viagens</em>—; Ferreira porem, e outros classicos de igual nota o tomaram na mesma accepção, em que aqui se toma.</p>",
+    "<p id=\"p166\">«<em>Com o amante fugir, morrer com elle?</em>»</p>",
+    "<p id=\"p167\">Uma deusa não póde morrer: me diz ja algum critico, muito contente do quinau. Assim é, Sr. critico; mas no delirio das paixões quem se lembra da sua natureza?—Uma deusa com paixões!—Os deuses da mythologia, os numes dos Gregos, e Romanos não são o mesmo que o deus do philosopho (digno de tal nome) que, satisfeito de reconhecer a existencia d’um ente supremo, pára, onde se lhe acabam as forças, nem prosegue em investigações, onde se lhe apaga a luz da fraca razão; nem empresta á desconhecida causa das causas os habitos, as paixões, a fórma, e toda a natureza da fragil e apoucada humanidade. O orgulho de se occultar a si proprio a sua fraqueza, e de abaixar até á sua mesquinhez a idea de deus, por não poder subir até á altura d’ella, nasce da nossa vaidade, da nossa ignorancia e da nossa miseria. Por isso os theologos desbocadamente nos pintam, e nos querem fazer crer em um deus vingativo, irado, e capaz em fim de todos os crimes e vicios, que elles em sua alma alimentam e nos querem vender por virtudes.</p>",
+    "<p id=\"p168\">«<em>..... Comsigo ao carro o sobe.</em>»</p>",
+    "<p id=\"p169\">Subir é um verbo neutro; mas é este um idiotismo bem notavel da nossa lingua, usar de taes verbos com força activa, como o fazem os nossos classicos a cada passo.</p>",
+    "<p id=\"p170\">«<em>Que lhe spira dos labios, das pupillas.</em>»</p>",
+    "<p id=\"p171\">Aquelle não sei que,<br/> Que <em>spira</em> não sei como,<br/> Que invisivel sahindo, a vista o vê.</p>",
+    "<p id=\"p172\">Camões: <em>Ode 6</em>.</p>",
+    "<p id=\"p173\"><em>Spirem</em> suaves cheiros<br/> De que se encha este ar todo.</p>",
+    "<p id=\"p174\">Ferr. <em>Castr.</em> act.</p>",
+    "<p id=\"p175\">«<em>Arde voltar ao suspirado asylo.</em>»</p>",
+    "<p id=\"p176\">... Jamdudum errumpere nubem<br/> <em>Ardebant</em>.</p>",
+    "<p id=\"p177\">Virgil. <em>AEneid.</em> L. I. v. 580.</p>",
+    "<p id=\"p178\">«<em>Disenhos volve...........</em>»</p>",
+    "<p id=\"p179\">Esta palavra mui portugueza e antiga (embora de origem estrangeira) não é gallicismo; exprime bem o—<em>dessein</em>—francez, e tem por si a auctoridade d’um escriptor bem notavel e bem antigo, qual é Damião de Goes. (v. Chron. de D. Man. part. I, cap. 4, e <em>passim</em>).</p>",
+    "<p id=\"p180\">«<em>Que tam suave rege a natureza.</em>»</p>",
+    "<p id=\"p181\">......... Omnis natura animantium<br/> Te sequitur cupide.</p>",
+    "<p id=\"p182\">Lucret. Lib. I. v. 15.</p>",
+    "<p id=\"p183\">«<em>Mal disse; e o raio mais veloz não rue.</em>»</p>",
+    "<p id=\"p184\">Este verbo muito adoptado por Filinto Elysio, e pelo erudito traductor da lyrica de Horacio, Antonio Ribeiro dos Santos; e cujos compostos, e derivados ja tinhamos (<em>correr</em>, <em>decorrer</em> etc.) tem todas as qualidades necessarias para a sua naturalisação.</p>",
+    "<p id=\"p185\">«<em>Da rubra dextra do Tonante irado.</em>»</p>",
+    "<p id=\"p186\">........ <em>Et rubente</em><br/> Dextra sacras jaculatus arces<br/> Terruit urbem.</p>",
+    "<p id=\"p187\">Horat. <em>Od</em>. 2, Lib. I.</p>",
+    "<p id=\"p188\">«<em>Á voz da deusa fende os ares liquidos.</em>»</p>",
+    "<p id=\"p189\">......... Per liquidum aethera:</p>",
+    "<p id=\"p190\">Virg. <em>AEn.</em> Lib. I.</p>",
+    "<p id=\"p191\">«<em>Quaes ao paiz do mysterioso Etrusco.</em>»</p>",
+    "<p id=\"p192\">Florença na Toscana, ou antiga Etruria, dita <em>mysteriosa</em> em razão dos seus áugures.</p>",
+    "<p id=\"p193\">«<em>Á formosa Bolonha...</em>»</p>",
+    "<p id=\"p194\">De Bolonha conta Ganganeli (ou antes Carracioli) nas suas cartas, que um Portuguez, encantado de sua belleza, exclamara: «Não se devia mostrar senão ao domingo.»</p>",
+    "<p id=\"p195\">«<em>E fitando no ceo audazes vistas.</em>»</p>",
+    "<p id=\"p196\">Coelum ipsum petimus stultitia</p>",
+    "<p id=\"p197\">Horat. Lib. II, Od.</p>",
+    "<p id=\"p198\">«<em>Aos golpes crebros, incessantes, duros.</em>»</p>",
+    "<p id=\"p199\">O imperio Grego acabou em 1448 pela morte do ultimo Constantino, e entrada de Mahomet II em Constantinopola, a cujos muros se limitava, ha muito, o vasto imperio Grego e Romano. Os horrores desta tomada de Cp., a immensidade de familias que fugiram para a Italia, e principalmente para Veneza, Genova e Florença, o adiantamento, que este successo causou ás sciencias e artes do occidente; são cousas sabidas de todo o mundo. (Vid. Anquétil: Précis de l’hist. univers. tom. 4, pag. 249, etc. e Chateaubriand: Génie du Christ. part. 3, liv. I).</p>",
+    "<h2 id=\"p200\">Notas ao canto segundo</h2>",
+    "<p id=\"p201\">«<em>Vão-lhe na frente os affamados chefes.</em>»</p>",
+    "<p id=\"p202\">Aquelles sam sós homens que se affamam.</p>",
+    "<p id=\"p203\">Ferreir. <em>Cart.</em> 6, Liv. I.</p>",
+    "<p id=\"p204\">«<em>No bello antigo modelando as graças.</em>»</p>",
+    "<p id=\"p205\">O verbo <em>modelar</em> está geralmente adoptado mas que não seja antigo. Assim como de <em>molde</em> se fez, e deduziu <em>moldar</em>; de <em>modelo</em> se póde derivar <em>modelar</em>.</p>",
+    "<p id=\"p206\">«<em>Vem tribu excelsa de Romãos pintores.</em>»</p>",
+    "<p id=\"p207\">Gregos, <em>Romãos</em>, e toda a outra gente.</p>",
+    "<p id=\"p208\">Ferreir. <em>Cart. 3</em>, Liv. I.</p>",
+    "<p id=\"p209\">«<em>E quanto inspira Apollo:......</em>»</p>",
+    "<p id=\"p210\">O fito que neste poema levei, foi simplesmente celebrar os louvores da pintura, e de seus principaes mestres. Sou apaixonado amador desta sublime poesia; contento-me de admirar; mas nunca dei a menor lapizada. A leitura, a observação curiosa, e exacta do pouco, que tenho visto, me deram os limitados conhecimentos, que em tam comprida materia possuo. Ideias vastas, ainda mesmo na historia só da pintura, apenas poderão ser o fructo de longos estudos, que a minha pouca idade, e mais sérias, mas que ennojosas occupações prohibem. Declaro pois que, se êrro encontrarem os professores, mui grata e grande mercê me farão de me avisar; e conhecerão pela minha docilidade na emenda a pouca presumpção do auctor.</p>",
+    "<p id=\"p211\">«<em>E aos d’arte amantes desejar com Pedro</em><br/><em> Junto ao prodigio....</em>»</p>",
+    "<p id=\"p212\">Faciamus hic tria tabernacula.</p>",
+    "<p id=\"p213\">Matth. <em>Evang.</em></p>",
+    "<p id=\"p214\">«<em>Em cêrca aos muros da gentil Parthénope.</em>»</p>",
+    "<p id=\"p215\">Napoles, assim ditta antigamente de Parthénope, uma das sereias, que se enchêram de desesperação por não poder vencer Ulysses com o seu canto. Junto ao tumulo desta simideusa ou nympha se edificou uma cidade, que della tomou nome. Destruida ésta, se tornou em seu mesmo logar a edificar outra nova, dita Napoles (<em>Neapolis</em>—Νεαπὸλις—cidade nova) nome que inda hoje conserva.</p>",
+    "<p id=\"p216\">«<em>Umas sobre outras as cidades jazem.</em>»</p>",
+    "<p id=\"p217\">Pelos fins do seculo passado se descubriram nas visinhanças do Vesuvio as antigas cidades de Herculano e Pompeia. A cidade de Portici está quasi situada sobre a antiga Pompeia, que, assim como o Herculano, fôra submergida em uma explosão do Vesuvio.</p>",
+    "<p id=\"p218\">«<em>E a rôdo os d’atro fogo horridos rios.</em>»</p>",
+    "<p id=\"p219\">Nas grandes irrupções do Vesuvio corre do alto da montanha um, como rio, de fogo, que dá uma imagem das fingidas torrentes do sonhado Averno.—Virgilio, que de certo dos volcões de Napoles houve a idea do seu <em>Phlegetonte</em>, situou por aquelles logares os seus—<em>Plutonia regna</em>.—(Vid. Stael na <em>Corin</em>.)</p>",
+    "<p id=\"p220\">«<em>Inda no mesto panno afflictos súam.</em>»</p>",
+    "<p id=\"p221\">....... Sudant in marmore mœsto.</p>",
+    "<p id=\"p222\">Sili. <em>Ial.</em> Lib. I.</p>",
+    "<p id=\"p223\">«<em>Saliente Caravaggio, que exprimiste.</em>»</p>",
+    "<p id=\"p224\"><em>Saliente</em>; porque as figuras de seus quadros tem um ar de relêvo, que engana. É necessaria metonymia, de que uso muitas vezes para caracterizar os pintores, segundo suas mais distinctas qualidades.</p>",
+    "<p id=\"p225\">«<em>Ja de accurvados reis não brilha o fasto.</em>»</p>",
+    "<p id=\"p226\">O simples nome de Roma basta para fazer nascer uma infinidade de ideias grandes e de magestade. Todos os pensamentos sublimes, que a imaginação póde crear, todas as sérias reflexões, que póde suscitar a razão, todas as memorias augustas, que a virtude e a humanidade podem fazer nascer, occorrem e borbulham associadamente na alma do homem pensador com a simples ideia de Roma. O exfôrço dos Horacios, a castidade das Lucrecias, a integridade dos Brutos e Catões, o patriotismo dos Fabios e Scevolas, a magnanimidade e valor dos Scipiões, a eloquencia dos Ciceros, o saber dos Plinios, a liberalidade dos Augustos, a grandeza dos Trajannos, a humanidade dos Titos, tudo se recorda com a memoria illustre da cidade por excellencia.</p>",
+    "<p id=\"p227\">Imagine-se um homem cheio de toda a magnificencia destas ideias, possuido de respeito e veneração, ao entrar em Roma.—Ruinas, sepulcros, templos derrocados, estradas solitarias, ruas desertas... são os miseraveis objectos, que lhe ferem os olhos, mui de longe preparados para admirar a senhora do universo. De espaço a espaço descobre (é verdade) um templo magnifico, um grande palacio; mas breve se desvanece este vislumbre de grandeza, e subito se esvai a nascente esperança de encontrar a Roma de Augusto. Estes palacios, estes templos, que se elevam do meio das choupanas (habitação da indigencia e da fome) carregados d’ornatos, de sobejo embellezados, serão acaso aquelles esmeros de architetura grande e magestosa, suberba e varonil dos edificios Latinos? Poderá algum d’elles similhar-se ao <em>Fóro</em>, ao <em>Palacio</em>, ao <em>Amphitheatro</em>? Descubrir-se-ha n’alguma d’estas modernas praças o menor vestigio dos <em>Rostros</em>? O Capitolio, o terrivel, o venerando Capitolio, onde se julgava dos destinos das nações, onde os reis curvavam os sceptros, e depunham os diademas; d’onde sahiam os irrevogaveis e tremendos decretos, que dispunham da sorte dos povos, e legislavam ao universo, que é feito d’elle?—O solicito viajante ainda o descobre; o seu <em>cicerone</em> (guia) ainda lhe mostra o logar d’elle.—E será este?—Differente estrada conduz ao cimo do monte; o palacio do <em>senador</em>, alguns restos de quebradas estatuas, de desfigurados relevos são todas as riquezas, todos os tropheos, todos os despojos, que ornam o antigo alcaçar do mundo.</p>",
+    "<p id=\"p228\">Confuso, humilhado, o viajante não se atreve ja a encarar nenhum edificio.—«Os habitantes ao menos (diz elle) talvez conservem alguma cousa ainda de Romanos. Tantas virtudes, tanta grandeza não podiam extinguir-se de todo.»—Um bando de miseraveis, uma plebe indigente, vil e sem costumes, são os successores do povo rei; uma côrte effeminada, e entregue aos deleites do ocio occupa o logar dos Brutos e Catões; declamadores sem gôsto, com affectadas e guindadas phrases (que ou não entendem ou não crem) fazem retenir aquelle mesmo ar, que ouviu os eloquentes e numerosos sons de Cicero e Marco Antonio; assucarados trovadores infectam com os seus—<em>concetti</em>—a degradada lyra de Virgilio e Horacio; os Scipiões, os Emilios, os grandes generaes, as invenciveis tropas da triumphante republica são substituidas por um bando de assoldados Suissos, cujas grandes proesas e valor, cujos guerreiros exforços são o fazer a guarda do papa. Em vez do augusto e venerando senado, um ajuntamento d’homens ambiciosos, insaciaveis d’ouro, regem despoticamente; não os direitos das nações, e deveres dos reis e povos pelas invariaveis leis da justiça, como os antigos <em>conscriptos</em>; mas o corpo invalido da igreja por elles arruinada e depravada, levando simplesmente o fito em pescar para a barca do humilde S. Pedro as riquezas das nações com o sagrado anzol das indulgencias, reliquias e breves.—«Roma! oh Roma! (exclamará o contristado viajante) tu ja não existes; a tua liberdade expirou em Catão, e tu com ella! A liberdade te conservava as virtudes, que, mais que tuas façanhas, te constituiram no imperio do orbe. Perdeste-a; e desde então caminhaste sempre com gigantescos passos ao abysmo de miseria e vileza, em que jazes sepultada para eterno exemplo do universo.</p>",
+    "<p id=\"p229\">E com effeito, tal é a sorte de quasi todas as nações! Florecem, reinam em quanto a liberdade, ou a larva della subsiste; apenas se eleva a tyrannia, cai de rôjo com a liberdade o amor das virtudes; a servidão embrutece o homem; a sociedade se muda em um rebanho de escravos; e a miseria succede á opulencia. Assim cahiu Roma, assim Sparta, assim Hollanda, assim tantas outras. Que exemplos para os tyrannos, e que terrivel escarmento para os povos! Miseraveis despotas, embreve estendereis o sceptro de ferro sobre montões de ruinas. Os Vandalos, os Godos, os Arabes não se acabaram ainda; e vós os chamais com tanta ancia!<a href=\"#p231\">[15]</a></p>",
+    "<h2 id=\"p230\">NOTAS DE RODAPÉ:</h2>",
+    "<p id=\"p231\"><a href=\"#p229\">[15]</a> É facil de vêr que esta nota foi escripta antes do dia 24 d’Agosto. Felizmente ja se podem tratar estes assumptos com menos atrabilis.</p>",
+    "<h2 id=\"p232\">Notas ao canto terceiro</h2>",
+    "<p id=\"p233\">«<em>Enfrea as iras de Neptuno indomito.</em>»</p>",
+    "<p id=\"p234\">Imperio premit, et vinclis, et carcere frœnat.</p>",
+    "<p id=\"p235\">Virg. <em>AEn.</em> Lib. I, v. 54.</p>",
+    "<p id=\"p236\">«<em>Ve d’Adria o golpho tempestuoso e fero.</em>»</p>",
+    "<p id=\"p237\">É o golpho de Veneza, antigamente chamado de Adria, ou Adriatico, d’uma cidade d’este nome.</p>",
+    "<p id=\"p238\">«<em>Alli, fugindo aos clamorosos brados.</em>»</p>",
+    "<p id=\"p239\">No meio do seculo V, foram destruidas por Attila, rei dos Hunos, as cidades de Aquilea, Altino, Concordia, Opitergo e Padua, todas visinhas ao golpho, então chamado Adriatico. Os habitantes destas cidades, fugindo ao furor irresistivel, e cruel ferocidade dos barbaros, se foram refugiar nas pequenas e desertas ilhotas do mar Adriatico, e fundaram assim o começo de Veneza. (Vid. <em>Anquétil, Millot, e la Istoria de Vinegia per ***</em>)</p>",
+    "<p id=\"p240\">«<em>Emporio foi depois do rico oriente.</em>»</p>",
+    "<p id=\"p241\"><em>Antes que ha India fosse descuberta pelos Portuguezes, ha mayor parte da especiaria, droga, e pedraria se vazava pelo mar roxo, donde ya ter á cidade Dalexandria, e dalli ha compravão hos Venezianos, que a espalhaavão pela Europa.</em></p>",
+    "<p id=\"p242\">Castanheda Lib. I, cap. 1.</p>",
+    "<p id=\"p243\">«<em>E do alado Leão tremeu gran tempo.</em>»</p>",
+    "<p id=\"p244\">Um leão com azas era o timbre, ou armas da republica, ou senhoria de Veneza.</p>",
+    "<p id=\"p245\">«<em>E segue a esteira das cortadas ondas.</em>»</p>",
+    "<p id=\"p246\"><em>Esteira</em>, ou <em>esteiro</em>, que assim, e indifferentemente escrevem e usam os nossos classicos, é aquelle sulco, que os navios vão fazendo e deixando depoz si nas aguas, e que bom espaço se conserva depois. Maior é talvez o numero das pessoas que sabem a simplicissima razão physica deste natural phenomeno, do que o das que o nome portuguez lhe conhecem.</p>",
+    "<p id=\"p247\">«<em>Foi a patria d’heroes, foi mãe de sabios.</em>»</p>",
+    "<p id=\"p248\">.......... All’ Adria in seno Un popolo d’eroi s’aduna......</p>",
+    "<p id=\"p249\">Matest. <em>Ezio</em>: atto I.</p>",
+    "<p id=\"p250\">«<em>Adriades gentis, oh! vinde as frentes.</em>»</p>",
+    "<p id=\"p251\">Assim como de <em>Tagus</em> Latino fez Camões <em>Tagides</em>; e outros do Douro—<em>Durius</em>—<em>Duriades</em> etc.; quem me impede a mim, que de <em>Adria</em>, faça <em>Adriades</em>?</p>",
+    "<p id=\"p252\">«<em>Qual Verona folgou com seu Catullo.</em>»</p>",
+    "<p id=\"p253\">.......... Gaudet Verona Catullo, Pelignae dicar gloria gentis ego.</p>",
+    "<p id=\"p254\">Ovid. <em>Trist.</em></p>",
+    "<p id=\"p255\">«......... <em>Mil graças, mil encantos</em><br/><em> Sem mysterio, sem véo te deu, lhe dera.</em>»</p>",
+    "<p id=\"p256\">Assim como Catullo, Paulo Veronese é notado de pouco honesto. Todos sabem a lascivia e voluptuosidade dos versos do primeiro: os quadros do segundo tem uma poesia d’este genero bem mais expressiva.</p>",
+    "<p id=\"p257\">«<em>Em que lhe peze á inveja, e seus furores.</em>»</p>",
+    "<p id=\"p258\">Eu, que apezar da inveja, e seus furores<br/> Aos astros levo o nome Lusitano.</p>",
+    "<p id=\"p259\">Elpin. <em>Nonaer.</em> Od. a Vasc. da Gam.</p>",
+    "<p id=\"p260\"><em>Em que lhe peze</em>, e <em>em que lhe pez</em> são phrases dos melhores classicos: mil exemplos, por um, pudera appresentar; mas citarei o que tenho aqui mais á mão, que é o P. Vieira (<em>Vozes saudosas: voz histor.</em>)</p>",
+    "<p id=\"p261\">«<em>Scena outr’ora infeliz da gloria Franca.</em>»</p>",
+    "<p id=\"p262\">As provincias Flamengas foram um dos principaes theatros das ambiciosas guerras de Luiz XIV com a Hollanda. (Vid. Voltaire <em>Siécl. de Louis XIV</em>).</p>",
+    "<p id=\"p263\">«<em>Lhe bafejastes divinal espirito.</em>»</p>",
+    "<p id=\"p264\">Quasi divino quodam spiritu inflari.</p>",
+    "<p id=\"p265\">Cicer. <em>pro Arch.</em> §. 8.</p>",
+    "<p id=\"p266\">«<em>E o veneno lethal lhe infunde n’alma.</em>»</p>",
+    "<p id=\"p267\">Sic effata, facem juveni conjecit, et atro<br/> Lumine fumantis fixit sub pectore tædas.</p>",
+    "<p id=\"p268\">Virg. <em>AEn.</em> Liv. VIII, v. 56, e seg.</p>",
+    "<p id=\"p269\">«<em>Quam bello é na expressão Vaén correcto.</em>»</p>",
+    "<p id=\"p270\">Porventura não serão os verdadeiros accentos da pronúncia nacional, os que ponho aqui neste e nos outros nomes dos pintores flamengos: puz-lhe os necessarios para o rythmo, que é a minha obrigação; dos outros não sei, pois que ignoro a tal lingua; no que, segundo creio, não perderei nada.</p>",
+    "<p id=\"p271\">«<em>Difficeis nomes d’estremados mestres.</em>»</p>",
+    "<p id=\"p272\">E bem difficeis, com effeito, para accomodar ao verso com os seus—<em>kk</em>—<em>rr</em>—etc.: não são daquelles, de que Horacio diz:</p>",
+    "<p id=\"p273\">Verba loquor socianda chordis.</p>",
+    "<p id=\"p274\">Horat. Lib. II, Od.</p>",
+    "<p id=\"p275\">«<em>Do mestre a obra maior, Wandik insigne.</em>»</p>",
+    "<p id=\"p276\">Voltaire diz algures, fallando de Tasso, que, se é verdade o que vulgarmente se diz, que os Lusiadas, e seu auctor formaram a Gerusalem do primeiro, fôra esta a melhor obra de Camões. Não estou <em>absolutamente</em> por este <em>espirituoso</em> dito de Voltaire; mas com justiça o appliquei a Rubens, e Wandick.</p>",
+    "<p id=\"p277\">«<em>E em vez d’um Fabio tardador</em>......»</p>",
+    "<p id=\"p278\">Assim traduziu Filinto Elys. o <em>Fabius cuntactor</em> dos Latinos. (Vid. Filint. <em>Ode á Liberdade</em>).</p>",
+    "<p id=\"p279\">«......... <em>Ja no Sena ovante</em>.»</p>",
+    "<p id=\"p280\">Sobre a margem feliz do rio <em>ovante</em>,<br/> Donde arrancando omnipotencia aos fados<br/> Impoz tropel d’heroes silencio ao globo.</p>",
+    "<p id=\"p281\">Bocag. <em>Od. a Filint.</em></p>",
+    "<p id=\"p282\">«<em>Que do Meschacebeu vingando as margens.</em>»</p>",
+    "<p id=\"p283\">Este é o verdadeiro nome do célebre rio da Luisiana, na America Septentrional, chamado vulgarmente <em>Mississipi.</em> (Vid. Chateaubriand: <em>Génie du Christ.</em> Part. III, Liv. 5).</p>",
+    "<p id=\"p284\">«<em>C’o Euripides Francez disputa ainda.</em>»</p>",
+    "<p id=\"p285\">Racine bem se póde assim chamar, não somente por suas absolutas e eminentes qualidades; mas pela relativa, e mui particular da similhança dos ingenhos, e feliz imitação de Racine. (Vid. Laharpe: <em>Cours de Littér.</em>; Lemercier: <em>ibid.</em>; e o P. Brumoy no <em>Theatr. dos Gregos</em>).</p>",
+    "<p id=\"p286\">«<em>Ao ver nas murchas, esmyrradas faces.</em>»</p>",
+    "<p id=\"p287\">J’ai langui, j’ai séché dans les feux, dans les larmes.</p>",
+    "<p id=\"p288\">Racin. <em>Phoedr.</em> Act. II.</p>",
+    "<p id=\"p289\">Desfalleci, murchei no ardor, no pranto.</p>",
+    "<p id=\"p290\"><em>Trad. ms. do Sr. H. E.</em></p>",
+    "<p id=\"p291\">«<em>D’um criminoso amor violencia e fogo.</em>»</p>",
+    "<p id=\"p292\">Quand je suis toute en feu, vous n’êtes que de glace.</p>",
+    "<p id=\"p293\">Phoedr. Act. II.</p>",
+    "<p id=\"p294\">«<em>Os manes folgam de Rollin, Voltaire.</em>»</p>",
+    "<p id=\"p295\">Le-Gros é pintor historico; e Rollin e Voltaire foram historiógraphos francezes.</p>",
+    "<h2 id=\"p296\">Notas ao canto quarto</h2>",
+    "<p id=\"p297\">«<em>Onde a voz de Bocage, a voz de Gomes.</em>»</p>",
+    "<p id=\"p298\">Outros quaesquer poetas, e de mais nomeada porventura, pudéra eu citar; mas quiz, quanto em mim era, e o permittia o assumpto e a obra, prestar homenagem a dous ingenhos, que honraram a patria e a lingua; e dos quaes o primeiro depois d’uma fama gigantesca, e maior que seu merecimento, passou a ser enxovalhado por quanto Mevio e Bavio sabe dizer—<em>Traduziu, traduziu, traduziu tudo</em>—como se um traductor como Bocage não fosse um poeta de muito merecimento, e de muito maior, que tantos originalistas de nome (de nome sim; que realmente deus sabe o que é); como se Pope, Dryden, Annibal Caro, João Franco Barreto, e tantos outros illustres traductores não figurassem mais na republica litteraria que tantos <em>epicos modernos</em>... Eu não sou dos apaixonados do privilegio exclusivo, que ha certo tempo obtiveram entre nós as traducções. Uma nação que assim obra por espirito de priguiça, ou menos-preço de si propria, em vez de enriquecer sua litteratura, empobrece-a e perde-a. De J. B. Gomes e da sua Castro tanto mal como bem se tem dito. Não a dou por uma tragedia perfeitamente regular, não a comparo ás grandes peças de Racine e Alfieri; mas sei que tem muitas bellezas, e que n’um theatro tam pobre, como o nosso, é digna de muita e muita estimação. Para criticar a Castro de Gomes é preciso enchugar muitas vezes as lagrimas, que ella excita continuamente.</p>",
+    "<p id=\"p299\">«<em>Calcando a juba dos Leões gryphanhos,</em><br/><em> Parando ás Aguias etc.</em>»</p>",
+    "<p id=\"p300\">Revoluções de 1640 e 1808.</p>",
+    "<p id=\"p301\">«........<em>Ah! se aura amiga</em><br/><em> Continúa a soprar</em>......»</p>",
+    "<p id=\"p302\">Em Roma, assim como na Grecia, se formariam Zeuxis e Apelles, se os Romanos dessem a Fabio as honras, que seus talentos mereciam. Diz Cicero algures nas Questões Tusculanas.</p>",
+    "<p id=\"p303\">«<em>Inviolavel lei um teu desejo.</em>»</p>",
+    "<p id=\"p304\">Nação nenhuma (diz Florian no <em>avant propos de Sancho</em>) possue a arte d’amar, como a portugueza.</p>",
+    "<p id=\"p305\">«<em>Os feitos dignos de perenne historia.</em>»</p>",
+    "<p id=\"p306\">........as cousas...........<br/> Que merecerem ter eterna historia.</p>",
+    "<p id=\"p307\">Camões. <em>Lus.</em> Cant. 7.</p>",
+    "<p id=\"p308\">«<em>Sensiveis corações, vinde espelhar-vos</em>» etc.</p>",
+    "<p id=\"p309\">Vidi sæpius inscriptionis imaginem, et sine lacrymis transire non potui.</p>",
+    "<p id=\"p310\">S. Gregor. II. <em>Concil. Nicen.</em> act. 40.</p>",
+    "<p id=\"p311\">«<em>Prazeres do christão, doçuras d’Alma.</em>»</p>",
+    "<p id=\"p312\">Le nouveau testament change le génie de la peinture. Sans lui rien ôter de sa sublimité, il lui a donné plus de tendresse.</p>",
+    "<p id=\"p313\">Chateaubriand. <em>Gen. du Chr.</em> part. III, Liv. I, cap. 4.</p>",
+    "<p id=\"p314\">«<em>Portento d’expressão, viva faisca</em><br/><em> Do lume eterno...</em>»</p>",
+    "<p id=\"p315\">Les peintres... famille sublime que le souffle de l’esprit ravit au dessus de l’homme.</p>",
+    "<p id=\"p316\">Chateaubriand, ibid.</p>",
+    "<p id=\"p317\">«<em>Fastoso monumento d’alta Iberia.</em>»</p>",
+    "<p id=\"p318\">Resta ainda resolver o grande problema: <em>Se a descuberta da America foi util ou prejudicial á Europa</em>; o qual, emquanto a mim, depende d’outro mais generico: <em>Se as conquistas, principalmente longinquas, podem ser uteis a uma nação</em>. Não me atrevo a resolver nem um nem outro. As theorias falham quasi sempre em politica, bem como em moral. So noto imparcialmente, que a Hespanha foi poderosissima nação antes do XVI seculo; que Portugal, se nos tempos de D. Manoel e João III floreceu, e deu brado na Europa e no mundo; depois não fez mais que luctar contra innumeraveis desgraças: que não tivemos mais um João II; e que as conquistas d’Asia e Egypto deram por terra com o imperio Romano.—Provêm isto das descubertas em si?—Provêm do uso que d’ellas se fez?—Continúa a minha ignorancia.—Os monarchas hespanhoes fundiram no Escurial, e n’outras cousas d’esta ordem, as immensas riquezas das Indias occidentaes, ganhas á custa de tantos crimes, barbaridades, irreligião, fanatismo e sacrilegios de Cortêz e de mil outros. Diminuiu no continente hespanhol a população; não se fez o menor caso da agricultura; o commercio não foi senão passivo; e, depois d’um breve esplendor, a suberba Hespanha cahiu na miseria d’uma nação pobre e falta de tudo, a pezar de toda a sua prata.—E que diremos de nós?—O mesmo, com alguma differença para peior. Todo o homem, que pensa, sabe o que eu poderia dizer neste artigo; como para estes só escrevo, elles me entendem; e eu, com o meu silencio, me poupo ás criticas da ignorancia e da sordida adulação. (<em>É bem facil de ver que ésta nota foi igualmente escripta antes do dia 24 d’Agosto</em>).</p>",
+    "<p id=\"p319\">«<em>Terra fertil d’heroes, solo fecundo,</em><br/><em> Salve!........</em>»</p>",
+    "<p id=\"p320\">Salve magna parens frugum... tellus, Magna virum.</p>",
+    "<p id=\"p321\">Virg. <em>Georg.</em></p>",
+    "<p id=\"p322\">«<em>O mimoso sendal, ja pouco avaro.</em>»</p>",
+    "<p id=\"p323\">O véo dos roxos lirios pouco <em>avaro</em>.</p>",
+    "<p id=\"p324\">Camões <em>Lus.</em> Cant. 9.</p>",
+    "<p id=\"p325\">Diripui tunicam, nec multum rara nocebat.</p>",
+    "<p id=\"p326\">Ovid. <em>Eleg.</em> Lib. I, Eleg. 5.</p>",
+    "<p id=\"p327\">«<em>Que divinos encantos não descobrem</em>» etc.</p>",
+    "<p id=\"p328\">E tuto ciò, che piú la vista alletti.</p>",
+    "<p id=\"p329\">Tasso <em>Gerusal.</em> Canto XV, st. 59.</p>",
+    "<p id=\"p330\">«<em>Sonhada, pythagorica harmonia.</em>»</p>",
+    "<p id=\"p331\">A harmonia das spheras é um dos sonhos de Pythagoras. Póde-se ver a satyra galantissima destas e outras philosophicas extravagancias no celebre poema allemão—<em>Musarion</em>—de Wielland: Canto II.</p>",
+    "<p id=\"p332\">«<em>Arrulharam d’amor meigas pombinhas.</em>»</p>",
+    "<p id=\"p333\">Presentem ja no estremecido <em>arrulho</em><br/> Os propinquos prazeres.</p>",
+    "<p id=\"p334\">Filint. <em>Elys.</em> Ode a Venus. (Tom. 5).</p>",
+    "<p id=\"p335\">«<em>Roseos descurvam, se aredondam braços.</em>»</p>",
+    "<p id=\"p336\">Ν’μος δ’ ὴῥιγυἑια φάυη ροδ οδ άϰλυλος ὴὠτ.</p>",
+    "<p id=\"p337\">Homer, <em>Odyssea</em> B. (Lib. II.)</p>",
+    "<p id=\"p338\">«<em>Ondeiam n’alva frente as tranças d’evano.</em>»</p>",
+    "<p id=\"p339\">Os cabellos e olhos pretos eram os mais estimados dos Romanos—<em>Nigra oculis, nigraque capillis</em>: Horat.—Se é mau gôsto, confesso que o tenho. Quem amar mais os louros, não tem senão dizer:</p>",
+    "<p id=\"p340\">«Ondeiam n’alva frente as tranças d’ouro.»</p>",
+    "<p id=\"p341\">Assim, eu, e o leitor ficamos ambos satisfeitos. De mais, até lhe posso ensinar um texto, com que provar o seu gôsto. É a auctoridade de Petrarca, que não é pêca neste ponto:</p>",
+    "<p id=\"p342\">L’auro, e i topazj al sol sopra la neve<br/> Vincon le bionde chiome presso agli occhi.</p>",
+    "<p id=\"p343\">Petrarca, <em>rim.</em> Part. I. cans. 9.</p>",
+    "<p id=\"p344\">«<em>Déste; que bem o sei........</em>»</p>",
+    "<p id=\"p345\">Assim é de crer piamente; e, comquanto o não digam os DD., eu o penso. O leitor póde ficar pelo que quizer—<em>salva fide</em>—pois estas materias são de mythologia, e não de theologia.</p>",
+    "<p id=\"p346\">«<em>Ja por milagre de Cyprina é prompta.</em>»</p>",
+    "<p id=\"p347\">Manca il parlar; di vivo altro non chiedi.<br/> Ne manca questo ancor, se agli occhi credi.</p>",
+    "<p id=\"p348\">Tass. <em>Gerus.</em> Cant. XVI.</p>",
+    "<p id=\"p349\">«<em>E novos Pygmaliões por elle anceiam.</em>»</p>",
+    "<p id=\"p350\">Pigmalion, quanto lo dar ti dei<br/> Dell’ imagine tua, se mille volte<br/> N’avesti quel, ch’io sol’ una vorrei.</p>",
+    "<p id=\"p351\">Petrarca, <em>rim.</em> Part I, sonett. 58.</p>",
+    "<p id=\"p352\"><em>«Admira o joven a belleza</em>........»</p>",
+    "<p id=\"p353\">Faria, pouco mais ou menos, as mesmas extravagancias com o retrato, que o amante de Julia com o da sua bella.</p>",
+    "<p id=\"p354\">(Vid. <em>Nouvell. Héloï.</em> Part. II, Lett, 22).</p>",
+    "<p id=\"p355\">«<em>Os lacteos pomos.........</em>»</p>",
+    "<p id=\"p356\">Le <em>pome</em> accerbe, e crude...</p>",
+    "<p id=\"p357\">Tass. <em>Gerus.</em> Cant. XVI.</p>",
+    "<p id=\"p358\">«<em>Serão meus versos, como tu, divinos.</em>»</p>",
+    "<p id=\"p359\">Me juvat in grœmio doctæ legisse puellæ,<br/> Auribus et puris dicta probasse mea:<br/> Hæc si contingant.........<br/> .......... Domina judice, tutus ero.</p>",
+    "<p id=\"p360\">Propert. <em>Eleg.</em></p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "footnote"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "O RETRATO DE VENUS"
+    },
+    {
+      "paragraph": 1,
+      "title": "ADVERTENCIA"
+    },
+    {
+      "paragraph": 6,
+      "title": "O RETRATO DE VENUS POEMA"
+    },
+    {
+      "paragraph": 9,
+      "title": "CANTO PRIMEIRO"
+    },
+    {
+      "paragraph": 35,
+      "title": "CANTO SEGUNDO"
+    },
+    {
+      "paragraph": 54,
+      "title": "NOTAS DE RODAPÉ:"
+    },
+    {
+      "paragraph": 61,
+      "title": "CANTO TERCEIRO"
+    },
+    {
+      "paragraph": 81,
+      "title": "NOTAS DE RODAPÉ:"
+    },
+    {
+      "paragraph": 87,
+      "title": "CANTO QUARTO"
+    },
+    {
+      "paragraph": 116,
+      "title": "NOTAS DE RODAPÉ:"
+    },
+    {
+      "paragraph": 122,
+      "title": "NOTAS"
+    },
+    {
+      "paragraph": 123,
+      "title": "Notas ao canto primeiro"
+    },
+    {
+      "paragraph": 200,
+      "title": "Notas ao canto segundo"
+    },
+    {
+      "paragraph": 230,
+      "title": "NOTAS DE RODAPÉ:"
+    },
+    {
+      "paragraph": 232,
+      "title": "Notas ao canto terceiro"
+    },
+    {
+      "paragraph": 296,
+      "title": "Notas ao canto quarto"
+    }
+  ],
+  "paragraphCount": 361,
+  "wordCount": 11440,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "69423",
+    "url": "https://www.gutenberg.org/cache/epub/69423/pg69423-images.html#O_RETRATO_DE_VENUS2",
+    "edition": "O retrato de Venus e estudos de historia litterária, 3.ª edição, Porto, Ernesto Chardron, 1884.",
+    "transcriptionCredits": "Rita Farinha e Online Distributed Proofreading Team"
+  },
+  "description": "O Retrato de Venus, de Almeida Garrett. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "O Retrato de Venus, de Almeida Garrett. Leitura online, PDF e EPUB.",
+  "pdfPages": 63,
+  "downloads": {
+    "pdf": {
+      "filename": "O_Retrato_De_Venus_Almeida_Garrett.pdf",
+      "bytes": 1026789,
+      "sha256": "ad7ed157e308aed56a881b41862a0ee1558e9e967823d519b6d39ddd830823f3"
+    },
+    "epub": {
+      "filename": "O_Retrato_De_Venus_Almeida_Garrett.epub",
+      "bytes": 784189,
+      "sha256": "44c4ab4da6d78746554d115b8a0dcb68e6c08fc3fe0012dcd4c74a7068eb6320"
+    }
+  }
+}

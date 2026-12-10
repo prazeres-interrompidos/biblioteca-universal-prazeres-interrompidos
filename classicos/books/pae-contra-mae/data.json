@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "pae-contra-mae",
+  "title": "Pae contra Mãe",
+  "originalTitle": "Pae contra Mãe",
+  "author": "Machado de Assis",
+  "language": "pt-BR",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-pae-contra-mae-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-pae-contra-mae-20261210/",
+  "titlePage": {
+    "title": "Pae contra Mãe",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "genre": "Conto",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": "Um livro, um conto"
+  },
+  "technical": [
+    "<b>Pae contra Mãe · Machado de Assis</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Contos. Coleção especial «Um livro, um conto».",
+    "Edição-fonte: Reliquias de Casa Velha, Rio de Janeiro e Paris, H. Garnier, 1906.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/67935/pg67935-images.html#Pae_contra_Mae\">Project Gutenberg, eBook n.º 67935</a>.",
+    "Transcrição: Rita Farinha, Alberto Manuel Brandão Simões e Online Distributed Proofreading Team.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">Pae contra Mãe</h2>",
+    "<p id=\"p1\">A escravidão levou comsigo officios e apparelhos, como terá succedido a outras instituições sociaes. Não cito alguns apparelhos senão por se ligarem a certo officio. Um delles era o ferro ao pescoço, outro o ferro ao pé; havia tambem a mascara de folha de Flandres. A mascara fazia perder o vicio da embriaguez aos escravos, por lhes tapar a bocca. Tinha só tres buracos, dous para ver, um para respirar, e era fechada atraz da cabeça por um cadeado. Com o vicio de beber, perdiam a tentação de furtar, porque geralmente era dos vintens do senhor que elles tiravam com que matar a sêde, e ahi ficavam dous peccados extinctos, e a sobriedade e a honestidade certas. Era grotesca tal mascara, mas a ordem social e humana nem sempre se alcança sem o grotesco, e alguma vez o cruel. Os funileiros as tinham penduradas, á venda, na porta das lojas. Mas não cuidemos de mascaras.</p>",
+    "<p id=\"p2\">O ferro ao pescoço era applicado aos escravos fujões. Imaginae uma colleira grossa, com a haste grossa tambem, á direita ou á esquerda, até ao alto da cabeça e fechada atraz com chave. Pesava, naturalmente, mas era menos castigo que signal. Escravo que fugia assim, onde quer que andasse, mostrava um reincidente, e com pouco era pegado.</p>",
+    "<p id=\"p3\">Ha meio seculo, os escravos fugiam com frequencia. Eram muitos, e nem todos gostavam da escravidão. Succedia occasionalmente apanharem pancada, e nem todos gostavam de apanhar pancada. Grande parte era apenas reprehendida; havia alguem de casa que servia de padrinho, e o mesmo dono não era mau; além disso, o sentimento da propriedade moderava a acção, porque dinheiro tambem dóe. A fuga repetia-se, entretanto. Casos houve, ainda que raros, em que o escravo de contrabando, apenas comprado no Vallongo, deitava a correr, sem conhecer as ruas da cidade. Dos que seguiam para casa, não raros, apenas ladinos, pediam ao senhor que lhes marcasse aluguel, e iam ganhal-o fóra, quitandando.</p>",
+    "<p id=\"p4\">Quem perdia um escravo por fuga dava algum dinheiro a quem lh&#x27;o levasse. Punha annuncios nas folhas publicas, com os signaes do fugido, o nome, a roupa, o defeito physico, se o tinha, o bairro por onde andava e a quantia de gratificação. Quando não vinha a quantia, vinha promessa: «gratificar-se-ha generosamente,»—ou «receberá uma boa gratificação.» Muita vez o annuncio trazia em cima ou ao lado uma vinheta, figura de preto, descalço, correndo, vara ao hombro, e na ponta uma trouxa. Protestava-se com todo o rigor da lei contra quem o acoutasse.</p>",
+    "<p id=\"p5\">Ora, pegar escravos fugidos era um officio do tempo. Não seria nobre, mas por ser instrumento da força com que se mantêm a lei e a propriedade, trazia esta outra nobreza implicita das acções reivindicadoras. Ninguem se mettia em tal officio por desfastio ou estudo; a pobreza, a necessidade de uma achega, a inaptidão para outros trabalhos, o acaso, e alguma vez o gosto de servir tambem, ainda que por outra via, davam o impulso ao homem que se sentia bastante rijo para pôr ordem á desordem.</p>",
+    "<p id=\"p6\">Candido Neves,—em familia, Candinho,—é a pessoa a quem se liga a historia de uma fuga, cedeu á pobreza, quando adquiriu o officio de pegar escravos fugidos. Tinha um defeito grave esse homem, não aguentava emprego nem officio, carecia de estabilidade; é o que elle chamava caiporismo. Começou por querer aprender typographia, mas viu cedo que era preciso algum tempo para compôr bem, e ainda assim talvez não ganhasse o bastante; foi o que elle disse a si mesmo. O commercio chamou-lhe a attenção, era carreira boa. Com algum esforço entrou de caixeiro para um armarinho. A obrigação, porém, de attender e servir a todos feria-o na corda do orgulho, e ao cabo de cinco ou seis semanas estava na rua por sua vontade. Fiel de cartorio, continuo de uma repartição annexa ao ministerio do imperio, carteiro e outros empregos foram deixados pouco depois de obtidos.</p>",
+    "<p id=\"p7\">Quando veiu a paixão da moça Clara, não tinha elle mais que dividas, ainda que poucas, porque morava com um primo, entalhador de officio. Depois de varias tentativas para obter emprego, resolveu adoptar o officio do primo, de que aliás já tomára algumas licções. Não lhe custou apanhar outras, mas, querendo aprender depressa, aprendeu mal. Não fazia obras finas nem complicadas, apenas garras para sofás e relevos communs para cadeiras. Queria ter em que trabalhar quando casasse, e o casamento não se demorou muito.</p>",
+    "<p id=\"p8\">Contava trinta annos, Clara vinte e dous. Ella era orphã, morava com uma tia, Monica, e cosia com ella. Não cosia tanto que não namorasse o seu pouco, mas os namorados apenas queriam matar o tempo; não tinham outro empenho. Passavam ás tardes, olhavam muito para ella, ella para elles, até que a noite a fazia recolher para a costura. O que ella notava é que nenhum d&#x27;elles lhe deixava saudades nem lhe accendia desejos. Talvez nem soubesse o nome de muitos. Queria casar, naturalmente. Era, como lhe dizia a tia, um pescar de caniço, a ver se o peixe pegava, mas o peixe passava de longe; algum que parasse, era só para andar á roda da isca, miral-a, cheiral-a, deixal-a e ir a outras.</p>",
+    "<p id=\"p9\">O amor traz sobrescriptos. Quando a moça viu Candido Neves, sentiu que era este o possivel marido, o marido verdadeiro e unico. O encontro deu-se em um baile; tal foi—para lembrar o primeiro officio do namorado,—tal foi a pagina inicial daquelle livro, que tinha de sair mal composto e peior brochado. O casamento fez-se onze mezes depois, e foi a mais bella festa das relações dos noivos. Amigas de Clara, menos por amizade que por inveja, tentaram arredal-a do passo que ia dar. Não negavam a gentileza do noivo, nem o amor que lhe tinha, nem ainda algumas virtudes; diziam que era dado em demasia a patuscadas.</p>",
+    "<p id=\"p10\">—Pois ainda bem, replicava a noiva; ao menos, não caso com defunto.</p>",
+    "<p id=\"p11\">—Não, defunto não; mas é que...</p>",
+    "<p id=\"p12\">Não diziam o que era. Tia Monica, depois do casamento, na casa pobre onde elles se foram abrigar, falou-lhes uma vez nos filhos possiveis. Elles queriam um, um só, embora viesse aggravar a necessidade.</p>",
+    "<p id=\"p13\">—Vocês, se tiverem um filho, morrem de fome, disse a tia á sobrinha.</p>",
+    "<p id=\"p14\">—Nossa Senhora nos dará de comer, acudiu Clara.</p>",
+    "<p id=\"p15\">Tia Monica devia ter-lhes feito a advertencia, ou ameaça, quando elle lhe foi pedir a mão da moça; mas tambem ella era amiga de patuscadas, e o casamento seria uma festa, como foi.</p>",
+    "<p id=\"p16\">A alegria era commum aos tres. O casal ria a proposito de tudo. Os mesmos nomes eram objecto de trocados, Clara, Neves, Candido; não davam que comer, mas davam que rir, e o riso digeria-se sem esforço. Ella cosia agora mais, elle saía a empreitadas de uma cousa e outra; não tinha emprego certo.</p>",
+    "<p id=\"p17\">Nem por isso abriam mão do filho. O filho é que, não sabendo daquelle desejo especifico, deixava-se estar escondido na eternidade. Um dia, porém, deu signal de si a creança; varão ou femea, era o fructo abençoado que viria trazer ao casal a suspirada ventura. Tia Monica ficou desorientada, Candido e Clara riram dos seus sustos.</p>",
+    "<p id=\"p18\">—Deus nos ha de ajudar, titia, insistia a futura mãe.</p>",
+    "<p id=\"p19\">A noticia correu de visinha a visinha. Não houve mais que espreitar a aurora do dia grande. A esposa trabalhava agora com mais vontade, e assim era preciso, uma vez que, além das costuras pagas, tinha de ir fazendo com retalhos o enxoval da creança. Á força de pensar nella, vivia já com ella, media-lhe fraldas, cosia-lhe camisas. A porção era escassa, os intervallos longos. Tia Monica ajudava, é certo, ainda que de má vontade.</p>",
+    "<p id=\"p20\">—Vocês verão a triste vida, suspirava ella.</p>",
+    "<p id=\"p21\">—Mas as outras creanças não nascem tambem? perguntou Clara.</p>",
+    "<p id=\"p22\">—Nascem, e acham sempre alguma cousa certa que comer, ainda que pouco...</p>",
+    "<p id=\"p23\">—Certa como?</p>",
+    "<p id=\"p24\">—Certa, um emprego, um officio, uma occupação, mas em que é que o pae dessa infeliz creatura que ahi vem, gasta o tempo?</p>",
+    "<p id=\"p25\">Candido Neves, logo que soube daquella advertencia, foi ter com a tia, não aspero, mas muito menos manso que de costume, e lhe perguntou se já algum dia deixára de comer.</p>",
+    "<p id=\"p26\">—A senhora ainda não jejuou senão pela semana santa, e isso mesmo quando não quer jantar commigo. Nunca deixámos de ter o nosso bacalhau...</p>",
+    "<p id=\"p27\">—Bem sei, mas somos tres.</p>",
+    "<p id=\"p28\">—Seremos quatro.</p>",
+    "<p id=\"p29\">—Não é a mesma cousa.</p>",
+    "<p id=\"p30\">—Que quer então que eu faça, além do que faço?</p>",
+    "<p id=\"p31\">—Alguma cousa mais certa. Veja o marceneiro da esquina, o homem do armarinho, o typographo que casou sabbado, todos têm um emprego certo... Não fique zangado; não digo que você seja vadio, mas a occupação que escolheu, é vaga. Você passa semanas sem vintem.</p>",
+    "<p id=\"p32\">—Sim, mas lá vem uma noite que compensa tudo, até de sobra. Deus não me abandona, e preto fugido sabe que commigo não brinca; quasi nenhum resiste, muitos entregam-se logo.</p>",
+    "<p id=\"p33\">Tinha gloria nisto, falava da esperança como de capital seguro. Dahi a pouco ria, e fazia rir á tia, que era naturalmente alegre, e previa uma patuscada no baptisado.</p>",
+    "<p id=\"p34\">Candido Neves perdera já o officio de entalhador, como abrira mão de outros muitos, melhores ou peiores. Pegar escravos fugidos trouxe-lhe um encanto novo. Não obrigava a estar longas horas sentado. Só exigia força, olho vivo, paciencia, coragem e um pedaço de corda. Candido Neves lia os annuncios, copiava-os, mettia-os no bolso e saía ás pesquizas. Tinha boa memoria. Fixados os signaes e os costumes de um escravo fugido, gastava pouco tempo em achal-o, segural-o, amarral-o e leval-o. A força era muita, a agilidade tambem. Mais de uma vez, a uma esquina, conversando de cousas remotas, via passar um escravo como os outros, e descobria logo que ia fugido, quem era, o nome, o dono, a casa deste e a gratificação; interrompia a conversa e ia atraz do vicioso. Não o apanhava logo, espreitava logar azado, e de um salto tinha a gratificação nas mãos. Nem sempre saía sem sangue, as unhas e os dentes do outro trabalhavam, mas geralmente elle os vencia sem o menor arranhão.</p>",
+    "<p id=\"p35\">Um dia os lucros entraram a escassear. Os escravos fugidos não vinham já, como d&#x27;antes, metter-se nas mãos de Candido Neves. Havia mãos novas e habeis. Como o negocio crescesse, mais de um desempregado pegou em si e n&#x27;uma corda, foi aos jornaes, copiou annuncios e deitou-se á caçada. No proprio bairro havia mais de um competidor. Quer dizer que as dividas de Candido Neves começaram de subir, sem aquelles pagamentos promptos ou quasi promptos dos primeiros tempos. A vida fez-se difficil e dura. Comia-se fiado e mal; comia-se tarde. O senhorio mandava pelos alugueis.</p>",
+    "<p id=\"p36\">Clara não tinha sequer tempo de remendar a roupa ao marido, tanta era a necessidade de coser para fóra. Tia Monica ajudava a sobrinha, naturalmente. Quando elle chegava á tarde, via-se-lhe pela cara que não trazia vintem. Jantava e saía outra vez, á cata de algum fugido. Já lhe succedia, ainda que raro, enganar-se de pessoa, e pegar em escravo fiel que ia a serviço de seu senhor; tal era a cegueira da necessidade. Certa vez capturou um preto livre; desfez-se em desculpas, mas recebeu grande somma de murros que lhe deram os parentes do homem.</p>",
+    "<p id=\"p37\">—É o que lhe faltava! exclamou tia Monica, ao vel-o entrar, e depois de ouvir narrar o equivoco e suas consequencias. Deixe-se disso, Candinho; procure outra vida, outro emprego.</p>",
+    "<p id=\"p38\">Candido quizera effectivamente fazer outra cousa, não pela razão do conselho, mas por simples gosto de trocar de officio; seria um modo de mudar de pelle ou de pessoa. O peior é que não achava á mão negocio que aprendesse depressa.</p>",
+    "<p id=\"p39\">A natureza ia andando, o feto crescia, até fazer-se pesado á mãe, antes de nascer. Chegou o oitavo mez, mez de angustias e necessidades, menos ainda que o nono, cuja narração dispenso tambem. Melhor é dizer somente os seus effeitos. Não podiam ser mais amargos.</p>",
+    "<p id=\"p40\">—Não, tia Monica! bradou Candinho, recusando um conselho que me custa escrever, quanto mais ao pae ouvil-o. Isso nunca!</p>",
+    "<p id=\"p41\">Foi na ultima semana do derradeiro mez que a tia Monica deu ao casal o conselho de levar a creança que nascesse á Roda dos engeitados. Em verdade, não podia haver palavra mais dura de tolerar a dous jovens paes que espreitavam a creança, para beijal-a, guardal-a, vel-a rir, crescer, engordar, pular... Engeitar quê? engeitar como? Candinho arregalou os olhos para a tia, e acabou dando um murro na mesa de jantar. A mesa, que era velha e desconjuntada, esteve quasi a se desfazer inteiramente. Clara interveiu:</p>",
+    "<p id=\"p42\">—Titia não fala por mal, Candinho.</p>",
+    "<p id=\"p43\">—Por mal? replicou tia Monica. Por mal ou por bem, seja o que fôr, digo que é o melhor que vocês podem fazer. Vocês devem tudo; a carne e o feijão vão faltando. Se não apparecer algum dinheiro, como é que a familia ha de augmentar? E depois, ha tempo; mais tarde, quando o senhor tiver a vida mais segura, os filhos que vierem serão recebidos com o mesmo cuidado que este ou maior. Este será bem criado, sem lhe faltar nada. Pois então a Roda é alguma praia ou monturo? Lá não se mata ninguem, ninguem morre á tôa, emquanto que aqui é certo morrer, se viver á mingua. Enfim...</p>",
+    "<p id=\"p44\">Tia Monica terminou a phrase com um gesto de hombros, deu as costas e foi metter-se na alcova. Tinha já insinuado aquella solução, mas era a primeira vez que o fazia com tal franqueza e calor,—crueldade, se preferes. Clara estendeu a mão ao marido, como a amparar-lhe o animo; Candido Neves fez uma careta, e chamou maluca á tia, em voz baixa. A ternura dos dous foi interrompida por alguem que batia á porta da rua.</p>",
+    "<p id=\"p45\">—Quem é? perguntou o marido.</p>",
+    "<p id=\"p46\">—Sou eu.</p>",
+    "<p id=\"p47\">Era o dono da casa, credor de tres mezes de aluguel, que vinha em pessoa ameaçar o inquilino. Este quiz que elle entrasse.</p>",
+    "<p id=\"p48\">—Não é preciso...</p>",
+    "<p id=\"p49\">—Faça favor.</p>",
+    "<p id=\"p50\">O credor entrou e recusou sentar-se; deitou os olhos á mobilia para ver se daria algo á penhora; achou que pouco. Vinha receber os alugueis vencidos, não podia esperar mais; se dentro de cinco dias não fosse pago, pol-o-hia na rua. Não havia trabalhado para regalo dos outros. Ao vel-o, ninguem diria que era proprietario; mas a palavra suppria o que faltava ao gesto, e o pobre Candido Neves preferiu calar a retorquir. Fez uma inclinação de promessa e supplica ao mesmo tempo. O dono da casa não cedeu mais.</p>",
+    "<p id=\"p51\">—Cinco dias ou rua! repetiu, mettendo a mão no ferrolho da porta e saindo.</p>",
+    "<p id=\"p52\">Candinho saiu por outro lado. Nesses lances não chegava nunca ao desespero, contava com algum emprestimo, não sabia como nem onde, mas contava. Demais, recorreu aos annuncios. Achou varios, alguns já velhos, mas em vão os buscava desde muito. Gastou algumas horas sem proveito, e tornou para casa. Ao fim de quatro dias, não achou recursos; lançou mão de empenhos, foi a pessoas amigas do proprietario, não alcançando mais que a ordem de mudança.</p>",
+    "<p id=\"p53\">A situação era aguda. Não achavam casa, nem contavam com pessoa que lhes emprestasse alguma; era ir para a rua. Não contavam com a tia. Tia Monica teve arte de alcançar aposento para os tres em casa de uma senhora velha e rica, que lhe prometteu emprestar os quartos baixos da casa, ao fundo da cocheira, para os lados de um pateo. Teve ainda a arte maior de não dizer nada aos dous, para que Candido Neves, no desespero da crise, começasse por engeitar o filho e acabasse alcançando algum meio seguro e regular de obter dinheiro; emendar a vida, em summa. Ouvia as queixas de Clara, sem as repetir, é certo, mas sem as consolar. No dia em que fossem obrigados a deixar a casa, fal-os-hia espantar com a noticia do obsequio e iriam dormir melhor do que cuidassem.</p>",
+    "<p id=\"p54\">Assim succedeu. Postos fóra da casa, passaram ao aposento de favor, e dous dias depois nasceu a creança. A alegria do pae foi enorme, e a tristeza tambem. Tia Monica insistiu em dar a creança á Roda. «Se você não a quer levar, deixe isso commigo; eu vou á rua dos Barbonos.» Candido Neves pediu que não, que esperasse, que elle mesmo a levaria. Notae que era um menino, e que ambos os paes desejavam justamente este sexo. Mal lhe deram algum leite; mas, como chovesse á noite, assentou o pae leval-o á Roda na noite seguinte.</p>",
+    "<p id=\"p55\">Naquella reviu todas as suas notas de escravos fugidos. As gratificações pela maior parte eram promessas; algumas traziam a somma escripta e escassa. Uma, porém, subia a cem mil réis. Tratava-se de uma mulata; vinham indicações de gesto e de vestido. Candido Neves andára a pesquizal-a sem melhor fortuna, e abrira mão do negocio; imaginou que algum amante da escrava a houvesse recolhido. Agora, porém, a vista nova da quantia e a necessidade della animaram Candido Neves a fazer um grande esforço derradeiro. Saiu de manhã a ver e indagar pela rua e largo da Carioca, rua do Parto e da Ajuda, onde ella parecia andar, segundo o annuncio. Não a achou; apenas um pharmaceutico da rua da Ajuda se lembrava de ter vendido uma onça de qualquer droga, tres dias antes, á pessoa que tinha os signaes indicados. Candido Neves parecia falar como dono da escrava, e agradeceu cortezmente a noticia. Não foi mais feliz com outros fugidos de gratificação incerta ou barata.</p>",
+    "<p id=\"p56\">Voltou para a triste casa que lhe haviam emprestado. Tia Monica arranjára de si mesma a dieta para a recente mãe, e tinha já o menino para ser levado á Roda. O pae, não obstante o accordo feito, mal poude esconder a dôr do espectaculo. Não quiz comer o que Tia Monica lhe guardára; não tinha fome, disse, e era verdade. Cogitou mil modos de ficar com o filho; nenhum prestava. Não podia esquecer o proprio albergue em que vivia. Consultou a mulher, que se mostrou resignada. Tia Monica pintára-lhe a criação do menino; seria maior miseria, podendo succeder que o filho achasse a morte sem recurso. Candido Neves foi obrigado a cumprir a promessa; pediu á mulher que désse ao filho o resto do leite que elle beberia da mãe. Assim se fez; o pequeno adormeceu, o pae pegou delle, e saiu na direcção da rua dos Barbonos.</p>",
+    "<p id=\"p57\">Que pensasse mais de uma vez em voltar para casa com elle, é certo; não menos certo é que o agazalhava muito, que o beijava, que lhe cobria o rosto para preserval-o do sereno. Ao entrar na rua da Guarda Velha, Candido Neves começou a afrouxar o passo.</p>",
+    "<p id=\"p58\">—Hei de entregal-o o mais tarde que puder, murmurou elle.</p>",
+    "<p id=\"p59\">Mas não sendo a rua infinita ou sequer longa, viria a acabal-a; foi então que lhe occorreu entrar por um dos beccos que ligavam aquella á rua da Ajuda. Chegou ao fim do becco e, indo a dobrar á direita, na direcção do largo da Ajuda, viu do lado opposto, um vulto de mulher; era a mulata fugida. Não dou aqui a commoção de Candido Neves por não podel-o fazer com a intensidade real. Um adjectivo basta; digamos enorme. Descendo a mulher, desceu elle tambem; a poucos passos estava a pharmacia onde obtivera a informação, que referi acima. Entrou, achou o pharmaceutico, pediu-lhe a fineza de guardar a creança por um instante; viria buscal-a sem falta.</p>",
+    "<p id=\"p60\">—Mas...</p>",
+    "<p id=\"p61\">Candido Neves não lhe deu tempo de dizer nada; saiu rapido, atravessou a rua, até ao ponto em que pudesse pegar a mulher sem dar alarme. No extremo da rua, quando ella ia a descer a de S. José, Candido Neves approximou-se della. Era a mesma, era a mulata fujona.</p>",
+    "<p id=\"p62\">—Arminda! bradou, conforme a nomeava o annuncio.</p>",
+    "<p id=\"p63\">Arminda voltou-se sem cuidar malicia. Foi só quando elle, tendo tirado o pedaço de corda da algibeira, pegou dos braços da escrava, que ella comprehendeu e quiz fugir. Era já impossivel. Candido Neves, com as mãos robustas, atava-lhe os pulsos e dizia que andasse. A escrava quiz gritar, parece que chegou a soltar alguma voz mais alta que de costume, mas entendeu logo que ninguem viria libertal-a, ao contrario. Pediu então que a soltasse pelo amor de Deus.</p>",
+    "<p id=\"p64\">—Estou gravida, meu senhor! exclamou. Se Vossa Senhoria tem algum filho, peço-lhe por amor delle que me solte; eu serei sua escrava, vou servil-o pelo tempo que quizer. Me solte, meu senhor moço!</p>",
+    "<p id=\"p65\">—Siga! repetiu Candido Neves.</p>",
+    "<p id=\"p66\">—Me solte!</p>",
+    "<p id=\"p67\">—Não quero demoras; siga!</p>",
+    "<p id=\"p68\">Houve aqui luta, porque a escrava, gemendo, arrastava-se a si e ao filho. Quem passava ou estava á porta de uma loja, comprehendia o que era e naturalmente não acudia. Arminda ia allegando que o senhor era muito mau, e provavelmente a castigaria com açoutes,— cousa que, no estado em que ella estava, seria peior de sentir. Com certeza, elle lhe mandaria dar açoutes.</p>",
+    "<p id=\"p69\">—Você é que tem culpa. Quem lhe manda fazer filhos e fugir depois? perguntou Candido Neves.</p>",
+    "<p id=\"p70\">Não estava em maré de riso, por causa do filho que lá ficára na pharmacia, á espera delle. Tambem é certo que não costumava dizer grandes cousas. Foi arrastando a escrava pela rua dos Ourives, em direcção á da Alfandega, onde residia o senhor. Na esquina desta a luta cresceu; a escrava poz os pés á parede, recuou com grande esforço, inutilmente. O que alcançou foi, apezar de ser a casa proxima, gastar mais tempo em lá chegar do que devera. Chegou, emfim, arrastada, desesperada, arquejando. Ainda alli ajoelhou-se, mas em vão. O senhor estava em casa, acudiu ao chamado e ao rumor.</p>",
+    "<p id=\"p71\">—Aqui está a fujona, disse Candido Neves.</p>",
+    "<p id=\"p72\">—É ella mesma.</p>",
+    "<p id=\"p73\">—Meu senhor!</p>",
+    "<p id=\"p74\">—Anda, entra...</p>",
+    "<p id=\"p75\">Arminda caiu no corredor. Alli mesmo o senhor da escrava abriu a carteira e tirou os cem mil reis de gratificação. Candido Neves guardou as duas notas de cincoenta mil reis, emquanto o senhor novamente dizia á escrava que entrasse. No chão, onde jazia, levada do medo e da dôr, e após algum tempo de luta a escrava abortou.</p>",
+    "<p id=\"p76\">O fructo de algum tempo entrou sem vida neste mundo, entre os gemidos da mãe e os gestos de desespero do dono. Candido Neves viu todo esse espectaculo. Não sabia que horas eram. Quaesquer que fossem, urgia correr á rua da Ajuda, e foi o que elle fez sem querer conhecer as consequencias do desastre.</p>",
+    "<p id=\"p77\">Quando lá chegou, viu o pharmaceutico sósinho, sem o filho que lhe entregára. Quiz esganal-o. Felizmente, o pharmaceutico explicou tudo a tempo; o menino estava lá dentro com a familia, e ambos entraram. O pae recebeu o filho com a mesma furia com que pegára a escrava fujona de ha pouco, furia diversa, naturalmente, furia de amor. Agradeceu depressa e mal, e saiu ás carreiras, não para a Roda dos engeitados, mas para a casa de emprestimo, com o filho e os cem mil reis de gratificação. Tia Monica, ouvida a explicação, perdoou a volta do pequeno, uma vez que trazia os cem mil reis. Disse, é verdade, algumas palavras duras contra a escrava, por causa do aborto, além da fuga. Candido Neves, beijando o filho, entre lagrimas verdadeiras, abençoava a fuga e não se lhe dava do aborto.</p>",
+    "<p id=\"p78\">—Nem todas as creanças vingam, bateu-lhe o coração.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "Pae contra Mãe"
+    }
+  ],
+  "paragraphCount": 79,
+  "wordCount": 3844,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "67935",
+    "url": "https://www.gutenberg.org/cache/epub/67935/pg67935-images.html#Pae_contra_Mae",
+    "edition": "Reliquias de Casa Velha, Rio de Janeiro e Paris, H. Garnier, 1906.",
+    "transcriptionCredits": "Rita Farinha, Alberto Manuel Brandão Simões e Online Distributed Proofreading Team"
+  },
+  "description": "Pae contra Mãe, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Pae contra Mãe, de Machado de Assis. Leitura online, PDF e EPUB.",
+  "pdfPages": 17,
+  "downloads": {
+    "pdf": {
+      "filename": "Pae_Contra_Mae_Machado_De_Assis.pdf",
+      "bytes": 931699,
+      "sha256": "4a22da3449fc0757acda9c64f97fc1a69fc95f5ba4bde10841320c5e7f3047ba"
+    },
+    "epub": {
+      "filename": "Pae_Contra_Mae_Machado_De_Assis.epub",
+      "bytes": 739717,
+      "sha256": "f8991b973b2a0871b57bedab3b5613796bab0b972745f7548eafbed0c013ddde"
+    }
+  }
+}

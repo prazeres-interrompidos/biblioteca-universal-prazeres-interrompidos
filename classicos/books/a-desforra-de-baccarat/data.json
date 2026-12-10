@@ -1,0 +1,619 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "a-desforra-de-baccarat",
+  "title": "A Desforra de Baccarat",
+  "originalTitle": "A Desforra de Baccarat",
+  "author": "Fialho de Almeida",
+  "language": "pt-PT",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-a-desforra-de-baccarat-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-desforra-de-baccarat-20261210/",
+  "titlePage": {
+    "title": "A Desforra de Baccarat",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "genre": "Conto",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": "Um livro, um conto"
+  },
+  "technical": [
+    "<b>A Desforra de Baccarat · Fialho de Almeida</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Contos. Coleção especial «Um livro, um conto».",
+    "Edição-fonte: Contos, Porto e Braga, Ernesto Chardron, 1881.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/70819/pg70819-images.html#A_Desforra_de_Baccarat\">Project Gutenberg, eBook n.º 70819</a>.",
+    "Transcrição: Rita Farinha e Online Distributed Proofreading Team.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">A Desforra de Baccarat</h2>",
+    "<p id=\"p1\">O conde não acompanhou sua esposa n’essa noite.</p>",
+    "<p id=\"p2\">Era quinta-feira.</p>",
+    "<p id=\"p3\">O inverno rigoroso, céos continuamente emburelados em forros plumbeos, chuvas eternas que não davam guarida, lama pelas ruas, bocejos pelos gabinetes, aspectos constipados, a bronchite tripudiando a sua impunidade pelos narizes das familias, e em S. Carlos a Varezi trillando divinamente, com aquelle sorriso que parecia uma esperança e que se tornou desde que ella partiu, n’um desespero. No Gremio, Alberto de Selvas esperava o conde; além d’isso apostára no Club a queda do ministerio; e por fim, elle não queria dizer, mas Fatime esperava-o, queria cear com elle, a Fatime do corpo de baile, uma loira picante, de carnes friamente impuras, cujo olhar, de um pardo inerte, possuia nos accessos de cólera, fulgurações de adoravel maldade. Razões que impuzeram resistencia ás supplicas da condessinha e diante de cuja teimosia ella fez beicinho, com uma expressão de candura inimitavel. De modo que, mal Charmille, o velho criado grave, serviu o café no pavilhão chinez, e o conde bebeu o seu velho <em>cognac</em> digestivo, pediu o prussiano, accendeu um <em>carvajal</em> pequenino, de um aroma penetrante, e beijando a condessa partiu.</p>",
+    "<p id=\"p4\">No pateo ouvimol-o cantarolar as coplas dos <em>Sinos</em>, e as suas botas rangerem no xadrez do atrio. Depois o coupé rodou e ficamos sós. A tarde cahia, e sobre o terraço para onde rasgavam as janellas do gabinete de trabalho, um raio do sol peneirado através das moitas de trepadeiras, tinha uma luz harmonica, ineffavel, discreta, em que se sentia a confidencia, em que se sonhava o idyllio, de uma pureza archangelica, nas regiões phantasticas do incommensuravel, sobre o dorso de cometas desgrenhados. Uma arara monotona chalreava, suspensa por um só pé a um supporte metallico, patenteando no arrojo das pennas, de brilhos ardentemente metallicos, matizes inconcebiveis, divinos cambiantes de um mordente estranho, tons apaixonadamente fulvos, em todas as gradações do espectro, com saturações vivas de escarlate e violencias de verde, de um caustico exaltado. A condessa fechou o livro e olhou para mim. Era uma criança anemica, fina belleza aristocratica, crescida como uma avenca australiana, no molle ambiente impregnado de essencias, dos <em>boudoirs</em>, dos salões e das largas galerias claras, em que antepassados graves, olham dos seus quadros poentos, ridiculos ou funereos nos seus vestuarios de todas as idades.</p>",
+    "<p id=\"p5\">O seu typo bourbonico, pallidamente senhoril tinha um cunho real que feria, e sentindo-a respirar e sorrir, todo o mundo se abalava por ella n’uma sympathia enthusiasta, n’um vasto amor infinito e terrivel como a morte. Umas religiosas irlandesas haviam-na educado no Bom Successo: por toda a parte grades, a austeridade da clausura, frias pedagogas embiocadas em negro, o sino batendo as suas pancadas cortantes, as preguiças de levantar cedo, as tristes harmonias que lhe ensinavam nas harpas douradas, e em que pareciam soluçar tormentosas legendas de amores mythicos, e rolarem pelas escadarias dos cadafalsos vermelhas cabeças palpitantes.</p>",
+    "<p id=\"p6\">Sahiu de lá fallando menos mal as linguas, bordando jardins suspensos em almofadas de apparato, com um vicio, o piano, e um vacuo diante da sua alma—a vida em que ia entrar. Sua mãi, uma rainha de bailes, lia romances dias inteiros, em chambre, deitada n’um divan opulento, o cabello por cima das mesas, perfumes caros na epiderme e meias de sêda esticadas acima do joelho.</p>",
+    "<p id=\"p7\">E ella afez-se tambem ás leituras.</p>",
+    "<p id=\"p8\">Belot, que uma amiga lhe emprestára, poz em vibração na sua alma uma corda mysteriosa, e pela primeira vez na sua vida de virgem, se abrasou em impetos. E o seu sangue impetuoso teve allucinações candentes, em que passavam homens brancos, virginaes, athleticos, nús e vívidos, que lhe estendiam os braços.</p>",
+    "<p id=\"p9\">Desceu com o visconde Ponson, com o scelerado Capendu e com o patife Zaccone, aos pavores dos subterraneos em que se despenhavam protogonistas heroicos; quiz sofrer com elles as inclemencias dos carceres e as agonias da tortura, escamugindo-se quando pôde pelas sahidas mysteriosas em que molas occultas fazem girar portões de rochedos; subiu as escadas de corda, mascarada de velludo negro, com um frasquinho de saes no bolso e um punhal nos dentes; penetrou conclaves lobregos em que conspiradores avançam solemnemente para fazer phrases, e se pronunciam juramentos terriveis com as espadas núas sobre braseiros consagrados, á luz de tochas de cêra amarella. E romanticamente decorou phrases pomposas das heroinas, teve attitudes theatraes de uma exhibição ridicula, esgares e lyrismos. Pintava de <em>bistre</em>, olheiras sentimentaes, e sobre os hombros semi-nús em gaze vaporoso, deixou revolutear os cabellos turbulentos, seccos, crespos, em tons hilariantes.</p>",
+    "<p id=\"p10\">Mas uma tarde parou uma carruagem á porta.</p>",
+    "<p id=\"p11\">Um rapaz que ella vira em S. Carlos, de luneta de oiro, na Havaneza puxando punhos de apparato, nos chás do ministro d’Allemanha declamando theorias, no parlamento pedindo caminhos de ferro em nome do progresso e da civilisação, entrou com um velho.</p>",
+    "<p id=\"p12\">Vinham pedil-a em casamento.</p>",
+    "<p id=\"p13\">O pai de Beatrice fazia politica, pedia tambem caminhos de ferro e moralidade nas provincias da publica administração, mal sabia o nome dos filhos e só ao jantar estava com a familia, não obstante lamentar a decadencia da sociedade portugueza, nos artigos de fundo.</p>",
+    "<p id=\"p14\">A mãi por causa d’ella, não podia installar commodamente os amantes, tinha por isso birras, rogava pragas em voz alta. Vida do diabo! Raio de filhos!</p>",
+    "<p id=\"p15\">Um dos apaixonados, o conego D. Venancio, queixára-se até ás criadas, que aquillo não podia continuar assim, que nem uma pessoa era senhor de levar a sua capa de trazer e os seus solidéos de retroz preto, com uma borlasinha na nuca.</p>",
+    "<p id=\"p16\">De modo que o casamento fez-se.</p>",
+    "<p id=\"p17\">O <em>Illustrado</em> fallou com boas orações incidentes explicativas e adjectivos novos, da festa, dos convidados, <em>a fina flôr</em>, das <em>toilettes</em>, tudo de aprimorado gosto, publicava com pompa.</p>",
+    "<p id=\"p18\">E havia dois annos que Beatrice era condessa, a condessinha, e que eu, o melhor amigo do conde, assistia ás suas <em>matinées</em> e ás suas desillusões.</p>",
+    "<p id=\"p19\">Na bocca pequenina d’ella, vermelhamente lasciva, uma contracção ironica dizia as suas impaciencias, os seus arrebatamentos, as suas fluctuantes predilecções, os seus languores e os seus desdens. Amava os vestidos decotados e os largos collarinhos de <em>cretone</em> azul, que permittem a viagem mystica do olhar artista ou sacrilego, até á promessa, aos esplendores de um seio...</p>",
+    "<p id=\"p20\">O meu olhar casualmente, innocentemente—dou a minha palavra de honra,—como uma ave ferida, foi de manso e pouco a pouco, como quem quer reter o vôo e não tem forças, cahir tambem n’esse abysmo de alabastro, e ao reparar attonito no sacrilegio, viu a condessinha sorrir, um risinho lancinante que dizia:</p>",
+    "<p id=\"p21\">—Então... que é lá isso, tambem...</p>",
+    "<p id=\"p22\">A carne é fragil. Fragil e petulante.</p>",
+    "<p id=\"p23\">N’aquelle momento quizera ter cegado. Depois—não vão dizer nada—senti pena de não ter olhado melhor. Mas era <em>shocking</em>!</p>",
+    "<p id=\"p24\">Lançava as culpas para a condessinha; para que punha aquelles collarinhos? E olhando-me aos espelhos das paredes, via-me chammejante, em tons apopleticos de lagosta, o <em>frisson</em> das grandes culpas pela espinha dorsal.</p>",
+    "<p id=\"p25\">Assim chegou aquella tarde.</p>",
+    "<p id=\"p26\">Beatrice continuava abandonada no <em>fauteil</em>, a sorrir.</p>",
+    "<p id=\"p27\">E o maldito collarinho aberto, o sicario, aberto, aberto!...</p>",
+    "<p id=\"p28\">A tarde esmaecia nos longes, sobre o mar, e no silencio a noite condensava escuridades no ar com um methodismo severo, imperturbavel, gradual.</p>",
+    "<p id=\"p29\">O relogio feriu cinco horas.</p>",
+    "<p id=\"p30\">Por uma janella aberta o rumor da cidade entrava; carruagens sentiam-se ao longe, e no vasto negro, pontinhos de gaz bordavam evoluções caprichosas, marcando as curvas das ruas, o afunilamento dos beccos, as dilatações das praças lamacentas.</p>",
+    "<p id=\"p31\">Não pedimos luz.</p>",
+    "<p id=\"p32\">Eu fumava na <em>causeuse</em>. A condessinha distrahida agora, absorta e com o olhar perdido nos relêvos do tecto abandonava-se; e na penumbra das coisas, o seu busto adquiria linhas ideaes de visão benigna, a morbideza calida de certas organisações doentias.</p>",
+    "<p id=\"p33\">Ergueu a voz:</p>",
+    "<p id=\"p34\">—Meu marido...</p>",
+    "<p id=\"p35\">—Para que diabo vem agora o marido? pensei phrenetico, com um embate audaz no cerebro.</p>",
+    "<p id=\"p36\">—Meu marido diz-me sempre ter em si, Armando, o seu melhor amigo.—Curvei-me.</p>",
+    "<p id=\"p37\">—É uma honra...</p>",
+    "<p id=\"p38\">—Cale-se, é apenas gratidão. O conde é sincero.</p>",
+    "<p id=\"p39\">E mudando de tom:</p>",
+    "<p id=\"p40\">—Armando, que idade tem?</p>",
+    "<p id=\"p41\">—Vinte, condessa, bem monotonos na verdade.</p>",
+    "<p id=\"p42\">—Vinte annos!—E a sua voz, de uma inflexão musica, era suave como uma caricia.</p>",
+    "<p id=\"p43\">Eu sentia-me todo levado para ella...; mas de subito lembrei-me do conde, o meu melhor amigo.</p>",
+    "<p id=\"p44\">Pobre Carlos! Áquella hora, jogava talvez no Gremio com os seus intimos, e perdia. Bello rapaz! Tinhamos sido condiscipulos no collegio, elle era casmurro nos seus significados de latim, levava puxões d’orelhas.</p>",
+    "<p id=\"p45\">De uma vez, lembrava-me, haviamos jogado a tapona; elle tivera um gallo na testa, feito com um compendio de logica, a que nunca pudera chegar. E tinhamos ficado mal, <em>indifferentes</em>, todo o anno. E via-o magro e bonito na sua blusa de riscado cheia de tinta de escrever, um molho de chaves de bahús na algibeira, tilintando.</p>",
+    "<p id=\"p46\">Ás onze horas ia ao club fallar em politica, altivo na sua opinião respeitada, entre conselheiros graves de calva e suiças claras. Á meia noite, Fatime, o vampiro, esperal-o-hia n’um coupé, a S. Roque, para irem ao <em>Restaurant Club</em> cear, e fazer depois a digestão entre beijos e champagne até madrugada, hora em que a bailarina costumava receber um trintanario loiro, trescalando a cavallariça.</p>",
+    "<p id=\"p47\">E reatando a palestra, para dizer alguma coisa, perguntei:</p>",
+    "<p id=\"p48\">—E a condessa, quantas primaveras?—Olhava de soslaio o seu largo collarinho azul e vinham-me suspiros evaporados d’uma grande indolencia.</p>",
+    "<p id=\"p49\">—Dezoito, respondeu, mas estou velha, sabe?</p>",
+    "<p id=\"p50\">—Uma aurora! disse eu com a petulancia de quem lapidou uma phrase com o meu tom de mais effeito, de que usava nos grandes momentos. O meu olhar cahia sobre ella, como uma má sina. Na penumbra, brancuras de seios empallideciam. E continuando:</p>",
+    "<p id=\"p51\">—Quem tem dezoito annos é sempre feliz, innocente; aos dezoito annos a vida é uma benção, um aroma, uma perola... E queria ser eloquente, mas estendia-me, fazia má figura. Ella ria com os seus dentinhos brancos que recortavam de alvuras gulosas o escarlate lascivo da sua bocca humida.</p>",
+    "<p id=\"p52\">E grave, passado tempo:</p>",
+    "<p id=\"p53\">—Sabe, Armando, que essa sua prosa sujeita a rimas, dava bellos endecasyllabos?</p>",
+    "<p id=\"p54\">Fiquei todo corrido, uma larga desconsolação espasmodica, as fontes aos baques.</p>",
+    "<p id=\"p55\">—Oh! condessinha, é cruel. E sentia-me córar como um cabula.</p>",
+    "<p id=\"p56\">—Olhe, quer que sejamos francos? A minha vida é bem triste. O conde é um rapaz adoravel. Vestidos, quantos appeteço. Manda vir joias de Paris. Não me recusa cousa alguma. Eu não queria tanto sim, vê? Porque isto mostra-me que elle me esqueceu cedo, que se não interessa por mim, que se não preoccupa dos meus caprichos, entende? Que me deixa ir assim, <em>ao Deus dará</em>. E juro, Armando—eu não lhe merecia isto.</p>",
+    "<p id=\"p57\">Chispavam scentelhas do meu olhar na ampla dobra azul do collarinho. A sua tunica branca, immensa, apertada na cintura sem esforço, quebrava-se toda em dobras á roda, aos seus movimentos rapidos. E contra a luz os seus cabellos crespos, cortados em borla na fronte, lembravam fios de ouro sem liga. A sua voz tinha uma resignação penitente, afogada n’uma tristeza passiva e sem resolução.</p>",
+    "<p id=\"p58\">Commentei:</p>",
+    "<p id=\"p59\">—Oh! é injusta. Não é isso que o conde me confessa todos os dias.</p>",
+    "<p id=\"p60\">O labio teve um escarneo cheio de meigas censuras.</p>",
+    "<p id=\"p61\">—Realmente? Olhe cá. E elle diz então que me ama? Entendo. Armando pensa que o amor que elle lhe narra é consagrado a sua mulher? Porque, diga, Carlos nunca pronunciou o meu nome durante essas expansões. Seja franco, vamos. Mas diga então.</p>",
+    "<p id=\"p62\">—De certo que pronuncía, condessa: é bem claro, é lógico.</p>",
+    "<p id=\"p63\">Ergueu-se vivamente, a mão crispára-se-lhe.</p>",
+    "<p id=\"p64\">—Mente, Armando, mente! Perdôe-me a injuria, mas falta á verdade. Elle ama apenas estas coisas, ouça:</p>",
+    "<p id=\"p65\">E contava pelos dedos.—O seu cavallo arabe, o jogo de fundos e... digo?</p>",
+    "<p id=\"p66\">Ria-se nervosa, desafiando.</p>",
+    "<p id=\"p67\">—Condessa!</p>",
+    "<p id=\"p68\">—Fatime. A dançarina judia.</p>",
+    "<p id=\"p69\">Exaltava-se.</p>",
+    "<p id=\"p70\">—Oh illude-se, juro que se illude. O conde está no Gremio.</p>",
+    "<p id=\"p71\">—Armando, olhe bem para mim. Ousa enganar-me, então? E rapida, suffocada, risonha:</p>",
+    "<p id=\"p72\">—Hoje á meia noite, elles cêam ambos. Quer saber aonde?</p>",
+    "<p id=\"p73\">—Mas...</p>",
+    "<p id=\"p74\">—É desleal occultando-me a verdade, repare.</p>",
+    "<p id=\"p75\">—Como soube...</p>",
+    "<p id=\"p76\">—Comprei os criados. Póde ir dizer a meu marido. Quando se é trocada por uma bailarina, fica-nos o direito de chegarmos até onde nos aprouver. Não lhe parece?</p>",
+    "<p id=\"p77\">E atravessava-me com o olhar. O seio batia. Fugitivamente, os meus olhos iam casar-se na côr do seu collarinho. Curvei a cabeça sem responder. A condessinha insistiu com doçura, quasi em segredo:</p>",
+    "<p id=\"p78\">—Não acha?</p>",
+    "<p id=\"p79\">Fechei os olhos sem dar palavra. Sentia-me perturbado. Onde ia ella chegar? E depois lentamente, respondendo á sua pergunta, os meus labios disseram <em>não</em>, mas todo eu affirmei <em>que sim</em>.</p>",
+    "<p id=\"p80\">Podem clamar quanto quizerem, mas a condessinha desejava-me, queria-me, ella, a esposa do meu melhor amigo, e a minha fragilidade sentia-se attrahida para ella, como uma aza de penna para um iman, sem remedio, sem consciencia e sem destino. Para que nos deixava o conde todas as noites sós? Para que a desgostava a ella, pobre criança innocente e caprichosa?</p>",
+    "<p id=\"p81\">Havia uma semana que eu andava perturbado diante de Beatrice. Notára que os seus collarinhos de serão eram cada vez mais largos, e que o seu seio de um marmore fatal, em que destacaria bem o sangue d’uma punhalada, arfava impetuoso, se proximo de mim. As minhas noites entraram a ser riscadas com a phosphorescencia d’aquelle desejo, como um profundo mar entenebrecido e sombrio. Os seus olhos fixos e humidos de ancia, grandes como dois mundos, estavam sempre diante da minha vista. E o peor não era isso.</p>",
+    "<p id=\"p82\">Mas aquelle diabo do collarinho...</p>",
+    "<p id=\"p83\">—Armando, disse ella, bem sabe como eu sou supersticiosa. Vai acontecer desgraça por certo.</p>",
+    "<p id=\"p84\">Olhe. Hontem, uma borboleta negra entrou-me no <em>boudoir</em>, em quanto tomava o meu banho tepido. Tudo estava fechado, as cortinas e as vidraças unidas, os stores pendentes. De modo que da rua, aquella fatal mensageira não veio, com certeza. Digo-lh’o eu, Armando, vai succeder desgraça. Não dormi esta noite, pensando horrores. O conde veio tão tarde!...</p>",
+    "<p id=\"p85\">E baixinho, só para eu ouvir:</p>",
+    "<p id=\"p86\">—E sabe, trazia no fato um aroma que não era o dos seus <em>sachets</em>. Eram os beijos de Fatime. Escusa de olhar para mim, Armando. Não tenho ciumes nenhuns. Ainda ha poucas noites, na walsa do <em>Roberto</em>, eu atirei flôres á bailarina. Porque é uma artista. E que belleza!</p>",
+    "<p id=\"p87\">E lenta:</p>",
+    "<p id=\"p88\">—Não tenho ciumes, não. Pobre conde! faz o que póde. Todos fazem o mesmo. Fosse eu homem, t’o cantaria...</p>",
+    "<p id=\"p89\">E feito um silencio curto, os olhos baixos:</p>",
+    "<p id=\"p90\">—A minha vingança é outra!</p>",
+    "<p id=\"p91\">E lentamente, deixando cahir as palavras:</p>",
+    "<p id=\"p92\">—Pena—de—talião!—Apre!</p>",
+    "<p id=\"p93\">Ouvia-se o tic-tic da pendula. Eu erguera-me agitado, a tremer, sem uma palavra, sem uma idéa, sem uma resolução. Estavamos quasi ás escuras, e mesmo assim, eu via o seu collarinho decotado e a scintillação caustica dos brincos. Accendi sobre o fogão, duas serpentinas de bronze.</p>",
+    "<p id=\"p94\">A condessinha immovel, de pé na sua pallidez fascinante, o penteado desmanchado, tinha um sorriso vago; e vendo a impressão que as suas palavras violentas me causavam, disse:</p>",
+    "<p id=\"p95\">—Se o offendessem, Armando vingar-se-hia.</p>",
+    "<p id=\"p96\">Eu ia protestar; ella juntou logo:</p>",
+    "<p id=\"p97\">—Sou filha dos marquezes de Penha Longa; dez vezes mais orgulhosa por isso, que qualquer outra.</p>",
+    "<p id=\"p98\">—Orgulho fatal! exclamei eu.</p>",
+    "<p id=\"p99\">—Quero a desforra! Estou cançada de humilhações.</p>",
+    "<p id=\"p100\">Eu avancei e disse com força:</p>",
+    "<p id=\"p101\">—Seria indigno!</p>",
+    "<p id=\"p102\">Beatrice resentiu-se, os olhos encheram-se-lhe de grandes lagrimas sublimes. Balbuciou:</p>",
+    "<p id=\"p103\">—Armando!</p>",
+    "<p id=\"p104\">Tornei asperamente:</p>",
+    "<p id=\"p105\">—Seria cobarde!</p>",
+    "<p id=\"p106\">E aproximando-me com voz curta, rapida e vibrante, como a d’um vingador colerico:</p>",
+    "<p id=\"p107\">—É loucura ou crime? Hein?</p>",
+    "<p id=\"p108\">Cahiu aniquilada no <em>fauteil</em>, terrivelmente pallida, os labios tremulos, dizendo imperceptivel:</p>",
+    "<p id=\"p109\">—Oh Armando, Armando!... Fui amparal-a. Meu Deus! O peso do seu corpo enlouquecia-me; eu amava-a, eu queria-a! Atirei-me chorando a seus pés. Ah! que infame, que infame eu era!</p>",
+    "<p id=\"p110\">O relogio deu meia noite. Áquella hora, o conde ceava com Fatime, n’um gabinete côr de rosa, do <em>Restaurant Club</em>. Bebiam talvez o seu champagne; o conde teria ditos de uma mordacidade equivoca; a judia gargalhadas sonoramente soltas. Resoaria um beijo... Nós ambos, a condessinha e eu, sentados no mesmo <em>fauteil</em> ceavamos alguma coisa excitante e bebiamos pelo mesmo copo, aos golinhos.</p>",
+    "<p id=\"p111\">Beijos quentes, prolongados e devoradores, uniam os nossos labios impuros. De sobre o fogão, o retrato de Carlos olhava sorrindo o grupo. E um perfume mysterioso fluctuava.</p>",
+    "<p id=\"p112\">Beatrice lembrou-se de repente:</p>",
+    "<p id=\"p113\">—E o conde?</p>",
+    "<p id=\"p114\">—Ora! Tenha juizo. Tambem, para que foi cear com Fatime? E rindo:—compraste então os criados; peça bem pregada! Nada de dar cavaco, percebes, nada de dar cavaco... Shut!</p>",
+    "<p id=\"p115\">—Amo-te tanto, tanto! Aborreço o conde por tua causa. Quando elle apresentou aqui os seus amigos, lembras-te? Trazias as tuas polainas de caça, um <em>nickerbokar</em> de Pool, n’uma bonita e fresca manhã. Iam caçar. Eu fiquei á janella, em roupão, os cabellos despregados.</p>",
+    "<p id=\"p116\">Bebia devagar, e ao cabo:</p>",
+    "<p id=\"p117\">—Ah! Esta liberdade inebria-me, meu Deus; não póde ser um crime. Amar um homem que se viu depois de casada!... E muito baixo, phrenetica:</p>",
+    "<p id=\"p118\">—Os teus cabellos, a tua bocca tão fresca, a tua pelle tão fina! Deixa-me morder, uma dentadinha pequena, para não fazer sangue.—Eu deitava champagne.—Mas perturbas-me, convulsionas-me, Armando! Um beijo: cala-te, cala-te, meu Deus! É preciso que me sintas: quereria morrer comtigo, no mesmo instante, dormir no mesmo caixão, n’um cemiterio de grandes arvores e sombras frescas. Endoudeço, enlouqueces-me!</p>",
+    "<p id=\"p119\">E com os seus brancos braços de esculptura, fortes, sinselados e quentes, enlaçava-me o pescoço, um rubor febril na face, os olhos afogados n’um languor amoravel. E dizia-me terna, ternissimamente, como só as mulheres dizem na noite de nupcias:</p>",
+    "<p id=\"p120\">—Tenho tanto peso na cabeça, Armando! Um somno tão grande!...</p>",
+    "<p id=\"p121\">E toda ella vergava pesando sobre mim, a cabeça decahida no meu hombro.</p>",
+    "<p id=\"p122\">—Vês como sou tão humilde, tão tua, nem eu sei... uma escrava.</p>",
+    "<p id=\"p123\">Abandonava-se, suspirando. Os meus beijos desciam pouco a pouco pelo seu pescoço, em direcção ao seu collo.</p>",
+    "<p id=\"p124\">Repetia:</p>",
+    "<p id=\"p125\">—Uma escrava!...</p>",
+    "<p id=\"p126\">—Mas ha pouco, louquinha, dizias-me tu tão altiva: <em>Sou filha dos marquezes de Penha Longa, dez vezes mais orgulhosa por isso, que qualquer outra mulher.</em> E agora? Incoherente...</p>",
+    "<p id=\"p127\">E torcia-lhe o labiosinho amuado, côr de rosa.</p>",
+    "<p id=\"p128\">Ella bebia. E fazendo estalar a lingua:</p>",
+    "<p id=\"p129\">—Ah! Não repares no que eu disse. Nós fallamos sempre em orgulho e antepassados, quando não temos que dizer outra cousa. O papá era assim: nós aprendemos.</p>",
+    "<p id=\"p130\">—Oh condessa! disse eu espantado.</p>",
+    "<p id=\"p131\">—Ora! De mais o sabes tu. Dá-me champagne!</p>",
+    "<p id=\"p132\">—Olha. E um beijo, outro, outro...</p>",
+    "<p id=\"p133\">O conde ceava com Fatime, provavelmente.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "A Desforra de Baccarat"
+    }
+  ],
+  "paragraphCount": 134,
+  "wordCount": 3017,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "70819",
+    "url": "https://www.gutenberg.org/cache/epub/70819/pg70819-images.html#A_Desforra_de_Baccarat",
+    "edition": "Contos, Porto e Braga, Ernesto Chardron, 1881.",
+    "transcriptionCredits": "Rita Farinha e Online Distributed Proofreading Team"
+  },
+  "description": "A Desforra de Baccarat, de Fialho de Almeida. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "A Desforra de Baccarat, de Fialho de Almeida. Leitura online, PDF e EPUB.",
+  "pdfPages": 17,
+  "downloads": {
+    "pdf": {
+      "filename": "A_Desforra_De_Baccarat_Fialho_De_Almeida.pdf",
+      "bytes": 998388,
+      "sha256": "e2b1d37e92139d9b23bae2744b04ca4f7a1db1bb6cd23141d843a360b1730010"
+    },
+    "epub": {
+      "filename": "A_Desforra_De_Baccarat_Fialho_De_Almeida.epub",
+      "bytes": 803758,
+      "sha256": "3025adc5c11e323f3470927d923bd953b7196daee483f0c9649829fd3e28b792"
+    }
+  }
+}
