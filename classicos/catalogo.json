@@ -4365,5 +4365,67 @@
       "border": "#cfbdb6",
       "track": "#d4b6a9"
     }
+  },
+  {
+    "id": "viagens-na-minha-terra",
+    "title": "Viagens na Minha Terra",
+    "author": "Almeida Garrett",
+    "collection": "Romances",
+    "pdfPages": 337,
+    "downloads": {
+      "pdf": {
+        "filename": "Viagens_na_Minha_Terra_Almeida_Garrett.pdf",
+        "bytes": 1234281,
+        "sha256": "dec6668ab139fe7868432f8c24b4b7804175bded6fe32f213542e0be4689a7d3"
+      },
+      "epub": {
+        "filename": "Viagens_na_Minha_Terra_Almeida_Garrett.epub",
+        "bytes": 757889,
+        "sha256": "00642490fd7a94622c92770cd10c7290d71b2acd8879cd3d2883a359a5b0f111"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-viagens-na-minha-terra-20261210/",
+    "language": "pt-PT",
+    "description": "Uma viagem de Lisboa a Santarém, entrelaçada com a história de Carlos e Joaninha e com reflexões sobre Portugal. Texto em português, com a grafia da fonte preservada.",
+    "originalTitle": "Viagens na Minha Terra",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "memorias-posthumas-de-braz-cubas",
+    "title": "Memorias Posthumas de Braz Cubas",
+    "author": "Machado de Assis",
+    "collection": "Romances",
+    "pdfPages": 301,
+    "downloads": {
+      "pdf": {
+        "filename": "Memorias_Posthumas_de_Braz_Cubas_Machado_de_Assis.pdf",
+        "bytes": 1414235,
+        "sha256": "e19a49b9f586699eeb23284521c71342d89d513a3b639f4f9adcdd16b9da78d5"
+      },
+      "epub": {
+        "filename": "Memorias_Posthumas_de_Braz_Cubas_Machado_de_Assis.epub",
+        "bytes": 946748,
+        "sha256": "1ffa39e0e1cae075569cf3426692a415fa7981a7fa86ed602bddc55054fbbf12"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-memorias-posthumas-de-braz-cubas-20261210/",
+    "language": "pt-BR",
+    "description": "As memórias de um defunto autor, entre amores, ambições e ironia sobre a sociedade. Texto em português, com a grafia da edição de 1881 preservada.",
+    "originalTitle": "Memórias póstumas de Brás Cubas",
+    "audioTheme": {
+      "accent": "#4c4235",
+      "background": "#faf4ec",
+      "text": "#3b342c",
+      "muted": "#635748",
+      "border": "#cfc4b6",
+      "track": "#d4c1a9"
+    }
   }
 ]
