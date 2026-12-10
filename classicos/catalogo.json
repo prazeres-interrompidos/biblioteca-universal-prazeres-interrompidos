@@ -6287,5 +6287,625 @@
       "border": "#cfbeb6",
       "track": "#d4b8a9"
     }
+  },
+  {
+    "id": "a-dama-pe-de-cabra",
+    "title": "A Dama-Pé-de-Cabra",
+    "originalTitle": "A Dama-Pé-de-Cabra",
+    "author": "Alexandre Herculano",
+    "collection": "Contos",
+    "pdfPages": 36,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Dama_Pe_De_Cabra_Alexandre_Herculano.pdf",
+        "bytes": 1093804,
+        "sha256": "ca4c585f4541ea9e970893f9c6191072f56cd5beb68371f91019db8674dc9391"
+      },
+      "epub": {
+        "filename": "A_Dama_Pe_De_Cabra_Alexandre_Herculano.epub",
+        "bytes": 848704,
+        "sha256": "dc704eacc015efac882656314726a150f9252716b4974698dc47a31b4e3f2aee"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-dama-pe-de-cabra-20261210/",
+    "language": "pt-PT",
+    "description": "A Dama-Pé-de-Cabra, de Alexandre Herculano. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "adozinda",
+    "title": "Adozinda",
+    "originalTitle": "Adozinda",
+    "author": "Almeida Garrett",
+    "collection": "Poesia",
+    "pdfPages": 100,
+    "downloads": {
+      "pdf": {
+        "filename": "Adozinda_Almeida_Garrett.pdf",
+        "bytes": 1321607,
+        "sha256": "1fb922270df042f073f3445a7e1aac975c262c672b0ca5f50e6729508504a58b"
+      },
+      "epub": {
+        "filename": "Adozinda_Almeida_Garrett.epub",
+        "bytes": 997556,
+        "sha256": "9f8ac51d732501ca6cf6bc0bc5657cb21ac50b7a156bbce1c38861204d1be6af"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-adozinda-20261210/",
+    "language": "pt-PT",
+    "description": "Adozinda, de Almeida Garrett. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "a-correspondencia-de-fradique-mendes",
+    "title": "A Correspondencia de Fradique Mendes",
+    "originalTitle": "A Correspondencia de Fradique Mendes",
+    "author": "Eça de Queiroz",
+    "collection": "Romances",
+    "pdfPages": 183,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Correspondencia_De_Fradique_Mendes_Eca_De_Queiroz.pdf",
+        "bytes": 1380794,
+        "sha256": "136cdb9078d8c776afd8f99c8eb9e0fe26870a46680c7ff475d792fec7ae8278"
+      },
+      "epub": {
+        "filename": "A_Correspondencia_De_Fradique_Mendes_Eca_De_Queiroz.epub",
+        "bytes": 958503,
+        "sha256": "4d3a5ecf62aaa1f89de3bc9ba580016d63995ae94496ef9e642b7f5444f1ccf4"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-correspondencia-de-fradique-mendes-20261210/",
+    "language": "pt-PT",
+    "description": "A Correspondencia de Fradique Mendes, de Eça de Queiroz. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "a-filha-do-arcediago",
+    "title": "A Filha do Arcediago",
+    "originalTitle": "A Filha do Arcediago",
+    "author": "Camilo Castelo Branco",
+    "collection": "Romances",
+    "pdfPages": 298,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Filha_Do_Arcediago_Camilo_Castelo_Branco.pdf",
+        "bytes": 1671799,
+        "sha256": "0dfb1abf3154d7a0055ad807595a1e1c0f52b568641d227c4bb78305f58b80a5"
+      },
+      "epub": {
+        "filename": "A_Filha_Do_Arcediago_Camilo_Castelo_Branco.epub",
+        "bytes": 1115302,
+        "sha256": "df68cff53cffcef2ba3ca409b53f21a72540fcb973368fea4cfff964bddc7c98"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-filha-do-arcediago-20261210/",
+    "language": "pt-PT",
+    "description": "A Filha do Arcediago, de Camilo Castelo Branco. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "bom-senso-e-bom-gosto",
+    "title": "Bom-senso e bom-gosto",
+    "originalTitle": "Bom-senso e bom-gosto",
+    "author": "Antero de Quental",
+    "collection": "Ensaios",
+    "pdfPages": 19,
+    "downloads": {
+      "pdf": {
+        "filename": "Bom_Senso_E_Bom_Gosto_Antero_De_Quental.pdf",
+        "bytes": 1114623,
+        "sha256": "02078d01ae17d6ff28f21dd30e36ef6038287c4ce577e3ce81dd332231d8c0f3"
+      },
+      "epub": {
+        "filename": "Bom_Senso_E_Bom_Gosto_Antero_De_Quental.epub",
+        "bytes": 886203,
+        "sha256": "82fb8976f2d4248aca2f7605b7f50dec5ab2d313ad752e09b53217006e774a39"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-bom-senso-e-bom-gosto-20261210/",
+    "language": "pt-PT",
+    "description": "Bom-senso e bom-gosto, de Antero de Quental. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "despedidas",
+    "title": "Despedidas",
+    "originalTitle": "Despedidas",
+    "author": "António Nobre",
+    "collection": "Poesia",
+    "pdfPages": 91,
+    "downloads": {
+      "pdf": {
+        "filename": "Despedidas_Antonio_Nobre.pdf",
+        "bytes": 1121388,
+        "sha256": "cf2703a03442eb9f3a19169f2690ac00dd6877edd72ab96b7ae7a066e7838114"
+      },
+      "epub": {
+        "filename": "Despedidas_Antonio_Nobre.epub",
+        "bytes": 829962,
+        "sha256": "a248f85d12857b6baacdff279278692bb5dfc66aab0219633ae777a4dd2ad023"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-despedidas-20261210/",
+    "language": "pt-PT",
+    "description": "Despedidas, de António Nobre. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "mulheres-e-creancas",
+    "title": "Mulheres e creanças",
+    "originalTitle": "Mulheres e creanças",
+    "author": "Maria Amália Vaz de Carvalho",
+    "collection": "Ensaios",
+    "pdfPages": 211,
+    "downloads": {
+      "pdf": {
+        "filename": "Mulheres_E_Creancas_Maria_Amalia_Vaz_De_Carvalho.pdf",
+        "bytes": 1273165,
+        "sha256": "a823872032aedab7e6177023843c742125a87565d79771c8c37c93e622bb5a53"
+      },
+      "epub": {
+        "filename": "Mulheres_E_Creancas_Maria_Amalia_Vaz_De_Carvalho.epub",
+        "bytes": 845614,
+        "sha256": "5c241109eb60a9c0e2afa70f972759e3fbfac04ac6fb8df064e7a861973d1cf0"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-mulheres-e-creancas-20261210/",
+    "language": "pt-PT",
+    "description": "Mulheres e creanças, de Maria Amália Vaz de Carvalho. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "ambicoes",
+    "title": "Ambições",
+    "originalTitle": "Ambições",
+    "author": "Ana de Castro Osório",
+    "collection": "Romances",
+    "pdfPages": 287,
+    "downloads": {
+      "pdf": {
+        "filename": "Ambicoes_Ana_De_Castro_Osorio.pdf",
+        "bytes": 1702846,
+        "sha256": "1702bfdf9b2aac6b86ee87a1e6131f4fda9a864e337f749f9b2e67276da62c18"
+      },
+      "epub": {
+        "filename": "Ambicoes_Ana_De_Castro_Osorio.epub",
+        "bytes": 1152581,
+        "sha256": "acdc3392c20c6936ded5ef4b1b7329a9eaf488e3163a10cee811f9ef96262328"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-ambicoes-20261210/",
+    "language": "pt-PT",
+    "description": "Ambições, de Ana de Castro Osório. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "o-milagre-do-convento",
+    "title": "O Milagre do Convento",
+    "originalTitle": "O Milagre do Convento",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "pdfPages": 54,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Milagre_Do_Convento_Fialho_De_Almeida.pdf",
+        "bytes": 1272682,
+        "sha256": "e852267b6730530f38e6c4122756c8e5b03b8159351c744b793c4e689834a2e4"
+      },
+      "epub": {
+        "filename": "O_Milagre_Do_Convento_Fialho_De_Almeida.epub",
+        "bytes": 1007020,
+        "sha256": "95e29fc49975dc07b061a4e34252adbb99abf8e7ea84b932c0a40152832fc63a"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-milagre-do-convento-20261210/",
+    "language": "pt-PT",
+    "description": "O Milagre do Convento, de Fialho de Almeida. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "a-jose-estevao",
+    "title": "A José Estevão",
+    "originalTitle": "A José Estevão",
+    "author": "Bulhão Pato",
+    "collection": "Poesia",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Jose_Estevao_Bulhao_Pato.pdf",
+        "bytes": 972071,
+        "sha256": "c978310c32e0cb90dc133c90115526366b3bec42f60253b88effb30f4312269b"
+      },
+      "epub": {
+        "filename": "A_Jose_Estevao_Bulhao_Pato.epub",
+        "bytes": 780014,
+        "sha256": "9765081b3b7430041aa157797cb8f532d6581289997973c0051b0f2b5a3631fa"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-jose-estevao-20261210/",
+    "language": "pt-PT",
+    "description": "A José Estevão, de Bulhão Pato. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "mysterio-do-natal",
+    "title": "Mysterio do Natal",
+    "originalTitle": "Mysterio do Natal",
+    "author": "Coelho Neto",
+    "collection": "Novelas",
+    "pdfPages": 66,
+    "downloads": {
+      "pdf": {
+        "filename": "Mysterio_Do_Natal_Coelho_Neto.pdf",
+        "bytes": 1084959,
+        "sha256": "3d9e6762ffc8748772f5af0d3da7028fb6e0c64dd254715e93ace9e4d539eb52"
+      },
+      "epub": {
+        "filename": "Mysterio_Do_Natal_Coelho_Neto.epub",
+        "bytes": 839621,
+        "sha256": "b84e071f8dd4775bc477b6b9eea35ada58e8e71e9c45f673b5e61f2cda5fe91c"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-mysterio-do-natal-20261210/",
+    "language": "pt-BR",
+    "description": "Mysterio do Natal, de Coelho Neto. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "a-capital-federal",
+    "title": "A Capital Federal",
+    "originalTitle": "A Capital Federal",
+    "author": "Coelho Neto",
+    "collection": "Romances",
+    "pdfPages": 147,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Capital_Federal_Coelho_Neto.pdf",
+        "bytes": 1385038,
+        "sha256": "57aa69120f6a317036eb2de61f76bc52f83a3f119ca633c93bb3318462a5f414"
+      },
+      "epub": {
+        "filename": "A_Capital_Federal_Coelho_Neto.epub",
+        "bytes": 1007710,
+        "sha256": "be599ab24549c2ac99b1a727a36747ba540fe0fba945065ce167f3db2bcde8cb"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-capital-federal-20261210/",
+    "language": "pt-BR",
+    "description": "A Capital Federal, de Coelho Neto. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "o-negrinho-do-pastoreio",
+    "title": "O Negrinho do Pastoreio",
+    "originalTitle": "O Negrinho do Pastoreio",
+    "author": "João Simões Lopes Neto",
+    "collection": "Contos",
+    "pdfPages": 13,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Negrinho_Do_Pastoreio_Joao_Simoes_Lopes_Neto.pdf",
+        "bytes": 997544,
+        "sha256": "6a121b95c68d79b96ebad4c02c11a1786e363f6120ac69824a8e2803882a20a8"
+      },
+      "epub": {
+        "filename": "O_Negrinho_Do_Pastoreio_Joao_Simoes_Lopes_Neto.epub",
+        "bytes": 811469,
+        "sha256": "07a15518bd1431badbd532a1ac7a0f25538476ba5defac41732e802ed752fb1a"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-negrinho-do-pastoreio-20261210/",
+    "language": "pt-BR",
+    "description": "O Negrinho do Pastoreio, de João Simões Lopes Neto. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "rio-abaixo",
+    "title": "Rio abaixo",
+    "originalTitle": "Rio abaixo",
+    "author": "João Marques de Carvalho",
+    "collection": "Contos",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "Rio_Abaixo_Joao_Marques_De_Carvalho.pdf",
+        "bytes": 998770,
+        "sha256": "64d8ab9c00baf0fe8f5c55901d93c198ad7c6e88a53a84b284a208a250f2bc49"
+      },
+      "epub": {
+        "filename": "Rio_Abaixo_Joao_Marques_De_Carvalho.epub",
+        "bytes": 805926,
+        "sha256": "06724f953987971beca70d19f6c9606c5e398ae2605f57099fa17a0f1b5c6ce5"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-rio-abaixo-20261210/",
+    "language": "pt-BR",
+    "description": "Rio abaixo, de João Marques de Carvalho. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "o-juramento-do-arabe",
+    "title": "O Juramento do Arabe",
+    "originalTitle": "O Juramento do Arabe",
+    "author": "Gonçalves Crespo",
+    "collection": "Poesia",
+    "pdfPages": 6,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Juramento_Do_Arabe_Goncalves_Crespo.pdf",
+        "bytes": 983081,
+        "sha256": "91c40bebd510f05f02e667ff5ca24f1cb14f8898c026afe3b5542ccb6c47dd16"
+      },
+      "epub": {
+        "filename": "O_Juramento_Do_Arabe_Goncalves_Crespo.epub",
+        "bytes": 810542,
+        "sha256": "97d395cbc4449146e6732fad7d7d0b88c7dadf14adffa53b853e62372fb234fa"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-juramento-do-arabe-20261210/",
+    "language": "pt-PT",
+    "description": "O Juramento do Arabe, de Gonçalves Crespo. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "o-segredo-do-bonzo",
+    "title": "O Segredo do Bonzo",
+    "originalTitle": "O Segredo do Bonzo",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 13,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Segredo_Do_Bonzo_Machado_De_Assis.pdf",
+        "bytes": 1025633,
+        "sha256": "58e9e12eee280b35f7895b5a4c32f371f401feef44dffa9e5dca4de25dfce358"
+      },
+      "epub": {
+        "filename": "O_Segredo_Do_Bonzo_Machado_De_Assis.epub",
+        "bytes": 819245,
+        "sha256": "7f2e77c5659de62cc5063642f8154543245187413489870864ec6a1bb1f48445"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-segredo-do-bonzo-20261210/",
+    "language": "pt-BR",
+    "description": "O Segredo do Bonzo, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "uma-visita-de-alcibiades",
+    "title": "Uma Visita de Alcibiades",
+    "originalTitle": "Uma Visita de Alcibiades",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 13,
+    "downloads": {
+      "pdf": {
+        "filename": "Uma_Visita_De_Alcibiades_Machado_De_Assis.pdf",
+        "bytes": 968848,
+        "sha256": "88b3bd88a81353ddc37302bee72a0600b19027951f2a919ec923bb8481a7c812"
+      },
+      "epub": {
+        "filename": "Uma_Visita_De_Alcibiades_Machado_De_Assis.epub",
+        "bytes": 759312,
+        "sha256": "0547cb23913a852977f485a05513b4e054675e2b4c33e7914b996d2025e635de"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-uma-visita-de-alcibiades-20261210/",
+    "language": "pt-BR",
+    "description": "Uma Visita de Alcibiades, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "nao-consultes-medico",
+    "title": "Não consultes medico",
+    "originalTitle": "Não consultes medico",
+    "author": "Machado de Assis",
+    "collection": "Teatro",
+    "pdfPages": 42,
+    "downloads": {
+      "pdf": {
+        "filename": "Nao_Consultes_Medico_Machado_De_Assis.pdf",
+        "bytes": 1019722,
+        "sha256": "f7bb869913109a51e35d8d0724ec2a1066ff07dc5f3e351a8a82143079de3c69"
+      },
+      "epub": {
+        "filename": "Nao_Consultes_Medico_Machado_De_Assis.epub",
+        "bytes": 771780,
+        "sha256": "9851079519dbe05d127b40ec83cb37228f3194d87fafb1e20ab8e569d718e138"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-nao-consultes-medico-20261210/",
+    "language": "pt-BR",
+    "description": "Não consultes medico, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "da-mao-a-boca-se-perde-a-sopa",
+    "title": "Da mão á boca se perde a sopa",
+    "originalTitle": "Da mão á boca se perde a sopa",
+    "author": "Visconde de Taunay",
+    "collection": "Teatro",
+    "pdfPages": 46,
+    "downloads": {
+      "pdf": {
+        "filename": "Da_Mao_A_Boca_Se_Perde_A_Sopa_Visconde_De_Taunay.pdf",
+        "bytes": 1112082,
+        "sha256": "4442a7582ef28d35d33e1b5a45cd3d9324fdfde713354ec0b020b366b7521b5e"
+      },
+      "epub": {
+        "filename": "Da_Mao_A_Boca_Se_Perde_A_Sopa_Visconde_De_Taunay.epub",
+        "bytes": 864279,
+        "sha256": "58d9083edd72bd7b1165e0c730e4cf9bcc7742c37364ee8a18c354aca68059e6"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-da-mao-a-boca-se-perde-a-sopa-20261210/",
+    "language": "pt-BR",
+    "description": "Da mão á boca se perde a sopa, de Visconde de Taunay. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "lupe",
+    "title": "Lupe",
+    "originalTitle": "Lupe",
+    "author": "Afonso Celso",
+    "collection": "Romances",
+    "pdfPages": 79,
+    "downloads": {
+      "pdf": {
+        "filename": "Lupe_Afonso_Celso.pdf",
+        "bytes": 1074871,
+        "sha256": "b14b7c44df26978c7ea98137aa9bef30f83ee9a46c9b718ccaec3ee49d1c748c"
+      },
+      "epub": {
+        "filename": "Lupe_Afonso_Celso.epub",
+        "bytes": 807765,
+        "sha256": "9ba8238a8abcd81b259b5be22b52e3dbc4aab5930f988f83a752afecd28130e2"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-lupe-20261210/",
+    "language": "pt-BR",
+    "description": "Lupe, de Afonso Celso. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
   }
 ]
