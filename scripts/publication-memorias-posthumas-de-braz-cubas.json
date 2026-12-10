@@ -1,0 +1,70 @@
+{
+  "id": "memorias-posthumas-de-braz-cubas",
+  "title": "Memorias Posthumas de Braz Cubas",
+  "author": "Machado de Assis",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "54829",
+    "url": "https://www.gutenberg.org/ebooks/54829",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/54829/pg54829-images.html",
+    "edition": "Memorias Posthumas de Braz Cubas. Rio de Janeiro: Typographia Nacional, 1881.",
+    "transcriptionCredits": "Laura Natal Rodriguez e Marc D’Hooghe, no âmbito de Free Literature."
+  },
+  "verificationDate": "2026-12-10",
+  "authorDeathYear": 1908,
+  "sourcePublicationYear": 1881,
+  "rights": {
+    "Portugal": {
+      "status": "Texto original em domínio público em Portugal.",
+      "basis": "CDADC, artigos 31.º e 38.º. Decorrido o prazo de 70 anos após a morte do autor.",
+      "lawUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "calculation": "1908 + 70 anos, com efeitos a 1 de janeiro do ano seguinte."
+    },
+    "UnitedStates": {
+      "status": "Public domain in the USA.",
+      "basis": "Publicação anterior a 1931. Estado de domínio público confirmado na ficha e no cabeçalho Gutenberg.",
+      "sources": [
+        "https://www.gutenberg.org/ebooks/54829",
+        "https://www.copyright.gov/circs/circ15a.pdf"
+      ]
+    },
+    "materials": {
+      "text": "Original português, sem tradução. Inclui «Ao leitor», a dedicatória e os 160 capítulos. Preserva a pontuação e a disposição dos trechos tipográficos.",
+      "excluded": "Catálogo de outras obras do autor, capa da digitalização e índice paginado. A navegação digital identifica os capítulos.",
+      "illustrations": "Imagens produzidas com inteligência artificial para esta edição. Créditos independentes do texto.",
+      "layout": "Composição gráfica de Prazeres Interrompidos.",
+      "fonts": "Noto, SIL Open Font License.",
+      "reader": "StPageFlip, licença MIT."
+    }
+  },
+  "approvalDate": "2026-12-09",
+  "publicationApproved": true,
+  "publishedDate": "2026-12-10",
+  "coverRationale": "Na capa, um amigo discursa à beira da cova de Braz sob a chuva miúda do primeiro capítulo. Na contracapa, a borboleta preta pousa no retrato do pai de Braz, como no capítulo XXXI.",
+  "sourceSha256": "74a86c01217ec6d4c48ddba39a7eadeb876ce11dc77d90d6fa9605ad099c4bb9",
+  "bodySha256": "e2524d3a900379c47e387b83aa47e0402ba84e43b74e7e6d5f8d82c8f9836572",
+  "downloads": {
+    "pdf": {
+      "filename": "Memorias_Posthumas_de_Braz_Cubas_Machado_de_Assis.pdf",
+      "bytes": 1414235,
+      "sha256": "e19a49b9f586699eeb23284521c71342d89d513a3b639f4f9adcdd16b9da78d5"
+    },
+    "epub": {
+      "filename": "Memorias_Posthumas_de_Braz_Cubas_Machado_de_Assis.epub",
+      "bytes": 946748,
+      "sha256": "1ffa39e0e1cae075569cf3426692a415fa7981a7fa86ed602bddc55054fbbf12"
+    }
+  },
+  "pdfPages": 301,
+  "chapterCount": 160,
+  "paragraphCount": 1234,
+  "checks": {
+    "sourceSequencePreserved": true,
+    "pdfMatchesSource": true,
+    "epubMatchesSource": true,
+    "typographyPreserved": true,
+    "lastLeafOnRight": true,
+    "originalSpellingPreserved": true,
+    "epubcheck": "EPUBCheck 5.3.0: 0 erros, 0 avisos."
+  }
+}

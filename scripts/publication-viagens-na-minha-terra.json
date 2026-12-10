@@ -1,0 +1,70 @@
+{
+  "id": "viagens-na-minha-terra",
+  "title": "Viagens na Minha Terra",
+  "author": "Almeida Garrett",
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "24401",
+    "url": "https://www.gutenberg.org/ebooks/24401",
+    "htmlUrl": "https://www.gutenberg.org/cache/epub/24401/pg24401-images.html",
+    "edition": "Viagens na Minha Terra. Lisboa: Na Typographia da Gazeta dos Tribunais, 1846. Volumes I e II.",
+    "transcriptionCredits": "Rita Farinha e Online Distributed Proofreading Team, a partir de imagens da Biblioteca Nacional de Portugal."
+  },
+  "verificationDate": "2026-12-10",
+  "authorDeathYear": 1854,
+  "sourcePublicationYear": 1846,
+  "rights": {
+    "Portugal": {
+      "status": "Texto original em domínio público em Portugal.",
+      "basis": "CDADC, artigos 31.º e 38.º. Decorrido o prazo de 70 anos após a morte do autor.",
+      "lawUrl": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089842",
+      "calculation": "1854 + 70 anos, com efeitos a 1 de janeiro do ano seguinte."
+    },
+    "UnitedStates": {
+      "status": "Public domain in the USA.",
+      "basis": "Publicação anterior a 1931. Estado de domínio público confirmado na ficha e no cabeçalho Gutenberg.",
+      "sources": [
+        "https://www.gutenberg.org/ebooks/24401",
+        "https://www.copyright.gov/circs/circ15a.pdf"
+      ]
+    },
+    "materials": {
+      "text": "Original português, sem tradução. Inclui os 49 capítulos, a epígrafe e as notas do autor dos dois volumes. As referências de página nas notas remetem à edição de 1846.",
+      "excluded": "Prólogo anónimo dos editores, folhas de rosto repetidas, índices paginados e notas modernas da transcrição.",
+      "illustrations": "Imagens produzidas com inteligência artificial para esta edição. Créditos independentes do texto.",
+      "layout": "Composição gráfica de Prazeres Interrompidos.",
+      "fonts": "Noto, SIL Open Font License.",
+      "reader": "StPageFlip, licença MIT."
+    }
+  },
+  "approvalDate": "2026-12-09",
+  "publicationApproved": true,
+  "publishedDate": "2026-12-10",
+  "coverRationale": "Carlos reencontra Joaninha adormecida no vale e beija-lhe a mão. Na contracapa, ferido no convento de São Francisco, é cuidado por Georgina. A medalha contém uma madeixa de Georgina. Capítulos XX e XXXII.",
+  "sourceSha256": "36e2b262d30de0a84f6699b1182c76c0c033ca6681bb775cb2925ecd1627c5f2",
+  "bodySha256": "b7573d2e0e889b85374e44f702226cf428d2ef0cf1baf16e20b8ced4fba9d6b6",
+  "downloads": {
+    "pdf": {
+      "filename": "Viagens_na_Minha_Terra_Almeida_Garrett.pdf",
+      "bytes": 1234281,
+      "sha256": "dec6668ab139fe7868432f8c24b4b7804175bded6fe32f213542e0be4689a7d3"
+    },
+    "epub": {
+      "filename": "Viagens_na_Minha_Terra_Almeida_Garrett.epub",
+      "bytes": 757889,
+      "sha256": "00642490fd7a94622c92770cd10c7290d71b2acd8879cd3d2883a359a5b0f111"
+    }
+  },
+  "pdfPages": 337,
+  "chapterCount": 49,
+  "paragraphCount": 2235,
+  "checks": {
+    "sourceSequencePreserved": true,
+    "pdfMatchesSource": true,
+    "epubMatchesSource": true,
+    "typographyPreserved": true,
+    "lastLeafOnRight": true,
+    "originalSpellingPreserved": true,
+    "epubcheck": "EPUBCheck 5.3.0: 0 erros, 0 avisos."
+  }
+}
