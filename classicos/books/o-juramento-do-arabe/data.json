@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "o-juramento-do-arabe",
+  "title": "O Juramento do Arabe",
+  "originalTitle": "O Juramento do Arabe",
+  "author": "Gonçalves Crespo",
+  "language": "pt-PT",
+  "collection": "Poesia",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-o-juramento-do-arabe-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-juramento-do-arabe-20261210/",
+  "titlePage": {
+    "title": "O Juramento do Arabe",
+    "author": "Gonçalves Crespo",
+    "collection": "Poesia",
+    "genre": "Poesia",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": ""
+  },
+  "technical": [
+    "<b>O Juramento do Arabe · Gonçalves Crespo</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Poesia.",
+    "Edição-fonte: Nocturnos. Lisboa, 1882. Poema dedicado a Teixeira de Queiroz.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/44211/pg44211-images.html#p16\">Project Gutenberg, eBook n.º 44211</a>.",
+    "Transcrição: Rita Farinha e Online DistributedProofreading Team.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">O JURAMENTO DO ARABE</h2>",
+    "<h2 id=\"p1\">A Teixeira de Queiroz</h2>",
+    "<p id=\"p2\">Baçús, mulher de Ali, pastôra de camêlas,</p>",
+    "<p id=\"p3\">Viu de noute, ao fulgor das rútilas estrellas,<br/> Wail, chefe minaz de barbara pujança,<br/> Matar-lhe um animal. Baçús jurou vingança;<br/> Corre, célere vôa, entra na tenda e conta<br/> A um hospede de Ali a grave e inulta affronta.</p>",
+    "<p id=\"p4\">«Baçús, disse tranquillo o hospede gentil,</p>",
+    "<p id=\"p5\">Vingar-te-hei com meu braço, eu matarei Wail.»</p>",
+    "<p id=\"p6\">Disse e cumpriu.</p>",
+    "<p id=\"p7\">Foi esta a causa verdadeira</p>",
+    "<p id=\"p8\">Da guerra pertinaz, horrivel, carniceira<br/> Que as tribus dividiu. Na lucta fratricida<br/> Omar, filho de Amrú, perdêra o alento e a vida.</p>",
+    "<p id=\"p9\">Amrú que lanças mil aos rudes prélios leva,</p>",
+    "<p id=\"p10\">E que em sangue inimigo, irado, os odios céva,<br/> Incansavel procura, e é sempre embalde, o vil<br/> Matador de seu filho, o trêdo Muhalhil.</p>",
+    "<p id=\"p11\">Uma noite, na tenda, a um moço prisioneiro,</p>",
+    "<p id=\"p12\">Recem-colhido em campo, o indomito guerreiro<br/> Fallou severo assim:</p>",
+    "<p id=\"p13\">«Escravo, attende, e escuta:</p>",
+    "<p id=\"p14\">«Aponta-me a região, o monte, o plaino, a gruta,<br/> «Em que vive o traidôr Muhalhil, dize a verdade;<br/> «Dá-me que o alcance vivo, e é tua a liberdade!»</p>",
+    "<p id=\"p15\">E o moço perguntou:</p>",
+    "<p id=\"p16\">«É por Allah que o juras?»</p>",
+    "<p id=\"p17\">—Juro, o chefe tornou—</p>",
+    "<p id=\"p18\">«Sou o homem que procuras!</p>",
+    "<p id=\"p19\">«Muhalhil é o meu nome, eu fui que espedacei<br/> «A lança de teu filho, e aos pés o subjuguei!»</p>",
+    "<p id=\"p20\">E intrépido fitava o attonito inimigo.</p>",
+    "<p id=\"p21\">Amrú volveu:—És livre, Allah seja comtigo!</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "O JURAMENTO DO ARABE"
+    },
+    {
+      "paragraph": 1,
+      "title": "A Teixeira de Queiroz"
+    }
+  ],
+  "paragraphCount": 22,
+  "wordCount": 227,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "44211",
+    "url": "https://www.gutenberg.org/cache/epub/44211/pg44211-images.html#p16",
+    "edition": "Nocturnos. Lisboa, 1882. Poema dedicado a Teixeira de Queiroz.",
+    "transcriptionCredits": "Rita Farinha e Online DistributedProofreading Team"
+  },
+  "description": "O Juramento do Arabe, de Gonçalves Crespo. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "O Juramento do Arabe, de Gonçalves Crespo. Leitura online, PDF e EPUB.",
+  "pdfPages": 6,
+  "downloads": {
+    "pdf": {
+      "filename": "O_Juramento_Do_Arabe_Goncalves_Crespo.pdf",
+      "bytes": 983081,
+      "sha256": "91c40bebd510f05f02e667ff5ca24f1cb14f8898c026afe3b5542ccb6c47dd16"
+    },
+    "epub": {
+      "filename": "O_Juramento_Do_Arabe_Goncalves_Crespo.epub",
+      "bytes": 810542,
+      "sha256": "97d395cbc4449146e6732fad7d7d0b88c7dadf14adffa53b853e62372fb234fa"
+    }
+  }
+}

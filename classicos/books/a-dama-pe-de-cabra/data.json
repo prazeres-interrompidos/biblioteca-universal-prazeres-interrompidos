@@ -1,0 +1,1403 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "a-dama-pe-de-cabra",
+  "title": "A Dama-Pé-de-Cabra",
+  "originalTitle": "A Dama-Pé-de-Cabra",
+  "author": "Alexandre Herculano",
+  "language": "pt-PT",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-a-dama-pe-de-cabra-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-dama-pe-de-cabra-20261210/",
+  "titlePage": {
+    "title": "A Dama-Pé-de-Cabra",
+    "author": "Alexandre Herculano",
+    "collection": "Contos",
+    "genre": "Conto",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": "Um livro, um conto"
+  },
+  "technical": [
+    "<b>A Dama-Pé-de-Cabra · Alexandre Herculano</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Contos. Coleção especial «Um livro, um conto».",
+    "Edição-fonte: Lendas e Narrativas, tomo II. Transcrição a partir de imagens da Biblioteca Nacional de Portugal. A coletânea saiu em Lisboa, na Casa da Viúva Bertrand e Filhos, em 1851.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/17005/pg17005-images.html#id00003\">Project Gutenberg, eBook n.º 17005</a>.",
+    "Transcrição: João Miguel Neves e Online Distributed Proofreading Team.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">A DAMA-PÉ-DE-CABRA</h2>",
+    "<h2 id=\"p1\">RIMANCE DE UM JOGRAL</h2>",
+    "<h2 id=\"p2\">SECULO XI</h2>",
+    "<h2 id=\"p3\">TROVA PRIMEIRA.</h2>",
+    "<p id=\"p4\">1</p>",
+    "<p id=\"p5\">Vós os que não crêdes em bruxas, nem em almas penadas, nem nas tropelias de Satanás, assentae-vos aqui ao lar, bem junctos ao pé de mim, e contar-vos-hei a historia de D. Diogo Lopes, senhor de Biscaia.</p>",
+    "<p id=\"p6\">E não me digam no fim:—&quot;não póde ser.&quot;—Pois eu sei cá inventar cousas destas? Se a conto é porque a li n&#x27;um livro muito velho, quasi tão velho como o nosso Portugal. E o auctor do livro velho leu-a algures, ou ouviu-a contar, que é o mesmo, a algum jogral em seus cantares.</p>",
+    "<p id=\"p7\">É uma tradição veneranda; e quem descrê das tradições lá irá para onde o pague.</p>",
+    "<p id=\"p8\">Juro-vos que se me negaes esta certissima historia sois dez vezes mais descridos do que S. Thomé antes de ser grande sancto. E não sei se eu estarei de animo de perdoar-vos, como Cbristo lhe perdoou.</p>",
+    "<p id=\"p9\">Silencio profundissimo; porque vou principiar.</p>",
+    "<p id=\"p10\">2</p>",
+    "<p id=\"p11\">D. Diogo Lopes era um infatigavel monteiro: neves da serra no inverno, soes dos estevaes no verão, noites e madrugadas, d&#x27;isso se ria elle.</p>",
+    "<p id=\"p12\">Pela manhan cedo de um dia sereno estava D. Diogo em sua armada, em monte selvoso e agreste, esperando um porco montez, que, batido pelos caçadores, devia saír naquella assomada.</p>",
+    "<p id=\"p13\">Eis senão quando começa a ouvir cantar ao longe: era um lindo, lindo cantar.</p>",
+    "<p id=\"p14\">Alevantou os olhos para uma penha que lhe ficava fronteira: sobre ella estava assentada uma formosa dama; era a dama quem cantava.</p>",
+    "<p id=\"p15\">O porco fica desta vez livre e quite; porque D. Diogo Lopes não corre, voa para o penhasco.</p>",
+    "<p id=\"p16\">&quot;Quem sois vós, senhora tão gentil; quem sois, que logo me captivastes?&quot;</p>",
+    "<p id=\"p17\">&quot;Sou de tão alta linhagem como tu; porque venho do semel de reis, como tu, senhor de Biscaia.&quot;</p>",
+    "<p id=\"p18\">&quot;Se já sabeis quem eu seja, offereço-vos a minha mão, e com ella as minhas terras e vassallos.&quot;</p>",
+    "<p id=\"p19\">&quot;Guarda as tuas terras, D. Diogo Lopes, que poucas são para seguires tuas montarias; para o desporto e folgança de bom cavalleiro que és. Guarda os teus vassallos, senhor de Biscaia, que poucos são elles para te baterem a caça.&quot;</p>",
+    "<p id=\"p20\">&quot;Que dote, pois, gentil dama, vos posso eu offerecer digno de vós e de mim; que se a vossa belleza é divina, eu sou em toda a Hespanha o rico homem mais abastado?&quot;</p>",
+    "<p id=\"p21\">&quot;Rico-homem, rico-homem, o que eu te acceitára em arrhas cousa é de pouca valia; mas apesar d&#x27;isso não creio que m&#x27;o concedas; porque é um legado de tua mãe, a rica-dona de Biscaia.&quot;</p>",
+    "<p id=\"p22\">&quot;E se eu te amasse mais que a minha mãe, porque não te cederia qualquer dos seus muitos legados?&quot;</p>",
+    "<p id=\"p23\">&quot;Então se queres ver-me sempre ao pé de ti não jures que farás o que dizes, mas dá-me d&#x27;isso a tua palavra.&quot;</p>",
+    "<p id=\"p24\">&quot;A la fé de cavalleiro, não darei uma, darei milhentas palavras.&quot;</p>",
+    "<p id=\"p25\">&quot;Pois sabe que para eu ser tua é preciso esqueceres-te de uma cousa que a boa rica-dona te ensinava em pequenino, e que estando para morrer ainda te recordava.&quot;</p>",
+    "<p id=\"p26\">&quot;De quê, de quê, donzella?&quot;—acudiu o cavalleiro com os olhos faiscantes.—&quot;De nunca dar treguas á mourisma, nem perdoar aos cães de Mafamede? Sou bom christão. Guai de ti e de mim se és dessa raça damnada!&quot;</p>",
+    "<p id=\"p27\">&quot;Não é isso, dom cavalleiro,&quot;—interrompeu a donzella a rir.—&quot;O de que eu quero que te esqueças é do signal da cruz: o que eu quero que me promettas é que nunca mais has-de persignar-te.&quot;</p>",
+    "<p id=\"p28\">&quot;Isso é outra cousa:&quot;—replicou D. Diogo, que nos folgares e devassidões perdêra o caminho do céu. E poz-se um pouco a scismar.</p>",
+    "<p id=\"p29\">E scismando dizia comsigo:—&quot;De que servem benzeduras? Matarei mais duzentos mouros e darei uma herdade a Sanctiago. Ella por ella. Um presente ao apostolo e duzentas cabeças de agarenos valem bem um grosso peccado.&quot;</p>",
+    "<p id=\"p30\">E erguendo os olhos para a dama, que sorria com ternura, exclamou:—&quot;Seja assim: está dicto. Vá, com seiscentos diabos.&quot;</p>",
+    "<p id=\"p31\">E levando a bella dama nos braços, cavalgou na mula em que viera montado.</p>",
+    "<p id=\"p32\">Só quando á noite no seu castello pôde considerar miudamente as fórmas nuas da airosa dama, notou que tinha os pés forcados como os de cabra.</p>",
+    "<p id=\"p33\">3</p>",
+    "<p id=\"p34\">Dirá agora alguem:—&quot;Era por certo o demonio que entrou em casa de D. Diogo Lopes. O que lá não iria!&quot;—Pois sabei que não ía nada.</p>",
+    "<p id=\"p35\">Por annos a dama e o cavalleiro viveram em boa paz e união. Dous argumentos vivos havia d&#x27;isso: D. Inigo Guerra e D. Sol, enlevo ambos de seu pae.</p>",
+    "<p id=\"p36\">Um dia pela tarde D. Diogo voltou de montear: trazia um javali grande, muito grande. A mesa estava posta. Mandou conduzi-lo á casa onde comia, para se regalar de ver a excellente prêa que havia preado.</p>",
+    "<p id=\"p37\">Seu filho assentou-se ao pé delle: ao pé da mãe D. Sol; e começaram alegremente seu jantar.</p>",
+    "<p id=\"p38\">&quot;Boa montaria, D. Diogo,&quot;—dizia sua mulher.—&quot;Foi uma boa e limpa caçada.&quot;</p>",
+    "<p id=\"p39\">&quot;Pelas tripas de Judas!&quot;—respondeu o barão.—&quot;Que ha bem cinco annos não colho urso ou porco montez que este valha!&quot;</p>",
+    "<p id=\"p40\">Depois, enchendo de vinho o seu pichel de prata mui rico e lavrado, virou-o de golpe á saude de todos os ricos homens fragueiros e monteadores.</p>",
+    "<p id=\"p41\">E a comer e a beber durou até a noite o jantar.</p>",
+    "<p id=\"p42\">4</p>",
+    "<p id=\"p43\">Ora deveis de saber que o senhor de Biscaia tinha um alão a que muito queria, raivoso no travar das feras, manso com seu dono, e até com os servos de casa.</p>",
+    "<p id=\"p44\">A nobre mulher de D. Diogo tinha uma podenga preta como azeviche, esperta e ligeira que mais não havia dizer, e della não menos presada.</p>",
+    "<p id=\"p45\">O alão estava gravemente assentado no chão defronte de D. Diogo Lopes, com as largas orelhas pendentes e os olhos semi-cerrados, como quem dormitava.</p>",
+    "<p id=\"p46\">A podenga negra, essa corria pelo aposento viva e inquieta, pulando como um diabrete: o pello liso e macio reluzia-lhe com um reflexo avermelhado.</p>",
+    "<p id=\"p47\">O barão, depois da saude <em>urbi et orbi</em> feita aos monteiros, esgotava um kirie comprido de saudes particulares, e a cada nome uma taça.</p>",
+    "<p id=\"p48\">Estava como cumpria a um rico-homem illustre, que nada mais tinha que fazer neste mundo senão dormir, beber, comer e caçar.</p>",
+    "<p id=\"p49\">E o alão cabeceava como um abbade velho em seu côro, e a podenga saltava.</p>",
+    "<p id=\"p50\">O senhor de Biscaia pegou então de um pedaço de osso com sua carne e medula, e atirando-a ao alão gritou-lhe:—&quot;Silvano, toma lá tu, que és fragueiro: leve o diabo a podenga, que não sabe senão correr e retouçar.&quot;</p>",
+    "<p id=\"p51\">O canzarrão abriu os olhos, rosnou, poz a pata sobre o osso, e abrindo a bôca, mostrou os dentes anavalhados. Era como um rir deslavado.</p>",
+    "<p id=\"p52\">Mas logo soltou um uivo, e cahiu, perneando meio-morto: a podenga de um pulo lhe saltára á garganta, e o alão agonisava.</p>",
+    "<p id=\"p53\">&quot;Pelas barbas de D. From, meu bisavô!&quot;—exclamou D. Diogo, pondo-se em pé tremulo de colera e de vinho.—&quot;A perra maldicta matou-me o melhor alão da matilha; mas juro que hei-de escorcha-la.&quot;</p>",
+    "<p id=\"p54\">E virando com o pé o cão moribundo, mirava as largas feridas do nobre animal, que espirava.</p>",
+    "<p id=\"p55\">&quot;A la fé que nunca tal vi! Virgem bemdicta! Aqui anda cousa de<br/> Belzebuth.&quot;—E dizendo e fazendo, benzia-se e persignava-se.</p>",
+    "<p id=\"p56\">&quot;Ui!&quot;—gritou sua mulher como se a houveram queimado. O barão olhou para ella: viu-a com os olhos brilhantes, as faces negras, a bôca torcida e os cabellos eriçados:</p>",
+    "<p id=\"p57\">E ía-se alevantando, alevantando ao ar com a pobre D. Sol sobraçada debaixo do braço esquerdo: o direito estendia-o por cima da mesa para seu filho D. Inigo de Biscaia.</p>",
+    "<p id=\"p58\">E aquelle braço crescia alongando-se para o mesquinho, que de medo não ousava bolir nem falar.</p>",
+    "<p id=\"p59\">E a mão da dama era preta e luzidia como o pello da podenga, e as unhas tinham-se-lhe estendido bom meio palmo, e recurvado em garras.</p>",
+    "<p id=\"p60\">&quot;Jesus, sancto nome de Deus!&quot;—bradou D. Diogo, a quem o terror dissipára as fumaças do vinho. E travando de seu filho com a esquerda, fez no ar com a direita uma e outra vez o signal da cruz.</p>",
+    "<p id=\"p61\">E sua mulher deu um grande gemido, e largou o braço de Inigo Guerra, que já tinha seguro, e continuando a subir ao alto, saiu por uma grande fresta, levando a filhinha que muito chorava.</p>",
+    "<p id=\"p62\">Desde esse dia não houve saber mais nem da mãe nem da filha. A podenga negra, essa sumiu-se por tal arte, que ninguem no castello lhe tornou a pôr a vista em cima.</p>",
+    "<p id=\"p63\">D. Diogo Lopes viveu muito tempo triste e aborrído, porque já não se atrevia a montear. Lembrou-se, porém, um dia de espairecer sua tristura, e em vez de ir á caça dos cerdos, ursos e zevras, sair á caça de mouros.</p>",
+    "<p id=\"p64\">Mandou, pois, levantar o pendão, desenferrujar e polir a caldeira, e provar seus arnezes. Entregou a Inigo Guerra, que já era mancebo e cavalleiro, o governo de seus castellos, e partiu com lustrosa mesnada de homens d&#x27;armas para a hoste d&#x27;el rei Ramiro, que ía em arrancada contra a mourisma de Hespanha.</p>",
+    "<p id=\"p65\">Por muito tempo não houve delle, em Biscaia, nem novas nem mensageiros.</p>",
+    "<p id=\"p66\">* * * * *</p>",
+    "<h2 id=\"p67\">TROVA SEGUNDA.</h2>",
+    "<p id=\"p68\">1</p>",
+    "<p id=\"p69\">Era um dia ao anoitecer: D. Inigo estava á mesa, mas não podia ceiar, que grandes desmaios lhe vinham ao coração. Um pagem muito mimoso e privado, que em pé diante delle esperava seu mandar, disse então para D. Inigo:—&quot;Senhor, porque não comeis?&quot;</p>",
+    "<p id=\"p70\">&quot;Que hei-de eu comer, Brearte, se meu senhor D. Diogo está captivo de mouros, segundo resam as cartas que ora delle são vindas?&quot;</p>",
+    "<p id=\"p71\">&quot;Mas seu resgate não é a vossa mofina: dez mil peões e mil cavalleiros tendes na mesnada de Biscaia: vamos correr terras dos mouros: serão os captivos resgate de vosso pae.&quot;</p>",
+    "<p id=\"p72\">&quot;O perro d&#x27;elrei de Leão fez sua paz com os cães de Toledo: e são elles que tem preado meu pae. Os alcaides e potestades do rei tredo e vil não deixariam passar a boa hoste de Biscaia.&quot;</p>",
+    "<p id=\"p73\">&quot;Quereis vós, senhor, um conselho, e não vos custará nem mealha?&quot;</p>",
+    "<p id=\"p74\">&quot;Dize, dize lá, Brearte.&quot;</p>",
+    "<p id=\"p75\">&quot;Porque não ides á serra procurar vossa mãe? Segundo ouço contar aos velhos ella é grande fada.&quot;</p>",
+    "<p id=\"p76\">&quot;Que dizes tu, Brearte? Sabes quem é minha mãe, e que casta é de fada?&quot;</p>",
+    "<p id=\"p77\">&quot;Grandes historias tenho ouvido do que se passou certa noite n&#x27;este castello: ereis vós pequenino, e eu ainda não era nado. Os porquês d&#x27;estas historias, isso Deus é que o sabe.&quot;</p>",
+    "<p id=\"p78\">&quot;Pois dir-t&#x27;os-hei eu agora. Chega-te para cá, Brearte.&quot;</p>",
+    "<p id=\"p79\">O pagem olhou de roda de si quasi sem o querer, e chegou-se para seu amo: era a obediencia, e ainda mais um certo arripio de medo, que o fazia chegar.</p>",
+    "<p id=\"p80\">&quot;Vês tu, Brearte, aquella fresta entaipada? Foi por alli que minha mãe fugiu. Como e porquê, aposto que já t&#x27;o hão contado?&quot;</p>",
+    "<p id=\"p81\">&quot;Senhor, sim! Levou vossa irman comsigo…&quot;</p>",
+    "<p id=\"p82\">&quot;Responder só ao que pergunto! Sei isso. Agora cal-te.&quot;</p>",
+    "<p id=\"p83\">O pagem poz os olhos no chão, de vergonha; que era humildoso e de boa raça.</p>",
+    "<p id=\"p84\">2</p>",
+    "<p id=\"p85\">E o cavalleiro começou o seu narrar:</p>",
+    "<p id=\"p86\">&quot;Desde aquelle dia maldicto meu pae poz-se a scismar: e scismava e amesquinhava-se, perguntando a todos os monteiros velhos se porventura tinham lembrança de haverem no seu tempo encontrado nas brenhas alguns medos ou feiticeiras. Aqui foi um não acabar de historias de bruxas e de almas penadas.</p>",
+    "<p id=\"p87\">Havia muitos annos que meu senhor pae se não confessava: alguns havia tambem que estava viuvo sem ter enviuvado.</p>",
+    "<p id=\"p88\">Certo domingo pela manhan nasceu o dia, alegre como se fôra de paschoa; e meu senhor D. Diogo acordou carrancudo e triste como costumava.</p>",
+    "<p id=\"p89\">Os sinos do mosteiro, lá em baixo no valle, tangiam tão lindamente que era um céu aberto. Elle poz-se a ouvi-los, e sentiu uma saudade que o fez chorar.</p>",
+    "<p id=\"p90\">&quot;Irei ter com o abbade:&quot;—disse elle lá comsigo:—&quot;quero-me confessar.<br/> Quem sabe se esta tristura ainda é tentação de Satanás?&quot;</p>",
+    "<p id=\"p91\">O abbade era um velhinho, sancto, sancto, que não o havia mais.</p>",
+    "<p id=\"p92\">Foi a elle que se confessou meu pae. Depois de dizer <em>mea culpa</em>, contou-lhe ponto por ponto a historia do seu noivado.</p>",
+    "<p id=\"p93\">&quot;Ui! filho,&quot;—bradou o frade—&quot;fizeste maridança com uma alma penada!&quot;</p>",
+    "<p id=\"p94\">&quot;Alma penada, não sei:&quot;—tornou D. Diogo;—&quot;mas era cousa do diabo.&quot;</p>",
+    "<p id=\"p95\">&quot;Era alma em pena: digo-t&#x27;o eu, filho:&quot;—replicou o abbade.—&quot;Sei a historia dessa mulher das serras. Está escripta ha mais de cem annos na ultima folha de um sanctoral godo do nosso mosteiro. Desmaios que te vem ao coração pouco me espantam. Mais que ancias e desmaios costumam roer lá por dentro os pobres excommungados.&quot;</p>",
+    "<p id=\"p96\">&quot;Então estou eu excommungado?&quot;</p>",
+    "<p id=\"p97\">&quot;Dos pés até á cabeça; por dentro e por fóra; que não ha que dizer mais nada.&quot;</p>",
+    "<p id=\"p98\">E meu pae, a primeira vez na sua vida, chorava pelas barbas abaixo.</p>",
+    "<p id=\"p99\">O bom do abbade amimou-o como a uma creança, consolou-o como a um malaventurado. Depois poz-se a contar a historia da dama das penhas, que é minha mãe … Deus me salve!</p>",
+    "<p id=\"p100\">E deu-lhe por penitencia ir guerrear os perros sarracenos por tantos annos quantos vivêra em peccado, matando tantos delles quantos dias nesses annos tinham corrido. Na conta não entravam as sextas-feiras, dia da paixão de Christo, em que seria irreverência trosquiar a vil relé de agarenos, cousa neste mundo mui indecente e escusada.</p>",
+    "<p id=\"p101\">Ora a historia da formosa dama das serras, de verbo ad verbum como estava na folha branca do sanctoral, resava assim, segundo lembranças do abbade.</p>",
+    "<p id=\"p102\">3</p>",
+    "<p id=\"p103\">No tempo dos reis godos—bom tempo era esse!—havia em Biscaia um conde, senhor de um castello posto em montanha fragosa, cercado pelas encostas e quebradas de larguissimo soveral. No soveral havia todo o genero de caça, e Argimiro o Negro (assim se chamava o rico-homem) gostava, como todos os nobres barões de Hespanha, principalmente de tres cousas boas; da guerra, do vinho e das damas; mas ainda mais do que de tudo isso, gostava de montear.</p>",
+    "<p id=\"p104\">Dama, possuia-a formosa, que era linda a condessa; vinho, não havia melhor adega que a sua; caça, era cousa que na selva não faltava.</p>",
+    "<p id=\"p105\">Seu pae, que fôra caçador e fragueiro, quando estava para morrer, chamou-o e disse-lhe:—&quot;Has-de jurar-me uma cousa que não te custará nada.&quot;</p>",
+    "<p id=\"p106\">Argimiro jurou que faria o que seu pae e senhor lhe ordenasse.</p>",
+    "<p id=\"p107\">&quot;É que nunca mates fera em cama e com cria, seja urso, javalí, ou veado. Se assim o fizeres, Argimiro, nunca nas tuas selvas e devezas faltará em que exercites o mais nobre mister de um fidalgo. Além d&#x27;isso, se tu souberas o que um dia me aconteceu… Escuta-me, que é um horrendo caso….&quot;</p>",
+    "<p id=\"p108\">O velho não pôde acabar; porque a morte lhe cravou n&#x27;este momento as garras. Murmurou algumas palavras inintelligiveis: revirou os olhos, e feneceu. Deus seja com a sua alma!</p>",
+    "<p id=\"p109\">Tinham passado annos: certo dia chegou ao castello do conde um mensageiro d&#x27;elrei Wamba. Chamava-o elrei a Toledo para o acompanhar com sua mesnada contra o rebelde Paulo. Os outros nobres-homens das cercanias eram como elle chamados.</p>",
+    "<p id=\"p110\">Antes, porém, de partirem junctaram-se todos no castello de Argimiro para fazerem uma grande montaria com mais de cem alãos, sabujos, e lebreus, cincoenta monteiros, e moços de bésta sem conto. Era uma vistosa caçada.</p>",
+    "<p id=\"p111\">Saíram no quarto d&#x27;alva: correram valles e montes; bateram bosques e matos. Era, comtudo, meio dia e ainda não haviam alevantado porco, urso, zebra ou veado. Blasphemavam de sanha os cavalleiros, praguejavam, e depennavam as barbas.</p>",
+    "<p id=\"p112\">Argimiro, que por longa experiencia conhecia os sitios mais profundos da espessura, sentiu lá por dentro uma tentação do diabo.</p>",
+    "<p id=\"p113\">&quot;Os meus hospedes, pensava elle, não partirão sem beberem alguns cangirões de vinho sobre uma ou duas peças de caça. Juro-o por alma de meu pae.&quot;</p>",
+    "<p id=\"p114\">E seguido de alguns monteiros com suas trélas de cães, affastou-se da companhia, e deu a andar, a andar, até que se lançou por um valle abaixo.</p>",
+    "<p id=\"p115\">O valle era escuro e triste: corria pelo meio uma ribeira fria e malassombrada. As bordas da ribeira eram penhascosas e faziam muitas quebradas.</p>",
+    "<p id=\"p116\">Argimiro chegou á primeira volta do rio: parou, poz-se a olhar de roda, e achou o que procurava. Abria-se uma caverna na encosta fragosa, que descia até a estreita senda da margem por onde o cavalleiro caminhava. Argimiro entrou na bôca da cova, e a um acêno entraram após elle monteiros, moços de bésta, alãos, sabujos e lebreus, fazendo grande matinada.</p>",
+    "<p id=\"p117\">Era o covil de um onagro: a fera deu um gemido, e deixando as suas crias, estendeu-se no chão, e abaixou a cabeça como quem supplicava.</p>",
+    "<p id=\"p118\">&quot;A ella!&quot;—gritou Argimiro; mas gritou voltando a cara.</p>",
+    "<p id=\"p119\">A matilha saltou no pobre animal; que soltou outro gemido, e cahiu todo ensanguentado.</p>",
+    "<p id=\"p120\">Uma voz soou então nos ouvidos do conde, e dizia:—&quot;Orphãos ficaram os cachorrinhos do onagro: mas pelo onagro tu ficarás deshonrado.&quot;</p>",
+    "<p id=\"p121\">&quot;Quem ousa aqui falar agouros?&quot;—gritou o rico-homem, olhando iroso para os monteiros. Todos guardavam silencio: mas todos estavam pallidos.</p>",
+    "<p id=\"p122\">Argimiro pensou um momento: depois saindo da cova, murmurou:—&quot;Vá com mil Satanases!&quot;</p>",
+    "<p id=\"p123\">E com alegres toques de buzina e latidos da matilha fez conduzir ao castello a prêa que tinha preado.[1]</p>",
+    "<p id=\"p124\">E tomando o seu girifalte prima em punho, ordenou aos monteiros fossem dizer aos nobres caçadores, que dentro de duas horas voltassem, porque achariam em seu paço comida bem aparelhada.</p>",
+    "<p id=\"p125\">Depois, seguido dos falcoeiros, começou a encaminhar-se para o solar, lançando nebris e falcões, e ajuntando caça de volateria, que a havia por aquelles montes mui basta.</p>",
+    "<p id=\"p126\">4</p>",
+    "<p id=\"p127\">Dobrava a campa da torre de menagem no castello do conde Argimiro: dobrava pela linda condessa, que seu nobre marido havia matado.</p>",
+    "<p id=\"p128\">Andas cubertas de dó a levam a enterrar ao mosteiro vizinho: os frades vão atraz das andas cantando as orações dos finados: após os frades vae o rico-homem vestido de grossa estamenha, cingido com uma corda, e rasgando pelas sarças e pedras os pés que leva descalços.</p>",
+    "<p id=\"p129\">Porque matou elle sua mulher, e porque ía elle descalço?</p>",
+    "<p id=\"p130\">Eis o que a esse respeito refere a lenda escripta na folha branca do sanctoral.</p>",
+    "<p id=\"p131\">5</p>",
+    "<p id=\"p132\">Dous annos duraram guerras d&#x27;elrei Wamba: foram guerras mui de contar.</p>",
+    "<p id=\"p133\">E por lá andou o rico-bomem com seus bucellarios, que assim se diziam então acostados e homens d&#x27;armas. Fez estrondosas façanhas e cavallarias; mas voltou cuberto de cicatrizes, deixando por campos de batalha gasta e consumida a sua valente mesnada.</p>",
+    "<p id=\"p134\">E atravessando de Toledo para Biscaia seguia-o apenas um velho escudeiro. Velho e cheio de cans e rugas tambem elle era, não de annos, mas de penas e de trabalhos.</p>",
+    "<p id=\"p135\">Caminhava triste e feroz no aspecto; porque do seu castello lhe eram vindas novas d&#x27;entristecer e raivar.</p>",
+    "<p id=\"p136\">E cavalgando noite e dia por montes e charnecas, por bosques e por jardías, imaginava no modo por que descobriria se eram falsas ou verdadeiras essas novas de mau peccado.</p>",
+    "<p id=\"p137\">6</p>",
+    "<p id=\"p138\">No solar do conde Argimiro, um anno depois da sua partida, ainda tudo dava mostras da magua e saudade da condessa: as salas estavam forradas de negro; de negro eram os trajos della; nos pateos interiores dos paços crescêra a herva, de modo que se podia ceifar: as reixas e as gelosias das janellas não se haviam tornado a abrir: descantes dos servos e servas, sons de psalterios e harpas tinham deixado de soar.</p>",
+    "<p id=\"p139\">Mas ao cabo do segundo anno tudo apparecia mudado: as colgaduras eram de prata e matiz; brancos e vermelhos os trajos da bella condessa; pelas janellas do paço restrugia o ruído da musica e dos saraus; e o solar de Argimiro estava por dentro e por fóra alindado.</p>",
+    "<p id=\"p140\">Um antigo villico do nobre conde fôra quem destas mudanças o avisára. Doíam-lhe tantos folgares e contentamentos; doía-lhe a honra de seu senhor, pelo que elle via e pelo que se murmurava.</p>",
+    "<p id=\"p141\">Eis-aqui como se passára o caso:</p>",
+    "<p id=\"p142\">7</p>",
+    "<p id=\"p143\">Longe do condado do illustre barão Argimiro o Negro, para as bandas de Galliza, vivia um nobre gardingo—como quem dissesse infanção—gentil homem e mancebo, chamado Astrigildo o Alvo.</p>",
+    "<p id=\"p144\">Contava vinte e cinco annos; os sonhos das suas noites eram de formosas damas; eram de amores e deleites; mas ao romper da manhan todos elles se desfaziam, que ao saír ao campo não via senão pastoras tostadas do sol e das neves, e as servas grosseiras do seu solar.</p>",
+    "<p id=\"p145\">Destas estava elle farto. Mais de cinco tinha enganado com palavras; mais de dez comprado com ouro; mais de outras dez, como nobre e senhor que era, brutamente violado.</p>",
+    "<p id=\"p146\">Com vinte e cinco annos, já no livro da justiça divina se lhe haviam escripto mais de vinte e cinco grandes maldades.</p>",
+    "<p id=\"p147\">Uma noite sonhou Astrigildo que corria serras e valles com a rapidez do vento, montado em onagro silvestre, e que, depois de correr muito, chegava alta noite a um solar, onde pedia agasalho:</p>",
+    "<p id=\"p148\">E que formosa dama o recebia, e que em poucos instantes um do outro se enamorava.</p>",
+    "<p id=\"p149\">Acordou sobresaltado; e durante o dia inteiro não pensou em outra cousa senão na formosa dama que víra nos sonhos da madrugada.</p>",
+    "<p id=\"p150\">Tres noites se repetia o sonho: tres dias o mancebo scismava. Encostado á varanda de um eirado, na tarde do terceiro dia, olhava triste para as montanhas do norte, que via lá no horisonte como nuvens pardacentas. O sol começou a descer no poente, e ainda elle estava embebido em seu melancholico scismar.</p>",
+    "<p id=\"p151\">Por acaso volveu então os olhos para o terreiro que lhe ficava por baixo: um onagro da floresta estava ahi deitado como se fosse manso jumento: era inteiramente semelhante áquelle com que havia sonhado.</p>",
+    "<p id=\"p152\">Sonhos de tres noites a fio não mentem: Astrigildo desceu á pressa ao terreiro: o onagro quieto deixou-se enfrear e selar; e a Deus e á ventura, o mancebo cavalgou nelle e deitou pela encosta abaixo.</p>",
+    "<p id=\"p153\">Cumpria-se tudo á risca: o onagro não corria, voava.</p>",
+    "<p id=\"p154\">Mas o ceu começou de toldar-se com o anoitecer: a escuridão cresceu e desfechou em vento, trovões, chuva e raios. O mancebo começava a perder o tino, e o onagro dobrava a carreira, e bufava violentamente. Parou, emfim, a horas mortas. Sem saber como, Astrigildo achou-se junto das barreiras de um solar acastellado.</p>",
+    "<p id=\"p155\">Tocou a sua buzina, que deu um som prolongado e trémulo, porque elle tremia de susto e de frio. Apenas cessou de tocar, a ponte levadiça desceu, muitos escudeiros saíram a recebe-lo entre tochas, e as salas dos paços illuminaram-se.</p>",
+    "<p id=\"p156\">Era que tambem a condessa tinha por tres noites sonhado!</p>",
+    "<p id=\"p157\">* * * * *</p>",
+    "<p id=\"p158\">8</p>",
+    "<p id=\"p159\">A clepsidra marca a hora de sexta nocturna, e ainda dura o sarau no solar do conde de Biscaia; porque a nobre condessa e o gentil Astrigildo assistem ás danças e jogos dos libertos e servos, que para elles espairecerem folgam lá na sala d&#x27;armas. Mas n&#x27;um aposento baixo do solar um homem está em pé com um punhal na mão, olhar furibundo, e o cabello eriçado, parecendo escutar longinqua toada.</p>",
+    "<p id=\"p160\">Outro homem está diante delle dizendo-lhe:—Senhor, ainda não é tempo para punir o grande peccado. Quando elles se recolherem, aquella luz que vêdes acolá ha-de apagar-se: subi então, e achareis desempedido o caminho secreto para a camara, que é a mesma do vosso noivado.&quot;</p>",
+    "<p id=\"p161\">E o que falava saiu, e d&#x27;ahi a pouco a luz apagou-se, e o homem dos cabellos hirtos e do olhar esgazeado subiu por uma ingreme e tenebrosa escada.</p>",
+    "<p id=\"p162\">* * * * *</p>",
+    "<p id=\"p163\">9</p>",
+    "<p id=\"p164\">Quando pela manhan cedo o conde Argimiro do seu balcão principal ordenava que levassem o corpo da condessa a um mosteiro de Donas, que elle fundára para ahi ter seu moimento, elle e os de sua casa, e dizia aos homens de armas que arrastassem o cadaver de Astrigildo, e o despenhassem de um grande barrocal abaixo, viu um onagro silvestre deitado a um canto do pateo.</p>",
+    "<p id=\"p165\">&quot;Um onagro assim manso é cousa que nunca vi:—disse elle ao villico, que estava alli ao pé.—Como veio aqui este onagro?&quot;</p>",
+    "<p id=\"p166\">O villico ía a responder, quando se ouviu uma voz: dir-se-hia que era o ar que falava.</p>",
+    "<p id=\"p167\">&quot;Foi nelle que veio Astrigildo: será elle que o levará. Por ti ficaram orphãos os filhinhos do onagro, mas por via do onagro ficaste, oh conde, deshonrado. Foste crú com as pobres feras: Deus acaba de vinga-las.&quot;</p>",
+    "<p id=\"p168\">&quot;Misericordia!—bradou Argimiro, porque naquelle momento se lembrou da maldicta caçada.</p>",
+    "<p id=\"p169\">Neste momento os homens do conde saíam com o cadaver sangrento do mancebo: o onagro, apenas o viu, saltou como um leão no meio da turba, que fez fugir, e segurando com os dentes o morto, arrastou-o para fóra do castello, e, como se tivesse em si uma legião de demonios, foi precipitar-se com elle do barrocal abaixo.</p>",
+    "<p id=\"p170\">Era por isso que o conde ía cingido de corda e descalço após os frades e a tumba. Queria fazer penitencia no mosteiro por haver quebrado o juramento que tinha feito a seu pae.</p>",
+    "<p id=\"p171\">As almas da condessa e do gardingo cahiram de chofre no inferno por terem deixado a vida em adulterio, que é peccado mortal.</p>",
+    "<p id=\"p172\">Desde esse tempo as duas miseraveis almas teem apparecido a muita gente nos desvios da Biscaia: ella vestida de branco e vermelho, assentada nas penhas cantando lindas toadas: elle retouçando ahi perto, na figura de um onagro.</p>",
+    "<p id=\"p173\">Tal foi a historia que o velho abbade contou a meu pae, e que elle me relatou a mim antes de ír cumprir sua penitencia nessa guerra de mouros que lhe foi tão fatal.&quot;</p>",
+    "<p id=\"p174\">Assim concluiu Inigo Guerra. Brearte, o pagem Brearte, sentia os cabellos arripiarem-se-lhe. Por largo tempo ficou immovel defronte de seu senhor: ambos elles em silencio. O moço rico-homem não podia engulir bocado.</p>",
+    "<p id=\"p175\">Tirou por fim da escarcela a carta de D. Diogo para a tornar a ler. As miserias e lastimas que ahi recontava eram taes, que D. Inigo sentiu o pranto gotejar-lhe abundante pelas faces abaixo.</p>",
+    "<p id=\"p176\">Então ergueu-se da mesa para se ír deitar. Nem o barão nem o pagem pregaram olho toda a noite; este de medroso, aquelle de desconsolado.</p>",
+    "<p id=\"p177\">E nos ouvidos de Inigo Guerra soavam contínuo as palavras de Brearte:—Porque não ides á serra procurar vossa mãe?—Só por encantamento seria de feito possível tirar das unhas dos mouros o nobre senhor de Biscaia.</p>",
+    "<p id=\"p178\">Rompeu, finalmente, a alvorada.</p>",
+    "<p id=\"p179\">* * * * *</p>",
+    "<h2 id=\"p180\">TROVA TERCEIRA</h2>",
+    "<p id=\"p181\">1</p>",
+    "<p id=\"p182\">Mensageiros após mensageiros, cartas sobre cartas são vindos de Toledo a Inigo Guerra. Elrei de Leão resgatava todos os dias seus cavalleiros por cavalleiros mouros; mas não tinha wali ou kaid captivo, que podesse dar em troca por tão nobre senhor como o senhor de Biscaia.</p>",
+    "<p id=\"p183\">E muitos dos redemidos eram das bandas das serras: e estes, trazendo as mensagens, contavam ainda mais lastimas do velho D. Diogo Lopes, do que, se é possível, essas de que resavam as cartas.</p>",
+    "<p id=\"p184\">&quot;Á porta do aguião em Toledo—diziam elles—tem a mourisma um grande campo todo mui bem apalancado: aqui fazem grandes festas, guinolas, e touros nos dias dos seus perros sanctos, segundo lá lhos prégam e determinam khatibs e ulemás.</p>",
+    "<p id=\"p185\">&quot;Gaiolas de bestas-feras muitas ha ahí, cousa mui de vêr e pasmar: os tigres e leões não as rompem; rompê-las mãos de homens, fôra pequice sómente o imagina-lo.</p>",
+    "<p id=\"p186\">&quot;N&#x27;uma destas prisões, quasi nú, com adovas de pés e mãos, está o illustre rico-homem, que já foi capitão de grandes e lustrosas mesnadas.&quot;</p>",
+    "<p id=\"p187\">&quot;Cortezes costumam ser mouros com seus captivos fidalgos. Fazem esta perraria a D. Diogo Lopes, porque já são passados tres annos, e não ha vêr seu resgate.&quot;</p>",
+    "<p id=\"p188\">E os peregrinos que vinham do captiveiro e relatavam taes cousas, bem ceados e agasalhados no castello, iam-se no outro dia com Deus, levando provída a escarcela, e em boa e sancta paz.</p>",
+    "<p id=\"p189\">Quem não ficava em paz era D. Inigo:—&quot;Porque não vaes tu á serra?&quot;—dizia-lhe uma voz ao ouvido.—&quot;Porque não ides procurar vossa mãe?&quot;—repetia-lhe o pagem Brearte.</p>",
+    "<p id=\"p190\">Que lhe havia de fazer? Uma noite inteira levou em claro a pensar nisso. Pela manhan, a Deus e á sorte, ei-lo que emfim se resolve a tentar a aventura, bem que de seu mau grado.</p>",
+    "<p id=\"p191\">Benzeu-se vinte vezes, para não ter lá de persignar-se. Resou o <em>Pater</em>, a <em>Ave</em>, e o <em>Credo</em>; porque não sabia se em breve essas orações seriam cousa de recordar-se.</p>",
+    "<p id=\"p192\">E seguido de um mastim seu predilecto, a pé e com um venábulo na mão, foi-se através das brenhas por uma vereda que dizia para os pincaros tristes e ermos, onde era tradição que a linda dama linha apparecido a seu pae.</p>",
+    "<p id=\"p193\">2</p>",
+    "<p id=\"p194\">Trinam os rouxinoes nos balseiros, murmuram ao longe as aguas dos regatos; ramalha a folhagem brandamente com a viração da manhan: vae uma linda madrugada.</p>",
+    "<p id=\"p195\">E Inigo Guerra galga manso e manso os carris empinados, trepa de barrocal em barrocal, e apesar de seu muito esforço, sente bater-lhe o coração com ancia desacostumada.</p>",
+    "<p id=\"p196\">Onde as matas faziam alguma clareira, ou as penhas alguma chapada,<br/> D. Inigo parava um pouco tomando o folego, e pondo-se a escutar.</p>",
+    "<p id=\"p197\">Muito havia que andava embrenhado: o sol ía alto, e o dia calmoso: ao canto do rouxinol seguira o piar da cigarra.</p>",
+    "<p id=\"p198\">E encontrou uma fonte que rebentava de rochedo negro, e saltando de aresta em aresta vinha cahir em almacega tosca, onde o sol parecia dançar no bolir das ondasinhas, que fazia o despenho da cascata.</p>",
+    "<p id=\"p199\">D. Inigo assentou-se á sombra da rocha, e tirando a sua monteira matou a sêde que trazia, e poz-se a lavar o rosto e a cabeça do suor e pó, que não lhe faltava.</p>",
+    "<p id=\"p200\">O mastim, depois de beber, deitou-se ao pé delle, e com a lingua pendente arquejava de cansado.</p>",
+    "<p id=\"p201\">De repente o cão poz-se em pé, e arremetteu com um grande ladro.</p>",
+    "<p id=\"p202\">D. Inigo volveu os olhos: um jumento silvestre pascia na orla da clareira juncto de um frondoso carvalho.</p>",
+    "<p id=\"p203\">&quot;Tarik!—gritou o mancebo—Tarik!&quot;—Mas Tarik ía avante e não escutava.</p>",
+    "<p id=\"p204\">&quot;Ai, deixa-o correr, meu filho! Não é para o teu mastim levar a melhor desse onagro.&quot;</p>",
+    "<p id=\"p205\">Isto dizia uma voz que, lá em cima no alto da penha, começou de soar.</p>",
+    "<p id=\"p206\">Olhou: linda mulher estava ahi assentada, e com um gesto amoroso e um sorriso d&#x27;anjo para elle se inclinava.</p>",
+    "<p id=\"p207\">&quot;Minha mãe! minha mãe!—bradou Inigo Guerra alevantando-se: e lá comsigo dizia:</p>",
+    "<p id=\"p208\">—Vade retro! Sancto Hermenegildo me valha!&quot;</p>",
+    "<p id=\"p209\">E como molhára a cabeça, sentiu que os cabellos se lhe iam alçando de arripiados.</p>",
+    "<p id=\"p210\">&quot;Filho, na bôca palavras dôces; no coração palavras damnadas. Mas que importa, se és meu filho? Dize o que queres de mim, que será tudo feito a teu talante e vontade.&quot;</p>",
+    "<p id=\"p211\">O moço cavalleiro nem acertava a falar com medo. Já a este tempo<br/> Tarik gemia uivando debaixo dos pés do onagro.</p>",
+    "<p id=\"p212\">&quot;Captivo está de mouros ha annos meu pae D. Diogo Lopes:—disse por fim titubeando.—Quizera me ensinasseis, senhora, o modo como hei-de salva-lo.&quot;</p>",
+    "<p id=\"p213\">&quot;Seu mal, tão bem como tu, eu sei. Se podesse ter-lhe-hia accorrido, sem que viesses requere-lo; mas o velho tyranno do ceu quer que elle pene tantos annos quantos viveu com a … com a que sandeus chamam Dama Pé-de-Cabra.&quot;</p>",
+    "<p id=\"p214\">&quot;Não blasphemeis contra Deus, minha mãe, que é enorme culpa:—interrompeu o mancebo cada vez mais horrorisado.</p>",
+    "<p id=\"p215\">&quot;Culpa?! Não ha para mim innocencia nem culpa:—replicou a dama rindo ás gargalhadas.</p>",
+    "<p id=\"p216\">Era um rir de dorminte, triste e medonho. Se o diabo ri, como aquelle deve de ser o rir do diabo.</p>",
+    "<p id=\"p217\">O cavalleiro não pôde dizer mais palavra.</p>",
+    "<p id=\"p218\">&quot;Inigo!—proseguiu ella—falta um anno para cumprir-se o captiveiro do nobre senhor de Biscaia. Um anno passa depressa: mais depressa eu t&#x27;o farei passar. Vês tu aquelle valente onagro? Quando uma noite acordando o achares ao pé de ti, manso como um cordeiro, cavalga nelle sem susto, que te levará a Toledo, onde livrarás teu pae.—E bradando accrescentou:—Estás por isto, Pardalo?&quot;</p>",
+    "<p id=\"p219\">O onagro fitou as orelhas, e em signal de approvação começou a azurrar; começou por onde ás vezes academias acabam.[2]</p>",
+    "<p id=\"p220\">Depois a dama poz-se a cantar uma cantiga de bruxas, acompanhando-se de um psalterio, de que tirava mui estranhas toadas:</p>",
+    "<p id=\"p221\">Pelo cabo da vassoura,<br/> Pela corda da polé,<br/> Pela vibora que vê,<br/> Pela Sura e pela Toura.</p>",
+    "<p id=\"p222\">Pela vara do condão,<br/> Pelo panno da peneira,<br/> Pela velha feiticeira,<br/> Do finado pela mão,</p>",
+    "<p id=\"p223\">Pelo bode rei da festa,<br/> Pelo capo inteiriçado,<br/> Pelo infante dessangrado<br/> Que a bruxa chupou á sésta;</p>",
+    "<p id=\"p224\">Pelo craneo alvo e lustroso<br/> Em que sangue se libou,<br/> E do irmão, que irmão matou,<br/> Pelo arranco doloroso;</p>",
+    "<p id=\"p225\">Pelo nome de mysterio<br/> Que em palavras se não diz<br/> Vinde já precitos vis;<br/> Vinde ouvir o meu psalterio!</p>",
+    "<p id=\"p226\">E dançae-me aqui na terra<br/> Uma dança doudejante,<br/> Que entonteça n&#x27;um instante<br/> O meu filho Inigo Guerra.</p>",
+    "<p id=\"p227\">Que elle durma um anno inteiro,<br/> Como em somno de uma hora,<br/> Juncto á fonte que alli chora,<br/> Sobre a relva deste outeiro.</p>",
+    "<p id=\"p228\">Emquanto a dama cantava estas cantigas, o mancebo sentia um quebramento nos membros que crescia cada vez mais, e que o obrigou a assentar-se.</p>",
+    "<p id=\"p229\">E logo, logo, ouviu-se um ruido abafado como de trovões e de ventanias engolfando-se em covoadas: depois o céu começou de toldar-se, e cada vez era mais cris, até que, emfim, apenas uma luz de crepusculo o allumiava.</p>",
+    "<p id=\"p230\">E a mansa almacega refervia, e os penedos rachavam, e as arvores torciam-se, e os ares sibilavam.</p>",
+    "<p id=\"p231\">E das bolhas da agua da fonte, e das fendas dos rochedos, e d&#x27;entre as ramas dos robles, e da vastidão do ar via-se descer, subir, romper, saltar … o quê?—Cousa muito espantavel.</p>",
+    "<p id=\"p232\">Eram mil e mil braços sem corpos, negros como carvão, tendo nos cotos uma aza, e na mão cada um uma especie de facho.</p>",
+    "<p id=\"p233\">Como a palha que o tufão levanta na eira, aquella multidão de candeias cruzava-se, revolvia-se, unia-se, separava-se, remoinhava, mas sempre com certa cadencia, como que dançando a compasso.</p>",
+    "<p id=\"p234\">A D. Inigo andava a cabeça á roda: as luzes pareciam-lhe azues, verdes, e vermelhas, mas corria-lhe pelos membros uma languidez tão suave, que não teve animo para fazer o signal da cruz, e afugentar aquelle bando de Satanazes.</p>",
+    "<p id=\"p235\">E sentia-se esvaecer, e pouco a pouco adormecia, e d&#x27;alli a pouco roncava.</p>",
+    "<p id=\"p236\">Entretanto no castello tinham dado pela sua falta. Esperaram-no até a noite; esperaram-no uma semana, um mez, um anno, e não o viam voltar. O pobre Brearte correu por muito tempo a serra; mas o sitio em que o cavalleiro jazia, isso é que não havia lá chegar.</p>",
+    "<p id=\"p237\">3</p>",
+    "<p id=\"p238\">Inigo acordou alta noite: tinha dormido algumas horas; ao menos elle assim o cria. Olhou para o céu, viu estrellas: apalpou ao redor, achou terra: escutou, ouviu ramalhar as arvores.</p>",
+    "<p id=\"p239\">Pouco a pouco é que se foi recordando do que passára com sua malaventurada mãe; porque a principio não se lembrava de nada.</p>",
+    "<p id=\"p240\">Pareceu-lhe então ouvir respirar ali perto: affirmou a vista: era o onagro Pardalo.</p>",
+    "<p id=\"p241\">&quot;Já agora meio enfeitiçado estou eu—pensou elle:—corramos o resto da aventura, a vêr se posso salvar meu pae.&quot;</p>",
+    "<p id=\"p242\">E pondo-se em pé encaminhou-se para o valente animal, que já estava enfreado e sellado: cujos eram os arreios, isso sabia-o o diabo.</p>",
+    "<p id=\"p243\">Hesitou, todavia, um momento: tinha seus escrupulos—a boas horas vinham elles—de cavalgar naquelle corredor infernal.</p>",
+    "<p id=\"p244\">Então ouviu nos ares uma voz vibrada, que cantava mui entoado: era a voz da terrivel Dama Pé-de-Cabra:</p>",
+    "<p id=\"p245\">Cavalga, meu cavalleiro,<br/> No alentado corredor;<br/> Vae salvar o bom senhor;<br/> Vae quebrar seu captiveiro.</p>",
+    "<p id=\"p246\">Pardalo, não comerás<br/> Nem cevada nem aveia,<br/> Não terás jantar nem ceia,<br/> Rijo e leve voltarás.</p>",
+    "<p id=\"p247\">Nem açoute nem espora<br/> Requer elle, oh cavalleiro!<br/> Corre, corre bem ligeiro,<br/> Noite e dia a toda a hora.</p>",
+    "<p id=\"p248\">Freio ou sella não lhe tires,<br/> Não lhe fales, não o ferres,<br/> Na carreira não te aterres,<br/> Para traz nunca te vires.</p>",
+    "<p id=\"p249\">Upa! firme!—ávante, ávante!<br/> Breve, breve, a bom correr!<br/> Um minuto não perder,<br/> Bem que o gallo ainda não cante.</p>",
+    "<p id=\"p250\">&quot;Vá!—gritou Inigo Guerra com uma especie de phrenesi, que nelle produzíra aquelle cantar estranho; e d&#x27;um pulo cavalgou no quedo onagro.</p>",
+    "<p id=\"p251\">Mas apenas se firmou na sella, pst!—ei-lo que parte!</p>",
+    "<p id=\"p252\">4</p>",
+    "<p id=\"p253\">Postoque em paz com os christãos, os mouros de Toledo tem pelas torres, cubelos e adarves seus atalaias e vigias, e nos montes que dizem para a fronteira de Leão seus fachos e almenaras.</p>",
+    "<p id=\"p254\">Mas se o rei leonez soubesse como descuidosa jaz Toledo: como ao anoitecer se deixam dormir vigias, se deixam de accender fachos, quebraria seus juramentos, e faria contra aquellas partes uma repentina arrancada.</p>",
+    "<p id=\"p255\">Salvo ter de ir depois ao seu confessor dizer <em>confiteor Deo</em>, e <em>peccavi</em>; porque o quebrar juramento, ainda que seja a cães descridos, dizem ser feio peccado.</p>",
+    "<p id=\"p256\">Era a hora do luscofusco: ao sol posto os de Toledo, mirando para a banda do norte, viram lá muito ao longe vir correndo uma nuvem negra, ondeando e fazendo voltas no céu, como a estrada as fazia na terra por entre os montes: dir-se-hia que vinha embriagada.</p>",
+    "<p id=\"p257\">Era primeiro um pontinho; depois crescêra e crescêra: quando anoiteceu estava já perto e cubria um grande espaço.</p>",
+    "<p id=\"p258\">O almuhaden, subindo á torre da mesquita, chamava os crentes de<br/> Malamede para a oração da tarde.</p>",
+    "<p id=\"p259\">Mas com a sua voz esganiçada misturou-se o estourar dos trovões: era como um tiple e um baixo.</p>",
+    "<p id=\"p260\">E passou um tufão de vento, que embrenhando-se e remoinhando nas barbas longas e brancas do almuhaden, lhe fustigou com ellas a cara.</p>",
+    "<p id=\"p261\">Começou então a cahir uma corda de chuva, que nem moços nem velhos se lembravam de ter visto cousa semelhante em nenhuma parte.</p>",
+    "<p id=\"p262\">Aqui verieis os esculcas a aninharem-se nas guaritas das torres; os roldas e sobre-roldas a fugirem pelos adarves; os facheiros a sumirem-se debaixo das almenaras: os hadjis a acolherem-se ás mesquitas molhados até os ossos; as velhas, que tinham saído ao vozear do almuhaden, levadas pelas torrentes das ruas tortuosas e estreitas, bradando por Mafoma e por Allah. E a agua cahindo cada vez mais!</p>",
+    "<p id=\"p263\">Dous unicos movimentos fazem então os moradores de Toledo: uns fogem, outros agacham-se. E a agua cahindo cada vez mais!</p>",
+    "<p id=\"p264\">O pavor quebra todos os animos: os cacizes esconjuram a procella: os faquires penitentes gritam que se acaba o mundo, e que lhes deixe os seus haveres aquelle que quizer salvar-se. E a agua cahindo cada vez mais!</p>",
+    "<p id=\"p265\">A salvação de Toledo foi não se terem fechado suas portas: se assim não succedesse, dentro do recincto dos muros morria toda a mourisma affogada.</p>",
+    "<p id=\"p266\">5</p>",
+    "<p id=\"p267\">Na prisão estava D. Diogo encostado ás grades de ferro. O pobre velho entretinha-se a ouvir aquelle medonho chover; porque a noite era comprida, e elle não tinha que fazer mais nada.</p>",
+    "<p id=\"p268\">Mas como o terreiro ante a sua gaiola de feras era rodeado de muros, a chuva não podia escoar-se toda, e vinha crescendo de modo que já elle sentia os pés molhados.</p>",
+    "<p id=\"p269\">E tambem começou a ter medo de morrer, apesar da sua miseria. Bem sabia D. Diogo que a morte é a maior dellas todas; que não era o senhor de Biscaia atheu, philosopho, nem parvo.</p>",
+    "<p id=\"p270\">Mas lá divisa um vulto alvacento, que saltou por cima do palanque; e sente ao mesmo tempo no meio do terreiro—plash!—</p>",
+    "<p id=\"p271\">E ouviu uma voz que dizia:—Nobre senhor D. Diogo, onde é que vós vos achaes!&quot;—</p>",
+    "<p id=\"p272\">&quot;Que vejo e ouço?!—exclamou o velho.—Um trajo que não alveja, não é trajo d&#x27;ismaelita; uma voz que não fala algaravia, não é d&#x27;infiel; um salto de tal altura não é de cavalleiro do mundo. Por vossa fé dizei-me, sois anjo, ou sois Sanctiago?&quot;</p>",
+    "<p id=\"p273\">&quot;Meu pae, meu pae!—acudiu o cavalleiro—já não conheceis a fala de Inigo? Sou eu que venho salvar-vos.&quot;</p>",
+    "<p id=\"p274\">E D. Inigo descavalgou, e travando das grossas reixas tentava allui-las: a agua dava-lhe já pelos artelhos, e elle não fazia nada.</p>",
+    "<p id=\"p275\">Cheio de afflicção o mancebo quiz invocar o nome de Jesus; mas lembrou-se de como alli viera, e o bento nome expirou-lhe nos labios.</p>",
+    "<p id=\"p276\">Todavia Pardalo pareceu adivinhar o seu intimo pensamento; porque soltou um gemido agudo e prompto, como se o houvessem tocado com um ferro em braza.</p>",
+    "<p id=\"p277\">E empurrando com a cabeça D. Inigo, voltou a anca para a grade.</p>",
+    "<p id=\"p278\">Pan!—foi o som que se ouviu. Com um só couce a reixa estava no chão, e as hombreiras de pedra tinham voado em mil rachas. Quer m&#x27;o creiam quer não, di-lo a historia: eu com isto não perco nem ganho.</p>",
+    "<p id=\"p279\">D. Diogo, esse ficou-o crendo; porque uma lasca de pedra bateu-lhe nos dous ultimos dentes que tinha, e metteu-lh&#x27;os pela goela abaixo. Por isso elle com a dôr não podia dizer palavra.</p>",
+    "<p id=\"p280\">Seu filho fê-lo cavalgar ante si, e cavalgando após elle, bradou:—Meu pae, estaes salvo!&quot;</p>",
+    "<p id=\"p281\">E Pardalo de um pulo galgou de novo o palanque. Pois tinha bons quinze palmos!</p>",
+    "<p id=\"p282\">Pela manhan não havia signal de chuva; o ar estava limpo e sereno, e quando os mouros foram vêr o que succedêra a D. Diogo Lopes, não lhe acharam sequer o rasto.</p>",
+    "<p id=\"p283\">6</p>",
+    "<p id=\"p284\">D. Inigo e seu pae, o velho senhor de Biscaia, passam as portas de Toledo com a rapidez da frecha: n&#x27;um abrir e fechar d&#x27;olhos ficam-lhe para traz muros, torres, barbacans e atalaias. A batega vae diminuindo: rasgam-se as nuvens, e vêem-se já reluzir algumas estrellas, que parecem outros tantos olhos com que o céu espreita através do negrume o que se passa cá em baixo.</p>",
+    "<p id=\"p285\">A estrada, pelas descidas e subidas dos recostos, converteu-se em leito de torrente, nos plainos converteu-se em lago.</p>",
+    "<p id=\"p286\">Mas pelos lagos e torrentes o valente onagro rompia ávante, bufando como um damnado.</p>",
+    "<p id=\"p287\">Não subiram bem um monte, já descem pelo outro recosto abaixo; ainda bem não chegaram a uma clareira, já sentem em profunda floresta gotejarem-lhes em cima os ramos agitados das arvores.</p>",
+    "<p id=\"p288\">Pouco mais é de meia-noite, e os topos nevados do Vindio recortam o chão estrellado do céu já limpo, semelhantes aos dentes de uma serra gigante capaz de dividir cêrceo o hemispherio austral do hemispherio boreal.</p>",
+    "<p id=\"p289\">E Pardalo investe sempre em galope desfeito com as montanhas disformes, e desce aos valles temerosos, e cada vez mais ligeiro, como o seu nome o indica, parece menos quadrupede que passaro.</p>",
+    "<p id=\"p290\">Mas que ruido é esse que sobreleva ao do vento? Que é isso que, lá ao longe, ora alveja ora reluz nas trevas, como uma alcateia de lobos involtos em sudarios brancos, com os olhos só descobertos, e despregando em fio pelo fundo do valle abaixo?</p>",
+    "<p id=\"p291\">É um rio caudal e furioso, com o seu manto de escuma, e com as escamas angulosas de seu dorso eriçado, onde batem e chispam os raios das estrellas em mil reflexos quebrados.</p>",
+    "<p id=\"p292\">Negreja sobre o rio uma ponte, ao meio desta um vulto esguio.—&quot;Será um marco, uma estatua?&quot;—pensaram os cavalleiros. Pinheiro não póde ser: não consta que em taes sitios nasçam.</p>",
+    "<p id=\"p293\">Pardalo ria-se de rios; pontes, fazia tanto cabedal dellas como de um retraço de palha. Todavia, bem que podesse de um pulo salvar vinte ribeiras como aquella, foi-se direito á ponte; porque não era animal que fizesse africas escusadas.</p>",
+    "<p id=\"p294\">Semelhante a relampago se arrojou o onagro áquelle passo estreito…<br/> Mas, tá!… Ei-lo que de repente pára.</p>",
+    "<p id=\"p295\">E tremia como varas verdes, e arquejava com violencia: os dous cavalleiros olharam.</p>",
+    "<p id=\"p296\">O vulto esguio era um cruzeiro de pedra alevantado a meia ponte: por isso Pardalo emperrava.</p>",
+    "<p id=\"p297\">Então d&#x27;entre uns altos choupos, que da margem d&#x27;além se meneavam, um pouco mais abaixo daquelle sitio, ouviu-se uma voz fadigosa e trémula que cantava:</p>",
+    "<p id=\"p298\">Para traz, para traz, a galgar.<br/> Já!<br/> De redor, de redor vem passar<br/> Cá!<br/> Que não ha nada aqui que te empeça!<br/> Buz,<br/> Nem palavra, vós dous! Fugi dessa<br/> Cruz!</p>",
+    "<p id=\"p299\">&quot;Sancto nome de Christo!&quot;—exclamou D. Diogo benzendo-se ao escutar aquella voz que bem conhecia, mas que depois de tantos annos não esperava alli ouvir, porque seu filho não lhe dissera que meio achára para o salvar.</p>",
+    "<p id=\"p300\">Apenas o grito do velho soou, assim elle como D. Inigo foram bater contra o poyal do cruzeiro, onde ficaram de bruços, involtos em lodo. O onagro ao sacudi-los de si soltára um rugido de besta-fera. Sentiram então um cheiro intoleravel de enxofre e de carvão de pedra inglez, que logo se percebia ser cousa de Satanaz.</p>",
+    "<p id=\"p301\">E ouviram como um trovão subterraneo; e a ponte balançava como se as entranhas da terra se despedaçassem.</p>",
+    "<p id=\"p302\">Apesar do seu grande terror, e de clamar pela Virgem Santissima,<br/> D. Inigo abriu um cantinho do olho para vêr o que se passava.</p>",
+    "<p id=\"p303\">Nós os homens costumâmos dizer que as mulheres são curiosas. Nós é que o somos. Mentimos como uns desalmados.</p>",
+    "<p id=\"p304\">Que veria o cavalleiro? Um fojo aberto bem proximo delle sobre a ponte, e que depois rompia pela agua.</p>",
+    "<p id=\"p305\">E depois pelo leito do rio; e depois pela terra dentro, dentro; e depois pelo tecto do inferno, que outra cousa não podia ser um fogo muito vermelho que reverberava daquella profundidade.</p>",
+    "<p id=\"p306\">Tanto era assim, que ainda lá viu passar de relance um demonio com um desconforme espeto nas mãos em que levava um judeu empalado.</p>",
+    "<p id=\"p307\">E Pardalo descia remoinhando por esse boqueirão, como uma penna cahindo em dia sereno do alto de uma torre abaixo.</p>",
+    "<p id=\"p308\">Aquella vista fez perder os sentidos a D. Inigo, que, indo tambem a chamar por Jesus, achou que não podia proferir este nome sagrado.</p>",
+    "<p id=\"p309\">De terror tanto o velho como o moço ficaram alli em desmaio.</p>",
+    "<p id=\"p310\">Quando tornaram a si, com o romper do sol claro, conheceram o sitio em que se achavam. Era a ponte proxima á aldêa de Nusturio, no alto da qual campeava o castello construido por D. From o saxonio, avoengo de D. Diogo Lopes, e primeiro senhor de Biscaia.</p>",
+    "<p id=\"p311\">Nenhum vestigio restava do que alli se passára; os dous, moídos e cheios de lodo e pisaduras, foram-se arrastando como poderam até encontrar alguns villãos, a quem se deram a conhecer, e que os levaram a casa.</p>",
+    "<p id=\"p312\">Festas que em Nusturio se fizeram por sua vinda, cousa é que não vos direi; porque não tarda a hora de ceiar, resar, e deitar.</p>",
+    "<p id=\"p313\">7</p>",
+    "<p id=\"p314\">D. Diogo pouco tempo viveu: todos os dias ouvia missa; todas as semanas se confessava. D. Inigo, porém, nunca mais entrou na igreja, nunca mais resou, e não fazia senão ir á serra caçar.</p>",
+    "<p id=\"p315\">Quando tinha de partir para as guerras de Leão viam-no subir á montanha armado de todas as peças, e voltar de lá montado n&#x27;um agigantado onagro.</p>",
+    "<p id=\"p316\">E o seu nome retumbou em toda a Hespanha; porque não houve batalha em que entrasse que se perdesse, e nunca em nenhum recontro foi ferido ou derribado.</p>",
+    "<p id=\"p317\">Diziam á bôca pequena em Nusturio que o illustre barão tinha pacto com Belzebuth. Olhem que era grande milagre!</p>",
+    "<p id=\"p318\">Meio precíto era elle por sua mãe; não tinha que vender senão a outra metade da alma.</p>",
+    "<p id=\"p319\">Por oitenta por cento de lucro ne recibo de um egresso a dá ahi inteira ao démo qualquer onzeneiro, e crê ter feito uma limpa veniaga.</p>",
+    "<p id=\"p320\">Fosse como fosse, Inigo Guerra morreu velho: o que a historia não conta é o que então se passou no castello. Como não quero improvisar mentiras, por isso não direi mais nada.</p>",
+    "<p id=\"p321\">Mas a misericordia de Deus é grande. Á cautela resem por elle um <em>Pater</em> e um <em>Ave</em>. Se não lhe aproveitar, seja por mim. Amen.</p>",
+    "<p id=\"p322\">* * * * *</p>",
+    "<p id=\"p323\">[1] Um jumento silvestre não seria mui delicado manjar para mesa moderna; mas o uso da carne asinina na idade média era vulgar: ainda em muitos dos nossos foraes apparece marcado entre as portagens o quanto devia pagar este genero de vianda.</p>",
+    "<p id=\"p324\">[2] O Diccionario da Academia, que ficou interrompido no fim da letra A, acaba na palavra <em>azurrar</em>.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "A DAMA-PÉ-DE-CABRA"
+    },
+    {
+      "paragraph": 1,
+      "title": "RIMANCE DE UM JOGRAL"
+    },
+    {
+      "paragraph": 2,
+      "title": "SECULO XI"
+    },
+    {
+      "paragraph": 3,
+      "title": "TROVA PRIMEIRA."
+    },
+    {
+      "paragraph": 67,
+      "title": "TROVA SEGUNDA."
+    },
+    {
+      "paragraph": 180,
+      "title": "TROVA TERCEIRA"
+    }
+  ],
+  "paragraphCount": 325,
+  "wordCount": 7827,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "17005",
+    "url": "https://www.gutenberg.org/cache/epub/17005/pg17005-images.html#id00003",
+    "edition": "Lendas e Narrativas, tomo II. Transcrição a partir de imagens da Biblioteca Nacional de Portugal. A coletânea saiu em Lisboa, na Casa da Viúva Bertrand e Filhos, em 1851.",
+    "transcriptionCredits": "João Miguel Neves e Online Distributed Proofreading Team"
+  },
+  "description": "A Dama-Pé-de-Cabra, de Alexandre Herculano. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "A Dama-Pé-de-Cabra, de Alexandre Herculano. Leitura online, PDF e EPUB.",
+  "pdfPages": 36,
+  "downloads": {
+    "pdf": {
+      "filename": "A_Dama_Pe_De_Cabra_Alexandre_Herculano.pdf",
+      "bytes": 1093804,
+      "sha256": "ca4c585f4541ea9e970893f9c6191072f56cd5beb68371f91019db8674dc9391"
+    },
+    "epub": {
+      "filename": "A_Dama_Pe_De_Cabra_Alexandre_Herculano.epub",
+      "bytes": 848704,
+      "sha256": "dc704eacc015efac882656314726a150f9252716b4974698dc47a31b4e3f2aee"
+    }
+  }
+}

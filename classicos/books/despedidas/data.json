@@ -1,0 +1,3048 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "despedidas",
+  "title": "Despedidas",
+  "originalTitle": "Despedidas",
+  "author": "António Nobre",
+  "language": "pt-PT",
+  "collection": "Poesia",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-despedidas-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-despedidas-20261210/",
+  "titlePage": {
+    "title": "Despedidas",
+    "author": "António Nobre",
+    "collection": "Poesia",
+    "genre": "Poesia",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": ""
+  },
+  "technical": [
+    "<b>Despedidas · António Nobre</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Poesia.",
+    "Edição-fonte: Despedidas, 1895–1899. Porto, 1902. Publicação de Augusto Nobre, com prefácio de Sampaio Bruno.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/27535/pg27535-images.html\">Project Gutenberg, eBook n.º 27535</a>.",
+    "Transcrição: Pedro Saborano.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Prefácio de José Pereira de Sampaio (Sampaio Bruno), publicado em 1902. Texto do prefácio em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<p id=\"p0\">A fraterna piedade de Augusto Nobre e a saudade amiga de Justino de Montalvão honraram-me com o pedido commovente de algumas linhas que acompanhassem este volume posthumo. Tendo organisado a nota que precede os fragmentos, ao deante publicados, do poema <em>O Desejado</em>, hesitei grandemente em acquiescer á solicitação que refiro. Temi que malignas malevolencias acaso increpassem como de impertinente intromettimento essas linhas sinceras e innocentes. E ellas seriam, de facto, com severidade condemnaveis, desde que as dictassem pedantescas pretensões de recommendação ás delicadas leituras. O nôme do poeta não é sómente conhecido; está decisivamente consagrado. Um prosador incorrecto e secco não conseguiria senão tornar-se ridiculo, quando tam improcedente estimulo fôsse a impulsional-o.</p>",
+    "<p id=\"p1\">Assim meditava e quasi me resolvia por uma polida escusa, que me magoaria aliaz; porém mais se radicou em meu animo o motivo antagonico que me convidara a ceder á captivante seducção do pedido, feito pelo irmão e pelo companheiro.</p>",
+    "<p id=\"p2\">Lembrava-me e lembrei-me de que fôra eu quem, sem sequer de vista o conhecer, apontou ao publico culto o original, promettedor talento d&#x27;aquelle moço ignorado então.</p>",
+    "<p id=\"p3\">Concorrendo n&#x27;um effeito de beneficencia, apparecera no Porto um volumesinho de versos, collaborado principalmente por academicos, sob o titulo generico e designativo de <em>Um bouquet de sonetos.</em> Eu lêra as composições contidas na sympathica collecção e prestei preferente cuidado áquellas que a novos, sem notoriedade ainda, pertenciam. Entre essas, primacialmente sobresahia o soneto de Antonio Nobre, nôme que eu havia notado já, por subscrever, em revistas litterarias de collegiaes, infantilidades onde perpassava uma restea do fulgor divino. Fundára, por esse tempo, um diario de propaganda politica <em>A Discussão</em>; na secção litteraria da folha estampei um artigo longo ácerca do opusculo que me attrahira o reparo; Gomes Leal replicou-me, com motivo d&#x27;algumas affirmativas minhas, concernentemente á fórma e á essencia do genero artistico. E no modesto estudo com que momentaneamente quebrei, confugindo, a monotonia acre das acerbas recriminações partidarias, indiquei o nôme do joven poeta, como o de alguem que tinha personalidade e viria a ser muito.</p>",
+    "<p id=\"p4\">Veio, na verdade, a ser muito: tam fino, candidamente malicioso, dôce, ingenuo era seu temperamento; tam sincera sua tristeza; tam moderno seu gosto; tam nacionalista seu sentir, na patria e na familia; tam suggestiva sua imaginação, ardorosa e melancholica!</p>",
+    "<p id=\"p5\">Ora, já quando, na jubilosa plenitude da consciencia esthetica, o escriptor preparava em Paris o original definitivo do seu volume <em>Só</em>, como quer que ao mesmo Paris, sceptico e arisco na banalidade d&#x27;uma affectuosidade de superficie, me atirasse uma onda centrifuga do atroz redomoinho, elle mostrou-me que não esquecera as palavras do jornalista portuense, as quaes só um merito possuiam, o de se haverem coadunado com o lealismo d&#x27;uma emoção espontanea. Na escura rua de Trévise me procurou, abandonando por horas a sua preferida margem-esquerda, de que lhe era tam penoso afastar-se, Antonio Nobre, uma tarde em que eu soffria cruelmente. Esta visita sensibilisou me; como me encantou a conversação do poeta, pelo tom subtil da melindrosa reserva na consolação, a um tempo caridosa e primorosa, d&#x27;um&#x27;alma em carne viva, como a minha por então andava.</p>",
+    "<p id=\"p6\">Só no Porto novamente me reencontrei, conversando, com Antonio Nobre; de volta do exilio eu, de regresso da illusão de estancias salvadoras elle. Ambos viajaramos; ambos conheceramos a glacial indifferença do homem; o poeta e o politico encontravamo-nos na identidade d&#x27;uma amarga desesperança tranquilla. Separamo-nos depois de uma hora, melhorados para um instante.</p>",
+    "<p id=\"p7\">Não o tornei a vêr; sabia qua ia cada vez mais a peor, n&#x27;este rude Porto, fatal, physica e moralmente, ás naturezas susceptivelmente quintessenciadas como a d&#x27;elle. Subito entrou em minha casa Justino de Montalvão, para que eu estivesse á noite na egreja, a ajudar a conduzir o nosso amigo, no seu caixão, para a sua tarima. Eis o desfecho de tudo.</p>",
+    "<p id=\"p8\">Nunca me affligiu a minha aridez verbal como agora, em que me daria um orgulho ineffavel o poder fallar do talento d&#x27;este querido morto com palavras encantadas, que embebessem a leitura n&#x27;uma idealidade sonhada.</p>",
+    "<p id=\"p9\">Pouso a penna aspera; demasiado dilacerou o papel; o dever da gratidão está cumprido; mas quedaria ainda faina para a critica perspicaz e expressiva. Como indispensavel, tocante elemento informativo, tenho aqui a fazer uma referencia ao titulo do volume, <em>Despedidas</em>. Este titulo foi escolhido pelo poeta. Criminosa impiedade seria que d&#x27;outrem emanasse.</p>",
+    "<p id=\"p10\">Em uma das crises de pungente desanimo que frequentemente o assaltavam no ultimo periodo da implacavel enfermidade a que succumbiu, pediu elle que, se viesse a morrer antes de poder publicar o seu livro, lhe dessem o titulo de <em>Despedidas</em>, significando este a sua retirada da vida litteraria; mas mais tarde deu a perceber claramente que assim o escolhera, por serem as suas ultimas poesias, visto que tinha perdido a esperança de cura da doença que o torturava. Ainda só quinze dias antes da data fatal do seu trespasso, quiz elle ir para a aldeia, com tenções de passar a limpo todas as suas poesias e de escrever definitivamente <em>O Desejado</em>, que, como se frisa na nota que lhe precede hoje os fragmentos, o poeta tinha todo <em>in mente</em>, mas muito incompleto nos seus cadernos de apontamentos.</p>",
+    "<p id=\"p11\">D&#x27;estas linhas que acima ficam se deprehende que jámais lograram os versos que sahem agora a lume o ser corrigidos por seu auctor. Se imperfeições aqui ou alli acaso os maculem, acate-se o legitimo escrupulo que não se atreveu a sujeitar o texto a alheia revisão minuciosa. Elle foi recebido como uma herança de coração; com inquieto sobresalto, julgou-se sacrilego que ella não fosse assaz respeitada.</p>",
+    "<p id=\"p12\">Todavia, esta advertencia era indispensavel, para obviar a quaesquer reparos que o livro actual podesse offerecer a uma leitura ou hostil ou sequer fria. Não é a essa especie de critica, a qual não comprehende porque não sente, que o editor confia a obra posthuma do poeta a quem amou e cuja inolvidanda memoria o penetra d&#x27;uma inexhaurivel saudade. A verdadeira critica, a critica san, fal-a-ha o leitor melhormente dotado, com apurar que o livro actual, fragmentario consoante é, confirma a gloria de Antonio Nobre, cuja figura litteraria destacará como uma das mais accentuadas d&#x27;entre as mais accentuadas da nova geração portugueza.</p>",
+    "<p id=\"p13\">José Pereira de Sampaio (<em>Bruno</em>).</p>",
+    "<h2 id=\"p14\">SONETOS</h2>",
+    "<h2 id=\"p15\">1</h2>",
+    "<h2 id=\"p16\">Logica</h2>",
+    "<p id=\"p17\">Ai d&#x27;aquelles que, um dia, depozeram<br/> Firmes crenças n&#x27;um bem que lhes voou!<br/> Ai dos que n&#x27;este mundo ainda esperam!<br/> Terão a sorte de quem já esperou...</p>",
+    "<p id=\"p18\">Ai dos pobrinhos, dos que já tiveram<br/> Oiro e papeis que o vento lhes levou!<br/> Ai dos que tem, que ainda não perderam,<br/> Que amanhã, serão pobres como eu sou.</p>",
+    "<p id=\"p19\">Ai dos que, hoje, amam e não são amados,<br/> Que, algum dia, o serão, mas sem poder!<br/> Ai dos que soffrem! ai dos desgraçados</p>",
+    "<p id=\"p20\">Que, breve, não terão mais p&#x27;ra soffrer!<br/> Ai dos que morrem, que lá vão levados!<br/> Ai de nós que ainda temos de viver!</p>",
+    "<p id=\"p21\">Pampilhoza, 1895.</p>",
+    "<h2 id=\"p22\">2</h2>",
+    "<h2 id=\"p23\">Ao Cahir das Folhas</h2>",
+    "<h2 id=\"p24\">A MINHA IRMÃ MARIA DA GLORIA</h2>",
+    "<p id=\"p25\">Podessem suas mãos cobrir meu rosto,<br/> Fechar-me os olhos e compôr-me o leito,<br/> Quando, sequinho, as mãos em cruz no peito,<br/> Eu me fôr viajar para o Sol-posto.</p>",
+    "<p id=\"p26\">De modo que me faça bom encosto,<br/> O travesseiro comporá com geito.<br/> E eu tão feliz! por não estar affeito,<br/> Hei-de sorrir, Senhor! quazi com gosto.</p>",
+    "<p id=\"p27\">Até com gosto, sim! Que faz quem vive<br/> Orpham de mimos, viuvo de esperanças,<br/> Solteiro de venturas, que não tive?</p>",
+    "<p id=\"p28\">Assim, irei dormir com as crianças<br/> Quazi como ellas, quazi sem peccados...<br/> E acabarão emfim os meus cuidados.</p>",
+    "<p id=\"p29\">Clavadel, outubro, 1895.</p>",
+    "<h2 id=\"p30\">3</h2>",
+    "<h2 id=\"p31\">Á SUPERIORA D&#x27;UM CONVENTO DE PARIS</h2>",
+    "<p id=\"p32\">Não me esqueço de si, minha Mãe, fôra<br/> Onde fôra. Ao contrario, lembro ás vezes<br/> Essa viagem nossa (de ha alguns mezes)<br/> Sobre as agoas do mar! Se fosse agora...</p>",
+    "<p id=\"p33\">Oh o encanto da viagem seductora!<br/> Que bem me disse então dos Portuguezes!<br/> Que faria hoje! foram-se os revezes!<br/> O que lá vae pela Africa, Senhora!</p>",
+    "<p id=\"p34\">Depois, ao separarmo-nos no Tejo,<br/> Disse-me (com que voz e com que modos!)<br/> «Deus o faça feliz, ao seu desejo!»</p>",
+    "<p id=\"p35\">Mas não fez, minha Mãe! Talvez no céo...<br/> Porque afinal os homens quazi todos<br/> Têm sido e são muito mais maus do que eu...</p>",
+    "<p id=\"p36\">St. Johann Am-Platz, 1896.</p>",
+    "<h2 id=\"p37\">4</h2>",
+    "<p id=\"p38\">Nossos amores foram desgraçados,<br/> Desgraçada paixão! tristes amores!<br/> Se Deus me dá assim tamanhas dores,<br/> É porque grandes são os meus peccados.</p>",
+    "<p id=\"p39\">Quando virão os dias desejados?<br/> Quando virá Maio para eu vêr flores?<br/> Nunca mais! ainda bem, santos horrores!<br/> Que os pobres dias meus estão contados.</p>",
+    "<p id=\"p40\">Passo os dias mettido no meu moinho,<br/> E móe que móe saudades e tristezas,<br/> Moleiro que no mundo está sósinho.</p>",
+    "<p id=\"p41\">Os lavradores destas redondezas<br/> Queixam-se até de que a farinha á data<br/> Tanta é que «está de rastos de barata...»</p>",
+    "<p id=\"p42\">St. Johann Am-Platz, 1896.</p>",
+    "<h2 id=\"p43\">5</h2>",
+    "<p id=\"p44\">Placidamente, bate-me no peito<br/> Meu coração que tanto tem batido!<br/> E para mim, inda este mundo é estreito<br/> P&#x27;ra conter tudo, quanto eu hei soffrido.</p>",
+    "<p id=\"p45\">Meus dias vão passando como as agoas<br/> Que o vento leva em ondas, ao mar-alto,<br/> E se de noite eu oiço aquellas mágoas<br/> Já não descanço mais, em sobresalto.</p>",
+    "<p id=\"p46\">Placidamente, bate-me no peito<br/> Meu coração em luctas tão desfeito,<br/> Que com a Vida, a Dôr hei confundido.</p>",
+    "<p id=\"p47\">E se se ganha a Paz com o soffrimento,<br/> Deixae-me entrar emfim n&#x27;esse Convento...<br/> Pois ha quem tenha, assim como eu, soffrido!</p>",
+    "<p id=\"p48\">Berne, maio, 1896.</p>",
+    "<h2 id=\"p49\">6</h2>",
+    "<h2 id=\"p50\">Apparição</h2>",
+    "<h2 id=\"p51\">Á VIRGEM SANTISSIMA</h2>",
+    "<p id=\"p52\">Pelas espadas que tu tens no peito,<br/> Pelos teus olhos rôxos de chorar,<br/> Pelo manto que trazes de astros feito,<br/> Por esse modo tão lindo de andar;</p>",
+    "<p id=\"p53\">Por essa graça e esse suave geito,<br/> Pelo sorriso (que é de sol e luar)<br/> Por te ouvir assim sobre o meu leito,<br/> Por essa voz, baixinho: «Ha-de sarar...»</p>",
+    "<p id=\"p54\">Por tantas bençãos que eu sinto n&#x27;alma,<br/> Quando chegando vens, assim tão calma,<br/> Pela cinta que trazes, côr dos ceus:</p>",
+    "<p id=\"p55\">Adivinhei teu nome, Apparição!<br/> Pois consultando manso o coração<br/> Senti dizer em mim «A Mãe de Deus!»</p>",
+    "<p id=\"p56\">Lausanna, junho, 1896.</p>",
+    "<h2 id=\"p57\">7</h2>",
+    "<p id=\"p58\">Todas as tardes, vou Léman acima<br/> (E leve o tempo passa nessas tardes)<br/> A pensar em Coimbra. Que saudades!<br/> Diogo Bernardes deste meigo Lima.</p>",
+    "<p id=\"p59\">Na solidão, pensar em ti, anima,<br/> Oh Coimbra sem par, flôr das Cidades!<br/> Os rapazes tão bons nessas idades<br/> (Antes que a Vida ponha a mão em cima...)</p>",
+    "<p id=\"p60\">Alegres cantam nos teus arrabaldes.<br/> Por mais que tire vêm cheios os baldes,<br/> Mar de recordações, poço sem fundo!</p>",
+    "<p id=\"p61\">Freirinhas de Tentugal, passos lentos!<br/> E o chá com bolos, dentro dos conventos!<br/> Meu Deus! meu Deus! e eu sempre a errar no Mundo!</p>",
+    "<p id=\"p62\">Lausanna, junho, 1896.</p>",
+    "<h2 id=\"p63\">8</h2>",
+    "<h2 id=\"p64\">A MEU IRMÃO AUGUSTO</h2>",
+    "<p id=\"p65\">Léman azul, que, mudo e morto, jazes.<br/> Quanto és feliz! assim podesse eu sel-o!<br/> Nem a sombra dos montes, nem seu gêlo,<br/> De turvar tuas agoas são capazes.</p>",
+    "<p id=\"p66\">Minhas cartas inuteis de doutor<br/> Eu rasgaria, é certo, com prazer,<br/> Se eu podesse um dia vir a ser<br/> Dessas ondas, um simples pescador.</p>",
+    "<p id=\"p67\">Léman azul, nas agoas socegadas,<br/> Quantas vidas tu levas confiadas!<br/> Pareces ver meu mal, e escarnecel-o!</p>",
+    "<p id=\"p68\">Só do meu coração, ao alto-mar,<br/> Ninguem se quiz ainda sujeitar.<br/> Quanto és feliz! assim podesse eu sel-o!</p>",
+    "<p id=\"p69\">Villeneuve, junho, 1896.</p>",
+    "<h2 id=\"p70\">9</h2>",
+    "<h2 id=\"p71\">A JUSTINO DE MONTALVÃO</h2>",
+    "<p id=\"p72\">Em St. Maurice (aqui perto) ha um convento<br/> De Franciscanos. Fui-me lá ha dias.<br/> Quando eu entrei, tocava a Avè-Marias.<br/> Iam ceiar. Fóra mugia o vento.</p>",
+    "<p id=\"p73\">Um pallido Christo, ao fundo da sala,<br/> Espalha em redor seu alvo clarão;<br/> E, quando se reflecte a Cruz pelo chão,<br/> Os frades ingenuos não ousam pisal-a.</p>",
+    "<p id=\"p74\">«Meu irmão...» disseram, ao verem-me á porta.<br/> Vontade, Senhor, tive eu de chorar!<br/> Tão só me sentia, pela noite morta...</p>",
+    "<p id=\"p75\">E quando na volta, á luz das estrellas,<br/> Meu doido passado me vim a evocar,<br/> Pensei no perdão d&#x27;uma alma d&#x27;aquellas.</p>",
+    "<p id=\"p76\">Bex, junho, 1896.</p>",
+    "<h2 id=\"p77\">10</h2>",
+    "<p id=\"p78\">Senhora! a todas as novenas ides,<br/> E porque vós lá ides, vou tambem.<br/> É um descanço sem par ás minhas lides,<br/> Aos meus males, e em summa faz-me bem.</p>",
+    "<p id=\"p79\">Essas graças que tendes (vós sorrides?)<br/> Só nas flôres as vejo, em mais ninguem.<br/> Se o vosso corpo é magro como as vides,<br/> Os cachos d&#x27;uvas que o cabello tem!</p>",
+    "<p id=\"p80\">Fazeis-me andar n&#x27;uma continua roda,<br/> Pelas igrejas da cidade toda,<br/> S. Luiz de França, Encarnação e mais.</p>",
+    "<p id=\"p81\">Senhora! assim commigo em beato dais,<br/> Faço-me frade e vou para um convento...<br/> E adeus! que lá se vae o cazamento!</p>",
+    "<p id=\"p82\">Lisboa, janeiro, 1897.</p>",
+    "<h2 id=\"p83\">11</h2>",
+    "<p id=\"p84\">Ha já duzentos soes, ha quatro luas,<br/> Que te pedi que a Igreja abandonasses.<br/> Tu és cruel, Senhora! continúas,<br/> Como se agora apenas começasses.</p>",
+    "<p id=\"p85\">Á sexta-feira e ao sabbado jejuas,<br/> E tanto te pedi que não jejuasses.<br/> E o que dóe mais, Senhora, é que insinuas<br/> Em voz que tanto dóe: «Se me imitasses...»</p>",
+    "<p id=\"p86\">Nenhuns peccados tens. És anjo e santa.<br/> Boa como o ceu, simples como a planta,<br/> Cozes p&#x27;ros pobres, fazes boas-obras!</p>",
+    "<p id=\"p87\">Quaes são os teus peccados? peccadores<br/> Senhora! são os vossos confessores.<br/> Homens e basta: são máos como as cobras!</p>",
+    "<p id=\"p88\">Lisboa, 1897.</p>",
+    "<h2 id=\"p89\">12</h2>",
+    "<h2 id=\"p90\">Monologo d&#x27;Outubro</h2>",
+    "<h2 id=\"p91\">A MEU IRMÃO AUGUSTO</h2>",
+    "<p id=\"p92\">Outomno, meu Outomno, ah! não te vás embora!<br/> Ás minhas, eu comparo as tuas extranhezas.<br/> Ah! nos teus dias não ha Julhos nem aurora,<br/> E só crepusculos... Crepusculos são tristezas!</p>",
+    "<p id=\"p93\">E tu que já passaste o Outomno só commigo<br/> Não pensas ao cahir de tantas agonias<br/> Nas minhas, que tu sabes, ó meu melhor amigo?<br/> Cahi, folhas, cahi! tombae melancholias!</p>",
+    "<p id=\"p94\">Ides morrer, folhas! mas morrer que importa?<br/> Lá vae mais uma... mal nasceu e já vae morta.<br/> Levaes saudades? Coitadinha, sois tão nova!</p>",
+    "<p id=\"p95\">Tendes razão? Nem sei a fallar a verdade.<br/> Tombar quizera eu, só p&#x27;ra esquecer. Saudade,<br/> Irmão, não a terei tambem, lá pela cova?...</p>",
+    "<p id=\"p96\">Foz, 1897.</p>",
+    "<h2 id=\"p97\">13</h2>",
+    "<p id=\"p98\">Pedi-te a fé, Senhor! pedi-te a graça,<br/> Mas não te curvas nunca, p&#x27;ra me ouvir.<br/> Tudo acaba no mundo... tudo passa,<br/> Mas só meu mal se foi e torna a vir.</p>",
+    "<p id=\"p99\">Não busco a morte com arma ou veneno,<br/> Mas emfim póde vir quando quizer.<br/> Eu estarei de pé, firme e sereno,<br/> Sorrir-lhe-hei até, quando vier.</p>",
+    "<p id=\"p100\">Tristes vaidades d&#x27;este pobre mundo!<br/> Já me parecem taes como ellas são:<br/> Tristes mizerias deste mar sem fundo.</p>",
+    "<p id=\"p101\">Se tive algumas eu, na mocidade,<br/> Não foram ellas mais que uma illuzão.<br/> E um dia eu ri da minha ingenuidade!</p>",
+    "<p id=\"p102\">Lisboa, janeiro, 1898.</p>",
+    "<h2 id=\"p103\">14</h2>",
+    "<p id=\"p104\">O mar que embala, ás noites, o teu somno<br/> É o mesmo, flor! que á noite embala o meu.<br/> Mas em vão canta a minha ama do Outomno,<br/> Pois pouco dorme quem muito soffreu.</p>",
+    "<p id=\"p105\">Mas tu feliz qual rainha sobre o throno,<br/> Dormes e sonhas... no que, bem sei eu!<br/> O teu cabello solto ao abandono,<br/> As mãos erguidas de fallar ao céo...</p>",
+    "<p id=\"p106\">Feliz! feliz de ti, doce Constança!<br/> Reza por mim, na tua voz chymerica,<br/> Uma Avè-Maria de Esperança!</p>",
+    "<p id=\"p107\">Por minha saude e gloria (Deus m&#x27;a dê)<br/> Por essa viagem que vou dar a America...<br/> Quando, um dia, voltar, dir-te-ei porquê!</p>",
+    "<p id=\"p108\">Ilha da Madeira, maio, 1898.</p>",
+    "<h2 id=\"p109\">15</h2>",
+    "<h2 id=\"p110\">Mamã</h2>",
+    "<p id=\"p111\">Toda a Paz, todo o Amor, toda a Bondade,<br/> Toda a Ternura que de ti me vêm,<br/> Amparam-me esta triste mocidade<br/> Como nos tempos em que tinha Mãe.</p>",
+    "<p id=\"p112\">Quanto eu te devo! Odios, impiedade,<br/> Indignações e raivas contra alguem,<br/> Loucuras de rapaz, tedios, vaidade,<br/> Tudo isso perdi—e ainda bem!</p>",
+    "<p id=\"p113\">Salvaste-me! Trouxeste-me a Esperança!<br/> Nunca m&#x27;a tires não, linda criança,<br/> (Linda e tão boa não o farás, talvez!)</p>",
+    "<p id=\"p114\">Pois que perder-te, meu amor, agora,<br/> Ai que desgraça horrivel! isso fôra<br/> Perder a minha Mãe, segunda vez.</p>",
+    "<p id=\"p115\">Ilha da Madeira, 1898.</p>",
+    "<h2 id=\"p116\">16</h2>",
+    "<p id=\"p117\">Ha vinte annos já, que andas na Terra,<br/> Ha vinte dias só, que te conheço!<br/> Eu andava perdido pela serra,<br/> E o que eu era então, já não pareço.</p>",
+    "<p id=\"p118\">Ha vinte dias só que te conheço,<br/> Ó meu beijo de Luz! minha Chymera!<br/> És a Graça de Deus (com qu&#x27;estremeço)<br/> Talvez, o que no mundo, inda me espera.</p>",
+    "<p id=\"p119\">Sonho da minh&#x27;alma! Ó meu ceu d&#x27;estio!<br/> Pois não tens piedade d&#x27;este frio<br/> Que sinto em mim, na minha solidão!</p>",
+    "<p id=\"p120\">Minha bençam de Christo, promettida,<br/> Não serás tu a Paz da minha vida?<br/> Oh! não me digas não, que és Illuzão!</p>",
+    "<p id=\"p121\">Quinta Almeida. Funchal, abril, 1898.</p>",
+    "<h2 id=\"p122\">17</h2>",
+    "<h2 id=\"p123\">Riquinha</h2>",
+    "<p id=\"p124\">Soffrer callada as suas proprias dôres<br/> E chorar como suas as dos mais,<br/> Tal a Rainha do seu nome, em flôres<br/> Transforma pedras e em sorrisos ais.</p>",
+    "<p id=\"p125\">A toda a parte leva o sol e amores,<br/> É a <em>Saude dos Enfermos</em> nos Cazaes;<br/> E, no mar-alto, os velhos pescadores<br/> Invocam-n&#x27;a entre espuma e temporaes!</p>",
+    "<p id=\"p126\">Quem será ella, tão piedoza e dôce!<br/> Com uns taes olhos que não tinha visto<br/> Será a Virgem? Oxalá que fosse!</p>",
+    "<p id=\"p127\">Oh! flôr mais bella do jardim d&#x27;esta Ilha!<br/> Fôra outrora, talvez, filha de Christo,<br/> Se Christo houvesse tido alguma filha!</p>",
+    "<p id=\"p128\">Ilha da Madeira, 1898.</p>",
+    "<h2 id=\"p129\">18</h2>",
+    "<h2 id=\"p130\">O Teu Retrato</h2>",
+    "<p id=\"p131\">Deus fez a noite com o teu olhar,<br/> Deus fez as ondas com os teus cabellos;<br/> Com a tua coragem fez castellos<br/> Que poz, como defeza, á beira-mar.</p>",
+    "<p id=\"p132\">Com um sorriso teu, fez o luar<br/> (Que é sorriso de noite, ao viandante)<br/> E eu que andava pelo mundo, errante,<br/> Já não ando perdido em alto-mar!</p>",
+    "<p id=\"p133\">Do ceu de Portugal fez a tua alma!<br/> E ao vêr-te sempre assim, tão pura e calma,<br/> Da minha Noite, eu fiz a Claridade!</p>",
+    "<p id=\"p134\">Ó meu anjo de luz e de esperança,<br/> Será em ti afinal que descança<br/> O triste fim da minha mocidade!</p>",
+    "<p id=\"p135\">Ilha da Madeira, junho, 1898.</p>",
+    "<h2 id=\"p136\">19</h2>",
+    "<h2 id=\"p137\">Sestança</h2>",
+    "<p id=\"p138\">Ia em meio da minha Mocidade,<br/> Perdido d&#x27;affeições, ao vento agreste,<br/> Quando na Vida tu me appareceste,<br/> Sestança, minha Irmã da Caridade!</p>",
+    "<p id=\"p139\">Ninguem de mim dó teve, nem piedade,<br/> Ninguem n&#x27;a tinha, só tu a tiveste:<br/> Quantas velas á Virgem accendeste!<br/> Quantas rezas nos templos da cidade!</p>",
+    "<p id=\"p140\">Que te fiz eu, Espelho das Mulheres!<br/> Para assim merecer um tal cuidado<br/> E tudo quanto ainda me fizeres?</p>",
+    "<p id=\"p141\">Bemdito seja Deus que me escutou!<br/> Bemdito seja o Pae que te ha procriado!<br/> Bemdita seja a Mãe que te gerou!</p>",
+    "<p id=\"p142\">Ilha da Madeira. Quinta da Saude, 29-7-1898.</p>",
+    "<h2 id=\"p143\">20</h2>",
+    "<h2 id=\"p144\">Emilias</h2>",
+    "<h2 id=\"p145\">(A UMA SENHORA QUE NÃO QUER SER EMILIA)</h2>",
+    "<p id=\"p146\">Emilia és, quer queiras, ou não queiras:<br/> Que lindo nome o teu, soante de brizas!<br/> É um nome de pastoras e moleiras,<br/> Loira morgada do solar dos Nizas!</p>",
+    "<p id=\"p147\">Muitas Emilias ha, entre ceifeiras,<br/> Ha Emilias nos serões das descamizas...<br/> Se tu, Senhor! dás nome ás Amendoeiras<br/> Com o nome de Emilia é que as baptizas!</p>",
+    "<p id=\"p148\">Que Santa Emilia te acompanhe, Rainha!<br/> E com a tua Mãe seja madrinha,<br/> Quando ella, um dia, te levar á Igreja!</p>",
+    "<p id=\"p149\">E, ó pura Gloria, que em teus olhos brilha!<br/> Dôces presagios meus, que a tua filha<br/> Seja loira tambem e Emilia seja!</p>",
+    "<p id=\"p150\">Ilha da Madeira, novembro, 20, 1898.</p>",
+    "<h2 id=\"p151\">21</h2>",
+    "<p id=\"p152\">O coração dos homens com a idade,<br/> A pouco e pouco, vae arrefecendo...<br/> Quão diversos me vão apparecendo<br/> Do que eram ao abrir da mocidade!</p>",
+    "<p id=\"p153\">O sorrizo não tem já lealdade,<br/> Lagrimas são difficeis... não as tendo.<br/> Palavras não vos faltam, estou vendo<br/> Mostrar o que sentis só por vaidade.</p>",
+    "<p id=\"p154\">Já não me illude, a Gloria que sonhei.<br/> Perdi a fé em tudo quanto amei.<br/> Mas só agora, eu sei o que é viver!</p>",
+    "<p id=\"p155\">Não fazes bem, assim, em rir de mim!<br/> Tenho tido na vida horrores sem fim,<br/> Mas só agora, eu sei o que é soffrer!</p>",
+    "<p id=\"p156\">Ilha da Madeira, dezembro, 1898.</p>",
+    "<h2 id=\"p157\">22</h2>",
+    "<p id=\"p158\">O Senhor, cuja Lei é sempre justa,<br/> Deu-me uma infortunada mocidade,<br/> Talvez para eu saber (o que é verdade)<br/> Quanto é bom ser feliz, mas quanto custa!</p>",
+    "<p id=\"p159\">Feliz de quem no mundo sem piedade,<br/> Encontrou alma que lhe entenda a sua,<br/> Que o mesmo é que ter na mão a Lua<br/> Tão longe n&#x27;essa triste Eternidade!</p>",
+    "<p id=\"p160\">Os meus dias passavam tristemente<br/> Quando encontrei o teu olhar ridente:<br/> Foi a bençam de luz da Mãe de Deus!</p>",
+    "<p id=\"p161\">Vaes deixar-me de novo, só na vida!<br/> Ao cabo de viagem tão comprida<br/> Talvez sintas mais perto os olhos meus!</p>",
+    "<p id=\"p162\">Ilha da Madeira, janeiro de 1899.</p>",
+    "<h2 id=\"p163\">23</h2>",
+    "<h2 id=\"p164\">Adeus a Constança</h2>",
+    "<p id=\"p165\">Vae o teu Pae andar ao sol de verão,<br/> E mais á chuva e ao vento; e só depois<br/> Poderá ter a colheita d&#x27;esse pão<br/> Que semeou cantando ao pé dos bois.</p>",
+    "<p id=\"p166\">Feliz que eu fui em te encontrar na vida,<br/> Minha dôce Constança desejada!<br/> Antes de vêr-te a ti não via nada,<br/> Nem para mim a lua era nascida.</p>",
+    "<p id=\"p167\">Tu vaes partir em breve com teu Pae<br/> Por esse mar que tão piedozo está.<br/> Não sêde amargas, ondas, mas chorae!</p>",
+    "<p id=\"p168\">Vaes vêr campos em flôr que te conhecem...<br/> E se a colheita se fizesse já,<br/> Talvez na volta as ondas te trouxessem!</p>",
+    "<p id=\"p169\">Ilha da Madeira, 1899.</p>",
+    "<h2 id=\"p170\">24</h2>",
+    "<h2 id=\"p171\">Antes de partir</h2>",
+    "<p id=\"p172\">Varios Poetas vieram á Madeira<br/> (Pela fama que tem) a ares do Mar:<br/> Uns p&#x27;ra, breve, voltarem á lareira,<br/> Outros, ai d&#x27;elles! para aqui ficar.</p>",
+    "<p id=\"p173\">Esta ilha é Portugal, mesma é a bandeira,<br/> Morrer n&#x27;esta ilha não deve custar,<br/> Mas para mim sempre é terra extrangeira,<br/> Á minha patria quero, emfim, voltar.</p>",
+    "<p id=\"p174\">Ilhas amadas! Ceu cheio de luas!<br/> Ah como é triste andar por essas ruas,<br/> Pallido, de olhos grandes, a tossir!</p>",
+    "<p id=\"p175\">Eu vou-me embora, adeus! mas volto a vêl-as,<br/> Vou com as ondas, voltarei com ellas,<br/> Mas como ellas p&#x27;ra tornar a ir!</p>",
+    "<p id=\"p176\">Ilha da Madeira, fevereiro, 1899.</p>",
+    "<h2 id=\"p177\">25</h2>",
+    "<p id=\"p178\">Meu pobre amigo! Sempre silencioso!<br/> Assim eu fui. Scismava, lia, lia...<br/> Mudei no entanto de Philosophia.<br/> Não creio em nada! e fui tão religioso!</p>",
+    "<p id=\"p179\">Tomei parte no Exercito gloriozo<br/> Que foi bater-se por Israel, um dia!<br/> Cri no Amor, no Bem, na Virgem Maria,<br/> Não creio em nada! tudo é mentirozo!</p>",
+    "<p id=\"p180\">Não vale a pena amar e ser amado,<br/> Nem ter filhos d&#x27;um seio de mulher<br/> Que ainda nos vêm fazer mais desgraçado!</p>",
+    "<p id=\"p181\">Não vale a pena um grande poeta ser,<br/> Não vale a pena ser rei nem soldado<br/> E venha a Morte, quando Deus quizer!</p>",
+    "<p id=\"p182\">St. Johann-am-Platz, outubro, 1899.</p>",
+    "<h2 id=\"p183\">OUTRAS POESIAS</h2>",
+    "<h2 id=\"p184\">A FRANCISCO CEZIMBRA</h2>",
+    "<p id=\"p185\">Eu chegara de França uns quatro dias antes<br/> E via-me tão só n&#x27;um deserto sem fim,<br/> Lá deixara a alegria, amores, estudantes,<br/> Via a vida, aqui, negra adiante de mim.</p>",
+    "<p id=\"p186\">Que havia de fazer? Eu não tinha um desejo,<br/> Nada no mundo me podia estimular!<br/> Ai quantas vezes, ao passar junto do Tejo,<br/> Perdoa-me, Senhor! pensei em me afogar!</p>",
+    "<p id=\"p187\">Perdoa-me, Senhor! tu deves perdoar<br/> Pois para que me deste assim um coração!<br/> Tudo quanto via me dava que scismar<br/> De tudo tinha dó, de tudo compaixão.</p>",
+    "<p id=\"p188\">Ó meus amigos de Coimbra! que saudades<br/> Eu sentia ao pensar nos tempos d&#x27;illuzões!<br/> Porque chamaria eu agora, só vaidades<br/> Ao que outrora p&#x27;ra nós tinham sido visões?</p>",
+    "<p id=\"p189\">E conheci depois a phase lastimoza<br/> (Ó meus amigos certos, não m&#x27;a queiraes lembrar)<br/> Em que descri de tudo, até da meiga roza<br/> Que via entre velas, aos pés d&#x27;algum altar.</p>",
+    "<p id=\"p190\">De tudo ri então, Senhor, como um perdido<br/> Mas era um rizo mau, Francisco, que feria...<br/> Tu cuja alma em flôr ainda me sorria<br/> Como pudeste tu, meu rizo ter vencido?</p>",
+    "<p id=\"p191\">1895.</p>",
+    "<h2 id=\"p192\">Ladainha da Suissa</h2>",
+    "<h2 id=\"p193\">A MARTINHO DE BREDERODE</h2>",
+    "<p id=\"p194\">Quando cheguei aqui, dizia baixo o povo<br/> Pelas ruas, vendo-me passar:<br/> —Vem tão doentinho, olhae! e é ainda tão novo...<br/> E assim sósinho, sem ninguem para o tratar!<br/> (Que boa a Suissa! que bom é este povo!)</p>",
+    "<p id=\"p195\">Raparigas de luar, pastoras d&#x27;estes Andes,<br/> Diziam entre si: Quem será este senhor?<br/> Todo de preto, tão pallido, olhos tão grandes!<br/> E rezavam por mim, baixinho, com amor.<br/> (Ó pastoras tão meigas d&#x27;estes Andes!)</p>",
+    "<p id=\"p196\">Por fim entrei receoso em uma caza immensa<br/> Com Jezus-Christo ao fundo e velas e alecrim.<br/> Treme-me ainda hoje a minha alma se n&#x27;ella pensa:<br/> Rezas... doentes... ais... corredores sem fim!...<br/> (Ah que tristeza a d&#x27;essa caza immensa!)</p>",
+    "<p id=\"p197\">No alto da escada umas Irmãs da Caridade<br/> Vieram, a sorrir, perguntar: «Como vae?»<br/> No olhar d&#x27;ellas (tão doce!) havia tal bondade,<br/> Que me julguei feliz, até sorrir, olhae!<br/> (Minhas boas Irmãs da Caridade!)</p>",
+    "<p id=\"p198\">Uma dellas guiou-me ao quarto onde a paysagem<br/> Ante meus olhos se estendia e os deslumbrou...<br/> —«E então como passou? Gostou da sua viagem?<br/> E a Nossa-Suissa que tal acha, não gostou?»<br/> (Ó Suissa da divina paysagem!)</p>",
+    "<p id=\"p199\">Não me deixava com perguntas. Era Suissa<br/> E não deixara nunca esta alva nação.<br/> Ignorava o que era a Verdade, a Justiça:<br/> Tudo n&#x27;ella era instincto, innocencia e perdão.<br/> (Que ingenua és ainda, Suissa!)</p>",
+    "<p id=\"p200\">—Vá, quero que me diga o seu nome, primeiro<br/> E depois d&#x27;onde vem, quem é... pelo fallar...<br/> —Venho da beira-mar, e sou um marinheiro.<br/> E ella tornou-me: O mar! eu nunca vi o mar!<br/> (Nos meus olhos o viste tu primeiro.)</p>",
+    "<p id=\"p201\">Com que doçura, com que mimo e com que graça<br/> Me arranjou tudo! Até meu leito quiz abrir.<br/> E como uma ama diz ao menino que a enlaça,<br/> Disse-me: «Boas noites. Faça por dormir!...»<br/> (Ó Suissa cheia de graça!)</p>",
+    "<p id=\"p202\">E eu assim fiz. Adormeci, feliz, sereno,<br/> E no outro dia eu já estava melhor.<br/> Passados trez, passei de pallido a moreno<br/> Passado um mez, «não é nada» disse o doutor.<br/> (Oh! quanto eu era então feliz, sereno!)</p>",
+    "<p id=\"p203\">E a boa Irmã toda contente e dedicada<br/> Que sempre estava á escuta em biquinhos de pé<br/> —Vê, tantos sustos! e afinal não era nada!<br/> E se elle disse «não é nada» é que não é!<br/> (Ó boa Irmã, de voz tão delicada!)</p>",
+    "<p id=\"p204\">Fallou verdade o bom doutor. Ergueu-se em breve<br/> A minha doida mocidade arrependida.<br/> Bemditos sejaes vós, Alpes cheios de neve!<br/> Bemditos sejaes vós que me salvaste a vida!<br/> (E o meu coração que dôce paz vos deve!)</p>",
+    "<p id=\"p205\">Bemdita sejas tu, ó Suissa meiga e boa!<br/> Gloriosa entre os mais povos, sê bemdita!<br/> Bemdita sejas tu, de Christiania a Lisboa!<br/> Bemdita sejas tu entre as nações, bemdita!<br/> (Bemdita sejas, minha Suissa boa!)</p>",
+    "<p id=\"p206\">Lausanna, 1896.</p>",
+    "<h2 id=\"p207\">Confissão d&#x27;uma rapariga feia</h2>",
+    "<h2 id=\"p208\">(INCOMPLETA)</h2>",
+    "<p id=\"p209\">Ha raparigas n&#x27;este mundo,<br/> Ha raparigas que são feias,<br/> Mas nenhuma tanto como eu.<br/> De mim tenho nojo profundo,<br/> Ciumes do Sol, das luas cheias,<br/> Que vão tão lindas pelo céo!</p>",
+    "<p id=\"p210\">Nos arraiaes, nas romarias,<br/> Adelaides, Joannas, Marias,<br/> Todas tem par, mas menos eu.<br/> Todas bailam, rindo e cantando,<br/> E eu fico-me a olhal-as scismando<br/> Na sorte que o Senhor me deu!</p>",
+    "<p id=\"p211\">Se eu fosse cega ou aleijada,<br/> Talvez ficasse resignada,<br/> Porque havia de queixar-me eu?<br/> Mas sendo sã, sendo perfeita<br/> Tua vontade seja feita,<br/> Senhor! é sorte, é fado meu!</p>",
+    "<p id=\"p212\">..................................</p>",
+    "<h2 id=\"p213\">Affirmações religiosas</h2>",
+    "<p id=\"p214\">Ó meus queridos! Ó meus S.<sup>tos</sup> limoeiros!<br/> Ó bons e simples padroeiros!<br/> Santos da minha muita devoção!<br/> Padres choupos! ó castanheiros!<br/> Basta de livros, basta de livreiros!<br/> Sinto-me farto de civilisação!</p>",
+    "<p id=\"p215\">Rezae por mim, ó minhas boas freiras<br/> Rezae por mim escuras oliveiras<br/> De Coimbra, em S.<sup>to</sup> Antonio de Olivaes:<br/> Tornae-me simples como eu era d&#x27;antes,<br/> Sol de Junho queima as minhas estantes<br/> Poupa-me a <em>Biblia</em>, Anthero... e pouco mais!</p>",
+    "<p id=\"p216\">No mar da Vida cheia de perigos<br/> Mais monstros ha, diziam os antigos,<br/> Que lá nas agoas d&#x27;esse outro mar.<br/> O que pensaes vós a respeito d&#x27;isto,<br/> Ó navegantes d&#x27;esse mar de Christo!<br/> Heroes, que tanto tendes que contar?</p>",
+    "<p id=\"p217\">Chorae por mim, ó prantos dos salgueiros,<br/> Pois entre os tristes eu sou dos primeiros!<br/> Lamentos ao luar, dos pinheiraes,<br/> E vós ó sombra triste das figueiras!<br/> Chorae por mim ó flôr das amendoeiras<br/> Chorae tambem ó verdes cannaviaes!</p>",
+    "<p id=\"p218\">E quando emfim, já farto de soffrer<br/> Eu um dia me fôr adormecer<br/> Para onde ha paz, maior que n&#x27;um convento:<br/> Cobri-me de vestes, ó folhas d&#x27;outomno,<br/> Ai não me deixeis no meu abandono!<br/> Chorae-me cyprestes, batidos do vento...</p>",
+    "<p id=\"p219\">1897.</p>",
+    "<h2 id=\"p220\">Ares da Andaluzia</h2>",
+    "<p id=\"p221\">Ó formoza Andaluzia!<br/> Terra de Nossa Senhora!<br/> Ó formoza Andaluzia<br/> Onde o luar parece dia<br/> Onde é dia a toda a hora!</p>",
+    "<p id=\"p222\">Ai eu tenho sete muzas<br/> Quaes d&#x27;ellas prefiro eu?<br/> Ai eu tenho sete muzas,<br/> Trez d&#x27;ellas são andaluzas<br/> Porque as outras são do céo.</p>",
+    "<p id=\"p223\">Malaga, terra de encantos,<br/> Terra das vinhas doiradas!<br/> Malaga, terra de encantos!<br/> Igrejas cheias de Santos,<br/> E Virgens cheias de espadas!</p>",
+    "<p id=\"p224\">Vossa bocca tem desejos<br/> Que a bocca das mais não tem...<br/> Vossa bocca tem desejos<br/> E já morria por beijos<br/> No ventre da vossa mãe!</p>",
+    "<p id=\"p225\">Ó meninas de Sevilha<br/> Sou doente, vinde amparar-me,<br/> Ó meninas de Sevilha<br/> Deixae-me a vossa mantilha<br/> Que eu não quero constipar-me!</p>",
+    "<p id=\"p226\">Ó menina, olá, a mais alta<br/> Porque foge e me olha assim?<br/> Ó menina olá a mais alta,<br/> Se a belleza não lhe falta,<br/> Não julgue que é mais que a mim.</p>",
+    "<p id=\"p227\">Ai esta Vida é tão curta!<br/> Ai o Amor dura um instante,<br/> Ai esta Vida é tão curta!<br/> Dormir, um dia, entre murta<br/> Nos braços d&#x27;uma outra amante!...</p>",
+    "<p id=\"p228\">Olhos de Cadiz tão pretos<br/> (E o mar ao pé tão azul!)<br/> Olhos de Cadiz tão pretos<br/> De luto por Esqueletos<br/> Que o mar traz com vento sul.</p>",
+    "<p id=\"p229\">Já sorvi na minha bocca<br/> Beijos de toda a Nação!<br/> Já sorvi na minha bocca<br/> Tanto mel, cabeça louca!<br/> Mas assim como estes, não!</p>",
+    "<p id=\"p230\">Menina das pandeiretas!<br/> Que contente que hoje estaes!<br/> Menina das pandeiretas!<br/> Tão séria, de capas pretas,<br/> Ao lado de vossos Paes.</p>",
+    "<p id=\"p231\">Vem beber a mocidade<br/> Com a tua trança solta.<br/> Vem beber a mocidade<br/> Não torna a vir esta idade<br/> E o Amor como ella não volta.</p>",
+    "<p id=\"p232\">Ó seios como pombinhos<br/> Ó seios por quem bateis?<br/> Ó seios como pombinhos<br/> Tão alegres nos seus ninhos<br/> Não sei eu, mas vós sabeis...</p>",
+    "<h2 id=\"p233\">Contas de rezar</h2>",
+    "<p id=\"p234\">A Maria dos Prazeres<br/> Mizericordia dos mares!<br/> Que escrevi para tu leres,<br/> Que eu fiz para tu rezares!</p>",
+    "<p id=\"p235\">Maria dos Prazeres. Antonio sem Elles.</p>",
+    "<p id=\"p236\">Maria é! Violeta da Humildade<br/> Onda do mar das Indias! sempre triste!<br/> Porque andará tão triste nessa idade<br/> Se o Deus em que ella crê para ella existe?</p>",
+    "<p id=\"p237\">Maria é! Violeta da Humildade!<br/> Onda do mar das Indias! tão modesta<br/> E tão grande que ella é! Que dôr funesta<br/> A faz andar tão triste nessa idade?</p>",
+    "<p id=\"p238\">E eu digo ao vêl-a entrar, meiga e modesta,<br/> Na Igreja, quando ajoelha e se persigna:<br/> «Parece incrivel faça parte d&#x27;esta<br/> Humanidade mentiroza e indigna!»</p>",
+    "<p id=\"p239\">Quanto ella é Santa! quanto ella é boa!<br/> Até tem dó e compaixão por mim...<br/> Mal diria eu que a tragica Lisboa<br/> Tinha em seus muros uma Santa assim!</p>",
+    "<p id=\"p240\">Ella nasceu para assistir ás guerras<br/> Ella nasceu p&#x27;ra atravessar os mares<br/> Ella nasceu para ir a longas terras<br/> Ella nasceu para proteger os lares!</p>",
+    "<p id=\"p241\">Ella nasceu para ir com portuguezes,<br/> Ao que a vida arriscou, sarar-lhe as feridas,<br/> Com remedios, ao pé, mezes e mezes,<br/> Ou dar-lhe a uncção com suas mãos compridas!</p>",
+    "<p id=\"p242\">Ella nasceu para levar comsigo<br/> Um exercito leal, mystico e forte.<br/> Ser a ultima a dobrar ante o inimigo<br/> E a primeira a morrer, sorrindo á morte!</p>",
+    "<p id=\"p243\">Ella nasceu p&#x27;ra commandar armadas<br/> Vestir a bluza azul dos marinheiros.<br/> Morrer que importa? Sobre agoas salgadas<br/> No immenso oceano não faltam coveiros!</p>",
+    "<p id=\"p244\">Ella é formosa e grande entre as mulheres,<br/> Sua doçura é toda de velludo...<br/> Mas as respostas que dão malmequeres!<br/> Tristes, Senhor! como na vida é tudo!</p>",
+    "<p id=\"p245\">Quando ella passa toda côr de cera,<br/> Devagarinho e de missal na mão,<br/> Vae tão ligeira, lembra uma galéra<br/> Que segue viagem de vento á feição!</p>",
+    "<p id=\"p246\">Os seus olhos são negros e tão bellos<br/> Que grandes são! têm penas disfarçadas...<br/> Que são elles? Ogivas de castellos<br/> Com duas meninas sempre debruçadas.</p>",
+    "<p id=\"p247\">O seu cabello é negro e immenso e roça<br/> Pelo chão, como a noite e a escuridade,<br/> Aparta-o ao meio assim... Parece Nossa<br/> Senhora, quando tinha a sua idade!</p>",
+    "<p id=\"p248\">A sua voz baixinha vem da alma,<br/> Tudo o que ha nella é do que eu gosto mais.<br/> É assim que falla a aragem pela calma<br/> Quando mareantes pedem temporaes.</p>",
+    "<p id=\"p249\">Vozes assim só se ouvem no convento<br/> Á oração em silencio habituado,<br/> Que Deus entende a voz do Pensamento:<br/> Póde fallar-se a Deus e estar callado!</p>",
+    "<p id=\"p250\">Os seios lembram duas pombas gemeas<br/> No seu ninho a dormir, muito quietinhas.<br/> Amor, protege o somno d&#x27;ellas, teme-as,<br/> Não acordes as pombas coitadinhas!</p>",
+    "<p id=\"p251\">Que dizer do seu corpo esbelto de aza!<br/> Tão delgado, onde passa o seu annel?<br/> É o mais lindo Torreão da sua Caza!<br/> É uma náu da India, a <em>S. Gabriel</em>.</p>",
+    "<p id=\"p252\">Os seus braços são debeis! mas exaltam<br/> E sustentam em mim toda a Esperança!<br/> Os seus braços, Senhor! são os que faltam<br/> A certa Venus que se admira em França!</p>",
+    "<p id=\"p253\">O seu sorrizo é o sol, quando apparece,<br/> Vêl-a sorrir é vêr o sol cantar;<br/> Mas o seu habitual, ai não se esquece!<br/> É o sol ás tardes quando cahe no mar...</p>",
+    "<p id=\"p254\">A sua bocca é uma romã vermelha,<br/> Mostrando em rizos os seus grãos de opala.<br/> Favo de beijos, que dá mel á abelha,<br/> A sua bocca é uma flôr com falla!</p>",
+    "<p id=\"p255\">Lisboa, 1898.</p>",
+    "<h2 id=\"p256\">A Ceifeira</h2>",
+    "<h2 id=\"p257\">(INCOMPLETA)</h2>",
+    "<p id=\"p258\">............................................<br/> Porque é que te odeiam os homens se os levas<br/> A um mundo melhor?<br/> Ó velha hospedeira da aldeia do nada,<br/> Tenho as malas promptas, vou breve partir.<br/> Prepara-me um quarto na tua pousada<br/> Que tenha a janella para o sul voltada<br/> E fontes á roda para eu dormir...</p>",
+    "<h2 id=\"p259\">Sensações de Baltimore</h2>",
+    "<h2 id=\"p260\">(INCOMPLETA)</h2>",
+    "<p id=\"p261\">Cidade triste entre as tristes,<br/> Oh Baltimore!<br/> Mal eu diria que na terra existes<br/> Cidade dos Poetas e dos Tristes,<br/> Com teus sinos clamando «Never-more.»</p>",
+    "<p id=\"p262\">Os comboios relampagos voando,<br/> Pela cidade de Baltimore,<br/> Levam uns sinos que de quando em quando<br/> Ferem os ares, o coração magoando<br/> E os sinos clamam «Never-more, never-more».<br/> ...........................................</p>",
+    "<p id=\"p263\">Baltimore, 1897.</p>",
+    "<h2 id=\"p264\">Ao Mar</h2>",
+    "<h2 id=\"p265\">(SONETO ANTIGO)</h2>",
+    "<p id=\"p266\">Ó meu amigo Mar, meu companheiro<br/> De infancia! dos meus tempos de collegio,<br/> Quando p&#x27;ra vir nadar como um poveiro<br/> Eu gazeava á lição do mestre-regio!</p>",
+    "<p id=\"p267\">Recordas-te de mim, do Anto trigueiro?<br/> (O contrario seria um sacrilegio)<br/> Lembras-te ainda d&#x27;esse marinheiro<br/> De boina e de cachimbo? Ó mar protege-o!</p>",
+    "<p id=\"p268\">Que tua mão oceanica me ajude,<br/> Leva-me sempre pelo bom caminho,<br/> Não me faltes nas horas de afflicção.</p>",
+    "<p id=\"p269\">Dá-me talento e paz, dá-me saude,<br/> Que um dia eu possa emfim, poeta velhinho!<br/> Trazer meus netos a beijar-te a mão...</p>",
+    "<h2 id=\"p270\">Dispersos</h2>",
+    "<h2 id=\"p271\">1</h2>",
+    "<p id=\"p272\">—Soffro por ti nesta auzencia,<br/> Tanto que não sei dizer.<br/> —Meu Antonio! Tem paciencia!<br/> Soffrer por mim é soffrer?</p>",
+    "<h2 id=\"p273\">2</h2>",
+    "<p id=\"p274\">Ah quem me dera abraçar-te<br/> Contra o peito, assim, assim...<br/> Levar-me a morte e levar-te<br/> Toda abraçadinha a mim!</p>",
+    "<h2 id=\"p275\">3</h2>",
+    "<p id=\"p276\">Ai ella é tão pequenina<br/> Que, quando ao meu collo vae,<br/> Diz o povo: uma menina<br/> Que vae ao collo do Pae!</p>",
+    "<h2 id=\"p277\">4</h2>",
+    "<p id=\"p278\">És tão fraca, tão fraquinha,<br/> Que, ao passar, uma andorinha<br/> Com um simples encontrão<br/> Podia deitar-te ao chão.</p>",
+    "<p id=\"p279\">Mas tambem te levantava<br/> Sem grande custo: bastava<br/> Beijar-te (nem isso, até)<br/> Logo te punhas em pé!</p>",
+    "<h2 id=\"p280\">5</h2>",
+    "<p id=\"p281\">Espreitei á tua porta,<br/> Quiz vêr-te a dormir, sorrindo...<br/> Mas ai! só vendo-te morta,<br/> Saberei como és dormindo!</p>",
+    "<h2 id=\"p282\">6</h2>",
+    "<p id=\"p283\">—Dá-me um beijinho, que eu peço?<br/> —Isso sim!—Furto-lh&#x27;o então!<br/> —Não que eu metto-o n&#x27;um processo<br/> Pelo crime de ladrão!</p>",
+    "<h2 id=\"p284\">7</h2>",
+    "<p id=\"p285\">O teu somno—ai que ventura<br/> Tantos sonhos, que sei eu?<br/> O meu é uma noite escura<br/> Com uma <em>estrella</em> no ceu!</p>",
+    "<h2 id=\"p286\">8</h2>",
+    "<p id=\"p287\">Coração, bates saudades<br/> Saudades tão tristes são,<br/> Lembra-me o sino ás Trindades,<br/> O sino faz: Dlão! dlão! dlão!</p>",
+    "<h2 id=\"p288\">9</h2>",
+    "<p id=\"p289\">Ai! na hora da partida,<br/> Parte-se o coração!<br/> Ai! como é triste a Vida!<br/> Uns ficam... outros vão...</p>",
+    "<h2 id=\"p290\">10</h2>",
+    "<p id=\"p291\">O coração apodrece,<br/> Apodrece como o mais<br/> Mas a dôr, ai! reverdece,<br/> Essa não morre jamais.</p>",
+    "<h2 id=\"p292\">11</h2>",
+    "<p id=\"p293\">És morena, moreninha,<br/> Morena de andar ao sol!<br/> No dia em que fôres minha<br/> Como has de ser moreninha<br/> Na brancura do lençol!</p>",
+    "<h2 id=\"p294\">12</h2>",
+    "<p id=\"p295\">São as meninas da Ilha da Madeira<br/> Ternas, graciozas, pallidas, ideaes;<br/> Fica-se doido, vendo-se a primeira,<br/> Doido se fica, se se veem as mais;<br/> Qual é a mais bella da Ilha da Madeira.<br/> Se são todas eguaes?</p>",
+    "<h2 id=\"p296\">13</h2>",
+    "<p id=\"p297\">Ha um lindo logar, em Traz-os-Montes,<br/> Com uma caza só, a caza della.<br/> O mais é o pôr-do-sol, bouças e fontes<br/> Que compõem a sua parentella.</p>",
+    "<p id=\"p298\">Encanto de possuir uns taes parentes!<br/> Fidalga excepcional que é a Purinha!<br/> Que ella nas veias tem sangue dos poentes,<br/> E os cravos brancos chamam-lhe: Priminha!</p>",
+    "<p id=\"p299\">Oh que ascendencia! que familia estranha!<br/> Onde ha fidalgos com uns taes avós?<br/> Sois os seus Paes, pinheiros da montanha,<br/> E assim ella é altinha como vós!</p>",
+    "<h2 id=\"p300\">14</h2>",
+    "<p id=\"p301\">Amo-te toda porque és linda, linda, linda!<br/> Teus olhos, tua voz, teu sorrizo, eu sei lá!<br/> Mas o que eu amo mais, o que amo mais ainda,<br/> É a alminha de Deus que dentro de ti está.</p>",
+    "<h2 id=\"p302\">15</h2>",
+    "<p id=\"p303\">Uma alma chega ao pé do seio da Purinha!<br/> E bate devagar, docemente: «truz! truz!»<br/> —Quem é? (responde lá de dentro uma vozinha)<br/> —(Antonio...) e logo veio á porta, com a luz.</p>",
+    "<h2 id=\"p304\">16</h2>",
+    "<p id=\"p305\">Mamã te chamo porque me trazes ao peito,<br/> Filha te chamo pelo mimo que te dou,<br/> Irmã te chamo porque te tenho respeito,<br/> Noivinha te chamo porque teu noivo sou!</p>",
+    "<h2 id=\"p306\">17</h2>",
+    "<p id=\"p307\">Na sexta-feira ás dez horas olha p&#x27;ra lua,<br/> Que eu, tão longe, ai tão longe! hei-de olhal-a tambem:<br/> Assim minha alma encontrar-se-á lá com a tua!<br/> E quem se encontra, filha!, é porque se quer bem!</p>",
+    "<h2 id=\"p308\">18</h2>",
+    "<p id=\"p309\">Tu és altinha como eu, embora<br/> Eu seja um homem e tu uma criança!<br/> Tanto que ao irmos pela estrada, agora,<br/> Ouvi dizer: «Que lindo par de França!»</p>",
+    "<h2 id=\"p310\">19</h2>",
+    "<p id=\"p311\">Teus olhos são dois ceus. E nelles leio<br/> O que nos outros lêem os pastores:<br/> Estrella da manhã dos meus amores!<br/> Sete estrello que vaes do ceu em meio!</p>",
+    "<h2 id=\"p312\">20</h2>",
+    "<p id=\"p313\">Ai que saudade! O amor das Extrangeiras!<br/> Que chegam, sabe Deus d&#x27;onde e com que fito,<br/> E um dia, lá se vão andorinhas ligeiras,<br/> E nunca poisam, andorinhas sem Egypto!</p>",
+    "<h2 id=\"p314\">21</h2>",
+    "<p id=\"p315\">No vosso leito, á cabeceira, ponde isto,<br/> Ponde este livro ao pé do vosso coração:<br/> Adormecei rezando a «Imitação de Christo»<br/> E «Nun Alvares», que é de Christo a imitação.</p>",
+    "<h2 id=\"p316\">O DESEJADO</h2>",
+    "<p id=\"p317\">O poema, cujos fragmentos são agora publicados, não seria uma composição de caracter peculiarmente epico mas sim melhormente lyrico. Auctorisaria esta conjectura o tom subjectivo do talento do poeta e ella é confirmada pelo que elle chegou a realisar da sua concepção. Assim, quanto de narrativamente historico houvesse de ser objecto da sua obra viria coado atravez da imaginação do auctor. Elle propunha-se evocar não uma figura de chronica mas um typo de lenda, e o seu alvo era fazer sentir ao leitor o encanto idealista e romanesco do sebastianismo, considerado como elemento de estimulo para a fé na nacionalidade e como incentivo e consolação nas esperanças e nas decepções da patria.</p>",
+    "<p id=\"p318\">Pelo que ficou deprehende-se que o auctor desenhara a largo traço o programma da sua obra; mas em suas diversas secções não trabalhou com assiduidade egual. Uma leitura attenta dos fragmentos pareceu permittir coordenal-os n&#x27;uma ordem clara de successão, marcando-se com adequado signal typographico as interrupções que ahi apparecem. N&#x27;esta melindrosa faina foi de inestimavel valia a cooperação prestada pela benemerencia de pessoa distinctissima, a ex.<sup>ma</sup> snr.ª D. Constança da Gama, que tivera ensejo de ouvir do poeta os diversos episodios compostos, bem como a explanação generica de sua phantasia e de seu intento.</p>",
+    "<p id=\"p319\">O livro abriria, como abre, por uma dedicatoria geral <em>Á Lisboa das naus, cheia de gloria</em>, a qual seria seguida de uma invocação, em offerecimento, <em>Ás Senhoras de Lisboa</em>, que é uma especie de introducção á historia de Anrique. Esta, diz o auctor tel-a ouvido ao mar e vem contal-a a ellas, pedindo uma lagrima para os soffrimentos do seu heroe. A este apresenta-o o poeta como penando das mais amargas desillusões e possuido da triste convicção de que nada na vida o poderia abalar ainda ou commover sequer, depois de ter devaneado tanto sonho e de haver visto tantas chimeras suas cahidas por terra e murchas logo ao despertar.</p>",
+    "<p id=\"p320\">Anrique enganara-se, porém; a sua alma generosa e confiante ainda haveria de vibrar muito e mui doridamente; e, nos seus primeiros versos, que não ficaram definitivamente concluidos, Antonio Nobre fazia a confidencia ás Senhoras de Lisboa do arrebatamento passional de Anrique, escarnecido pelo prosaico positivismo que zomba do seu afan da gloria, como se ella fosse dote que se offerecesse. A feição symbolista do poema de Antonio Nobre demonstra-se, n&#x27;este lance concepcional, pela representação da Lua, imagem do quanto é vã e irrealisavel a aspiração a um alvo intangivel, sonho ineffavel desfeito em fumo.</p>",
+    "<p id=\"p321\">Em Anrique se personifica a abstracção; e, abandonando seu solar portuguez, o sonhador abala-se na busca do ideal para terras de Hespanha, finalmente de França, onde vamos encontral-o em Paris, exhausto e desvairado pela insatisfação d&#x27;um desejo alto e incoercivel. A Paris erroneamente se encaminhara já no fito de encontrar da sciencia transcendental o remedio occulto a males irremediaveis; e são pungentes as allusões e referencias que a todo o instante apparecem á historia propria do poeta, em sua ideação e em seu cruel soffrimento.</p>",
+    "<p id=\"p322\">Em Paris recebe Anrique a hospitalidade d&#x27;um convento, onde é acolhido pelos carinhos paternos de um velho e santo monge, que, embora Anrique não lhe tenha aberto a altiva alma, tenta prescrutar-lhe a ferida, para lhe applicar salutifero balsamo.</p>",
+    "<p id=\"p323\">Em uma d&#x27;essas melancholicas tardes que parece haverem exercido sobre o poeta uma mysteriosa influencia e que elle toca com um encanto vago e penetrante, o seu heroe Anrique, que divaga, na phase mystica e exaltada em que se encontra, pelas ruas, sem proposito exacto e á mercê de mil fluctuantes pensamentos, entra, ao acaso, no templo de um convento de freiras, justamente na occasião em que ellas iam começar a entoar a sua novena da tarde. Ás primeiras notas d&#x27;aquelle cantico suave, Anrique queda-se extatico, no arroubo que o trespassa e embebe, como um echo de saudade irreflectida e apaixonada. É que em uma das frescas vozes que alli alevantavam hymnos de amor divino, Anrique julgara encontrar a reminiscencia de uma outra voz purissima, doce e harmoniosa, que deixara lá para longe, para além das serras, em Portugal, quando não fôra mais que a muito natural similhança de duas vozes meigas de rapariga.</p>",
+    "<p id=\"p324\">No fremito da illusão jubilosa e magoadôra, uma excitada hallucinação o faz delirar, em lamentos onde a incoherencia da palavra é o transumpto de uma anniquiladora tristeza. Como natural reacção, logo em sua alma e de seus labios rebenta uma explosão de força e de enthusiasmo, saudando o seu amor com palavras freneticas e desvairadas, em como que parece lançar um repto e vibrar um desafio. Prestes acode o desalento final e, após consolações inuteis do bom frade, nas palavras de Anrique põe o poeta toda a resignada amargura da sua alma.</p>",
+    "<p id=\"p325\">Já então de todo a chimera parisiense se diluíra. Já de todo Anrique se voltara novamente e de vez para o seu Portugal. De regresso ao reino, affoita-o o encontrar-se com a sua bem-amada; singrando vem Tejo acima a barca que o reconduz. Um ardor immenso o impulsiona e move; Anrique sauda com férvido enthusiasmo o passado heroico de Lisboa; mas a atroz realidade do presente surge perante o impeto epico como uma satyra tragica. Ao passado volve olhos cubiçosos da esperança no futuro; e a compensação prophetica que se lhe desenha é-lhe figurada na vinda phantasiosa do <em>Desejado</em>, do chimerico D. Sebastião, do lendario «Rey-Menino», que foi o symbolo de todo o anhelo e de toda a fé, que foi a incarnação ideal de todos os sonhos de imperio, de todas as aspirações messianicas do povo portuguez.</p>",
+    "<p id=\"p326\">Porém, Anrique não demora muito n&#x27;este pensamento exterior; logo o preoccupa a sua torsionante crise moral; por completo o toma a ideia de que é chegado emfim á terra onde, ha tantos annos, o espera sua noiva. Então, sauda-a, tambem a ella, com palavras que patenteiam a anciedade que sente de repousar afinal de suas infructuosas fadigas contemplativas.</p>",
+    "<p id=\"p327\">Mas do velho solar só restam ruinas; pelo filho prodigo que volta, só aguarda a velha ama Thereza. Acorre, comtudo, o povo n&#x27;uma dura e indiscreta curiosidade; e do coração de Anrique soltam-se involuntariamente lamentos acres, pela traição d&#x27;aquella que elle amara. Ahi, elle conta, a si-mesmo, alheiado, a historia da sua afflictiva agonia interior, onde mais doem na recordação as ingenuidades e os candidos embustes da quadra florente e illusionante.</p>",
+    "<p id=\"p328\">Este é o episodio capital da crise subjectiva que perpassa na trama lyrica do poema de Antonio Nobre. Depois d&#x27;esta desconsoladora estada em Portugal, Anrique resolve-se a voltar a França, na saudade, agora corrosiva, do socego tumular dos claustros. Alli o esperam os resignados conselhos; alli elle se votará a uma confissão sincera e plena, embora pretenda a apparencia d&#x27;uma dignidade soberba e orgulhosa, sob a mascara d&#x27;uma indifferença gelida.</p>",
+    "<p id=\"p329\">Infelizmente para as boas lettras, o poeta não pôde levar a cabo o seu amplo proposito; mas para o cabal entendimento da ordenada sequencia da sua phantasia cremos que estas linhas darão alguma luz. Assim, suspendemo-nos, anciosos de que, desprendendo-se de nossa companhia, o leitor, de per si, aprecie e encareça, com legitimos gabos, as composições que seguem, algumas das quaes, sem favor, se podem qualificar de maravilhosamente bellas.</p>",
+    "<h2 id=\"p330\">Á LISBOA DAS NÁUS CHEIA DE GLORIA</h2>",
+    "<h2 id=\"p331\">I</h2>",
+    "<p id=\"p332\">Lisboa á beira-mar, cheia de vistas,<br/> Ó Lisboa das meigas Procissões!<br/> Ó Lisboa de Irmãs e de fadistas!<br/> Ó Lisboa dos lyricos pregões...<br/> Lisboa com o Tejo das Conquistas,<br/> Mais os ossos provaveis de Camões!<br/> Ó Lisboa de marmore, Lisboa!<br/> Quem nunca te viu, não viu coisa boa...</p>",
+    "<h2 id=\"p333\">II</h2>",
+    "<p id=\"p334\">És tu a mesma de que falla a Historia?<br/> Eu quero ver-te, aonde é que estás, aonde?<br/> Não sei quem és, perdi-te de memoria,<br/> Dize-me, aonde é que o teu perfil se esconde?<br/> Ó Lisboa das Naus, cheia de gloria,<br/> Ó Lisboa das Chronicas, responde!<br/> E carregadas vinham almadias<br/> Com noz, pimenta e mais especiarias...</p>",
+    "<h2 id=\"p335\">III</h2>",
+    "<p id=\"p336\">Ai canta, canta ao luar, minha guitarra,<br/> A Lisboa dos Poetas Cavalleiros!<br/> Galeras doidas por soltar a amarra,<br/> Cidade de morenos marinheiros,<br/> Com navios entrando e saindo a barra<br/> De prôa para paizes extrangeiros!<br/> Uns p&#x27;ra França, acenando Adeus! Adeus!<br/> Outros p&#x27;r&#x27;as Indias, outros... sabe-o Deus!</p>",
+    "<h2 id=\"p337\">IV</h2>",
+    "<p id=\"p338\">Ó Lisboa das ruas mysteriozas!<br/> Da <em>Triste Feia</em>, de <em>João de Deus</em>,<br/> <em>Becco da India</em>, <em>Rua das Fermosas</em>,<br/> <em>Becco do Falla-Só</em> (os versos meus...)<br/> E outra rua que eu sei de duas <em>Rozas</em>,<br/> <em>Becco do Imaginario</em>, dos <em>Judeus</em>,<br/> <em>Travessa</em> (julgo eu) <em>das Izabeis</em>,<br/> E outras mais que eu ignoro e vós sabeis.</p>",
+    "<h2 id=\"p339\">V</h2>",
+    "<p id=\"p340\">Meiga Lisboa, mystica cidade!<br/> (Ao longe o sonho desse mar sem fim.)<br/> Que pena faz morrer na mocidade!<br/> Teus sinos, breve, dobrarão por mim.<br/> Mandae meu corpo em grande velocidade,<br/> Mandae meu corpo p&#x27;ra Lisboa, sim?<br/> Quando eu morrer (porque isto pouco dura)<br/> Meus Irmãos, dae-me alli a sepultura!</p>",
+    "<h2 id=\"p341\">VI</h2>",
+    "<p id=\"p342\">Luar de Lisboa! aonde o ha egual no Mundo?<br/> Lembra leite a escorrer de tetas nuas!<br/> Luar assim tão meigo, tão profundo,<br/> Como a cair d&#x27;um céo cheio de luas!<br/> Não deixo de o beber nem um segundo,<br/> Mal o vejo apontar por essas ruas...<br/> Pregoeiro gentil lá grita a espaços:<br/> «Vae alta a lua!» de Soares de Passos.</p>",
+    "<h2 id=\"p343\">VII</h2>",
+    "<p id=\"p344\">Formoza Cintra, onde, alto, as aguias pairam,<br/> Cintra das solidões! beijo da Terra!<br/> Cintra dos noivos, que ao luar desvairam,<br/> Que vão fazer o seu ninho na serra;<br/> Cintra do Mar! Cintra de Lord Byron,<br/> Meu nobre camarada de Inglaterra!<br/> Cintra dos Moiros com os seus adarves,<br/> E, ao longe, em frente, o Reyno dos Algarves!</p>",
+    "<h2 id=\"p345\">VIII</h2>",
+    "<p id=\"p346\">Romantica Lisboa de Garrett!<br/> Ó Garrett adorado das mulheres,<br/> Hei-de ir deixar-te, em breve, o meu bilhete<br/> Á tua linda caza dos <em>Prazeres</em>.<br/> Mas qual seria a melhor hora, ás sete,<br/> Garrett, para tu me receberes?<br/> O teu porteiro disse-me, a sorrir,<br/> Que tu passas os dias a dormir...</p>",
+    "<h2 id=\"p347\">IX</h2>",
+    "<p id=\"p348\">Pois tenho pena, amigo, tenho pena;<br/> Levanta-te d&#x27;ahi, meu dorminhoco!<br/> Que falta fazes á Lisboa amena!<br/> Anda vêr Portugal! parece louco...<br/> Que patria grande! como está pequena!<br/> E tu dormindo sempre ahi no «choco».<br/> Ah! como tu, dorme tambem a Arte...<br/> Pois vou-me aos toiros, que o comboio parte!</p>",
+    "<h2 id=\"p349\">X</h2>",
+    "<p id=\"p350\">Ó Lisboa vermelha das toiradas!<br/> Nadam no Ar amores e alegrias.<br/> Vêde os Capinhas, os gentis Espadas,<br/> Cavalleiros, fazendo cortezias...<br/> Que graça ingenua! farpas enfeitadas!<br/> O Povo, ao Sol, cheirando ás marezias!<br/> Vêde a alegria que lhe vae nas almas!<br/> Vêde a branca Rainha, dando palmas!</p>",
+    "<h2 id=\"p351\">XI</h2>",
+    "<p id=\"p352\">Ó suaves mulheres do meu desejo,<br/> Com mãos tão brancas feitas p&#x27;ra caricias!<br/> Ondinas dos Galeões! Nymphas do Tejo!<br/> Animaeszinhos cheios de delicias...<br/> Vosso passado quão longiquo o vejo!<br/> Vós sois Arabes, Celtas e Phenicias!<br/> Lisboa das Varinas e Marquezas...<br/> Que bonitas que são as Portuguezas!</p>",
+    "<h2 id=\"p353\">XII</h2>",
+    "<p id=\"p354\">Senhoras! ainda sou menino e moço,<br/> Mas amores não tenho nem carinhos!<br/> Vida tão triste supportar não posso:<br/> Vós que ides á novena, aos <em>Inglezinhos</em>.<br/> Senhoras, rezai por mim um Padre Nosso,<br/> N&#x27;essa voz que tem beijos e é de arminhos.<br/> Rezae por mim, vereis,—vossos peccados,<br/> (Se acaso os tendes), vos serão perdoados...</p>",
+    "<h2 id=\"p355\">XIII</h2>",
+    "<p id=\"p356\">Rezae, rezae, Senhoras por aquelle<br/> Que no Mundo soffreu todas as dores!<br/> Odios, traições, torturas,—que sabe elle!<br/> Perigos de agoa, e ferro e fogo, horrores!<br/> E que, hoje, aqui está, só osso e pelle,<br/> A espera que o enterrem entre as flores...<br/> Ouvi: estão os sinos a tocar:<br/> Senhoras de Lisboa! ide rezar.</p>",
+    "<h2 id=\"p357\">ÁS SENHORAS DE LISBOA</h2>",
+    "<p id=\"p358\">Ainda bem, Senhor! que deste a noite ao mundo.<br/> Gosto do sol, oh certamente! mas segundo<br/> O meu humor. Á noite, ha esquecimento, ha paz,<br/> De dia, apenas tenho um ou outro rapaz<br/> Para a palestra. Ah sim! e o mar tambem ás vezes.<br/> Mas agora (ha aqui uns tres ou quatro mezes)<br/> Faço da noite dia. As grandes descobertas<br/> Que eu descobri! Estou de janellas abertas<br/> Quando os outros estão de janellas fechadas...<br/> Ó fontes a correr como linguas de espadas,<br/> Ó fontes a furar quaes mineiros a fragoa,<br/> Ó fontes a rezar, como freirinhas d&#x27;agoa,<br/> Com ladainhas na voz, de joelhos nas encostas,<br/> E só vos falta estar, como ellas de mãos postas!<br/> Ouvi, lá rezam: sob o céu todo estrellado,<br/> «Padre-Nosso! que estás no céu, sanctificado...»<br/> Noites e dias sem parar um só momento,<br/> Só vós me ouvis, e eu só a vós e mais o vento.<br/> Que dôr é a vossa! qual será? não sei, não sei<br/> Chorae, fontes, chorae! Fontes correi, correi!<br/> Agoas, só de perdão, suspiros e piedades,<br/> Ó fontes de Belem! Ó fontes de saudades!<br/> Contae para eu scismar, uma bonita historia<br/> Qualquer, a que vos vier mais depressa á memoria.<br/> Contae que eu sou ainda uma criança, gosto<br/> Tanto de historias! pelas luas brancas de agosto!<br/> Ó rios a contar historias, como as criadas,<br/> Historias de ladroes, mais historias de fadas,<br/> A do Zé do Telhado e da triste viuva<br/> Que só sahia á rua pelas noites de chuva!<br/> E essa (que faz chorar) de Pedro Malas Artes!<br/> Os tristes ventos a assoprar das quatro partes:<br/> São os ventos do sul: (cegos pedindo esmolas,<br/> Soffrem tanto com elle!) mais o vento das Rôlas;<br/> Mais o que vem do oeste, que abre e fecha as portas<br/> E geme nos pinheiraes, pelas noites mortas<br/> Erguendo as folhas seccas, cahidas pela terra.<br/> Mais o vento do norte, o vento da Inglaterra<br/> Que azula o céu e o rio, e deu ao mar a gloria<br/> De levar as Naus do Gama á India da victoria.<br/> E o mar, Senhor! o mar, ai! como chora ás Luas!<br/> Pelos seus golphos e canaes (as suas ruas)<br/> Sonetos de ais que só comprehende quem ama:<br/> E de noivos a quem deu o lençol e a cama.<br/> As descobertas dos meus Paes, dos Portuguezes:<br/> (Pois quando está p&#x27;ra isso tambem conta ás vezes)<br/> O mar! como elle conta ás noites tanta historia,<br/> Contos de cavalleiros sublimes de victoria;<br/> Contos de espadas nuas, em mãos desses guerreiros,<br/> E contos de segredo que ouviu aos marinheiros<br/> Lá pelas noites calmas, á luz da lua branca,<br/> Quando choram seus males, que só a lua estanca.<br/> O mar! O mar, oh sim! O mar é meu amigo.<br/> Quantas vezes a rir, vem conversar commigo<br/> N&#x27;essas noites tão longas d&#x27;infinda solidão<br/> Em que vela no mundo, tão só meu coração!<br/> Quantas vezes na hora em que dormem crianças<br/> E as flores dormem tambem, e dormem as esp&#x27;ranças<br/> Para embalar o peito de quem no mundo as tem;<br/> Á hora em que ha mais treva nas sombras desta terra,<br/> (Que tantas sombras, ai! de dia mesmo encerra.)<br/> Á hora em que ha mais luz no céu todo estrellado,<br/> Eu fico só e scismo, nas dôres do meu passado.<br/> E quando emfim eu chóro, pensando nessas magoas<br/> Lá oiço a voz sublime d&#x27;aquellas grandes agoas<br/> Que querem vir chorar commigo e conversar.<br/> Historia é uma d&#x27;elle, esta que vou contar;<br/> Ouvi-a em alta noite escura de janeiro<br/> E p&#x27;ra m&#x27;a vir contar, o Mar chorou primeiro.</p>",
+    "<p id=\"p359\">................................................<br/> Senhoras escutae-a! se tendes coração,<br/> Se daes esmola ao pobre, com vossa propria mão:<br/> Lembrae-vos que ouvir a voz d&#x27;uma desgraça<br/> Tambem é caridade, Senhoras cheias de graça!<br/> Dae-me um pranto vosso a este soffrimento,<br/> Senhoras! uma lagryma. Com ella me contento.<br/> ................................................</p>",
+    "<p id=\"p360\">Senhora minha, perdão<br/> Anjo do meu coração<br/> Pois a escrever eu me affoito?<br/> Estamos no julho, a oito<br/> Dia de Vasco da Gama<br/> (D&#x27;oravante assim se chama)<br/> Ai as saudades que eu tenho!<br/> Pois olha escrevo-te e venho<br/> Dar-te noticias do teu<br/> Apaixonado. Sou eu.<br/> Anrique, pastor de ovelhas.<br/> Tenho-as brancas e vermelhas,<br/> Pretas, de todo o tamanho.<br/> Tivesse-te eu no rebanho<br/> Porém como tu ainda<br/> Não vi nenhuma mais linda.<br/> Eu pensei que tu amavas<br/> O teu pastor, mas brincavas.<br/> Mas amo-te eu, muito embora.<br/> Não sou amado, Senhora?<br/> —Não o és, nem nunca o has-de ser—<br/> Pois seja o que Deus quizer!<br/> Vou pelas serras mais altas<br/> Mas vejo que tu me faltas<br/> E logo fico a pensar<br/> Que bom e triste é amar!<br/> Um amor sem esperança<br/> É um bem que não se alcança.<br/> Nasci debaixo d&#x27;um signo<br/> Que em nada me é benigno;<br/> Já não póde ser desfeito<br/> O que está feito, está feito.<br/> Ai de mim! não sou amado!<br/> Ai de mim, triste e coitado!<br/> Fumo saindo dos cazaes<br/> Que aspirações vós levaes!<br/> As minhas não vão tão alto:<br/> ............................<br/> São bem simples e modestas:<br/> Bons dias e boas sestas!<br/> Com mui pouco me sustento:<br/> O amor é meu alimento.<br/> O meu pão de cada dia,<br/> Lagrymas, minha agoa fria,<br/> Quem me dera andar comtigo<br/> No mar cheio de perigo!<br/> Ir á Africa n&#x27;uma Nau<br/> Na <em>San Rafael</em> de pau,<br/> Como os nossos Portuguezes!<br/> E andar por lá sete mezes,<br/> Sete annos, ou mesmo mais<br/> Sem medo dos temporaes!<br/> Outros ha pior de passar...<br/> Já tantos tive no mar<br/> Já tantos tive na terra<br/> Que já nenhum me faz guerra.<br/> Nós dois sós, e porque não?<br/> Sem maior tripulação.<br/> Eu seria o commandante<br/> D&#x27;aquella nau almirante!<br/> Oh que formoza serias<br/> Queimada das marezias!<br/> Vestida de marinheiro<br/> Ai sobe! sobe! gageiro<br/> Aquelle topo real,<br/> Diz adeus a Portugal,<br/> Que lá nos vamos, Adeus!<br/> E partiriamos com Deus!<br/> Oh que viagem venturoza!<br/> Pela Azia religioza<br/> Mais pelas terras do sul<br/> Com mar e ceu sempre azul!<br/> Vêr no ceu planetas novos<br/> Vêr pela terra outros povos,<br/> Outras leis, novos costumes,<br/> Capellas cheias de lumes,<br/> Á California do Oiro<br/> E lá achar um thesoiro.<br/> Vêr (que isso nunca se perde)<br/> O celebre «raio verde»<br/> Do sol-pôr no mar da America!<br/> Oh! a viagem chymerica!<br/> De gatas, como as gatinhas,<br/> ...........................<br/> Tu subirias aos mastros<br/> (Tão altos que vão aos astros)<br/> Sem receios das procellas!<br/> E dobrarias as velas<br/> A bujarrona, a latina.<br/> Com tuas mãos de menina!<br/> Oh! vem d&#x27;ahi commigo! eu parto!<br/> Quando estivesses de quarto<br/> A mão no leme segura<br/> A nau iria á ventura<br/> Ó suspiro das aragens!<br/> Ó phantasticas miragens!<br/> Não tenhas mêdo. Morrer<br/> Não custa nada, é viver.<br/> Custa menos que se pensa.<br/> O principal é ter crença.<br/> Morre o corpo, a alma abre aza<br/> E vae: é mudar de caza...<br/> Mas nem sempre ha mares grossos<br/> E que houvesse! Os padres nossos<br/> Fazem muito em tua bocca.<br/> Voz dôce acalma voz rouca!<br/> Tu não temes temporal<br/> És filha de Portugal!<br/> Se morressemos, que importa!<br/> Que bella serias morta!<br/> Minha Senhora da Esp&#x27;rança<br/> Já na Bemaventurança!<br/> Ir comtigo pr&#x27;o outro mundo,<br/> E juntos para o profundo<br/> Para esses mares salgados,<br/> N&#x27;um abraço amortalhados!<br/> Meu pensamento fluctua<br/> Perdoa (lá vem a Lua)<br/> Esta carta tão comprida!<br/> Mas eu amo nesta vida<br/> Duas coisas, tu primeiro<br/> Depois o mar, sou poveiro!<br/> Mas hoje, Senhora minha,<br/> Sou pastor sem pastorinha,<br/> Ainda hontem era estudante<br/> Porque não sou navegante!<br/> Foi sempre a minha paixão;<br/> Era a minha vocação.<br/> Mas a minha Mãe não quiz<br/> Talvez fosse mais feliz.<br/> Ah, Senhora! vou deixar-te!<br/> Minha Mãe por toda a parte<br/> Anrique! Anrique, onde estás?<br/> A pregação que ella faz<br/> Tudo por amor de ti<br/> (E já lhe oiço a voz d&#x27;aqui)<br/> E as ovelhas? Ai, Senhor!<br/> Não sirvo para pastor.<br/> Cada uma p&#x27;ra seu lado<br/> Não dou conta do recado.<br/> Minha Mãe ralha que ralha<br/> Ai, Senhor! Jezus me valha.<br/> E adeus que me vou embora<br/> Pois, boas noites, Senhora!<br/> Ah! eu estou, aqui, tão bem...<br/> E lá torna a minha Mãe<br/> —Anrique, Anrique, onde estás?<br/> —Onde te somes, rapaz!<br/> Tem razão, é já tão tarde!<br/> Na lareira o lume arde<br/> E fuma, aceza a candeia:<br/> Minha Mãe que faz a ceia!<br/> Ha que tempo ella passou<br/> Com a lenha que encontrou!<br/> Desprezada nos caminhos...<br/> Nós somos mui pobrezinhos!<br/> E eu, aqui, á lua, á farta.<br/> Prompto. Acabo, aqui, a carta.<br/> Adeus! são horas de eu me ir<br/> Cear, rezar... e dormir.<br/> Nossa-Senhora me ajude!<br/> A minha Mãe não se illude<br/> Com toda esta demora<br/> Ella bem sabe, Senhora!<br/> E lá torna a Mãe: Anrique<br/> Queres que eu me mortifique?<br/> Anda cear, não tens fome?<br/> Jezus! Jezus! Santo Nome!<br/> Eu bem sei e bem no entendo.<br/> O que são Mães! Em me vendo<br/> Quando todo me concentro<br/> Que trago paixão cá dentro.<br/> Isto já ha muitos mezes.<br/> Mas nada diz. Só ás vezes<br/> Quando não como e me deito<br/> Assim... a tossir do peito,<br/> Tambem não quer ella comer<br/> E aventura-se a dizer:<br/> «Amores—filho, paixões<br/> Só trazem consumições»<br/> E assim é, assim, Mãesinha!<br/> Pois adeus, Senhora minha!<br/> ..........................</p>",
+    "<p id=\"p361\">Vae alta a Lua branca, serena, silenciosa<br/> Da luz dos Boulevards, fugindo desdenhoza.<br/> É a hora em que Paris começa a louca vida<br/> Na tragica cidade ao sol adormecida.<br/> O Paris de Baudelaire! Paris da minha penna<br/> Que em tempos já molhei nas agoas do teu Sena<br/> Que mysterios eu leio, Paris, no teu folgar!<br/> Que mysterios eu vejo, passando os Boulevards!<br/> Ó vêde a pallidez da luz d&#x27;aquelle gaz,<br/> Vêde a côr mortuaria, que aos rostos elle traz!<br/> Olhae p&#x27;ras criancinhas que passam sob a chuva;<br/> Olhae p&#x27;ro pranto facil dos olhos da viuva<br/> Que pede aqui cantando, e canta ali chorando,<br/> E assim de pranto e riso seu pão vae amassando;<br/> Ó Paris de Verlaine e poetas sonhadores!<br/> Mais de mendigos ricos, de fidalgos salteadores;<br/> Paris que me acolheste n&#x27;agreste mocidade<br/> Eu não te amo não, mas dou-te uma saudade.<br/> Senhoras, como o Sena vae triste, amarellento,<br/> Turvado pelas rugas sulcadas pelo vento.</p>",
+    "<p id=\"p362\">Não vejo aqui, Senhoras, a luz do vosso Tejo<br/> Nem vejo o céu azul, Senhoras!... mas eu vejo<br/> Uns olhos fitos n&#x27;agoa... uns olhos luzitanos,<br/> Que pela luz que tem não contam muitos annos.</p>",
+    "<p id=\"p363\">E a lua que anda fugida, lá pelo céu profundo<br/> Deixou cahir no rio, o seu retrato, ao fundo.<br/> .............................................</p>",
+    "<p id=\"p364\">Senhoras, Anrique ouvira a voz d&#x27;uma das freiras<br/> E quando no adro branco, as notas derradeiras<br/> Perderam-se voando, julgou n&#x27;um som dorido<br/> Reconhecer a voz do seu amor perdido!</p>",
+    "<p id=\"p365\">São sonhos de poeta; mas sonhos como lyrios<br/> Tão brancos como elles... vermelhos nos martyrios!</p>",
+    "<p id=\"p366\">.............................................<br/> Vinde d&#x27;ahi, Senhoras, commigo quereis ouvir?<br/> Ingenuo é o seu cantar... talvez vos faça rir!</p>",
+    "<p id=\"p367\">«Vi-te ha pouco rezando nas novenas<br/> Ai tão linda, tão pallida, meu Deus!<br/> Quaes são as tuas dores, as tuas penas,<br/> Por quem levantas tuas mãos aos céus!</p>",
+    "<p id=\"p368\">«Cantae, ó freiras Benedictinas,<br/> Cantae, cantae,<br/> Cantae novenas, cantae matinas,<br/> Cantae, cantae.</p>",
+    "<p id=\"p369\">«No Boul&#x27;Mich, os castanheiros da India<br/> Começam a despir as folhagens, ao luar,<br/> Que bellas armações, para galeras da India<br/> Se ainda houvesse Indias, neste mundo, a conquistar!</p>",
+    "<p id=\"p370\">«Tudo tão triste! todos tão tristes!<br/> Olhae, são poucas todas cautelas<br/> Doentes do peito, cuidado, ouvistes?<br/> Tirae do armario vossas flanellas!</p>",
+    "<p id=\"p371\">«Cantae o canto Gregoriano<br/> Para eu chorar!...<br/> Cantae ó freiras! durante um anno<br/> Para eu... chorar!...</p>",
+    "<p id=\"p372\">«Andam meus olhos luzitanos<br/> A procurar-te,<br/> Minha chymera! tenho vinte annos!<br/> Eu quero amar-te!</p>",
+    "<p id=\"p373\">«Ó sinos de toda a França<br/> Cantae, cantae o meu mal,<br/> Tão alto, essa voz não cança,<br/> Que ella os oiça em Portugal!</p>",
+    "<p id=\"p374\">«Cantae o canto Gregoriano<br/> Para eu chorar!...<br/> Cantae ó freiras durante um anno<br/> Para eu... chorar!...»</p>",
+    "<p id=\"p375\">...................................</p>",
+    "<p id=\"p376\">Morrera já o Sol; os altos castanheiros<br/> Choravam á voz do vento, quaes lugubres troveiros,<br/> Os choupos retorciam os troncos já despidos,<br/> Parecendo erguer ao céu seus braços resequidos,<br/> Ao darem as «Trindades» no claustro, de mansinho,<br/> Fugiu um bando d&#x27;aves pousadas no caminho.<br/> A cruz meio inclinada parecia desmaiar<br/> Perdida na côr pallida da luz crepuscular;<br/> Eram mysterios da hora nervoza da tardinha<br/> Em que s&#x27;adeanta a morte, e treme a alma minha!<br/> A hora em que perdido do Lar, dos meus Irmãos,<br/> Scismando no meu Lar, eu junto as frias mãos;<br/> A hora em que o traidor por mais que faça esforços<br/> Não póde em si calar o susto dos remorsos;<br/> A hora em que se acende o lume nas lareiras<br/> E ladram cães ao longe, em véla pelas eiras;<br/> A hora em que entristece na rua o caminhante,<br/> E pára vendo o Sol cahir agonisante;<br/> E as raparigas trémulas se vão fechar as portas,<br/> Ouvindo ao longe as rãs, gritar em agoas-mortas!</p>",
+    "<p id=\"p377\">Ó Senhora d&#x27;altas Espheras!<br/> Castellã das minhas chymeras!<br/> Ó meu amor!<br/> Amor mystico, amor celeste<br/> Que tu pelo Natal me deste,<br/> Senhor! Senhor!</p>",
+    "<p id=\"p378\">Sou forte agora, e temerozo,<br/> Sou um rei Todo Poderozo<br/> Senão olhae!<br/> Só diante de ti me humilho<br/> Senhor! Senhor! Sou teu filho<br/> E tu meu Pae!</p>",
+    "<p id=\"p379\">Venham armadas de Inglaterra<br/> Venham as naus de toda a terra,<br/> De todo o mar!<br/> Que eu só por entre ellas e o Oceano,<br/> Na minha nau a todo o panno,<br/> Hei-de passar!</p>",
+    "<p id=\"p380\">Venha o exercito da Allemanha,<br/> Mais seus alliados, mais a Hespanha,<br/> Hei-de vencer!<br/> Tu és grande, és forte, Guilherme!<br/> Tu és um mundo, eu sou um verme...<br/> Vamos a vêr!</p>",
+    "<p id=\"p381\">Venha uma immensa tempestade,<br/> Caiam raios sobre a cidade,<br/> Venham trovões!<br/> Que eu irei só para as janellas,<br/> Sem Santa-Barbara, sem velas,<br/> Sem orações!</p>",
+    "<p id=\"p382\">Soldados de Alsacia e Lorena!<br/> (A bella França assim m&#x27;o ordena)<br/> Vamos! Então?<br/> Atirae balas aos meus peitos,<br/> Que eu apanho-as, como confeitos,<br/> Na minha mão!</p>",
+    "<p id=\"p383\">Venham Philosophos, Douctores,<br/> Venha Spinoza, outros maiores,<br/> Gregos, Judeus;<br/> Venham Estoicos, Pessimistas,<br/> Cynicos, os Positivistas...<br/> Eu creio em Deus!</p>",
+    "<p id=\"p384\">Ó morte, minha amiga de outr&#x27;ora<br/> Que fazes ahi, ha mais d&#x27;uma hora!<br/> Queres-me? Ah sim?<br/> Cortei as relações comtigo<br/> Ó vae-te! já não sou teu amigo,<br/> Nem tu de mim!</p>",
+    "<p id=\"p385\">Ó Luiz de Camões e da Esperança!<br/> Ao pé de ti sou uma criança,<br/> Mas ouve cá.<br/> Vamos cantar ao desafio,<br/> Á sua janella, sobre o rio,<br/> Ver qual mais dá...</p>",
+    "<p id=\"p386\">Ó troveiros de toda a parte<br/> D. Pedro!, D. Diniz!, D. Duarte!<br/> O que sois vós?<br/> Minha lyra é do seu cabello,<br/> E os meus versos, quereis sabel-o?<br/> São a sua voz!</p>",
+    "<p id=\"p387\">Ó vento cantante do Norte!<br/> Minha lyra agreste é mais forte<br/> Do que a tua!<br/> Vinde todos, troveiros do ar,<br/> Em desafio commigo a cantar<br/> Por essa rua!</p>",
+    "<p id=\"p388\">....................................</p>",
+    "<p id=\"p389\">Vem entrando a barra a galera «Maria»<br/> Que vem de tão longe e tão linda que vem!<br/> Toca em terra o sino p&#x27;ra missa do dia<br/> Em frente, em Santa Maria de Belem!</p>",
+    "<p id=\"p390\">Mareantes trigueiros no alto dos mastros,<br/> Aí dobram as velas não são mais precizas!<br/> Ai que lindas eram, ás luas e aos astros!<br/> Que doidas, aos ventos! que meigas, ás brizas!</p>",
+    "<p id=\"p391\">Desdobra as amarras! apresta a fateixa!<br/> Pois todos em breve a nau vão deixar;<br/> Ó terra! Que saudade a de quem te deixa<br/> Ó terra! pela aventura do alto mar!</p>",
+    "<p id=\"p392\">Entra o piloto e abraçam-se estes e aquelles.<br/> Abraçam-se e riem tanto á vontade...<br/> Abraços que levam almas dentro d&#x27;elles,<br/> Sorrizos de boccas que fallam verdade!</p>",
+    "<p id=\"p393\">Só as intende (capitães, não as sentís)<br/> Quem, algum dia, passou as agoas salgadas<br/> Quem, um dia, as passou n&#x27;uma hora infeliz<br/> Quem, um dia, as passou, com as frontes curvadas.</p>",
+    "<p id=\"p394\">E «Maria» vae indo pelo Tejo acima,<br/> E scisma Anrique: «Que lindo Portugal!»<br/> Vem as nymphas, vae uma dá-lhe uma rima,<br/> Vae outra (gostam d&#x27;elle) e vae faz-lhe um signal.</p>",
+    "<p id=\"p395\">E Anrique scisma: «Quem não te viu ainda!<br/> Ó minha Lisboa de marmore! Lisboa<br/> De ruinas e de glorias! Tu és linda<br/> Entre as cidades mais lindas, ó Lisboa!»</p>",
+    "<p id=\"p396\">Ó minha Lisboa! com oiros tão constantes<br/> Pelas serras e céus e pelo rio! Com seus<br/> Jeronymos dos Poetas e Mareantes!<br/> Lisboa branca de João de Deus!</p>",
+    "<h2 id=\"p397\">I</h2>",
+    "<p id=\"p398\">Ó Lisboa! n&#x27;um seculo bem perto<br/> Quando a Africa e as Azias se mostrarem<br/> Civilizadas, sem um só deserto,<br/> E as esquadras do mundo inteiro entrarem<br/> N&#x27;aquelle Tejo sobre o mundo aberto,<br/> Para dos grandes ventos descansarem,<br/> Ó Lisboa (não são glorias chymericas)<br/> Voltada sobre as Azias e as Americas!</p>",
+    "<h2 id=\"p399\">II</h2>",
+    "<p id=\"p400\">Porque é que Deus aqui te poz á entrada<br/> Senão para destinos imperiaes?<br/> Do mar da India a viração salgada<br/> Respiral-a tu, antes dos mais.<br/> A vêr és tu, primeira, a alvorada<br/> E a ultima o sol nos fins occidentaes.<br/> Lisboa! quando eras pequenina<br/> Houve uma fada que te leu a sina?</p>",
+    "<h2 id=\"p401\">III</h2>",
+    "<p id=\"p402\">O que já foste tu, n&#x27;outras idades<br/> Grande e famoza acima das Nações,<br/> Tu de novo o serás, porque as cidades<br/> Têm varias mortes e resurreições,<br/> Outras infancias, novas mocidades,<br/> Novas conquistas, outros galeões...<br/> Ó coragens, ó coleras, tormentos,<br/> Trovões, Indias, relampagos e ventos!</p>",
+    "<h2 id=\"p403\">IV</h2>",
+    "<p id=\"p404\">Velha Lisboa, minha mae-madrinha!<br/> Tu voltarás a ser o que já foste,<br/> E não, não cuides que é illusão minha,<br/> Pois nenhuma já tenho a que me encoste!<br/> Não sei quê dentro em mim m&#x27;o adivinha<br/> Não sei que voz m&#x27;o diz de que eu mais goste.<br/> E bem no sabes de bem longe: os Poetas<br/> Não se enganam—são bruxos, são Prophetas!</p>",
+    "<h2 id=\"p405\">V</h2>",
+    "<p id=\"p406\">Lá onde escoa o Tejo, os Esculptores<br/> De entre a agoa erguerão altos heroes<br/> Poetas, Santos e Navegadores:<br/> Nun&#x27;Alvares sorrindo aos seus does-does,<br/> Feridas de Astros! admiraveis flôres!<br/> (Com auroras e poentes como os soes...)<br/> Luiz de Souza, scismatico, e Frei Gil,<br/> Pedr&#x27;Alvares, a mão para o Brazil!...</p>",
+    "<h2 id=\"p407\">VI</h2>",
+    "<p id=\"p408\">Vasco da Gama a apontar lá para onde<br/> Nasce o sol, terra da sua India amada,<br/> Outro a olhar lá, onde o sol se esconde,<br/> Camões olhando triste a onda salgada;<br/> Mas a onda passa, passa e não responde...<br/> Que a leva o fado, vae muito apressada...<br/> Todos tão vivos, os heroes colossos,<br/> Que dir-se-ia que têm sangue e ossos.</p>",
+    "<h2 id=\"p409\">VII</h2>",
+    "<p id=\"p410\">E do seu forte, S. Julião, em summa,<br/> Sobre toda esta gloria e esta magoa,<br/> Luas conta a desfiar uma por uma,<br/> (Ondas do mar) Salve Rainhas d&#x27;agoa<br/> E Ave Marias, de doirada espuma...<br/> E os outros, no deserto d&#x27;essa fragoa<br/> Pela noite o acompanham; e assim<br/> Rezam todos por seculos sem fim.</p>",
+    "<h2 id=\"p411\">VIII</h2>",
+    "<p id=\"p412\">Eu confio em ti reza d&#x27;Heroes,<br/> E confiar em ti, não é vaidade.<br/> Vossos nomes de bronze são pharoes<br/> Que luz darão, á nossa tempestade.<br/> O nosso Rey... (cabello em caracoes!)<br/> Já não dorme no Paço... Piedade!<br/> Deixareis a Patria engrandecida<br/> Por vossas mãos p&#x27;ra sempre ser vencida?</p>",
+    "<h2 id=\"p413\">IX</h2>",
+    "<p id=\"p414\">Côr do ceu a bandeira e côr de neve<br/> Não a vejo na torre a fluctuar!<br/> Senhor! Vós bem sabeis que o Rey não deve<br/> Outras armas que a vossa apresentar.<br/> Se assim deixaes que outro povo a leve,<br/> Porque a déste ao nosso p&#x27;ra guardar?<br/> Não é elle o mesmo que em Ourique<br/> A acclamou nas mãos do teu Henrique?</p>",
+    "<h2 id=\"p415\">X</h2>",
+    "<p id=\"p416\">Anda tudo tão triste em Portugal!<br/> Que é dos sonhos de gloria e d&#x27;ambição?<br/> Quantas flores do nosso laranjal<br/> Eu irei vêr cahidas pelo chão!<br/> Meus irmãos Portuguezes, fazeis mal<br/> De ter ainda no peito um coração.<br/> Talvez só eu! (Amôr ai tu m&#x27;entendes!)<br/> Possa ainda ter a paz que já não tendes.</p>",
+    "<h2 id=\"p417\">XI</h2>",
+    "<p id=\"p418\">Talvez só eu irmãos! mas é que a mim<br/> Deve o Senhor as flores com que s&#x27;enfeita<br/> A mocidade!... que é d&#x27;elle o meu jardim!<br/> Dizei-me vós irmãos, na vida estreita<br/> Toda a desgraça não terá um fim?<br/> Se a ventura não póde ser perfeita<br/> Tenho agora a Patria em sepultura!<br/> Que mais quereis na taça d&#x27;amargura?</p>",
+    "<h2 id=\"p419\">XII</h2>",
+    "<p id=\"p420\">Virá, um dia, carregado de oiros,<br/> Marfins e pratas que do céu herdou,<br/> O rei menino que se foi aos moiros<br/> Que foi aos moiros e ainda não voltou.<br/> Tem olhos verdes e cabellos loiros,<br/> Ah não se enganem, (ainda não chegou)<br/> Virá El-Rey-Menino do Estrangeiro,<br/> N&#x27;uma certa manhã de nevoeiro...</p>",
+    "<h2 id=\"p421\">XIII</h2>",
+    "<p id=\"p422\">Tem loiros os cabellos, e é criança,<br/> Tem olhos verdes de luar nocturno:<br/> Olhos verdes, são olhos de esperança!<br/> Olhos verdes, são Luas de Saturno!<br/> Veio da Africa mais a sua lança<br/> Vae pr&#x27;o mundo, rezando taciturno.<br/> Tão pobrezinho, olhae! estende a mão:<br/> «Quem dá esmola a D. Sebastião?»</p>",
+    "<h2 id=\"p423\">XIV</h2>",
+    "<p id=\"p424\">Esperae, esperae, ó Portuguezes!<br/> Que elle ha-de vir, um dia! Esperae.<br/> Para os mortos os seculos são mezes,<br/> Ou menos que isso, nem um dia, um ai.<br/> Tende paciencia! finarão revezes;<br/> E até lá, Portuguezes! trabalhae.<br/> Que El-Rey-Menino não tarda a surgir,<br/> Que elle ha-de vir, ha-de vir, ha-de vir!</p>",
+    "<p id=\"p425\">Lá vem, lá vem minha Amada,<br/> Rainha de Portugal.<br/> Vem com a capa estrellada,<br/> Debaixo d&#x27;um palio real<br/> Todo de seda vermelha,<br/> Com saias de oiro e coral.<br/> Vê o povo que ajoelha<br/> E faz o «pelo signal!»</p>",
+    "<p id=\"p426\">Que linda é! que formoza!<br/> Que graça ella tem a andar!<br/> Pagens vestidos de roza<br/> Vão á frente a encaminhar,<br/> Tirando as pedras da rua<br/> Não vá ella tropeçar,<br/> Tão leve, parece a Lua,<br/> Tão leve que vae no ar!</p>",
+    "<p id=\"p427\">Vinde vêr, vinde ás janellas,<br/> Meninas de Portugal!<br/> Deixae o bordado, as telas,<br/> Deixae a agulha e dedal.<br/> Não temaes a feia inveja<br/> Vinde vêl-a cada qual.<br/> E que em honra d&#x27;ella seja<br/> Esta noite o arraial.</p>",
+    "<p id=\"p428\">Sua belleza é tamanha<br/> Que pertence a Portugal.<br/> Como obra de arte, extranha,<br/> É um poema, é uma cathedral.<br/> Aos Luziadas semelhante,<br/> Aos Jeronymos egual,<br/> Onde os poetas e o mareante<br/> Dormem o somno final!</p>",
+    "<p id=\"p429\">Nem Mafra com seu convento<br/> Tem maior a altivez<br/> .......................................<br/> Não se esquece, visto uma vez!<br/> Seu corpo é uma obra de graça<br/> E de que suave pallidez!<br/> A minha amada é a Alcobaça<br/> Onde jaz a linda Ignez!</p>",
+    "<p id=\"p430\">É fidalga de nascença,<br/> Mais do que os Reis, do que vós.<br/> Já poetas na Renascença<br/> Cantaram seus bisavós.<br/> Mas mais fidalga é ella ainda<br/> Por sua alma (sem Avós).<br/> Ah! lá vem ella tão linda<br/> E vem rezando por nós!</p>",
+    "<p id=\"p431\">A minha Amada é fidalga<br/> Que tem no mar seus brazões.<br/> Tem na bocca aromas de alga<br/> Brizas da India e outras regiões,<br/> O que prova d&#x27;onde vejo<br/> Já no tempo de Camões<br/> Era sobrinha do Tejo<br/> E prima dos Galeões!</p>",
+    "<p id=\"p432\">É toda de cazos bellos<br/> A tua nobreza fina,<br/> Toda torres e castellos<br/> Com legendas de menina.<br/> Excedes Reis e Prophetas<br/> ...........................................<br/> Menos os Santos e Poetas<br/> Que têm costella divina!</p>",
+    "<p id=\"p433\">—Quatorze luas já foram passadas,<br/> Desde que eu a perdi e ao seu amor;<br/> Meu coração tem ainda as janellas fechadas,<br/> Ainda vestem de lucto os meus criados, Senhor.</p>",
+    "<p id=\"p434\">O POVO</p>",
+    "<p id=\"p435\">Chymeras tombadas! Chymeras tombadas!</p>",
+    "<p id=\"p436\">—A sorte deu-me já cabellos pretos<br/> Ai não precizo de os enluctar.<br/> —«Mas olhe as brancas... meu senhor»<br/> O branco é lucto, podes, Ama, descançar!</p>",
+    "<p id=\"p437\">O COVEIRO</p>",
+    "<p id=\"p438\">O branco é lucto: são brancos os esqueletos!</p>",
+    "<p id=\"p439\">—Ó illuzões que em ti puz tão amigas!<br/> Oh! a esperança que em minha alma é morta!<br/> Antes eu te visse cobertinha de bexigas<br/> Ou em farrapos, a pedir, de porta em porta...</p>",
+    "<p id=\"p440\">TODOS</p>",
+    "<p id=\"p441\">Antes a visses morta!</p>",
+    "<p id=\"p442\">Antes a visses morta!</p>",
+    "<p id=\"p443\">—Dei-te o meu coração a ti, bella entre todas,<br/> Coração, que a ninguem ainda se dobrara,<br/> Chego do mar, venho assistir ás tuas bodas,<br/> Ah! no mar salgado, porque não ficára.</p>",
+    "<p id=\"p444\">UM PASTOR</p>",
+    "<p id=\"p445\">Toca a noivado em Santa Clara</p>",
+    "<p id=\"p446\">Dobra a defuntos tres legoas em roda!</p>",
+    "<p id=\"p447\">—Fugiu-me a minha amada e com ella a fortuna,<br/> Meu Lar por terra! sem ninguem na multidão.<br/> Fiquei na vida só, como o Conde de Luna,<br/> Mais sua espada. Ai do meu pobre coração!</p>",
+    "<p id=\"p448\">(Meu coração calla-te ou falla baixo: massa<br/> Os mais a nossa dôr. Sim calla-te é melhor)<br/> A procissão das Dôres em mim sinto que passa<br/> E passa... e passa... e cada vez será pior.</p>",
+    "<p id=\"p449\">THEREZA</p>",
+    "<p id=\"p450\">Não que o fim d&#x27;uma desgraça</p>",
+    "<p id=\"p451\">É o começo d&#x27;outra maior!</p>",
+    "<p id=\"p452\">—Parti um dia, n&#x27;uma romagem,<br/> Levando a Esponja, o Fel, a Cruz!<br/> Regresso altivo d&#x27;essa viagem<br/> Feliz, anciozo. (E nunca o suppuz)</p>",
+    "<p id=\"p453\">THEREZA.</p>",
+    "<p id=\"p454\">Senhor Douctor, tenha coragem</p>",
+    "<p id=\"p455\">Olhe que mais soffreu Jesus.</p>",
+    "<p id=\"p456\">—E que vejo eu, Senhor! O meu prato sem sopa,<br/> Meu Lar em pó, o amor d&#x27;ella já não é o meu.<br/> Minhas camizas, hoje, são de estopa,<br/> Foram de seda... Que vejo eu!</p>",
+    "<p id=\"p457\">OS VIZINHOS</p>",
+    "<p id=\"p458\">Foste á pandega por essa Europa,</p>",
+    "<p id=\"p459\">Ahi tens o pago que o Senhor te deu!</p>",
+    "<p id=\"p460\">O mundo deu-me cabellos pretos<br/> Ai não precizo de os enluctar!<br/> ...................................................<br/> E mais em breve porque vou cegar...</p>",
+    "<p id=\"p461\">UM CEGO</p>",
+    "<p id=\"p462\">A Anrique ceguinho dirão</p>",
+    "<p id=\"p463\">Olhe não vá tropeçar...</p>",
+    "<p id=\"p464\">—Amar a ella e d&#x27;ella ser amado,<br/> Ir em breve pedir a sua mão!<br/> E de repente tudo escangalhado!<br/> Ai que desgraça! como os outros são!</p>",
+    "<p id=\"p465\">THEREZA</p>",
+    "<p id=\"p466\">E que menino tão estimado!</p>",
+    "<p id=\"p467\">E tudo n&#x27;elle é perfeição!</p>",
+    "<p id=\"p468\">—«Anrique meu amor, filho de Porto-Calle!»<br/> Me dizia ella... Ai do meu coração!<br/> Amor já me não tem, não ha já Portugal...<br/> E que vejo, Senhor! de ruinas pelo chão!</p>",
+    "<p id=\"p469\">OS MENDIGOS</p>",
+    "<p id=\"p470\">Tantos vadios sem nada na mão</p>",
+    "<p id=\"p471\">Sempre á espera de D. Sebastião.</p>",
+    "<p id=\"p472\">—Ó D. Sebastião a ti comparo,<br/> El-Rey de Portugal, a minha sorte,<br/> Se te encontrasse na vida, serias meu amparo,<br/> Ser-m&#x27;o has talvez depois da morte.</p>",
+    "<p id=\"p473\">D. Sebastião, rey dos desgraçados,<br/> D. Sebastião, rey dos vencidos,<br/> El-Rey dos que amam sem ser amados<br/> El-Rey dos genios incomprehendidos.</p>",
+    "<p id=\"p474\">Sahi, um dia, a barra á procura da gloria,<br/> Entre soluços e orações, cuja memoria<br/> Me faz tremer. (Ah foi n&#x27;uma tarde d&#x27;outomno,<br/> Que linda! O mar espreguiçava-se com somno...)<br/> Por essa barra sahem, cheios de peccados,<br/> Bandidos com seus crimes e mais os degredados,<br/> Traidores á Patria e ao Rey, infelizes e ladrões.<br/> Por lá sahiu, tambem, n&#x27;uma noite, Camões.<br/> No barco em que segui viagem nessa agoa,<br/> Levava aos hombros um bahu cheio de Magoa<br/> E mais um sacco de Dôr que por lá me ficou.<br/> De volta trago tres, que aquelle não chegou.<br/> Os Homens conheci n&#x27;essa jornada pelo mundo.<br/> Não lhes quero mal, seu erro é tão profundo!<br/> ..................................................<br/> ..................................................</p>",
+    "<p id=\"p475\">Todos partiram, todos fugiram.<br/> Os ladrões assaltaram-me á estrada<br/> Quizeram-me matar. Não conseguiram.</p>",
+    "<p id=\"p476\">Ninguem me resta, não me resta nada!<br/> Fui enganado nos meus leaes amores.<br/> Já tive de salvar a minha vida á espada.</p>",
+    "<p id=\"p477\">No meu jardim semiei lilazes,<br/> Passado tempo vi nascer ortigas;<br/> Cada dia que nova dôr me trazes?</p>",
+    "<p id=\"p478\">Lavrei canduras e colhi intrigas,<br/> Nasceram odios onde puz perdões.<br/> Não digas mais meu coração! não digas</p>",
+    "<p id=\"p479\">Procreei gigantes vi nascer anões,<br/> Plantei nesta alma vinhas da piedade<br/> E vindimei, Senhor! Ingratidões!</p>",
+    "<p id=\"p480\">Nunca se deve ter tanta bondade,<br/> Quando é excessiva e tanto dó inspira<br/> E uma falta até de dignidade.</p>",
+    "<p id=\"p481\">Ora eu assim cercado de mentira,<br/> Longe de tudo e todos, e enganado<br/> (Quando se foi tão criança o que admira!)</p>",
+    "<p id=\"p482\">Vi-me sem Deus, só, triste e em tal estado<br/> Que se o contasse chorarieis... Não!<br/> Não falta em que empregar pranto salgado.</p>",
+    "<p id=\"p483\">Que infortunio, meu Deus! que decepção!<br/> Minha crença catholica perdi-a,<br/> Já não sei persignar-me com a mão.</p>",
+    "<p id=\"p484\">Durante mezes, sempre, dia a dia,<br/> Ainda fui, por habito, á Igreja:<br/> Não sabia rezar a Ave-Maria!</p>",
+    "<p id=\"p485\">Chegava ainda até «bemdita sejas...»<br/> E ao ver a Virgem d&#x27;olhos sobre mim<br/> Córava de pudor como as cerejas.</p>",
+    "<p id=\"p486\">Nunca na Terra se viu nada assim!<br/> Minha vida mudou-se de repente.<br/> A tosse veio... vós sabeis o fim.</p>",
+    "<p id=\"p487\">Foi a queda do Imperio do Occidente!<br/> Foi o desastre de Alcacer-Kibir!<br/> A Hespanha veio com Philippe á frente!</p>",
+    "<p id=\"p488\">Que mais viria e estava para vir?<br/> E fui a França consultar um Bruxo<br/> Que eu já de ha muito desejava ouvir.</p>",
+    "<p id=\"p489\">Á porta havia uma cruz de hera e buxo<br/> E ao centro, no jardim, d&#x27;entre uma fragoa,<br/> Erguia-se em girandola um repuxo.</p>",
+    "<p id=\"p490\">Bolas de sabugueiro á mercê da agoa<br/> Iam e vinham, graças de meninos,<br/> Ascenções de prazer quedas de mágoa!</p>",
+    "<p id=\"p491\">Era a sorte a brincar com os destinos...<br/> Não deixava de ter engenho o dianho<br/> Do Bruxo! Mas que symbolos tão finos!</p>",
+    "<p id=\"p492\">Entrei. E vi um Velho alto, tamanho,<br/> De barbas brancas a tocar-lhe os joelhos.<br/> —Sois vós o Bruxo?—«Sim! esse é o meu ganho!»</p>",
+    "<p id=\"p493\">Tinha um sorrizo que só têm os velhos.<br/> E os labios brancos (de quem já não ama)<br/> Que contrastavam com os meus, vermelhos.</p>",
+    "<p id=\"p494\">—Venho de longe, aqui, por vossa fama.<br/> Vosso nome chegou ao meu paiz.<br/> —O teu paiz, Senhor! como se chama?</p>",
+    "<p id=\"p495\">Não: dá-me a mão, ella melhor m&#x27;o diz:<br/> «Oh vens de Portugal? Oh se o conheço!<br/> Manda-me para cá muito infeliz...»</p>",
+    "<p id=\"p496\">Ouvindo taes palavras, estremeço.<br/> N&#x27;elle fixo os meus olhos de admirado<br/> E que me diga os fados eu lhe peço.</p>",
+    "<p id=\"p497\">Sombrio, o Bruxo assenta-se, callado,<br/> N&#x27;uma cadeira antiga, ao pé do lume.<br/> Eu assentei-me timido, ao seu lado.</p>",
+    "<p id=\"p498\">Ó momento que um seculo resume!<br/> O São Paulo do Amôr! Martyr christão,<br/> Que ao vêr a espada já lhe sente o gume!</p>",
+    "<p id=\"p499\">Na sua mão tomou a minha mão.<br/> Seus olhos frios crava-mos na palma,<br/> Mas de repente muda de expressão.</p>",
+    "<p id=\"p500\">Que passado, Senhor! tem dó d&#x27;esta alma!<br/> Catastrophes! Naufragios! tantos perigos!...<br/> Mas eu logo acudi, com grande calma:</p>",
+    "<p id=\"p501\">—Basta. Deixae-me em paz o tempo antigo.<br/> Eu conhecia-o já antes de vós.<br/> P&#x27;ra que lembrar-m&#x27;o? Sêde meu amigo!</p>",
+    "<p id=\"p502\">N&#x27;uma sala contigua, etherea voz<br/> Rezava a ladainha, eram mulheres.<br/> —«<em>Estrella da manhã!—ora por nôs!</em>»</p>",
+    "<p id=\"p503\">—«Nada te digo, pois que assim o queres!<br/> Ouves? Lá dentro, rezam minhas filhas.<br/> E rezarão o tempo que quizeres.»</p>",
+    "<p id=\"p504\">E continuou a lêr: «Que maravilhas!<br/> Que mão extranha! mão de tempestade!<br/> Mares, golfos, canaes, cabos e ilhas!</p>",
+    "<p id=\"p505\">Vaes em meio da tua mocidade.<br/> Tens vindo em tua nau, desde criança,<br/> Por um sombrio mar da antiguidade.</p>",
+    "<p id=\"p506\">Agora, aqui, o temporal descança<br/> E vê: segundo a altura do quadrante<br/> Dobras o Cabo da Boa-Esperança!</p>",
+    "<p id=\"p507\">Coragem! meu sombrio navegante!<br/> Paciencia! mais um pouco e aportarás<br/> Á India! mais tua esquadra de almirante!</p>",
+    "<p id=\"p508\">Alli, te aguardam Bens te espera a Paz<br/> A boa Gloria e mais do que isso, até,<br/> Um grande amor,—e alli te coroarás!»</p>",
+    "<p id=\"p509\">O Velho disse. E, logo, puz-me em pé.<br/> Mui feliz, não querendo ouvir o resto,<br/> Que eu sei o vasio que este mundo é.</p>",
+    "<p id=\"p510\">Adeus! disse eu áquelle sabio honesto,<br/> Formozo e de olhos grandes como céus!<br/> Adeus! e parti logo, altivo e presto.</p>",
+    "<p id=\"p511\">Caía o sol no oceano. Orei a Deus.<br/> Uma nau me esperava... Erguemos ferro<br/> E abalamo-nos de França. Adeus! Adeus!</p>",
+    "<p id=\"p512\">Que peccado Senhor! ou grande erro<br/> No mundo commetti que me dás tantos<br/> Trabalhos, como na Africa em desterro?</p>",
+    "<p id=\"p513\">Não posso ser bem sabes como os Santos.<br/> Mas quantos homens neste mundo avisto<br/> Tão felizes (e maus!) quantos e quantos!</p>",
+    "<p id=\"p514\">E se não fui eu que pequei, ó Christo!<br/> Peccariam os meus antepassados?<br/> Quem foram elles? Vem contar-me isto!</p>",
+    "<p id=\"p515\">Religiozos, maritimos, soldados?<br/> E justas são as leis com que me aterras<br/> Sendo elles os unicos culpados?</p>",
+    "<p id=\"p516\">Na Arabia, na Phenicia ou outras terras<br/> Cauzaram, vae em seculos, paixões<br/> Fomes e sedes, ou atearam guerras?</p>",
+    "<p id=\"p517\">Comeu a terra os ossos d&#x27;esses leões,<br/> As suas cinzas foram-se nos ventos<br/> E eu soffro, apoz quinhentas gerações?</p>",
+    "<p id=\"p518\">Que injusta couza! que desleaes tormentos!<br/> Que faz rezar, á noite, de mãos postas,<br/> De que serve cumprir teus mandamentos?!</p>",
+    "<p id=\"p519\">Quem sabe se não foram meus avós,<br/> Senhor! Que tanto e tanto te offenderam,<br/> Mas meus archi-primeiros bisavós?</p>",
+    "<p id=\"p520\">Quando os vulcões da terra arrefeceram,<br/> E lentamente, aos poucos, e as primeiras<br/> Effloraçoes da vida appareceram;</p>",
+    "<p id=\"p521\">Talvez, que um tigre eu fosse, que nas carreiras<br/> E uivando, á lua, e destruisse as mattas<br/> Que levaste a criar noites inteiras!</p>",
+    "<p id=\"p522\">Talvez, no dia em que baixaste<br/> Á terra, para ver a tua obra<br/> Vestido d&#x27;alvas vestes como pratas,</p>",
+    "<p id=\"p523\">Fosse eu, cobarde! a pequenina cobra<br/> Occulta entre jasmins que te mordeu...<br/> Quando ias a colher algum... de sobra!</p>",
+    "<p id=\"p524\">Outrora o sol ardia no alto céu,<br/> Pediste sombra á arvore n&#x27;um monte<br/> Que ergueu a rama e essa arvore... era eu!</p>",
+    "<p id=\"p525\">Quando o sol caía, á tarde, no horisonte,<br/> Todo vermelho como agora, vêde!<br/> Sequiozo, ias beber a agoa da fonte,</p>",
+    "<p id=\"p526\">E eu (que era agoa) não quiz matar-te a sede!<br/> Quem sabe se uma vez, pela noitinha,<br/> Foste ensaiar o mar, deitando a rede,</p>",
+    "<p id=\"p527\">E cobiçou o peixe que lá vinha<br/> E t&#x27;a furtou, (brinquedos de criança!)<br/> Alguma onda do mar, minha avósinha?</p>",
+    "<p id=\"p528\">Mas mesmo assim, Senhor! Senhor d&#x27;esp&#x27;rança!<br/> Como devo soffrer perseguições?<br/> (Eu concordo) é legitima vingança?</p>",
+    "<p id=\"p529\">Ah não! eu não descendo de leões<br/> Nem da vil cobra que se vae de rastros,<br/> Que só concebe e dá á luz traições!</p>",
+    "<p id=\"p530\">Nem dos pinheiros altos como mastros<br/> Nem das agoas que vão regando os milhos:<br/> Nós os poetas descendemos de astros,</p>",
+    "<p id=\"p531\">Nós os poetas, Senhor! somos teus filhos!<br/> ... Assim scismava eu pelo mar alto<br/> Sob o luar partindo-se em vidrilhos...</p>",
+    "<p id=\"p532\">Quando n&#x27;uma manhã de azul cobalto,<br/> Ao acordar, me vi no claro Tejo<br/> Orei a Deus. E logo sahi d&#x27;um salto.</p>",
+    "<p id=\"p533\">Mezes passaram, longos! que nem vejo<br/> Que differença em seculos, ou mezes:<br/> O tempo marca-o a ancia do Desejo!</p>",
+    "<p id=\"p534\">Que fazia eu? Nada. Scismava, ás vezes,<br/> Errante, ao «Deus-dará» da vida:<br/> Sempre assim fomos nós, os Portuguezes!</p>",
+    "<p id=\"p535\">Ora em dia de Santa Apparecida<br/> (Mais uns minutos, esperae, Senhores,<br/> Que eu acabo esta historia tão comprida),</p>",
+    "<p id=\"p536\">Errava n&#x27;um montado entre pastores<br/> Quando, subito, vi uma Donzella<br/> Tão linda! n&#x27;um Solar, colhendo flôres.</p>",
+    "<p id=\"p537\">Oh doçura de carne ou de estrella!<br/> Que esvelteza e que graça de alfenim!<br/> Meu coração disse-me baixo: «É ella!»</p>",
+    "<p id=\"p538\">Qual de vós, Homens! Já não teve assim<br/> Uma vizão, vendo erguer-se entre<br/> Nuvens, a vossa torre de marfim?</p>",
+    "<p id=\"p539\">Deixae que a minha alma se concentre.<br/> Deixae! que esse dia é maior que quando<br/> Minha Maesinha me pariu do ventre.</p>",
+    "<p id=\"p540\">Quedei-me, ao vêl-a, em extasis olhando.<br/> Dobraram-se-me os joelhos e ajoelhei;<br/> Meus labios moviam-se... rezando!</p>",
+    "<p id=\"p541\">Quem será ella? a filha d&#x27;algum Rey?<br/> Atraz seguiam-na duas aias velhas:<br/> Quem será ella, quem será? Não sei.</p>",
+    "<p id=\"p542\">Era em Agosto. O sol ardia. Abelhas<br/> Voavam, ao sol, emquanto ella lia<br/> Um livro de horas com folhas vermelhas.</p>",
+    "<p id=\"p543\">Que paz! nem uma arvore bulia!<br/> E callavam-se as fontes! Que doçura!<br/> Mas de repente uma voz chamou: «Maria!»</p>",
+    "<p id=\"p544\">Maria se chamava! Oh que ventura!<br/> Partiu. Eu quiz seguil-a, mas não pude!<br/> Que torpor esse que ainda hoje dura!</p>",
+    "<p id=\"p545\">A virgem me proteja e Deus me ajude!<br/> Vae alta a noite, eu caio de fadiga,<br/> Bambas as cordas do meu velho alaúde!</p>",
+    "<p id=\"p546\">Ó Genio, não te partas sem que eu diga<br/> O encanto, mais a graça encantadora<br/> D&#x27;aquella virgem Castellã antiga.</p>",
+    "<p id=\"p547\">Minha fronte vergou-se, scismadora:<br/> —Quem será ella, mystica vizão!<br/> Parece com seu Ar Nossa Senhora!</p>",
+    "<p id=\"p548\">Mas eu já tive tanta decepção<br/> (Lêde, lêde, o principio d&#x27;esta historia)<br/> Que contive essa subita paixão.</p>",
+    "<p id=\"p549\">Tudo na Vida engana, até a Gloria.<br/> Para deixar de o crêr fôra preciso<br/> Lavar no Lethes minha fiel memoria.</p>",
+    "<p id=\"p550\">Assim pensava eu, meio indecizo,<br/> Quando na estrada junto a mim passava<br/> Um velhinho a rezar ao Paraizo.</p>",
+    "<p id=\"p551\">N&#x27;um cajado de lodo se apoiava.<br/> E detinha-se, ás vezes, um momento,<br/> Erguia ao céu o olhar, e suspirava.</p>",
+    "<p id=\"p552\">As barbas brancas, fluctuando ao vento;<br/> Devia ter um seculo de idade<br/> E talvez vinte ou mais de soffrimento!</p>",
+    "<p id=\"p553\">Parou ao vêr-me e olhou-me com bondade:<br/> Depois na sua voz meiga de briza:<br/> —Uma esmola, Senhor, por caridade!</p>",
+    "<p id=\"p554\">Uma lembrança dentro em mim se enraiza.<br/> —Dou-te, bom velho! tudo que quizeres,<br/> Se em troca me dás vestes e camiza.</p>",
+    "<p id=\"p555\">O velhinho sorriu como as mulheres.<br/> A quinzena me deu, e eu dei-lhe a minha,<br/> Que na botoeira tinha malmequeres...</p>",
+    "<p id=\"p556\">Ninguem a essa hora pela estrada vinha.<br/> Tudo despiu, me deu: fiquei perfeito.<br/> E eu dei-lhe em troca tudo quanto tinha.</p>",
+    "<p id=\"p557\">Mas não estava ainda satisfeito,<br/> As suas barbas brancas eu queria,<br/> Comprar-lh&#x27;as era falta de respeito!</p>",
+    "<p id=\"p558\">Comprar-lh&#x27;as nunca eu me atreveria!<br/> Mas o bom velho o pensamento ouviu,<br/> Que aquelle olhar excepcional ouvia.</p>",
+    "<p id=\"p559\">Ó grandes barbas! que ainda ninguem viu!<br/> Ó grandes barbas! como eram bellas!<br/> Tal como outrora as de D. João, em Diu!</p>",
+    "<p id=\"p560\">—Não lh&#x27;as vendo, Senhor! mas dou-lh&#x27;as, quel-as?<br/> Ó povo portuguez! quanto és sympathico!<br/> Ó povo portuguez das caravellas!</p>",
+    "<p id=\"p561\">Cortou-as. Deu-m&#x27;as. Eu fiquei extactico.<br/> Beijei-lhe as mãos curvado... E o bom velhinho<br/> Lá se foi, a scismar... tossindo... asthmatico...</p>",
+    "<p id=\"p562\">O sol cahia ao longe no caminho!<br/> Não tarda a noite, já lhe sinto os passos,<br/> Mas ha tempo: ella anda devagarinho.</p>",
+    "<p id=\"p563\">Enfarpellei sem grandes embaraços;<br/> A toillete tem poucos elementos,<br/> Muitos remendos sim, rotos os braços...</p>",
+    "<p id=\"p564\">Perdia-se o velho, ao longe, em passos lentos;<br/> «Que nome tens, amigo?» lhe gritei.<br/> «Manoel». E digo eu, «dos Soffrimentos».</p>",
+    "<p id=\"p565\">Cahia a noite: com pressa caminhava.<br/> Segui os passos deixados por Maria<br/> Que flôres na mão, andando, desfolhava.</p>",
+    "<p id=\"p566\">Não era aviso que assim daria?<br/> O meu olhar teria percebido?<br/> Que luz d&#x27;esperança a minha alma via!</p>",
+    "<p id=\"p567\">Entrei no pateo, Senhores! Mas que atrevido<br/> Irão achar o pobre esfarrapado!<br/> Um mendigo velho... e tão mal vestido!</p>",
+    "<p id=\"p568\">Pedi esmola e parei sobresaltado.<br/> Emquanto alguns me enchiam a saccola<br/> Um olhar lindo em mim era fixado.</p>",
+    "<p id=\"p569\">E que olhar p&#x27;ra mim! tanta doçura evola!<br/> Senhores, eu não me tinha enganado...<br/> (Assim julguei então... a Vida foi-me escola!...)</p>",
+    "<p id=\"p570\">Ella passou, de manso, para o meu lado<br/> E murmurou o meu nome, assim, baixinho...<br/> Disse-me depois que o houvera sonhado!<br/> ..........................................................<br/> ..........................................................</p>",
+    "<p id=\"p571\">THEREZA</p>",
+    "<p id=\"p572\">—«E depois, menino, sabemos já o resto...<br/> Para que mortifica assim o coração?»</p>",
+    "<p id=\"p573\">—Ai minha Thereza! tu tens talvez razão:<br/> Esse amor primeiro foi-me tão funesto!</p>",
+    "<p id=\"p574\">O os meus dias idos em contemplação!<br/> O os meus loucos sonhos que d&#x27;ahi eu trouxe!<br/> Fallava eu ás flôres, como se ella fosse:<br/> «Maria» eu lhes chamava, cego de paixão.</p>",
+    "<p id=\"p575\">Hei-de gravar-te em bronze e tornar-te immortal!<br/> Eu hei-de lançar o teu nome aos quatro ventos!<br/> Eu, o humilde Snr. Manoel dos Soffrimentos,<br/> Eu, por graça de Deus, poeta de Portugal.</p>",
+    "<p id=\"p576\">—Quem é, Thereza, que bate á porta<br/> Quem vem a esta hora quebrar meu somno?<br/> —Ninguem é, meu Senhor, a noite é morta,<br/> São folhas a cahir, que é já outomno...</p>",
+    "<p id=\"p577\">«Quando eu era moça e menina,</p>",
+    "<p id=\"p578\">A-i-ó-ái!</p>",
+    "<p id=\"p579\">Um velho, um dia, leu-me a sina.</p>",
+    "<p id=\"p580\">Ha que tempos que isso lá vae!</p>",
+    "<p id=\"p581\">A-i-ó-ái!»</p>",
+    "<p id=\"p582\">(O vento continua uivando).</p>",
+    "<p id=\"p583\">—Quem é, Thereza, que oiço clamores,<br/> Vae vêr á porta, vae n&#x27;um instante!<br/> —Socegue, durma, são os lavradores,<br/> Que passam para a feira d&#x27;Amarante...</p>",
+    "<p id=\"p584\">E vá de roda! e vá de roda!</p>",
+    "<p id=\"p585\">Olé!</p>",
+    "<p id=\"p586\">E vira e vira e já virou!</p>",
+    "<p id=\"p587\">E na tarde da minha boda</p>",
+    "<p id=\"p588\">Houve baile, houve baile, olé!</p>",
+    "<p id=\"p589\">Tomou parte a aldeia toda,</p>",
+    "<p id=\"p590\">E vá de roda! e vá de roda!</p>",
+    "<p id=\"p591\">Olé!</p>",
+    "<p id=\"p592\">(O vento uiva sempre).</p>",
+    "<p id=\"p593\">—Quem é, Thereza? quem é, Thereza?<br/> Quem é, Thereza, que bate á porta?<br/> —Olhe a Fortuna não é com certeza,<br/> Por isso... durma, durma, que lhe importa?</p>",
+    "<p id=\"p594\">(O vento uiva, uiva).</p>",
+    "<p id=\"p595\">—Não ouves, Thereza, tres pancadinhas?<br/> Vae vêr: é a D. Felicidade.<br/> —Mas as senhoras não sahem sósinhas<br/> N&#x27;uma aldeia, nem mesmo na cidade...</p>",
+    "<p id=\"p596\">Durma menino, a dormir</p>",
+    "<p id=\"p597\">Não soffre tanta paixão,</p>",
+    "<p id=\"p598\">Os sonhos que lhe hão de vir</p>",
+    "<p id=\"p599\">Afasto-os eu, com a mão.</p>",
+    "<p id=\"p600\">Durma menino, a dormir</p>",
+    "<p id=\"p601\">Não ouve o seu coração,</p>",
+    "<p id=\"p602\">E p&#x27;ra o ajudar a dormir</p>",
+    "<p id=\"p603\">Eu canto-lhe uma canção:</p>",
+    "<p id=\"p604\">Era uma vez, n&#x27;um paço sobre o Tejo,<br/> Um moço Rey... de lindos olhos verdes;<br/> (Senhor! se a luz dos vossos, perderdes,<br/> Tereis os d&#x27;elle que sempre abertos vejo.)</p>",
+    "<p id=\"p605\">Andava o moço Rey com seu gibão<br/> De prata branca, reluzente d&#x27;oiros.<br/> Tinha em anneis os seus cabellos loiros,<br/> No céu era anjo e cá... Sebastião.</p>",
+    "<p id=\"p606\">(O vento geme, geme sempre).</p>",
+    "<p id=\"p607\">—Quem é, Thereza? quem é, Thereza?<br/> Não ouves passos, que vão pela serra<br/> Não ouves gritos, quem é, Thereza?<br/> —É D. Sebastião que vae para a guerra.<br/> ...................................................<br/> ...................................................</p>",
+    "<p id=\"p608\">Por uma tarde de chuvinha miuda e vento,<br/> D&#x27;estas tardes, meu Deus! que fojem os paquetes,<br/> E a chuva tomba sem parar um só momento,<br/> A chuva que parece de pontas de alfinetes,</p>",
+    "<p id=\"p609\">Por uma tarde triste assim, é que Anrique<br/> Partiu. De novo abandonou o seu solar.<br/> Da sua aldeia os pobres pedem-lhe que fique,<br/> E Thereza bem faz tambem pelo guardar.</p>",
+    "<p id=\"p610\">Por uma tarde de chuvinha miuda e vento,<br/> Anrique foi bater á porta d&#x27;um convento.<br/> Bateu á porta, um Frade veio-lhe fallar.<br/> «Que desejaes, Irmão»? e respondeu: «Entrar».</p>",
+    "<p id=\"p611\">Frades! meus Frades! ai abri-me a porta!<br/> Abri-me a porta, que eu pretendo entrar.<br/> Eu trago a alma toda ferida, morta,<br/> Só vós, Fradinhos, m&#x27;a podeis curar!</p>",
+    "<p id=\"p612\">Ha quantos annos vós estaes fechados<br/> N&#x27;estas muralhas de granito e cal!<br/> Ah se soubesseis, Frades corcovados!<br/> O que vae lá por fóra, em Portugal!<br/> ..............................................................</p>",
+    "<p id=\"p613\">Anrique, até que emfim cedes ás magoas!<br/> Até que emfim eu vejo-te chorar!<br/> Chorae, chorae, ó longos fios de agoas!<br/> Ó olhos grandes como os globos do Ar!</p>",
+    "<p id=\"p614\">Ah chora Anrique, chora nos meus braços<br/> O moço Poeta que te está a cantar!<br/> Choremos entre beijos, entre abraços,<br/> Tambem eu choro por te vêr chorar!</p>",
+    "<p id=\"p615\">Ah chora Anrique, chora, não te escondas!<br/> Tens pudor que te venham encontrar?<br/> Choram os cannaviaes, choram as ondas,<br/> Só os cynicos não podem chorar!...</p>",
+    "<p id=\"p616\">Ah chora, Anrique, chora no meu peito,<br/> Assim baixinho, lento, devagar!<br/> Custa-te muito? não estás affeito!<br/> Chora, meu filho, que é tão bom chorar!</p>",
+    "<p id=\"p617\">Anrique ouve-me bem, minha criança!<br/> Nem tudo se perdeu com o teu Lar.<br/> Ainda tens na vida uma esperança...<br/> Meu pobre Anrique, és tão lindo a chorar!</p>",
+    "<p id=\"p618\">Teu coração está morto, bem morto.<br/> Nada no mundo o poderá salvar.<br/> Ah! moço que tu és, que desconforto!<br/> Tens razão, oh se tens! para chorar!</p>",
+    "<p id=\"p619\">Tens razão, Anrique; mas no emtanto,<br/> Quem soffreu como tu sem descançar,<br/> Anrique, ou dá n&#x27;um cynico, ou n&#x27;um santo:<br/> Não és cynico, não, sabes chorar.</p>",
+    "<p id=\"p620\">Ouve-me, Anrique: n&#x27;esses céus existe<br/> Um homem, Pae da Terra e mais do Mar,<br/> Que fez o Mundo (por signal tão triste)<br/> E os olhos, não p&#x27;ra o vêr, mas p&#x27;ra chorar.</p>",
+    "<p id=\"p621\">Vá! offerece-lhe a tua mocidade.<br/> Vá! vae soffrer por elle e trabalhar.<br/> Ah bem sei que custa tanto, n&#x27;essa idade...<br/> Mas que has-de tu fazer? Chorar? Chorar?</p>",
+    "<p id=\"p622\">Não tens na vida uma alma amiga<br/> (Tu bem no sabes) para te amparar.<br/> Só eu, embora curvo de fadiga,<br/> Tenho paciencia p&#x27;ra te ouvir chorar!</p>",
+    "<p id=\"p623\">Todos os mais, malvados e egoistas,<br/> (Que tudo a Deus, um dia, hão de pagar)<br/> Não te poriam nem sequer a vista,<br/> Fugiriam, ao verem-te chorar!</p>",
+    "<p id=\"p624\">A adversidade é uma maravilha<br/> Que certas almas sabem respeitar,<br/> Mas aos olhos dos mais a dôr humilha...<br/> Ah quanto é grande vêr um rei chorar!</p>",
+    "<p id=\"p625\">Ah pensa, pensa bem na tua sorte,<br/> Cautela, Anrique, nada de brincar.<br/> Ha outros males piores do que a morte,<br/> Cautela, Anrique, vamos trabalhar.</p>",
+    "<p id=\"p626\">Vae trabalhar por Deus.—«Mas como e aonde?<br/> Não vos disse que morto é Portugal?<br/> P&#x27;r&#x27;o trabalho quem antes era conde!»—<br/> —Ai meu Anrique, não te fica mal!</p>",
+    "<p id=\"p627\">Não me dizes que lá por Portugal<br/> Andam as almas todas quebrantadas?<br/> Vae, meu filho, vae para Portugal<br/> Vae levantar as flores, já tão quebradas.</p>",
+    "<p id=\"p628\">Anda, meu filho: vae dizer baixinho<br/> A esse povo do Mar, que é teu irmão,<br/> Que não fraqueje nunca no caminho,<br/> Que espere em pé o seu D. Sebastião.</p>",
+    "<p id=\"p629\">Anrique, vae gritar por essa rua<br/> —Virá um dia o «Sempre-Desejado»!<br/> Deu a vida por vós, Tu, dá-lhe a tua,<br/> Esquece n&#x27;elle todo o teu passado.</p>",
+    "<p id=\"p630\">Procura bem Anrique, em Portugal;<br/> Procura-o na flôr das primaveras,<br/> Procura-o na sombra do olival;<br/> Procura á luz de todas as chymeras...<br/> .....................................<br/> .....................................</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 14,
+      "title": "SONETOS"
+    },
+    {
+      "paragraph": 15,
+      "title": "1"
+    },
+    {
+      "paragraph": 16,
+      "title": "Logica"
+    },
+    {
+      "paragraph": 22,
+      "title": "2"
+    },
+    {
+      "paragraph": 23,
+      "title": "Ao Cahir das Folhas"
+    },
+    {
+      "paragraph": 24,
+      "title": "A MINHA IRMÃ MARIA DA GLORIA"
+    },
+    {
+      "paragraph": 30,
+      "title": "3"
+    },
+    {
+      "paragraph": 31,
+      "title": "Á SUPERIORA D'UM CONVENTO DE PARIS"
+    },
+    {
+      "paragraph": 37,
+      "title": "4"
+    },
+    {
+      "paragraph": 43,
+      "title": "5"
+    },
+    {
+      "paragraph": 49,
+      "title": "6"
+    },
+    {
+      "paragraph": 50,
+      "title": "Apparição"
+    },
+    {
+      "paragraph": 51,
+      "title": "Á VIRGEM SANTISSIMA"
+    },
+    {
+      "paragraph": 57,
+      "title": "7"
+    },
+    {
+      "paragraph": 63,
+      "title": "8"
+    },
+    {
+      "paragraph": 64,
+      "title": "A MEU IRMÃO AUGUSTO"
+    },
+    {
+      "paragraph": 70,
+      "title": "9"
+    },
+    {
+      "paragraph": 71,
+      "title": "A JUSTINO DE MONTALVÃO"
+    },
+    {
+      "paragraph": 77,
+      "title": "10"
+    },
+    {
+      "paragraph": 83,
+      "title": "11"
+    },
+    {
+      "paragraph": 89,
+      "title": "12"
+    },
+    {
+      "paragraph": 90,
+      "title": "Monologo d'Outubro"
+    },
+    {
+      "paragraph": 91,
+      "title": "A MEU IRMÃO AUGUSTO"
+    },
+    {
+      "paragraph": 97,
+      "title": "13"
+    },
+    {
+      "paragraph": 103,
+      "title": "14"
+    },
+    {
+      "paragraph": 109,
+      "title": "15"
+    },
+    {
+      "paragraph": 110,
+      "title": "Mamã"
+    },
+    {
+      "paragraph": 116,
+      "title": "16"
+    },
+    {
+      "paragraph": 122,
+      "title": "17"
+    },
+    {
+      "paragraph": 123,
+      "title": "Riquinha"
+    },
+    {
+      "paragraph": 129,
+      "title": "18"
+    },
+    {
+      "paragraph": 130,
+      "title": "O Teu Retrato"
+    },
+    {
+      "paragraph": 136,
+      "title": "19"
+    },
+    {
+      "paragraph": 137,
+      "title": "Sestança"
+    },
+    {
+      "paragraph": 143,
+      "title": "20"
+    },
+    {
+      "paragraph": 144,
+      "title": "Emilias"
+    },
+    {
+      "paragraph": 145,
+      "title": "(A UMA SENHORA QUE NÃO QUER SER EMILIA)"
+    },
+    {
+      "paragraph": 151,
+      "title": "21"
+    },
+    {
+      "paragraph": 157,
+      "title": "22"
+    },
+    {
+      "paragraph": 163,
+      "title": "23"
+    },
+    {
+      "paragraph": 164,
+      "title": "Adeus a Constança"
+    },
+    {
+      "paragraph": 170,
+      "title": "24"
+    },
+    {
+      "paragraph": 171,
+      "title": "Antes de partir"
+    },
+    {
+      "paragraph": 177,
+      "title": "25"
+    },
+    {
+      "paragraph": 183,
+      "title": "OUTRAS POESIAS"
+    },
+    {
+      "paragraph": 184,
+      "title": "A FRANCISCO CEZIMBRA"
+    },
+    {
+      "paragraph": 192,
+      "title": "Ladainha da Suissa"
+    },
+    {
+      "paragraph": 193,
+      "title": "A MARTINHO DE BREDERODE"
+    },
+    {
+      "paragraph": 207,
+      "title": "Confissão d'uma rapariga feia"
+    },
+    {
+      "paragraph": 208,
+      "title": "(INCOMPLETA)"
+    },
+    {
+      "paragraph": 213,
+      "title": "Affirmações religiosas"
+    },
+    {
+      "paragraph": 220,
+      "title": "Ares da Andaluzia"
+    },
+    {
+      "paragraph": 233,
+      "title": "Contas de rezar"
+    },
+    {
+      "paragraph": 256,
+      "title": "A Ceifeira"
+    },
+    {
+      "paragraph": 257,
+      "title": "(INCOMPLETA)"
+    },
+    {
+      "paragraph": 259,
+      "title": "Sensações de Baltimore"
+    },
+    {
+      "paragraph": 260,
+      "title": "(INCOMPLETA)"
+    },
+    {
+      "paragraph": 264,
+      "title": "Ao Mar"
+    },
+    {
+      "paragraph": 265,
+      "title": "(SONETO ANTIGO)"
+    },
+    {
+      "paragraph": 270,
+      "title": "Dispersos"
+    },
+    {
+      "paragraph": 271,
+      "title": "1"
+    },
+    {
+      "paragraph": 273,
+      "title": "2"
+    },
+    {
+      "paragraph": 275,
+      "title": "3"
+    },
+    {
+      "paragraph": 277,
+      "title": "4"
+    },
+    {
+      "paragraph": 280,
+      "title": "5"
+    },
+    {
+      "paragraph": 282,
+      "title": "6"
+    },
+    {
+      "paragraph": 284,
+      "title": "7"
+    },
+    {
+      "paragraph": 286,
+      "title": "8"
+    },
+    {
+      "paragraph": 288,
+      "title": "9"
+    },
+    {
+      "paragraph": 290,
+      "title": "10"
+    },
+    {
+      "paragraph": 292,
+      "title": "11"
+    },
+    {
+      "paragraph": 294,
+      "title": "12"
+    },
+    {
+      "paragraph": 296,
+      "title": "13"
+    },
+    {
+      "paragraph": 300,
+      "title": "14"
+    },
+    {
+      "paragraph": 302,
+      "title": "15"
+    },
+    {
+      "paragraph": 304,
+      "title": "16"
+    },
+    {
+      "paragraph": 306,
+      "title": "17"
+    },
+    {
+      "paragraph": 308,
+      "title": "18"
+    },
+    {
+      "paragraph": 310,
+      "title": "19"
+    },
+    {
+      "paragraph": 312,
+      "title": "20"
+    },
+    {
+      "paragraph": 314,
+      "title": "21"
+    },
+    {
+      "paragraph": 316,
+      "title": "O DESEJADO"
+    },
+    {
+      "paragraph": 330,
+      "title": "Á LISBOA DAS NÁUS CHEIA DE GLORIA"
+    },
+    {
+      "paragraph": 331,
+      "title": "I"
+    },
+    {
+      "paragraph": 333,
+      "title": "II"
+    },
+    {
+      "paragraph": 335,
+      "title": "III"
+    },
+    {
+      "paragraph": 337,
+      "title": "IV"
+    },
+    {
+      "paragraph": 339,
+      "title": "V"
+    },
+    {
+      "paragraph": 341,
+      "title": "VI"
+    },
+    {
+      "paragraph": 343,
+      "title": "VII"
+    },
+    {
+      "paragraph": 345,
+      "title": "VIII"
+    },
+    {
+      "paragraph": 347,
+      "title": "IX"
+    },
+    {
+      "paragraph": 349,
+      "title": "X"
+    },
+    {
+      "paragraph": 351,
+      "title": "XI"
+    },
+    {
+      "paragraph": 353,
+      "title": "XII"
+    },
+    {
+      "paragraph": 355,
+      "title": "XIII"
+    },
+    {
+      "paragraph": 357,
+      "title": "ÁS SENHORAS DE LISBOA"
+    },
+    {
+      "paragraph": 397,
+      "title": "I"
+    },
+    {
+      "paragraph": 399,
+      "title": "II"
+    },
+    {
+      "paragraph": 401,
+      "title": "III"
+    },
+    {
+      "paragraph": 403,
+      "title": "IV"
+    },
+    {
+      "paragraph": 405,
+      "title": "V"
+    },
+    {
+      "paragraph": 407,
+      "title": "VI"
+    },
+    {
+      "paragraph": 409,
+      "title": "VII"
+    },
+    {
+      "paragraph": 411,
+      "title": "VIII"
+    },
+    {
+      "paragraph": 413,
+      "title": "IX"
+    },
+    {
+      "paragraph": 415,
+      "title": "X"
+    },
+    {
+      "paragraph": 417,
+      "title": "XI"
+    },
+    {
+      "paragraph": 419,
+      "title": "XII"
+    },
+    {
+      "paragraph": 421,
+      "title": "XIII"
+    },
+    {
+      "paragraph": 423,
+      "title": "XIV"
+    }
+  ],
+  "paragraphCount": 631,
+  "wordCount": 15204,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "27535",
+    "url": "https://www.gutenberg.org/cache/epub/27535/pg27535-images.html",
+    "edition": "Despedidas, 1895–1899. Porto, 1902. Publicação de Augusto Nobre, com prefácio de Sampaio Bruno.",
+    "transcriptionCredits": "Pedro Saborano"
+  },
+  "description": "Despedidas, de António Nobre. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Despedidas, de António Nobre. Leitura online, PDF e EPUB.",
+  "pdfPages": 91,
+  "downloads": {
+    "pdf": {
+      "filename": "Despedidas_Antonio_Nobre.pdf",
+      "bytes": 1121388,
+      "sha256": "cf2703a03442eb9f3a19169f2690ac00dd6877edd72ab96b7ae7a066e7838114"
+    },
+    "epub": {
+      "filename": "Despedidas_Antonio_Nobre.epub",
+      "bytes": 829962,
+      "sha256": "a248f85d12857b6baacdff279278692bb5dfc66aab0219633ae777a4dd2ad023"
+    }
+  }
+}

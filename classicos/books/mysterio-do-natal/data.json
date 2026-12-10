@@ -1,0 +1,2971 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "mysterio-do-natal",
+  "title": "Mysterio do Natal",
+  "originalTitle": "Mysterio do Natal",
+  "author": "Coelho Neto",
+  "language": "pt-BR",
+  "collection": "Novelas",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-mysterio-do-natal-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-mysterio-do-natal-20261210/",
+  "titlePage": {
+    "title": "Mysterio do Natal",
+    "author": "Coelho Neto",
+    "collection": "Novelas",
+    "genre": "Novelas",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": ""
+  },
+  "technical": [
+    "<b>Mysterio do Natal · Coelho Neto</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Novelas.",
+    "Edição-fonte: Porto, Livraria Chardron, Lello &amp; Irmão, 1911.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/34750/pg34750-images.html\">Project Gutenberg, eBook n.º 34750</a>.",
+    "Transcrição: Pedro Saborano.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">A partida</h2>",
+    "<p id=\"p1\">Era a hora silenciosa e triste do crepusculo.</p>",
+    "<p id=\"p2\">Abrumados de ouro os montes, em duros perfis, esmaltavam de negro o horizonte abrazado. Abriam-se as primeiras estrellas. Subiam da terra, como o fumo das aras, pannos alvos de nevoa.</p>",
+    "<p id=\"p3\">Pelos caminhos esbarrondados, em aspero acclive, beirando grotas espontadas de cardos, cantaro ao hombro, as tunicas arrepanhadas á cinta, desfilavam donzellas conversando e rindo.</p>",
+    "<p id=\"p4\">Juntas, em passo miudo, trepidando nas pedras, com um cheiro de suarda e de silvas, passavam nas trilhas ovelhas em rebanhos. Um rude e mazorro pastor seguia-as cabisbaixo.</p>",
+    "<p id=\"p5\">Esbatiam-se as nuvens de ouro quando José e Maria appareceram no limiar da casa promptos para a longa jornada, por valles e montanhas, em direcção á terra farta de Bethleem onde iam cumprir a lei de Augusto.</p>",
+    "<p id=\"p6\">Fechada a porta ainda demoraram um instante sob a vinha, contidos pela saudade.</p>",
+    "<p id=\"p7\">O homem, por fim, decidiu-se, tomou a frente, vagaroso, pensativo e logo, limpando os olhos que as lagrimas nublavam, a donzella seguiu.</p>",
+    "<p id=\"p8\">Elle grisalho, alto, robusto, ainda que um tanto curvado pelo pendor constante em que vivia, sempre inclinado sobre o lenho do officio, falquejando-o, acepilhando-o, dando-lhe fórma e lustro. Ella, mean de altura, fina e fragil.</p>",
+    "<p id=\"p9\">Suavemente morena, os olhos grandes e tristes eram dum limpido verde d&#x27;agua, e como dois lagos purissimos num areal, ao sol; e os cabellos, escapando-se do cairel do manto, punham-lhe na fronte uma frisa de ouro.</p>",
+    "<p id=\"p10\">Mal se lhe adivinhava o collo abotoado.</p>",
+    "<p id=\"p11\">Os pés, alvos e pequeninos, assentavam em sandalias e toda a sua riqueza consistia em um par de braceletes de marfim que lhe cingiam graciosamente os pulsos finos.</p>",
+    "<p id=\"p12\">Trilhando a estrada que ia ter á fonte e seguia direita aos campos, paravam para falar ás moças, companheiras e amigas de Maria, para corresponder á saudação dos homens, para attender ás crianças que deixavam os seixos tomando-lhes o passo, pedindo que lhes trouxessem das terras de além conchas, como as de Ascalon, que conservam no bojo o soluço das ondas.</p>",
+    "<p id=\"p13\">E Maria, commovida, chorava sobre o sorriso.</p>",
+    "<p id=\"p14\">Os campos toldavam-se de bruma e as oliveiras de pallida folhagem faziam no recosto das collinas como estendaes de nevoa.</p>",
+    "<p id=\"p15\">Ainda havia quem trabalhasse a leira na ancia do fruto. Chiava um carro de lavoura, o guieiro afalava aos bois animando-os no lance abrupto de uma rampa.</p>",
+    "<p id=\"p16\">Chegando ao planalto esteril, que dominava os horizontes e onde o vento zunia, os viajantes fizeram uma parada olhando em redor o redente dos montes.</p>",
+    "<p id=\"p17\">Lá ficava Nazareth no valle feliz, com o seu casario, em cubos brancos, como um pacifico rebanho adormecido.</p>",
+    "<p id=\"p18\">Ao longe tudo era carregado e lugubre.</p>",
+    "<p id=\"p19\">A noite chegava primeiro ás alturas.</p>",
+    "<p id=\"p20\">Isolado, com a lua pairando acima do seu viso, o Thabor era como um peito de gigante de onde houvesse espirrado aquella gotta de leite.</p>",
+    "<p id=\"p21\">Maria ignorava o mundo. Nunca houvera passado além da fronteira da terra natal. Alongando os olhos pela vastidão que a vista alcançava, montes, varzeas, esplanados desertos tristes, sentia-se mesquinha e com medo.</p>",
+    "<p id=\"p22\">Voltou-se, ainda uma vez, para olhar o tranquillo recanto em que sempre vivera em pobreza e virtude. Mas a noite baixára; raros lumes picavam a tréva. Ouvia-se vago murmurio, como escachôo d&#x27;aguas, subindo do fundo obscuro onde jazia a cidade. Sahiu-lhe do coração um suspiro maguado:</p>",
+    "<p id=\"p23\">—Onde fica Bethleem? José levantou o braço e estendia o cajado na direcção da terra de David, quando uma estrella fulgurou, illuminando radiosamente o ceu profundo.</p>",
+    "<p id=\"p24\">—Ali! disse o patriarcha, numa voz que tremia, comprehendendo, maravilhado, que aquelle astro surgira dentro da noite como uma resposta de Deus á moça predestinada.</p>",
+    "<h2 id=\"p25\">O anjo</h2>",
+    "<p id=\"p26\">A noite, profundamente escura e fria, atravessada de vento, atroava o fragor de ramagens estortegadas e d&#x27;aguas precipitosas que se despenhavam, aos jorros, pelos algares. Nas chans ainda o transito era facil, sem o varejo da ventania que repulsava os caminhantes, como a impedir-lhes a marcha; mas nas gargantas, entre alcantis, as lufadas, abocando á entrada, esfusiavam desabridas, uivando com a furia de alcatéas famintas em ronda céva, a fariscar redis.</p>",
+    "<p id=\"p27\">Todas as estrellas haviam-se apagado, apenas rutilava, enorme, como lumareu de vigilia em torre, a que surgira e brilhava sobre Bethleem.</p>",
+    "<p id=\"p28\">Os passos estrepitavam nos seixos, estalavam nas folhas e no ramalho secco.</p>",
+    "<p id=\"p29\">Um ramo que bolisse, o lento defluir de um fio d&#x27;agua por entre pedras levantavam ruidos temerosos.</p>",
+    "<p id=\"p30\">Ás vezes José detinha-se, hesitante na bifurcação de duas trilhas, mas pouco durava a duvida porque uma das veredas ennegrecia ainda mais, ao passo que a outra rutilava fulgida, como calçada a diamantes, offerecendo-se, clara e segura, aos peregrinos.</p>",
+    "<p id=\"p31\">Como entrassem em sinuosa e esgalgada passagem, murada de rochas anfractuosas, eriçada de agaves e echoando como o ambito de uma caverna, ouviram leve, frouxo ruido como de esfrolar d&#x27;azas.</p>",
+    "<p id=\"p32\">Uma aguia, talvez, que acordara em algum teso e de pé, attenta, alargando as azas, ficára em attitude hostil prompta a arremetter em defeza do ninho.</p>",
+    "<p id=\"p33\">O patriarcha, acolhendo a esposa meiga, cujas faces pareciam de neve, apertou com força o cajado e levantou os olhos.</p>",
+    "<p id=\"p34\">Maria, sentindo o perigo, tartamudeou, timida e tremula, uma oração ao Senhor. O receio de um ataque em sitio tão desolado, longe de toda habitação, onde nem choça de pegureiro havia, deteve o homem.</p>",
+    "<p id=\"p35\">Os corações batiam. Nella era o pavor do desconhecido, o grande medo tragico das sombras do Scheól, que erram, á noite, pelos descampados; nelle era temor por ella.</p>",
+    "<p id=\"p36\">Não falavam, de olhos muito abertos, quietos, immoveis como os rochedos que os emparedavam.</p>",
+    "<p id=\"p37\">De repente um clarão fulgurou. A passagem illuminou-se, as pedras scintillaram e as palmouras dos cardos ficaram como de prata. E elles viram uma grande luz á flor da terra e clareando as rochas.</p>",
+    "<p id=\"p38\">Aves despertando galreavam festivamente o canto da madrugada.</p>",
+    "<p id=\"p39\">Levantando o olhar viram os dois a fonte do esplendor. Era um anjo que os precedia, ora trilhando os caminhos, ora voando acima das rochas, pousando nos alcandores quando o lento e fatigado andar de Maria retardava a marcha.</p>",
+    "<p id=\"p40\">A virgem sorria de enlevo e José, tolhido de commoção, não se atrevia a encarar o guia resplandecente, cujo reflexo abria na terra um clarão de luar. E as azas aflavam docemente no silencio.</p>",
+    "<p id=\"p41\">A virgem reconheceu no anjo o mancebo que a saudára com as palavras mysteriosas, cuja promessa cumpria-se e José reviu o divino emissario que lhe apparecera em sonho, sob a figueira do horto, defendendo a innocencia de Maria, em cujo seio, cemo em corolla de flor, a Graça perpassava em genese immareavel, fecundando-o como o sol fecunda a leiva, eternamente pura.</p>",
+    "<h2 id=\"p42\">Lyrios</h2>",
+    "<p id=\"p43\">Clareava.</p>",
+    "<p id=\"p44\">Manhan opáca, envolta em bruma que algodoava a terra, fluctuando com um lento ondular, fluindo em frouxeis alvissimos como pennugem, esgarçando-se, diluindo-se em fumo tenue que se esvaía no ar silencioso.</p>",
+    "<p id=\"p45\">A espaços frondes boiavam, ramarias exciduas irrompiam.</p>",
+    "<p id=\"p46\">Ouvia-se o lentejo lacrimoso das folhas orvalhadas.</p>",
+    "<p id=\"p47\">A terra dava-se avaramente, a trechos curtos, á medida que os viajantes avançavam e o caminho percorrido, como os dias da vida, eram logo fechados em branco pelos nevoeiros.</p>",
+    "<p id=\"p48\">Branco era tambem o ceu e triste, pesando sobre a terra, tão baixo que as nuvens, por vezes, envolviam os peregrinos.</p>",
+    "<p id=\"p49\">Passaros piavam nas taliscas, occultos; vozes de gado, longinquas, evocativas, annunciavam casaes.</p>",
+    "<p id=\"p50\">Maria tiritava.</p>",
+    "<p id=\"p51\">A tunica pesava-lhe nos hombros, humida, e as faces, rorejadas, tingiam-se em duas rosas como se as flores, transidas, houvessem procurado abrigo ao calor carinhoso daquella mocidade pura.</p>",
+    "<p id=\"p52\">José distrahia a companheira falando-lhe dos lugares que iam atravessando.</p>",
+    "<p id=\"p53\">Todos aquelles atalhos tortuosos, aquelles carreiros invios haviam sido, em tempos remotos, trilhados por patriarchas.</p>",
+    "<p id=\"p54\">Ali haviam-se travado batalhas sanguentas; ali alvejara a tenda, crescera, em louro estendal, o trigo, retorcera-se a vinha, pastara o armento, correra o azeite, fundira-se o ferro, britara-se a pedra, cosera-se o barro sob as vistas de Iaveh omnipotente.</p>",
+    "<p id=\"p55\">Por ali andara Elias trovejando oraculos. Judith afiára o gladio libertador nas arestas daquellas penhas.</p>",
+    "<p id=\"p56\">Em poeira de ouro foi-se mudando a nevoa: era o sol.</p>",
+    "<p id=\"p57\">Já apparecia uma nesga de azul; arvores, moutas destacavam-se: a mortalha rasgava-se para a resurreição.</p>",
+    "<p id=\"p58\">Alegremente as aves, em claras vozes, cantaram a victoria da Luz. E Maria, contente, d&#x27;olhos em extase, esperava o astro annunciado pela fulguração das nuvens.</p>",
+    "<p id=\"p59\">Num recanto, entre mirradas arvores de troncos retorcidos, uma agua escura e quieta reluzia.</p>",
+    "<p id=\"p60\">Pedras negras, cobertas de limo, escondiam-se sob ramos acenosos.</p>",
+    "<p id=\"p61\">Maria, sentindo a dobrez da fadiga, os olhos pesados de somno, sentou-se tão perto d&#x27;agua que toda ella reflectiu-se na superficie espelhenta.</p>",
+    "<p id=\"p62\">Viu-se sem vaidade, com a mesma innocencia com que se revê o passaro e, num momento, infantilmente, mergulhou, até o punho, as mãos ambas no paul.</p>",
+    "<p id=\"p63\">Quiz José reprehendel-a, vendo-a, porém, sorrir, sorriu tambem.</p>",
+    "<p id=\"p64\">Gottejando sahiram as pequeninas mãos da agua que tremia.</p>",
+    "<p id=\"p65\">Olhavam os dois os circulos que se abriam quando viram duas flores subirem á tona, brancas, abertas em cinco petalas, erectas em finas hastes, como se o reflexo das mãos da Immaculada se houvesse materialisado em memoria da ablução ligeira.</p>",
+    "<p id=\"p66\">Eram lirios e trescalavam.</p>",
+    "<p id=\"p67\">Virtude, brilho das almas, que importa que desças á vasa? és impermeavel como a luz, purificadora como o raio de sol.</p>",
+    "<p id=\"p68\">Não perdes a limpida pureza e, se entras no Vicio, fazes desabrochar a Graça; se afundas no Crime, tiras o arrependimento.</p>",
+    "<p id=\"p69\">O pantano era lobrego, coberto de folhas mortas e as mãos de Maria, só com o aflorarem, tanto o purificaram que delle nasceu o lirio sem macula, symbolo formoso e candido da innocencia.</p>",
+    "<h2 id=\"p70\">A refeição</h2>",
+    "<p id=\"p71\">Suave som de frauta pastoril deu a Maria o encanto de uma egloga. Voltou a cabeça dourada e viu o rebanho que se aproximava em vagaroso passo.</p>",
+    "<p id=\"p72\">Trazia-o um menino, guiando-o por entre as hervas de aroma. Um lindo menino, tão alvo que não despedia sombra, como as neves que os raios do sol atravessam; tão louro que a sua cabeça alumiava.</p>",
+    "<p id=\"p73\">Vinha a frauta soando em suaves accentos e attrahidas, enlevadas na musica, abelhas voavam em volta do pastorinho, que assim apascentava dois rebanhos: um pela terra verde, outro pelos ares claros.</p>",
+    "<p id=\"p74\">Ergueu-se Maria e, sem dizer palavra, olhando os ubres apojados das ovelhas, deu a sentir o seu desejo.</p>",
+    "<p id=\"p75\">Como devia saber aquelle leite que era a metamorphose das flores dos silvados! Como devia rescender na boca e aquecer e fartar!</p>",
+    "<p id=\"p76\">Calou-se a frauta e o menino, fitando os olhos meigos no casal errante, como se de muito o conhecesse e amasse, deteve-se, e os animaes pararam.</p>",
+    "<p id=\"p77\">Ficou o rebanho unido, tão junto que não fazia mais que um vello e as abelhas, zumbindo, puzeram-se a esvoaçar em torno dos lirios alvos.</p>",
+    "<p id=\"p78\">José adiantou-se e, offerecendo um obulo ao menino, pediu-lhe um pouco de leite. Sorrindo, o pastorinho tomou o tarro que trazia ao flanco.</p>",
+    "<p id=\"p79\">Logo, entre as ovelhas, houve um movimento ancioso. Balavam todas offerecendo as tetas refertas, atropelavam-se, saltavam querendo, cada qual, ser a escolhida e o pastorinho brandamente as afastava.</p>",
+    "<p id=\"p80\">Foi á primeira, ordenhou-a. O leite esguichou em fio; outra chegou, depois outra e a todas elle attendia para que nenhuma ficasse preterida.</p>",
+    "<p id=\"p81\">Já a espuma fervia crescendo em flor, transbordando do vaso e as ovelhas festejavam-se contentes.</p>",
+    "<p id=\"p82\">Sorrindo, aceitou Maria a offerta do zagal; bebeu a lentos goles, saboreando. E foi a vez de José.</p>",
+    "<p id=\"p83\">Refeito, o patriarcha insistiu na dádiva da moeda, mas o menino negou-se a recebel-a:</p>",
+    "<p id=\"p84\">«Que era um pouco de leite? Qualquer pastor faria o mesmo.»</p>",
+    "<p id=\"p85\">Saudou-os, e, pondo-se á frente das ovelhas, levou a frauta aos labios.</p>",
+    "<p id=\"p86\">Os sons vibraram. Lento e manso o rebanho proseguiu. Foi então que Maria viu que as abelhas, tantas que occultavam os lirios, deixavam as flores voando á musica da frauta.</p>",
+    "<p id=\"p87\">—Lindo pastor! Lindo rebanho! disse, enlevada, a Virgem. Mas logo, referindo-se ás abelhas que fugiam, perguntou a José: Que terão ellas buscado nas flores d&#x27;agua?</p>",
+    "<p id=\"p88\">—O arôma e o néctar, explicou o patriarcha.</p>",
+    "<p id=\"p89\">Chegaram-se os dois ás flores e viram, maravilhados, que estavam cheias de mel crystallino e louro como o ambar precioso e tão perfumado como se contivesse toda a essencia das flores.</p>",
+    "<p id=\"p90\">Tomou José um dos lirios e deu-o a Maria; a Virgem offereceu-lhe o outro. Depois, deliciados, contemplaram-se felizes.</p>",
+    "<p id=\"p91\">—A frauta já não sôa, vai muito longe o pastor, disse Maria.</p>",
+    "<p id=\"p92\">—Vai muito longe! repetiu José contricto, levantando os olhos para o ceu, como se procurasse nas nuvens o pastorinho louro e as ovelhinhas brancas.</p>",
+    "<h2 id=\"p93\">A nuvem</h2>",
+    "<p id=\"p94\">Sob a irradiação do sol a terra secca abrazava, exhalando um bafio de rescaldo.</p>",
+    "<p id=\"p95\">Triste, flagellada Samária pagan!</p>",
+    "<p id=\"p96\">Os deuses do Garizin, depois da destruição do templo, pareciam haver desertado o monte onde os homens subiam a retemperar a fé, de onde manava a seiva que se infiltrava nos campos e mantinha vivas todas as fontes, entre rochas humidas.</p>",
+    "<p id=\"p97\">Ermo o sagrado monte, esquecido o santuario antigo, as lavouras mirraram e um sol mais árdego crestou as hervas, sorveu as aguas outr&#x27;ora copiosas.</p>",
+    "<p id=\"p98\">Nem as torrentes ligeiras conseguiram, fugindo, escapar á inclemencia e os leitos dos corregos, em lodo secco, estalavam, fendiam-se em gretas fundas.</p>",
+    "<p id=\"p99\">Um fio d&#x27;agua rastejava nos lugares que, antigamente, rios largos alagavam.</p>",
+    "<p id=\"p100\">Das fontes restavam apenas as pedras calvas sobre areias torridas onde viboras esfusiavam, entaliscando-se ao rumor de passos.</p>",
+    "<p id=\"p101\">De ponto em ponto uma cisterna funda offerecia ao caminhante a sua agua salobra.</p>",
+    "<p id=\"p102\">Ás vezes o terebintho forte sombreava-a ou figueiras e mimosas formavam-lhe em torno um bosque ameno.</p>",
+    "<p id=\"p103\">Mas os trilhos, arenosos e pedrentos, eram apenas habitados pelo cardo que esgalhava os ramos espinhosos, abertos em feridas, feios, disformes como aleijões. Não se ouvia cantar um passaro—só o gypaeto atravessava o espaço fulgurante ou grandes aguias hostis, pousadas no cabeço das penhas, devassavam os arredores buscando o que prear.</p>",
+    "<p id=\"p104\">Maria offegava seguindo o esposo. A areia escaldava-lhe os pés mimosos, o sol abrazava-lhe a cabeça.</p>",
+    "<p id=\"p105\">Caminhavam como atravez de chammas, sem que os olhos avistassem um colmado, a grata ramagem duma arvore.</p>",
+    "<p id=\"p106\">Ó terras férteis da Galiléa! valles alfombrados e frescos de tanta belleza por onde correm numerosos ribeiros claros. Ó Galiléa!</p>",
+    "<p id=\"p107\">Tudo era desolação na tristonha Samária e o sol do outono queimava como nos incendidos dias estivaes.</p>",
+    "<p id=\"p108\">Seria melhor esperarem a tarde, proseguirem com a brandura do crepusculo; mas a pressa que levavam não lhes permittia demora.</p>",
+    "<p id=\"p109\">José, mais robusto e affeito a rigores, resistia; a Virgem, porém, começava a sentir-se atordoada: faltava-lhe o ar, os olhos ardiam-lhe.</p>",
+    "<p id=\"p110\">—Chega-te á sombra do meu corpo, disse-lhe o patriarcha. Ella obedeceu. Mas o sol zombava da misericordia do amor e Maria continha as lagrimas, calava as dores dos delicados pés abertos em feridas, não querendo que o esposo soffresse com o seu soffrimento.</p>",
+    "<p id=\"p111\">O sol subia, augmentava o calor e o animo da Virgem desfallecia quando uma nuvem cresceu acima do monte Ebal.</p>",
+    "<p id=\"p112\">Era escura como os nimbus e apressava-se como impellida por um grande vento.</p>",
+    "<p id=\"p113\">Barulho surdo annunciava-a, igual ao ronco soturno que precede as saraivadas de verão.</p>",
+    "<p id=\"p114\">A terra entenebrecia á passagem obumbrada da nuvem, que vinha direita ao caminho trilhado pelo casal.</p>",
+    "<p id=\"p115\">O ruido augmentava tornando-se como o escachôo das catadupas.</p>",
+    "<p id=\"p116\">Detiveram-se os dois, pallidos, tolhidos de espanto.</p>",
+    "<p id=\"p117\">Subito Maria sorriu:</p>",
+    "<p id=\"p118\">—São pombas, disse. Eram, effectivamente, milhares de pombas azues que, muito juntas, formavam a nuvem escura. Pairaram, ficaram adejando sobre elles, com rumoroso arrulho, e o sol quebrava-se-lhes nas azas estendidas.</p>",
+    "<p id=\"p119\">José baixou os olhos, dobraram-se-lhe os joelhos e a Virgem, olhando as aves, não deu pelo gesto piedoso nem ouviu as palavras devotas com que elle, em extase, adorava-a.</p>",
+    "<p id=\"p120\">Então proseguiram á sombra do immenso pallio azul e fóra da nuvem viva a terra, quente e rutila, ardia e faiscava ao sol.</p>",
+    "<h2 id=\"p121\">Ao pôr do sol</h2>",
+    "<p id=\"p122\">No ceu desbotavam, esbatiam-se as côres vivas, o ouro e a purpura fundiam-se em violete e, docemente, a melancolia vesperal envolvia a natureza e penetrava as almas. E Maria perguntou:</p>",
+    "<p id=\"p123\">—Porque é mais triste do que a noite o breve instante do pôr do sol?</p>",
+    "<p id=\"p124\">—Porque é uma agonia, respondeu José. Não é a morte que impressiona, é o morrer.</p>",
+    "<p id=\"p125\">A luz que vasqueja é como o corpo que estrebucha. A noite é serena, tem a immobilidade do cadaver.</p>",
+    "<p id=\"p126\">Quantas sombras havia na terra? tantas quantas são os seres e as coisas que existem. O sol, porque é a vida, discrimina, dá a cada um a sua autonomia para o bem ou para o mal.</p>",
+    "<p id=\"p127\">O homem tem a sua sombra, como a formiga; a cordilheira escurece uma região e o grão de areia destaca a sua mancha.</p>",
+    "<p id=\"p128\">A noite condensa na mesma sombra todo o universo.</p>",
+    "<p id=\"p129\">No instante da agonia a alma, como o saltador que recúa para ganhar impulso na corrida e formar o pulo, regressa na reminescencia recordando a vida, desde os dias primévos até á hora suprema.</p>",
+    "<p id=\"p130\">O crepusculo, que lembra o amanhecer, sem a alegria, é um recúo á madrugada para o salto dentro da noite.</p>",
+    "<p id=\"p131\">—Aquelle clarão que alveja nos montes é o luar. A lua é como uma lampada que o sol deixa accesa quando parte. Como a noite é linda!</p>",
+    "<p id=\"p132\">—E purificadora. O somno é um mergulho na Eternidade.</p>",
+    "<p id=\"p133\">—Quando eu era pequenina, mal anoitecia, punha-me a tremer de medo e só depois de rezar conseguia adormecer.</p>",
+    "<p id=\"p134\">—Porque a Fé é uma claridade que desfaz as sombras interiores. O que não crê é como o cégo que anda tacteando, sempre arriscado a perigos, bastando resvalar num talude para precipitar-se no abysmo.</p>",
+    "<p id=\"p135\">A Fé é como a lampada dos templos: sempre accesa e fulgurando.</p>",
+    "<p id=\"p136\">O homem de fé anda mais seguro na escuridão do que o incrédulo ao sol. O horizonte do crente é Deus.</p>",
+    "<p id=\"p137\">—Porque bate com mais vigor o coração á noite?</p>",
+    "<p id=\"p138\">—As aguas murmuram mais alto no silencio? não, a voz é a mesma, a calma é que isola fazendo-a parecer mais forte. Quando trabalhas á sombra da vinha ouves balar o rebanho? não, entanto, á noite, soergues-te no leito á voz lamentosa duma ovelha perdida.</p>",
+    "<p id=\"p139\">O coração parece pulsar com mais impeto nas horas de recolhimento.</p>",
+    "<p id=\"p140\">Nas cavernas profundas as vozes reboam, o estellicidio de uma gotta faz ruido. É essa uma das vantagens da noite—estabelecer o silencio, a quietude nalma para que a consciencia faça o seu acto de contricção.</p>",
+    "<p id=\"p141\">—E as estrellas? quem as accende no ceu?</p>",
+    "<p id=\"p142\">—Aquelle mesmo que abre as flores na terra.</p>",
+    "<p id=\"p143\">—Ninguem o vê.</p>",
+    "<p id=\"p144\">—E o Pensamento, quem o vê? Enunciado é um relampago, realisado é um esplendor; a sua essencia é o genio, que gera a Ordem. O mundo é a realisação do Pensamento de Deus; as obras ephemeras do mundo são a consubstanciação do pensamento humano. O homem constróe, é o artista; Deus crêa, é o Verbo.</p>",
+    "<p id=\"p145\">—E eu?</p>",
+    "<p id=\"p146\">—Tu és Maria, disse o patriarcha, afagando-a paternalmente.</p>",
+    "<p id=\"p147\">Iterativas, afinadas vozes murmuraram nos ares concluindo o dizer do ancião:</p>",
+    "<p id=\"p148\">... cheia de Graça, o Senhor é comtigo.<br/> Bemdita és tu entre as mulheres.</p>",
+    "<p id=\"p149\">Ella deteve-se assustada e interrogou o esposo, tremulo:</p>",
+    "<p id=\"p150\">—Que dizeis, meu senhor? José, que nada ouvira, respondeu:</p>",
+    "<p id=\"p151\">—Digo que és uma creatura de Deus, como a flor, como a estrella.</p>",
+    "<p id=\"p152\">Os chacaes latiam no deserto ao doce clarão da lua.</p>",
+    "<h2 id=\"p153\">A tentação</h2>",
+    "<p id=\"p154\">Numerosa estropeada de innumeros corceis atroou o silencio; tubas clangoraram e, repentinamente, como passassem entre duas alcantiladas penhas, que o luar vestia d&#x27;alvo, viram altos pylonos de basalto, sarapintados de hyerogliphos, ante os quaes esphynges monstruosas, deitadas sobre stelas negras, laivadas de sanguineo, com os bicos dos rijos peitos incrustados de rubis, cravavam no ceu os olhos mysteriosos.</p>",
+    "<p id=\"p155\">Mal chegaram á entrada portentosa logo uma luzente guarda de cataphractos, com petrinas de prata, montando ginetes brancos de crinas rastejantes, hasteando lanças que alumiavam, formaram duas extensas alas ao longo do caminho areado de ouro, sobre o qual frescamente rociava uma serena pulverisação de aromas.</p>",
+    "<p id=\"p156\">Os olhos perdiam-se na visão de uma vasta cidade mirifica, toda em marmores e pórphydos, com enormes templos, palacios que eram cidadellas, jardins de redolentes áleas, rios beirados de arvores, com as rampas em alcatifa de flores, rolando alisadas aguas sobre as quaes rebrilhava, em tremulina, o luar.</p>",
+    "<p id=\"p157\">Barcos de prôas curvas, transbordando brocados, cruzavam-se com musicos sob doceis de seda.</p>",
+    "<p id=\"p158\">Nos bosques que os cysnes percorriam, alvos como vivos marmores, mulheres, veladas de gaze, coroadas de rosas, repousavam na fina relva ou balouçavam-se em redouças.</p>",
+    "<p id=\"p159\">Os zimborios dourados, os frontões dos templos tauxiados de ouro, as escadarias largas, de zebrados degraus de cypolino, subindo a pateos de mosaico, esplendiam.</p>",
+    "<p id=\"p160\">Surdo rumor agitava a cidade onde a multidão, em festa, tumultuava numa variedade de trajos multicores.</p>",
+    "<p id=\"p161\">Passavam palanques sob flabellos empunhados por grandes negros vestidos de saios rubros, com franjas de prata, adagas á cinta, emplumados turbantes á cabeça.</p>",
+    "<p id=\"p162\">Plaustros rodavam com crepitações levantando uma nevoa loura.</p>",
+    "<p id=\"p163\">Photinas de harpas respondiam-se de um eirado a outro e, num obelisco de onix canellado, molle serpente de escamas de ouro, vibrando a lingua bifida, enroscava-se, em lentas espiras, ficando, ás vezes, pendente, a oscillar como uma grossa liana.</p>",
+    "<p id=\"p164\">José olhava pasmado e Maria encolhia-se timida, contemplando, deslumbrada, a cidade fulgente.</p>",
+    "<p id=\"p165\">Não era a triste Sichem nem a sombria Jerichó. Que cidade seria aquella tão rica, de tanta vida, isolada na tristonha e maninha região da Samária?</p>",
+    "<p id=\"p166\">Subitamente, com improvisa fulguração, abriram-se de par em par as portas do templo maior e um grave cortejo appareceu no peristylo e vagaroso, solemne, poz-se a descer a fulgida escaleira.</p>",
+    "<p id=\"p167\">Vozes, ao rythmo de instrumentos lyturgicos, entoaram um cantico glorioso.</p>",
+    "<p id=\"p168\">O povo prostrou-se na areia micante das alamedas bradando um nome forte.</p>",
+    "<p id=\"p169\">Ceruleo clarão refulgiu celestialmente. Coalharam-se os ares de aves, armas lampejaram em meneio heroico e toda a turba templaria formou no atrium, ergueu um sonoro louvor e rojou-se de bruços, com um tinir argentino de armillas e braceletes. E um homem alto, alado, com dois cornos de luz purpurea ardendo-lhe entre os cabellos crespos, surgiu no limiar de ouro estendendo amorosamente os braços a Maria extatica.</p>",
+    "<p id=\"p170\">A voz com que a chamou reproduziu-se em echo no silencio mystico; o seu olhar ardia e, em torno do seu corpo atorreado, relumbrava um halo como se o emmoldurassem chammas.</p>",
+    "<p id=\"p171\">—Vem! O meu amor esperava-te ancioso. És a eleita de minh&#x27;alma. Chegaste no tempo em que as rosas florescem. As vinhas crespas dão fruto, as abelhas fazem o seu mel, o trigo redoura os campos, os lagos são açucenaes extensos.</p>",
+    "<p id=\"p172\">Eu puz em ordem a natureza para as nossas nupcias sagradas. Vem!</p>",
+    "<p id=\"p173\">A terra em que pisas nunca recolheu cadaveres. Entraste no reino da ventura eterna. Vem! E estendeu os longos braços que alumiavam como caudas d&#x27;astros.</p>",
+    "<p id=\"p174\">Houve um clamor ovante feito com o nome suave de Maria e outro que ribombava e os cataphractos, levantando-se, a prumo, nos estribos, cruzaram as lanças formando uma abobada de scintillações.</p>",
+    "<p id=\"p175\">José olhava, mudo e receioso, acolhendo ao peito a timida donzella. Um gallo cantou em alguma herdade proxima.</p>",
+    "<p id=\"p176\">Instantaneamente, com uma surda explosão, toda a cidade maravilhosa e os seres que a animavam subverteram-se.</p>",
+    "<p id=\"p177\">Os ares ficaram nublados de fumo, estryges chirriaram.</p>",
+    "<p id=\"p178\">De novo reappareceram os campos rasos, ermos, estereis, calados, ao luar livido.</p>",
+    "<p id=\"p179\">Maria, com o coração sobresaltado, murmurou:</p>",
+    "<p id=\"p180\">—Que lindo sonho, meu senhor.</p>",
+    "<p id=\"p181\">—Não foi sonho, Maria, tornou sombriamente o patriarcha. Vamos! Os lirios trescalam, os gallos cantam; é a madrugada que vem.</p>",
+    "<p id=\"p182\">Puzeram-se a caminho.</p>",
+    "<p id=\"p183\">E, pelos ares, contorcendo-se em furor, uma sombra alada fugia, enorme, monstruosa, com dois cornos que coruscavam.</p>",
+    "<h2 id=\"p184\">O milagre das lagrimas</h2>",
+    "<p id=\"p185\">A estrada, a duas horas de Sichem, pelos montes, larga e suave, com acceitosas sombras de sycomoros e de amendoeiras, era toda orlada de anemonas vermelhas e de margaridas brancas e amarellas.</p>",
+    "<p id=\"p186\">Os khans succediam-se sempre abrigados em hortos frondosos, com a cisterna ao lado ou perto de alguma fonte, com a alpendrada reverdecida pela vinha, debaixo da qual os mercadores, que desciam de Tyro ou do Libano ou subiam de Joppé, comiam uma febra de anho regando-a com o vinho fresco de Engaddi, emquanto os dromedarios soltos iam e vinham vagarosamente ou deitados, ruminando, cerravam os olhos nostalgicos á vivida fulguração do sol.</p>",
+    "<p id=\"p187\">Casas miserrimas, de muros de lodo, cobertas de palha, confundiam-se com a ramagem dos eloendros, perdiam-se nos olivaes.</p>",
+    "<p id=\"p188\">Caravanas desfilavam—os homens a cavallo, com as lanças altas, o albornoz ao vento; as mulheres em jumentos ou em carros, entre fardos e alcofas, agasalhando crianças sob as pontas dos mantos.</p>",
+    "<p id=\"p189\">Por vezes um canto suave rompia da turba, rufavam tamboris, kinnareths vibravam, frautas desferiam e os cavalleiros alegres faziam caracolar os ginetes, as mulheres punham-se de pé nos carros olhando as muralhas que se aprumavam ao longe, fechando cidades, cujas casas, em cubos brancos, semelhavam tumulos.</p>",
+    "<p id=\"p190\">José evitava os pousos, fugia aos rumorosos aduares, mettendo por atalhos para evitar a chacota da gente nomade.</p>",
+    "<p id=\"p191\">Justamente atravessavam uma trilha deserta quando ouviram um choro triste e deram de rosto com uma moça morena que trazia nos braços uma criança inerte.</p>",
+    "<p id=\"p192\">Pós ella uma pequenita, já com abundancia de flores, ainda varejava os mattos procurando anemonas.</p>",
+    "<p id=\"p193\">Vendo-os, a misera susteve o pranto e, fitando em José os olhos rasos d&#x27;agua, perguntou:</p>",
+    "<p id=\"p194\">«Se ainda distava muito Endor, onde vivia Baruc, o nazir, que conhecia a virtude das hervas e realisava curas maravilhosas. Vendera as suas ovelhas e levava oito cyclos de prata e um collar de ouro comprado em Jerusalem e, se tanto não bastasse, dar-se-ia como escrava pela saude do filho.»</p>",
+    "<p id=\"p195\">José estendeu o braço na direcção do Levante:</p>",
+    "<p id=\"p196\">—Era além, muito longe, atravez da montanha, num valle sombrio, a horas do Jordão.</p>",
+    "<p id=\"p197\">Maria, commovida, quiz vêr o infante.</p>",
+    "<p id=\"p198\">A mãi descobriu-lhe o rosto.</p>",
+    "<p id=\"p199\">Era lindo!</p>",
+    "<p id=\"p200\">Os cabellos rolavam-lhe em cachos louros, os olhos jaziam como dois mortos sob as cupulas tumbaes das palpebras, com os longos cilios repontando como a herva que viça no abandono.</p>",
+    "<p id=\"p201\">A boca, de labios cerrados, livida, era como o leito secco de uma torrente que o sol exhauriu e estalou.</p>",
+    "<p id=\"p202\">Não se movia e, tão rigido, tão frio estava que só a illusão do amor podia ainda emprestar-lhe vida.</p>",
+    "<p id=\"p203\">A pequenita continuava a rebuscar anemonas cantando.</p>",
+    "<p id=\"p204\">—Ides debalde a Endor com o vosso filho, disse commiserado o patriarcha, accrescentando: Baruc póde sarar enfermos, mas só Elias resuscitava os mortos.</p>",
+    "<p id=\"p205\">—Quereis dizer que elle está morto!? exclamou a mulher tremendo. Se, ainda hontem, embalei-o nos braços... Se ainda estou com os peitos cheios de leite, manando copiosamente como as ribeiras das collinas.</p>",
+    "<p id=\"p206\">Ai! de mim... Bem que eu não queria cantar a cantiga tristonha! Foi o canto triste que o fez fugir dos meus braços. Ai de mim!</p>",
+    "<p id=\"p207\">Adormeci-o para sempre.</p>",
+    "<p id=\"p208\">E agora? quem terá piedade da minha solidão? Era elle só...</p>",
+    "<p id=\"p209\">Nasceu em noite de luar, finou-se em manhan de nevoa. E hei-de o deixar na terra justamente agora quando o inverno chega! Ai! de mim... A saudade mudará o leite dos meus peitos em lagrimas para os meus olhos. Pobre de mim! Coitada de mim!</p>",
+    "<p id=\"p210\">E a moça deixou-se cahir á beira do caminho apertando nos braços o corpo do filho morto.</p>",
+    "<p id=\"p211\">A pequenita continuava a rebuscar anemonas.</p>",
+    "<p id=\"p212\">Maria inclinou-se compadecida sobre o cadaver e duas lagrimas da sua piedade rolaram na fronte gelida do defunto.</p>",
+    "<p id=\"p213\">Logo abriram-se os olhos da criança. Eram azues, côr do ceu; renasceram-lhe as rosas das faces, os bracinhos inertes estenderam-se e, lindo, com o esplendor da vida, o pequeno sorria afogando a cabeça no collo materno.</p>",
+    "<p id=\"p214\">O espanto emmudecera, immobilisara a moça.</p>",
+    "<p id=\"p215\">Subito, ergueu-se com um grito d&#x27;alma, poz-se a rasgar a tunica na pressa sofrega de amamentar o filho.</p>",
+    "<p id=\"p216\">Os peitos saltaram tumidos. O pequeno abocou avidamente e a mãi, sentindo-o sugar, contente e com lagrimas, ajoelhou-se e, d&#x27;olhos no ceu, ficou como petrificada.</p>",
+    "<p id=\"p217\">Maria chorava por vêl-a chorar venturosa e, como as suas lagrimas cahissem na terra, a pequenita não teve mãos para colher as flores que nasciam, brotando como acima d&#x27;agua borbulham, ás mil, as bolhas de ar.</p>",
+    "<h2 id=\"p218\">Caminhando</h2>",
+    "<p id=\"p219\">Maria caminhava em silencio, pensando naquella mãi que, repentinamente, passára da maior desventura á maior felicidade pelo prestigio das lagrimas misericordiosas.</p>",
+    "<p id=\"p220\">—O pequenito dormia e a pobre mãi tinha-o por morto. Foi bastante que eu lhe tocasse para que logo abrisse os olhos.</p>",
+    "<p id=\"p221\">—É que o despertaste, disse o patriarcha sem alludir ao prodigio que testemunhara.</p>",
+    "<p id=\"p222\">Elle ia notando, com discreta reserva, todas as maravilhas que se realisavam á passagem da Virgem: ribeiros que sustavam o curso offerecendo o leito enxuto para a travessia; arvores que se cobriam de flores, carregavam-se de frutos vergando generosamente os galhos; vozes que murmuravam; veios limpidos que rebentavam das pedras e, durante os curtos somnos da donzella, não lhe passavam despercebidos anjos que rondavam em torno dos bosques pisando, de leve, os caminhos avelludados.</p>",
+    "<p id=\"p223\">A mais e mais se lhe firmava nalma a certeza de que as palavras que ouvira em sonho haviam sido pronunciadas por um mensageiro do ceu.</p>",
+    "<p id=\"p224\">Aquella era, em verdade, a eleita da Divina Graça, a Virgem pura de Judá, da qual devia nascer o Messias das gentes.</p>",
+    "<p id=\"p225\">Elle acompanhava-a, não como esposo e sim como servo, adorando-a de joelhos quando a via adormecida.</p>",
+    "<p id=\"p226\">Ella ignorava tudo. Sabia apenas que era mãi porque sentia no seio os movimentos do Sêr Perfeito, no qual concentrava todo o seu amor.</p>",
+    "<p id=\"p227\">Já lhe crescia o collo, pesando, arredondado e turgido.</p>",
+    "<p id=\"p228\">O amor preparava o alimento para Aquelle que se nutria de mysterio.</p>",
+    "<p id=\"p229\">—As mãis soffrem tanto pelos filhos!... O amor das mãis é como a rosa que cresce entre espinhos. Praza aos céus que meu filho não soffra emquanto fôr pequenino.</p>",
+    "<p id=\"p230\">As crianças não falam, não atinam a indicar onde lhes punge a dôr, de sorte que a gente não sabe como as ha de alliviar quando soffrem.</p>",
+    "<p id=\"p231\">—As mãis adivinham.</p>",
+    "<p id=\"p232\">—São tão fracas as criancinhas que tudo é perigo em torno dellas. Tremo quando penso no meu pequenino filho que vai nascer, tão franzino e tão pobre. Onde o agasalharemos nós?</p>",
+    "<p id=\"p233\">—Entre os nossos braços, como os passaros resguardam o ninho entre os ramos.</p>",
+    "<p id=\"p234\">—E o frio?</p>",
+    "<p id=\"p235\">—Temos o nosso calor.</p>",
+    "<p id=\"p236\">—E a fome?</p>",
+    "<p id=\"p237\">—Os peitos maternos são dois celleiros sempre cheios.</p>",
+    "<p id=\"p238\">—Haveis de amal-o, senhor, e ajudar-me emquanto elle carecer de nós?</p>",
+    "<p id=\"p239\">—Por ti, por Elle, por todos, disse José enlevado.</p>",
+    "<p id=\"p240\">Chegavam a um bosque de tamareiras, onde havia uma cisterna cercada de musgo.</p>",
+    "<p id=\"p241\">Um velho cégo repousava á sombra, ouvindo cantar uma criança que brincava sentada nas folhas seccas.</p>",
+    "<h2 id=\"p242\">O cégo</h2>",
+    "<p id=\"p243\">O velho era de Jerichó.</p>",
+    "<p id=\"p244\">Esperava naquelle retiro a passagem das caravanas que se encaminhavam a Jerusalem e sempre recolhia uma azinhavrada moeda, um punhado de tâmaras ou um esgarçado albornoz em que se enrolava, bemdizendo, com palavras humildes e agradecidas, a generosidade dos homens, recommendando-os ao deus de Abrahão, de Isaac e de Jacob e indicando-lhes os melhores e mais seguros caminhos pelos montes.</p>",
+    "<p id=\"p245\">José ajuntou as folhas espalhadas e fez uma alfombra onde Maria adormeceu revendo, em sonho, a sua alegre Nazareth, as moças á beira da fonte, os pastores nos cerros, á hora macia da tarde, quando as cotovias baixam e desapparecem nas searas e as aguas das levadas cantam.</p>",
+    "<p id=\"p246\">Conversaram os dois velhos—José falou da sua viagem, o cégo falou da sua cegueira.</p>",
+    "<p id=\"p247\">—Estava assim desde moço, um raio cegara-o no campo, sob um sycomoro. Já se habituara á treva como um prisioneiro que se houvesse acostumado ao carcere.</p>",
+    "<p id=\"p248\">Um magico de Suza offerecera-se para cural-o. Pedira cem drachmas, baixara a cincoenta; faria por vinte se elle lh&#x27;as offerecesse.</p>",
+    "<p id=\"p249\">Tinha ainda a sua cabana e ovelhas, vendendo-as reuniria a somma, mas, pensando, resolvera deixar-se ficar na cegueira. E suspirou:</p>",
+    "<p id=\"p250\">—Illude-se quem julga que, ao voltar aos antigos lugares, encontrará as coisas como deixou: as proprias pedras modificam-se e não são varias como as almas.</p>",
+    "<p id=\"p251\">Quando me annunciaram a morte de meu filho, pedi que me puzessem junto do cadaver, apalpei-o, beijei-o; ouvi os passos dos que o levaram a enterrar, mas não vi o enterro.</p>",
+    "<p id=\"p252\">Ouvi o estrondo da queda do cedro que cobria de sombra a minha eira e, ainda hoje, vou sentar-me no sitio em que elle avultava e sinto-me agasalhado pela ramagem que não existe e ouço a alegre voz dos passarinhos de outr&#x27;ora.</p>",
+    "<p id=\"p253\">As coisas foram desapparecendo uma a uma, eu mesmo envelhecia, mas a cegueira conserva a visão do passado.</p>",
+    "<p id=\"p254\">O sol parou para mim na mocidade como parou sobre os muros de Jerichó á voz do batalhador.</p>",
+    "<p id=\"p255\">Vejo dentro de mim tudo quanto deixei: as gentes, os animaes, as arvores, os lugares com as suas cabanas e os seus campos floridos.</p>",
+    "<p id=\"p256\">Sou como a ave aprisionada, de pequenina, em uma gaiola, que não olha senão a limitada paizagem que fica em torno da sua vivenda triste. Soltai-a, esvoaçará atordoada e, se não regressar á prisão, morrerá de fome perdida nas florestas frondosas, se não cahir nas garras dos abutres.</p>",
+    "<p id=\"p257\">O homem de Suza queria dar-me a liberdade. Para que? para eu morrer de saudosa tristeza sentindo o deserto em volta de mim? Não!</p>",
+    "<p id=\"p258\">Vivo no passado, o meu tempo já foi.</p>",
+    "<p id=\"p259\">Não caminho para a morte, espero-a, sentado no limiar da mocidade, ouvindo o rumor do tempo devastador, sem vêr os desastres, sem vêr as lagrimas, sem vêr os enterros.</p>",
+    "<p id=\"p260\">Perdi-me dos meus, dei em uma furna e nella vivo. Já agora estou habituado á sombra. Para que hei de sahir se, lá fóra, só me esperam ossadas? Se o proprio Deus me offerecesse a luz eu lhe pediria a morte.</p>",
+    "<p id=\"p261\">Voltar atraz...! A herva cresce, o vento revolve a areia desmanchando as nossas pegadas.</p>",
+    "<p id=\"p262\">O campo, que conhecemos florido, mudou-se em carrascal; a gente envelheceu ou morreu. Só ha um meio de não caminhar chorando—é seguir sempre em frente e se eu recobrasse a vista teria de retroceder e cegaria de novo com os olhos afogados em lagrimas. Aonde vos dirigis?</p>",
+    "<p id=\"p263\">—A Bethleem.</p>",
+    "<p id=\"p264\">—Casa do pão. É ali que deve nascer o Annunciado. Casa da abundancia, celleiro do Senhor, Bethleem da fertilidade! De lá é que nos ha de vir o Messias. O campo de Booz dará o trigo que ha de fartar as almas.</p>",
+    "<p id=\"p265\">—É para lá que vamos.</p>",
+    "<p id=\"p266\">—Que as estrellas vos sejam propicias, como fôram a Ruth, a moça de Moab.</p>",
+    "<h2 id=\"p267\">Dentro da noite</h2>",
+    "<p id=\"p268\">Maria abriu os olhos quando as estrellas nasciam.</p>",
+    "<p id=\"p269\">O cégo já havia partido levado pelo menino. As cigarras cantavam vesperas.</p>",
+    "<p id=\"p270\">José empunhou o cajado: Maria deixou o leito agreste, e seguiram.</p>",
+    "<p id=\"p271\">As ultimas chammas do sol apagavam-se no occaso e a nevoa polvilhava os ares como uma cinza.</p>",
+    "<p id=\"p272\">Monstruosos penhascos, talhados a pique á beira de precipicios, avultavam temerosamente na sombra.</p>",
+    "<p id=\"p273\">Palmeiras debruçavam-se sobre as rampas. Toda a vegetação contorcida, com as raizes á flor da terra, agarrando-se nervosamente ás arestas dos penhascos, parecia receiar aquelles despenhadeiros de onde subia atroadoramente um escachôo soturno d&#x27;aguas constrangidas.</p>",
+    "<p id=\"p274\">Escurecia. Os montes áridos da Judéa apresentavam-se hostis aos peregrinos.</p>",
+    "<p id=\"p275\">Os caminhos, aos torcicollos, confundiam-se augustos, escavados em brocas, eriçados d&#x27;aspas calcareas, orlados de intonsos espinheiros que, ás vezes, como garras, detinham os viajantes pelas tunicas.</p>",
+    "<p id=\"p276\">Estryges voavam, pousavam nos ramos, nos penedos com gritos lugubres.</p>",
+    "<p id=\"p277\">José caminhava a passo cauteloso, sondando o piso com o cajado, detendo Maria, buscando tranquillisal-a com palavras carinhosas.</p>",
+    "<p id=\"p278\">Mas a treva adensava-se a mais e mais, os roçados confundiam-se com a sombra. Julgando seguir a trilha direita, o patriarcha estendia a mão e sentia a aspereza das penhas.</p>",
+    "<p id=\"p279\">—É imprudencia insistirmos em proseguir em tal escuridão, disse Maria com medo. É Deus que nos retém.</p>",
+    "<p id=\"p280\">José deteve-se. Parecera-lhe ter ouvido vozes, rumor de passos, estalos de ramos seccos, como se viessem outros caminheiros. Escutou attentamente.</p>",
+    "<p id=\"p281\">Era o vento que agitava o folhedo e eram as aguas profundas que referviam nos algares.</p>",
+    "<p id=\"p282\">Mas um clarão suave accendeu-se no fundo espesso do arvoredo. Quem seria? Encolheram-se os dois, olhos fitos na claridade, que se adiantava como a luz de um facho.</p>",
+    "<p id=\"p283\">Uma centelha passou na escuridão, outra gyrou nos ares, as folhas, os ramos das arvores ficaram incrustados de brazas.</p>",
+    "<p id=\"p284\">Surgiram da terra, saltaram das rochas, subiram dos desfiladeiros, a espessidão estrellou-se e todas as fagulhas, unindo-se, formaram uma rutila umbella pairando sobre Maria e José como a nuvem seguiu Israel guiando-o luminosamente pelo negror das noites no deserto.</p>",
+    "<p id=\"p285\">Eram pyrilampos que voavam em ordenada phalange alumiando os caminhos obscuros.</p>",
+    "<p id=\"p286\">E os dois, sob o relume dos insectos, continuaram a viagem dentro dum reverbero que só ao clarear d&#x27;alva desappareceu nos ares.</p>",
+    "<h2 id=\"p287\">Presagio</h2>",
+    "<p id=\"p288\">O ceu, d&#x27;um azul transparente, ia-se, aos poucos, illuminando.</p>",
+    "<p id=\"p289\">Os montes, em recortes rigidos, calvos, com a pedra exposta, a reluzir de humidade, ou eriçados de hispidos mattos, resaltavam em aspero, mordente relevo, com os cimos resplandecendo sob uma nevoa de ouro.</p>",
+    "<p id=\"p290\">Docemente baliam placidos rebanhos.</p>",
+    "<p id=\"p291\">As casas abriam-se; homens, ainda estremunhados, vinham ás portas, bocejavam lançando por entre as barbas um halito brumoso.</p>",
+    "<p id=\"p292\">Sentia-se a visinhança de Jerusalem pelo maior numero de casas, pela abundancia de gado nos valles verdes, recortados de veios d&#x27;aguas. Burricos trotavam com alcofas e ceirões de frutas.</p>",
+    "<p id=\"p293\">Risos crystallinos annunciavam crianças; ouvia-se um estrepitante chapinhar e, á volta de um caminho, no claro remanso de uma ribeira, sob a acenosa ramagem do salgueiral, meninos nús saltavam, atiravam-se de mergulho, aos gritos alegres, flagellando a agua com ramos ou pendurando-se, a rir, dos galhos inclinados.</p>",
+    "<p id=\"p294\">Nos campos, a espaços, alvejavam sepulchros; ovelhas pastavam em torno, pombos cercavam-nos em revoada arrulhante.</p>",
+    "<p id=\"p295\">Por entre a palha das choças esfiava-se o fumo azul.</p>",
+    "<p id=\"p296\">Já os moinhos trabalhavam e junto aos immensos lagares, onde se pisava a azeitona, reluziam, em fumeiro, montes de bagaço oleoso.</p>",
+    "<p id=\"p297\">Maria, que caminhara contente até aquellas paragens, á medida que avançava, sentia apertar-se-lhe o coração em presagio funesto.</p>",
+    "<p id=\"p298\">Olhava anciosa os longes dos horizontes.</p>",
+    "<p id=\"p299\">Tudo era calmo. A paizagem estendia-se acceitosa, cortada de muros de hortos, toda verde, bem differente dos desolados ermos que ella deixára.</p>",
+    "<p id=\"p300\">Todavia a tristeza empannava-lhe os olhos, enchia-lhe o coração e já transbordava em lagrimas.</p>",
+    "<p id=\"p301\">Vendo-a chorar, José perguntou com meiguice:</p>",
+    "<p id=\"p302\">—Sentes-te fatigada?</p>",
+    "<p id=\"p303\">—Não, meu senhor: voltaria a Nazareth sem parar, se pudesse.</p>",
+    "<p id=\"p304\">—E porque choras?</p>",
+    "<p id=\"p305\">—Não sei. O coração aperta-se-me, um grande medo invade-me, constrange-me. Tremo e sinto-me gelar. As proprias flores causam-me horror. As anemonas parecem-me chagas que sangram. Tenho medo, um grande medo, como se fosse caminhando para a morte. Que tumulo é aquelle que apparece além, tão alto, tão negro, sob o vôo dos corvos?</p>",
+    "<p id=\"p306\">José seguiu com o olhar a direcção do gesto de Maria.</p>",
+    "<p id=\"p307\">—O que vês são as muralhas de Jerusalem, onde chegaremos antes do pôr do sol.</p>",
+    "<p id=\"p308\">—Além das muralhas, aquelle tumulo negro, tão triste, onde agora o sol brilha.</p>",
+    "<p id=\"p309\">Uma velha, trazendo um jumento pela arreata, sahiu ao caminho vagarosa.</p>",
+    "<p id=\"p310\">José saudou-a, a velha sorriu á Maria abençoando-a e a Virgem, escondendo a tristeza num sorriso, perguntou-lhe:</p>",
+    "<p id=\"p311\">—Que tumulo é aquelle, além! tão alto, dentro dos muros da cidade? Os corvos rondam-no, deve haver mortos ali.</p>",
+    "<p id=\"p312\">—É um monte, disse a mulher.</p>",
+    "<p id=\"p313\">—Um monte! repetiu Maria surprehendida.</p>",
+    "<p id=\"p314\">—O Golgotha. O outro é o Goreb.</p>",
+    "<p id=\"p315\">—O Golgotha! suspirou a Virgem e, depois de um silencio dolorido, deixando-se cahir sobre as hervas, desatou a chorar convulsamente. A velha animou-a, teve palavras inuteis de consolo e alento. José assentou-se-lhe ao lado e, tomando-lhe as mãos frias, alisando-lhe os cabellos humidos de orvalho, perguntou-lhe:</p>",
+    "<p id=\"p316\">—Que tens? Ella não poude responder. Levantou-se e, resignadamente, de olhos baixos, contendo os soluços, poz-se, de novo, a caminho, em direcção á cidade branca e atorreada, ao sol.</p>",
+    "<h2 id=\"p317\">Piedade</h2>",
+    "<p id=\"p318\">Com um rebanho que recolhia levado por um pastor coberto de pelles, as pernas enroladas até os joelhos em vello sórdido, entraram em Jerusalem pela porta do mercado, á hora em que as buzinas romanas troavam nas torres.</p>",
+    "<p id=\"p319\">José procurava distrahir Maria mostrando-lhe as grandes bellezas, a magnificencia da cidade; nomeava os edificios, alguns longinquos, esfumados nas primeiras sombras da noite.</p>",
+    "<p id=\"p320\">A Virgem, porém, seguia calada, sem animo de levantar os olhos, o coração cerrado em tristeza invencivel.</p>",
+    "<p id=\"p321\">Gentes diversas cruzavam-se nas ruas: homens abaçanados do deserto, com o albornoz ao vento, o punho esmaltado das adagas reluzindo á cinta; phenicios cobertos de jóias, com enormes collares de contas de ouro e braceletes de marfim; gregos ágeis passando ligeiros entre a multidão, com a tunica colhida ao braço, as pernas enlaçadas em tiras de couro.</p>",
+    "<p id=\"p322\">Mulheres mostravam-se ás portas das casas, encostadas languidamente aos umbraes, olhando em extase, com um sorriso nos labios côr de purpura.</p>",
+    "<p id=\"p323\">A algumas viam-se-lhes os peitos pela abertura das tunicas; outras, reclinadas em leitos marchetados, cerravam mollemente as palpebras gosando o frescor dos flabellos que escravas agitavam.</p>",
+    "<p id=\"p324\">Errava no ar denso um cheiro forte de aromatas.</p>",
+    "<p id=\"p325\">Estranhas musicas soavam e, como os albergues estavam cheios, era um babariso alegre sob as frescas latadas, por entre as quaes, em corridinha airosa, moças iam e vinham com amphoras e crateres.</p>",
+    "<p id=\"p326\">O pastor falara-lhes em uma modesta estalagem em Bezetha, para o lado do forte, onde podiam encontrar agasalho seguro.</p>",
+    "<p id=\"p327\">A casa era dirigida por um velho de Siloeh e tinha, fama pelo seu anho tenro e pelo seu vinho puro. Lá achariam pousada e, como ficava longe e não recebia mulheres, não seriam incommodados pelos legionarios que, á menor agitação, invadiam as casas brutalmente levando tudo a conto de lança.</p>",
+    "<p id=\"p328\">Era um rancho pauperrimo, entre sebes de espinhos, onde aboletavam-se mesteiraes e homens dos montes que traziam ao mercado favos de mel, resinas, balsamos e raizes.</p>",
+    "<p id=\"p329\">O velho acolheu-os de boa sombra, serviu-lhes a refeição na sala lobrega que uma candeia alumiava.</p>",
+    "<p id=\"p330\">Rusticos bebiam, jogavam e fóra, junto a um monte de pedras, um velho resmungava raspando, com voracidade, o fundo de uma escudella.</p>",
+    "<p id=\"p331\">Era um leproso nojentamente abostellado de ulceras.</p>",
+    "<p id=\"p332\">Ás chufas dos homens, que lhe atiravam cascas, bagaços de frutas, respondia aos regougos, bramindo maldições e, como prorompesse aos berros, apanhando pedras para defender-se, os homens revoltaram-se.</p>",
+    "<p id=\"p333\">O hospede tranquillisou-os e, sahindo ao terreiro, poz-se a assobiar.</p>",
+    "<p id=\"p334\">Enorme cão saltou da sombra rosnando, o taverneiro açulou-o contra o leproso que se encolhera estarrecido.</p>",
+    "<p id=\"p335\">Vendo o cão investir, Maria cahiu de joelhos, juntou as mãos frias e, tremula, d&#x27;olhos no ceu, implorou pelo infeliz.</p>",
+    "<p id=\"p336\">O animal raivava, aos saltos; os homens vociferavam incitando-o. Alguns riam no ante-gosto da scena cruel, mas como o leproso, tentando correr, tropeçasse rolando na terra e ferindo o rosto no pedregulho, o cão, que o alcançara, poz-se a ganir e, sacudindo a cauda, ficou de rastos, lambendo mansamente o sangue que escorria da cicatriz do mendigo.</p>",
+    "<p id=\"p337\">E Maria, extactica, não via a doce misericordia que immobilisara em espanto os hospedes do albergue.</p>",
+    "<h2 id=\"p338\">Cantico messianico</h2>",
+    "<p id=\"p339\">Ao romper d&#x27;alva quando, do lado do templo, as cegonhas partiam em direcção ao deserto e as pombas baixavam em nuvens sobre o mercado catando o grão que transbordava das ceiras, o patriarcha despertou Maria e, ligeiros como foragidos, deixaram a estalagem com os votos de boa jornada do hospedeiro. As buzinas romanas resoavam na serenidade.</p>",
+    "<p id=\"p340\">Legionarios recolhiam cançadamente a Makéros.</p>",
+    "<p id=\"p341\">Pobres, que haviam pernoitado ao relento, estremunhavam sobre farrapos.</p>",
+    "<p id=\"p342\">Num pateo, entre muros de maceria, espontado de hervas sylvestres, mugiam bois e homens bradavam.</p>",
+    "<p id=\"p343\">Corvos rondavam os ares attrahidos pelo cheiro do sangue.</p>",
+    "<p id=\"p344\">Quando passaram as muralhas, sahindo no campo do oleiro, o sol brilhava nas pastagens humidas e passarinhos cruzavam o vôo cantando na alegria do sol.</p>",
+    "<p id=\"p345\">Maria caminhava d&#x27;olhos altos, como enlevada. Ineffavel sorriso illuminava-lhe o rosto lindo, arrepios nervosos sacudiam-na de instante a instante.</p>",
+    "<p id=\"p346\">—Lá está Bethleem! disse José estendendo o cajado na direcção dos montes ainda enfaixados em nevoa.</p>",
+    "<p id=\"p347\">Maria empallideceu e, d&#x27;olhos fitos nos outeiros graciosos da terra de David, rompeu, de repente, a cantar, sobre uma antiga melodia hebraica, repetindo inspiradamente as palavras que lhe sahiam d&#x27;alma:</p>",
+    "<p id=\"p348\">«Espirito Perfeito, ancia das almas miseras, se és Tu que em mim assistes, bemdita seja a carne fragil em que te encerraste e de onde deves romper, germen da Redempção, em Flor de Misericordia.</p>",
+    "<p id=\"p349\">Espirito Perfeito, lume que de mim fizeste a Tua lampada, que o Teu clarão espalhe-se pela terra fazendo brotar a sementeira nos campos e o Amor no coração dos homens.</p>",
+    "<p id=\"p350\">Espirito Perfeito, fonte de copiosas aguas bemfazejas, se é do meu seio que vais jorrar, bemdita seja a Dôr que me lançou na vida, bemditas sejam as lagrimas que já por Ti hei vertido.</p>",
+    "<p id=\"p351\">Espirito Perfeito, esperança dos desanimados, se eu sou o ramo verde que Te hei de dar, bemdita seja a afflicção de minh&#x27;alma na hora atormentada em que, innocente, me julguei culpada e, pura, vi a suspeita manchar a minha virgindade.</p>",
+    "<p id=\"p352\">Espirito Perfeito, se És a Redempção annunciada, bemdigo a Tua vinda, sem orgulho, por me haveres tomado por Teu trámite e prostro-me ante a Tua Graça e exalto a Tua Beneficencia.</p>",
+    "<p id=\"p353\">Espirito Perfeito, Sêr dos sêres, não nado ainda, gloria a Ti e á Tua origem celestial. Virgem, dar-te-ei ao mundo. Eu sou como o olhar que se não macula por transmittir ao corpo a visão.</p>",
+    "<p id=\"p354\">Por mim entras no mundo como o sol, e tudo que elle alumia, entra, pelo olhar, no cerebro.</p>",
+    "<p id=\"p355\">Eu sou a pupilla que communica ao Universo a Claridade Magnifica.</p>",
+    "<p id=\"p356\">Espirito Perfeito, louvado sejas sempre pela Tua Virtude e pela Tua Excellencia. Sahes da carne mortal sem trazeres peccados: passas por ella como uma imagem que se reflecte nagua.</p>",
+    "<p id=\"p357\">Espirito Perfeito, Graça de Israel, Esperança das Gentes, Messias... Meu coração alegra-se sentindo-Te e o meu coração é o captivo que almeja a liberdade.</p>",
+    "<p id=\"p358\">Eu sou a Fraqueza humilde chamada Mulher. Sou a escrava que gera o seu Libertador, a Sombra de onde sahe a Luz, o Peccado que floresce em Perdão...»</p>",
+    "<p id=\"p359\">José ouvia-a com os olhos rasos d&#x27;agua.</p>",
+    "<p id=\"p360\">As cotovias cantavam na altura luminosa.</p>",
+    "<p id=\"p361\">Longe, sob a fulguração do sol, resplandeciam os muros de Bethleem, entre outeiros.</p>",
+    "<h2 id=\"p362\">O campo de Booz</h2>",
+    "<p id=\"p363\">Á hora cálida, abafada em que as folhas dormem e as ribeiras murmuram de leve, vagarosas, remansando-se sob as quietas sombras, e toda aza encolhe-se entre os ramos mais densos, e todo reptil encova-se na terra mais humida, deram os dois num campo de farta seara onde alumiavam foices e moças juntavam gavellas, cantando, emquanto os homens ceifavam assustando as cotovias que tinham os seus ninhos rentes do chão, na raiz do trigal.</p>",
+    "<p id=\"p364\">Maria, com o manto sobre a cabeça, enlevada naquella messe de ouro e na alegria ruidosa do trabalho, ouvia as vozes que se cruzavam subindo dos trigos altos, onde os seareiros desappareciam, como se fôsse o proprio campo que cantasse o louvor do sol.</p>",
+    "<p id=\"p365\">Ia tão entretida que não viu José adiantar-se, direito a uma palhoça onde um velho jazia, sentado ante um monte de vergas, tecendo um alcofe e cantando.</p>",
+    "<p id=\"p366\">Aligeirou os passos e alcançou o esposo justamente quando elle saudava o ancião.</p>",
+    "<p id=\"p367\">—Dizei-me a quem pertence este campo tão rico e cheio de tanta alegria?</p>",
+    "<p id=\"p368\">—A Obed, segundo deste nome, descendente de Booz, o semeador.</p>",
+    "<p id=\"p369\">—Foi, então, nesta terra que a moabita achou agasalho junto do homem bom, que a amou?</p>",
+    "<p id=\"p370\">—Sim, foi aqui. Esta é a leira de Ephracta, a mais fertil entre as mais abundantes e generosas. Este campo foi o leito nupcial onde se gerou a raça robusta dos reis de Israel.</p>",
+    "<p id=\"p371\">Aqui nasceu David, tronco forte, estirpe augusta de que ha de sahir a Immarcessivel Flor annunciada, cujo perfume encherá as almas de ineffavel ventura. Este é o celleiro de Iaveh. E vós, vindes de longe?</p>",
+    "<p id=\"p372\">—De Nazareth, na Galiléa.</p>",
+    "<p id=\"p373\">—E ides?</p>",
+    "<p id=\"p374\">—A Bethleem. Urge que lá cheguemos antes do pôr do sol.</p>",
+    "<p id=\"p375\">—Tendes tempo. Sentai-vos um momento, é a hora da refeição. O que tenho dá para repartir comvosco. A vossa companheira, esposa ou filha, vem fatigada; que descance um instante á sombra, gosando a sesta. Entrareis na cidade com a fresca da tarde.</p>",
+    "<p id=\"p376\">Aceitaram os peregrinos o convite hospitaleiro: sentaram-se e comeram do pão molhado em mel e beberam pelo mesmo tarro o leite cheiroso.</p>",
+    "<p id=\"p377\">Ficaram os dois velhos conversando e Maria, encostando-se aos feixes de trigo, cobriu o rosto com o manto e adormeceu.</p>",
+    "<p id=\"p378\">As moças cantavam na eira levantando medas de ouro e, sob o sol escaldante, no alto ceu azul, as cotovias voavam e os seus gritos abrandavam-se na distancia, esmoreciam perdidamente.</p>",
+    "<h2 id=\"p379\">Na estrada de Bethleem</h2>",
+    "<p id=\"p380\">Frio e pallido, esfumado em brumas, o crepusculo baixava na tristeza da tarde silenciosa.</p>",
+    "<p id=\"p381\">No remonte dos cerros pedregosos, hirtas palmeiras immoveis pareciam gravadas, em negro, no fundo dourado do occaso. Aves esvoaçavam caladas.</p>",
+    "<p id=\"p382\">Docemente, com um tremulo murmurio, fluiam pelos canaes de rega as aguas levadias, e as vozes soturnas dos bois soltos, errando, de vagar, no campo restolhado, soavam como gemidos.</p>",
+    "<p id=\"p383\">Os peregrinos seguiam uma vereda suave, entre debruns de anemonas.</p>",
+    "<p id=\"p384\">Maria parava de instante a instante, arfando.</p>",
+    "<p id=\"p385\">Amollecida, alquebrada, olhava com desanimo os outeiros ainda longinquos e suspirava, sem atrever-se a dizer ao esposo o seu cançaço.</p>",
+    "<p id=\"p386\">José, porém, notou-lhe a lentidão dos passos e, amparando-a, animou-a carinhoso:</p>",
+    "<p id=\"p387\">—Estamos a chegar. Lá apparecem as casas de Bethleem; as luzes brilham por entre as arvores. Mais um momento e teremos repouso em alguma estalagem.</p>",
+    "<p id=\"p388\">Ella parou, ficou a olhar o ceu nublado como a implorar alento para chegar ao termo da viagem.</p>",
+    "<p id=\"p389\">—É um peso que me curva, murmurou em voz sumida. Sinto-me tão fraca que não sei se poderei acompanhar-vos até as collinas de além. Toda eu esmoreço. O meu desejo é deixar-me ficar no caminho, deitada nas hervas, e dormir um somno grande.</p>",
+    "<p id=\"p390\">Nunca me pesou tanto o corpo, o proprio espirito pesa-me, tão carregado está de medo e de cuidados sombrios.</p>",
+    "<p id=\"p391\">Que será de mim e d&#x27;Elle ao nascer em tão desabrigados lugares, longe de tudo, á friagem da noite, com este vento que retalha as carnes como um ferro mortal?</p>",
+    "<p id=\"p392\">O chiar de um carro levou-lhes a attenção para o caminho deserto. Uma voz cantava na tristeza da tarde moribunda:</p>",
+    "<p id=\"p393\">Hervas do campo florido,<br/> Que aroma! Que trescalar!<br/> Bem se vê que o seu vestido<br/> Andou por vós a roçar.</p>",
+    "<p id=\"p394\">Outeiro em flor, o teu vello,<br/> Verde e fino, ao meu ciume<br/> Confessa que o seu cabello<br/> Deixou nelle o seu perfume.</p>",
+    "<p id=\"p395\">O carro appareceu acogulado de trigo, rinchando, ao passo moroso dos bois que traziam os cornos floridos de acacias.</p>",
+    "<p id=\"p396\">José dirigiu-se ao carreiro, robusto moço, e pediu-lhe passagem para Maria, mostrando-a, prostrada e languida, entre o rosmaninho cheiroso.</p>",
+    "<p id=\"p397\">O moço accedeu e os dois ajudaram a Virgem a subir, fizeram-lhe lugar macio sobre as paveias louras e os bois arrancaram.</p>",
+    "<p id=\"p398\">E caminhando, José ia enlevado na esposa e o carreiro, d&#x27;aguilhada ao hombro, olhos fitos no ceu, insistia na egloga:</p>",
+    "<p id=\"p399\">Hervas do campo florido,<br/> Que aroma! Que trescalar<br/> Bem se vê que o seu vestido<br/> Andou por vós a roçar.</p>",
+    "<h2 id=\"p400\">Na caverna</h2>",
+    "<p id=\"p401\">Diante de uma trilha que se perdia no arvoredo deteve-se o carreiro e disse:</p>",
+    "<p id=\"p402\">—Aqui me despeço, este é o meu rumo. A estrada em que estais, direita e facil, guia-vos a Bethleem. Seja o Senhor comvosco.</p>",
+    "<p id=\"p403\">Sem esforço José tomou a Virgem nos braços, pousou-a na terra, agradecendo ao moço a gentileza de a haver recebido no seu carro. E elle, galantemente, respondeu:</p>",
+    "<p id=\"p404\">—Trouxe a flor viva no trigal ceifado, e, com tão geitosa resposta, despediu-se e foi-se, aguilhada ao hombro, de vagar, á frente dos bois, cantando, em voz apaixonada, os louvores do seu amor mimoso.</p>",
+    "<p id=\"p405\">Os dois caminharam alguns passos, Maria amparada ao esposo, lenta, tolhida de soffrimento; mas não poude ir além da caverna e deteve-se.</p>",
+    "<p id=\"p406\">O aspero interior do antro tingia-se de laivos rubros, ao tremulo flammejar d&#x27;uma fogueira junto á qual um velho pastor, as mãos estendidas ao lume, cantarolava baixinho.</p>",
+    "<p id=\"p407\">Ovelhas ondulavam na sombra.</p>",
+    "<p id=\"p408\">Logo á entrada, na anfractuosidade da rocha, havia uma mangedoura. Um jumento dormitava e, junto delle, ruminando, jazia deitada uma vacca com o seu novilho.</p>",
+    "<p id=\"p409\">Disse José a Maria:</p>",
+    "<p id=\"p410\">—Firma-te a mim e vamos devagarinho. Havemos de achar aposento em alguma estalagem. Ella sorriu docemente, resignada, mas os seus olhos meigos foram para a caverna.</p>",
+    "<p id=\"p411\">O patriarcha, apiedado, adiantou-se e falou ao pastor.</p>",
+    "<p id=\"p412\">—Seja o Senhor comvosco!</p>",
+    "<p id=\"p413\">—Seja bemvindo quem chega e assim annuncia-se ao humilde.</p>",
+    "<p id=\"p414\">—Hospede na terra venho de longe e commigo, em estado que não consente esforço, trago a minha esposa, que aqui vedes. Se permittirdes que ella fique um momento comvosco emquanto procuro hospedagem, sempre o meu coração vos ha de louvar.</p>",
+    "<p id=\"p415\">O velho pastor, idoso, de fartas barbas amarellecidas, longos cabellos espalhados pelos hombros, que um melóte cobria, soergueu-se e falou:</p>",
+    "<p id=\"p416\">—A caverna não tem porta, ainda é mais franca que os templos. Entrai e abeirai-vos do lume, que a noite começa a esfriar.</p>",
+    "<p id=\"p417\">—Ella fica, eu sigo pela pousada. Maria, timida, entrou. Logo o pastor acamou as palhas, alargando um leito fofo e, vendo-a recostar-se, voltou ao seu lume e ao canto com que se entretinha.</p>",
+    "<p id=\"p418\">E o patriarcha partiu.</p>",
+    "<p id=\"p419\">Ainda que não conhecesse a cidade, tanta era a gente que se movia nas ruas, que não lhe foi difficil, perguntando, encaminhar-se a uma estalagem.</p>",
+    "<p id=\"p420\">Logo á entrada, sob o vasto alpendre, viu altas pilhas de fardos e, em torno, estendidos em pelles, mercadores e recoveiros.</p>",
+    "<p id=\"p421\">O hospede, mostrando-lhe o transbordo da casa, disse:</p>",
+    "<p id=\"p422\">—São homens que se aboletam ao relento, por falta de commodos. Difficilmente encontrareis quem vos receba, porque as festas attrahiram grande mó de estrangeiros e as feiras trazem das cercanias todos os lavradores. Guie-vos o Senhor. E José proseguiu.</p>",
+    "<p id=\"p423\">Nas viellas e alfurjas havia turbas cantando e bailando em volta de fogueiras.</p>",
+    "<p id=\"p424\">Debalde o ancião entrava nas estalagens; as proprias choupanas recebiam hospedes e, pelas collinas, entre fogos, clareavam tendas. Errou até tarde sem exito.</p>",
+    "<p id=\"p425\">Já o silencio annunciava hora alta quando, quebrado de fadiga, retrocedeu pelas betesgas desertas, ao latido dos cães errantes, em rumo á caverna.</p>",
+    "<p id=\"p426\">Avistou-a de longe, alumiada por um clarão de luar, e, como levantasse os olhos demandando o astro, deu com um anjo deslumbrante que, abrindo azas largas, diaphanas, feitas como de nevoa e luz, ia e vinha no espaço, rondando a noite.</p>",
+    "<p id=\"p427\">Entrou. O velho pastor velava diante das brazas vividas e, entre ovelhas, sobre a palha loura, a Virgem dormia serena.</p>",
+    "<h2 id=\"p428\">Natal</h2>",
+    "<p id=\"p429\">O esplendor é mais impenetravel que a treva e foi uma muralha fulgurante que encobriu Maria quando se realisou a prophecia do Bem.</p>",
+    "<p id=\"p430\">Na hora em que os gallos cantaram a primeira vez subito clarão resplandeceu no fundo da caverna. A luz foi tanta, tão intensa que atravessou o somno em que jaziam o patriarcha e o pastor.</p>",
+    "<p id=\"p431\">José soergueu-se d&#x27;impeto, firmando-se nas mãos, offuscado pela claridade vivida que irradiava em stalactites de um brilho augusto, mudando em rutilos diamantes todas as pedras brutas e fazendo do aspero sólo, eriçado em pedrouços, uma área esplendida como se fosse embutida de gemmas lapidadas.</p>",
+    "<p id=\"p432\">O pastor, attonito, deslumbrado, arrastava-se tacteando e a caverna, a mais e mais aclarada, parecia toda uma chamma alva como se um luar maravilhoso a enchesse magnificamente.</p>",
+    "<p id=\"p433\">Os dois homens, atordoados, não falavam—estendiam as mãos e os seus dedos chammejavam como raios d&#x27;astros e da luminosidade desprendia-se um perfume, novo na terra, aroma celestial que enlevava como um encantamento.</p>",
+    "<p id=\"p434\">Além da caverna a noite negrejava calada e erma de estrellas. Poude o pastor arrastar-se até o limiar e o seu corpo, esgueirando-se, refulgia como o de uma salamandra.</p>",
+    "<p id=\"p435\">Tremulo, chegou á entrada, respirando, a largos sorvos, o ar frio que vinha dos outeiros. Levantou o olhar e recuou espavorido.</p>",
+    "<p id=\"p436\">Escada altissima, de scintillantes degraus, ligava o cimo do outeiro ao ceu aberto em radiante pórtico e anjos desciam, tantos que pareciam uma catadupa que se despenhava espumejando iriada de sol, com scintillações de pedrarias.</p>",
+    "<p id=\"p437\">Não poude olhar e, rojando-se, com a face na terra, ouvia o murmurio das azas.</p>",
+    "<p id=\"p438\">Não disse palavra, immovel, tolhido de assombro, sentindo a transfiguração da noite.</p>",
+    "<p id=\"p439\">José conseguiu levantar-se e caminhou lentamente atravez do esplendor.</p>",
+    "<p id=\"p440\">Maria appareceu-lhe entre as mansas ovelhas que, reunidas, bafejavam as palhas onde um pequenino infante, as mãosinhas na boca, os olhos candidos abertos, parecia contemplar a Virgem que sobre Elle inclinava-se.</p>",
+    "<p id=\"p441\">Olhou-a, fitou no tenro corpo os olhos e viu que o cercavam tres figuras de incomparavel belleza.</p>",
+    "<p id=\"p442\">Uma, as mãos diaphanas cruzadas sobre o peito, os olhos baixos, concentrada, rezava. Outra, d&#x27;olhos enlevados, com uma palma verde na mão debil, sorria. A terceira, de joelhos, aquecia com o halito, envolvendo-o nos seus longos cabellos louros, o corpo recem-nado.</p>",
+    "<p id=\"p443\">Por onde teriam entrado os tres seres? Que anjos seriam? Não os poude reconhecer o patriarcha, mas chegando-se á Virgem tomou-lhe a mão e beijou-a.</p>",
+    "<p id=\"p444\">Ella mostrou-lhe o Filho com uma ternura tão meiga que o sorriso não poude por si só exprimil-a e lagrimas correram.</p>",
+    "<p id=\"p445\">Assim deram os olhos, d&#x27;uma só vez, todos os seus thesouros: o brilho do olhar e os diamantes da meiguice, essa humildade do amor.</p>",
+    "<p id=\"p446\">Pouco a pouco foi-se a luz extinguindo, a sombra retomou a caverna.</p>",
+    "<p id=\"p447\">As Virgens desappareceram e Maria, acolhendo o pequenino nos braços, chegou-o ao collo, aqueceu-o, afagou-o.</p>",
+    "<p id=\"p448\">Foi mãi antes de ser serva. Só depois de o beijar estremecidamente ouviu as vozes que atroavam a noite:</p>",
+    "<p id=\"p449\">«Gloria a Deus nas Alturas, Paz aos homens na terra de bôa vontade.»</p>",
+    "<p id=\"p450\">Occorreram-lhe as palavras do anjo. Lembrou-se, então, que o Sêr nascido do seu seio era o Deus da Promessa.</p>",
+    "<p id=\"p451\">Deitou-o delicadamente nas palhas e ajoelhou-se adorando-o.</p>",
+    "<p id=\"p452\">José, afastado do grupo, prestava culto á Virgem e ao Infante e o ceu, pela voz dos Espiritos eleitos, saudava o Natal messianico, apregoando a vinda do Filho do Homem, portador da Piedade.</p>",
+    "<p id=\"p453\">Ergueu-se o pastor, olhou o ceu e, ouvindo os anjos, sahiu a correr bradando inspiradamente a Bôa Nova.</p>",
+    "<p id=\"p454\">E os gallos puzeram-se a cantar annunciando a maior e a mais bella madrugada do mundo.</p>",
+    "<h2 id=\"p455\">As tres virgens</h2>",
+    "<p id=\"p456\">Quando o Menino adormeceu José, aproximando-se de Maria, perguntou-lhe baixinho: «Se vira as tres virgens que cercavam o Infante ungindo-o de luz?» A Immaculada respondeu no mesmo tom discreto:</p>",
+    "<p id=\"p457\">—Logo que sahiu do somno, ainda antes de vêr meu filho, dei com ellas, immoveis, aclarando toda a caverna, de joelhos em torno do Recem-nascido.</p>",
+    "<p id=\"p458\">Não falavam. Não sei quem são.</p>",
+    "<p id=\"p459\">Desappareceram de repente como as estrellas desapparecem.</p>",
+    "<p id=\"p460\">—Seriam anjos? Uma serena voz, sahindo das pedras, falou no silencio:</p>",
+    "<p id=\"p461\">—A primeira é toda a Crença do Homem: é a Virtude que leva a Alma á presença do Altissimo.</p>",
+    "<p id=\"p462\">Antes da vinda do Messias era a nevoa indecisa que resplandecia e obumbrava-se; agora é a Luz pura e perenne, a luz viva que guia ao Paraiso atravez de todos os abrolhos, por meio dos mais árduos soffrimentos, vencendo as mais perversas tentações, sempre direita, inflexivel e segura. É a Fé.</p>",
+    "<p id=\"p463\">O seu olhar não se desvia, a sua linguagem é a prece, a sua confiança é Deus. É a mais forte das tres. A segunda é uma consoladora. Parece um reflexo da primeira: É a Esperança.</p>",
+    "<p id=\"p464\">Veste-se de illusões, recama-se de sonhos para distrahir a Alma, livrando-a do desespero. É como o ramo verde que se inclina á borda dos abysmos. É a divina miragem que, atravez das agruras da vida, reanima o coração combalido, creando perspectivas venturosas.</p>",
+    "<p id=\"p465\">Só, é uma encantadora que vive a inventar maravilhas, ligada á Fé é a precursora que desbrava o caminho para a travessia da alma.</p>",
+    "<p id=\"p466\">Sem ella a miseria seria um flagello, a dôr seria intoleravel. É uma força feita de sonho. Isolada é a fantasia.</p>",
+    "<p id=\"p467\">A terceira é o Amor, é a lagrima que se converte em misericordia, é a bondade omnipotente, a meiguice que salva, a resignação que remitte, a paciencia que conforta, a lan que agasalha, o linho que estanca o sangue, o lume que aquece.</p>",
+    "<p id=\"p468\">É o conjuncto amoroso de todas as beneficencias—a Caridade.</p>",
+    "<p id=\"p469\">São as tres irmans que acompanham o Messias.</p>",
+    "<p id=\"p470\">Elle tomou-as ao paganismo e converteu-as transmittindo-lhes a sua essencia.</p>",
+    "<p id=\"p471\">Eram as Karites, são as Virtudes. Fôram as Graças, são as beneficiadoras.</p>",
+    "<p id=\"p472\">Com ellas Jesus fará a redempção do Homem.</p>",
+    "<p id=\"p473\">Para combater o mal, podendo trazer as legiões adamantinas, trouxe as humildades.</p>",
+    "<p id=\"p474\">Calou-se a voz e os dois olharam-se maravilhados.</p>",
+    "<p id=\"p475\">—Não ouviste falar?</p>",
+    "<p id=\"p476\">—Sim, meu senhor, falaram. As ovelhas estavam de pé e olhavam, como se tambem procurassem o mysterioso, interlocutor.</p>",
+    "<p id=\"p477\">Mas o Menino agitou-se no leito palhiço, estendeu os bracinhos e chorou.</p>",
+    "<p id=\"p478\">Presto, Maria tomou-o ao collo, aconchegou-o cobrindo-o com o manto.</p>",
+    "<p id=\"p479\">—Deve ser frio, disse José.</p>",
+    "<p id=\"p480\">—Fome, talvez, disse Maria, anciosa por dar o peito farto ao pequenino Filho.</p>",
+    "<h2 id=\"p481\">O primeiro leite</h2>",
+    "<p id=\"p482\">Á primeira sucção da boca da criança Maria estremeceu, sentindo uma dôr aguda, como se um punhal lhe houvesse atravessado o seio. Longe, porém, de fugir com o peito dolorido, inclinou o busto, dando-se toda ao sublime martyrio, com a alma a brilhar nos olhos que a dôr orvalhara de lagrimas.</p>",
+    "<p id=\"p483\">Ávido, o infante sugava, cavando as bochechas e o leite, afluindo, rasgava passagens como a torrente que se despenha da altura vincando a terra e arrastando o que se lhe antolha á levada.</p>",
+    "<p id=\"p484\">O Divino alimentava-se do soffrimento humano e naquellas opalinas gottas de leite—sangue e agua fundidos em candura—o ceu commungava na terra.</p>",
+    "<p id=\"p485\">A Carne mortal nutria o Espirito Perenne, o ephemero transfundia-se no Eterno: as duas collinas alvas tocavam o Infinito, que era a boca de Jesus, de onde deviam jorrar, em caudaes, as leis santas, os sabios julgamentos, a benção e o perdão.</p>",
+    "<p id=\"p486\">A Virgem sorria e o seu collo turgido ondulava de ventura, em quanto o patriarcha, ajoelhado, contemplava o grupo, aureolado pelo clarão da fogueira, cuja chamma resurgira ao sopro da brisa nocturna.</p>",
+    "<p id=\"p487\">Fóra resoavam canticos; vozes, sons de harpas enchiam o espaço.</p>",
+    "<p id=\"p488\">Por vezes um clarão relampejava diante da gruta á esplendida passagem rapida de um anjo.</p>",
+    "<p id=\"p489\">Maria, inclinada sobre o Filho, só a elle sentia, ouvindo apenas o lento gorgulhar do leite que elle sugava soffrego.</p>",
+    "<p id=\"p490\">Todo o mundo ali estava nos seus braços: a terra com os seus vergeis floridos, o ceu com as suas estrellas fulgidas.</p>",
+    "<p id=\"p491\">Que lhe importava a aurora se na pennugem loura que seus dedos afagavam na cabecinha do filho, ella via o esplendor maior que podem contemplar olhos de mãi!</p>",
+    "<p id=\"p492\">Que lhe importavam os anjos se, no fundo luminoso das pupillas da criança, via dois pequeninos seraphins alegres?</p>",
+    "<p id=\"p493\">Que lhe importava a immensa alegria universal, se o seu coração transbordava de felicidade com aquelle amor!</p>",
+    "<p id=\"p494\">Levantou-se um alarido fóra, na estrada obscura. José sahiu ao limiar.</p>",
+    "<p id=\"p495\">Um bando de homens corria em tropel em direcção ao abrigo agreste. Á frente delles, voando e alumiando-lhes o caminho com o esplendor das azas, um anjo estendia o braço mostrando a caverna. Outros cruzavam longe, em enxames claros.</p>",
+    "<p id=\"p496\">No cimo dos cerros grupos resplandeciam.</p>",
+    "<p id=\"p497\">Subito uma grita atroou o silencio:</p>",
+    "<p id=\"p498\">«Hosannah! Hosannah!»</p>",
+    "<p id=\"p499\">O pequeno adormeceu docemente com a boca collada ao peito materno. Maria beijou-o e, inclinada, quedou em enlevo.</p>",
+    "<p id=\"p500\">«Hosannah! Hosannah!»</p>",
+    "<p id=\"p501\">bradavam fora. Ella sobresaltou-se e, chamando o esposo, perguntou:</p>",
+    "<p id=\"p502\">—Quem clama assim, meu senhor?</p>",
+    "<p id=\"p503\">—Pastores. Guia-os um anjo. Vêm adorar o Infante. E ella, cuidadosa:</p>",
+    "<p id=\"p504\">—Comtanto que o não despertem... E aconchegou-o ao collo agasalhando-o junto do coração.</p>",
+    "<h2 id=\"p505\">Adoração dos pastores</h2>",
+    "<p id=\"p506\">Tumultuosamente os pastores chegaram á caverna e o velho, dono do rebanho, que acolhera o casal no seu tugurio, adiantou-se ao grupo e falou ao patriarcha:</p>",
+    "<p id=\"p507\">—Deixai-nos vêr e adorar o Deus vivo. Já o tinha por tal e quando sahi para a noite, com os olhos offuscados, fui bradando no silencio a Bôa Nova.</p>",
+    "<p id=\"p508\">Os homens que dormiam nas choças, as ovelhas que se apertavam nos apriscos, as mesmas arvores sem folhas, as mesmas pedras sem vida estremeceram á minha voz pregoeira.</p>",
+    "<p id=\"p509\">Eu levava na boca uma palavra que estrondava. O que eu dizia aos que me ficavam perto retumbava como o som da buzina que vai de quebrada em quebrada ou como o trovão tempestuoso que se ouve em todos os pontos: na planicie e no valle, na montanha e na furna.</p>",
+    "<p id=\"p510\">De mim sahia a annunciação e, certo, a minha palavra ainda vai pelos ares viva, levando ás póvoas mais remotas a venturosa noticia.</p>",
+    "<p id=\"p511\">O que eu dizia na terra anjos repetiam nos ares. Os espiritos celestiaes fizeram-se meus echos e ainda clamam batendo as azas, tangendo lyras que sôam docemente.</p>",
+    "<p id=\"p512\">Não havia uma estrella e todas agora reluzem; astros nunca vistos brilham no fundo ceu.</p>",
+    "<p id=\"p513\">Não havia folha em ramo e as arvores estão todas cobertas e cantam festivamente passarinhos nas montas.</p>",
+    "<p id=\"p514\">O outono vestiu-se com as galas da Primavera.</p>",
+    "<p id=\"p515\">Só um Deus faria prodigios taes.</p>",
+    "<p id=\"p516\">Deixai-nos vêr e adorar o Deus vivo.</p>",
+    "<p id=\"p517\">Os pastores brandiram os cajados bradando, de novo:</p>",
+    "<p id=\"p518\">«Hosannah! Hosannah!»</p>",
+    "<p id=\"p519\">E, como José se afastasse dando-lhes passagem, precipitaram-se tumultuosamente e, ajoelhando-se, adoraram o Divino Infante.</p>",
+    "<p id=\"p520\">Todos levavam dádivas campestres: este um anho, de vello fino, a boca rescendendo a leite; outro um casal de rolas; esse, um favo de mel, aquelle uma lan sedosa e, cada qual, offertando o seu presente, pedia, em oração intima, a graça do Menino Deus.</p>",
+    "<p id=\"p521\">Maria olhava receiosa aquelles homens rudes que cercavam seu Filho. Como eram muitos os mais velhos levantavam nos braços os pequenos para que vissem o Recem-nado e diziam-lhes: «Pede!»</p>",
+    "<p id=\"p522\">As crianças, sorrindo, pediam pelo gado e pelas fontes: que ovelha alguma morresse, que nunca as aguas seccassem.</p>",
+    "<p id=\"p523\">Um pequenito, sentado no hombro de um agigantado pegureiro, olhava pensativo e calado.</p>",
+    "<p id=\"p524\">«Pede!» disse-lhe o homem.</p>",
+    "<p id=\"p525\">—Se Elle fosse Deus... murmurou a criança, e uma lagrima rolou dos lindos olhos infantis. Os outros adoravam e, no silencio, ouvia-se apenas, de quando em quando, um timido balido.</p>",
+    "<p id=\"p526\">Repentina, triumphante, uma voz bradou á entrada da caverna:</p>",
+    "<p id=\"p527\">—Gloria a Deus Salvador! O pastorinho estremeceu no hombro do pegureiro, voltou a cabeça e viu uma andrajosa mulher livida, macilenta, que estendia os braços magros procurando abrir passagem na multidão reverente.</p>",
+    "<p id=\"p528\">Reconheceu-a e, desprendendo-se dos braços que o mantinham, correu ao seu encontro e, lançando-lhe os braços á cinta, disse commovido:</p>",
+    "<p id=\"p529\">—Fui eu, mãi, que Lhe pedi. É Deus! Entra e adora-o. Dorme nas palhas.</p>",
+    "<p id=\"p530\">Os pastores, reconhecendo a entrevada que vivia a gemer, encolhida num estrame, recuaram pasmados e ella, tremendo como se estivesse de pé sobre uma lapide de neve, perguntou ao filho que a contemplava:</p>",
+    "<p id=\"p531\">—E tu, tão pobresinho! que lhe deste, meu filho?</p>",
+    "<p id=\"p532\">—Uma lagrima, minha mãi... e foi tudo que lhe pude dar.</p>",
+    "<h2 id=\"p533\">Dôr</h2>",
+    "<p id=\"p534\">Tomando a urna, ao clarear d&#x27;alva, quando o velho pastor sahia com o rebanho, José acompanhou-o para que elle o guiasse á fonte.</p>",
+    "<p id=\"p535\">Logo que os dois homens desappareceram as hervas que ourelavam a caverna cresceram prodigiosamente, emmaranhando-se em tapigo que encobriu a entrada.</p>",
+    "<p id=\"p536\">A Virgem, de instante a instante, abria os olhos e, soerguendo-se, ficava em extase contemplando o Filho, cujo halito débil cheirava docemente a leite.</p>",
+    "<p id=\"p537\">Posto que apenas tivesse horas já ella lhe havia descoberto todos os encantos e se lh&#x27;o arrebatassem dos braços, confundindo-o com mil crianças, reconhecel-o-ia sem trabalho, tanto o tinha nos olhos e no coração gravado.</p>",
+    "<p id=\"p538\">Olhava-o quando o sentiu mover-se, contorcendo-se. Num tremor de sobresalto enrijou os bracinhos, bateu as palhas com os pés rosados e rompeu num choro forte que repercutia no interior como se as pedras chorassem com elle, commovidas.</p>",
+    "<p id=\"p539\">Tomou-o Maria ao collo, acalentando-o ao calor do seio. Falava-lhe com ternura, interrogava-o, chamava-o e, sem poder allivial-o, poz-se a chorar afflicta e, sobre a divina face as suas lagrimas cahiam gotta a gotta como o orvalho cahe das folhas sacudidas pelo vento.</p>",
+    "<p id=\"p540\">Ai! d&#x27;ella, como se julgava culpada e infeliz vendo soffrer o pequenino amor, tão novo, tão innocente, tão sem culpa e já supportando as torturas herdadas da carne.</p>",
+    "<p id=\"p541\">Começava a Divindade a visitar o soffrimento: a peregrinação de Deus atravez da Agonia annunciava-se pelo primeiro choro.</p>",
+    "<p id=\"p542\">Elle havia de conhecer todas as Dôres, todas as Angustias para poder julgal-as alliviando o Homem, cuja redempção trazia.</p>",
+    "<p id=\"p543\">Tenro, mal pousado na vida, já estrebuchava doridamente. E começava apenas—era a iniciação.</p>",
+    "<p id=\"p544\">Outros maiores tormentos formavam a phalange suppliciante, a alameda tragica da existencia, onde a alegria é como o nimbo solar que passa difficilmente por entre as frondes compactas.</p>",
+    "<p id=\"p545\">Que fazer? Deu-lhe o peito. Poz-se o Infante a mamar vagindo, estremecendo e ella, relanceando em torno os olhos humidos e afflictos, implorava o mysterio.</p>",
+    "<p id=\"p546\">Tudo era silencio em volta, ninguem que a soccorresse. E os anjos? Já haviam regressado ao ceu.</p>",
+    "<p id=\"p547\">O Infante ficara entregue ao seu piedoso voto. Deus entrava desacompanhado no mundo, ser como os demais seres, homem como os outros homens, integrando-se na Humanidade.</p>",
+    "<p id=\"p548\">Só lhe valeram os carinhos de Maria: o calor do collo, o enlace amoroso dos braços, os beijos repetidos foram, pouco a pouco, alliviando-o e, de novo, adormeceu tranquillo, não mais sobre a palha loura, mas aconchegado ao seio, ninado pelas palpitações do coração materno.</p>",
+    "<h2 id=\"p549\">Receio</h2>",
+    "<p id=\"p550\">Fino raio de sol insinuando-se na caverna pousou na palha abrindo um aro de ouro em torno da cabeça do Infante adormecido.</p>",
+    "<p id=\"p551\">Todas as aves chilreavam, garrulas moças passavam na estrada; ás vezes eram récuas de dromedarios desfilando em ruidoso atropello.</p>",
+    "<p id=\"p552\">Maria prestava attenção ao rumor, receiando pelo Filho. Tomou-o muito ao seio e, quasi de rastos, aprofundou-se na sombra escondendo o seu thesouro com amorosa avareza.</p>",
+    "<p id=\"p553\">Tão lindo! quem o não desejaria! E se um d&#x27;aquelles homens, descobrindo-o, investisse para arrebatal-o, quem o defenderia?</p>",
+    "<p id=\"p554\">Na treva ficava a coberto de todos os olhares.</p>",
+    "<p id=\"p555\">No fundo da caverna lentejava tristemente uma mina e a cada gotta do estellicidio respondia um som lacrimoso.</p>",
+    "<p id=\"p556\">O ar era frio e humido, as paredes luziam lutulentas e, fóra, o sol brilhava, alegre e tepido, em fitas, em nimbos de ouro, lampejando nas arestas agudas da abobada escabrosa.</p>",
+    "<p id=\"p557\">Quando José reappareceu—a herva da entrada subitamente esmarriu—vendo deserta a palha, estacou, olhando espantado, com apprehensões de desgraça.</p>",
+    "<p id=\"p558\">Que seria feito delles? Caminhou alguns passos. O coração batia-lhe, tremia-lhe a urna ao hombro. Maria, reconhecendo-o, falou do seu esconderijo:</p>",
+    "<p id=\"p559\">—Aqui, meu senhor. O patriarcha adiantou-se e, sentindo a friagem do sitio, ouvindo o triste gottejar na lage, perguntou:</p>",
+    "<p id=\"p560\">—Porque buscaste tão obscura jazida onde o ar regela e a luz não chega? Lá fóra ha um calor macio e sente-se o aroma das hervas vivas, ouvem-se as vozes alegres. Aqui ha o silencio e a melancolica espessidão dos tumulos.</p>",
+    "<p id=\"p561\">—Eu estava só, meu senhor e o coração, dantes tão animoso, é agora tão timido que eu viveria, de boa mente, num subterraneo só para que olhos maus não fitassem meu filho nem o invejassem adoentando-o.</p>",
+    "<p id=\"p562\">Não sei que voz me fala dentro do coração pedindo-me que o defenda. Ouço-a a todo instante.</p>",
+    "<p id=\"p563\">Dizem-me os anjos que Elle é Deus... Não me passaram despercebidos os prodigios da noite: tudo vi, tudo ouvi, mas minh&#x27;alma ordena-me que o resguarde, que o não perca de vista, que sempre o traga acautelado, talvez porque é pequenino e fraco.</p>",
+    "<p id=\"p564\">Não sei se pecco com a presumpção de defender quem é omnipotente, mas como hei de lutar contra mim?</p>",
+    "<p id=\"p565\">—Mas se o ceu nos diz e prova que Elle é o Filho de Deus porque has de receiar os homens?</p>",
+    "<p id=\"p566\">—É o coração que receia.</p>",
+    "<p id=\"p567\">—E entre o que diz o coração e o que affirmam os anjos hesitas, Maria?</p>",
+    "<p id=\"p568\">—Senhor, os anjos falam pelo Ceu, o coração fala pelo meu amor. Se Deus acha-me rebelde, curvo-me ao seu castigo.</p>",
+    "<p id=\"p569\">E, humildemente, ajoelhou-se ante o berço.</p>",
+    "<p id=\"p570\">Jesus, abrindo os olhos claros, profundos, fitou-os nella e, como se lhe quizesse responder, sorriu.</p>",
+    "<h2 id=\"p571\">O somno</h2>",
+    "<p id=\"p572\">Maria mal humedeceu os labios á borda do tarro de leite de ovelha que o pastor ordenhara antes de partir. Cuidados traziam-na apprehensiva. Se o filho estremecia sobresaltava-se-lhe o coração, se o via immovel, dormindo, temia que houvesse morrido e logo, anciosamente, afagando-o, chamando-o, despertava-o.</p>",
+    "<p id=\"p573\">—Deixa-o dormir, disse-lhe o patriarcha, o somno é necessario á vida, é a sombra em que a alma repousa.</p>",
+    "<p id=\"p574\">O espirito das crianças refugia-se no somno como o dos velhinhos—o primeiro porque d&#x27;elle sahiu e ainda o tem por ninho; o segundo porque o procura como abrigo. Não o despertes, deixa-o dormir.</p>",
+    "<p id=\"p575\">—É que me parece estar morto. Não faz o mais leve movimento e, quando elle assim fica, meu coração pára retransido.</p>",
+    "<p id=\"p576\">—É a serenidade. Só o somno dos maus transmitte ao corpo a convulsão do pesadello.</p>",
+    "<p id=\"p577\">O somno é uma visita á morte: os innocentes fazem-na sorrindo, os peccadores fazem-na espavoridos.</p>",
+    "<p id=\"p578\">Não receies que Elle passe tão cedo á Eternidade de onde veiu. Ainda que não trouxesse a missão que o fez baixar ao mundo, fosse Elle tão da terra como o filho da zagala dos montes, não o deverias tirar do repouso.</p>",
+    "<p id=\"p579\">Não desenterras a semente por não a veres á flor do solo, deixas que ella venha a flux e rebente, abra o renovo e cresça.</p>",
+    "<p id=\"p580\">O somno é uma incubação. Porque não sonha? porque não tem impressões. O sonho é como um reflexo em que ha echo, é a reproducção confusa da vida com a repercução indistincta das vozes e dos ruidos.</p>",
+    "<p id=\"p581\">Ha quem veja presagios no sonho como o nómade vê realidades na miragem.</p>",
+    "<p id=\"p582\">Com que ha de sonhar quem não tem consciencia da vida? Deixa-o dormir.</p>",
+    "<p id=\"p583\">É á noite que a floresta cresce e a criança é como a arvore.</p>",
+    "<p id=\"p584\">O luar é manso, é uma luz silenciosa de vigilia, uma tunica diaphana sobre a treva—não desperta. As estrellas são meigas porque a noite deve ser tranquilla para que a Natureza descance. Peixa-o dormir.</p>",
+    "<p id=\"p585\">Conserva-te immovel e calada, não perturbes a vida mysteriosa. Demais, Elle é o Eterno. A Morte passa por Elle como a lamina de uma espada por um raio de sol. Deixa-o dormir.</p>",
+    "<p id=\"p586\">Bem sei que o egoismo das mãis chega a insurgir-se contra as leis de Deus; não te insurjas tu, que O geraste. Elle precisa rever a Humanidade entrando na Vida e gozando, sahindo, talvez, pela Morte com soffrimento.</p>",
+    "<p id=\"p587\">—Meu senhor! exclamou a Virgem estendendo as mãos, commovida.</p>",
+    "<p id=\"p588\">—São palavras, Maria. Ai! de mim, quem sou eu para pronunciar oraculos sobre Aquelle que tem o destino da Vida na sua mão direita!</p>",
+    "<p id=\"p589\">São palavras que digo. Deixa-o dormir.</p>",
+    "<h2 id=\"p590\">Palavras de Maria</h2>",
+    "<p id=\"p591\">Como eu agora comprehendo que se viva escravisada a um sorriso!</p>",
+    "<p id=\"p592\">Quando tenho meu filho ao collo, nutrindo-se do meu sangue, que deixa a côr da purpura e veste-se de branco para não macular os labios innocentes, toda a minha vida nelle se concentra.</p>",
+    "<p id=\"p593\">A Felicidade e a Desgraça sentam-se junto de mim, sinto-as no contentamento que me alvoroça e nos presagios estranhos que me occorrem.</p>",
+    "<p id=\"p594\">É preciso ser mãi, ter gerado para conhecer o verdadeiro amor.</p>",
+    "<p id=\"p595\">A alma sahe-me do corpo e fica junto do Infante. Se me arredo um momento sinto-me logo attrahida como por uma pesada corrente que se me prende ao coração. E tanto o contemplo, tanto! que fico com elle dentro dos olhos como quem fita um objecto ao sol e depois o vê em toda parte, ainda na treva mais densa.</p>",
+    "<p id=\"p596\">Dantes, quando as mãis falavam-me de seus filhos, sempre eu as achava exaggeradas nos louvores. Que diriam de mim as que agora me ouvissem!</p>",
+    "<p id=\"p597\">O meu desejo era não ter na boca outras palavras senão estas: «Meu filho!» São as que o coração inspira-me, são as que me agradam ouvir.</p>",
+    "<p id=\"p598\">Ellas fazem um gyro alegre como um casal de passarinhos brincando. Sahem-me dos labios, entram-me pelos ouvidos cantando, circulam o meu coração e tornam á boca.</p>",
+    "<p id=\"p599\">Meu filho! E não ha todo um mundo de amor dentro d&#x27;ellas? Que mais é preciso para a ventura?</p>",
+    "<p id=\"p600\">Quando as suas palpebras descerram-se inclino-me e busco vêr nas suas pupillas—que são agora os meus espelhos—o que ellas contêm.</p>",
+    "<p id=\"p601\">Fico tão perto que ellas só a mim reproduzem.</p>",
+    "<p id=\"p602\">Do mais tenho ciume, nem quero que seus olhos tenham outros habitantes.</p>",
+    "<p id=\"p603\">Quando Elle estremece, tremo. Quando Elle sorri é tão grande a minha alegria que fico num atordoamento desvairado, sem saber que faça, e choro e rio.</p>",
+    "<p id=\"p604\">Ai! de mim quando Elle chora.</p>",
+    "<p id=\"p605\">Não tendes notado que sou agora como uma faminta perdida que não se sacia de alimento?</p>",
+    "<p id=\"p606\">Não é que tenha fome, não; mas penso n&#x27;Elle e, como é preciso que Elle encontre sempre farto o peito em que se nutre, transformo-me em celleiro.</p>",
+    "<p id=\"p607\">Dormir, nem sei se durmo, porque ao mais leve movimento que Elle faça surprehendo-me a mim mesma achando-me a seu lado, agasalhando-o, afagando-o, procurando readormecel-o ou acalentando-o, se chora.</p>",
+    "<p id=\"p608\">Eu não era assim amorosa, meu senhor. Agora que o tenho não parece que vivo no mundo, só d&#x27;Elle me lembro. Onde Elle está ahi é que me apraz viver.</p>",
+    "<p id=\"p609\">O seu berço é um oasis em immenso deserto.</p>",
+    "<p id=\"p610\">Dizeis, ás vezes, que me distraio porque não vos respondo de prompto. Não é distracção, é que a alma está junto d&#x27;Elle—o corpo fica vasio como uma casa fechada cujo dono trabalha na seara.</p>",
+    "<p id=\"p611\">Dissestes uma vez: «As mãis adivinham.» Como conheceis o coração materno!</p>",
+    "<p id=\"p612\">E ha mãis que ficam no mundo quando lhes morre o filho. Como se podem guiar na vida? Como podem caminhar sem arrimo? Como podem vêr sem luz? Como não sossobram no pranto? Eu...</p>",
+    "<p id=\"p613\">—Porque choras, Maria?</p>",
+    "<p id=\"p614\">—Porque sou feliz, meu senhor...</p>",
+    "<h2 id=\"p615\">As duas mãis</h2>",
+    "<p id=\"p616\">Junto a uma velha figueira, que ficava a dois passos da caverna, onde a estrada, bifurcando-se, dava uma sinuosa trilha para os montes e um caminho direito para os campos, sentara-se Maria com Jesus ao collo, gozando o frescor da manhan serena e vendo os pombos revoarem, com rumoroso ruflo d&#x27;azas, passando, repassando em torno.</p>",
+    "<p id=\"p617\">José descera á fonte.</p>",
+    "<p id=\"p618\">Zagalejos passavam soprando frautas e o sol, accendendo as camarinhas do orvalho, fazia da paizagem uma extensa scintillação.</p>",
+    "<p id=\"p619\">A Virgem entretinha-se, enlevada no pequenito que acompanhava a ronda aligera das aves, quando uma pallida mulher, andrajosa e descalça, os cabellos desgrenhados, os olhos fundos, a caveira estalando a pelle secca, appareceu no caminho, tão lenta e com tão alto e angustioso arquejo que foi por elle que Maria sentiu a aproximação da infeliz.</p>",
+    "<p id=\"p620\">Era ainda moça, conservava na miseria um resto de emmurchecida belleza.</p>",
+    "<p id=\"p621\">Os olhos negros ardiam febris como dois carvões em que faiscassem fagulhas; as rosas das faces haviam amarellecido, os labios, reseccados e lividos, estalavam em fendas como golpes.</p>",
+    "<p id=\"p622\">Trazia nos braços, envolta em grosseiras faixas, uma criança que vagia.</p>",
+    "<p id=\"p623\">Diante da Virgem deteve-se. Arrasaram-se-lhe os olhos d&#x27;agua e, parada, tremendo, estendeu a mão magra, a pedir.</p>",
+    "<p id=\"p624\">Maria encarou-a compadecida e, como não possuisse moeda, não respondeu á infeliz, alanceada de pena. E a mulher soluçou:</p>",
+    "<p id=\"p625\">—Não é por mim que peço, é por elle. Tenho-o, desde hontem, ao seio, bebendo sangue—não é um peito que lhe dou, mas uma ferida. A boca do pobresinho está da côr da anemona.</p>",
+    "<p id=\"p626\">Não lamentaria a dôr com que a sua fome me apunhala se o visse saciado, mas o sangue não farta e, ainda que eu lhe não recuse o que me resta de vida, sinto-o enfraquecer a mais e mais.</p>",
+    "<p id=\"p627\">Já não chóra, nem abre os olhos, começa a agonisar, como a planta que o sol mirra na terra adusta.</p>",
+    "<p id=\"p628\">Dai-me o bastante para que elle viva um dia, só emquanto eu viva. Que elle morra depois de mim para que eu o receba na morte.</p>",
+    "<p id=\"p629\">Maria fez lugar junto á figueira para a enferma e, entregando-lhe Jesus, tomou o pequenino moribundo. Poz-lhe na boca o peito turgido e logo o sentiu sugar avidamente.</p>",
+    "<p id=\"p630\">A misera mulher embalava o divino Infante, apertava-O ao collo com medo de que chorasse e interrompesse a esmola que seu filho recebia.</p>",
+    "<p id=\"p631\">Tão enlevada estava vendo o seu penhor mamar que nem sentiu que os seus peitos, junto aos quaes Jesus agasalhava-se, enchiam-se, apojavam-se. E toda ella refazia-se: a carne renovava-se-lhe robusta, voltava-lhe a côr ao rosto.</p>",
+    "<p id=\"p632\">Satisfeita, a criança adormeceu ao collo de Maria e da boquinha entreaberta escorreu, rolou na terra uma gotta de leite, cahindo, como uma pérola, na raiz da figueira.</p>",
+    "<p id=\"p633\">As duas mãis olharam-se caladas por que as crianças dormiam. Trocaram-nas tomando, cada qual, a que lhe pertencia e a miseravel, agradecendo a esmola, foi-se por entre as margaridas do caminho.</p>",
+    "<p id=\"p634\">Perdeu-se no meio das arvores, reappareceu no lançante do cerro.</p>",
+    "<p id=\"p635\">De repente, já no cimo, envolta em luz, estacou derreando a cabeça como para olhar o ceu em pleno e subito, lançando os braços, tombou sobre os joelhos.</p>",
+    "<p id=\"p636\">Dera, sem duvida, pelos peitos cheios.</p>",
+    "<p id=\"p637\">Maria, para seguil-a com o olhar, levantou-se e, como se apoiasse á figueira, uma folha cahiu. Sentindo os dedos humidos mirou-os—estavam molhados de leite.</p>",
+    "<p id=\"p638\">D&#x27;onde proviria? da fina haste da figueira de onde se destacara a folha.</p>",
+    "<p id=\"p639\">A arvore sorvera a gotta de leite que rolara da boca do pobresinho e sempre a verte mostrando-a aos incredulos, mal se lhe arranca uma folha ou se lhe golpeia um galho, como uma prova da misericordia suave.</p>",
+    "<h2 id=\"p640\">A estrella</h2>",
+    "<p id=\"p641\">Ao declinar do sol, quando cessava toda a alegria rural e, quietos, em magotes brancos, os rebanhos desciam das pasturas e o canto das aves morria em estrebilhos tristes, José, á entrada da caverna, as mãos cruzadas sobre o cajado, contemplava o ceu macio, barrado de ouro no occidente, onde os outeiros pareciam arder como altas pyras sobre as quaes flammejasse um lume votivo.</p>",
+    "<p id=\"p642\">Um molle, languido quebranto prostrava a natureza.</p>",
+    "<p id=\"p643\">As arvores espreguiçavam-se em movimentos morosos; raros passaros aligeiravam o vôo atravessando a luz vesperal.</p>",
+    "<p id=\"p644\">Nas quebradas sombrias crescia a voz das aguas borbulhantes, saltando, escachoando de pedra em pedra até fluirem mansas sob as pendidas ramas que pareciam tremer de frio.</p>",
+    "<p id=\"p645\">Longe, na cidade, resoava o tumulto humano.</p>",
+    "<p id=\"p646\">Grossos rolos de fumo negro subiam aos ares, fundiam-se, dissipavam-se e, á medida que a noite conquistava a paizagem, apontavam pequeninas estrellas esmaltando o ceu.</p>",
+    "<p id=\"p647\">A voz de Maria no fundo da caverna entoava suavemente. Era o encantamento maternal, a mimosa cantilena com que Jesus adormecia.</p>",
+    "<p id=\"p648\">O patriarcha, recolhido em pensamento, olhava, e, como se voltasse para o lado do oriente obscuro, viu um como fulgido alfange chammejando na treva.</p>",
+    "<p id=\"p649\">Tremeu e, fitando o olhar na estranha apparição, notou que avançava no ceu vagarosamente.</p>",
+    "<p id=\"p650\">Era uma estrella enorme, de brilho coruscante, que parecia haver atravessasado a teia da Via Lactea, tendo della trazido um rutilo farrapo que a seguia atravez do espaço.</p>",
+    "<p id=\"p651\">O astro subia em marcha grave e as demais estrellas esmoreciam á sua passagem como se se retrahissem timidas.</p>",
+    "<p id=\"p652\">Pelos caminhos, pelos outeiros homens, mulheres paravam attonitos olhando o prodigio.</p>",
+    "<p id=\"p653\">Alguns, atemorisados, invocavam deuses, rojando-se por terra; outros fugiam aterrados; crianças choravam espavoridas.</p>",
+    "<p id=\"p654\">E quando a noite negrejou fechada, o astro, com a flammejante cauda aberta, pairou no ceu, sobre a caverna, como uma palma de luz que assignalasse o berço do Messias.</p>",
+    "<h2 id=\"p655\">Epiphania</h2>",
+    "<p id=\"p656\">Pastores, que faziam a vigilia no campo, contemplavam embevecidamente a estrella maravilhosa, quando ouviram cantares e rumorosa estropeada como se festiva e densa turba viesse pela encosta do cerro mais alto.</p>",
+    "<p id=\"p657\">Ergueram-se estranhando a caravana e viram romper, á luz de archotes, cujo clarão tingia sanguineamente a noite, um cortejo brilhante e desusado.</p>",
+    "<p id=\"p658\">Os animaes pareciam ajaezados de ouro, com recamos de pedrarias, tamanho era o fulgor que irradiavam nos cabeios ardegos em que vinham.</p>",
+    "<p id=\"p659\">Onagros, tangidos por negros, trotavam sacolejando fardos e tres dromedarios enxairelados caminhavam entre lanças garbosamente empunhadas por cavalleiros robustos.</p>",
+    "<p id=\"p660\">Tamborinos e anafis soavam em concerto, regulando o rythmo da marcha; vozes bradavam e a turba descia assustando as ovelhas e os grandes bois que trasmalhavam mettendo-se pelos mattos.</p>",
+    "<p id=\"p661\">Os cães de guarda, attentos, d&#x27;orelhas fitas, conservavam-se silenciosos como se reconhecessem os chegadiços.</p>",
+    "<p id=\"p662\">Por vezes as lanças chocavam-se, tinindo, e cerrada, na claridade fulva dos archotes, a caravana aproximava-se.</p>",
+    "<p id=\"p663\">Na planicie, ao rouco estrugir de uma buzina, estacou em ordem.</p>",
+    "<p id=\"p664\">Ligeiramente, destros e açodados negros desfizeram grandes rolos, fincaram cepos e, em pouco, tendas retesaram-se.</p>",
+    "<p id=\"p665\">Os animaes, alliviados da carga, deitavam-se na herva fresca, espojavam-se contentes e, em volta das tendas, como uma sebe de guerra, os cavalleiros cravaram as lanças pelos cantos ficando os ferros luzindo como estrellas.</p>",
+    "<p id=\"p666\">Os pastores, esgueirando-se na sombra, procuravam chegar ao acampamento para vêr de perto os chefes da hoste que com tanta grandeza se movia.</p>",
+    "<p id=\"p667\">Um d&#x27;elles, mais ousado, foi descoberto por um grande negro que trazia ás costas, suspenso d&#x27;uma corrente, um dardo de ferro.</p>",
+    "<p id=\"p668\">Sem tempo de fugir cahiu em poder do vigia que logo o conduziu á tenda mais sumptuosa, toda alfaiada de seda e purpura e nublada de aromatas.</p>",
+    "<p id=\"p669\">Lampadarios de ouro illuminavam-na. A herva desapparecia sob tapetes altos, escudos lampejavam e, como o negro o impellisse, viu-se o pastor na presença de tres homens ricamente paramentados, com fotas na cabeça rutilantes de gemmas.</p>",
+    "<p id=\"p670\">Eram magos das terras remotas.</p>",
+    "<p id=\"p671\">Um alvo, a barba negra e farta espalhada no peito scintillante de pedrarias; outro da côr amarellada dos filhos das extremas da Asia; o terceiro negro, com immensas camandulas de ouro em volta do pescoço, braceletes nos punhos, argolas nas orelhas e na fronte alta, preso por um nastro, um diamante que coruscava.</p>",
+    "<p id=\"p672\">O pastor ajoelhou-se e, medroso, esperava ouvir palavras severas, quando um dos homens tranquillisadoramente perguntou:</p>",
+    "<p id=\"p673\">—Se sabia em que paço, por ali perto, nascera o rei dos judeus. O rustico, sem entender a pergunta, ficou arvoado, imaginando-se victima de uma zombaria. Lembrando-se, porém, dos anjos e de todos os prodigios da noite messianica, respondeu vagamente:</p>",
+    "<p id=\"p674\">—Perto d&#x27;aqui nasceu—e os ceus festejaram o seu natal—um menino, filho de pobres, vindos de terras longinquas. Ainda lá está no mesmo tugurio, ao collo da mãi, que é uma linda moça, sob a guarda de um ancião veneravel. É bem perto d&#x27;aqui, na caverna do outeiro sobre o qual paira e brilha a estrella alada que appareceu no ceu.</p>",
+    "<p id=\"p675\">Levantaram-se os tres homens—o pastor sahiu da tenda e, estendendo o braço na direcção do outeiro, disse:</p>",
+    "<p id=\"p676\">—É ali, sob a estrella.</p>",
+    "<p id=\"p677\">—Deve ser, disse o negro. E os dois outros concordaram. E, despedindo o pastor com uma bolsa de moedas de ouro, ficaram de pé, em silencio, contemplando adorativamente a estrella que resplandecia.</p>",
+    "<h2 id=\"p678\">Adoração dos magos</h2>",
+    "<p id=\"p679\">Ao dealbar tronaram as buzinas e a caravana moveu-se em direcção á caverna.</p>",
+    "<p id=\"p680\">A grande estrella ainda luzia no ceu.</p>",
+    "<p id=\"p681\">Os magos seguiam á frente nos dromedarios e, em torno delles, nitriam, caracolavam os ginetes dos cavalleiros com os seus telizes dourados, os seus caparações de purpura.</p>",
+    "<p id=\"p682\">Quando a turba defrontou com a caverna todos os homens apearam e, respeitosamente, com humildade de servos, deixando no limiar os papuzes marchetados, os magos penetraram zumbridos, como se fossem de rastos, levando nas mãos, devotamente, as pareas significativas.</p>",
+    "<p id=\"p683\">Recebeu-os o patriarcha e, como a Virgem se levantasse, com Jesus ao collo, os tres homens prostraram-se de joelhos, descobrindo-se, depondo os turbantes, e, inclinando a cabeça, ficaram um momento em veneração silenciosa.</p>",
+    "<p id=\"p684\">O primeiro falou offerecendo a myrrha.</p>",
+    "<p id=\"p685\">—Homem, Filho de Deus, a arvore do deserto deu do seu tronco a resina que te offereço. O seu perfume é uma força que se oppõe á destruição da carne: eternisa o corpo como a Virtude eternisa o espirito.</p>",
+    "<p id=\"p686\">O segundo inclinou-se com um escrinio cheio de ouro:</p>",
+    "<p id=\"p687\">—Rei, as minas, onde rebrilham os veios rutilantes, deram a poeira que te offereço: ouro, symbolo do poder, chamma fria da terra. Tudo elle vence: a miseria e a propria Virtude. Desopprime e escravisa, redime e perverte, é o bem e é o mal. Nas mãos munificas é luz que aclara e salva; nas mãos crueis é chamma que consome.</p>",
+    "<p id=\"p688\">O negro falou por ultimo com uma patena de incenso:</p>",
+    "<p id=\"p689\">—A arvore instilla a lagrima que rescende, lagrima que, ao lume, converte-se em fumo e evola, demandando o ceu, como homenagem da terra.</p>",
+    "<p id=\"p690\">Como lagrima, é uma concentração; como aroma, é uma oblata. É o incenso com que se glorificam os deuses. É a offerenda das terras negras ao Deus que redime.</p>",
+    "<p id=\"p691\">Gente, que afluira á caverna, pastores e seareiros, mesteiraes, velhos, mulheres e crianças das arribanas proximas entraram e, diante da palha humilde, toda a grandeza e toda a humildade confraternisaram e tambem o sol, como enviado do ceu, adorando o Infante da Misericordia que baixara para cumprir as prophecias trazendo aos homens a religião do Amor.</p>",
+    "<p id=\"p692\">E Maria, deslumbrada, sem ouvir as vozes glorificadoras, olhava, contemplava, adorava o pequenino Filho.</p>",
+    "<p id=\"p693\">O sol cercou-os de esplendor e a Virgem, de pé no meio da turba, com Jesus ao collo, era o purissimo altar sobre o qual se mostrara ás gentes o Divino Perdão.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "A partida"
+    },
+    {
+      "paragraph": 25,
+      "title": "O anjo"
+    },
+    {
+      "paragraph": 42,
+      "title": "Lyrios"
+    },
+    {
+      "paragraph": 70,
+      "title": "A refeição"
+    },
+    {
+      "paragraph": 93,
+      "title": "A nuvem"
+    },
+    {
+      "paragraph": 121,
+      "title": "Ao pôr do sol"
+    },
+    {
+      "paragraph": 153,
+      "title": "A tentação"
+    },
+    {
+      "paragraph": 184,
+      "title": "O milagre das lagrimas"
+    },
+    {
+      "paragraph": 218,
+      "title": "Caminhando"
+    },
+    {
+      "paragraph": 242,
+      "title": "O cégo"
+    },
+    {
+      "paragraph": 267,
+      "title": "Dentro da noite"
+    },
+    {
+      "paragraph": 287,
+      "title": "Presagio"
+    },
+    {
+      "paragraph": 317,
+      "title": "Piedade"
+    },
+    {
+      "paragraph": 338,
+      "title": "Cantico messianico"
+    },
+    {
+      "paragraph": 362,
+      "title": "O campo de Booz"
+    },
+    {
+      "paragraph": 379,
+      "title": "Na estrada de Bethleem"
+    },
+    {
+      "paragraph": 400,
+      "title": "Na caverna"
+    },
+    {
+      "paragraph": 428,
+      "title": "Natal"
+    },
+    {
+      "paragraph": 455,
+      "title": "As tres virgens"
+    },
+    {
+      "paragraph": 481,
+      "title": "O primeiro leite"
+    },
+    {
+      "paragraph": 505,
+      "title": "Adoração dos pastores"
+    },
+    {
+      "paragraph": 533,
+      "title": "Dôr"
+    },
+    {
+      "paragraph": 549,
+      "title": "Receio"
+    },
+    {
+      "paragraph": 571,
+      "title": "O somno"
+    },
+    {
+      "paragraph": 590,
+      "title": "Palavras de Maria"
+    },
+    {
+      "paragraph": 615,
+      "title": "As duas mãis"
+    },
+    {
+      "paragraph": 640,
+      "title": "A estrella"
+    },
+    {
+      "paragraph": 655,
+      "title": "Epiphania"
+    },
+    {
+      "paragraph": 678,
+      "title": "Adoração dos magos"
+    }
+  ],
+  "paragraphCount": 694,
+  "wordCount": 14552,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "34750",
+    "url": "https://www.gutenberg.org/cache/epub/34750/pg34750-images.html",
+    "edition": "Porto, Livraria Chardron, Lello & Irmão, 1911.",
+    "transcriptionCredits": "Pedro Saborano"
+  },
+  "description": "Mysterio do Natal, de Coelho Neto. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Mysterio do Natal, de Coelho Neto. Leitura online, PDF e EPUB.",
+  "pdfPages": 66,
+  "downloads": {
+    "pdf": {
+      "filename": "Mysterio_Do_Natal_Coelho_Neto.pdf",
+      "bytes": 1084959,
+      "sha256": "3d9e6762ffc8748772f5af0d3da7028fb6e0c64dd254715e93ace9e4d539eb52"
+    },
+    "epub": {
+      "filename": "Mysterio_Do_Natal_Coelho_Neto.epub",
+      "bytes": 839621,
+      "sha256": "b84e071f8dd4775bc477b6b9eea35ada58e8e71e9c45f673b5e61f2cda5fe91c"
+    }
+  }
+}

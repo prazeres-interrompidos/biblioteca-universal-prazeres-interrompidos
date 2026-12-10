@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "o-negrinho-do-pastoreio",
+  "title": "O Negrinho do Pastoreio",
+  "originalTitle": "O Negrinho do Pastoreio",
+  "author": "João Simões Lopes Neto",
+  "language": "pt-BR",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-o-negrinho-do-pastoreio-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-negrinho-do-pastoreio-20261210/",
+  "titlePage": {
+    "title": "O Negrinho do Pastoreio",
+    "author": "João Simões Lopes Neto",
+    "collection": "Contos",
+    "genre": "Conto",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": "Um livro, um conto"
+  },
+  "technical": [
+    "<b>O Negrinho do Pastoreio · João Simões Lopes Neto</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Contos. Coleção especial «Um livro, um conto».",
+    "Edição-fonte: Lendas do Sul. Pelotas, Echenique &amp; C., 1913.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/2837/pg2837-images.html#id00437\">Project Gutenberg, eBook n.º 2837</a>.",
+    "Transcrição: Luiz Antônio Gusmão.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">O NEGRINHO DO PASTOREIO</h2>",
+    "<p id=\"p1\">Naquele tempo os campos ainda eram abertos, não havia entre eles nem divisas nem cercas; somente numas volteadas se apanhava uma gadaria chucra e os veados e as avestruzes corriam sem empecilhos…</p>",
+    "<p id=\"p2\">Era uma vez um estancieiro, que tinha uma ponta de surrões cheios de onças e meias doblas e mais muita prataria; porém era muito cauíla e muito mau, muito.</p>",
+    "<p id=\"p3\">Não dava posada a ninguém, não emprestava um cavalo a um andante; no inverno o fogo de sua casa não fazia brasas, as geadas e o minuano, podiam entanguir gente, que a sua porta não se abria; no verão a sombra dos seus umbus só abrigava os cachorros; e ninguém de fora bebia água das suas cacimbas.</p>",
+    "<p id=\"p4\">Mas também quando tinha serviço na estância, ninguém vinha de boa vontade dar-lhe um ajutório; e a campeirada folheira não gostava de conchavar-se com ele, porque só dava para comer um churrasco de tourito magro, farinha grossa e erva caúna e nem um naco de fumo… e tudo, debaixo de tanta somiticaria e choradeira que parecia que era o seu próprio couro que ele estava lonqueando…</p>",
+    "<p id=\"p5\">Só para três viventes ele olhava nos olhos: era para o filho, menino cargoso como uma mosca, para um baio de cabos negros, que era o seu parelheiro de confiança, e para um escravo, pequeno ainda, muito bonitinho e preto como carvão e a quem todos chamavam somente o —Negrinho.</p>",
+    "<p id=\"p6\">A este não deram padrinhos nem nome; por isso o Negrinho se dizia afilhado da Virgem, Senhora nossa, que é a madrinha de quem não a tem.</p>",
+    "<p id=\"p7\">Todas as madrugadas o Negrinho galopeava parelheiro; depois conduzia aos avios do chimarrão e à tarde sofria os maus tratos do menino, que o judiava e se ria.</p>",
+    "<p id=\"p8\">***</p>",
+    "<p id=\"p9\">Um dia, depois de muitas negaças, o estancieiro atou carreia com um seu vizinho. Este queria que a parada fosse para os pobres; o outro que não, que não! que a parada devia ser do dono do cavalo que ganhasse. E trataram: o tiro era trinta quadras, a parada, mil onças de ouro.</p>",
+    "<p id=\"p10\">No dia aprazado, na cancha da carreira havia gente como em festa de santo grande.</p>",
+    "<p id=\"p11\">Entre os dois parelheiros a gauchada não sabia se decidir, tão perfeito era e bem balançado cada um dos animais. Do baio era fama que quando corria, corria tanto, que o vento assobiava-lhe nas crinas; tanto, que só se ouvia o barulho, mas não se lhe viam as patas baterem no chão… E do mouro era voz que quanto mais cancha, mais agüente, e que desde a largada ele ia ser como um laço que se arrebenta…</p>",
+    "<p id=\"p12\">As parcerias abriram as guaiacas, e aí no mais já se apostavam aperos contra rebanhos e redomões contra lenços.</p>",
+    "<p id=\"p13\">— Pelo baio! Luz e doble!…</p>",
+    "<p id=\"p14\">— Pelo mouro! Doble e luz!…</p>",
+    "<p id=\"p15\">Os corredores fizeram suas partidas à vontade e depois as obrigadas; e quando foi a última na última, fizeram ambos sua senha e se convidaram. E amagando o corpo, de rebenque no ar, largaram, os parelheiros menando cascos, que parecia uma tormenta…</p>",
+    "<p id=\"p16\">— Empate! Empate! gritavam os aficionados ao longo da cancha por onde passava a parelha veloz, compassada como n’uma colhéra.</p>",
+    "<p id=\"p17\">— Valha-me a Virgem madrinha, Nossa Senhora! gemia o Negrinho. Se o sete léguas perde meu senhor me mata! Hip! hip! hip!…</p>",
+    "<p id=\"p18\">E baixava o rebenque, cobrindo a marca do baio.</p>",
+    "<p id=\"p19\">—Se o corta-vento ganhar é só para os pobres! retrucava o outro corredor. Hip! hip!</p>",
+    "<p id=\"p20\">E cerrava as esporas no mouro.</p>",
+    "<p id=\"p21\">Mas os fletes corriam compassados como numa colhéra. Quando foi na última quadra, o mouro vinha arrematado e baio vinha aos tirões… mas sempre juntos, sempre emparelhados.</p>",
+    "<p id=\"p22\">E a duas braças da raia, quase em cima do laço, o baio assentou de sopetão, pôs-se em pé e fez uma cara-volta,, de modo que deu ao mouro tempo mais que preciso para passar, ganhando de luz aberta! E o Negrinho, de em pelo, agarrou-se como um ginataço.</p>",
+    "<p id=\"p23\">—Foi mal jogo! gritava o estancieiro</p>",
+    "<p id=\"p24\">—Mau jogo! secundavam os outros da sua parceria.</p>",
+    "<p id=\"p25\">A gauchada estava dividida: mais de um toreana coçou o punho da adaga, mais de desapresilhou a pistola, mais de um virou as esporas para o peito do pé… Mas o juiz, que era um velho do tempo da guerra de Sapé-Tiaraiú, era um juiz macanudo, que já tinha visto muito mundo. Abanado a cabeça branca sentenciou, para todos ouvirem.</p>",
+    "<p id=\"p26\">—Foi na lei! A carreira é de parada morta; perdeu o cavalo baio, ganhou o cavalo mouro. Quem perdeu, que pague. Eu perdi cem gateadas; quem as ganhou venha buscá-las. Foi na lei!</p>",
+    "<p id=\"p27\">Não havia o que alegar. Despeitado e furioso o estancieiro pagou a parada, à vista de todos atirando as mil onças de ouro sobre o poncho do seu contrário, estendido no chão.</p>",
+    "<p id=\"p28\">E foi um alegrão por aqueles pagos, porque logo o ganhador mandou distribuir tambeiros e leiteiras, covados de baetas e baguais e deu de resto, de mota, ao pobrerio. Depois as carreiras seguiram com os changueiros que havia.</p>",
+    "<p id=\"p29\">***</p>",
+    "<p id=\"p30\">O estancieiro retirou-se para sua pobre casa e veio pensando, pensando, calado, em todo caminho. A cara dele vinha lisa, mas o coração vinha corcoveando como touro de banhado laçado e meia espalda… O trompaço das mil onças tinha-lhe arrebentado a alma.</p>",
+    "<p id=\"p31\">E conforme apeou-se, da mesma vereda mandou amarrar o Negrinho pelos pulsos a um palanque e dar-lhe, dar-lhe uma surra de relho.</p>",
+    "<p id=\"p32\">Na madrugada saiu com ele e quando chegou no alto da coxilha falou assim:</p>",
+    "<p id=\"p33\">— Trinta quadras tinha a cancha da carreira que tu perdeste: trinta dias ficarás aqui pastoreando a minha tropilha de tordilhos negros… O baio fica de piquete na soga e tu ficarás de estaca!</p>",
+    "<p id=\"p34\">O Negrinho começou a chorar, enquanto os cavalos iam pastando.</p>",
+    "<p id=\"p35\">Veio o sol, veio o vento, veio a chuva, veio a noite. O Negrinho, varado de fome e já sem força nas mãos, enleiou a soga num pulso e deitou-se encostado a cupim.</p>",
+    "<p id=\"p36\">Vieram então as corujas e fizeram roda, voando, paradas no ar e todas olhavam-no com os olhos reluzentes, amarelos na escuridão. E uma piou e todas piaram, como rindo-se dele, paradas no ar, sem barulho nas asas.</p>",
+    "<p id=\"p37\">O Negrinho tremia, de medo… porém de repente pensou na sua madrinha Nossa Senhora e sossegou e dormiu.</p>",
+    "<p id=\"p38\">E dormiu. Era já tarde da noite, iam passando as estrelas; o Cruzeiro apareceu, subiu e passou; passaram as Três Marias; a estrela d’alva subiu… Então vieram os guaraxains ladrões e farejaram o Negrinho, e cortaram a guasca da soga. O baio sentindo- se solto rufou a galope, e toda tropilha com ele, escaramuçando no escuro e desaguaritando-se nas canhadas.</p>",
+    "<p id=\"p39\">O tropel acordou o Negrinho; os guaraxains fugiram, dando berros de escárnio.</p>",
+    "<p id=\"p40\">Os galos estavam cantando, mas nem o céu nem as barras do dia se enxergava: era a cerração que tapava tudo.</p>",
+    "<p id=\"p41\">E assim o Negrinho perdeu o pastoreio. E chorou.</p>",
+    "<p id=\"p42\">***</p>",
+    "<p id=\"p43\">O menino malévola foi lá e veio dizer ao pai que os cavalos não estavam. O estancieiro mandou outra vez amarrar o Negrinho pelos pulsos a um palanque e dar-lhe uma surra de relho.</p>",
+    "<p id=\"p44\">E quando era já noite fechada ordenou-lhe que fosse campear o perdido. Regulando, chorando e gemendo, o Negrinho pensou na sua madrinha Nossa Senhora e foi ao oratório da casa, tomou o coto de vela aceso em frente da imagem e saiu para o campo.</p>",
+    "<p id=\"p45\">Por coxilhas e canhadas, na beira dos lagoões, nos paradeiros e nas restingas, por onde o Negrinho ia passando, a vela benta ia pingando cera benta no chão: e de cada pingo nascia uma nova luz, e já eram tantas que clareavam a terra e as manadas chucras não disparavam… Quando os galos estavam cantando, como na véspera, os cavalos relincharam todos juntos. O Negrinho montou no baio e tocou por diante a tropilha, até coxilha que o seu senhor lhe marcara.</p>",
+    "<p id=\"p46\">E assim o Negrinho achou o pastoreio. E se riu…</p>",
+    "<p id=\"p47\">Gemendo, gemendo, o Negrinho deitou-se encostado ao cupim e no mesmo instante apagaram-se as luzes todas; e sonhando com a Virgem, sua madrinha, o negrinho dormiu. E não apareceram nem as corujas agoureiras nem os guaraxains ladrões; porém pior do que os bichos maus, ao clarear o dia veio o menino, filho do estancieiro e enxotou os cavalos, que se dispersaram, disparando campo fora, retouçando e desguaritando-se nas canhadas.</p>",
+    "<p id=\"p48\">O tropel acordou o Negrinho e o menino maleva foi dizer ao seu pai que os cavalos não estavam lá…</p>",
+    "<p id=\"p49\">E assim o Negrinho perdeu o pastoreio. E chorou.</p>",
+    "<p id=\"p50\">***</p>",
+    "<p id=\"p51\">O estancieiro mandou outra vez amarrar o Negrinho pelos pulsos, a um palanque e dar-lhe, dar-lhe uma surra de relho… dar-lhe até ele não mais chorar nem bulir, com as carnes recortadas, o sangue vivo escorrendo do corpo… O Negrinho chamou pela Virgem sua madrinha e Nossa Senhora, deu um suspiro triste, que chorou no ar como uma música, e pareceu que morreu…</p>",
+    "<p id=\"p52\">E como já e para não gastar a enxada em fazer uma cova, o estancieiro mandou atirar o corpo do Negrinho na panela de um formigueiro, que era para as formigas devorarem-lhe a carne e o sangue e os ossos… E assanhou bem as formigas; e quando elas, raivosas, cobriram todo o corpo do Negrinho e começaram a trincá-lo, é que então ele se foi embora, sem olhar para trás.</p>",
+    "<p id=\"p53\">Nessa noite o estancieiro sonhou que ele era ele mesmo, mil vezes e que tinha mil filhos e mil negrinhos, mil cavalos baios e mil vezes mil onças de ouro… e que tudo isto cabia folgado dentro de um formigueiro pequeno…</p>",
+    "<p id=\"p54\">Caiu a serenada silenciosa e molhou os pastos, as asas dos pássaros e a casca das frutas.</p>",
+    "<p id=\"p55\">Passou a noite de Deus e veio a manhã e o sol encoberto.</p>",
+    "<p id=\"p56\">E três dias houve cerração forte, e três noites o estancieiro teve o mesmo sonho.</p>",
+    "<p id=\"p57\">***</p>",
+    "<p id=\"p58\">A peonada bateu o campo, porém ninguém achou a tropilha e nem rastro.</p>",
+    "<p id=\"p59\">Então o senhor foi ao formigueiro, para ver o que restava do corpo escravo.</p>",
+    "<p id=\"p60\">Qual não foi o seu grande espanto, quando chagado perto, viu na boca do formigueiro o Negrinho de pé com a pele lisa, perfeita, sacudindo de si as formigas que o cobriam ainda!… O Negrinho, de pé, e ali ao lado o cavalo baio e ali junto, a tropilha dos trinta cordilhos… e fazendo-lhe frente, de guarda ao mesquinho, o estancieiro viu a madrinha dos que não a tem, viu a Virgem, Nossa Senhora, tão serena, posada na terra, mas mostrando que estava no céu… Quando tal viu, o senhor caiu de joelhos diante do escravo.</p>",
+    "<p id=\"p61\">E o negrinho, sarado e risonho, pulando de em pelo e sem rédeas, no baio, chupou o beiço e tocou a tropilha a galope.</p>",
+    "<p id=\"p62\">E assim o Negrinho pela última vez achou o pastoreio. E não chorou, e nem se riu.</p>",
+    "<p id=\"p63\">***</p>",
+    "<p id=\"p64\">Correu no vizindário, a nova do fadário e da triste morte do<br/> Negrinho, devorado na panela do formigueiro.</p>",
+    "<p id=\"p65\">Porém logo, de perto e de longe, de todos os rumos do vento, começaram a vir notícias de um caso que parecia um milagre novo…</p>",
+    "<p id=\"p66\">E era, que os posteiros e os andantes, os que dormiam sob as palhas dos ranchos e os que dormiam na cama das macegas, os chasques que cortavam por atalhos e os tropeiros que vinham pelas estradas, mascates e carreteiros, todos davam notícia — da mesma hora — de ter visto passar, como levada em pastoreio, uma tropilha de tordilhos, tocada por um Negrinho, gineteando de em pelo, em um cavalo baio!…</p>",
+    "<p id=\"p67\">Então, muitos acenderam velas e rezaram o Padre-nosso pela alma do judiado. Daí por diante, quando qualquer cristão perdia uma cousa, o que fosse, pela noite velha o Negrinho campeava e achava, mas só entregava a quem acendesse uma vela, cuja luz ele levava para pagar a do altar da sua madrinha, a Virgem, Nossa Senhora, que o remiu e salvou e deu-lhe uma tropilha, que ele conduz e pastoreia, sem ninguém ver.</p>",
+    "<p id=\"p68\">***</p>",
+    "<p id=\"p69\">Todos os anos, durante três dias, o Negrinho desaparece: está metido em algum formigueiro grande, fazendo visita às formigas, suas amigas; a sua tropilha esparramava-se; e um aqui, outro por lá, os seus cavalos retouçam nas manadas das estâncias. Mas ao nascer do sol do terceiro dia, o baio relincha perto do seu ginete; o Negrinho monta-o e vai fazer a sua recolhida; é quando nas estâncias acontece a disparada das cavalhadas e a gente olha, olha, e não vê ninguém, nem na ponta, nem na culatra.</p>",
+    "<p id=\"p70\">***</p>",
+    "<p id=\"p71\">Desde então e ainda hoje, conduzindo o seu pastoreio, o Negrinho, sarado e risonho, cruza os campos, corta os macegais, bandeia as restingas, desponta os banhados, vara os arroios, sobe as coxilhas e desce às canhadas.</p>",
+    "<p id=\"p72\">O Negrinho anda sempre à procura dos objetos perdidos, pondo-os de jeito a serem achados pelos seus donos, quando estes acendem um coto de vela, cuja luz ele leva para o altar da Virgem Senhora, madrinha dos que não a têm.</p>",
+    "<p id=\"p73\">Quem perder suas prendas nos campos, guarde a esperança: junto de<br/> algum moirão ou sob os ramos das árvores, acenda uma vela para o<br/> Negrinho do pastoreio e vá lhe dizendo — Foi por aí que eu perdi…<br/> Foi por aí que eu perdi… Foi por aí que eu perdi!…</p>",
+    "<p id=\"p74\">Se ele não achar… ninguém mais.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "O NEGRINHO DO PASTOREIO"
+    }
+  ],
+  "paragraphCount": 75,
+  "wordCount": 2216,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "2837",
+    "url": "https://www.gutenberg.org/cache/epub/2837/pg2837-images.html#id00437",
+    "edition": "Lendas do Sul. Pelotas, Echenique & C., 1913.",
+    "transcriptionCredits": "Luiz Antônio Gusmão"
+  },
+  "description": "O Negrinho do Pastoreio, de João Simões Lopes Neto. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "O Negrinho do Pastoreio, de João Simões Lopes Neto. Leitura online, PDF e EPUB.",
+  "pdfPages": 13,
+  "downloads": {
+    "pdf": {
+      "filename": "O_Negrinho_Do_Pastoreio_Joao_Simoes_Lopes_Neto.pdf",
+      "bytes": 997544,
+      "sha256": "6a121b95c68d79b96ebad4c02c11a1786e363f6120ac69824a8e2803882a20a8"
+    },
+    "epub": {
+      "filename": "O_Negrinho_Do_Pastoreio_Joao_Simoes_Lopes_Neto.epub",
+      "bytes": 811469,
+      "sha256": "07a15518bd1431badbd532a1ac7a0f25538476ba5defac41732e802ed752fb1a"
+    }
+  }
+}

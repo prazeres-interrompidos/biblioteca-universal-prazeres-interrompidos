@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "a-jose-estevao",
+  "title": "A José Estevão",
+  "originalTitle": "A José Estevão",
+  "author": "Bulhão Pato",
+  "language": "pt-PT",
+  "collection": "Poesia",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-a-jose-estevao-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-jose-estevao-20261210/",
+  "titlePage": {
+    "title": "A José Estevão",
+    "author": "Bulhão Pato",
+    "collection": "Poesia",
+    "genre": "Poesia",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": ""
+  },
+  "technical": [
+    "<b>A José Estevão · Bulhão Pato</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Poesia.",
+    "Edição-fonte: Lisboa, Typographia Universal, 1866.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/20482/pg20482-images.html\">Project Gutenberg, eBook n.º 20482</a>.",
+    "Transcrição: Pedro Saborano (Produzido a partir das imagensdisponibilizadas pela bibRIA - Produced from images madeavailable by bibRIA).",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">ADVERTENCIA</h2>",
+    "<p id=\"p1\">Escrevi estes versos para serem recitados em Aveiro, onde o grande orador abriu os olhos, e onde hoje repousa no mesmo chão em que descança o pae, aquelle honrado varão de Plutharco, que se chamava Luis Cypriano.</p>",
+    "<p id=\"p2\">José Estevão está alli bem, ao pé dos que tanto amou, que ainda vivem, e ao lado de seu pae, que partilha, como elle, do profundo somno da morte.</p>",
+    "<p id=\"p3\">A pomba que vem esvoaçar por entre os cyprestes, que dão sombra á sepultura, é a filha do admiravel improvisador, aquella Joanninha, anjo que no berço se assustou com as tristezas da terra, e bateu azas fugindo para o seio de Deus!</p>",
+    "<p id=\"p4\">Publicando estes versos, tributo humilde, mas sincero e de muita saudade, á memoria do notavel genio, aproveito a occasião para agradecer ao primeiro poeta que hoje temos haver espontaneamente publicado, na sua sentidissima carta em resposta ao meu amigo Freitas d&#x27;Oliveira, os alexandrinos que apparecem n&#x27;esta breve composição, assim como as palavras de benevolencia que me dirigiu.</p>",
+    "<p id=\"p5\">Lisboa, 16 de fevereiro de 1866.</p>",
+    "<p id=\"p6\">Bulhão Pato</p>",
+    "<h2 id=\"p7\">A JOSÉ ESTEVÃO</h2>",
+    "<h2 id=\"p8\">A JOSÉ ESTEVÃO</h2>",
+    "<p id=\"p9\">Eu fui……….</p>",
+    "<p id=\"p10\">Manzoni, <em>Il cinque Maggio</em></p>",
+    "<h2 id=\"p11\">I</h2>",
+    "<p id=\"p12\">Eil-o junto de nós dormindo o somno eterno.<br/> Na terra emfim descança ao pé do chão paterno.<br/> Ao pae que tanto amor em vida lhe votou<br/> Tambem na sepultura agora se abraçou.<br/> Quando ao romper do sol alegre o céo rebrilha,<br/> Como anjo tutelar desce do Empyreo a filha;<br/> Bate as azas gentis por entre o cyprestal,<br/> E solta hymno inspirado ao somno paternal.<br/> Quem constante lidou, desde a mais tenra edade,<br/> Em prol do amor da patria, em bem da humanidade,<br/> Quando é chegada a hora e deixa a terra emfim,<br/> Á entrada do outro mundo encontra um seraphim.</p>",
+    "<h2 id=\"p13\">II</h2>",
+    "<p id=\"p14\">E quem pois o amor da patria<br/> Com vehemencia egual sentiu,<br/> Qual o peito onde surgiu<br/> Mais ardente hoje esse amor?<br/> Quem, como elle, n&#x27;um só gesto,<br/> Quando a turba se atropela,<br/> Quebra as ondas da procella<br/> Resistindo ao seu furor?</p>",
+    "<p id=\"p15\">E se a mão da prepotencia<br/> Procurava erguer-se altiva,<br/> Quem mais prompta e quem mais viva<br/> Tinha sempre a inspiração?<br/> Era ouvil-o ouvir a patria,<br/> Quando exclama na anciedade:<br/> «Liberdade, oh! liberdade!»<br/> Com a voz do coração.</p>",
+    "<p id=\"p16\">Ah! no exilio, quantas vezes,<br/> Afogada entre gemidos,<br/> Mormurára a seus ouvidos<br/> A voz do paiz natal!<br/> E ouvindo-a sua alma, em impetos<br/> Do mais sincero heroismo,<br/> Sonhava em transpôr o abysmo<br/> E libertar Portugal!</p>",
+    "<p id=\"p17\">Então a graciosa aldêa,<br/> O val coberto de olmeiros,<br/> Os ingenuos companheiros<br/> De seus jogos infantis,<br/> Tudo aos olhos lhe sorria,<br/> Matisado de mil côres,<br/> Montes, valles, prados, flores,<br/> Céo e luz do seu paiz!</p>",
+    "<p id=\"p18\">Rompe um dia aurora esplendida,<br/> O tambor toca a rebate,<br/> No mais fero do combate<br/> Entra, luta, conquistou!<br/> Conquista dos proprios lares!…<br/> Mas do campo afasta a vista,<br/> Por que emfim n&#x27;essa conquista<br/> Sangue de irmãos se espalhou!</p>",
+    "<p id=\"p19\">Era assim: tinha lutando<br/> No olhar o fogo supremo,<br/> Na voz o poder extremo<br/> Que arrebata a multidão;<br/> Desafiando o inimigo,<br/> Entre as nuvens da metralha,<br/> Era um tigre na batalha,<br/> Na victoria—era um irmão!</p>",
+    "<h2 id=\"p20\">III</h2>",
+    "<p id=\"p21\">Termina a luta fervida,<br/> Cae na bainha a espada,<br/> Retorna aos lares placidos<br/> Da terra sua amada,<br/> D&#x27;esta que berço e tumulo<br/> Do grande genio foi!<br/> Se nos assaltos bellicos<br/> Distincto era o soldado,<br/> Acções inda mais validas<br/> Lhe destinara o fado:<br/> Desprende a voz, e a patria<br/> Sauda um novo heroe!</p>",
+    "<p id=\"p22\">Quando se abatem animos,<br/> Medindo a luta immensa,<br/> Quando n&#x27;alguns espiritos<br/> Já desfallece a crença,<br/> Surge imponente e mostra-lhes<br/> Raiar nova manhã!<br/> É porque o genio esplendido,<br/> Que a liberdade inspira,<br/> É como a voz prophetica,<br/> Que outr&#x27;ora dirigira<br/> Do Egypto um povo misero<br/> Á fertil Canaan!</p>",
+    "<p id=\"p23\">Quando com olhos avidos,<br/> Em torno a nós medimos<br/> A industria, o bem, a gloria,<br/> Em tudo, emfim, sentimos<br/> Que dera impulso maximo<br/> Seu sopro animador!<br/> Não raro correm lagrimas<br/> De uma saudade infinda!…<br/> Quanto não fez!… quantissimo<br/> Tivera feito ainda,<br/> Se o não roubasse subito<br/> A morte ao nosso amor!</p>",
+    "<h2 id=\"p24\">IV</h2>",
+    "<p id=\"p25\">Dorme junto de nós, dorme teu somno eterno<br/> Na terra a que votaste o santo amor fraterno.<br/> Ao declinar da tarde, ao rebrilhar do sol,<br/> Na hora em que descante occulto rouxinol,<br/> Virá tambem do empyreo, alegre philomela,<br/> A tua ingenua filha, a pomba alva e singela,<br/> Esvoaçar gentil por entre o cyprestal,<br/> Soltando hymno inspirado ao somno paternal;<br/> Por que, emfim, quem lidou desde a mais tenra edade,<br/> Em prol do amor da patria, em bem da humanidade,<br/> Quando é chegada a hora, e deixa a terra emfim,<br/> Á entrada do outro mundo encontra um seraphim.</p>",
+    "<p id=\"p26\">Fevereiro, 5—1866</p>",
+    "<p id=\"p27\">Bulhão Pato.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "ADVERTENCIA"
+    },
+    {
+      "paragraph": 7,
+      "title": "A JOSÉ ESTEVÃO"
+    },
+    {
+      "paragraph": 8,
+      "title": "A JOSÉ ESTEVÃO"
+    },
+    {
+      "paragraph": 11,
+      "title": "I"
+    },
+    {
+      "paragraph": 13,
+      "title": "II"
+    },
+    {
+      "paragraph": 20,
+      "title": "III"
+    },
+    {
+      "paragraph": 24,
+      "title": "IV"
+    }
+  ],
+  "paragraphCount": 28,
+  "wordCount": 762,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "20482",
+    "url": "https://www.gutenberg.org/cache/epub/20482/pg20482-images.html",
+    "edition": "Lisboa, Typographia Universal, 1866.",
+    "transcriptionCredits": "Pedro Saborano (Produzido a partir das imagensdisponibilizadas pela bibRIA - Produced from images madeavailable by bibRIA)"
+  },
+  "description": "A José Estevão, de Bulhão Pato. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "A José Estevão, de Bulhão Pato. Leitura online, PDF e EPUB.",
+  "pdfPages": 9,
+  "downloads": {
+    "pdf": {
+      "filename": "A_Jose_Estevao_Bulhao_Pato.pdf",
+      "bytes": 972071,
+      "sha256": "c978310c32e0cb90dc133c90115526366b3bec42f60253b88effb30f4312269b"
+    },
+    "epub": {
+      "filename": "A_Jose_Estevao_Bulhao_Pato.epub",
+      "bytes": 780014,
+      "sha256": "9765081b3b7430041aa157797cb8f532d6581289997973c0051b0f2b5a3631fa"
+    }
+  }
+}

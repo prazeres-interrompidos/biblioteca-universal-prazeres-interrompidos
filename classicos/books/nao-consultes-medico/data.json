@@ -1,0 +1,3039 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "nao-consultes-medico",
+  "title": "Não consultes medico",
+  "originalTitle": "Não consultes medico",
+  "author": "Machado de Assis",
+  "language": "pt-BR",
+  "collection": "Teatro",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-nao-consultes-medico-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-nao-consultes-medico-20261210/",
+  "titlePage": {
+    "title": "Não consultes medico",
+    "author": "Machado de Assis",
+    "collection": "Teatro",
+    "genre": "Teatro",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": ""
+  },
+  "technical": [
+    "<b>Não consultes medico · Machado de Assis</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Teatro.",
+    "Edição-fonte: Reliquias de Casa Velha. Rio de Janeiro e Paris, H. Garnier, 1906.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/67935/pg67935-images.html#Nao_consultes_medico\">Project Gutenberg, eBook n.º 67935</a>.",
+    "Transcrição: Rita Farinha, Alberto Manuel Brandão Simões e Online Distributed Proofreading Team.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">Não consultes medico</h2>",
+    "<h2 id=\"p1\">PESSOAS</h2>",
+    "<p id=\"p2\">D. LEOCADIA <br/> D. ADELAIDE<br/> D. CARLOTA<br/> CAVALCANTE<br/> MAGALHAES</p>",
+    "<p id=\"p3\">Um gabinete em casa de Magalhães, na Tijuca.</p>",
+    "<h2 id=\"p4\">SCENA I</h2>",
+    "<p id=\"p5\">MAGALHÃES, D. ADELAIDE</p>",
+    "<p id=\"p6\">Magalhães lê um livro, D. Adelaide folhea um livro de gravuras.</p>",
+    "<p id=\"p7\">MAGALHÃES</p>",
+    "<p id=\"p8\">Esta gente não terá vindo?</p>",
+    "<p id=\"p9\">D. ADELAIDE</p>",
+    "<p id=\"p10\">Parece que não. Já sairam ha um bom pedaço; felizmente o dia está fresco. Titia estava tão contente ao almoço! E hontem? Você viu que risadas que ella dava, ao jantar, ouvindo o Dr. Cavalcante? E o Cavalcante serio. Meu Deus, que homem triste! que cara de defunto!</p>",
+    "<p id=\"p11\">MAGALHÃES</p>",
+    "<p id=\"p12\">Coitado do Cavalcante! Mas que quererá ella commigo? Falou-me em um obsequio.</p>",
+    "<p id=\"p13\">D. ADELAIDE</p>",
+    "<p id=\"p14\">Sei o que é.</p>",
+    "<p id=\"p15\">MAGALHÃES</p>",
+    "<p id=\"p16\">Que é?</p>",
+    "<p id=\"p17\">D. ADELAIDE</p>",
+    "<p id=\"p18\">Por ora é segredo. Titia quer que levemos Carlota comnosco.</p>",
+    "<p id=\"p19\">MAGALHÃES</p>",
+    "<p id=\"p20\">Para a Grecia?</p>",
+    "<p id=\"p21\">D. ADELAIDE</p>",
+    "<p id=\"p22\">Sim, para a Grecia.</p>",
+    "<p id=\"p23\">MAGALHÃES,</p>",
+    "<p id=\"p24\">Talvez ella pense que a Grecia é em Pariz. Eu acceitei a legação de Athenas porque não me dava bem em Guatemala, e não ha outra vaga na America. Nem é só por isso; você tem vontade de ir acabar a lua de mel na Europa... Mas então Carlota vae ficar comnosco?</p>",
+    "<p id=\"p25\">D. ADELAIDE</p>",
+    "<p id=\"p26\">É só algum tempo. Carlota gostava muito de um tal Rodrigues, capitão de engenharia, que casou com uma viuva hespanhola. Soffreu muito, e ainda agora anda meia triste; titia diz que ha de cural-a.</p>",
+    "<p id=\"p27\">MAGALHÃES, <em>rindo</em></p>",
+    "<p id=\"p28\">É a mania della.</p>",
+    "<p id=\"p29\">D. ADELAIDE, <em>rindo</em></p>",
+    "<p id=\"p30\">Só cura molestias moraes.</p>",
+    "<p id=\"p31\">MAGALHÃES</p>",
+    "<p id=\"p32\">A verdade é que nos curou; mas, por muito que lhe paguemos em gratidão, fala-nos sempre da nossa antiga molestia. «Como vão os meus doentesinhos? Não é verdade que estão curados?»</p>",
+    "<p id=\"p33\">D. ADELAIDE</p>",
+    "<p id=\"p34\">Pois falemos-lhe nós da cura, para lhe dar gosto. Agora quer curar a filha.</p>",
+    "<p id=\"p35\">MAGALHÃES</p>",
+    "<p id=\"p36\">Do mesmo modo?</p>",
+    "<p id=\"p37\">D. ADELAIDE</p>",
+    "<p id=\"p38\">Por ora não. Quer mandal-a á Grecia para que ella esqueça o capitão de engenharia.</p>",
+    "<p id=\"p39\">MAGALHÃES</p>",
+    "<p id=\"p40\">Mas, em qualquer parte se esquece um capitão de engenharia.</p>",
+    "<p id=\"p41\">D. ADELAIDE</p>",
+    "<p id=\"p42\">Titia pensa que a vista das ruinas e dos costumes differentes cura mais depressa. Carlota está com dezoito para dezenove annos; titia não a quer casar antes dos vinte. Desconfio que já traz um noivo em mente, um moço que não é feio, mas tem o olhar espantado.</p>",
+    "<p id=\"p43\">MAGALHÃES</p>",
+    "<p id=\"p44\">É um desarranjo para nós; mas, emfim, póde ser que lhe achemos lá na Grecia algum descendente de Alcibiades que a preserve do olhar espantado.</p>",
+    "<p id=\"p45\">D. ADELAIDE</p>",
+    "<p id=\"p46\">Ouço passos. Ha de ser titia...</p>",
+    "<p id=\"p47\">MAGALHÃES</p>",
+    "<p id=\"p48\">Justamente! Continuemos a estudar a Grecia.</p>",
+    "<p id=\"p49\">(<em>Sentam-se outra vez, Magalhães lendo, D. Adelaide folheando o livro de vistas.</em>)</p>",
+    "<h2 id=\"p50\">SCENA II</h2>",
+    "<p id=\"p51\">Os Mesmos e D. LEOCADIA</p>",
+    "<p id=\"p52\">D. LEOCADIA (<em>pára á porta, desce pé ante pé, e mette a cabeça entre os dous</em>.)</p>",
+    "<p id=\"p53\">Como vão os meus doentesinhos? Não é verdade que estão curados?</p>",
+    "<p id=\"p54\">MAGALHÃES, <em>aparte</em></p>",
+    "<p id=\"p55\">É isto todos os dias.</p>",
+    "<p id=\"p56\">D. LEOCADIA</p>",
+    "<p id=\"p57\">Agora estudam a Grecia; fazem muito bem. O paiz do casamento é que vocês não precisaram estudar.</p>",
+    "<p id=\"p58\">D. ADELAIDE</p>",
+    "<p id=\"p59\">A senhora foi a nossa geographia, foi quem nos deu as primeiras licções.</p>",
+    "<p id=\"p60\">D. LEOCADIA</p>",
+    "<p id=\"p61\">Não diga licções, diga remedios. Eu sou doutora, eu sou medica. Este (<em>indicando Magalhães</em>), quando voltou de Guatemala, tinha um ar exquisito; perguntei-lhe se queria ser deputado, disse-me que não; observei-lhe o nariz, e vi que era um triste nariz solitario...</p>",
+    "<p id=\"p62\">MAGALHÃES</p>",
+    "<p id=\"p63\">Já me disse isto cem vezes.</p>",
+    "<p id=\"p64\">D. LEOCADIA, <em>voltando-se para elle e continuando</em></p>",
+    "<p id=\"p65\">Esta (<em>designando Adelaide</em>) andava hypocondriaca. O medico da casa receitava pilulas, capsulas, uma porção de tolices que ella não tomava, porque eu não deixava; o medico devia ser eu.</p>",
+    "<p id=\"p66\">D. ADELAIDE</p>",
+    "<p id=\"p67\">Foi uma felicidade. Que é que se ganha em engolir pilulas?</p>",
+    "<p id=\"p68\">D. LEOCADIA</p>",
+    "<p id=\"p69\">Apanham-se molestias.</p>",
+    "<p id=\"p70\">D. ADELAIDE</p>",
+    "<p id=\"p71\">Uma tarde, fitando eu os olhos de Magalhães...</p>",
+    "<p id=\"p72\">D. LEOCADIA</p>",
+    "<p id=\"p73\">Perdão, o nariz.</p>",
+    "<p id=\"p74\">ADELAIDE</p>",
+    "<p id=\"p75\">Vá lá. A senhora disse-me que elle tinha o nariz bonito, mas muito solitario. Não entendi; dous dias depois, perguntou-me se queria casar, eu não sei que disse, e acabei casando.</p>",
+    "<p id=\"p76\">D. LEOCADIA</p>",
+    "<p id=\"p77\">Não é verdade que estão curados?</p>",
+    "<p id=\"p78\">MAGALHÃES</p>",
+    "<p id=\"p79\">Perfeitamente.</p>",
+    "<p id=\"p80\">D. LEOCADIA</p>",
+    "<p id=\"p81\">A proposito, como irá o Dr. Cavalcante? Que exquisitão! Disse-me hontem que a cousa mais alegre do mundo era um cemiterio. Perguntei-lhe se gostava aqui da Tijuca, respondeu-me que sim, e que o Rio de Janeiro era uma grande cidade. «É a segunda vez que a vejo, disse elle; eu sou do Norte. É uma grande cidade, José Bonifacio é um grande homem, a rua do Ouvidor um poema, o chafariz da Carioca um bello chafariz, o Corcovado, o gigante de pedra, Gonçalves Dias, os <em>Tymbiras</em>, o Maranhão...» Embrulhava tudo a tal ponto que me fez rir. Elle é doudo?</p>",
+    "<p id=\"p82\">MAGALHÃES</p>",
+    "<p id=\"p83\">Não.</p>",
+    "<p id=\"p84\">D. LEOCADIA</p>",
+    "<p id=\"p85\">A principio, cuidei que era. Mas o melhor foi quando se serviu o perú. Perguntei-lhe que tal achava o perú. Ficou pallido, deixou cair o garfo, fechou os olhos e não me respondeu. Eu ia chamar a attenção de vocês, quando elle abriu os olhos e disse com voz surda: «D. Leocadia, eu não conheço o Perú...» Eu, espantada, perguntei: «Pois não está comendo...?» «Não falo desta pobre ave; falo-lhe da republica.»</p>",
+    "<p id=\"p86\">MAGALHÃES</p>",
+    "<p id=\"p87\">Pois conhece a republica.</p>",
+    "<p id=\"p88\">D. LEOCADIA</p>",
+    "<p id=\"p89\">Então mentiu.</p>",
+    "<p id=\"p90\">MAGALHÃES</p>",
+    "<p id=\"p91\">Não, porque nunca lá foi.</p>",
+    "<p id=\"p92\">D. LEOCADIA (<em>a D.Adelaide</em>)</p>",
+    "<p id=\"p93\">Mau! seu marido parece que tambem está virando o juizo. (<em>A Magalhães</em>) Conhece então o Perú, como vocês estão conhecendo a Grecia... pelos livros.</p>",
+    "<p id=\"p94\">MAGALHÃES</p>",
+    "<p id=\"p95\">Tambem não.</p>",
+    "<p id=\"p96\">D. LEOCADIA</p>",
+    "<p id=\"p97\">Pelos homems?</p>",
+    "<p id=\"p98\">MAGALHÃES</p>",
+    "<p id=\"p99\">Não, senhora.</p>",
+    "<p id=\"p100\">D. LEOCADIA</p>",
+    "<p id=\"p101\">Então pelas mulheres?</p>",
+    "<p id=\"p102\">MAGALHÃES</p>",
+    "<p id=\"p103\">Nem pelas mulheres.</p>",
+    "<p id=\"p104\">D. LEOCADIA</p>",
+    "<p id=\"p105\">Por uma mulher?</p>",
+    "<p id=\"p106\">MAGALHÃES</p>",
+    "<p id=\"p107\">Por uma mocinha, filha do ministro do Perú em Guatemala. Já contei a historia a Adelaide. (<em>D. Adelaide senta-se folheando o livro de gravuras</em>.)</p>",
+    "<p id=\"p108\">D. LEOCADIA, <em>senta-se</em></p>",
+    "<p id=\"p109\">Ouçamos a historia. É curta?</p>",
+    "<p id=\"p110\">MAGALHÃES</p>",
+    "<p id=\"p111\">Quatro palavras. Cavalcante estava em commissão do nosso governo, e frequentava o corpo diplomatico, onde era muito bem visto. Realmente, não se podia achar creatura mais dada, mais expansiva, mais estimavel. Um dia começou a gostar da peruana. A peruana era bella e alta, com uns olhos admiraveis. Cavalcante, dentro de pouco, estava doudo por ella, não pensava em mais nada, não falava de outra pessoa. Quando a via ficava extatico. Se ella gostava delle, não sei; é certo que o animava, e já se falava em casamento. Puro engano! Dolores voltou para o Perú, onde casou com um primo, segundo me escreveu o pae.</p>",
+    "<p id=\"p112\">D. LEOCADIA</p>",
+    "<p id=\"p113\">Elle ficou desconsolado, naturalmente.</p>",
+    "<p id=\"p114\">MAGALHÃES</p>",
+    "<p id=\"p115\">Ah! não me fale! Quiz matar-se; pude impedir esse acto de desespero, e o desespero desfez-se em lagrimas. Caiu doente, uma febre que quasi o levou. Pediu dispensa da commissão, e, como eu tinha obtido seis mezes de licença, voltámos juntos. Não imagina o abatimento em que ficou, a tristeza profunda; chegou a ter as idéas baralhadas. Ainda agora, diz alguns disparates, mas emenda-se logo e ri de si mesmo.</p>",
+    "<p id=\"p116\">D. LEOCADIA</p>",
+    "<p id=\"p117\">Quer que lhe diga? Já hontem suspeitei que era negocio de amores; achei-lhe um riso amargo... Terá bom coração?</p>",
+    "<p id=\"p118\">MAGALHÃES</p>",
+    "<p id=\"p119\">Coração de ouro.</p>",
+    "<p id=\"p120\">D. LEOCADIA</p>",
+    "<p id=\"p121\">Espirito elevado?</p>",
+    "<p id=\"p122\">MAGALHÃES</p>",
+    "<p id=\"p123\">Sim, senhora.</p>",
+    "<p id=\"p124\">D. LEOCADIA</p>",
+    "<p id=\"p125\">Espirito elevado, coração de ouro, saudades... Está entendido.</p>",
+    "<p id=\"p126\">MAGALHÃES</p>",
+    "<p id=\"p127\">Entendido o que?</p>",
+    "<p id=\"p128\">D. LEOCADIA</p>",
+    "<p id=\"p129\">Vou curar o seu amigo Cavalcante. De que é que vocês se espantam?</p>",
+    "<p id=\"p130\">D. ADELAIDE</p>",
+    "<p id=\"p131\">De nada.</p>",
+    "<p id=\"p132\">MAGALHÃES</p>",
+    "<p id=\"p133\">De nada, mas...</p>",
+    "<p id=\"p134\">D. LEOCADIA</p>",
+    "<p id=\"p135\">Mas que?</p>",
+    "<p id=\"p136\">MAGALHÃES</p>",
+    "<p id=\"p137\">Parece-me...</p>",
+    "<p id=\"p138\">D. LEOCADIA</p>",
+    "<p id=\"p139\">Não parece nada; vocês são uns ingratos. Pois se confessam que eu curei o nariz de um e a hypocondria do outro, como é que põem em duvida que eu possa curar a maluquice do Cavalcante? Vou cural-o. Elle virá hoje?</p>",
+    "<p id=\"p140\">D. ADELAIDE</p>",
+    "<p id=\"p141\">Não vem todos os dias; ás vezes passa-se uma semana.</p>",
+    "<p id=\"p142\">MAGALHÃES</p>",
+    "<p id=\"p143\">Mora perto daqui; vou escrever-lhe que venha, e, quando chegar, dir-lhe-hei que a senhora é o maior medico do seculo; cura o moral... Mas, minha tia, devo avisal-a de uma cousa; não lhe fale em casamento.</p>",
+    "<p id=\"p144\">D. LEOCADIA</p>",
+    "<p id=\"p145\">Oh! não!</p>",
+    "<p id=\"p146\">MAGALHÃES</p>",
+    "<p id=\"p147\">Fica furioso quando lhe falam em casamento; responde que só se ha de casar com a morte... A senhora exponha-lhe...</p>",
+    "<p id=\"p148\">D. LEOCADIA</p>",
+    "<p id=\"p149\">Ora, meu sobrinho, vá ensinar o <em>padre-nosso</em> ao vigario. Eu sei o que elle precisa, mas quero estudar primeiro o doente e a doença. Já volto.</p>",
+    "<p id=\"p150\">MAGALHÃES</p>",
+    "<p id=\"p151\">Não lhe diga que eu é que lhe contei o caso da peruana...</p>",
+    "<p id=\"p152\">D. LEOCADIA</p>",
+    "<p id=\"p153\">Pois se eu mesma adivinhei que elle soffria do coração. (<em>Sae; entra Carlota.</em>)</p>",
+    "<h2 id=\"p154\">SCENA III</h2>",
+    "<p id=\"p155\">MAGALHÃES, D. ADELAIDE, D. CARLOTA</p>",
+    "<p id=\"p156\">D. ADELAIDE</p>",
+    "<p id=\"p157\">Bravo! está mais corada agora!</p>",
+    "<p id=\"p158\">D. CARLOTA</p>",
+    "<p id=\"p159\">Foi do passeio.</p>",
+    "<p id=\"p160\">D. ADELAIDE</p>",
+    "<p id=\"p161\">De que é que você gosta mais, da Tijuca ou da cidade?</p>",
+    "<p id=\"p162\">D. CARLOTA</p>",
+    "<p id=\"p163\">Eu por mim, ficava mettida aqui na Tijuca.</p>",
+    "<p id=\"p164\">MAGALHÃES</p>",
+    "<p id=\"p165\">Não creio. Sem bailes? sem theatro lyrico?</p>",
+    "<p id=\"p166\">D. CARLOTA</p>",
+    "<p id=\"p167\">Os bailes cançam, e não temos agora theatro lyrico.</p>",
+    "<p id=\"p168\">MAGALHÃES</p>",
+    "<p id=\"p169\">Mas, em summa, aqui ou na cidade, o que é preciso é que você ria; esse ar tristonho faz-lhe a cara feia.</p>",
+    "<p id=\"p170\">D. CARLOTA</p>",
+    "<p id=\"p171\">Mas eu rio. Ainda agora não pude deixar de rir vendo o Dr. Cavalcante.</p>",
+    "<p id=\"p172\">MAGALHÃES</p>",
+    "<p id=\"p173\">Porque?</p>",
+    "<p id=\"p174\">D. CARLOTA</p>",
+    "<p id=\"p175\">Elle passava ao longe, a cavallo, tão distrahido que levava a cabeça caida entre as orelhas do animal; ri da posição, mas lembrei-me que podia cair e ferir-se, e estremeci toda.</p>",
+    "<p id=\"p176\">MAGALHÃES</p>",
+    "<p id=\"p177\">Mas não caiu?</p>",
+    "<p id=\"p178\">CARLOTA</p>",
+    "<p id=\"p179\">Não.</p>",
+    "<p id=\"p180\">ADELAIDE</p>",
+    "<p id=\"p181\">Titia viu tambem?</p>",
+    "<p id=\"p182\">CARLOTA</p>",
+    "<p id=\"p183\">Mamãe ia-me falando da Grecia, do ceu da Grecia, dos monumentos da Grecia, do rei da Grecia; toda ella é Grecia, fala como se tivesse estado na Grecia.</p>",
+    "<p id=\"p184\">ADELAIDE</p>",
+    "<p id=\"p185\">Você quer ir comnosco para lá?</p>",
+    "<p id=\"p186\">CARLOTA</p>",
+    "<p id=\"p187\">Mamãe não ha de querer.</p>",
+    "<p id=\"p188\">ADELAIDE</p>",
+    "<p id=\"p189\">Talvez queira. (<em>Mostrando-lhe as gravuras do livro</em>) Olhe que bonitas vistas! Isto são ruinas. Aqui está uma scena de costumes. Olhe esta rapariga com um pote...</p>",
+    "<p id=\"p190\">MAGALHÃES, <em>á janella</em></p>",
+    "<p id=\"p191\">Cavalcante ahi vem.</p>",
+    "<p id=\"p192\">CARLOTA</p>",
+    "<p id=\"p193\">Não quero vel-o.</p>",
+    "<p id=\"p194\">ADELAIDE</p>",
+    "<p id=\"p195\">Porque?</p>",
+    "<p id=\"p196\">CARLOTA</p>",
+    "<p id=\"p197\">Agora que passou o medo, posso rir-me lembrando a figura que elle fazia.</p>",
+    "<p id=\"p198\">ADELAIDE</p>",
+    "<p id=\"p199\">Eu tambem vou. (<em>Saem as duas; Cavalcante apparece á porta, Magalhães deixa a janella.</em>)</p>",
+    "<h2 id=\"p200\">SCENA IV</h2>",
+    "<p id=\"p201\">CAVALCANTE e MAGALHÃES</p>",
+    "<p id=\"p202\">MAGALHÃES</p>",
+    "<p id=\"p203\">Entra. Como passaste a noite?</p>",
+    "<p id=\"p204\">CAVALCANTE</p>",
+    "<p id=\"p205\">Bem. Dei um bello passeio; fui até ao Vaticano e vi o papa. (<em>Magalhães olha espantado.</em>) Não te assustes, não estou doudo. Eis o que foi: o meu cavallo ia para um lado e o meu espirito para outro. Eu pensava em fazer-me frade; então todas as minhas idéas vestiram-se de burel, e entrei a ver sobrepelizes e tochas; emfim, cheguei a Roma, apresentei-me á porta do Vaticano e pedi para ver o papa. No momento em que Sua Santidade appareceu, prosternei-me, depois estremeci, despertei e vi que o meu corpo seguira atraz do sonho, e que eu ia quasi caindo.</p>",
+    "<p id=\"p206\">MAGALHÃES</p>",
+    "<p id=\"p207\">Foi então que a nossa prima Carlota deu comtigo ao longe.</p>",
+    "<p id=\"p208\">CAVALCANTE</p>",
+    "<p id=\"p209\">Tambem eu a vi, e, de vexado, piquei o cavallo.</p>",
+    "<p id=\"p210\">MAGALHÃES</p>",
+    "<p id=\"p211\">Mas, então ainda não perdeste essa idéa de ser frade?</p>",
+    "<p id=\"p212\">CAVALCANTE</p>",
+    "<p id=\"p213\">Não.</p>",
+    "<p id=\"p214\">MAGALHÃES</p>",
+    "<p id=\"p215\">Que paixão romanesca!</p>",
+    "<p id=\"p216\">CAVALCANTE</p>",
+    "<p id=\"p217\">Não, Magalhães; reconheço agora o que vale o mundo com as suas perfidias e tempestades. Quero achar um abrigo contra ellas; esse abrigo é o claustro. Não sairei nunca da minha cella, e buscarei esquecer deante do altar...</p>",
+    "<p id=\"p218\">MAGALHÃES</p>",
+    "<p id=\"p219\">Olha que vaes cair do cavallo!</p>",
+    "<p id=\"p220\">CAVALCANTE</p>",
+    "<p id=\"p221\">Não te rias, meu amigo!</p>",
+    "<p id=\"p222\">MAGALHÃES</p>",
+    "<p id=\"p223\">Não; quero só accordar-te. Realmente, estás ficando maluco. Não penses mais em semelhante moça. Ha no mundo milhares e milhares de moças eguaes á bella Dolores.</p>",
+    "<p id=\"p224\">CAVALCANTE</p>",
+    "<p id=\"p225\">Milhares e milhares? Mais uma razão para que eu me esconda em um convento. Mas é engano; ha só uma, e basta.</p>",
+    "<p id=\"p226\">MAGALHÃES</p>",
+    "<p id=\"p227\">Bem; não ha remedio se não entregar-te á minha tia.</p>",
+    "<p id=\"p228\">CAVALCANTE</p>",
+    "<p id=\"p229\">Á tua tia?</p>",
+    "<p id=\"p230\">MAGALHÃES</p>",
+    "<p id=\"p231\">Minha tia crê que tu deves padecer de alguma doença moral,—e adivinhou,—e fala de curar-te. Não sei se sabes que ella vive na persuasão de que cura todas as enfermidades moraes.</p>",
+    "<p id=\"p232\">CAVALCANTE</p>",
+    "<p id=\"p233\">Oh! eu sou incuravel!</p>",
+    "<p id=\"p234\">MAGALHÃES</p>",
+    "<p id=\"p235\">Por isso mesmo deves sujeitar-te aos seus remedios. Se te não curar, dar-te-ha alguma distracção, e é o que eu quero. (<em>Abre a charuteira, que está vazia</em>). Olha, espera aqui, lê algum livro; eu vou buscar charutos. (<em>Sae; Cavalcante pega num livro e senta-se.</em>)</p>",
+    "<h2 id=\"p236\">SCENA V</h2>",
+    "<p id=\"p237\">CAVALCANTE, D. CARLOTA, apparecendo ao fundo.</p>",
+    "<p id=\"p238\">D. CARLOTA</p>",
+    "<p id=\"p239\">Primo... (<em>Vendo Cavalcante</em>) Ah! perdão!</p>",
+    "<p id=\"p240\">CAVALCANTE (<em>erguendo-se</em>)</p>",
+    "<p id=\"p241\">Perdão de que?</p>",
+    "<p id=\"p242\">D. CARLOTA</p>",
+    "<p id=\"p243\">Cuidei que meu primo estava aqui; vim buscar um livro de gravuras de prima Adelaide; está aqui...</p>",
+    "<p id=\"p244\">CAVALCANTE</p>",
+    "<p id=\"p245\">A senhora viu-me passar a cavallo, ha uma hora, n&#x27;uma posição incommoda e inexplicavel.</p>",
+    "<p id=\"p246\">D. CARLOTA</p>",
+    "<p id=\"p247\">Perdão, mas...</p>",
+    "<p id=\"p248\">CAVALCANTE</p>",
+    "<p id=\"p249\">Quero dizer-lhe que eu levava na cabeça uma idéa séria, um negocio grave.</p>",
+    "<p id=\"p250\">D. CARLOTA</p>",
+    "<p id=\"p251\">Creio.</p>",
+    "<p id=\"p252\">CAVALCANTE</p>",
+    "<p id=\"p253\">Deus queira que nunca possa entender o que era! Basta crer. Foi a distracção que me deu aquella postura inexplicavel. Na minha familia quasi todos são distrahidos. Um dos meus tios morreu na guerra do Paraguay, por cousa de uma distracção; era capitão de engenharia...</p>",
+    "<p id=\"p254\">D. CARLOTA, <em>perturbada</em>.</p>",
+    "<p id=\"p255\">Oh! não me fale!</p>",
+    "<p id=\"p256\">CAVALCANTE</p>",
+    "<p id=\"p257\">Porque? Não póde tel-o conhecido.</p>",
+    "<p id=\"p258\">D. CARLOTA</p>",
+    "<p id=\"p259\">Não, senhor; desculpe-me, sou um pouco tonta. Vou levar o livro á minha prima.</p>",
+    "<p id=\"p260\">CAVALCANTE</p>",
+    "<p id=\"p261\">Peço-lhe perdão, mas...</p>",
+    "<p id=\"p262\">D. CARLOTA</p>",
+    "<p id=\"p263\">Passe bem. (<em>Vae até á porta.</em>)</p>",
+    "<p id=\"p264\">CAVALCANTE</p>",
+    "<p id=\"p265\">Mas, eu desejava saber...</p>",
+    "<p id=\"p266\">D. CARLOTA</p>",
+    "<p id=\"p267\">Não, não, perdôe-me (<em>Sae.</em>)</p>",
+    "<h2 id=\"p268\">SCENA VI</h2>",
+    "<p id=\"p269\">CAVALCANTE, só</p>",
+    "<p id=\"p270\">Não comprehendo; não sei se a offendi. Falei no tio João Pedro, que morreu no Paraguay, antes della nascer...</p>",
+    "<h2 id=\"p271\">SCENA VII</h2>",
+    "<p id=\"p272\">CAVALCANTE, D. LEOCADIA</p>",
+    "<p id=\"p273\">D. Leocadia, <em>ao fundo, aparte</em>.</p>",
+    "<p id=\"p274\">Está pensando (<em>Desce.</em>) Bom dia, Dr. Cavalcante!</p>",
+    "<p id=\"p275\">CAVALCANTE</p>",
+    "<p id=\"p276\">Como passou, minha senhora?</p>",
+    "<p id=\"p277\">D. LEOCADIA</p>",
+    "<p id=\"p278\">Bem, obrigada. Então meu sobrinho deixou-o aqui só?</p>",
+    "<p id=\"p279\">CAVALCANTE</p>",
+    "<p id=\"p280\">Foi buscar charutos, já volta.</p>",
+    "<p id=\"p281\">D. LEOCADIA</p>",
+    "<p id=\"p282\">Os senhores são muito amigos.</p>",
+    "<p id=\"p283\">CAVALCANTE</p>",
+    "<p id=\"p284\">Somos como dous irmãos.</p>",
+    "<p id=\"p285\">D. LEOCADIA</p>",
+    "<p id=\"p286\">Magalhães é um coração de ouro, e o senhor parece-me outro. Acho-lhe só um defeito, doutor... Desculpe-me esta franqueza de velha; acho que o senhor fala trocado.</p>",
+    "<p id=\"p287\">CAVALCANTE</p>",
+    "<p id=\"p288\">Disse-lhe hontem algumas tolices, não?</p>",
+    "<p id=\"p289\">D. LEOCADIA</p>",
+    "<p id=\"p290\">Tolices, é muito; umas palavras sem sentido.</p>",
+    "<p id=\"p291\">CAVALCANTE</p>",
+    "<p id=\"p292\">Sem sentido, insensatas, vem a dar na mesma.</p>",
+    "<p id=\"p293\">D. LEOCADIA, <em>pegando-lhe nas mãos</em>.</p>",
+    "<p id=\"p294\">Olhe bem para mim (<em>Pausa.</em>) Suspire. (<em>Cavalcante suspira.</em>) O senhor está doente; não negue que está doente,—moralmente, entenda-se; não negue! (<em>Solta-lhe as mãos.</em>)</p>",
+    "<p id=\"p295\">CAVALCANTE</p>",
+    "<p id=\"p296\">Negar seria mentir. Sim, minha senhora, confesso que tive um grandissimo desgosto...</p>",
+    "<p id=\"p297\">D. LEOCADIA</p>",
+    "<p id=\"p298\">Jogo de praça?</p>",
+    "<p id=\"p299\">CAVALCANTE</p>",
+    "<p id=\"p300\">Não, senhora.</p>",
+    "<p id=\"p301\">D. LEOCADIA</p>",
+    "<p id=\"p302\">Ambições politicas mallogradas?</p>",
+    "<p id=\"p303\">CAVALCANTE</p>",
+    "<p id=\"p304\">Não conheço politica.</p>",
+    "<p id=\"p305\">D. LEOCADIA</p>",
+    "<p id=\"p306\">Algum livro mal recebido pela imprensa?</p>",
+    "<p id=\"p307\">CAVALCANTE</p>",
+    "<p id=\"p308\">Só escrevo cartas particulares.</p>",
+    "<p id=\"p309\">D. LEOCADIA</p>",
+    "<p id=\"p310\">Não atino. Diga francamente; eu sou medico de enfermidades moraes, e posso cural-o. Ao medico diz-se tudo. Ande, fale, conte-me tudo, tudo, tudo. Não se trata de amores?...</p>",
+    "<p id=\"p311\">CAVALCANTE, <em>suspirando</em>.</p>",
+    "<p id=\"p312\">Trata-se justamente de amores.</p>",
+    "<p id=\"p313\">D. LEOCADIA</p>",
+    "<p id=\"p314\">Paixão grande?</p>",
+    "<p id=\"p315\">CAVALCANTE</p>",
+    "<p id=\"p316\">Oh! immensa!</p>",
+    "<p id=\"p317\">D. LEOCADIA</p>",
+    "<p id=\"p318\">Não quero saber o nome da pessoa, não é preciso. Naturalmente, bonita?</p>",
+    "<p id=\"p319\">CAVALCANTE</p>",
+    "<p id=\"p320\">Como um anjo!</p>",
+    "<p id=\"p321\">D. LEOCADIA</p>",
+    "<p id=\"p322\">O coração também era de anjo?</p>",
+    "<p id=\"p323\">CAVALCANTE</p>",
+    "<p id=\"p324\">Póde ser, mas de anjo mau.</p>",
+    "<p id=\"p325\">D. LEOCADIA</p>",
+    "<p id=\"p326\">Uma ingrata...</p>",
+    "<p id=\"p327\">CAVALCANTE</p>",
+    "<p id=\"p328\">Uma perversa!</p>",
+    "<p id=\"p329\">D. LEOCADIA</p>",
+    "<p id=\"p330\">Diabolica...</p>",
+    "<p id=\"p331\">CAVALCANTE</p>",
+    "<p id=\"p332\">Sem entranhas!</p>",
+    "<p id=\"p333\">D. LEOCADIA</p>",
+    "<p id=\"p334\">Vê que estou adivinhando. Console-se; uma creatura dessas não acha casamento.</p>",
+    "<p id=\"p335\">CAVALCANTE</p>",
+    "<p id=\"p336\">Já achou!</p>",
+    "<p id=\"p337\">D. LEOCADIA</p>",
+    "<p id=\"p338\">Já?</p>",
+    "<p id=\"p339\">CAVALCANTE</p>",
+    "<p id=\"p340\">Casou, minha senhora; teve a crueldade de casar com um primo.</p>",
+    "<p id=\"p341\">D. LEOCADIA</p>",
+    "<p id=\"p342\">Os primos quasi que não nascem para outra cousa. Diga-me, não procurou esquecer o mal nas folias proprias de rapazes?</p>",
+    "<p id=\"p343\">CAVALCANTE</p>",
+    "<p id=\"p344\">Oh! não! Meu unico prazer é pensar nella.</p>",
+    "<p id=\"p345\">D. LEOCADIA</p>",
+    "<p id=\"p346\">Desgraçado! Assim nunca ha de sarar.</p>",
+    "<p id=\"p347\">CAVALCANTE</p>",
+    "<p id=\"p348\">Vou tratar de esquecel-a.</p>",
+    "<p id=\"p349\">D. LEOCADIA</p>",
+    "<p id=\"p350\">De que modo?</p>",
+    "<p id=\"p351\">CAVALCANTE</p>",
+    "<p id=\"p352\">De um modo velho, alguns dizem que já obsoleto e archaico. Penso em fazer-me frade. Ha de haver em algum recanto do mundo um claustro em que não penetre sol nem lua.</p>",
+    "<p id=\"p353\">D. LEOCADIA</p>",
+    "<p id=\"p354\">Que illusão! Lá mesmo achará a sua namorada. Ha de vel-a nas paredes da cella, no tecto, no chão, nas folhas do breviario. O silencio far-se-ha boca da moça, a solidão será o seu corpo.</p>",
+    "<p id=\"p355\">CAVALCANTE</p>",
+    "<p id=\"p356\">Então estou perdido. Onde acharei paz e esquecimento?</p>",
+    "<p id=\"p357\">D. LEOCADIA</p>",
+    "<p id=\"p358\">Póde ser frade sem ficar no convento. No seu caso o remedio naturalmente indicado é ir prégar... na China, por exemplo. Va prégar aos infieis na China. Paredes de convento são mais perigosas que olhos de chinezas. Ande, vá pregar na China. No fim de dez annos está curado. Volte, metta-se no convento e não achará lá o diabo.</p>",
+    "<p id=\"p359\">CAVALCANTE</p>",
+    "<p id=\"p360\">Está certa que na China...</p>",
+    "<p id=\"p361\">D. LEOCADIA</p>",
+    "<p id=\"p362\">Certissima.</p>",
+    "<p id=\"p363\">CAVALCANTE</p>",
+    "<p id=\"p364\">O seu remedio é muito amargo! Porque é que me não manda antes para o Egypto? Também é paiz de infieis.</p>",
+    "<p id=\"p365\">D. LEOCADIA</p>",
+    "<p id=\"p366\">Não serve; é a terra daquella rainha... Como se chama?</p>",
+    "<p id=\"p367\">CAVALCANTE</p>",
+    "<p id=\"p368\">Cleopatra? Morreu ha tantos seculos!</p>",
+    "<p id=\"p369\">D. LEOCADIA</p>",
+    "<p id=\"p370\">Meu marido disse que era uma desmiolada.</p>",
+    "<p id=\"p371\">CAVALCANTE</p>",
+    "<p id=\"p372\">Seu marido era, talvez, um erudito. Minha senhora, não se aprende amor nos livros velhos, mas nos olhos bonitos; por isso, estou certo de que elle adorava a V. Ex.</p>",
+    "<p id=\"p373\">D. LEOCADIA</p>",
+    "<p id=\"p374\">Ah! ah! Já o doente começa a adular o medico. Não, senhor, ha de ir á China. Lá ha mais livros velhos que olhos bonitos. Ou não tem confiança em mim?</p>",
+    "<p id=\"p375\">CAVALCANTE</p>",
+    "<p id=\"p376\">Oh! tenho, tenho. Mas ao doente é permittido fazer uma careta antes de engolir a pilula. Obedeço; vou para a China. Dez annos, não?</p>",
+    "<p id=\"p377\">D. LEOCADIA, <em>levanta-se</em>.</p>",
+    "<p id=\"p378\">Dez ou quinze, se quizer; mas antes dos quinze está curado.</p>",
+    "<p id=\"p379\">CAVALCANTE</p>",
+    "<p id=\"p380\">Vou.</p>",
+    "<p id=\"p381\">D. LEOCADIA</p>",
+    "<p id=\"p382\">Muito bem. A sua doença é tal que só com remedios fortes. Vá; dez annos passam depressa.</p>",
+    "<p id=\"p383\">CAVALCANTE</p>",
+    "<p id=\"p384\">Obrigado, minha senhora.</p>",
+    "<p id=\"p385\">D. LEOCADIA</p>",
+    "<p id=\"p386\">Até logo.</p>",
+    "<p id=\"p387\">CAVALCANTE</p>",
+    "<p id=\"p388\">Não, minha senhora, vou já.</p>",
+    "<p id=\"p389\">D. LEOCADIA</p>",
+    "<p id=\"p390\">Já para a China!</p>",
+    "<p id=\"p391\">CAVALCANTE</p>",
+    "<p id=\"p392\">Vou arranjar as malas, e amanhã embarco para a Europa; vou a Roma, depois sigo immediatamente para a China. Até daqui a dez annos. (<em>Estende-lhe a mão.</em>)</p>",
+    "<p id=\"p393\">D. LEOCADIA</p>",
+    "<p id=\"p394\">Fique ainda uns dias...</p>",
+    "<p id=\"p395\">CAVALCANTE</p>",
+    "<p id=\"p396\">Não posso.</p>",
+    "<p id=\"p397\">D. LEOCADIA</p>",
+    "<p id=\"p398\">Gosto de ver essa pressa; mas, emfim, póde esperar ainda uma semana.</p>",
+    "<p id=\"p399\">CAVALCANTE</p>",
+    "<p id=\"p400\">Não, não devo esperar. Quero ir ás pilulas, quanto antes; é preciso obedecer religiosamente ao medico.</p>",
+    "<p id=\"p401\">D. LEOCADIA</p>",
+    "<p id=\"p402\">Como eu gosto de ver um doente assim! O senhor tem fé no medico. O peior é que daqui a pouco, talvez, não se lembre delle.</p>",
+    "<p id=\"p403\">CAVALCANTE</p>",
+    "<p id=\"p404\">Oh! não! Hei de lembrar-me sempre, sempre!</p>",
+    "<p id=\"p405\">D. LEOCADIA</p>",
+    "<p id=\"p406\">No fim de dous annos escreva-me; informe-me sobre o seu estado, e talvez eu o faça voltar. Mas, não minta, olhe lá; se já tiver esquecido a namorada, consentirei que volte.</p>",
+    "<p id=\"p407\">CAVALCANTE</p>",
+    "<p id=\"p408\">Obrigado. Vou ter com seu sobrinho, e depois vou arranjar as malas.</p>",
+    "<p id=\"p409\">D. LEOCADIA</p>",
+    "<p id=\"p410\">Então não volta mais a esta casa?</p>",
+    "<p id=\"p411\">CAVALCANTE</p>",
+    "<p id=\"p412\">Virei daqui a pouco, uma visita de dez minutos, e depois desço, vou tomar passagem no paquete de amanhã.</p>",
+    "<p id=\"p413\">D. LEOCADIA</p>",
+    "<p id=\"p414\">Jante, ao menos, comnosco.</p>",
+    "<p id=\"p415\">CAVALCANTE</p>",
+    "<p id=\"p416\">Janto na cidade.</p>",
+    "<p id=\"p417\">D. LEOCADIA</p>",
+    "<p id=\"p418\">Bem, adeus; guardemos o nosso segredo. Adeus, Dr. Cavalcante. Creia-me: o senhor merece estar doente. Ha pessoas que adoecem sem merecimento nenhum; ao contrario, não merecem outra cousa mais que uma saude de ferro. O senhor nasceu para adoecer; que obediencia ao medico! que facilidade em engolir todas as nossas pilulas! Adeus!</p>",
+    "<p id=\"p419\">CAVALCANTE</p>",
+    "<p id=\"p420\">Adeus, D. Leocadia. (<em>Sae pelo fundo.</em>)</p>",
+    "<h2 id=\"p421\">SCENA VIII</h2>",
+    "<p id=\"p422\">D. LEOCADIA, D. ADELAIDE</p>",
+    "<p id=\"p423\">D. LEOCADIA</p>",
+    "<p id=\"p424\">Com dous annos de China está curado. (<em>Vendo entrar Adelaide</em>) O Dr. Cavalcante saiu agora mesmo. Ouviste o meu exame medico?</p>",
+    "<p id=\"p425\">D. ADELAIDE</p>",
+    "<p id=\"p426\">Não. Que lhe pareceu?</p>",
+    "<p id=\"p427\">D. LEOCADIA</p>",
+    "<p id=\"p428\">Cura-se.</p>",
+    "<p id=\"p429\">D. ADELAIDE</p>",
+    "<p id=\"p430\">De que modo?</p>",
+    "<p id=\"p431\">D. LEOCADIA</p>",
+    "<p id=\"p432\">Não posso dizer; é segredo profissional.</p>",
+    "<p id=\"p433\">D. ADELAIDE</p>",
+    "<p id=\"p434\">Em quantas semanas fica bem?</p>",
+    "<p id=\"p435\">D. LEOCADIA</p>",
+    "<p id=\"p436\">Em dez annos.</p>",
+    "<p id=\"p437\">D. ADELAIDE</p>",
+    "<p id=\"p438\">Misericordia! Dez annos!</p>",
+    "<p id=\"p439\">D. LEOCADIA</p>",
+    "<p id=\"p440\">Talvez dous; é moço, é robusto, a natureza ajudará a medicina, comquanto esteja muito atacado. Ahi vem teu marido.</p>",
+    "<h2 id=\"p441\">SCENA IX</h2>",
+    "<p id=\"p442\">Os mesmos, MAGALHÃES</p>",
+    "<p id=\"p443\">MAGALHÃES, <em>a D. Leocadia</em>.</p>",
+    "<p id=\"p444\">Cavalcante disse-me que vae embora; eu vim correndo saber o que é que lhe receitou.</p>",
+    "<p id=\"p445\">D. LEOCADIA</p>",
+    "<p id=\"p446\">Receitei-lhe um remedio energico, mas que ha de salval-o. Não são consolações de cacaracá. Coitado! Soffre muito, está gravemente doente; mas, descancem, meus filhos, juro-lhes, á fé do meu gráo, que hei de cural-o. Tudo é que me obedeça, e este obedece. Oh! aquelle crê em mim. E vocês, meus filhos? Como vão os meus doentesinhos? Não é verdade que estão curados? (<em>Sae pelo fundo.</em>)</p>",
+    "<h2 id=\"p447\">SCENA X</h2>",
+    "<p id=\"p448\">MAGALHÃES, D. ADELAIDE</p>",
+    "<p id=\"p449\">MAGALHÃES</p>",
+    "<p id=\"p450\">Tinha vontade de saber o que é que ella lhe receitou.</p>",
+    "<p id=\"p451\">D. ADELAIDE</p>",
+    "<p id=\"p452\">Não falemos disso.</p>",
+    "<p id=\"p453\">MAGALHÃES</p>",
+    "<p id=\"p454\">Sabes o que foi?</p>",
+    "<p id=\"p455\">D. ADELAIDE</p>",
+    "<p id=\"p456\">Não; mas titia disse-me que a cura se fará em dez annos. (<em>Espanto de Magalhães.</em>) Sim, dez annos; talvez dous, mas a cura certa é em dez annos.</p>",
+    "<p id=\"p457\">MAGALHÃES, <em>atordoado</em>.</p>",
+    "<p id=\"p458\">Dez annos!</p>",
+    "<p id=\"p459\">D. ADELAIDE</p>",
+    "<p id=\"p460\">Ou dous.</p>",
+    "<p id=\"p461\">MAGALHÃES</p>",
+    "<p id=\"p462\">Ou dous?</p>",
+    "<p id=\"p463\">D. ADELAIDE</p>",
+    "<p id=\"p464\">Ou dez.</p>",
+    "<p id=\"p465\">MAGALHÃES</p>",
+    "<p id=\"p466\">Dez annos! Mas é impossivel! Quiz brincar comtigo. Ninguem leva dez annos a sarar; ou sára antes ou morre.</p>",
+    "<p id=\"p467\">D. ADELAIDE</p>",
+    "<p id=\"p468\">Talvez ella pense que a melhor cura é a morte.</p>",
+    "<p id=\"p469\">MAGALHÃES</p>",
+    "<p id=\"p470\">Talvez. Dez annos!</p>",
+    "<p id=\"p471\">D. ADELAIDE</p>",
+    "<p id=\"p472\">Ou dous; não esqueças.</p>",
+    "<p id=\"p473\">MAGALHÃES</p>",
+    "<p id=\"p474\">Sim, ou dous; dous annos é muito, mas, ha casos... Vou ter com elle.</p>",
+    "<p id=\"p475\">D. ADELAIDE</p>",
+    "<p id=\"p476\">Se titia quiz enganar a gente, não é bom que os estranhos saibam. Vamos falar com ella, talvez que, pedindo muito, ella diga a verdade. Não leves essa cara assustada; é preciso falar-lhe naturalmente, com indifferença.</p>",
+    "<p id=\"p477\">MAGALHÃES</p>",
+    "<p id=\"p478\">Pois vamos.</p>",
+    "<p id=\"p479\">D. ADELAIDE</p>",
+    "<p id=\"p480\">Pensando bem, é melhor que eu vá só; entre mulheres...</p>",
+    "<p id=\"p481\">MAGALHÃES</p>",
+    "<p id=\"p482\">Não; ella continuará a zombar de ti; vamos juntos, estou sobre brazas.</p>",
+    "<p id=\"p483\">D. ADELAIDE</p>",
+    "<p id=\"p484\">Vamos.</p>",
+    "<p id=\"p485\">MAGALHÃES</p>",
+    "<p id=\"p486\">Dez annos!</p>",
+    "<p id=\"p487\">D. ADELAIDE</p>",
+    "<p id=\"p488\">Ou dous. (<em>Saem pelo fundo.</em>)</p>",
+    "<h2 id=\"p489\">SCENA XI</h2>",
+    "<p id=\"p490\">D. CARLOTA, entrando pela direita.</p>",
+    "<p id=\"p491\">Ninguem! Afinal foram-se! Esta casa anda hoje cheia de mysterios. Ha um quarto de hora quiz vir aqui, e prima Adelaide disse-me que não, que se tratavam aqui negocios graves. Pouco depois levantou-se e saiu; mas antes disso contou-me que mamãe é que quer que eu vá para a Grecia. A verdade é que todos me falam de Athenas, de ruinas, de danças gregas, da Acropole... Creio que é Acropole que se diz. (<em>Pega no livro que Magalhães estivera lendo, senta-se, abre e lê</em>) «Entre os proverbios gregos, ha um muito fino: Não consultes medico; consulta alguem que tenha estado doente.» Consultar alguem que tenha estado doente! Não sei que possa ser. (<em>Continua a ler em voz baixa.</em>)</p>",
+    "<h2 id=\"p492\">SCENA XII</h2>",
+    "<p id=\"p493\">D. CARLOTA, CAVALCANTE</p>",
+    "<p id=\"p494\">CAVALCANTE, <em>ao fundo</em>.</p>",
+    "<p id=\"p495\">D. Leocadia! (<em>Entra e fala de longe a Carlota, que está de costas.</em>) Quando eu ia a sair, lembrei-me...</p>",
+    "<p id=\"p496\">D. CARLOTA</p>",
+    "<p id=\"p497\">Quem é? (<em>Levanta-se.</em>) Ah! doutor!</p>",
+    "<p id=\"p498\">CAVALCANTE</p>",
+    "<p id=\"p499\">Desculpe-me, vinha falar á senhora sua mãe para lhe pedir um favor.</p>",
+    "<p id=\"p500\">D. CARLOTA</p>",
+    "<p id=\"p501\">Vou chamal-a.</p>",
+    "<p id=\"p502\">CAVALCANTE</p>",
+    "<p id=\"p503\">Não se incommode; falar-lhe-hei logo. Saberá por acaso se a senhora sua mãe conhece algum cardeal em Roma?</p>",
+    "<p id=\"p504\">D. CARLOTA</p>",
+    "<p id=\"p505\">Não sei, não, senhor.</p>",
+    "<p id=\"p506\">CAVALCANTE</p>",
+    "<p id=\"p507\">Queria pedir-lhe uma carta de apresentação; voltarei mais tarde (<em>Corteja, sae e pára.</em>) Ah! aproveito a occasião para lhe perguntar ainda uma vez em que é que a offendi?</p>",
+    "<p id=\"p508\">D. CARLOTA</p>",
+    "<p id=\"p509\">O senhor nunca me offendeu.</p>",
+    "<p id=\"p510\">CAVALCANTE</p>",
+    "<p id=\"p511\">Certamente que não; mas ainda ha pouco, falando-lhe de um tio meu, que morreu no Paraguay, tio João Pedro, capitão de engenharia...</p>",
+    "<p id=\"p512\">D. CARLOTA, <em>atalhando</em>.</p>",
+    "<p id=\"p513\">Porque é que o senhor quer ser apresentado a um cardeal?</p>",
+    "<p id=\"p514\">CAVALCANTE</p>",
+    "<p id=\"p515\">Bem respondido! Confesso que fui indiscreto com a minha pergunta. Já ha de saber que eu tenho distracções repentinas, e quando não caio no ridiculo, como hoje de manhã, caio na indiscreção. São segredos mais graves que os seus. É feliz, é bonita, póde contar com o futuro, emquanto que eu... Mas eu não quero aborrecel-a. O meu caso ha de andar em romances. (<em>Indicando o livro que ella tem na mão</em>) Talvez nesse.</p>",
+    "<p id=\"p516\">D. CARLOTA</p>",
+    "<p id=\"p517\">Não é romance. (<em>Dá-lhe o livro.</em>)</p>",
+    "<p id=\"p518\">CAVALCANTE</p>",
+    "<p id=\"p519\">Não? (<em>Lê o titulo</em>) Como? Está estudando a Grecia?</p>",
+    "<p id=\"p520\">D. CARLOTA</p>",
+    "<p id=\"p521\">Estou.</p>",
+    "<p id=\"p522\">CAVALCANTE</p>",
+    "<p id=\"p523\">Vae para lá?</p>",
+    "<p id=\"p524\">D. CARLOTA</p>",
+    "<p id=\"p525\">Vou, com prima Adelaide.</p>",
+    "<p id=\"p526\">CAVALCANTE</p>",
+    "<p id=\"p527\">Viagem de recreio, ou vae tratar-se?</p>",
+    "<p id=\"p528\">D. CARLOTA</p>",
+    "<p id=\"p529\">Deixe-me ir chamar mamãe.</p>",
+    "<p id=\"p530\">CAVALCANTE</p>",
+    "<p id=\"p531\">Perdôe-me ainda uma vez; fui indiscreto, retiro-me. (<em>Dá alguns passos para sair.</em>)</p>",
+    "<p id=\"p532\">D. CARLOTA</p>",
+    "<p id=\"p533\">Doutor! (<em>Cavalcante pára.</em>) Não se zangue commigo; sou um pouco tonta, o senhor é bom...</p>",
+    "<p id=\"p534\">Cavalcante, <em>descendo</em>.</p>",
+    "<p id=\"p535\">Não diga que sou bom; os infelizes são apenas infelizes. A bondade é toda sua. Ha poucos dias que nos conhecemos, e já nos zangámos, por minha causa. Não proteste; a causa é a minha molestia.</p>",
+    "<p id=\"p536\">D. CARLOTA</p>",
+    "<p id=\"p537\">O senhor está doente?</p>",
+    "<p id=\"p538\">CAVALCANTE</p>",
+    "<p id=\"p539\">Mortalmente.</p>",
+    "<p id=\"p540\">D. CARLOTA</p>",
+    "<p id=\"p541\">Não diga isso!</p>",
+    "<p id=\"p542\">CAVALCANTE</p>",
+    "<p id=\"p543\">Ou gravemente, se prefere.</p>",
+    "<p id=\"p544\">D. CARLOTA</p>",
+    "<p id=\"p545\">Ainda é muito. E que molestia é?</p>",
+    "<p id=\"p546\">CAVALCANTE</p>",
+    "<p id=\"p547\">Quanto ao nome, não ha accordo: loucura, espirito romanesco e muitos outros. Alguns dizem que é amor. Olhe, está outra vez aborrecida commigo!</p>",
+    "<p id=\"p548\">D. CARLOTA</p>",
+    "<p id=\"p549\">Oh! não, não, não. (<em>Procurando rir.</em>) É o contrario; estou até muito alegre. Diz-me então que está doente, louco...</p>",
+    "<p id=\"p550\">CAVALCANTE</p>",
+    "<p id=\"p551\">Louco de amor, é o que alguns dizem. Os autores divergem. Eu prefiro amor, por ser mais bonito, mas a molestia, qualquer que seja a causa, é cruel e terrivel. Não póde comprehender este <em>imbroglio</em>; peça a Deus que a conserva nessa boa e feliz ignorancia. Porque é que me está olhando assim? Quer talvez saber...</p>",
+    "<p id=\"p552\">D. CARLOTA</p>",
+    "<p id=\"p553\">Não, não quero saber nada.</p>",
+    "<p id=\"p554\">CAVALCANTE</p>",
+    "<p id=\"p555\">Não é crime ser curiosa.</p>",
+    "<p id=\"p556\">D. CARLOTA</p>",
+    "<p id=\"p557\">Seja ou não loucura, não quero ouvir historias como a sua.</p>",
+    "<p id=\"p558\">CAVALCANTE</p>",
+    "<p id=\"p559\">Já sabe qual é?</p>",
+    "<p id=\"p560\">D. CARLOTA</p>",
+    "<p id=\"p561\">Não.</p>",
+    "<p id=\"p562\">CAVALCANTE</p>",
+    "<p id=\"p563\">Não tenho direito de interrogal-a; mas ha já dez minutos que estamos neste gabinete, falando de cousas bem exquisitas para duas pessoas que apenas se conhecem.</p>",
+    "<p id=\"p564\">D. CARLOTA, <em>estendendo-lhe a mão</em></p>",
+    "<p id=\"p565\">Até logo.</p>",
+    "<p id=\"p566\">CAVALCANTE</p>",
+    "<p id=\"p567\">A sua mão está fria. Não se vá ainda embora; hão de achal-a agitada. Socegue um pouco, sente-se (<em>Carlota senta-se.</em>) Eu retiro-me.</p>",
+    "<p id=\"p568\">D. CARLOTA</p>",
+    "<p id=\"p569\">Passe bem.</p>",
+    "<p id=\"p570\">CAVALCANTE</p>",
+    "<p id=\"p571\">Até logo.</p>",
+    "<p id=\"p572\">D. CARLOTA</p>",
+    "<p id=\"p573\">Volta logo?</p>",
+    "<p id=\"p574\">CAVALCANTE</p>",
+    "<p id=\"p575\">Não, não volto mais; queria enganal-a.</p>",
+    "<p id=\"p576\">D. CARLOTA</p>",
+    "<p id=\"p577\">Enganar-me porque?</p>",
+    "<p id=\"p578\">CAVALCANTE</p>",
+    "<p id=\"p579\">Porque já fui enganado uma vez. Ouça-me; são duas palavras. Eu gostava muito de uma moça que tinha a sua belleza, e ella casou com outro. Eis a minha molestia.</p>",
+    "<p id=\"p580\">D. CARLOTA, <em>erguendo-se</em></p>",
+    "<p id=\"p581\">Como assim?</p>",
+    "<p id=\"p582\">CAVALCANTE</p>",
+    "<p id=\"p583\">É verdade; casou com outro.</p>",
+    "<p id=\"p584\">D. CARLOTA, <em>indignada</em></p>",
+    "<p id=\"p585\">Que acção vil!</p>",
+    "<p id=\"p586\">CAVALCANTE</p>",
+    "<p id=\"p587\">Não acha?</p>",
+    "<p id=\"p588\">D. CARLOTA</p>",
+    "<p id=\"p589\">E ella gostava do senhor?</p>",
+    "<p id=\"p590\">CAVALCANTE</p>",
+    "<p id=\"p591\">Apparentemente; mas, depois vi que eu não era mais que um passatempo.</p>",
+    "<p id=\"p592\">D. CARLOTA, <em>animando-se aos poucos</em></p>",
+    "<p id=\"p593\">Um passatempo! Fazia-lhe juramentos, dizia-lhe que o senhor era a sua unica ambição, o seu verdadeiro Deus, parecia orgulhosa em contemplal-o por horas infinitas, dizia-lhe tudo, tudo, umas cousas que pareciam cair do ceu, e suspirava...</p>",
+    "<p id=\"p594\">CAVALCANTE</p>",
+    "<p id=\"p595\">Sim, suspirava, mas...</p>",
+    "<p id=\"p596\">D. CARLOTA, <em>muito animada</em></p>",
+    "<p id=\"p597\">Um dia abandonou-o, sem uma só palavra de saudade nem de consolação, fugiu e foi casar com uma viuva hespanhola!</p>",
+    "<p id=\"p598\">CAVALCANTE, <em>espantado</em></p>",
+    "<p id=\"p599\">Uma viuva hespanhola!</p>",
+    "<p id=\"p600\">D. CARLOTA</p>",
+    "<p id=\"p601\">Ah! tem muita razão em estar doente!</p>",
+    "<p id=\"p602\">CAVALCANTE</p>",
+    "<p id=\"p603\">Mas que viuva hespanhola é essa de que me fala?</p>",
+    "<p id=\"p604\">D. CARLOTA, <em>caindo em si</em></p>",
+    "<p id=\"p605\">Eu falei-lhe de uma viuva hespanhola?</p>",
+    "<p id=\"p606\">CAVALCANTE</p>",
+    "<p id=\"p607\">Falou.</p>",
+    "<p id=\"p608\">D. CARLOTA</p>",
+    "<p id=\"p609\">Foi engano... Adeus, sr. doutor.</p>",
+    "<p id=\"p610\">CAVALCANTE</p>",
+    "<p id=\"p611\">Espere um instante. Creio que me comprehendeu. Falou com tal paixão que os medicos não têm. Oh! como eu execro os medicos! principalmente os que me mandam para a China.</p>",
+    "<p id=\"p612\">D. CARLOTA</p>",
+    "<p id=\"p613\">O senhor vae para a China?</p>",
+    "<p id=\"p614\">CAVALCANTE</p>",
+    "<p id=\"p615\">Vou; mas não diga nada! foi sua mãe que me deu esta receita.</p>",
+    "<p id=\"p616\">D. CARLOTA</p>",
+    "<p id=\"p617\">A China é muito longe!</p>",
+    "<p id=\"p618\">CAVALCANTE</p>",
+    "<p id=\"p619\">Creio até que está fóra do mundo.</p>",
+    "<p id=\"p620\">D. CARLOTA</p>",
+    "<p id=\"p621\">Tão longe porque?</p>",
+    "<p id=\"p622\">CAVALCANTE</p>",
+    "<p id=\"p623\">Boa palavra essa. Sim, porque ir á China, se a gente póde sarar na Grecia? Dizem que a Grecia é muito efficaz para estas feridas; ha quem affirme que não ha melhor para as que são feitas pelos capitães de engenharia. Quanto tempo vae lá passar?</p>",
+    "<p id=\"p624\">D. CARLOTA</p>",
+    "<p id=\"p625\">Não sei. Um anno, talvez.</p>",
+    "<p id=\"p626\">CAVALCANTE</p>",
+    "<p id=\"p627\">Crê que eu possa sarar n&#x27;um anno?</p>",
+    "<p id=\"p628\">D. CARLOTA</p>",
+    "<p id=\"p629\">É possivel.</p>",
+    "<p id=\"p630\">CAVALCANTE</p>",
+    "<p id=\"p631\">Talvez sejam precisos dous,—dous ou tres.</p>",
+    "<p id=\"p632\">D. CARLOTA</p>",
+    "<p id=\"p633\">Ou tres.</p>",
+    "<p id=\"p634\">CAVALCANTE</p>",
+    "<p id=\"p635\">Quatro, cinco...</p>",
+    "<p id=\"p636\">D. CARLOTA</p>",
+    "<p id=\"p637\">Cinco, seis...</p>",
+    "<p id=\"p638\">CAVALCANTE</p>",
+    "<p id=\"p639\">Depende menos do paiz que da doença.</p>",
+    "<p id=\"p640\">D. CARLOTA</p>",
+    "<p id=\"p641\">Ou do doente.</p>",
+    "<p id=\"p642\">CAVALCANTE</p>",
+    "<p id=\"p643\">Ou do doente. Já a passagem do mar póde ser que me faça bem. A minha molestia casou com um primo. A sua (perdôe esta outra indiscreção; é a ultima) a sua casou com a viuva hespanhola. As hespanholas, mórmente viuvas, são detestaveis. Mas, diga-me uma cousa: se uma pessoa já está curada, que é que vae fazer á Grecia?</p>",
+    "<p id=\"p644\">D. CARLOTA</p>",
+    "<p id=\"p645\">Convalescer, naturalmente. O senhor, como ainda está doente, vae para a China.</p>",
+    "<p id=\"p646\">CAVALCANTE</p>",
+    "<p id=\"p647\">Tem razão. Entretanto, começo a ter medo de morrer... Pensou alguma vez na morte?</p>",
+    "<p id=\"p648\">D. CARLOTA</p>",
+    "<p id=\"p649\">Pensa-se nella, mas lá vem um dia em que a gente acceita a vida, seja como fôr.</p>",
+    "<p id=\"p650\">CAVALCANTE</p>",
+    "<p id=\"p651\">Vejo que sabe muita cousa.</p>",
+    "<p id=\"p652\">D. CARLOTA</p>",
+    "<p id=\"p653\">Não sei nada; sou uma tagarella, que o senhor obrigou a dar por páos e por pedras; mas, como é a ultima vez que nos vemos, não importa. Agora, passe bem.</p>",
+    "<p id=\"p654\">CAVALCANTE</p>",
+    "<p id=\"p655\">Adeus, D. Carlota!</p>",
+    "<p id=\"p656\">D. CARLOTA</p>",
+    "<p id=\"p657\">Adeus, doutor!</p>",
+    "<p id=\"p658\">CAVALCANTE</p>",
+    "<p id=\"p659\">Adeus. (<em>Dá um passo para a porta do fundo.</em>) Talvez eu vá a Athenas; não fuja se me vir vestido de frade.</p>",
+    "<p id=\"p660\">D.CARLOTA (<em>indo a elle</em>)</p>",
+    "<p id=\"p661\">De frade? O senhor vae ser frade?</p>",
+    "<p id=\"p662\">CAVALCANTE</p>",
+    "<p id=\"p663\">Frade. Sua mãe approva-me, comtanto que eu vá á China. Parece-lhe que devo obedecer a esta vocação, ainda depois de perdida?</p>",
+    "<p id=\"p664\">D. CARLOTA</p>",
+    "<p id=\"p665\">É difficil obedecer a uma vocação perdida.</p>",
+    "<p id=\"p666\">CAVALCANTE</p>",
+    "<p id=\"p667\">Talvez nem a tivesse, e ninguem se deu ao trabalho de me dissuadir. Foi aqui, a seu lado, que comecei a mudar. A sua voz sae de um coração que padeceu tambem, e sabe falar a quem padece. Olhe, julgue-me doudo, se quizer, mas eu vou pedir-lhe um favor: conceda-me que a ame (<em>Carlota, perturbada, volta o rosto</em>). Não lhe peço que me ame, mas que se deixe amar; é um modo de ser grato. Se fosse uma santa, não podia impedir que lhe accendesse uma vela.</p>",
+    "<p id=\"p668\">D.CARLOTA</p>",
+    "<p id=\"p669\">Não falemos mais nisto, e separemo-nos.</p>",
+    "<p id=\"p670\">CAVALCANTE</p>",
+    "<p id=\"p671\">A sua voz treme; olhe para mim...</p>",
+    "<p id=\"p672\">D. CARLOTA</p>",
+    "<p id=\"p673\">Adeus; ahi vem mamãe.</p>",
+    "<h2 id=\"p674\">SCENA XIII</h2>",
+    "<p id=\"p675\">Os mesmos, D. LEOCADIA</p>",
+    "<p id=\"p676\">D. LEOCADIA</p>",
+    "<p id=\"p677\">Que é isto, doutor? Então o senhor quer só um anno de China? Vieram pedir-me que reduzisse a sua ausencia.</p>",
+    "<p id=\"p678\">CAVALCANTE</p>",
+    "<p id=\"p679\">D. Carlota lhe dirá o que eu desejo.</p>",
+    "<p id=\"p680\">D. CARLOTA</p>",
+    "<p id=\"p681\">O doutor veiu saber se mamãe conhece algum cardeal em Roma.</p>",
+    "<p id=\"p682\">CAVALCANTE</p>",
+    "<p id=\"p683\">A principio era um cardeal; agora basta um vigario.</p>",
+    "<p id=\"p684\">D. LEOCADIA</p>",
+    "<p id=\"p685\">Um vigario? Para que?</p>",
+    "<p id=\"p686\">CAVALCANTE</p>",
+    "<p id=\"p687\">Não posso dizer.</p>",
+    "<p id=\"p688\">D. LEOCADIA, <em>a Carlota</em></p>",
+    "<p id=\"p689\">Deixa-nos sós, Carlota; o doutor quer fazer-me uma confidencia.</p>",
+    "<p id=\"p690\">CAVALCANTE</p>",
+    "<p id=\"p691\">Não, não, ao contrario... D. Carlota póde ficar. O que eu quero dizer é que um vigario basta para casar.</p>",
+    "<p id=\"p692\">D. LEOCADIA</p>",
+    "<p id=\"p693\">Casar a quem?</p>",
+    "<p id=\"p694\">CAVALCANTE</p>",
+    "<p id=\"p695\">Não é já, falta-me ainda a noiva.</p>",
+    "<p id=\"p696\">D. LEOCADIA</p>",
+    "<p id=\"p697\">Mas quem é que me está falando?</p>",
+    "<p id=\"p698\">CAVALCANTE</p>",
+    "<p id=\"p699\">Sou eu, D. Leocadia.</p>",
+    "<p id=\"p700\">D. LEOCADIA</p>",
+    "<p id=\"p701\">O senhor! o senhor! o senhor!</p>",
+    "<p id=\"p702\">CAVALCANTE</p>",
+    "<p id=\"p703\">Eu mesmo. Pedi licença a alguem...</p>",
+    "<p id=\"p704\">D. LEOCADIA</p>",
+    "<p id=\"p705\">Para casar?</p>",
+    "<h2 id=\"p706\">SCENA XIV</h2>",
+    "<p id=\"p707\">Os mesmos, MAGALHÃES, D. LEOCADIA</p>",
+    "<p id=\"p708\">MAGALHÃES</p>",
+    "<p id=\"p709\">Consentiu, titia?</p>",
+    "<p id=\"p710\">D. LEOCADIA</p>",
+    "<p id=\"p711\">Em reduzir a China a um anno? Mas elle agora quer a vida inteira.</p>",
+    "<p id=\"p712\">MAGALHÃES</p>",
+    "<p id=\"p713\">Estás doudo?</p>",
+    "<p id=\"p714\">D. LEOCADIA</p>",
+    "<p id=\"p715\">Sim, a vida inteira, mas é para casar. (<em>D. Carlota fala baixo a D. Adelaide</em>) Você entende, Magalhães?</p>",
+    "<p id=\"p716\">CAVALCANTE</p>",
+    "<p id=\"p717\">Eu, que devia entender, não entendo.</p>",
+    "<p id=\"p718\">D. ADELAIDE, <em>que ouviu D. Carlota</em></p>",
+    "<p id=\"p719\">Entendo eu. O Dr. Cavalcante contou as suas tristezas a Carlota, e Carlota, meia curada do seu proprio mal, expoz sem querer o que tinha sentido. Entenderam-se e casam-se.</p>",
+    "<p id=\"p720\">D. LEOCADIA, <em>a Carlota</em></p>",
+    "<p id=\"p721\">Devéras? (<em>D. Carlota baixa os olhos</em>) Bem; como é para saude dos dous, concedo; são mais duas curas!</p>",
+    "<p id=\"p722\">MAGALHÃES</p>",
+    "<p id=\"p723\">Perdão; estas fizeram-se pela receita de um proverbio grego que está aqui neste livro (<em>Abre o livro</em>) «Não consultes medico; consulta alguem que tenha estado doente.»</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "verse"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "Não consultes medico"
+    },
+    {
+      "paragraph": 1,
+      "title": "PESSOAS"
+    },
+    {
+      "paragraph": 4,
+      "title": "SCENA I"
+    },
+    {
+      "paragraph": 50,
+      "title": "SCENA II"
+    },
+    {
+      "paragraph": 154,
+      "title": "SCENA III"
+    },
+    {
+      "paragraph": 200,
+      "title": "SCENA IV"
+    },
+    {
+      "paragraph": 236,
+      "title": "SCENA V"
+    },
+    {
+      "paragraph": 268,
+      "title": "SCENA VI"
+    },
+    {
+      "paragraph": 271,
+      "title": "SCENA VII"
+    },
+    {
+      "paragraph": 421,
+      "title": "SCENA VIII"
+    },
+    {
+      "paragraph": 441,
+      "title": "SCENA IX"
+    },
+    {
+      "paragraph": 447,
+      "title": "SCENA X"
+    },
+    {
+      "paragraph": 489,
+      "title": "SCENA XI"
+    },
+    {
+      "paragraph": 492,
+      "title": "SCENA XII"
+    },
+    {
+      "paragraph": 674,
+      "title": "SCENA XIII"
+    },
+    {
+      "paragraph": 706,
+      "title": "SCENA XIV"
+    }
+  ],
+  "paragraphCount": 724,
+  "wordCount": 5172,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "67935",
+    "url": "https://www.gutenberg.org/cache/epub/67935/pg67935-images.html#Nao_consultes_medico",
+    "edition": "Reliquias de Casa Velha. Rio de Janeiro e Paris, H. Garnier, 1906.",
+    "transcriptionCredits": "Rita Farinha, Alberto Manuel Brandão Simões e Online Distributed Proofreading Team"
+  },
+  "description": "Não consultes medico, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Não consultes medico, de Machado de Assis. Leitura online, PDF e EPUB.",
+  "pdfPages": 42,
+  "downloads": {
+    "pdf": {
+      "filename": "Nao_Consultes_Medico_Machado_De_Assis.pdf",
+      "bytes": 1019722,
+      "sha256": "f7bb869913109a51e35d8d0724ec2a1066ff07dc5f3e351a8a82143079de3c69"
+    },
+    "epub": {
+      "filename": "Nao_Consultes_Medico_Machado_De_Assis.epub",
+      "bytes": 771780,
+      "sha256": "9851079519dbe05d127b40ec83cb37228f3194d87fafb1e20ab8e569d718e138"
+    }
+  }
+}

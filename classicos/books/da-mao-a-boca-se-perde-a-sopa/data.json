@@ -1,0 +1,2528 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "da-mao-a-boca-se-perde-a-sopa",
+  "title": "Da mão á boca se perde a sopa",
+  "originalTitle": "Da mão á boca se perde a sopa",
+  "author": "Visconde de Taunay",
+  "language": "pt-BR",
+  "collection": "Teatro",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-da-mao-a-boca-se-perde-a-sopa-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-da-mao-a-boca-se-perde-a-sopa-20261210/",
+  "titlePage": {
+    "title": "Da mão á boca se perde a sopa",
+    "author": "Visconde de Taunay",
+    "collection": "Teatro",
+    "genre": "Teatro",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": ""
+  },
+  "technical": [
+    "<b>Da mão á boca se perde a sopa · Visconde de Taunay</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Teatro.",
+    "Edição-fonte: Historias Brazileiras. Rio de Janeiro, B. L. Garnier, 1874. Taunay assina Sylvio Dinarte.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/62525/pg62525-images.html#DA_MAO_A_BOCA_SE_PERDE_A_SOPA\">Project Gutenberg, eBook n.º 62525</a>.",
+    "Transcrição: Rita Farinha e Online DistributedProofreading Team.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Na edição de 1874, o autor assina Sylvio Dinarte.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">DA MÃO Á BOCA SE PERDE A SOPA<br/> PROVERBIO EM 1 ACTO</h2>",
+    "<h2 id=\"p1\">PERSONAGENS</h2>",
+    "<p id=\"p2\">Manoel Ribeiro, capitalista.</p>",
+    "<p id=\"p3\">D. Rita, mãe de</p>",
+    "<p id=\"p4\">Isabel.</p>",
+    "<p id=\"p5\">Antonio da Fonseca, tio de</p>",
+    "<p id=\"p6\">Miguel Faria.</p>",
+    "<p id=\"p7\">João de Siqueira.</p>",
+    "<p id=\"p8\">Alfredo Rocha, primo de Isabel.</p>",
+    "<p id=\"p9\">Ignacio Lemos, pae de</p>",
+    "<p id=\"p10\">Alberto Lemos.</p>",
+    "<p id=\"p11\">Um criado.</p>",
+    "<p id=\"p12\">A scena passa-se no Rio de Janeiro.</p>",
+    "<p id=\"p13\">Época—1871.</p>",
+    "<h2 id=\"p14\">DA MÃO A BOCA SE PERDE A SOPA<br/> PROVERBIO</h2>",
+    "<h2 id=\"p15\">ACTO UNICO</h2>",
+    "<h2 id=\"p16\">SCENA I</h2>",
+    "<p id=\"p17\">Sala de visitas de Manoel Ribeiro: mobilia rica. No meio, uma mesa com tapete de gosto. Nos consolos jarras com flôres. Portas lateraes e ao fundo.</p>",
+    "<p id=\"p18\">Manoel Ribeiro, Fonseca.</p>",
+    "<p id=\"p19\">Ribeiro (<em>passeia de um lado para outro, ao passo que Fonseca está sentado junto á mesa</em>).—É como lhe digo, meu amigo; tudo póde se arranjar...</p>",
+    "<p id=\"p20\">Fonseca.—Então não lhe desagrada a minha proposta?</p>",
+    "<p id=\"p21\">Ribeiro.—Sinceramente, não. Eu, além d’isso, já a esperava... Combinei certas cousas... vi em você uns ares. É que não sou nenhum palerma: previ que breve teriamos que fallar a respeito e preveni D. Rita, minha mulher...</p>",
+    "<p id=\"p22\">Fonseca.—Nós todos o conhecemos como homem sagaz.</p>",
+    "<p id=\"p23\">Ribeiro (<em>com simplicidade affectada</em>).—Sagacidade, não: alguma penetração... e quer que lhe diga uma cousa? (<em>parando diante de Fonseca que se levanta</em>) essa penetração não se desenvolveu como devêra por causa da educação que meus paes me derão. Oh! eu havia nascido para alguma cousa de grande n’este mundo... e que consegui afinal?... Que sou no fim de contas?</p>",
+    "<p id=\"p24\">Fonseca (<em>com calor</em>).—Oh! meu amigo, capitalista e muito forte!... Que se póde desejar mais?</p>",
+    "<p id=\"p25\">Ribeiro (<em>levantando os hombros</em>).—Qual!... E a gloria, Snr. Fonseca? A gloria?</p>",
+    "<p id=\"p26\">Fonseca (<em>com sorpreza</em>).—Que quer você com a gloria?</p>",
+    "<p id=\"p27\">Ribeiro (<em>apressadamente</em>).—Sim... ter um nome celebre, conhecido... ouvir a boca da fama apregoar os nossos triumphos, nossas façanhas... vêr-se apontado... sentir o nosso amor proprio docemente lisongeado... Então tudo isso de nada vale? Olhe, palavra de honra: eu quizéra agora, n’este momento, ter só uma côdea de pão duro que roer, comtanto que tivesse a certeza de que o nome de Manoel Ribeiro enchia os quatro cantos do universo... Pintar um quadro immenso... escrever um poema em cincoenta cantos ou um romance em trinta volumes... compôr uma marcha solemne para oitocentos e cincoenta professores (<em>com muito fogo</em>) hen? Que satisfação!... Como se deve ficar cheio!... Isso sim... isso é viver. Tudo o mais não passa de um penoso vegetar, como se a gente fosse simplesmente um páo de ipé ou de peroba... Para tudo aquillo é que eu nascera:... entretanto...</p>",
+    "<p id=\"p28\">Fonseca.—Entretanto?</p>",
+    "<p id=\"p29\">Ribeiro.—Desde os meus primeiros annos vi contrariada a minha vocação... Nasci na opulencia, cresci na riqueza, fui obrigado a cuidar de meus bens, a augmental-os, e com esses cuidados materiaes lá se foi extinguindo o fogo sagrado que em minha mente ardia, e que a miseria e o desgosto terião feito medrar como chamma devoradora...</p>",
+    "<p id=\"p30\">Fonseca.—Eu o acho, Sr. Ribeiro, poeta de mais...</p>",
+    "<p id=\"p31\">Ribeiro (<em>com ar desabusado e puchando o beiço</em>).—Eu poeta?... Aos cincoenta annos... depois de trinta de casado e bem casado?!... Já com uma filha em estado de tomar estado?!... Você então não conhece o poeta!... Poeta é um moço pallido, macerado de vigilias, namorador das estrellas, apaixonado louco de quanta mulher encontre, versejador em cima das fogueiras da inquisição ou espetado n’uma bayoneta, choramigador de desgraças por que nunca passou... de cotovelo rôto e chapéo amassado (<em>parando de repente e com satisfação</em>). Sinceramente agrada-me esta descripção... fui feliz devéras. (<em>Mudando de tom</em>) Se o poeta fôr velho então é philosopho... ou calvo como um urubú, ou possuidor de guedelha inculta e rebelde... unhas compridas, olhar desvairado, cantará as delicias da mocidade, que outr’ora lhe parecêra atroz, e desesperará da salvação da humanidade. Mas, no meio de tudo isso, como a gente sente o coração bater! Quantas alegrias, quantas doçuras nas privações... No juizo dos outros não passa de um infeliz... mas no intimo o poeta não troca as suas illusões pela fortuna de um principe... de um nababo...</p>",
+    "<p id=\"p32\">Fonseca.—De um Ribeiro... maganão!</p>",
+    "<p id=\"p33\">Ribeiro (<em>sorrindo-se meio resignado</em>).—Que quer você? Não tenho outro meio de me celebrisar... Custei a consolar-me... custei!... Tambem não estaria casado... não teria uma filha que é preciso dotar... Uma vez nestas condições é melhor... que eu possua algum dinheiro nos bolsos do que muitos versos na cachola. (<em>Rindo-se, approxima-se de Fonseca a piscar um olho</em>) Que diz, Snr. Fonseca? O senhor pensa tambem assim, não é? Diga com franqueza...</p>",
+    "<p id=\"p34\">Fonseca.—De certo os encargos de familia...</p>",
+    "<p id=\"p35\">Ribeiro (<em>abanando a cabeça com ar fino</em>).—Não é só por isso!.. É tambem por aquelle maganão... aquelle seu sobrinho... Que rapaz feliz!</p>",
+    "<p id=\"p36\">Fonseca (<em>com repentino enthusiasmo</em>).—Que actividade!</p>",
+    "<p id=\"p37\">Ribeiro.—Boa presença... bons cabellos...</p>",
+    "<p id=\"p38\">Fonseca (<em>encarecendo</em>).—Dentes excellentes!</p>",
+    "<p id=\"p39\">Ribeiro.—É um moço que tem futuro...</p>",
+    "<p id=\"p40\">Fonseca.—Calculista, meu amigo! Não dá um passo sem pensar; não diz uma palavra (<em>faz com as mãos gesto de quem pesa</em>) sem pesal-a cuidadosamente...</p>",
+    "<p id=\"p41\">Ribeiro (<em>com certa hesitação</em>).—Mas elle... me parece...</p>",
+    "<p id=\"p42\">Fonseca (<em>com algum receio</em>).—O que?</p>",
+    "<p id=\"p43\">Ribeiro.—Prosaico de mais...</p>",
+    "<p id=\"p44\">Fonseca (<em>arrebatado</em>).—Como prosaico! Diga realista... Um bom senso pratico que espanta... não vê as cousas senão como ellas são. Nada ás avéssas... nada de miragens... Pão pão, queijo queijo... É da minha escola... Por isso entreguei-lhe sem receio algum a gerencia de meus bens, e tudo corre ás mil maravilhas... A minha casa de cafés foi a mais poupada... o genero começou a baixar e eu tinha os armazens abarrotados. Assustei-me... Então... (<em>interrompe para assuar-se com estrondo</em>).</p>",
+    "<p id=\"p45\">Ribeiro (<em>com interesse</em>).—Então?</p>",
+    "<p id=\"p46\">Fonseca.—O Miguel tranquillisou-me e pôz-se a comprar mais...</p>",
+    "<p id=\"p47\">Ribeiro.—Ó homem, era arriscado.</p>",
+    "<p id=\"p48\">Fonseca (<em>com vivacidade e orgulho</em>).—Não era? Pois bem, dous dias depois subia o café e ahi vendemos com furia... Graças ao menino ganhei bastante. (<em>Com alguma ternura</em>) Ah! Snr. Ribeiro, o senhor faz um casamentão... Palavra de honra é um casamento de mão cheia...</p>",
+    "<p id=\"p49\">Ribeiro.—Estou certo que minha filha ha de ser feliz...</p>",
+    "<p id=\"p50\">Fonseca (<em>influindo-se pouco a pouco</em>).—Que duvida! Um noivo d’aquella força no movimento da praça!... Um olho tão firme nas subidas e descidas do café!... Que significa isso senão riquezas, sedas, commendas, e afinal baronatos e talvez até a carta de conselho! Depois... poucos filhos... Comprehende?... Não ha tempo.</p>",
+    "<p id=\"p51\">Ribeiro.—E isso é mais conforme á poesia...</p>",
+    "<p id=\"p52\">Fonseca.—De certo! E mesmo impedem-se subdivisões de fortuna...</p>",
+    "<p id=\"p53\">Ribeiro.—É pena que o seu sobrinho não cultive (<em>parando nas palavras</em>) alguma arte... Olhe, se eu fosse moço ensaiava o piano ou então a harpa (<em>com gesto de quem dedilha</em>). É tão gracioso!</p>",
+    "<p id=\"p54\">Fonseca (<em>meio admirado</em>).—Pois quer mais arte do que a que elle tem? Quer um teclado mais difficil de conhecer do que seja a opinião dos agiotas... do que o capricho dos homens da praça? Oh! se houver no mundo outro noivo como elle, certamente não ha tres... Não, isto lhe asseguro!... Muito brevemente elle terá de seu cento e cincoenta contos de réis... vinte e oito annos.... e um juizo!... Não é sovina... nem gastador; sempre no meio termo...</p>",
+    "<p id=\"p55\">Ribeiro.—Creio que elle agrada tambem á minha mulher...</p>",
+    "<p id=\"p56\">Fonseca.—Tenho toda a certeza. Não ha coração que lhe resista.</p>",
+    "<p id=\"p57\">Ribeiro.—E minha filha? Que pensará d’elle?</p>",
+    "<p id=\"p58\">Fonseca (<em>com segurança</em>).—Não póde deixar de sympathisar muito com o meu sobrinho...</p>",
+    "<p id=\"p59\">Ribeiro.—Elle não se lembrou ainda de offertar-lhe um album...</p>",
+    "<p id=\"p60\">Fonseca.—Qual album!...</p>",
+    "<p id=\"p61\">Ribeiro.—Na sua posição não lhe ficava mal... Um moço, quasi um noivo, entra em toda a parte com um album debaixo do braço e com versos de sua lavra ou de algum amigo... Isto agrada sempre ás mulheres...</p>",
+    "<p id=\"p62\">Fonseca.—Não duvido; mas um homem como o Miguel, falle com franqueza, póde estar a namorar? Confessemos que é um periodo difficil esse em que a gente sente necessidade de casar, procura uma noiva e tem que lhe fazer a côrte. Quem tem algum tacto vai logo simplificando tudo... Não vê como o Miguel sahe-se d’esse passo? Observou a sua reserva, a sua dignidade?.. Estou certissimo que elle ama a sua filha como um louco, mas quanta calma!... Hen? mal se percebe...</p>",
+    "<p id=\"p63\">Ribeiro.—Na verdade. Acho-o até frio de mais... Eu não quizéra levar o casamento de minha filha, como se fôra um negocio commercial...</p>",
+    "<p id=\"p64\">Fonseca.—Mas quem pensa em tal, Santo Deos?! Nada. É preciso que falle o sentimento... E quer que lhe dê uma prova? Ha dias o meu sobrinho disse-me com toda a convicção: se eu não casar com Isabel, hei de ter que fazer uma viagem á Europa para distrahir-me... Meça, Sr. Ribeiro, (<em>com tom grave</em>) o sacrificio! Um homem tão occupado! uma viagem e não é a Juiz de Fóra ou a Theresopolis. Qual! (<em>com ar funebre</em>) É á Europa!...</p>",
+    "<p id=\"p65\">Ribeiro.—Com effeito, se elle disse isso...</p>",
+    "<p id=\"p66\">Fonseca (<em>com imposição</em>).—Disse e fal-o. É rapaz de resolução... Tambem posso lhe afiançar: sabendo elle que você gosta tanto de poesia, é capaz de garatujar n’um instante resmas de papel, enchendo-as de versos...</p>",
+    "<p id=\"p67\">Ribeiro (<em>com ar de superioridade compassiva</em>).—Ah! isto fia-se mais fino! E a inspiração?</p>",
+    "<p id=\"p68\">Fonseca (<em>com resolução</em>).—Queira elle e veremos... Oh! que marido eu lhe dou, Sr. Ribeiro...</p>",
+    "<p id=\"p69\">Ribeiro.—Aceito-o para a minha filha... caso agrade, condição indispensavel.</p>",
+    "<p id=\"p70\">Fonseca.—É do que ninguem duvída... Elle entra n’esta casa com o pé direito... Fará a felicidade de todos; a sua, a de sua mulher...</p>",
+    "<p id=\"p71\">Ribeiro.—Basta que faça a de Isabel... É tudo quanto lhe pediremos.</p>",
+    "<p id=\"p72\">Fonseca.—Então, ao chegar sua senhora á sala, annuncia-se-lhe logo o acontecimento, não é?</p>",
+    "<p id=\"p73\">Ribeiro (<em>com alguma pausa</em>).—Sim... sim... mas confesso a você que nunca vi casamento com menos estorvo... Não gosta d’esses em que ha alguma cousa de imprevisto?... Paes a negarem... mães a gritarem... filhas a chorar... noivos audazes...</p>",
+    "<p id=\"p74\">Fonseca.—Ora, pelo amor de Deos, deixe-se disso... São cousas de outro tempo... Ahi chega D. Rita...</p>",
+    "<h2 id=\"p75\">SCENA II</h2>",
+    "<p id=\"p76\">Ribeiro, Fonseca, D. Rita.</p>",
+    "<p id=\"p77\">Fonseca (<em>dirigindo-se ao encontro de D. Rita e estendendo-lhe a mão</em>).—Permitta, comadre, que eu a cumprimente...</p>",
+    "<p id=\"p78\">D. Rita (<em>estende-lhe a mão</em>).—Oh! Sr. Fonseca...</p>",
+    "<p id=\"p79\">Fonseca (<em>continuando no que ia dizendo</em>).—que a cumprimente n’este momento e de um modo especial... com mais effusão do que nunca...</p>",
+    "<p id=\"p80\">D. Rita.—Aceito os seus cumprimentos, mas pergunto a razão d’esta effusão...</p>",
+    "<p id=\"p81\">Fonseca.—O seo marido que lh’o diga...</p>",
+    "<p id=\"p82\">D. Rita.—Meu marido?... Em todo o caso a noticia é boa, não é?</p>",
+    "<p id=\"p83\">Fonseca.—Para mim, excellente...</p>",
+    "<p id=\"p84\">D. Rita.—E hade agradar-me?</p>",
+    "<p id=\"p85\">Fonseca.—Estou que sim...</p>",
+    "<p id=\"p86\">D. Rita (<em>meio risonha</em>).—Então adivinho...</p>",
+    "<p id=\"p87\">Fonseca.—É...</p>",
+    "<p id=\"p88\">D. Rita.—O pedido em casamento de minha filha...</p>",
+    "<p id=\"p89\">Ribeiro (<em>intervindo</em>).—É verdade. O nosso amigo e compadre, o Sr. Fonseca veio cá, e sem gravata nem luvas brancas, sem ceremonias, nem concertar a garganta, ou empertigar o corpo, pedio-me a mão de Isabel...</p>",
+    "<p id=\"p90\">D. Rita (<em>interrompendo-o</em>).—E você lhe respondeo...</p>",
+    "<p id=\"p91\">Ribeiro.—O que você responderia.</p>",
+    "<p id=\"p92\">Fonseca (<em>voltando-se para D. Rita</em>).—Então?</p>",
+    "<p id=\"p93\">D. Rita (<em>sem hesitação e com simplicidade</em>).—Eu diria que sim! A que devemos attender senão á felicidade de nossa Isabel?...</p>",
+    "<p id=\"p94\">Fonseca.—Não soffre duvida...</p>",
+    "<p id=\"p95\">D. Rita.—E quem poderá tornal-a feliz?</p>",
+    "<p id=\"p96\">Fonseca (<em>para Ribeiro</em>).—Sim, quem?</p>",
+    "<p id=\"p97\">Ribeiro.—Quem?</p>",
+    "<p id=\"p98\">Os tres (<em>a um tempo</em>).—Miguel Faria!...</p>",
+    "<p id=\"p99\">D. Rita.—Tão amavel moço...</p>",
+    "<p id=\"p100\">Ribeiro.—Boa figura...</p>",
+    "<p id=\"p101\">Fonseca (<em>com ar de importancia</em>).—E apatacado...</p>",
+    "<p id=\"p102\">D. Rita.—Um cavalheiro perfeito...</p>",
+    "<p id=\"p103\">Ribeiro.—Previdente...</p>",
+    "<p id=\"p104\">Fonseca.—Em cafés não ha outro igual...</p>",
+    "<p id=\"p105\">Ribeiro.—Então ha uma só voz a seu respeito, não é?... Tudo são rosas...</p>",
+    "<p id=\"p106\">D. Rita.—Accordo perfeito...</p>",
+    "<p id=\"p107\">Ribeiro.—Embora. Eu desejára algum motivo (<em>hesitando</em>) de contrariedade... Estes casamentos assim...</p>",
+    "<p id=\"p108\">Fonseca (<em>com alguma impaciencia</em>).—Ora, Sr. Ribeiro, sempre aquellas idéas?... (<em>voltando-se para D. Rita</em>).—Não entendo bem... O compadre pretende que... casamentos em que haja opposições... são... não sei como diga... mais poeticos... Paes a negarem, mães a gritarem!...</p>",
+    "<p id=\"p109\">D. Rita (<em>offendida</em>).—Oh! Sr. Ribeiro!...</p>",
+    "<p id=\"p110\">Ribeiro (<em>com alguma vivacidade</em>).—Não: o meu pensamento não é este... eu...</p>",
+    "<p id=\"p111\">Fonseca (<em>interrompendo-o</em>).—Ora, venha cá... O senhor não foi tão feliz com a sua mulher?... E para esse enlace não concorrerão todos as circumstancias desejaveis?</p>",
+    "<p id=\"p112\">Ribeiro.—Talvez houvessemos sido ainda mais felizes, se...</p>",
+    "<p id=\"p113\">D. Rita (<em>com indignação</em>).—Oh! Sr. Ribeiro, esta é forte!...</p>",
+    "<p id=\"p114\">Ribeiro (<em>com ar conciliador e fallando com volubilidade</em>).—Não é isto que eu queria dizer... Mas, attendão bem... Essas luctas, essas difficuldades anteriores a um consorcio gravão-se na memoria eternamente... São motivos de conversa para uma vida inteira... E quando voltarem os anniversarios! Que fartão de recordações! (<em>com fogo</em>) Imaginem vocês dous esposos, 25 annos depois de um rapto. «Tu te lembras, fulana?» pergunta o marido. «Oh! se me lembro, responde a mulher.» «O signal para appareceres na janella era assim (<em>assovia baixinho e prolongadamente</em>) Teu pae estava dormindo»...</p>",
+    "<p id=\"p115\">D. Rita (<em>procurando interrompel-o</em>).—Que historias, Sr. Ribeiro!</p>",
+    "<p id=\"p116\">Ribeiro (<em>continuando</em>).—«Abriste a janella devagarsinho... Eu puz uma escada... Hi! que medos! Teu vestido agarrou n’um varão de ferro... Eu pucho; elle rasga-se»...</p>",
+    "<p id=\"p117\">D. Rita.—Mas isto é até indecente...</p>",
+    "<p id=\"p118\">Fonseca.—Deixe ir... n’elle é o poeta que falla...</p>",
+    "<p id=\"p119\">D. Rita (<em>rindo-se</em>).—Poeta!... Aos 50 annos e com dous mil contos de reis!...</p>",
+    "<p id=\"p120\">Ribeiro (<em>pausadamente, meio pensativo e como que fallando para si</em>).—Não o sou, devéras!... Mas que geito eu tinha!... Parece-me que se houvesse estudado em regra, só fallava em verso... Não me matarão o corpo... não; mas quanto á alma posso exclamar como Nero (<em>batem palmas na porta do fundo.—Ribeiro muda de tom e alto</em>).—Quem é?... É sempre assim! Estava com uma idéa bonita, zás, me interrompem... e fica tudo perdido. (<em>Novas palmas e fortes</em>) Toda a minha vida foi assim... Mas, quem é? Entre (<em>caminhando para a porta</em>) entre pelo amor de Deos!</p>",
+    "<p id=\"p121\">(<em>Alfredo Rocha entra</em>)</p>",
+    "<h2 id=\"p122\">SCENA III</h2>",
+    "<p id=\"p123\">D. Rita, Fonseca, Ribeiro e Rocha.</p>",
+    "<p id=\"p124\">Ribeiro (<em>olha admirado para Rocha que mostra-se espantado</em>).—Com a bréca... era você? Que diabo fazia a bater palmas na porta da sala de visitas?... Porque não entrava?...</p>",
+    "<p id=\"p125\">Rocha (<em>cumprimentando a Fonseca e D. Rita com algum acanhamento</em>).—Sr. Fonseca... minha tia...</p>",
+    "<p id=\"p126\">D. Rita.—As suas palmas, Alfredo, nos assustárão...</p>",
+    "<p id=\"p127\">Rocha (<em>com sentimentalismo como que comprimido a custo</em>).—Oh! essas palmas tem uma significação... sim, ellas têm...</p>",
+    "<p id=\"p128\">Ribeiro.—O certo é que vierão muito fóra de tempo... Cortarão-me o fio de uma comparação (<em>voltando-se para Fonseca</em>) Que dizia eu, compadre?...</p>",
+    "<p id=\"p129\">Fonseca.—Você dizia... espere...</p>",
+    "<p id=\"p130\">Ribeiro (<em>instando</em>).—Procure... procure...</p>",
+    "<p id=\"p131\">Fonseca (<em>deitando os olhos de um lado e d’outro como quem procura no chão alguma cousa</em>).—Nada acho...</p>",
+    "<p id=\"p132\">Ribeiro (<em>com um dedo na testa</em>).—Eu comparava-me... Qual!... Está perdida... Adeos, idéa!... Malditas, malditas palmas!</p>",
+    "<p id=\"p133\">Fonseca.—Console-se... fica para outra vez... ajudado pelo seu sobrinho... Este, sim, é poeta!...</p>",
+    "<p id=\"p134\">D. Rita.—Com effeito o Alfredo faz bem bonitos versos...</p>",
+    "<p id=\"p135\">Rocha (<em>com alguma enfatuação</em>).—Oh! isto é bondade!...</p>",
+    "<p id=\"p136\">Ribeiro (<em>com tom dogmatico</em>).—Não, eu lhe digo com verdade, aquelle seu livro tem cousas recommendaveis... aquella ode sobre o Amazonas... aquella...</p>",
+    "<p id=\"p137\">Fonseca (<em>interrompendo-o</em>).—Tambem foi acolhido com estrondo (<em>voltando-se para Rocha</em>) O senhor deve ter ganho muito, não é?</p>",
+    "<p id=\"p138\">Rocha (<em>ironico e superior</em>).—Com a minha obra?... Qual! no Brazil não ha quem compre livros... As letras vegetão...</p>",
+    "<p id=\"p139\">Ribeiro.—Tem toda a razão... Eu, apezar de ser seu tio, julguei dever comprar um exemplar... Não o quiz gratis, não só para animar a venda, como para não dever favores...</p>",
+    "<p id=\"p140\">Fonseca.—Fez muito bem... No seu caso assim procedia...</p>",
+    "<p id=\"p141\">Ribeiro (<em>com enfatuação</em>).—Fui ao livreiro e paguei logo tres mil reis... Sinceramente achei caro... um livrinho fininho muito entrelinhado, emfim era o preço e sem a minima reflexão lá deixei o meu dinheiro... E não me arrependo... Ha trechos que applaudi... Eu faria talvez outra cousa... mais vasta, menos cortada... mas emfim cada qual faz como póde e entende... Entretanto...</p>",
+    "<p id=\"p142\">D. Rita (<em>interrompendo</em>).—Entretanto os senhores permittirão que eu vá vêr porque não apparece Isabel... (<em>voltando-se para Fonseca</em>).—O senhor janta comnosco...</p>",
+    "<p id=\"p143\">Fonseca.—Já que é ordem...</p>",
+    "<p id=\"p144\">D. Rita (<em>para Rocha</em>).—De certo você tambem...</p>",
+    "<p id=\"p145\">Rocha.—Com muito gosto...</p>",
+    "<p id=\"p146\">D. Rita.—Pois, então, entrem. Vamos até o jardim... Talvez lá encontremos a menina... Mostrar-lhes-hei umas lindas dhalias que me chegarão de Petropolis... (<em>para Rocha</em>). Quer vir, Alfredo?</p>",
+    "<p id=\"p147\">Rocha.—Desculpe-me minha tia, preciso fallar com o seu marido...</p>",
+    "<p id=\"p148\">D. Rita.—Sr. Fonseca, me dê então o seu braço.</p>",
+    "<p id=\"p149\">(<em>D. Rita e Fonseca sahem de braço dado e a conversarem pela porta da esquerda</em>).</p>",
+    "<h2 id=\"p150\">SCENA IV</h2>",
+    "<p id=\"p151\">Ribeiro e Rocha.</p>",
+    "<p id=\"p152\">Ribeiro.—Então que novidades ha? Olhe que tenho ainda que fazer <em>toilette</em> antes de ir para a mesa do jantar.</p>",
+    "<p id=\"p153\">Rocha (<em>um pouco sombrio</em>).—Preciso lhe fallar... e agora mesmo!...</p>",
+    "<p id=\"p154\">Ribeiro.—Cousa urgente?...</p>",
+    "<p id=\"p155\">Rocha.—Urgentissima!</p>",
+    "<p id=\"p156\">Ribeiro.—Em todo o caso abrevie quanto puder... Tenho que apparecer hoje com algum esmero mais... Logo saberá a razão... Devéras é cousa grave?</p>",
+    "<p id=\"p157\">Rocha.—Gravissima...</p>",
+    "<p id=\"p158\">Ribeiro.—Á vista d’isto... sentemo-nos... Sou todo ouvidos...</p>",
+    "<p id=\"p159\">(<em>Rocha apresenta uma cadeira: Ribeiro senta-se e indica outra ao lado</em>).</p>",
+    "<p id=\"p160\">Ribeiro.—Comece pois...</p>",
+    "<p id=\"p161\">Rocha (<em>meio acanhado</em>).—Meu tio... convem recorrer... á sua benevolencia... antes de encetar esta conversa...</p>",
+    "<p id=\"p162\">Ribeiro (<em>olhando para Rocha com alguma admiração</em>).—Você está perturbado... Que tem?</p>",
+    "<p id=\"p163\">Rocha (<em>no mesmo tom</em>).—Tambem o favor que lhe venho... pedir... é tão grande... tão grande...</p>",
+    "<p id=\"p164\">Ribeiro (<em>irresoluto</em>).—Di...nheiro?</p>",
+    "<p id=\"p165\">Rocha (<em>com movimento energico de denegação</em>).—Não, Snr.!</p>",
+    "<p id=\"p166\">Ribeiro (<em>mais expansivo</em>).—Então que é?</p>",
+    "<p id=\"p167\">Rocha (<em>hesitando</em>).—É...</p>",
+    "<p id=\"p168\">Ribeiro (<em>com curiosidade e chegando a cadeira</em>).—É?...</p>",
+    "<p id=\"p169\">Rocha (<em>tomando subita resolução e ás pressas</em>).—É a mão de sua filha Isabel, a quem amo desde muitos annos como um louco, a quem adoro, idolatro em segredo, dia e noute, a quem...</p>",
+    "<p id=\"p170\">Ribeiro (<em>affastando um pouco a cadeira e tossindo</em>).—Hum! hum!</p>",
+    "<p id=\"p171\">Rocha (<em>com anciedade</em>).—Então?... que diz?</p>",
+    "<p id=\"p172\">Ribeiro (<em>encolhendo de vagar os hombros</em>).—Homem, eu não digo nada.</p>",
+    "<p id=\"p173\">Rocha (<em>apressadamente</em>).—Então consente?... Oh! meu Deus!</p>",
+    "<p id=\"p174\">Ribeiro.—Eu não disse isso...</p>",
+    "<p id=\"p175\">Rocha (<em>abatido</em>).—Nega-m’a pois, oh!... hei-de...</p>",
+    "<p id=\"p176\">Ribeiro.—Tambem não disse isso...</p>",
+    "<p id=\"p177\">Rocha.—Então que foi que disse?...</p>",
+    "<p id=\"p178\">Ribeiro.—Nada! (<em>tomando attitude de quem vai orar</em>) Alfredo, conversemos um pouco... Você é meu sobrinho e tenho de tratal-o com a consideração devida não só a meu parente, como a um homem de intelligencia e conceituado...</p>",
+    "<p id=\"p179\">Rocha (<em>interrompendo-o</em>).—Mas...</p>",
+    "<p id=\"p180\">Ribeiro (<em>gravemente</em>).—Deixe-me fallar... As palavras que vou lhe dirigir são conselhos de quem, prezando-o como parente, preza tambem a gloria de sua familia. Você pede a mão de minha filha, não é?</p>",
+    "<p id=\"p181\">Rocha.—É verdade... aspiro...</p>",
+    "<p id=\"p182\">Ribeiro (<em>com gesto de imposição</em>).—Pois faz uma furiosa asneira...</p>",
+    "<p id=\"p183\">Rocha (<em>levantando-se admirado</em>).—Como assim?...</p>",
+    "<p id=\"p184\">Ribeiro (<em>levantando-se tambem</em>).—Em duas palavras lhe explico tudo. Você (<em>pausado e com voz muito grave</em>) não deve casar! A sua vocação não lhe permitte senão o celibato... Veja bem. Eu lhe aceno com a gloria! Que quer dizer um poeta casado, em riscos de ter duzia e meia de filhos, ao lado de uma mulher que vai envelhecendo... ficando rabujenta, desdentada, descabellada?! Meu Deos, que cousa horrivel!... Haverá inspiração que resista a causas tão deleterias?...</p>",
+    "<p id=\"p185\">Rocha.—Meu tio...</p>",
+    "<p id=\"p186\">Ribeiro (<em>com volubilidade</em>).—Não me interrompa... Sei que hei de levar a convicção á sua alma... Supponha os grandes poetas presos pelas cadêas do matrimonio. Que teriamos em poesia?... Nada... nada... mil milhões de vezes nada!...</p>",
+    "<p id=\"p187\">Rocha (<em>enfiado</em>).—O senhor quer caçoar...</p>",
+    "<p id=\"p188\">Ribeiro (<em>enthusiasmando-se</em>).—Não consinto que me interrompa... Que fôra de Dante, de Petrarca, de Tasso, de Camões e tantos outros, se tivessem prosaicamente desposado a dama de seus pensares?... Se tivessem tido que cuidar no sustento dos filhos, que vestil-os, que leval-os a passeio, á escola!... Meus santos do paraiso, que pensões e que trabalhos!... Puramente a vida material... Em lugar d’isso, que fizerão? Carpirão só os males da alma, d’essa alma que encheu os espaços com clarões inextinguiveis!...</p>",
+    "<p id=\"p189\">Rocha.—Mas... eu amo...</p>",
+    "<p id=\"p190\">Ribeiro (<em>levantando a voz</em>).—Perfeitamente! É o que todos nós queremos. Contrariamos o seu sentimento, machucamos o seu amor proprio, e d’ahi resultaráõ versos sonoros, repassados de fel e de ironia, versos arrebatadores, versos byronianos, versos, emfim, como os faz quem é poeta... e poeta infeliz... Você soffrerá, soffrerá muito, não ha duvida; as insomnias o perseguiráõ, estou certo d’isto; perderá o appetite; terá talvez dispepsias crueis... mas que livro depois de todo esse padecer atroz!...</p>",
+    "<p id=\"p191\">Rocha (<em>um tanto sombrio</em>).—Não posso crêr que o senhor queira se divertir á minha custa...</p>",
+    "<p id=\"p192\">Ribeiro (<em>muito serio</em>).—Juro que lhe fallo com toda a sinceridade. Fallo, como fallaria a um filho. Estas são as minhas idéas. Você tem muito talento, todos o reconhecem... Mas sabe porque até agora não tem produzido senão livrinhos de pouco folego, quasi ethicos?... Simplesmente porque é um moço serio, empregado publico, moderado nos seus gastos, cauteloso e homem de sociedade... Que diabo! Porventura póde o fogo sagrado da poesia alimentar-se em quem vive como o commum dos mortaes?! Não, não de certo! O éstro tem alguma cousa de extraordinario, de anormal... direi quasi de infernal!...</p>",
+    "<p id=\"p193\">Rocha.—Ora, meu tio...</p>",
+    "<p id=\"p194\">Ribeiro.—Ponha-se você a gastar tudo quanto tem... deixe tudo, emprego, bailes e theatros; caia na mais abjecta crapula (<em>Mudando repentinamente de tom</em>) Não lhe dou estes conselhos, Deos me defenda: é uma simples hypothese... (<em>Voltando ao primeiro tom</em>) frequente a taverna, desça á mais completa miseria; seja, emfim, para resumir tudo em uma palavra, seja um miseravel, e no excesso, nos desmandos, você se sentirá transfigurado... O máo vinho com que você se embriagar, a mulher perdida que abraçar em publico, as convenções sociaes que calcar aos pés, a fome que lhe roer as entranhas, tudo ha de exaltal-o de modo extranho, e, no momento da maior degradação, o seu coração vibrará com uma energia desconhecida... A sociedade lamentará a sua sorte... todos o evitaráõ... eu mesmo, quem sabe?... mas a posteridade o ha de vingar!...</p>",
+    "<p id=\"p195\">Rocha.—Não posso ouvil-o...</p>",
+    "<p id=\"p196\">Ribeiro.—Que póde fazer uma intelligencia volcanica comprimida por um chapéo Chastel, sentindo os pés apertados em botins envernizados e os dedos entalados em luvas de Jouvin, como você está agora?... Que martyrio para a sua alma! E por cima quer casar?...</p>",
+    "<p id=\"p197\">Rocha.—Mas sua filha?...</p>",
+    "<p id=\"p198\">Ribeiro.—Minha filha? (<em>Com simplicidade</em>) Que tem? Você a accusará perante os seculos... a levará ao tribunal da posteridade. Que thema, hen? Assumpto um pouco batido, mas que mina! Até eu sou capaz de exploral-a com vantagem... porque tambem nasci com aspirações... mas casárão-me cedo de mais... Não tive motivos de arrependerme, mas o estado nunca me inspirou a menor idéa! Ora, eu mesmo, irei consentir que você tambem se perca?</p>",
+    "<p id=\"p199\">Rocha.—Tudo quanto o senhor me disse não significa cousa alguma...</p>",
+    "<p id=\"p200\">Ribeiro.—Como assim?</p>",
+    "<p id=\"p201\">Rocha.—Não vejo uma razão...</p>",
+    "<p id=\"p202\">Ribeiro.—Uma razão?</p>",
+    "<p id=\"p203\">Rocha.—Sim... um motivo plausivel...</p>",
+    "<p id=\"p204\">Ribeiro (<em>pondo as mãos para traz e abanando de vagar a cabeça</em>).—Pois elle existe e muito, muitissimo valioso...</p>",
+    "<p id=\"p205\">Rocha (<em>com anciedade</em>).—Qual é?</p>",
+    "<p id=\"p206\">Ribeiro.—A mão de Isabel já está dada...</p>",
+    "<p id=\"p207\">Rocha (<em>com explosão</em>).—Mas a quem?... A quem?</p>",
+    "<p id=\"p208\">(<em>Ouvem-se passos fóra, e apparecem á porta Miguel Faria e Siqueira</em>).</p>",
+    "<p id=\"p209\">Ribeiro (<em>approximando-se de Rocha; á meia voz</em>).—O noivo é o Faria.</p>",
+    "<p id=\"p210\">(<em>Ribeiro vai para o fundo, ao encontro dos recem-chegados</em>).</p>",
+    "<p id=\"p211\">Rocha (<em>chegando-se para a boca da scena; com muito abatimento</em>).—Meu Deus, quanto verso perdido, quanta rima n’agoa!... E eu que tinha para hoje um dythirambo! Lá se vai o dóte.</p>",
+    "<h2 id=\"p212\">SCENA V</h2>",
+    "<p id=\"p213\">Rocha, Ribeiro, Faria e Siqueira.</p>",
+    "<p id=\"p214\">Ribeiro (<em>adiantando-se para Faria</em>).—Meu caro Sr. Faria, seja muito bem vindo (<em>aperta-lhe as mãos</em>).</p>",
+    "<p id=\"p215\">Faria.—Antes de tudo, permitta, Sr. Ribeiro, que eu lhe apresente o meu particular amigo Alves de Siqueira.</p>",
+    "<p id=\"p216\">Ribeiro (<em>apertando-lhe a mão</em>).—Conheço-o já de vista. Tenho muito prazer em vêl-o em minha casa.</p>",
+    "<p id=\"p217\">Siqueira (<em>inclinando-se</em>).—A honra é para mim.</p>",
+    "<p id=\"p218\">Ribeiro.—Basta ser-me apresentado por quem é...</p>",
+    "<p id=\"p219\">Siqueira.—Isto me penhora muito; sei que a amizade de Faria me é summamente lisongeira...</p>",
+    "<p id=\"p220\">(<em>Rocha está junto á mesa: os outros chegão-se para a frente</em>).</p>",
+    "<p id=\"p221\">Ribeiro.—Sr. Faria, conhece o meu sobrinho Alfredo Rocha?</p>",
+    "<p id=\"p222\">Faria (<em>com frieza e alguma sobranceria</em>).—Ainda não senhor; de nome... vagamente... Creio que o senhor escreveu um livrinho...</p>",
+    "<p id=\"p223\">Ribeiro.—Justamente, um livro de poesias...</p>",
+    "<p id=\"p224\">Rocha. (<em>com ironia</em>).—Sim... um livrinho pequenino de versinhos...</p>",
+    "<p id=\"p225\">Ribeiro (<em>para Siqueira</em>).—Meu sobrinho, Sr. Siqueira; Sr. Siqueira, meu sobrinho (<em>Os dous cumprimentão-se seccamente</em>).—A proposito já sei que os senhores dous jantão commigo...</p>",
+    "<p id=\"p226\">Siqueira.—Oh! Sr. Commendador, V. Ex. trata-me com demasiada bondade... Eu pedi ser apresentado para... como devia... tratar de um negocio importante...</p>",
+    "<p id=\"p227\">Ribeiro.—Ficará para depois do jantar... entre o café e o curaçáo... Com amigos do Sr. Faria, não cuido de negocios (<em>com intenção</em>) principalmente hoje... senão depois de nos termos assentado juntos a uma lauta refeição....</p>",
+    "<p id=\"p228\">Siqueira.—Pois bem, resigno-me...</p>",
+    "<p id=\"p229\">Ribeiro (<em>com expansão</em>).—Ah! muito bem! e verá como recompenso a sua resignação!... Com um peixe! (<em>Dando um muchôcho</em>) Que peixe!... O primor dos mares!...</p>",
+    "<p id=\"p230\">Faria (<em>com ar grave</em>).—Entretanto Sr. Ribeiro, pondero-lhe que o negocio a que allude o meu amigo e que interessa tambem a mim, não póde soffrer demóra...</p>",
+    "<p id=\"p231\">Ribeiro (<em>pressuroso</em>).—N’este caso, ouvil-o hei já e já...</p>",
+    "<p id=\"p232\">Rocha.—Então eu me retiro...</p>",
+    "<p id=\"p233\">Ribeiro.—Vá lá dentro conversar com a sua prima...</p>",
+    "<p id=\"p234\">Faria (<em>com vivacidade</em>).—Este senhor é primo de D. Isabel?</p>",
+    "<p id=\"p235\">(<em>Faria e Rocha olhão um para o outro com arrogancia</em>.)</p>",
+    "<p id=\"p236\">Ribeiro.—Boa pergunta!... Se é meu sobrinho...</p>",
+    "<p id=\"p237\">(<em>Rocha sahe devagar, contestando sempre o olhar de Faria: desapparece e volta logo para trocar novos olhares</em>.)</p>",
+    "<h2 id=\"p238\">SCENA VI</h2>",
+    "<p id=\"p239\">Ribeiro, Siqueira, Faria.</p>",
+    "<p id=\"p240\">Ribeiro.—Sentemo-nos...</p>",
+    "<p id=\"p241\">(<em>Convida Siqueira e Faria para tomarem cadeiras e sentão-se os tres, depois de se cumprimentarem com ar de gravidade e importancia.</em>)</p>",
+    "<p id=\"p242\">Siqueira (<em>como que annunciando</em>).—O meu amigo o Sr. Faria vai fallar...</p>",
+    "<p id=\"p243\">Faria (<em>após breve pausa</em>).—Sr. Ribeiro, venho fallar a V. Ex. a respeito de dous negocios da mais alta importancia... O primeiro, sobretudo, vai entender com o meu futuro (<em>parondo um pouco</em>). Meu tio sem duvida já lhe ha de ter vindo fallar...</p>",
+    "<p id=\"p244\">Ribeiro.—Pois não... e...</p>",
+    "<p id=\"p245\">Faria (<em>apressadamente</em>).—Devo contar com a sua benevolencia?</p>",
+    "<p id=\"p246\">Ribeiro (<em>com ar fino</em>).—O senhor é um maganão feliz... Só lhe digo isto... muito feliz!</p>",
+    "<p id=\"p247\">Faria (<em>com fingida effusão</em>).—Agora, sim, reconheço-me como tal... A minha estrella...</p>",
+    "<p id=\"p248\">Siqueira (<em>interrompendo</em>).—Mas o seu merecimento, meu amigo? Tem-o em pouca conta?... Além d’isto tudo estava calculado...</p>",
+    "<p id=\"p249\">Ribeiro.—É certo que o senhor soube ganhar todos os corações... Tanta circumspecção...</p>",
+    "<p id=\"p250\">Faria (<em>com ar modesto</em>).—Oh! Sr. commendador!...</p>",
+    "<p id=\"p251\">Ribeiro.—Tão bom senso...</p>",
+    "<p id=\"p252\">Faria.—Sr. commendador!...</p>",
+    "<p id=\"p253\">Ribeiro.—Não, senhor; não, senhor: faço justiça... A minha casa o estima muito...</p>",
+    "<p id=\"p254\">Faria.—E ella?... sua filha?...</p>",
+    "<p id=\"p255\">Ribeiro.—Homem... sem duvida ha de ficar contentissima... Ainda não lhe fallei... mas é natural... nada mais natural...</p>",
+    "<p id=\"p256\">Faria.—Perfeitamente... Agora que tenho certeza do sentimento que lhe inspiro, acho-me capaz de tudo. (<em>Com tom frio</em>) Liquidado este primeiro negocio (<em>emendando com rapidez a phrase</em>), decidido este primeiro assumpto, passaremos ao segundo, que traz particularmente o meu amigo Siqueira á sua presença...</p>",
+    "<p id=\"p257\">Siqueira (<em>tomando a palavra, com volubilidade</em>).—É cousa infallivel, Sr. commendador; questão simplesmente de confiança. V. Ex. é capitalista; Faria já póde ser chamado seu genro; eu sou amigo d’elle, homem que a ambos deve merecer credito... não é?</p>",
+    "<p id=\"p258\">Faria e Ribeiro (<em>inclinando-se</em>).—De certo!...</p>",
+    "<p id=\"p259\">Siqueira.—Assim, pois, procurei por intermedio de Faria vir fallar a V. Ex., que, podendo mover de prompto com grandes capitaes, encaminhará uma operação segura, na qual da noute para o dia ganharemos, nós tres presentes, quarenta por cento...</p>",
+    "<p id=\"p260\">Ribeiro.—Quarenta por cento... da noute para o dia?...</p>",
+    "<p id=\"p261\">Faria.—Todos os calculos estão feitos... Concorra V. Ex. com setenta contos e...</p>",
+    "<p id=\"p262\">Ribeiro.—Mas a somma... a somma é grande...</p>",
+    "<p id=\"p263\">Faria.—Setenta contos?...</p>",
+    "<p id=\"p264\">Ribeiro.—Caspite!... Não é cousa de atirar fóra... setenta!...</p>",
+    "<p id=\"p265\">Faria.—Na operação empato cincoenta contos... tal é a minha confiança... digo até, certeza!...</p>",
+    "<p id=\"p266\">Ribeiro.—Mas... afinal... de que se trata?</p>",
+    "<p id=\"p267\">Siqueira.—Trata-se do algodão...</p>",
+    "<p id=\"p268\">Ribeiro.—Do algodão?...</p>",
+    "<p id=\"p269\">Siqueira.—Eu me explico... V. Ex. sabe que este genero teve uma baixa consideravel, quando acabou a guerra dos Estados-Unidos, e que o café subio...</p>",
+    "<p id=\"p270\">Ribeiro.—Sei perfeitamente...</p>",
+    "<p id=\"p271\">Siqueira.—A ultima guerra franco-prussiana trouxe a procura do algodão...</p>",
+    "<p id=\"p272\">Ribeiro.—Sei d’isto.</p>",
+    "<p id=\"p273\">Siqueira.—E desde então vai alteando... Agora participão-me de Santos por um telegramma reservado balas de algodão, no valor de cento e cincoenta contos, a preço inferior... Se d’aqui a horas o paquete de New-York, que é esperado a todo o momento, dér o augmento de poucos <em>pences</em>, tem se feito uma bella operação... A colheita de lá foi má, e o algodão que me offerecem é de qualidade superior...</p>",
+    "<p id=\"p274\">Ribeiro (<em>duvidoso</em>).—Era bom... reflectir... Assim...</p>",
+    "<p id=\"p275\">Siqueira.—E o palpite?... Ha occasiões em que é necessario atirar-se... E demais que são setenta contos para V. Ex.?... Trinta contos, com que entro, esses, sim, representão arrojo e segurança...</p>",
+    "<p id=\"p276\">Ribeiro (<em>com enfatuação</em>).—De facto não é somma fabulosa... mas, emfim, não é meia pataca...</p>",
+    "<p id=\"p277\">Siqueira (<em>com voz insinuante</em>).—Se fecharmos o negocio, d’aqui mesmo expeço o telegramma de compra...</p>",
+    "<p id=\"p278\">Ribeiro (<em>voltando-se para Faria</em>).—Que diz, Sr. Faria?...</p>",
+    "<p id=\"p279\">Faria.—Tanto quanto é dado ao homem prevêr, a operação é excellente... Senão, reflexionemos um pouco...</p>",
+    "<p id=\"p280\">Ribeiro (<em>approximando a sua cadeira da de Faria</em>).—Sim... sim, reflexionemos um pouco...</p>",
+    "<p id=\"p281\">Faria.—Tudo n’este mundo está subordinado a causas, de maneira que para estudar bem os effeitos nas suas menores consequencias é preciso remontar á origem...</p>",
+    "<p id=\"p282\">Ribeiro (<em>abanando a cabeça e voltando-se para Siqueira</em>).—De certo... subamos á origem...</p>",
+    "<p id=\"p283\">Faria (<em>com tom oratorio</em>).—Ora bem... Quaes são as causas que produzem no mundo as oscillações do movimento commercial?... Diversas...</p>",
+    "<p id=\"p284\">Siqueira.—Diversas... não ha duvida.</p>",
+    "<p id=\"p285\">Faria.—Mas qual a predominante?... Sem contestação a politica... Qual é hoje a face politica do globo? Paz em todos os Estados... A França exhausta... a Allemanha triumphante... desconfianças por toda a parte, mas a luta armada impossivel por muitos annos. N’estas circumstancias o café, bebida excitante, tende a descer... O algodão sóbe; as fabricas pedem trabalho... A colheita do Egypto falhou; a dos Estados-Unidos foi escassa; a do norte do Brazil não satisfez a expectação. Pelo contrario ha muito café... e depreciado...</p>",
+    "<p id=\"p286\">Ribeiro (<em>approximando mais a sua cadeira</em>).—Estou o seguindo com anciedade...</p>",
+    "<p id=\"p287\">Faria (<em>batendo compasso com a bengalinha que conservára em mão desde a entrada em scena</em>).—Depois, não nos esqueçamos de um facto natural... Cada genero tem um preço normal que representa a exacta necessidade da população consumidora. O progresso na ascensão justo e natural está sugeito a rigorosas apreciações estatisticas. O café por muito tempo esteve a tres mil reis por arroba; depois passou a cinco e a sete, onde ficou firme...</p>",
+    "<p id=\"p288\">Ribeiro.—Perfeitamente.</p>",
+    "<p id=\"p289\">Faria.—Sete é, pois, para assim dizer, o valor intrinseco do café... É o seu ponto de equilibrio...</p>",
+    "<p id=\"p290\">Ribeiro.—De certo, de equilibrio (<em>mechendo com os braços, imitando uma balança</em>) Isto é uma balança: o fiel marca sete...</p>",
+    "<p id=\"p291\">Faria.—A sua comparação é justissima.</p>",
+    "<p id=\"p292\">Ribeiro. (<em>com vivacidade</em>).—Então gostou?</p>",
+    "<p id=\"p293\">Faria.—N’uma concha está o café, na outra...</p>",
+    "<p id=\"p294\">Ribeiro (<em>com rapidez</em>).—O assucar...</p>",
+    "<p id=\"p295\">Faria.—Não, o algodão. Nas nossas condições actuaes, são os dous typos de exportação. O assucar pertence agora ao mundo inteiro: tirão-no da betteraba e até de couros velhos...</p>",
+    "<p id=\"p296\">Ribeiro.—É verdade: equivoquei-me...</p>",
+    "<p id=\"p297\">Faria.—O café desce: sóbe o algodão...</p>",
+    "<p id=\"p298\">Siqueira (<em>intervindo</em>).—V. Ex. vê como temos tudo calculado... Podemos contar com os seus setenta?</p>",
+    "<p id=\"p299\">Ribeiro (<em>hesitando</em>).—Talvez... se eu consultasse com o meu socio... o Lemos...</p>",
+    "<p id=\"p300\">Siqueira.—Qual seu socio!... V. Ex. tem tanto tino! Alem d’isso é irresoluto o tal Sr. Lemos...</p>",
+    "<p id=\"p301\">Ribeiro.—De facto... elle não tem golpe de vista... esse lance de olhos que vê uma operação em globo...</p>",
+    "<p id=\"p302\">Siqueira (<em>apressadamente</em>).—Como esta, Sr. Commendador, como esta...</p>",
+    "<p id=\"p303\">Ribeiro (<em>vacillante</em>).—Não direi tanto...</p>",
+    "<p id=\"p304\">Faria.—O que é necessario é passar quanto antes o telegramma...</p>",
+    "<p id=\"p305\">Ribeiro (<em>decidindo-se de repente e levantando-se</em>).—Pois vá lá: o Lemos era incapaz. (<em>Apresentando a mão aberta a Siqueira, que a aperta com mostras de muito respeito</em>). Toque, Sr. Siqueira; está fechado o negocio!... Escreva para Santos...</p>",
+    "<p id=\"p306\">Siqueira (<em>dirige-se para a mesa, arranca da carteira uma folhinha de papel e escreve a lapis</em>).—É já e já... Ouça, Exm.: «Todo o algodão para Siqueira &amp; C.ª Embarque no primeiro vapor.» Agora um criado!</p>",
+    "<p id=\"p307\">Ribeiro.—Toque a campa.</p>",
+    "<p id=\"p308\">(<em>Siqueira bate n’um tympano</em>.)</p>",
+    "<p id=\"p309\">Faria.—Resolvido este ponto, voltemos ao assumpto (<em>com fingida commoção</em>) que fará a minha eterna felicidade.</p>",
+    "<p id=\"p310\">Siqueira (<em>para Faria</em>).—Então vem todo o algodão?</p>",
+    "<p id=\"p311\">Faria.—Todo. Se mais houver, que mandem! (<em>Mudando de tom e voltando-se para Ribeiro</em>).—Sim, a minha felicidade...</p>",
+    "<p id=\"p312\">Siqueira (<em>atalhando</em>).—E se o telegrapho estiver interrompido?</p>",
+    "<p id=\"p313\">Faria (<em>mudando de tom</em>).—Está trabalhando... Ha pouco passei um telegramma. (<em>Voltando-se para Ribeiro</em>) Na verdade o amor que sinto por sua filha...</p>",
+    "<p id=\"p314\">(<em>Entra um criado</em>.)</p>",
+    "<p id=\"p315\">Faria (<em>dirigindo-se para o criado e com tom imperativo</em>).—Entregue de minha parte ao Sr. Queiroz, o administrador...</p>",
+    "<p id=\"p316\">(<em>O criado sahe</em>.)</p>",
+    "<p id=\"p317\">Ribeiro.—Sim, senhor, Sr. Faria; agora, que nos temos entendido, ha de permittir, com o seu amigo, que eu vá cuidar um pouco de minha pessoa antes de apparecer á mesa. (<em>Para Siqueira</em>) Como estava decidido, o senhor fica comnosco...</p>",
+    "<p id=\"p318\">Siqueira.—Com summo gosto...</p>",
+    "<p id=\"p319\">Ribeiro.—Verá que peixe!... Parece pescado em Santos! Vale o seu peso de algodão (<em>rindo-se</em>). Não gostárão?</p>",
+    "<p id=\"p320\">Siqueira (<em>admirado</em>).—De que?</p>",
+    "<p id=\"p321\">Ribeiro.—Do meu dito...</p>",
+    "<p id=\"p322\">Siqueira (<em>rapidamente</em>).—Oh! muito... esteve excellente.</p>",
+    "<p id=\"p323\">Ribeiro.—Eu sou assim... Ás vezes tenho graça, mas graça natural, nada forçada... É como aprecio... Isto de repentes estudados de vespera não é commigo... Meus senhores, até já... Uns minutos tão sómente, e estou de volta.</p>",
+    "<p id=\"p324\">(<em>Ribeiro sahe pela porta da esquerda</em>.)</p>",
+    "<h2 id=\"p325\">SCENA VII</h2>",
+    "<p id=\"p326\">Siqueira e Faria.</p>",
+    "<p id=\"p327\">(<em>Siqueira passeia pela sala; Faria está sentado, accende um charuto e põe-se a folhear um album de retratos.</em>)</p>",
+    "<p id=\"p328\">Siqueira.—Emfim, está feito o negocio!</p>",
+    "<p id=\"p329\">Faria (<em>soltando uma fumaça e com indifferença</em>).—Está, sim.</p>",
+    "<p id=\"p330\">Siqueira (<em>parando defronte de Faria</em>).—Mas agora, muito seriamente, digo a você uma cousa...</p>",
+    "<p id=\"p331\">Faria.—Que é que diz?</p>",
+    "<p id=\"p332\">Siqueira.—Estou com medo. Não é só o meu dinheiro... mas tambem os setenta contos d’este homem...</p>",
+    "<p id=\"p333\">Faria.—Você, medroso, só se lembra dos seus trinta...</p>",
+    "<p id=\"p334\">Siqueira.—Ora... mas...</p>",
+    "<p id=\"p335\">Faria.—Deixe-se de mas... O negocio é bom.</p>",
+    "<p id=\"p336\">Siqueira (<em>com anciedade</em>).—Você acha?</p>",
+    "<p id=\"p337\">Faria (<em>indifferente</em>).—Acho...</p>",
+    "<p id=\"p338\">Siqueira.—Mas d’onde lhe vem esta segurança?...</p>",
+    "<p id=\"p339\">Faria.—Quererá você que eu lhe repita tudo quanto disse ao meu futuro sogro?</p>",
+    "<p id=\"p340\">Siqueira.—Não, de certo! Mas, emfim, vamos e venhamos: se o vapor de New-York vier pedindo café e recusando algodão?... Levamos um baque soffrivel...</p>",
+    "<p id=\"p341\">Faria.—É possivel...</p>",
+    "<p id=\"p342\">Siqueira.—E então?</p>",
+    "<p id=\"p343\">Faria.—Mas não é provavel, e só é provavel aquillo que um homem serio prevê... O mais é anomalia. (<em>Batendo n’uma folha do album</em>) Eis-aqui um facto. Estão n’este album dous retratos... um defronte do outro, como que a se namorarem...</p>",
+    "<p id=\"p344\">Siqueira (<em>distrahido</em>).—De quem são?</p>",
+    "<p id=\"p345\">Faria.—Um é o de minha noiva; o outro é o do tal primo, o poeta. Não é possivel que estes dous jovens photographados tenhão inclinação um para o outro?</p>",
+    "<p id=\"p346\">Siqueira.—Com effeito...</p>",
+    "<p id=\"p347\">Faria.—Mas o que é provavel? É que a moça tenha considerado que ella não nasceo para casar com um rapaz muito rico de versos, mas pobre de dinheiro... Ella poderá deixar-se namorar, namoral-o mesmo, mas casar-se... fia-se mais fino... Isto é o que o simples bom senso mostra...</p>",
+    "<p id=\"p348\">Siqueira.—Admiro o seu sangue frio. Eu não sou assim... facilmente perco a cabeça. Esta compra de algodão...</p>",
+    "<p id=\"p349\">Faria.—Ora, deixe-se d’isso. (<em>Com desprezo</em>) Trinta contos!</p>",
+    "<p id=\"p350\">Siqueira.—Sinceramente...</p>",
+    "<p id=\"p351\">Faria.—Se você se afflige quando navegamos no mar sereno das probabilidades... que fará quando o vento nos açoutar rijo?...</p>",
+    "<p id=\"p352\">Siqueira.—Oh! Faria, nem fallar n’isso é bom.</p>",
+    "<p id=\"p353\">Faria (<em>fechando o album com força e levantando-se</em>).—Pois eu... sou homem para a lucta... e...</p>",
+    "<p id=\"p354\">(<em>Um criado entra e entrega uma carta a Siqueira</em>.)</p>",
+    "<p id=\"p355\">Siqueira.—Está passado o telegramma... O algodão é nosso...</p>",
+    "<p id=\"p356\">Faria.—Ás mil maravilhas... Chegue agora o paquete de New-York e teremos feito um optimo negocio... E não póde tardar... De um lado ganho com o algodão, do outro desfaço-me de um carregamento de café que vinha de Campinas. Sou um general previdente... De mim não se dirá que não cuidei.</p>",
+    "<p id=\"p357\">Siqueira.—Não, de certo; mas a sorte é tão caprichosa...</p>",
+    "<p id=\"p358\">Faria.—Qual sorte! O descuido dos homens é que merece este nome, nada mais, nada menos. Infatuados, pueris, buscão uma explicação sobrenatural para a sua desidia. Porque é que o destino tem sempre me ajudado? Meu amigo, tudo n’este mundo cifra-se no esforço proprio, na iniciativa e nas quatro operações da arithmetica...</p>",
+    "<p id=\"p359\">Siqueira.—Eu sempre conservo o meu medo...</p>",
+    "<p id=\"p360\">Faria.—Você quer me ceder a sua parte?...</p>",
+    "<p id=\"p361\">Siqueira (<em>apressadamente</em>).—Não, não! Afianço-lhe que estou perfeitamente tranquillo...</p>",
+    "<p id=\"p362\">Faria.—Pois então não fallemos mais n’isso, tanto mais que ahi vem gente.</p>",
+    "<p id=\"p363\">(<em>Ribeiro apparece na porta da esquerda. Vem de casaca</em>.)</p>",
+    "<h2 id=\"p364\">SCENA VIII</h2>",
+    "<p id=\"p365\">Siqueira, Faria e Ribeiro.</p>",
+    "<p id=\"p366\">Ribeiro (<em>puchando os punhos da camisa</em>).—Estou prompto, promptinho... Creio que não me fiz esperar demais...</p>",
+    "<p id=\"p367\">Faria.—Não, de certo.</p>",
+    "<p id=\"p368\">Ribeiro.—Perfeitamente!... D’aqui a pouco estaremos á mesa. O Sr. Siqueira verá que peixe!...</p>",
+    "<p id=\"p369\">Siqueira.—V. Ex., porém, me disse que...</p>",
+    "<p id=\"p370\">Ribeiro.—Minha excellencia não attinge á d’elle... Não ha môlho que me sirva. (<em>rindo-se</em>) Não gostou?</p>",
+    "<p id=\"p371\">Siqueira.—Muito... mas gostarei ainda mais do peixe...</p>",
+    "<p id=\"p372\">Ribeiro.—Sim, senhor; teve tambem espirito. Mas falta-nos o compadre Ignacio... Quererá elle dar ponto hoje? Logo hoje! O certo é que está tardando. (<em>Ouve-se barulho fóra</em>). Estão subindo a escada: sem duvida é elle... Deos permitta que não venha muito nervoso!</p>",
+    "<h2 id=\"p373\">SCENA IX</h2>",
+    "<p id=\"p374\">Siqueira, Faria, Ribeiro e Lemos.</p>",
+    "<p id=\"p375\">Lemos (<em>entra precipitadamente com ar de grande prostração e atira-se n’uma cadeira</em>).—Ai! não posso mais... morro de calor... que commoção!</p>",
+    "<p id=\"p376\">Ribeiro.—Que tem você?... Estava tardando... O jantar...</p>",
+    "<p id=\"p377\">Lemos (<em>levantando-se precipitadamente</em>).—Bem se trata de jantar!... Não quero jantar... hoje ninguem deve jantar...</p>",
+    "<p id=\"p378\">Ribeiro (<em>inquieto</em>).—Mas que ha? Você me assusta...</p>",
+    "<p id=\"p379\">Lemos (<em>passeiando agitado</em>).—Que ha? É que acabo de comprar uma partida forte de café e recusar algodão. Que ha? É que d’aqui a pouco podemos, com a chegada do vapor americano, ganhar muito ou perder ainda mais. É o que ha!</p>",
+    "<p id=\"p380\">Ribeiro.—Comprou café?... Recusou algodão? Estamos bem aviados!... Temos prejuizo certo...</p>",
+    "<p id=\"p381\">Faria.—É cousa infallivel!</p>",
+    "<p id=\"p382\">Lemos (<em>reanimando-se</em>).—Mas porque, homens de Deos? Vocês me pôem doudo...</p>",
+    "<p id=\"p383\">Siqueira.—Eu me abstinha...</p>",
+    "<p id=\"p384\">Ribeiro.—Por certo... mas em alguns falta o lance de olhos...</p>",
+    "<p id=\"p385\">Faria.—Querem se apressar...</p>",
+    "<p id=\"p386\">Lemos.—Talvez tenhão razão (<em>com acabrunhamento</em>). Aquellas saccas de café me esmagão. (<em>Reanimando-se</em>) Mas ao menos esperemos pelo vapor de New-York...</p>",
+    "<p id=\"p387\">Faria.—Não ha que esperar...</p>",
+    "<p id=\"p388\">Siqueira.—E para que esperar?</p>",
+    "<p id=\"p389\">Ribeiro.—Esperar o que?</p>",
+    "<p id=\"p390\">Lemos (<em>muito abatido</em>).—É verdade... é verdade...</p>",
+    "<p id=\"p391\">Ribeiro (<em>com seccura e concertando a garganta</em>).—De modo que o Sr. Lemos, sem me consultar, metteu-se a calculista e...</p>",
+    "<p id=\"p392\">Lemos (<em>deixando-se cahir sentado e no maior desconsolo</em>).—Tem razão... tem razão... Compadre, o nosso prejuizo é grande...</p>",
+    "<p id=\"p393\">Ribeiro (<em>com muita importancia</em>).—Isto não é o que mais me aborrece... É vêl-o assim arriscar-se sem prévio conselho meu... Olhe, emquanto o senhor fazia imprudencias, eu realizava com toda a calma uma operação grave, premeditada e de lucros certos. Fechei uma compra de algodão em Santos consideravel...</p>",
+    "<p id=\"p394\">Faria (<em>intervindo</em>).—É verdade, o Sr. commendador, eu e Siqueira, acabamos de telegraphar, e amanhã poderemos impôr o nosso preço ao mercado.</p>",
+    "<p id=\"p395\">(<em>Fonseca entra e ouve as ultimas palavras de Faria.</em>)</p>",
+    "<h2 id=\"p396\">SCENA X</h2>",
+    "<p id=\"p397\">Siqueira, Faria, Ribeiro, Lemos e Fonseca.</p>",
+    "<p id=\"p398\">Fonseca.—Impôr preço ao mercado? De que modo?</p>",
+    "<p id=\"p399\">Faria.—Eu lhe explico.</p>",
+    "<p id=\"p400\">(<em>Vai para Fonseca e falla-lhe baixo.</em>)</p>",
+    "<p id=\"p401\">Lemos (<em>levantando os olhos para Ribeiro, abatido.</em>)—Você salvou-nos, Sr. compadre...</p>",
+    "<p id=\"p402\">Ribeiro.—É sempre assim... Eu já lhe disse muitas vezes que faltava-lhe o palpite...</p>",
+    "<p id=\"p403\">Fonseca (<em>alto</em>).—O negocio é excellente.</p>",
+    "<p id=\"p404\">Siqueira.—Optimo... mas devéras, estou com medo...</p>",
+    "<p id=\"p405\">Fonseca.—Pois, então, ceda-me metade do que lhe toca...</p>",
+    "<p id=\"p406\">Siqueira (<em>irresoluto</em>).—Não... não quero... entretanto?</p>",
+    "<p id=\"p407\">Fonseca (<em>com superioridade</em>).—Então ceda-me tudo!</p>",
+    "<p id=\"p408\">Siqueira.—Tudo?</p>",
+    "<p id=\"p409\">Fonseca.—Sim, tudo com 20% de lucro. Aceita?</p>",
+    "<p id=\"p410\">Ribeiro.—Bonito, bonito, Sr. Fonseca, gosto deste rasgo.</p>",
+    "<p id=\"p411\">Fonseca.—Então aceita?</p>",
+    "<p id=\"p412\">Faria.—Você está com receios... você o da idéa... aceite...</p>",
+    "<p id=\"p413\">Siqueira (<em>resolvendo-se</em>).—Pois vá lá... Eu me contento com pouco. Mas palavra, se o senhor ganhar... tem de me agradecer a lembrança...</p>",
+    "<p id=\"p414\">Fonseca.—Quer que lhe dê uma clareza?</p>",
+    "<p id=\"p415\">Siqueira.—Não, senhor, a sua palavra vale ouro.</p>",
+    "<h2 id=\"p416\">SCENA XI</h2>",
+    "<p id=\"p417\">Os mesmos, um criado.</p>",
+    "<p id=\"p418\">O Criado.—Esta carta urgentissima para o Sr. commendador.</p>",
+    "<p id=\"p419\">Ribeiro (<em>apressadamente</em>).—Dê-m’a. (<em>Lê</em>) Meus senhores, o vapor americano está entrando. Falla-se em alta no algodão...</p>",
+    "<p id=\"p420\">Siqueira (<em>com dôr</em>).—Oh! Faria!... Meu algodão...</p>",
+    "<p id=\"p421\">Fonseca (<em>com voz de triumpho</em>).—Quer comprar a minha parte? 30% de lucro sobre a venda!</p>",
+    "<p id=\"p422\">Siqueira.—O senhor me mata!</p>",
+    "<p id=\"p423\">Ribeiro (<em>para Lemos</em>).—Compadre, tem algodão que vender?</p>",
+    "<p id=\"p424\">Lemos (<em>sempre sentado; lugubre</em>).—E o meu café!... O remedio é bebê-lo todo. Arrebentarei!</p>",
+    "<p id=\"p425\">(<em>Ouve-se uma voz fóra gritar</em>: Meu pai! Meu pai! <em>barulho na escada</em>).</p>",
+    "<p id=\"p426\">Ribeiro.—Que é isto?</p>",
+    "<h2 id=\"p427\">SCENA XII</h2>",
+    "<p id=\"p428\">Siqueira, Fonseca, Faria, Ribeiro, Lemos e Alberto.</p>",
+    "<p id=\"p429\">Alberto Lemos (<em>vem offegante e mal póde fallar</em>). Meu pai... o vapor americano... alta no café... algodão desceo!</p>",
+    "<p id=\"p430\">Lemos (<em>dá um grito de espanto e ergue-se da cadeira</em>).—Café?!... Café?...</p>",
+    "<p id=\"p431\">Alberto.—Pede-se de toda a America do Norte.</p>",
+    "<p id=\"p432\">Todos.—Impossivel!</p>",
+    "<p id=\"p433\">Alberto.—Leião! (<em>Entrega um boletim a Ribeiro, que é logo cercado por todos com grande sofreguidão.</em>)</p>",
+    "<p id=\"p434\">Ribeiro.—É verdade! Mas... arredem-se um pouco... Os senhores me suffocão!</p>",
+    "<p id=\"p435\">Lemos (<em>com voz de triumpho</em>).—Eu logo vi!</p>",
+    "<p id=\"p436\">Fonseca (<em>deixando-se cahir na cadeira em que estivéra Lemos</em>).—Em que tremedal me metti! Infame algodão!</p>",
+    "<p id=\"p437\">Siqueira (<em>chegando-se para Fonseca</em>).—Coragem, Sr. Fonseca!... Vou certificar-me das noticias. Não se esqueça de mim.</p>",
+    "<p id=\"p438\">(<em>Toma o seu chapéo e sahe arrebatadamente.</em>)</p>",
+    "<h2 id=\"p439\">SCENA XIII</h2>",
+    "<p id=\"p440\">Faria, Fonseca, Ribeiro, Lemos e Alberto.</p>",
+    "<p id=\"p441\">Fonseca (<em>levantando-se</em>).—Não! isto é horrivel!... D’esta feita... (<em>Com explosão</em>) Mas é preciso fazer alguma cousa... tomar providencias!... Anda, Faria! (<em>Sacode com força Faria, que parece estar meditando</em>). Diga alguma cousa... Você sempre tem idéas...</p>",
+    "<p id=\"p442\">Faria (<em>meio abatido</em>).—Estou pensando...</p>",
+    "<p id=\"p443\">Fonseca (<em>irado</em>).—Qual pensando! Agora não é hora de pensar. Queremos factos... factos...</p>",
+    "<p id=\"p444\">Ribeiro (<em>muito sêcco para Faria</em>).—É facto que o senhor, com suas historias... encalacrou-me (<em>Com gestos da scena anterior</em>). Equilibrio, alta... baixa... isto, aquillo e aquillo outro, o certo é que agora em Santos o meu dinheiro (<em>Pesando nas palavras</em>) está ardendo... e...</p>",
+    "<p id=\"p445\">Lemos (<em>interrompendo-o</em>).—Deixe isso... Os nossos lucros por cá compensão tudo...</p>",
+    "<p id=\"p446\">Ribeiro (<em>com altivez</em>).—Não me queixo da perda... deploro tão sómente que calculos...</p>",
+    "<p id=\"p447\">Faria (<em>como que acordando do lethargo</em>).—Um telegramma para Santos... um telegramma!</p>",
+    "<p id=\"p448\">Fonseca.—É verdade... um telegramma!... Um criado, depressa!</p>",
+    "<p id=\"p449\">Alberto (<em>que tem estado a olhar para o interior da casa</em>).—É inutil: ha cinco minutos o telegrapho interrompeo as communicações... É noticia certa...</p>",
+    "<p id=\"p450\">Fonseca.—Meu Deos! Meu Deos! Tudo nos acabrunha!...</p>",
+    "<p id=\"p451\">Ribeiro.—Mais calma, meu amigo! Mais calma!</p>",
+    "<p id=\"p452\">Fonseca (<em>desabrido</em>).—Vá á breca com os seus conselhos (<em>Agarrando na cabeça com desespero</em>). Minhas perdas! (<em>De repente</em>) Ah! uma idéa. Compadre, podemos remediar alguma cousa! Uma idéa! (<em>Para Faria, imperioso</em>) Você vai partir d’aqui a meia hora...</p>",
+    "<p id=\"p453\">Faria.—Para onde?</p>",
+    "<p id=\"p454\">Fonseca.—Para Santos... O vapor sahe ás 5 horas da tarde... ha tempo de sobra... Não deixe embarcar o algodão... Ao menos espere elle em Santos... Talvez deixando passar a primeira impressão na praça... d’aqui a dias...</p>",
+    "<p id=\"p455\">Faria.—É uma idéa, mas...</p>",
+    "<p id=\"p456\">Fonseca.—Mas o que?</p>",
+    "<p id=\"p457\">Faria.—E o Sr. Ribeiro?... O jantar?... O nosso?...</p>",
+    "<p id=\"p458\">Fonseca.—Fica tudo adiado... ninguem come emquanto você não voltar... Dous dias, ou pouco mais...</p>",
+    "<p id=\"p459\">Ribeiro (<em>com a mão mettida dentro do bolso do collete</em>).—Perdôe-me: isto não. (<em>Com sorriso um pouco altivo</em>) Mas ninguem póde retêl-o... Antes de tudo... (<em>Accentuando</em>) de tudo, os negocios...</p>",
+    "<p id=\"p460\">Fonseca.—Você bem vê... vamos! Aviemos isto (<em>Baixo</em>). Eu arranjo tudo; o casamento e o mais. (<em>Alto</em>) Vamos.</p>",
+    "<p id=\"p461\">Faria (<em>um pouco acanhado</em>).—Então o Sr. commendador... consente?</p>",
+    "<p id=\"p462\">Ribeiro.—Pois não... com muito gosto... por minha parte...</p>",
+    "<p id=\"p463\">Fonseca (<em>com alegria forçada</em>).—Ah! muito bem! depressa agora... A Santos! A Santos! (<em>Procura empurrar Faria</em>) livra-nos d’essa...</p>",
+    "<p id=\"p464\">Faria (<em>com alguma resistencia</em>).—Deixe-me ao menos despedir-me... (<em>Estendendo a mão a Ribeiro</em>) Dê-me então suas ordens...</p>",
+    "<p id=\"p465\">Ribeiro (<em>com frieza</em>).—Seja feliz... e avisado...</p>",
+    "<p id=\"p466\">Fonseca.—Eu vou pôl-o a bordo... Não achão prudente?</p>",
+    "<p id=\"p467\">Lemos.—De certo...</p>",
+    "<p id=\"p468\">Ribeiro (<em>sempre sêcco</em>).—É medida de segurança.</p>",
+    "<h2 id=\"p469\">SCENA XIV</h2>",
+    "<p id=\"p470\">Alberto, Lemos, Ribeiro, Fonseca e Rocha.</p>",
+    "<p id=\"p471\">Rocha (<em>ao entrar esbarra quasi com Faria</em>).—Oh! senhor!...</p>",
+    "<p id=\"p472\">Fonseca.—Adeos... adeos, vamos de sahida...</p>",
+    "<p id=\"p473\">Rocha.—Boa viagem!</p>",
+    "<p id=\"p474\">(<em>Faria estende-lhe a mão: o outro volta-lhe as costas.</em>)</p>",
+    "<p id=\"p475\">Faria.—Oh! eu...</p>",
+    "<p id=\"p476\">Fonseca.—Vamos... vamos... não ha tempo a perder...</p>",
+    "<p id=\"p477\">(<em>Faria encolhe os hombros e sahe quasi empurrado por Fonseca.</em>)</p>",
+    "<h2 id=\"p478\">SCENA XV</h2>",
+    "<p id=\"p479\">Alberto, Lemos, Ribeiro e Rocha.</p>",
+    "<p id=\"p480\">(<em>Ribeiro passeia de um lado para outro com as mãos por baixo das abas da casaca: Lemos conversa com o filho; Rocha, de pé, no meio da scena, com os braços cruzados sobre o peito.</em>)</p>",
+    "<p id=\"p481\">Rocha (<em>ironico e sombrio</em>).—Então o Sr. Faria se retira?</p>",
+    "<p id=\"p482\">Ribeiro.—Parece... tem que ir a Santos... Negocios...</p>",
+    "<p id=\"p483\">Rocha.—E é a elle que o senhor vai dar o seu mais bello thesouro?</p>",
+    "<p id=\"p484\">Alberto (<em>assustado</em>).—Hen?</p>",
+    "<p id=\"p485\">Ribeiro.—Ora, Alfredo...</p>",
+    "<p id=\"p486\">Rocha.—Consulte a sua consciencia, meu tio (<em>melodramaticamente</em>), e decida se elle é digno da noiva que lhe reservão...</p>",
+    "<p id=\"p487\">Alberto (<em>assustado sempre</em>).—Noiva?</p>",
+    "<p id=\"p488\">Rocha (<em>continuando</em>).—Não, eu tambem sou parente... tenho que erguer a minha voz... Quer uma prova mais evidente da baixa ganancia... do mercantilismo do que a que acaba de ter?... Por uma questão de contos de réis... esse homem, que fingia um sentimento, esqueceo tudo e sobre tudo a sua noiva, anjo de innocencia, gemma de um valor inestimavel...</p>",
+    "<p id=\"p489\">Alberto.—Mas quem é essa?</p>",
+    "<p id=\"p490\">Rocha (<em>arrebatado</em>).—Oh! é um diamante de Golconda... é um seraphim capaz de levar as almas ao paraizo só com o poder do seu olhar... é emfim...</p>",
+    "<p id=\"p491\">Ribeiro.—Se falla de minha filha, declaro-lhe que ella ainda não é noiva...</p>",
+    "<p id=\"p492\">Rocha.—Mas o que o senhor me disse ha pouco fazia crêr...</p>",
+    "<p id=\"p493\">Ribeiro (<em>meio zangado</em>).—Ha pouco eu lhe disse muita cousa... Na realidade, pensei que poderia... mas... emfim... nem tudo... quanto se pensa, pode realisar-se... Ahi é que está o cunho do talento reflexivo... (<em>Animando-se a pouco e pouco.</em>) E com mil bombas! este procedimento desagrada-me solemnemente...</p>",
+    "<p id=\"p494\">Lemos (<em>com a mão no queixo</em>).—E com toda a razão.</p>",
+    "<p id=\"p495\">Ribeiro (<em>exaltado</em>).—Razão tenho de sobra... É fazer pouco em mim. N’um dia em que convido para jantar não pode haver motivos...</p>",
+    "<p id=\"p496\">Rocha.—Justamente, justamente...</p>",
+    "<p id=\"p497\">Ribeiro.—E depois do que tinhamos conversado... Oh! isto não ha de ficar assim... Desfaço tudo...</p>",
+    "<p id=\"p498\">Rocha (<em>continuando no mesmo tom</em>).—Por uma questão pequenina de dinheiro! (<em>Com muito desprezo</em>) Oh! indigno metal! tão negro como as entranhas da terra em que vives!</p>",
+    "<p id=\"p499\">Ribeiro.—Tem razão, tem razão, meu sobrinho e amigo! Ao Faria nunca hei de dar a minha filha...</p>",
+    "<p id=\"p500\">Alberto (<em>intervindo</em>).—Por certo... É um coração secco...</p>",
+    "<p id=\"p501\">Rocha.—Um ganhador...</p>",
+    "<p id=\"p502\">Ribeiro.—Felizmente foi desmascarado... Uma insignificante quantia que perdeu derrubou-lhe o edificio da hypocrisia... Aquella menina devia pertencer a quem a merecesse pela elevação de sentimentos.</p>",
+    "<p id=\"p503\">Rocha. (<em>com exaltação</em>).—Oh! meu pai (<em>Aperta as mãos de Ribeiro.</em>)</p>",
+    "<p id=\"p504\">Alberto (<em>admirado</em>).—Mas que é isto?</p>",
+    "<p id=\"p505\">Rocha (<em>com affectação</em>).—É um quadro de familia... Veja e enterneça-se (<em>Abraça Ribeiro que não lhe mostra boa cara.</em>)</p>",
+    "<p id=\"p506\">Ribeiro (<em>meio triste</em>).—A final os poetas tem sempre razão...</p>",
+    "<h2 id=\"p507\">SCENA XVI</h2>",
+    "<p id=\"p508\">Lemos, Alberto, Rocha, Ribeiro e D. Rita.</p>",
+    "<p id=\"p509\">D. Rita (<em>entrando pela porta da direita</em>).—Então, meus senhores, quando quizerem, faráõ o favor de entrar. O jantar nos espera. Mas onde está o compadre Fonseca? O Sr. Faria ainda não chegou?</p>",
+    "<p id=\"p510\">Ribeiro.—Aqui estiveram ambos e partiram...</p>",
+    "<p id=\"p511\">D. Rita.—Mas voltam já...</p>",
+    "<p id=\"p512\">Ribeiro (<em>seccamente</em>).—Não voltão tão cedo... partiram...</p>",
+    "<p id=\"p513\">D. Rita.—Para onde?...</p>",
+    "<p id=\"p514\">Ribeiro.—Para Santos...</p>",
+    "<p id=\"p515\">D. Rita.—N’um dia como o de hoje! Depois das promessas! Que foi? Que houve?</p>",
+    "<p id=\"p516\">Ribeiro.—Um negocio de algodão...</p>",
+    "<p id=\"p517\">D. Rita.—Não ha negocio que podesse obrigal-os a se retirar...</p>",
+    "<p id=\"p518\">Ribeiro (<em>com explosão</em>).—Não sei, não sei, nada sei, mas o que lhe digo, Sra. D. Rita Ribeiro, é que a minha filha, a sua, a nossa filha não casará nunca com o tal Faria. (<em>Com tom lugubre</em>) É excusado pedir ou chorar. Ella não casa nem com o Faria, nem com o compadre, nem com ninguem...</p>",
+    "<p id=\"p519\">D. Rita (<em>admirada</em>).—Expliquem-me o que houve... Estou pasma.</p>",
+    "<p id=\"p520\">Ribeiro.—Eu nada lhe explico... já manifestei a minha vontade e aqui (<em>com resolução</em>) não é casa de Gonçalo, em que a gallinha cante mais do que o gallo... É excusado, senhora...</p>",
+    "<p id=\"p521\">D. Rita (<em>picada</em>).—Mas quem lhe disse que eu morro de amores pelo Faria?... Minha filha, graças a Deos não precisa mendigar noivos...</p>",
+    "<p id=\"p522\">Rocha (<em>adiantando-se</em>).—Minha tia, em duas palavras lhe explico tudo... O tal pretendente á mão de minha adoravel prima metteo-se, e por seus conselhos metteo o tio, em uma compra de algodão em Santos. Agora acontece que o genero baixou, de modo que elle, sem consideração alguma pela bondade com que o tratava o Sr. Ribeiro, arranjou inopinadamente uma viagem para Santos, afim de vêr se podia dar algum remedio aos seus prejuizos... Não houve nada que o retivesse... nem a honra de jantar hoje aqui, nem a perspectiva de estar com Isabel, que entretanto já lhe tinha sido quasi dada...</p>",
+    "<p id=\"p523\">Ribeiro (<em>tossindo e cortando a palavra a Rocha</em>).—Isto é, o tio, o animal do Fonseca, procurou, etc., etc., e tal... mas eu...</p>",
+    "<p id=\"p524\">Rocha.—Então o meu tio offendeo-se d’aquelle insolito procedimento e...</p>",
+    "<p id=\"p525\">D. Rita.—De certo, fez muito bem...</p>",
+    "<p id=\"p526\">Rocha.—Comprehendeo com a sua nobreza d’alma...</p>",
+    "<p id=\"p527\">D. Rita.—Eu faria o mesmo...</p>",
+    "<p id=\"p528\">Rocha.—E deo o dito por não dito...</p>",
+    "<p id=\"p529\">Ribeiro (<em>com resolução</em>).—E se eu disse alguma cousa, dou o dito por não dito... Em dignidade ninguem me ha de vencer...</p>",
+    "<p id=\"p530\">Lemos.—Perfeitamente, compadre...</p>",
+    "<p id=\"p531\">Alberto.—Aquelle modo de proceder foi indesculpavel...</p>",
+    "<p id=\"p532\">Lemos.—Extraordinario...</p>",
+    "<p id=\"p533\">Rocha.—Inexplicavel...</p>",
+    "<p id=\"p534\">Ribeiro (<em>com ar de dignidade offendida</em>).—Digão antes de tudo offensivo; mas eu soube manter-me na posição que me convinha... Não acha, Sr. Lemos?</p>",
+    "<p id=\"p535\">Lemos.—Optimamente...</p>",
+    "<p id=\"p536\">D. Rita.—Agora comprehendo tudo, e só lhe digo que o Sr. Fonseca ha de me ouvir...</p>",
+    "<p id=\"p537\">Ribeiro.—Pobre Fonseca! Ficou anniquilado com a possibilidade de um prejuizosinho... O Siqueira prégou-lhe boa!... É verdade que os meus setenta...</p>",
+    "<p id=\"p538\">(<em>Isabel apparece na porta da direita.</em>)</p>",
+    "<h2 id=\"p539\">SCENA XVII</h2>",
+    "<p id=\"p540\">Lemos, Alberto, Rocha, Faria, D. Rita e Isabel.</p>",
+    "<p id=\"p541\">Isabel.—Porque tanta demora, mamãe?... O jantar...</p>",
+    "<p id=\"p542\">Alberto (<em>adiantando-se para Isabel</em>).—Minha senhora... eu...</p>",
+    "<p id=\"p543\">Isabel (<em>com acanhamento</em>).—Meu senhor...</p>",
+    "<p id=\"p544\">Rocha (<em>precipitando-se</em>).—Oh! minha prima!...</p>",
+    "<p id=\"p545\">Isabel (<em>adiantando-se</em>).—Que tem, primo Alfredo? Acho-o commovido.</p>",
+    "<p id=\"p546\">Rocha.—É de alegria... estou fóra de mim... commovido, sim, e muito...</p>",
+    "<p id=\"p547\">Ribeiro.—Acabemos com isto, senão eu tambem passo a commover-me!...</p>",
+    "<p id=\"p548\">D. Rita.—Eu já estou commovida...</p>",
+    "<p id=\"p549\">Ribeiro.—Vamos lá... casem-se, casem-se depressa.</p>",
+    "<p id=\"p550\">Rocha.—Que dia este!</p>",
+    "<p id=\"p551\">Alberto (<em>com sorpreza e dôr</em>).—Que é isto?</p>",
+    "<p id=\"p552\">Isabel (<em>muito admirada</em>).—Eu, casar-me?</p>",
+    "<p id=\"p553\">Ribeiro.—Sim... faço-lhe a vontade...</p>",
+    "<p id=\"p554\">Rocha (<em>muito apressado</em>).—Emfim, posso dizer que a amo, Isabel... que a adoro, a idolatro...</p>",
+    "<p id=\"p555\">Ribeiro.—E é com esses confeitos que os poetas nos dão batalha e nos vencem.</p>",
+    "<p id=\"p556\">Isabel (<em>com constrangimento</em>).—Devéras eu... estimo muito o meu primo... admiro o seu talento... mas...</p>",
+    "<p id=\"p557\">Alberto (<em>chegando-se e em tom de supplica</em>).—Falle, D. Isabel... estou soffrendo como um desgraçado.</p>",
+    "<p id=\"p558\">Ribeiro (<em>admirado</em>).—Então que é isto? Você diz que...</p>",
+    "<p id=\"p559\">Isabel.—Eu... não amo a meu primo...</p>",
+    "<p id=\"p560\">Todos.—Oh!</p>",
+    "<p id=\"p561\">(<em>Olhão-se uns para os outros: Alberto está muito alegre: Ribeiro pucha o beiço, como pessoa que labora em grande duvida.</em>)</p>",
+    "<p id=\"p562\">Ribeiro.—Essa não está má! (<em>Para Isabel</em>) Então você de quem gosta?</p>",
+    "<p id=\"p563\">Isabel (<em>enrubecendo</em>).—De ninguem, papae...</p>",
+    "<p id=\"p564\">Alberto (<em>com tom de supplica</em>).—D. Isabel...</p>",
+    "<p id=\"p565\">Rocha (<em>implorando</em>).—Oh! minha prima, que cruel momento! Por que crime estarei expiando tanta dôr! Os meus versos, os meus cantos devem já lhe ter dito quanto amor lhe consagro, e entretanto... quando tudo parecia indicar o final de um soffrimento immenso, uma unica palavra sua, cruel, implacavel, veio me atirar em abysmo insondavel...</p>",
+    "<p id=\"p566\">(<em>Durante este tempo Alberto, que tem fallado com seu pae, empurra-o para que se adiante.</em>)</p>",
+    "<p id=\"p567\">Lemos.—Sr. Ribeiro, eu... venho lhe pedir a mão de sua filha...</p>",
+    "<p id=\"p568\">Ribeiro.—Homem, é excellente! Até você é candidato?...</p>",
+    "<p id=\"p569\">Lemos (<em>apressadamente</em>).—É para meu filho... meu filho Alberto...</p>",
+    "<p id=\"p570\">D. Rita (<em>graciosa</em>).—É uma cousa muito possivel.</p>",
+    "<p id=\"p571\">Ribeiro.—Mas ella diz que não quer ninguem: que hei de...</p>",
+    "<p id=\"p572\">Isabel (<em>intervindo com animação</em>).—Papae, eu não disse isto...</p>",
+    "<p id=\"p573\">Ribeiro.—Então você aceita o Alberto?</p>",
+    "<p id=\"p574\">Alberto (<em>sofrego</em>).—D. Isabel... minha sorte depende da senhora...</p>",
+    "<p id=\"p575\">Isabel (<em>confusa</em>).—Se... papae... consentir... Querendo a mamãe...</p>",
+    "<p id=\"p576\">Ribeiro (<em>risonho</em>).—Ah! sonsinha, isto é namoro velho. (<em>Para D. Rita</em>) E a senhora não me dizia nada!...</p>",
+    "<p id=\"p577\">D. Rita.—Eu de nada sabia...</p>",
+    "<p id=\"p578\">Ribeiro.—Pois eu... tambem ignorava. Em todo o caso dou com ambas as mãos o meu pleno consentimento.</p>",
+    "<p id=\"p579\">D. Rita.—Eu com a maior satisfação...</p>",
+    "<p id=\"p580\">Rocha (<em>adiantando-se com ar sombrio e theatral</em>).—E eu? Que fazem de mim? De mim que entrei hoje aqui com um céo na alma, e saio com a morte no coração!... A quem hei de maldizer?... Só a meu destino?</p>",
+    "<p id=\"p581\">Ribeiro (<em>puchando-o pela sobrecasaca</em>).—Ora, deixe-se d’isso, Alfredo, e vem comer o nosso peixe.</p>",
+    "<p id=\"p582\">Rocha (<em>encara fixamente e por instantes Ribeiro: depois exclama</em>).—Não quero comer o seu peixe! (<em>Sahe arrebatadamente.</em>)</p>",
+    "<h2 id=\"p583\">SCENA XVIII</h2>",
+    "<p id=\"p584\">Lemos, Alberto, Ribeiro, D. Rita e Isabel.</p>",
+    "<p id=\"p585\">Ribeiro.—Vai o pobresinho furioso (<em>levantando os hombros</em>). Hão de vocês vêr que versalhada sahe d’aquelles furores. O certo é que no fim de contas faz-se um casamento com quem ninguem contava...</p>",
+    "<p id=\"p586\">Lemos.—Agrada-lhe menos...</p>",
+    "<p id=\"p587\">Ribeiro.—Qual!... Está muito conforme com as minhas idéas... Não tróco o meu novo genro por uma duzia de Farias ou uma carregação de poetas... Agora todos juntos, vamos á mesa beber á saude dos noivos... Comeremos do tal peixe por quantos deixárão de lhe chupar as espinhas... Á mesa e depressa... porque, como diz o proverbio: «<em>Da mão á boca se perde a sôpa.</em>»</p>",
+    "<p id=\"p588\">(<em>Cahe o panno.</em>)</p>",
+    "<p id=\"p589\">FIM DA MÃO Á BOCA SE PERDE A SOPA.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "DA MÃO Á BOCA SE PERDE A SOPA PROVERBIO EM 1 ACTO"
+    },
+    {
+      "paragraph": 1,
+      "title": "PERSONAGENS"
+    },
+    {
+      "paragraph": 14,
+      "title": "DA MÃO A BOCA SE PERDE A SOPA PROVERBIO"
+    },
+    {
+      "paragraph": 15,
+      "title": "ACTO UNICO"
+    },
+    {
+      "paragraph": 16,
+      "title": "SCENA I"
+    },
+    {
+      "paragraph": 75,
+      "title": "SCENA II"
+    },
+    {
+      "paragraph": 122,
+      "title": "SCENA III"
+    },
+    {
+      "paragraph": 150,
+      "title": "SCENA IV"
+    },
+    {
+      "paragraph": 212,
+      "title": "SCENA V"
+    },
+    {
+      "paragraph": 238,
+      "title": "SCENA VI"
+    },
+    {
+      "paragraph": 325,
+      "title": "SCENA VII"
+    },
+    {
+      "paragraph": 364,
+      "title": "SCENA VIII"
+    },
+    {
+      "paragraph": 373,
+      "title": "SCENA IX"
+    },
+    {
+      "paragraph": 396,
+      "title": "SCENA X"
+    },
+    {
+      "paragraph": 416,
+      "title": "SCENA XI"
+    },
+    {
+      "paragraph": 427,
+      "title": "SCENA XII"
+    },
+    {
+      "paragraph": 439,
+      "title": "SCENA XIII"
+    },
+    {
+      "paragraph": 469,
+      "title": "SCENA XIV"
+    },
+    {
+      "paragraph": 478,
+      "title": "SCENA XV"
+    },
+    {
+      "paragraph": 507,
+      "title": "SCENA XVI"
+    },
+    {
+      "paragraph": 539,
+      "title": "SCENA XVII"
+    },
+    {
+      "paragraph": 583,
+      "title": "SCENA XVIII"
+    }
+  ],
+  "paragraphCount": 590,
+  "wordCount": 8311,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "62525",
+    "url": "https://www.gutenberg.org/cache/epub/62525/pg62525-images.html#DA_MAO_A_BOCA_SE_PERDE_A_SOPA",
+    "edition": "Historias Brazileiras. Rio de Janeiro, B. L. Garnier, 1874. Taunay assina Sylvio Dinarte.",
+    "transcriptionCredits": "Rita Farinha e Online DistributedProofreading Team"
+  },
+  "description": "Da mão á boca se perde a sopa, de Visconde de Taunay. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Da mão á boca se perde a sopa, de Visconde de Taunay. Leitura online, PDF e EPUB.",
+  "pdfPages": 46,
+  "downloads": {
+    "pdf": {
+      "filename": "Da_Mao_A_Boca_Se_Perde_A_Sopa_Visconde_De_Taunay.pdf",
+      "bytes": 1112082,
+      "sha256": "4442a7582ef28d35d33e1b5a45cd3d9324fdfde713354ec0b020b366b7521b5e"
+    },
+    "epub": {
+      "filename": "Da_Mao_A_Boca_Se_Perde_A_Sopa_Visconde_De_Taunay.epub",
+      "bytes": 864279,
+      "sha256": "58d9083edd72bd7b1165e0c730e4cf9bcc7742c37364ee8a18c354aca68059e6"
+    }
+  }
+}

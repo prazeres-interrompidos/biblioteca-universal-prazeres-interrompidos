@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "rio-abaixo",
+  "title": "Rio abaixo",
+  "originalTitle": "Rio abaixo",
+  "author": "João Marques de Carvalho",
+  "language": "pt-BR",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-rio-abaixo-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-rio-abaixo-20261210/",
+  "titlePage": {
+    "title": "Rio abaixo",
+    "author": "João Marques de Carvalho",
+    "collection": "Contos",
+    "genre": "Conto",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": "Um livro, um conto"
+  },
+  "technical": [
+    "<b>Rio abaixo · João Marques de Carvalho</b>",
+    "Edição digital de Prazeres Interrompidos, 2026. Biblioteca Universal · Contos. Coleção especial «Um livro, um conto».",
+    "Edição-fonte: Contos Paraenses. Pará, Pinto Barbosa &amp; C., 1889.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/30341/pg30341-images.html#SECTION007000000\">Project Gutenberg, eBook n.º 30341</a>.",
+    "Transcrição: Pedro Saborano.",
+    "Grafia da edição-fonte preservada. Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">Rio abaixo</h2>",
+    "<h2 id=\"p1\">(Ao dr. Gaspar Costa)</h2>",
+    "<p id=\"p2\">A canôa seguia mansamente, per si só, impellida pela correnteza.</p>",
+    "<p id=\"p3\">Sentado á prôa, fumando n&#x27;um cachimbo de longo taquary, o caboclo fitava com o olhar indolente os altos e esguios assahyseiros e as longas folhas das bananeiras d&#x27;um verde-claro alegre, beijados pelos ultimos raios do sol, que escondia-se por traz da ilha das Onças.</p>",
+    "<p id=\"p4\">Na pôpa, debaixo d&#x27;uma tolda de palha d&#x27;ubim, estava o <em>senhor moço</em>, abanando-se com uma ventarola de pennas vermelhas, ao lado da <em>senhora moça</em>, que espreitava para fóra, por um dos pequenos postigos lateraes. A seus pés, dormitava o cão Mururé, com um pedaço de lingua escarlate caída para o lado esquerdo, entre os dentes meio visiveis.</p>",
+    "<p id=\"p5\">O cheiro acre da marezia saturava a tolda. Periquitos gritavam nos mattagaes da ilha proxima; cantos sonoros de passaros chegavam até á embarcação, n&#x27;uma suavidade docemente melancholica, que fazia sorrir de alegre ternura os dois viajantes.</p>",
+    "<p id=\"p6\">—Que bonita paizagem, Antonio!</p>",
+    "<p id=\"p7\">—É certo! Razão tinha eu dizendo-te que gostarias immenso da viagem.</p>",
+    "<p id=\"p8\">—Quando chegamos ao <em>sitio</em>?</p>",
+    "<p id=\"p9\">—Ás 9 horas, isto é, d&#x27;aqui a tres ou quatro.</p>",
+    "<p id=\"p10\">—É pena chegarmos tão cedo!</p>",
+    "<p id=\"p11\">—Dizes bem: vamos tão contentes....</p>",
+    "<p id=\"p12\">E beijaram-se n&#x27;um impeto de prazer extraordinario.</p>",
+    "<p id=\"p13\">O caboclo, que, por acaso estava a olhar para elles desde alguns momentos, voltou o rosto, embaraçado, sentindo queimar-lhe as tostadas faces um ardor de sangue equatorial em ebulição. Puxou do cachimbo demorada <em>fumaça</em>, para tranquillisar-se.</p>",
+    "<p id=\"p14\">Os outros, os dois recem-casados,—porque Antonio e Luiza eram noivos: tinham-se matrimoniado quinze dias antes,—experimentavam, debaixo da tolda, uma sensação de ineffavel bem-estar ao verem-se n&#x27;aquelle magestoso socego, sobre o Tocantins, dentro da embarcação. Felicitavam-se mutuamente,—com o olhar cheio de caricias,—por haverem podido esquivar-se á vida agitada que levavam em Belém, sempre rodeados de visitas, cujas conversações banaes, nullas, pouco interesse lhes davam. Mas agora,—como iriam viver felizes durante aquella quinzena de fuga, em a tranquillidade bucolica da roça, sosinhos, passeiando sem companheiros importunos, ao longo do rio, tirando caranguejos da lama, lavando reciprocamente as mãos na agua azulada e murmurosa dos igarapés!.... E que festas fariam á hora do jantar, comendo peixinhos pescados por Luiza, e pacas, roliças de gordas, caçadas pelo Antonio nas mattas do <em>sitio</em>?!....</p>",
+    "<p id=\"p15\">Suggeridas pelo sopro de socego que parecia rodeal-os no meio do rio, estas idéas levaram-n&#x27;os a conversar animadamente, risonhamente, sem attenderem a que o sol não mais vibrava os lategos luminosos no dorso da corrente, e que, portanto, poderiam sair para o centro da canôa, afim de gozarem da viração fresca e cheirosa que agitava n&#x27;um movimento descompassado as velas mal colhidas ao mastro.</p>",
+    "<p id=\"p16\">Sempre assentado á prôa, fumando sempre no cachimbo de longo taquary, o caboclo olhava agora para o poente, como confidenciando mentalmente com o sol, que deixára um rastro avermelhado no céo, onde agrupavam-se em desordem nuvemzinhas côr de nácar, violetas, azuladas, plumbeas, côr de perola. Do lado opposto, levantava-se a noite, n&#x27;um andar manso, mathematico, extinguindo a pouco e pouco o crepusculo bruxoleante.</p>",
+    "<p id=\"p17\">O gorgeio dos passaros cessára na ilha das Onças, que já tinha ficado atraz, a longa distancia; só chegavam á canôa os compassos em <em>andante</em> do canto de um carachué que saudava a noite d&#x27;uma pequena ilha, rente á qual passou a embarcação.</p>",
+    "<p id=\"p18\">—Vê ahi no meu relogio que horas são, José, ordenou Antonio ao caboclo.</p>",
+    "<p id=\"p19\">—Seis e trinta e oito, <em>sinhor</em>.</p>",
+    "<p id=\"p20\">—Oh! então saiámos d&#x27;aqui, filha, vamos tomar fresco.</p>",
+    "<p id=\"p21\">Vieram para fóra.</p>",
+    "<p id=\"p22\">Luiza soltou uma exclamaçãosinha, sonora como um soneto de Paulino de Brito, engraçada como uma satyra de Julio Cezar, com a sua voz d&#x27;um timbre argentino como um filete de agua morna caindo n&#x27;uma banheira d&#x27;oiro lavrado:</p>",
+    "<p id=\"p23\">—Ah!—fez ella.</p>",
+    "<p id=\"p24\">E deixou-se ficar de pé, encostada ao hombro do marido, extasiada, em frente ao pittoresco panorama que apresentava-se-lhe aos olhos.</p>",
+    "<p id=\"p25\">Largo em aquelle sitio, achamalotado pela brisa, o rio abraçava numerosas ilhotas rasas, cobertas d&#x27;uma vegetação opulenta, que esbatia-se n&#x27;uns tons escuros, quasi indecisos, no limite do horisonte. Um socego de tabernaculo reinava por toda a parte, sob o azul ferrete do céo, onde as estrellas começavam a scintillar como as pedras preciosas d&#x27;um manto de rainha antiga. Nem uma nuvem occupava n&#x27;esse instante um espaço do firmamento. Ao longe, á direita da terra firme, tremulava uma pequena luz. A agua do rio, no fim da vasante, esgueirava-se pelo costado da canôa n&#x27;um murmurio dolente. A súbitas, na solemnidade do silencio, resoou um grito d&#x27;ave nocturna.</p>",
+    "<p id=\"p26\">—Accende a lanterna, José,—disse Antonio ao caboclo, que obedeceu logo, voltando depois á sua posição habitual na prôa, fumando.</p>",
+    "<p id=\"p27\">Antonio e Luiza tinham-se assentado sobre a mala que havia no centro da embarcação, entre dois paneiros de farinha sobrepostos, e uns grandes jarros com roseiras florídas.</p>",
+    "<p id=\"p28\">Como tivesse refrescado o vento, Luiza sentiu frio, estremeceu. O marido foi á pôpa buscar um chale, cobriu-lhe com elle os hombros, conchegando-lh&#x27;o muito ao pescoço, amoravelmente.</p>",
+    "<p id=\"p29\">Depois sentou-se ao lado d&#x27;ella. Era profunda a escuridão. Do logar em que achavam-se, apenas viam na prôa um ponto vermelho como um carbúnculo: o tabaco a arder no cachimbo do caboclo. Este se tornára invisivel na densidade das trevas.</p>",
+    "<p id=\"p30\">Antonio e Luiza sentiram-se bem n&#x27;aquella solidão: entraram a conversar baixinho, muito unidos, de mil cousas que lhes compunham o passado de tão agradaveis recordações. Era para ambos uma innarravel felicidade poderem pairar, assim a sós, das peripecias do curto namôro, dos longos annos que elle passou a amal-a silenciosamente, das emoções e impaciencias do dia do casamento, quando approximava-se a hora em que o parocho de Sant&#x27;Anna teria de unil-os.</p>",
+    "<p id=\"p31\">Soltavam risadinhas indiscretas, acariciavam-se com amor, com delicias, n&#x27;uma excitação dos sentidos. Um movimento instinctivo,—inconsciente, talvez; cheio de affecto e volupia, com certeza,—uniu-lhes os labios n&#x27;um prolongado beijo de paixão, vibrante como um côro juvenil.</p>",
+    "<p id=\"p32\">Ouvindo-o, o velho caboclo estremeceu, mudou de posição.</p>",
+    "<p id=\"p33\">Poz-se a pensar nas passadas e saudosas épocas da sua felicidade, fruída com a finada mulata, a quem tanto queria, no meio da vegetação selvatica e cheia de grandiosidade das florestas amazonicas...</p>",
+    "<p id=\"p34\">E um suspiro profundo, traduzindo uma saudade dolorosíssima, respondeu áquelle beijo nascido de duas bôccas amantes no silencio de tão linda noite paraense.</p>",
+    "<p id=\"p35\">Entretanto, a canôa seguia mansamente, rio abaixo, impellida pela correnteza.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "heading"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    },
+    {
+      "kind": "paragraph"
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "Rio abaixo"
+    },
+    {
+      "paragraph": 1,
+      "title": "(Ao dr. Gaspar Costa)"
+    }
+  ],
+  "paragraphCount": 36,
+  "wordCount": 1020,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "30341",
+    "url": "https://www.gutenberg.org/cache/epub/30341/pg30341-images.html#SECTION007000000",
+    "edition": "Contos Paraenses. Pará, Pinto Barbosa & C., 1889.",
+    "transcriptionCredits": "Pedro Saborano"
+  },
+  "description": "Rio abaixo, de João Marques de Carvalho. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Rio abaixo, de João Marques de Carvalho. Leitura online, PDF e EPUB.",
+  "pdfPages": 9,
+  "downloads": {
+    "pdf": {
+      "filename": "Rio_Abaixo_Joao_Marques_De_Carvalho.pdf",
+      "bytes": 998770,
+      "sha256": "64d8ab9c00baf0fe8f5c55901d93c198ad7c6e88a53a84b284a208a250f2bc49"
+    },
+    "epub": {
+      "filename": "Rio_Abaixo_Joao_Marques_De_Carvalho.epub",
+      "bytes": 805926,
+      "sha256": "06724f953987971beca70d19f6c9606c5e398ae2605f57099fa17a0f1b5c6ce5"
+    }
+  }
+}
