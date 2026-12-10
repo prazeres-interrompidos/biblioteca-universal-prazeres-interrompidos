@@ -161,13 +161,13 @@
   "downloads": {
     "pdf": {
       "filename": "O_Natal_Eca_de_Queiroz.pdf",
-      "bytes": 1441552,
-      "sha256": "e6d706a1337e292ef816032ed6e663c5375d5cade4cb85d258c10c60a53ac54b"
+      "bytes": 1245557,
+      "sha256": "deff6bf123f54ac6f1d489757ce7f5e243674bbb68ed71b61164a4e10c6bc7e3"
     },
     "epub": {
       "filename": "O_Natal_Eca_de_Queiroz.epub",
-      "bytes": 1646399,
-      "sha256": "f83c206a4b1b6e6dff7161ea39a8f08fdc6e848a4ff7df569805ae6208e3a0bd"
+      "bytes": 1584429,
+      "sha256": "39ca7735e834a337e03d9bd378894ba08ebbe9729776123eacccd16f424be4ff"
     }
   },
   "contents": [],
