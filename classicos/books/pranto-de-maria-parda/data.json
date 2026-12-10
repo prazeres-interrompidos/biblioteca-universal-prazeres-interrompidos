@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "pranto-de-maria-parda",
+  "title": "Pranto de Maria Parda",
+  "originalTitle": "Pranto de Maria Parda",
+  "author": "Gil Vicente",
+  "language": "pt-PT",
+  "collection": "Teatro",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-pranto-de-maria-parda-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-pranto-de-maria-parda-20261210/",
+  "titlePage": {
+    "title": "Pranto de Maria Parda",
+    "author": "Gil Vicente",
+    "collection": "Teatro",
+    "genre": "Teatro",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": ""
+  },
+  "technical": [
+    "<b>Pranto de Maria Parda · Gil Vicente</b>",
+    "Edição digital de Prazeres Interrompidos, 2026.<br/>Biblioteca Universal · Teatro.",
+    "Edição-fonte: Pranto de Maria Parda. 12.ª edição. Lisboa, As Tres Bibliothecas, Empreza de Urbano de Castro e Alvaro Pinheiro Chagas, 1902.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/ebooks/21287\">Project Gutenberg, eBook n.º 21287</a>.",
+    "Transcrição: Pedro Saborano, a partir de imagens do Google Print.",
+    "Grafia da transcrição-fonte preservada.<br/>Texto original em domínio público em Portugal.",
+    "Capa e contracapa: imagens criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">PRANTO DE MARIA PARDA</h2>",
+    "<p id=\"p1\"><em>Por que vio as ruas de Lisboa com tão poucos ramos nas tavernas e o vinho tão caro, e ella não podia viver sem elle</em></p>",
+    "<p id=\"p2\">Eu so quero prantear<br/>Este mal que a muitos toca;<br/>Que estou ja como minhoca<br/>Que puzerão a seccar.<br/>Triste desaventurada,<br/>Que tão alta está a canada<br/>Pera mi como as estrellas;<br/>Oh! coitadas das guelas!<br/>Oh! guelas da coitada!</p>",
+    "<p id=\"p3\">Triste desdentada escura,<br/>Quem me trouxe a taes mazelas!<br/>Oh! gengivas e arnellas,<br/>Deitae babas de seccura;<br/>Carpi-vos, beiços coitados,<br/>Que ja lá vão meus toucados,<br/>E a cinta e a fraldilha;<br/>Hontem bebi a mantilha,<br/>Que me custou dous cruzados.</p>",
+    "<p id=\"p4\">Oh! Rua de San Gião,<br/>Assi &#x27;stás da sorte mesma<br/>Como altares de quaresma<br/>E as malvas no verão.<br/>Quem levou teus trinta ramos<br/>E o meu mana bebamos,<br/>Isto a cada bocadinho?<br/>Ó vinho mano, meu vinho,<br/>Que ma ora te gastamos.</p>",
+    "<p id=\"p5\">Ó travessa zanguizarra<br/>De Mata-porcos escura,<br/>Como estás de ma ventura,<br/>Sem ramos de barra a barra.<br/>Porque tens ha tantos dias<br/>As tuas pipas vazias,<br/>Os toneis postos em pé?<br/>Ou te tornaste Guiné<br/>Ou o barco das enguias.</p>",
+    "<p id=\"p6\">Tríste quem não cega em ver<br/>Nas carnicerias velhas<br/>Muitas sardinhas nas grelhas;<br/>Mas o demo ha de beber.<br/>E agora que estão erguidas<br/>As coitadas doloridas<br/>Das pipas limpas da borra,<br/>Achegou-lhe a paz com porra<br/>De crecerem as medidas.</p>",
+    "<p id=\"p7\">Ó Rua da Ferraria,<br/>Onde as portas erão mayas,<br/>Como estás cheia de guaias,<br/>Com tanta louça vazia!<br/>Ja m&#x27;a mim aconteceo<br/>Na manhan que Deos naceo,<br/>Á hora do nacimento,<br/>Beber alli hum de cento,<br/>Que nunca mais pareceo.</p>",
+    "<p id=\"p8\">Rua de Cata-que-farás,<br/>Que farei e que farás!<br/>Quando vos vi taes, chorei,<br/>E tornei-me por detras.<br/>Que foi do vosso bom vinho,<br/>E tanto ramo de pinho,<br/>Laranja, papel e cana,<br/>Onde bebemos Joanna<br/>E eu cento e hum cinquinho.</p>",
+    "<p id=\"p9\">Ó tavernas da Ribeira,<br/>Não vos verá a vós ninguem<br/>Mosquitos, o verão que vem,<br/>Porque sereis areeira.<br/>Triste, que será de mi!<br/>Que ma ora vos eu vi!<br/>Que ma ora me vós vistes!<br/>Que ma ora me paristes,<br/>Mãe da filha do ruim!</p>",
+    "<p id=\"p10\">Quem vio nunca toda Alfama<br/>Com quatro ramos cagados,<br/>Os tornos todos quebrados!<br/>Ó bicos da minha mama!<br/>Bem alli ó Sancto Esprito<br/>Ia eu sempre dar no fito<br/>N&#x27;hum vinho claro rosete.<br/>Oh! meu bem doce palhete,<br/>Quem pudera dar hum grito!</p>",
+    "<p id=\"p11\">Ó triste Rua dos Fornos,<br/>Que foi da vossa verdura!<br/>Agora rua d&#x27;amargura<br/>Vos fez a paixão dos tornos.<br/>Quando eu, rua, per vós vou,<br/>Todolos traques que dou<br/>São suspiros de saudade;<br/>Pera vós ventosidade<br/>Naci toda como estou.</p>",
+    "<p id=\"p12\">Fui-me ó Poço do chão,<br/>Fui-me á praça dos canos;<br/>Carpi-vos, manas e manos,<br/>Que a dezaseis o dão.<br/>Ó velhas amarguradas,<br/>Que antre tres sete canadas<br/>Sohiamos de beber,<br/>Agora, tristes! remoer<br/>Sete raivas apertadas.</p>",
+    "<p id=\"p13\">Ó rua da Mouraria,<br/>Quem vos fez matar a sêde<br/>Pela lei de Mafamede<br/>Com a triste d&#x27;agua fria?<br/>Ó bebedores irmãos,<br/>Que nos presta ser christãos,<br/>Pois nos Deos tirou o vinho?<br/>Ó anno triste cainho,<br/>Porque nos fazes pagãos?</p>",
+    "<p id=\"p14\">Os braços trago cansados<br/>De carpir estas queixadas,<br/>As orelhas engelhadas<br/>De me ouvir tantos brados.<br/>Quero-m&#x27;ir ás taverneiras,<br/>Taverneiros, medideiras,<br/>Que me dem hua canada,<br/>Sôbre meu rosto fiada,<br/>A pagar la polas eiras.</p>",
+    "<p id=\"p15\">(<em>Pede fiado á Biscaïnha.</em>)</p>",
+    "<p id=\"p16\">Ó Senhora Biscaïnha,<br/>Fiae-me canada e meia,<br/>Ou me dae hua candeia,<br/>Que se vai esta alma minha.<br/>Acudi-me dolorida,<br/>Que trago a madre cahida,<br/>E çarra-se-me o gorgomilo:<br/>Emquanto posso engoli-lo,<br/>Soccorei-me minha vida.</p>",
+    "<p id=\"p17\">Biscainha</p>",
+    "<p id=\"p18\">Não dou eu vinho fiado,<br/>Ide vós embora, amiga.<br/>Quereis ora que vos diga?<br/>Não tendes isso aviado.<br/>Dizem lá que não he tempo<br/>De pousar o cu ao vento.<br/>Sangrade-vos, Maria Parda;<br/>Agora tem vez a Guarda<br/>E a raia no avento.</p>",
+    "<p id=\"p19\">(<em>A João Cavalleiro, Castelhano</em>).</p>",
+    "<p id=\"p20\">Devoto João Cavalleiro,<br/>Que pareceis Isaïas,<br/>Dae-me de beber tres dias,<br/>E far-vos-hei meu herdeiro.<br/>Não tenho filhas nem filhos,<br/>Senão canadas e quartilhos;<br/>Tenho enxoval de guarda,<br/>Se herdardes Maria Parda,<br/>Sereis fóra d&#x27;empecilhos.</p>",
+    "<p id=\"p21\">João Cavalleiro</p>",
+    "<p id=\"p22\">Amiga, dicen por villa<br/>Un ejemplo de Pelayo,<br/>Que una cosa piensa el bayo<br/>Y otra quien lo ensilla.<br/>Pagad, si quereis beber;<br/>Porque debeis de saber<br/>Que quien su yegua mal pea,<br/>Aunque nunca mas la vea,<br/>Èl se la quiso perder,</p>",
+    "<p id=\"p23\">(<em>Vai-se a Branca Leda</em>).</p>",
+    "<p id=\"p24\">Branca mana, que fazedes?<br/>Meu amor, Deos vos ajude;<br/>Que estou no ataude,<br/>Se me vós não accorredes.<br/>Fiade-me ora tres meias,<br/>Que ando por casas alheias<br/>Com esta sêde tão viva,<br/>Que ja não acho cativa<br/>Gota de sangue nas veias.</p>",
+    "<p id=\"p25\">Branca Leda</p>",
+    "<p id=\"p26\">Olhade, mulher de bem,<br/>Dizem qu&#x27;em tempo de figos<br/>Não ha hi nenhuns amigos,<br/>Nem os busque então ninguem.<br/>E diz o exemplo dioso,<br/>Que bem passa de guloso<br/>O que come o que não tem.<br/>Muita agua ha em Boratem<br/>E no poço do tinhoso.</p>",
+    "<p id=\"p27\">(<em>Vai-se a João do Lumiar</em>)</p>",
+    "<p id=\"p28\">Senhor João do Lumiar,<br/>Lume da minha cegueira,<br/>Esta era a verde pereira<br/>Em que vos eu via estar.<br/>Fiae-me um gentar de vinho,<br/>E pagar-vos-hei em linho,<br/>Que ja minha lã não presta:<br/>Tenho mandada hua besta<br/>Por elle a antre Douro e Minho.</p>",
+    "<p id=\"p29\">João do Lumiar</p>",
+    "<p id=\"p30\">Exemplo de mulher honrada,<br/>Que nos ninhos d&#x27;ora a hum anno<br/>Não ha passaros oganno.<br/>I-vos, que sois aviada.<br/>Emquanto isto assi dura,<br/>Matae com agua a seccura,<br/>Ou ide a outrem enganar,<br/>Que eu não m&#x27;hei de fiar<br/>De mula com matadura.</p>",
+    "<p id=\"p31\">(<em>Indo pera casa de Martin Alho, vai dizendo</em>):</p>",
+    "<p id=\"p32\">Amara aqui hei d&#x27;estalar<br/>Nesta manta emburilhada:<br/>Oh! Maria Parda coitada,<br/>Que não tens já que mijar!<br/>Eu não sei que mal foi este,<br/>Peor cem vezes que a peste,<br/>Que quando era o trão e o tramo,<br/>Andava eu de ramo em ramo<br/>Não quero deste, mas deste.</p>",
+    "<p id=\"p33\">(<em>Diz a Martim Alho</em>):</p>",
+    "<p id=\"p34\">Martim Alho, amigo meu<br/>Martim Alho meu amigo,<br/>Tão secco trago o embigo<br/>Como nariz de Judeu.<br/>De sêde não sei que faça:<br/>Ou fiado ou de graça,<br/>Mano, soccorrede-me ora,<br/>Que trago ja os olhos fóra<br/>Como rala da negaça.</p>",
+    "<p id=\"p35\">Martim Alho</p>",
+    "<p id=\"p36\">Diz hum verso acostumado:<br/>Quem quer fogo busque a lenha;<br/>E mais seu dono d&#x27;acenha<br/>Appella de dar fiado.<br/>Vós quereis, dona, folgar,<br/>E mandais-me a mim fiar?<br/>Pois diz outro exemplo antigo,<br/>Quem quizer comer comigo<br/>Traga em que se assentar.</p>",
+    "<p id=\"p37\">(<em>Vai-se á Falula</em>).</p>",
+    "<p id=\"p38\">Amor meu, mana Falula,<br/>Minha gloria e meu deleite,<br/>Emprestae-me do azeite,<br/>Que se me sécca a matula.<br/>Até que haja dinheiro,<br/>Fiae, que pouco requeiro,<br/>Duas canadas bem puras,<br/>Por não ficar ás escuras,<br/>Que se m&#x27;arde o candieiro.</p>",
+    "<p id=\"p39\">Falula</p>",
+    "<p id=\"p40\">Diz Nabucodonosor<br/>No sideraque e miseraque,<br/>Aquelle que dá gran traque<br/>Atravesse-o no salvanor.<br/>E diz mais, quem muito pede,<br/>Mana minha, muito fede.<br/>Sete mil custou a pipa;<br/>Se quereis fartar a tripa,<br/>Pagae, que a vinte se mede.</p>",
+    "<p id=\"p41\">Maria Parda</p>",
+    "<p id=\"p42\">Raivou tanto sideraque<br/>E tanta zarzagania,<br/>Vou-me a morrer de sequia<br/>Em cima d&#x27;hum almadraque.<br/>E ante de meu finamento,<br/>Ordeno meu testamento<br/>Desta maneira seguinte,<br/>Na triste era de vinte<br/>E dous desde o nacimento.</p>",
+    "<h2 id=\"p43\">TESTAMENTO</h2>",
+    "<p id=\"p44\">A minha alma encommendo<br/>A Noé e a outrem não,<br/>E meu corpo enterrarão<br/>Onde estão sempre bebendo.<br/>Leixo por minha herdeira<br/>E tambem testamenteira,<br/>Lianor Mendes d&#x27;Arruda,<br/>Que vendeo como sesuda,<br/>Por beber, at&#x27;á peneira.</p>",
+    "<p id=\"p45\">Item mais mando levar<br/>Por tochas cepas de vinha,<br/>E hua borracha minha<br/>Com que me hajão d&#x27;encensar,<br/>Porque teve malvasia.<br/>Encensem-me assi vazia,<br/>Pois tambem eu assi vou;<br/>E a sêde que me matou,<br/>Venha pola cleresia.</p>",
+    "<p id=\"p46\">Levar-me-hão em hum andor<br/>De dia, ás horas certas<br/>Que estão as portas abertas<br/>Das tavernas per hu for.<br/>E irei, pois mais não pude,<br/>N&#x27;hum quarto por ataude,<br/>Que não tivesse agua pé:<br/>O sovenite a Noé<br/>Cantem sempre a meude.</p>",
+    "<p id=\"p47\">Diante irão mui sem pejo<br/>Trinta e seis odres vazios,<br/>Que despejei nestes frios,<br/>Sem nunca matar desejo.<br/>Não digão missas rezadas,<br/>Todas sejão bem cantadas<br/>Em Framengo e Allemão,<br/>Porque estes me levarão<br/>Ás vinhas mais carregadas.</p>",
+    "<p id=\"p48\">Item dirão per dó meu<br/>Quatro ou cinco ou dez trintairos,<br/>Cantados per taes vigairos,<br/>Que não bebão menos qu&#x27;eu.<br/>Sejão destes tres d&#x27;Almada,<br/>E cinco daqui da Sé,<br/>Que são filhos de Noé,<br/>A que som encommendada.</p>",
+    "<p id=\"p49\">Venha todo o sacerdote<br/>A este meu enterramento,<br/>Que tiver tão bom alento<br/>Como eu tive ca de cote.<br/>Os de Abrantes e Punhete,<br/>D&#x27;Arruda e d&#x27;Alcouchete,<br/>D&#x27;Alhos-Vedros e Barreiro,<br/>Me venhão ca sem dinheiro<br/>Até cento e vinte e sete.</p>",
+    "<p id=\"p50\">Item mando vestir logo<br/>O frade allemão vermelho<br/>Daquelle meu manto velho<br/>Que tem buracos de fogo.<br/>Item mais, mais mando dar<br/>A quem se bem embebedar<br/>No dia em que eu morrer,<br/>Quanto movel hi houver<br/>E quanta raiz se achar.</p>",
+    "<p id=\"p51\">Item mando agasalhar<br/>Das orphans estas nó mais<br/>As que por beber dos paes<br/>Ficão proves por casar.<br/>Ás quaes darão por maridos<br/>Barqueiros bem recozidos<br/>Em vinhos de mui bôs cheiros;<br/>Ou busquem taes escudeiros,<br/>Que bebão coma perdidos.</p>",
+    "<p id=\"p52\">Item mais me cumprirão<br/>As seguintes romarias,<br/>Com muitas ave-marias.<br/>E não curem de Monção.<br/>Vão por mim á Sancta Orada<br/>D&#x27;Atouguia e d&#x27;Abrigada,<br/>E a Curageira sancta,<br/>Que me derão na garganta<br/>Saude a peste passada.</p>",
+    "<p id=\"p53\">Item mais me prometti<br/>Nua á pedra da estrema,<br/>Quando eu tive a postema<br/>No beiço de baixo aqui.<br/>E porque gran gloria senta,<br/>Lancem-me muita agua benta<br/>Nas vinhas de Caparica,<br/>Onde meu desejo fica<br/>E se vai a ferramenta.</p>",
+    "<p id=\"p54\">Item me levarão mais<br/>Hum gran cirio pascoal<br/>Ao glorioso Seixal<br/>Senhor dos outros Seixaes;<br/>Sete missas me dirão<br/>E os caliz encherão,<br/>Não me digão missa sêcca;<br/>Porque a dor da enchaqueca<br/>Me fez esta devação.</p>",
+    "<p id=\"p55\">Item mais mando fazer<br/>Hum espaçoso esprital,<br/>Que quem vier de Madrigal<br/>Tenha onde se acolher.<br/>E do termo d&#x27;Alcobaça<br/>Quem vier dem-lhe em que jaça:<br/>E dos termos de Leirea<br/>Dem-lhe pão, vinho e candea,<br/>E cama, tudo de graça.</p>",
+    "<p id=\"p56\">Os d&#x27;Obidos e Santarem,<br/>Se aqui pedirem pousada,<br/>Dem-lhes de tanta pancada<br/>Como de maos vinhos tem.<br/>Homem d&#x27;Entre Douro e Minho<br/>Não lhe darão pão nem vinho;<br/>E quem de riba d&#x27;Avia for<br/>Fazê-lhe por meu amor<br/>Como se fosse vizinho.</p>",
+    "<p id=\"p57\">Assi que por me salvar<br/>Fiz este meu testamento,<br/>Com mais siso e entendimento<br/>Que nunca me sei estar.<br/>Chorae todos meu perigo,<br/>Não levo o vinho que digo,<br/>Qu&#x27;eu chamava das estrellas,<br/>Agora m&#x27;irei par&#x27;ellas<br/>Com grande sêde comigo.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "PRANTO DE MARIA PARDA"
+    },
+    {
+      "paragraph": 43,
+      "title": "TESTAMENTO"
+    }
+  ],
+  "paragraphCount": 58,
+  "wordCount": 1734,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "21287",
+    "url": "https://www.gutenberg.org/ebooks/21287",
+    "edition": "Pranto de Maria Parda. 12.ª edição. Lisboa, As Tres Bibliothecas, Empreza de Urbano de Castro e Alvaro Pinheiro Chagas, 1902.",
+    "transcriptionCredits": "Pedro Saborano, a partir de imagens do Google Print."
+  },
+  "description": "Pranto de Maria Parda, de Gil Vicente. Edição em português a partir de 1902, com a grafia da fonte preservada.",
+  "shareDescription": "Pranto de Maria Parda, de Gil Vicente. Leitura online, PDF e EPUB.",
+  "pdfPages": 17,
+  "downloads": {
+    "pdf": {
+      "filename": "Pranto_De_Maria_Parda_Gil_Vicente.pdf",
+      "bytes": 741902,
+      "sha256": "48936d1f31e1e9a335edd97c16bab2b1baa0cc894a93a974cda31a1e91a26949"
+    },
+    "epub": {
+      "filename": "Pranto_De_Maria_Parda_Gil_Vicente.epub",
+      "bytes": 560750,
+      "sha256": "5863076fc0cb7346d1a22ee6ebc515ffddf64a6b44778a6a45a79979ae03242e"
+    }
+  }
+}
