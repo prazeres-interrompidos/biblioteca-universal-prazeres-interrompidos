@@ -4613,5 +4613,408 @@
       "border": "#cfbeb6",
       "track": "#d4b8a9"
     }
+  },
+  {
+    "id": "memorial-de-ayres",
+    "title": "Memorial de Ayres",
+    "originalTitle": "Memorial de Ayres",
+    "author": "Machado de Assis",
+    "collection": "Romances",
+    "pdfPages": 173,
+    "downloads": {
+      "pdf": {
+        "filename": "Memorial_De_Ayres_Machado_De_Assis.pdf",
+        "bytes": 1045032,
+        "sha256": "9869a173ddc37a76a1f3bf3a7dc1825907b4b799a310eea229310eab19ead87a"
+      },
+      "epub": {
+        "filename": "Memorial_De_Ayres_Machado_De_Assis.epub",
+        "bytes": 665905,
+        "sha256": "75c32a015bbbf27c57135c06e49b139eeca7810f906eb989b02abb820236a884"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-memorial-de-ayres-20261210/",
+    "language": "pt-BR",
+    "description": "Memorial de Ayres, de Machado de Assis. Edição em português a partir de 1908, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "o-alienista",
+    "title": "O Alienista",
+    "originalTitle": "O Alienista",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 63,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Alienista_Machado_De_Assis.pdf",
+        "bytes": 848229,
+        "sha256": "0cf130268bcc3649646fdd6edcbb15860e81792a3d5facbe2976be6300e3501d"
+      },
+      "epub": {
+        "filename": "O_Alienista_Machado_De_Assis.epub",
+        "bytes": 599146,
+        "sha256": "9e146903691374491d8e8156e89fe1bc9772ce917e612de5265a213ee8761cfc"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-alienista-20261210/",
+    "language": "pt-BR",
+    "description": "O Alienista, de Machado de Assis. Edição em português a partir de 1882, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "a-queda-dum-anjo",
+    "title": "A Queda d’um Anjo",
+    "originalTitle": "A Queda d’um Anjo",
+    "author": "Camilo Castelo Branco",
+    "collection": "Romances",
+    "pdfPages": 187,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Queda_Dum_Anjo_Camilo_Castelo_Branco.pdf",
+        "bytes": 1023367,
+        "sha256": "e66931ebff812e42ebf747d55d78f2de73b1a57c1682f6a074aa15883a6eeef8"
+      },
+      "epub": {
+        "filename": "A_Queda_Dum_Anjo_Camilo_Castelo_Branco.epub",
+        "bytes": 624006,
+        "sha256": "92ee5078177059685eddf990e61987ce65c8ea08ee9722896f20d1f51bbd8135"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-queda-dum-anjo-20261210/",
+    "language": "pt-PT",
+    "description": "A Queda d’um Anjo, de Camilo Castelo Branco. Edição em português a partir de 1866, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "era-uma-vez",
+    "title": "Era uma vez...",
+    "originalTitle": "Era uma vez...",
+    "author": "Júlia Lopes de Almeida",
+    "collection": "Contos",
+    "pdfPages": 28,
+    "downloads": {
+      "pdf": {
+        "filename": "Era_Uma_Vez_Julia_Lopes_De_Almeida.pdf",
+        "bytes": 899626,
+        "sha256": "9896dee812156ce426ed6e8564fea08163d72b174df8f4ac204be9bc2a42e738"
+      },
+      "epub": {
+        "filename": "Era_Uma_Vez_Julia_Lopes_De_Almeida.epub",
+        "bytes": 685630,
+        "sha256": "caa61220cb73f4ec7c25be683a0f578032c726b266510666ee04f50787fd0105"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-era-uma-vez-20261210/",
+    "language": "pt-BR",
+    "description": "Era uma vez..., de Júlia Lopes de Almeida. Edição em português a partir de 1917, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "os-fidalgos-da-casa-mourisca",
+    "title": "Os fidalgos da Casa Mourisca",
+    "originalTitle": "Os fidalgos da Casa Mourisca",
+    "author": "Júlio Dinis",
+    "collection": "Romances",
+    "pdfPages": 539,
+    "downloads": {
+      "pdf": {
+        "filename": "Os_Fidalgos_Da_Casa_Mourisca_Julio_Dinis.pdf",
+        "bytes": 1910209,
+        "sha256": "99b9c5e8365d17d7b7f711d2b0b806cc6665b19e20881cc7cfcb3ef510aec9ce"
+      },
+      "epub": {
+        "filename": "Os_Fidalgos_Da_Casa_Mourisca_Julio_Dinis.epub",
+        "bytes": 1063305,
+        "sha256": "5562c564b282ded8250781d7ddb20dd03c5403d74eefc415c7405254e06c72ce"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-os-fidalgos-da-casa-mourisca-20261210/",
+    "language": "pt-PT",
+    "description": "Os fidalgos da Casa Mourisca, de Júlio Dinis. Edição em português a partir de 1871, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "o-primo-bazilio",
+    "title": "O Primo Bazilio",
+    "originalTitle": "O Primo Bazilio",
+    "author": "Eça de Queiroz",
+    "collection": "Romances",
+    "pdfPages": 489,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Primo_Bazilio_Eca_De_Queiroz.pdf",
+        "bytes": 1559249,
+        "sha256": "a245ce7ef4251c7e997363e02daddb7c5033dd06834955a11ba8e7b6b3394dbd"
+      },
+      "epub": {
+        "filename": "O_Primo_Bazilio_Eca_De_Queiroz.epub",
+        "bytes": 808348,
+        "sha256": "27d0c29d70e601d81461e5029c0f13d96362a6af012d7c0a392d38ec2ce5533a"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-primo-bazilio-20261210/",
+    "language": "pt-PT",
+    "description": "O Primo Bazilio, de Eça de Queiroz. Edição em português a partir de 1888, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "cinco-minutos",
+    "title": "Cinco minutos",
+    "originalTitle": "Cinco minutos",
+    "author": "José de Alencar",
+    "collection": "Romances",
+    "pdfPages": 61,
+    "downloads": {
+      "pdf": {
+        "filename": "Cinco_Minutos_Jose_De_Alencar.pdf",
+        "bytes": 708565,
+        "sha256": "3a49afd95e28f583b56614c0623da75088e71fc50d4633f38afae4be98cb8af4"
+      },
+      "epub": {
+        "filename": "Cinco_Minutos_Jose_De_Alencar.epub",
+        "bytes": 478971,
+        "sha256": "e5dd920d811960e60bb1bc0c26731ee5edff88b087d51f2d0ebe9d88c08197ce"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-cinco-minutos-20261210/",
+    "language": "pt-BR",
+    "description": "Cinco minutos, de José de Alencar. Edição em português a partir de 1894, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "as-mulheres-portuguesas",
+    "title": "Ás Mulheres Portuguêsas",
+    "originalTitle": "Ás Mulheres Portuguêsas",
+    "author": "Ana de Castro Osório",
+    "collection": "Ensaios",
+    "pdfPages": 122,
+    "downloads": {
+      "pdf": {
+        "filename": "As_Mulheres_Portuguesas_Ana_De_Castro_Osorio.pdf",
+        "bytes": 929838,
+        "sha256": "829b4bc9244b10b37653ac4d343b6eb09140b5d8d89f6b6c3fcccada268bd5d5"
+      },
+      "epub": {
+        "filename": "As_Mulheres_Portuguesas_Ana_De_Castro_Osorio.epub",
+        "bytes": 617762,
+        "sha256": "ffd17fabbe1e0648eeffe6aae6c4eab674718074f3d2818e0257ce6cb5a5a9df"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-as-mulheres-portuguesas-20261210/",
+    "language": "pt-PT",
+    "description": "Ás Mulheres Portuguêsas, de Ana de Castro Osório. Edição em português a partir de 1905, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "humus",
+    "title": "Humus",
+    "originalTitle": "Humus",
+    "author": "Raul Brandão",
+    "collection": "Romances",
+    "pdfPages": 177,
+    "downloads": {
+      "pdf": {
+        "filename": "Humus_Raul_Brandao.pdf",
+        "bytes": 1088144,
+        "sha256": "48212e506f18ccfebcbd9e96a07d63844d4dd30891891399880b9f205b7c69d3"
+      },
+      "epub": {
+        "filename": "Humus_Raul_Brandao.epub",
+        "bytes": 722933,
+        "sha256": "22a5dd1c8cedfc51dc87a42c69a41c5a94b2746ee0cd2e82507efa787aad6750"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-humus-20261210/",
+    "language": "pt-PT",
+    "description": "Humus, de Raul Brandão. Edição em português a partir de 1921, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "yaya-garcia",
+    "title": "Yayá Garcia",
+    "originalTitle": "Yayá Garcia",
+    "author": "Machado de Assis",
+    "collection": "Romances",
+    "pdfPages": 200,
+    "downloads": {
+      "pdf": {
+        "filename": "Yaya_Garcia_Machado_De_Assis.pdf",
+        "bytes": 1085564,
+        "sha256": "29f33ea56cfd4ac798503ff061f7d17c396079d886ad6b59c0680fd43f89fa22"
+      },
+      "epub": {
+        "filename": "Yaya_Garcia_Machado_De_Assis.epub",
+        "bytes": 690268,
+        "sha256": "11bafe5971e04e9b97a6113a12f4c882b0f11755ea3d4353560b388e54374260"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-yaya-garcia-20261210/",
+    "language": "pt-BR",
+    "description": "Yayá Garcia, de Machado de Assis. Edição em português a partir de 1919, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "a-confissao-de-lucio",
+    "title": "A Confissão de Lucio",
+    "originalTitle": "A Confissão de Lucio",
+    "author": "Mário de Sá-Carneiro",
+    "collection": "Romances",
+    "pdfPages": 104,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Confissao_De_Lucio_Mario_De_Sa_Carneiro.pdf",
+        "bytes": 763768,
+        "sha256": "03ce5cde9880ce20277f653647b00566df7deb7df4986aa054e1b53fa5ad5381"
+      },
+      "epub": {
+        "filename": "A_Confissao_De_Lucio_Mario_De_Sa_Carneiro.epub",
+        "bytes": 488049,
+        "sha256": "4f473eec4fb4c24ade437ec04803d8d46ae0cfb15f9f6f3715e8ddd34fe8e76b"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-confissao-de-lucio-20261210/",
+    "language": "pt-PT",
+    "description": "A Confissão de Lucio, de Mário de Sá-Carneiro. Edição em português a partir de 1914, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "flores-do-campo",
+    "title": "Flores do Campo",
+    "originalTitle": "Flores do Campo",
+    "author": "João de Deus",
+    "collection": "Poesia",
+    "pdfPages": 162,
+    "downloads": {
+      "pdf": {
+        "filename": "Flores_Do_Campo_Joao_De_Deus.pdf",
+        "bytes": 975943,
+        "sha256": "c6847d594a7835f63ad95266f627462f4c22cbff9f71e4f275a4704e2b3b29f1"
+      },
+      "epub": {
+        "filename": "Flores_Do_Campo_Joao_De_Deus.epub",
+        "bytes": 651505,
+        "sha256": "f52b4f52608e066f0c3618ae6fd08342896e388e1890f2814b88774d891ec475"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-flores-do-campo-20261210/",
+    "language": "pt-PT",
+    "description": "Flores do Campo, de João de Deus. Edição em português a partir de 1876, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "o-mandarim",
+    "title": "O Mandarim",
+    "originalTitle": "O Mandarim",
+    "author": "Eça de Queiroz",
+    "collection": "Romances",
+    "pdfPages": 75,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Mandarim_Eca_De_Queiroz.pdf",
+        "bytes": 784068,
+        "sha256": "cb9be29c5aefc707d2b8725dbe43bacb01ef3f1ea179caed9ca5daee3bc3e8d9"
+      },
+      "epub": {
+        "filename": "O_Mandarim_Eca_De_Queiroz.epub",
+        "bytes": 542687,
+        "sha256": "916175c722f2549f7a4bb6f87716d10cb6ed43d517bbbb45fa0f456c9f21c100"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-mandarim-20261210/",
+    "language": "pt-PT",
+    "description": "O Mandarim, de Eça de Queiroz. Edição em português a partir de 1880, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
   }
 ]
