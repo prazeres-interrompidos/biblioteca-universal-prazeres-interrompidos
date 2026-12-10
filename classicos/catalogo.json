@@ -4582,5 +4582,36 @@
       "border": "#cfbeb6",
       "track": "#d4b8a9"
     }
+  },
+  {
+    "id": "pranto-de-maria-parda",
+    "title": "Pranto de Maria Parda",
+    "originalTitle": "Pranto de Maria Parda",
+    "author": "Gil Vicente",
+    "collection": "Teatro",
+    "pdfPages": 17,
+    "downloads": {
+      "pdf": {
+        "filename": "Pranto_De_Maria_Parda_Gil_Vicente.pdf",
+        "bytes": 741902,
+        "sha256": "48936d1f31e1e9a335edd97c16bab2b1baa0cc894a93a974cda31a1e91a26949"
+      },
+      "epub": {
+        "filename": "Pranto_De_Maria_Parda_Gil_Vicente.epub",
+        "bytes": 560750,
+        "sha256": "5863076fc0cb7346d1a22ee6ebc515ffddf64a6b44778a6a45a79979ae03242e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-pranto-de-maria-parda-20261210/",
+    "language": "pt-PT",
+    "description": "Pranto de Maria Parda, de Gil Vicente. Edição em português a partir de 1902, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
   }
 ]
