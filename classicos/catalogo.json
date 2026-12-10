@@ -4427,5 +4427,160 @@
       "border": "#cfc4b6",
       "track": "#d4c1a9"
     }
+  },
+  {
+    "id": "os-maias",
+    "title": "Os Maias",
+    "originalTitle": "Os Maias",
+    "author": "Eça de Queiroz",
+    "collection": "Romances",
+    "pdfPages": 800,
+    "downloads": {
+      "pdf": {
+        "filename": "Os_Maias_Eca_De_Queiroz.pdf",
+        "bytes": 2710158,
+        "sha256": "b31353f83e98dcb535f280bedfb4c554c00823cb7371c777bf0e236def2dffd3"
+      },
+      "epub": {
+        "filename": "Os_Maias_Eca_De_Queiroz.epub",
+        "bytes": 1235788,
+        "sha256": "1a3178748b109c891508f281c8773d4b6b5192071a02948d1183166409216ff5"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-os-maias-20261210/",
+    "language": "pt-PT",
+    "description": "Os Maias, de Eça de Queiroz. Edição em português a partir de 1888, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "a-intrusa",
+    "title": "A Intrusa",
+    "originalTitle": "A Intrusa",
+    "author": "Júlia Lopes de Almeida",
+    "collection": "Romances",
+    "pdfPages": 236,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Intrusa_Julia_Lopes_De_Almeida.pdf",
+        "bytes": 1100753,
+        "sha256": "15697ea7ea026bf77ace5532d31e256d5ab783f402fb861c45062cee86a2abfe"
+      },
+      "epub": {
+        "filename": "A_Intrusa_Julia_Lopes_De_Almeida.epub",
+        "bytes": 618395,
+        "sha256": "790b216c90bd80140bf3fc6fe52cb53bb285a4b7fcbecc37d28895488392fecf"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-intrusa-20261210/",
+    "language": "pt-BR",
+    "description": "A Intrusa, de Júlia Lopes de Almeida. Edição em português a partir de 1908, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "livro-de-maguas",
+    "title": "Livro de Máguas",
+    "originalTitle": "Livro de Máguas",
+    "author": "Florbela Espanca",
+    "collection": "Poesia",
+    "pdfPages": 24,
+    "downloads": {
+      "pdf": {
+        "filename": "Livro_De_Maguas_Florbela_Espanca.pdf",
+        "bytes": 549868,
+        "sha256": "bc1e50f532b67587a15d7da90a5f7bd8cdf1abc7ba72739b8ac31b37d5fa59a8"
+      },
+      "epub": {
+        "filename": "Livro_De_Maguas_Florbela_Espanca.epub",
+        "bytes": 389383,
+        "sha256": "2625c847eb89a7720c51f58a2eea9ac1f2e1a6b751d6d40f7b7ada4bd418eb22"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-livro-de-maguas-20261210/",
+    "language": "pt-PT",
+    "description": "Livro de Máguas, de Florbela Espanca. Edição em português a partir de 1919, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "eurico-o-presbytero",
+    "title": "Eurico, o presbytero",
+    "originalTitle": "Eurico, o presbytero",
+    "author": "Alexandre Herculano",
+    "collection": "Romances",
+    "pdfPages": 209,
+    "downloads": {
+      "pdf": {
+        "filename": "Eurico_O_Presbytero_Alexandre_Herculano.pdf",
+        "bytes": 1084679,
+        "sha256": "d3fcf7a7dbc56c434b00a945bf82f2ec131a9243a78e518be10863bd32626f29"
+      },
+      "epub": {
+        "filename": "Eurico_O_Presbytero_Alexandre_Herculano.epub",
+        "bytes": 617702,
+        "sha256": "d3c25fcdab70e89594b0565aa9c90ef7fa5f66653434640cc88871af8abc6a57"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-eurico-o-presbytero-20261210/",
+    "language": "pt-PT",
+    "description": "Eurico, o presbytero, de Alexandre Herculano. Edição em português a partir de 1864, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "clepsydra",
+    "title": "Clepsydra",
+    "originalTitle": "Clepsydra",
+    "author": "Camilo Pessanha",
+    "collection": "Poesia",
+    "pdfPages": 22,
+    "downloads": {
+      "pdf": {
+        "filename": "Clepsydra_Camilo_Pessanha.pdf",
+        "bytes": 579210,
+        "sha256": "8f9035a495478f5df3a4477fb03a251955927a857ea2e82a5d006e49a05e45f6"
+      },
+      "epub": {
+        "filename": "Clepsydra_Camilo_Pessanha.epub",
+        "bytes": 415237,
+        "sha256": "d58f6ec77c6ad09dd0a1014a9c0ab2f906a84894ed0892929bd595ba425990fc"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-clepsydra-20261210/",
+    "language": "pt-PT",
+    "description": "Clepsydra, de Camilo Pessanha. Edição em português a partir de 1920, com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
   }
 ]
