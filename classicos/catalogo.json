@@ -5047,5 +5047,625 @@
       "border": "#cfbeb6",
       "track": "#d4b8a9"
     }
+  },
+  {
+    "id": "o-crime-do-padre-amaro",
+    "title": "O Crime do Padre Amaro",
+    "originalTitle": "O Crime do Padre Amaro",
+    "author": "Eça de Queiroz",
+    "collection": "Romances",
+    "pdfPages": 524,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Crime_Do_Padre_Amaro_Eca_De_Queiroz.pdf",
+        "bytes": 1815000,
+        "sha256": "b893a964a50572fd1e4b441e0f53d3b487dcaa46d8981917a60c970cfd412b71"
+      },
+      "epub": {
+        "filename": "O_Crime_Do_Padre_Amaro_Eca_De_Queiroz.epub",
+        "bytes": 997940,
+        "sha256": "b3b478da62c5695a765044504d11a0bfe53af9b3606b289a3618fcf8b6a71d7e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-crime-do-padre-amaro-20261210/",
+    "language": "pt-PT",
+    "description": "O Crime do Padre Amaro, de Eça de Queiroz. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "a-brazileira-de-prazins",
+    "title": "A Brazileira de Prazins",
+    "originalTitle": "A Brazileira de Prazins",
+    "author": "Camilo Castelo Branco",
+    "collection": "Romances",
+    "pdfPages": 203,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Brazileira_De_Prazins_Camilo_Castelo_Branco.pdf",
+        "bytes": 1414979,
+        "sha256": "8f2550036c79c2be8b29fa5e1ca04619dbc1bdcde8029c43457a807a26281280"
+      },
+      "epub": {
+        "filename": "A_Brazileira_De_Prazins_Camilo_Castelo_Branco.epub",
+        "bytes": 979343,
+        "sha256": "3557fe4a2078a63506fa58772d0c2f90a9e214354d21bb8e867f86cb88483fed"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-brazileira-de-prazins-20261210/",
+    "language": "pt-PT",
+    "description": "A Brazileira de Prazins, de Camilo Castelo Branco. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "sonetos",
+    "title": "Sonetos",
+    "originalTitle": "Sonetos",
+    "author": "Antero de Quental",
+    "collection": "Poesia",
+    "pdfPages": 21,
+    "downloads": {
+      "pdf": {
+        "filename": "Sonetos_Antero_De_Quental.pdf",
+        "bytes": 1076933,
+        "sha256": "82e55c75d0a33b4e04a2e23182bd8d5871e0cb74f4927baf5d77558405a08d84"
+      },
+      "epub": {
+        "filename": "Sonetos_Antero_De_Quental.epub",
+        "bytes": 851771,
+        "sha256": "b06143c6fcd9b00ed66dcd26581c6d55c544c126c568db08833015788b559018"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-sonetos-20261210/",
+    "language": "pt-PT",
+    "description": "Sonetos, de Antero de Quental. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "os-simples",
+    "title": "Os Simples",
+    "originalTitle": "Os Simples",
+    "author": "Guerra Junqueiro",
+    "collection": "Poesia",
+    "pdfPages": 50,
+    "downloads": {
+      "pdf": {
+        "filename": "Os_Simples_Guerra_Junqueiro.pdf",
+        "bytes": 1055730,
+        "sha256": "634d4aabdb44e6d5cd52ae6103a2b9874bc1014831d9088f395f983d7fd4daa1"
+      },
+      "epub": {
+        "filename": "Os_Simples_Guerra_Junqueiro.epub",
+        "bytes": 819344,
+        "sha256": "480d25a2cd1196b6f2dfe46647b25e52e7a0c91eb92c55d48d7d879177f667e0"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-os-simples-20261210/",
+    "language": "pt-PT",
+    "description": "Os Simples, de Guerra Junqueiro. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "claridades-do-sul",
+    "title": "Claridades do Sul",
+    "originalTitle": "Claridades do Sul",
+    "author": "Gomes Leal",
+    "collection": "Poesia",
+    "pdfPages": 160,
+    "downloads": {
+      "pdf": {
+        "filename": "Claridades_Do_Sul_Gomes_Leal.pdf",
+        "bytes": 1337993,
+        "sha256": "f85837099b4193f461e3a2abeba35ef8aa70c94b5e60716dfebe254c06755e0a"
+      },
+      "epub": {
+        "filename": "Claridades_Do_Sul_Gomes_Leal.epub",
+        "bytes": 970688,
+        "sha256": "226044a762fdc2fdd2e73f200ccce35ab46e3ad8430560ea9a18bd6fa5a8004f"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-claridades-do-sul-20261210/",
+    "language": "pt-PT",
+    "description": "Claridades do Sul, de Gomes Leal. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "poesias",
+    "title": "Poesias",
+    "originalTitle": "Poesias",
+    "author": "Soares de Passos",
+    "collection": "Poesia",
+    "pdfPages": 159,
+    "downloads": {
+      "pdf": {
+        "filename": "Poesias_Soares_De_Passos.pdf",
+        "bytes": 1079725,
+        "sha256": "85f855dde5aae9dd14a1094f8fe29122d82ead415620e4a5d494862cbf44d5dd"
+      },
+      "epub": {
+        "filename": "Poesias_Soares_De_Passos.epub",
+        "bytes": 761343,
+        "sha256": "0a7240b68d5ecd00a9baa7dd8f2bbc3e9fd1f9dd8a58463407a27c79acae03f7"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-poesias-20261210/",
+    "language": "pt-PT",
+    "description": "Poesias, de Soares de Passos. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "versos-de-bulhao-pato",
+    "title": "Versos de Bulhão Pato",
+    "originalTitle": "Versos de Bulhão Pato",
+    "author": "Bulhão Pato",
+    "collection": "Poesia",
+    "pdfPages": 152,
+    "downloads": {
+      "pdf": {
+        "filename": "Versos_De_Bulhao_Pato_Bulhao_Pato.pdf",
+        "bytes": 1194791,
+        "sha256": "379288765c9805d3f6c6456d63613508d8182ca8ad7a2aec1a7bb63ee26a65e9"
+      },
+      "epub": {
+        "filename": "Versos_De_Bulhao_Pato_Bulhao_Pato.epub",
+        "bytes": 869661,
+        "sha256": "f2cf123aebe70fbd1442b572cd1397c8ec8d119754181cbcae92fd03d359e705"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-versos-de-bulhao-pato-20261210/",
+    "language": "pt-PT",
+    "description": "Versos de Bulhão Pato, de Bulhão Pato. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "da-loucura-e-das-manias-em-portugal",
+    "title": "Da Loucura e das Manias em Portugal",
+    "originalTitle": "Da Loucura e das Manias em Portugal",
+    "author": "Júlio César Machado",
+    "collection": "Crónicas",
+    "pdfPages": 82,
+    "downloads": {
+      "pdf": {
+        "filename": "Da_Loucura_E_Das_Manias_Em_Portugal_Julio_Cesar_Machado.pdf",
+        "bytes": 1369180,
+        "sha256": "dfae6bfa73ea5720a71e1d966c288e6cde4c87344b31ca82147da7c563fad299"
+      },
+      "epub": {
+        "filename": "Da_Loucura_E_Das_Manias_Em_Portugal_Julio_Cesar_Machado.epub",
+        "bytes": 1050031,
+        "sha256": "a306b5db7a6d6a313c560aa5a84ba3e495e1a2ad2989e7336d16bb0fbc566e7b"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-da-loucura-e-das-manias-em-portugal-20261210/",
+    "language": "pt-PT",
+    "description": "Da Loucura e das Manias em Portugal, de Júlio César Machado. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "amor-crioulo",
+    "title": "Amor crioulo",
+    "originalTitle": "Amor crioulo",
+    "author": "Abel Botelho",
+    "collection": "Novelas",
+    "pdfPages": 288,
+    "downloads": {
+      "pdf": {
+        "filename": "Amor_Crioulo_Abel_Botelho.pdf",
+        "bytes": 1527181,
+        "sha256": "160099a632eccfb8413ffc05a5d37901bc34114eb015f4f72e7719957e6ac57f"
+      },
+      "epub": {
+        "filename": "Amor_Crioulo_Abel_Botelho.epub",
+        "bytes": 967849,
+        "sha256": "bc56b8709bc72845966e58df2721dad1e26877d8bd43bf4671b248fbaa662619"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-amor-crioulo-20261210/",
+    "language": "pt-PT",
+    "description": "Amor crioulo, de Abel Botelho. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "contos-phantasticos",
+    "title": "Contos Phantasticos",
+    "originalTitle": "Contos Phantasticos",
+    "author": "Teófilo Braga",
+    "collection": "Contos",
+    "pdfPages": 159,
+    "downloads": {
+      "pdf": {
+        "filename": "Contos_Phantasticos_Teofilo_Braga.pdf",
+        "bytes": 1301906,
+        "sha256": "2a8fadda110c76735b4791bfb8c66592b23fc91ba077879b109373a758ae3d86"
+      },
+      "epub": {
+        "filename": "Contos_Phantasticos_Teofilo_Braga.epub",
+        "bytes": 921771,
+        "sha256": "2da25e648534cd5fe804548d2273d8faf3b810975d0ad98ec5bb268ff51c560f"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-contos-phantasticos-20261210/",
+    "language": "pt-PT",
+    "description": "Contos Phantasticos, de Teófilo Braga. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "o-culto-da-arte-em-portugal",
+    "title": "O Culto da Arte em Portugal",
+    "originalTitle": "O Culto da Arte em Portugal",
+    "author": "Ramalho Ortigão",
+    "collection": "Ensaios",
+    "pdfPages": 104,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Culto_Da_Arte_Em_Portugal_Ramalho_Ortigao.pdf",
+        "bytes": 1290277,
+        "sha256": "5135c1606ccc6d5c7f957036bedcb9dd8a322ee74be1a8bf112c3662592f1748"
+      },
+      "epub": {
+        "filename": "O_Culto_Da_Arte_Em_Portugal_Ramalho_Ortigao.epub",
+        "bytes": 941373,
+        "sha256": "8db9f1c0af960df76113ce1fd9e529f37e305ac9e2aae52218ab808e8378e9e9"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-culto-da-arte-em-portugal-20261210/",
+    "language": "pt-PT",
+    "description": "O Culto da Arte em Portugal, de Ramalho Ortigão. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "a-harpa-do-crente",
+    "title": "A Harpa do Crente",
+    "originalTitle": "A Harpa do Crente",
+    "author": "Alexandre Herculano",
+    "collection": "Poesia",
+    "pdfPages": 95,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Harpa_Do_Crente_Alexandre_Herculano.pdf",
+        "bytes": 1208334,
+        "sha256": "becc66c4f3535d22ac869f422c8da340b23182c7950663954997ffe07bde9033"
+      },
+      "epub": {
+        "filename": "A_Harpa_Do_Crente_Alexandre_Herculano.epub",
+        "bytes": 923574,
+        "sha256": "577b67dbe25b2129fe518455cc424e16e24d4f61bbf7f02db297a3d88c09a1cd"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-harpa-do-crente-20261210/",
+    "language": "pt-PT",
+    "description": "A Harpa do Crente, de Alexandre Herculano. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "miragaia",
+    "title": "Miragaia",
+    "originalTitle": "Miragaia",
+    "author": "Almeida Garrett",
+    "collection": "Poesia",
+    "pdfPages": 27,
+    "downloads": {
+      "pdf": {
+        "filename": "Miragaia_Almeida_Garrett.pdf",
+        "bytes": 1051674,
+        "sha256": "614afed808f6ea1e975e97d8857f06784c963b4976f53e48c7a9f49bda7733e0"
+      },
+      "epub": {
+        "filename": "Miragaia_Almeida_Garrett.epub",
+        "bytes": 847445,
+        "sha256": "cee12034ab7c47e2134cacea4b544eaa54e28e7f3dc5f1b76cb3fc90d1127f78"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-miragaia-20261210/",
+    "language": "pt-PT",
+    "description": "Miragaia, de Almeida Garrett. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "a-mao-e-a-luva",
+    "title": "A Mão e a Luva",
+    "originalTitle": "A Mão e a Luva",
+    "author": "Machado de Assis",
+    "collection": "Romances",
+    "pdfPages": 127,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Mao_E_A_Luva_Machado_De_Assis.pdf",
+        "bytes": 1259575,
+        "sha256": "ff24e1848aa4d82cc5459c85836eda5c745646d1213c04832b9c96024ae7461f"
+      },
+      "epub": {
+        "filename": "A_Mao_E_A_Luva_Machado_De_Assis.epub",
+        "bytes": 927075,
+        "sha256": "2ca6d205640e7e377696ab828d3a1767e7cb751abe27926509dd286ffd545be1"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-mao-e-a-luva-20261210/",
+    "language": "pt-BR",
+    "description": "A Mão e a Luva, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "esau-e-jacob",
+    "title": "Esaú e Jacob",
+    "originalTitle": "Esaú e Jacob",
+    "author": "Machado de Assis",
+    "collection": "Romances",
+    "pdfPages": 260,
+    "downloads": {
+      "pdf": {
+        "filename": "Esau_E_Jacob_Machado_De_Assis.pdf",
+        "bytes": 1423307,
+        "sha256": "4102e0c2b5ffd704574fb6a108e48914bd1bef15f688c1663edf47605d517e3f"
+      },
+      "epub": {
+        "filename": "Esau_E_Jacob_Machado_De_Assis.epub",
+        "bytes": 948519,
+        "sha256": "22610a215821bc0e539df6c58a7247a03db467c68a93a13cc5c36f2677775abe"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-esau-e-jacob-20261210/",
+    "language": "pt-BR",
+    "description": "Esaú e Jacob, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "ubirajara",
+    "title": "Ubirajara",
+    "originalTitle": "Ubirajara",
+    "author": "José de Alencar",
+    "collection": "Romances",
+    "pdfPages": 133,
+    "downloads": {
+      "pdf": {
+        "filename": "Ubirajara_Jose_De_Alencar.pdf",
+        "bytes": 1292782,
+        "sha256": "425cd92f0bfc68eb773a0dae5bfbaea19713cebcf670592da4739802e1677128"
+      },
+      "epub": {
+        "filename": "Ubirajara_Jose_De_Alencar.epub",
+        "bytes": 942975,
+        "sha256": "cbd9c6cfd55c8a4931c629b6543f753e70ce67c4aa3f013a87f62ce1368e546b"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-ubirajara-20261210/",
+    "language": "pt-BR",
+    "description": "Ubirajara, de José de Alencar. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "ao-entardecer",
+    "title": "Ao Entardecer",
+    "originalTitle": "Ao Entardecer",
+    "author": "Visconde de Taunay",
+    "collection": "Contos",
+    "pdfPages": 129,
+    "downloads": {
+      "pdf": {
+        "filename": "Ao_Entardecer_Visconde_De_Taunay.pdf",
+        "bytes": 1084313,
+        "sha256": "894153e1c7f99253b12f2ada2de622674184dad0e8f929a4ee44b0530db46fd7"
+      },
+      "epub": {
+        "filename": "Ao_Entardecer_Visconde_De_Taunay.epub",
+        "bytes": 754164,
+        "sha256": "55b8c1cb6b702b226577f5a3a6dc94c11de4c6f13bc9cb359a216b1d42a75de6"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-ao-entardecer-20261210/",
+    "language": "pt-BR",
+    "description": "Ao Entardecer, de Visconde de Taunay. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "scenas-de-viagem",
+    "title": "Scenas de viagem",
+    "originalTitle": "Scenas de viagem",
+    "author": "Visconde de Taunay",
+    "collection": "Viagens",
+    "pdfPages": 178,
+    "downloads": {
+      "pdf": {
+        "filename": "Scenas_De_Viagem_Visconde_De_Taunay.pdf",
+        "bytes": 1436236,
+        "sha256": "17c4ef83f1c80d5e0e96bd7abffd7c012e23028d9588ebe288a05213ad09b944"
+      },
+      "epub": {
+        "filename": "Scenas_De_Viagem_Visconde_De_Taunay.epub",
+        "bytes": 1015830,
+        "sha256": "8f1b5cb3f1342757f56ffe60ff3827b657e5ef5032778ea033d3ca7b757a852f"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-scenas-de-viagem-20261210/",
+    "language": "pt-BR",
+    "description": "Scenas de viagem, de Visconde de Taunay. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "no-paiz-dos-yankees",
+    "title": "No Paiz dos Yankees",
+    "originalTitle": "No Paiz dos Yankees",
+    "author": "Adolfo Caminha",
+    "collection": "Viagens",
+    "pdfPages": 94,
+    "downloads": {
+      "pdf": {
+        "filename": "No_Paiz_Dos_Yankees_Adolfo_Caminha.pdf",
+        "bytes": 1159015,
+        "sha256": "b219fe9d6af04290a4dceb597374efb211213ef2020a55ce6200e037174c5fc0"
+      },
+      "epub": {
+        "filename": "No_Paiz_Dos_Yankees_Adolfo_Caminha.epub",
+        "bytes": 862134,
+        "sha256": "a7558c002be73f7bf58b18b4ae195acd8fc55540c6d2f3ae550b3483ab767c2a"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-no-paiz-dos-yankees-20261210/",
+    "language": "pt-BR",
+    "description": "No Paiz dos Yankees, de Adolfo Caminha. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "poesias-completas",
+    "title": "Poesias Completas",
+    "originalTitle": "Poesias Completas",
+    "author": "Machado de Assis",
+    "collection": "Poesia",
+    "pdfPages": 286,
+    "downloads": {
+      "pdf": {
+        "filename": "Poesias_Completas_Machado_De_Assis.pdf",
+        "bytes": 1186246,
+        "sha256": "c3594f68b41b671f1eb3a4cea88b4c5d37ad0e435a1b0113d94df0bc7808034d"
+      },
+      "epub": {
+        "filename": "Poesias_Completas_Machado_De_Assis.epub",
+        "bytes": 746853,
+        "sha256": "867f736299e4fe942ae882d91aae74882051f16022c5fb585a0bb0ad605d8e33"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-poesias-completas-20261210/",
+    "language": "pt-BR",
+    "description": "Poesias Completas, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
   }
 ]
