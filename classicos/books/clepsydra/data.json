@@ -1,0 +1,815 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "clepsydra",
+  "title": "Clepsydra",
+  "originalTitle": "Clepsydra",
+  "author": "Camilo Pessanha",
+  "language": "pt-PT",
+  "collection": "Poesia",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-clepsydra-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-clepsydra-20261210/",
+  "titlePage": {
+    "title": "Clepsydra",
+    "author": "Camilo Pessanha",
+    "collection": "Poesia",
+    "genre": "Poesia",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": ""
+  },
+  "technical": [
+    "<b>Clepsydra · Camilo Pessanha</b>",
+    "Edição digital de Prazeres Interrompidos, 2026.<br/>Biblioteca Universal · Poesia.",
+    "Edição-fonte: Clepsydra. Poêmas de Camillo Pessanha. Lisboa, Edições Lusitania, 1920.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/ebooks/22330\">Project Gutenberg, eBook n.º 22330</a>.",
+    "Transcrição: Tiago Tejo.",
+    "Grafia da transcrição-fonte preservada.<br/>Texto original em domínio público em Portugal.",
+    "Capa e contracapa: imagens criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\">INSCRIPÇÃO</h2>",
+    "<p id=\"p1\">Eu vi a luz em um paiz perdido.<br/>A minha alma é languida e inerme.<br/>Oh! Quem podesse deslisar sem ruido!<br/>No chão sumir-se, como faz um verme...</p>",
+    "<h2 id=\"p2\">SONÊTOS</h2>",
+    "<p id=\"p3\">Tatuagens complicadas do meu peito:<br/>--Trophéos, emblemas, dois leões aládos...<br/>Mais, entre corações engrinaldados,<br/>Um enorme, soberbo, amor-perfeito...</p>",
+    "<p id=\"p4\">E o meu brazão... Tem de oiro n&#x27;um quartel<br/>Vermelho, um lys; tem no outro uma donzella,<br/>Em campo azul, de prata o corpo, aquella<br/>Que é no meu braço como que um broquel.</p>",
+    "<p id=\"p5\">Timbre: rompante, a megalomania...<br/>Divisa: um ai,--que insiste noite e dia<br/>Lembrando ruinas, sepulturas rasas...</p>",
+    "<p id=\"p6\">Entre castelos serpes batalhantes,<br/>E aguias de negro, desfraldando as azas,<br/>Que realça de oiro um colar de besantes!</p>",
+    "<h2 id=\"p7\">ESTATUA</h2>",
+    "<p id=\"p8\">Cancei-me de tentar o teu segrêdo:<br/>No teu olhar sem côr,--frio escalpello,--<br/>O meu olhar quebrei, a debate-lo,<br/>Como a onda na crista d&#x27;um rochêdo.</p>",
+    "<p id=\"p9\">Segrêdo d&#x27;essa alma e meu degrêdo<br/>E minha obcessão! Para bebe-lo<br/>Fui teu labio oscular, n&#x27;um pesadêlo,<br/>Por noites de pavor, cheio de medo.</p>",
+    "<p id=\"p10\">E o meu osculo ardente, allucinado,<br/>Esfriou sobre o marmore correcto<br/>D&#x27;esse entreaberto labio gelado...</p>",
+    "<p id=\"p11\">D&#x27;esse labio de marmore, discreto,<br/>Severo como um tumulo fechado,<br/>Serêno como um pélago quieto.</p>",
+    "<h2 id=\"p12\">PHONOGRAPHO</h2>",
+    "<p id=\"p13\">Vae declamando um comico defunto,<br/>Uma platêa ri, perdidamente,<br/>Do bom jarreta... E ha um odôr no ambiente<br/>A crypta e a pó,--do anachronico assumpto.</p>",
+    "<p id=\"p14\">Muda o registo, eis uma barcarola:<br/>Lirios, lirios, aguas do rio, a lua...<br/>Ante o Seu corpo o sonho meu fluctua<br/>Sobre um paúl,--extática corolla.</p>",
+    "<p id=\"p15\">Muda outra vez: gorgeios, estribilhos<br/>D&#x27;um clarim de oiro--o cheiro de junquilhos,<br/>Vivido e agro!--tocando a alvorada...</p>",
+    "<p id=\"p16\">Cessou. E, amorosa, a alma das cornetas<br/>Quebrou-se agora orvalhada e velada.<br/>Primavera. Manhã. Que effluvio de violetas!</p>",
+    "<p id=\"p17\">Desce em folhedos tenros a collina:<br/>--Em glaucos, frouxos tons adormecidos,<br/>Que saram, frescos, meus olhos ardidos,<br/>Nos quaes a chamma do furor declina...</p>",
+    "<p id=\"p18\">Oh vem, de branco,--do immo da folhagem!<br/>Os ramos, leve, a tua mão aparte.<br/>Oh vem! Meus olhos querem desposar-te<br/>Reflectir-te virgem a serena imagem.</p>",
+    "<p id=\"p19\">De silva doida uma haste esquíva<br/>Quão delicada te osculou num dedo<br/>Com um aljôfar côr de rosa viva!...</p>",
+    "<p id=\"p20\">Ligeira a saia... Doce brisa impelle-a...<br/>Oh vem! De branco! Do immo do arvoredo...<br/>Alma de sylpho, carne de camelia...</p>",
+    "<p id=\"p21\">Esvelta surge! Vem das aguas, nua,<br/>Timonando uma concha alvinitente!<br/>Os rins flexiveis e o seio fremente...<br/>Morre-me a bocca por beijar a tua.</p>",
+    "<p id=\"p22\">Sem vil pudôr! Do que ha que ter vergonha?<br/>Eis-me formoso, môço e casto, forte.<br/>Tão branco o peito!--para o expôr á Morte...<br/>Mas que ora--a infame!--não se te anteponha.</p>",
+    "<p id=\"p23\">A hydra torpe!... Que a estrangulo... Esmago-a<br/>De encontro á rocha onde a cabeça te ha-de,<br/>Com os cabellos escorrendo agua,</p>",
+    "<p id=\"p24\">Ir inclinar-se, desmaiar de amor,<br/>Sob o fervor da minha virgindade<br/>E o meu pulso de jovem gladiador.</p>",
+    "<p id=\"p25\">Depois da lucta e depois da conquista<br/>Fiquei só! Fôra um acto anthipatico!<br/>Deserta a Ilha, e no lençol aquatico<br/>Tudo verde, verde,--a perder de vista.</p>",
+    "<p id=\"p26\">Porque vos fostes, minhas caravellas,<br/>Carregadas de todo o meu thesoiro?<br/>--Longas teias de luar de lhama de oiro,<br/>Legendas a diamantes das estrellas!</p>",
+    "<p id=\"p27\">Quem vos desfez, formas inconsistentes,<br/>Por cujo amor escalei a muralha,<br/>--Leão armado, uma espada nos dentes?</p>",
+    "<p id=\"p28\">Felizes vós, ó mortos da batalha!<br/>Sonhaes, de costas, nos olhos abertos<br/>Reflectindo as estrellas, boquiabertos...</p>",
+    "<p id=\"p29\">Quem polluiu, quem rasgou os meus lençoes de linho,<br/>Onde esperei morrer,--meus tão castos lençoes?<br/>Do meu jardim exiguo os altos girasoes<br/>Quem foi que os arrancou e lançou no caminho?</p>",
+    "<p id=\"p30\">Quem quebrou (que furor cruel e simiêsco!)<br/>A mesa de eu cear,--tabua tôsca de pinho?<br/>E me espalhou a lenha? E me entornou o vinho?<br/>--Da minha vinha o vinho acidulado e fresco...</p>",
+    "<p id=\"p31\">Ó minha pobre mãe!... Não te ergas mais da cova,<br/>Olha a noite, olha o vento. Em ruina a casa nova...<br/>Dos meus ossos o lume a extinguir-se breve.</p>",
+    "<p id=\"p32\">Não venhas mais ao lar. Não vagabundes mais.<br/>Alma da minha mãe... Não andes mais á neve,<br/>De noite a mendigar ás portas dos casaes.</p>",
+    "<p id=\"p33\">Ó meu coração torna para traz<br/>D&#x27;onde vaes a correr, desatinado?<br/>Meus olhos incendidos que o peccado<br/>Queimou... Voltae horas de paz.</p>",
+    "<p id=\"p34\">Vergam da neve os olmos dos caminhos,<br/>A cinza arrefeceu sobre o brazido.<br/>Noites da serra, o casebre transido...<br/>--Scismae meus olhos como dois velhinhos...</p>",
+    "<p id=\"p35\">Extìnctas primaveras evocae-as:<br/>--Já vae florir o pomar das maceiras,<br/>Hemos de enfeitar os chapeus de maias--</p>",
+    "<p id=\"p36\">Socegae, esfriae, olhos febrís.<br/>--E hemos de ir cantar nas derradeiras<br/>Ladainhas... Doces vozes senís...--</p>",
+    "<p id=\"p37\">Floriram por engano as rosas bravas<br/>No inverno: veio o vento desfolhal-as...<br/>Em que scismas, meu bem? Porque me callas<br/>As vozes com que ha pouco me enganavas?</p>",
+    "<p id=\"p38\">Castellos doidos! Tão cedo cahistes!...<br/>Onde vamos, alheio o pensamento,<br/>De mãos dadas? Teus olhos, que um momento<br/>Prescrutaram nos meus, como vão tristes!</p>",
+    "<p id=\"p39\">E sobre nós cahe nupcial a neve,<br/>Surda, em triumpho, petalas, de leve<br/>Juncando o chão, na acrópole de gelos...</p>",
+    "<p id=\"p40\">Em redor do teu vulto é como um veo!<br/>¿Quem as esparze--quanta flôr--, do ceo,<br/>Sobre nós dois, sobre os nossos cabellos?</p>",
+    "<p id=\"p41\">E eis quanto resta do idyllio acabado,<br/>--Primavera que durou um momento...<br/>Como vão longe as manhãs do convento!<br/>--Do alegre conventinho abandonado...</p>",
+    "<p id=\"p42\">Tudo acabou... Anemonas, hydrangeas.<br/>Silindras,--flôres tão nossas amigas!<br/>No claustro agora víçam as ortigas,<br/>Rojam-se cobras pelas velhas lageas.</p>",
+    "<p id=\"p43\">Sobre a inscripção do teu nome delìdo!<br/>--Que os meus olhos mal podem solletrar,<br/>Cançados... E o aroma fenecido</p>",
+    "<p id=\"p44\">Que se evola do teu nome vulgar!<br/>Ennobreceu-o a quietação do olvido.<br/>Ó doce, ingenua, inscripção tumular.</p>",
+    "<p id=\"p45\">Singra o navio. Sob a agua clara<br/>Vê-se o fundo do mar, de areia fina...<br/>--Impeccavel figura peregrina,<br/>A distancia sem fim que nos sepára!</p>",
+    "<p id=\"p46\">Seixinhos da mais alva porcelana,<br/>Conchinhas tenuemente côr de rosa,<br/>Na fria transparencia luminosa<br/>Repousam, fundos, sob a agua plana.</p>",
+    "<p id=\"p47\">E a vista sonda, reconstrue, compára.<br/>Tantos naufragios, perdições, destróços!<br/>--Ó fulgida visão, linda mentira!</p>",
+    "<p id=\"p48\">Roseas unhinhas que a maré partira...<br/>Dentinhos que o vaivem desengastára...<br/>Conchas, pedrinhas, pedacinhos de ossos...</p>",
+    "<p id=\"p49\">Foi um dia de inuteis agonias.<br/>Dia de sol, inundado de sol!...<br/>Fulgiam nuas as espadas frias...<br/>Dia de sol, inundado de sol!...</p>",
+    "<p id=\"p50\">Foi um dia de falsas alegrias.<br/>Dáhlia a esfolhar-se,--o seu molle sorriso...<br/>Voltavam os ranchos das romarias.<br/>Dáhlia a esfolhar-se,--o seu molle sorriso...</p>",
+    "<p id=\"p51\">Dia impressivel mais que os outros dias.<br/>Tão lúcído... Tão pallido... Tão lúcido!...<br/>Diffuso de theoremas, de theorias...</p>",
+    "<p id=\"p52\">O dia futil mais que os outros dias!<br/>Minuete de discretas ironias...<br/>Tão lúcido... Tão pallido... Tão lúcído!...</p>",
+    "<p id=\"p53\">Passou o outono já, já torna o frio...<br/>--Outono do seu riso maguado.<br/>Algido inverno! Obliquo o sol, gelado...<br/>--O sol, e as aguas limpidas do rio.</p>",
+    "<p id=\"p54\">Aguas claras do rio! Aguas do rio,<br/>Fugindo sob o meu olhar cançado,<br/>Para onde me levaes meu vão cuidado?<br/>Aonde vaes, meu coração vazío?</p>",
+    "<p id=\"p55\">Ficae, cabellos d&#x27;ella, fluctuando,<br/>E, debaixo das aguas fugidias,<br/>Os seus olhos abertos e scismando...</p>",
+    "<p id=\"p56\">Onde ides a correr, melancolias?<br/>--E, refractadas, longamente ondeando,<br/>As suas mãos translucidas e frias...</p>",
+    "<p id=\"p57\">Quando voltei encontrei os meus passos<br/>Ainda frescos sobre a humida areia,<br/>A fugitiva hora, reevoqueia,<br/>--Tão redíviva! nos meus olhos baços...</p>",
+    "<p id=\"p58\">Olhos turvos de lagrimas contidas.<br/>--Mesquinhos passos, porque doidejastes<br/>Assim transviados, e depois tornastes<br/>Ao ponto das primeiras despedidas?</p>",
+    "<p id=\"p59\">Onde fostes sem tino, ao vento vario,<br/>Em redor, como as aves n&#x27;um aviario,<br/>Até que a azita fôfa lhe falleça...</p>",
+    "<p id=\"p60\">Toda essa extensa pista--para quê?<br/>Se ha-de vir apagar-vos a maré,<br/>Como as do novo rasto que começa...</p>",
+    "<p id=\"p61\">Imagens que passaes pela retina<br/>Dos meus olhos, porque não vos fixaes?<br/>Que passaes como a agua crystallina<br/>Por uma fonte para nunca mais!...</p>",
+    "<p id=\"p62\">Ou para o lago escuro onde termina<br/>Vosso curso, silente de juncaes,<br/>E o vago mêdo angustioso domina,<br/>--Porque ides sem mim, não me levaes?</p>",
+    "<p id=\"p63\">Sem vós o que são os meus olhos abertos?<br/>--O espelho inutil, meus olhos pagãos!<br/>Aridez de successivos desertos...</p>",
+    "<p id=\"p64\">Fica sequer, sombra das minhas mãos,<br/>Flexão casual de meus dedos incertos,<br/>--Estranha sombra em movimentos vãos.</p>",
+    "<h2 id=\"p65\">POESIAS</h2>",
+    "<p id=\"p66\">Quando se erguerão as setteiras,<br/>Outra vez, do castello em ruina,<br/>E haverá gritos e bandeiras<br/>Na fria aragem matutina?</p>",
+    "<p id=\"p67\">Se ouvírá tocar a rebate<br/>Sobre a planicie abandonada?<br/>E sahiremos ao combate<br/>De cota e elmo e a longa espada?</p>",
+    "<p id=\"p68\">Quando iremos, tristes e sérios,<br/>Nas prolixas e vãs contendas,<br/>Soltando juras, improperios,<br/>Pelas divisas e legendas?</p>",
+    "<p id=\"p69\">E voltaremos, os antigos<br/>E purissimos lidadores,<br/>(Quantos trabalhos e perigos!)<br/>Quasi mortos e vencedores?</p>",
+    "<p id=\"p70\">. . . . . . . . . . . . .<br/>. . . . . . . . . . . . .<br/>. . . . . . . . . . . . .<br/>. . . . . . . . . . . . .</p>",
+    "<p id=\"p71\">E quando, ó Dôce Infanta Real,<br/>Nos sorrirás do belveder?<br/>--Magra figura de vitral,<br/>Por quem nós fomos combater...</p>",
+    "<p id=\"p72\">Não sei se isto é amor. Procuro o teu olhar,<br/>Se alguma dôr me fere, em busca de um abrigo;<br/>E apesar d&#x27;isso, crê! nunca pensei num lar<br/>Onde fosses feliz, e eu feliz comtigo.</p>",
+    "<p id=\"p73\">Por ti nunca chorei nenhum ideal desfeito.<br/>E nunca te escrevi nenhuns versos romanticos.<br/>Nem depois de acordar te procurei no leito<br/>Como a esposa sensual do <i>Cantico dos canticos</i>.</p>",
+    "<p id=\"p74\">Se é amar-te não sei. Não seí se te idealiso<br/>A tua côr sadia, o teu sorriso terno,<br/>Mas sinto-me sorrir de ver esse sorriso<br/>Que me penetra bem, como este sol de inverno.</p>",
+    "<p id=\"p75\">Passo comtigo a tarde e sempre sem receio<br/>Da luz crepuscular, que enerva, que provoca.<br/>Eu não demoro o olhar na curva do teu seio<br/>Nem me lembrei jámais de te beijar na bôca.</p>",
+    "<p id=\"p76\">Eu não sei se é amor. Será talvez começo...<br/>Eu não sei que mudança a minha alma presente...<br/>Amor não sei se o é, mas sei que te estremeço,<br/>Que adoecia talvez de te saber doente.</p>",
+    "<p id=\"p77\">Rufando apressado,<br/>E bamboleado.<br/>Bonet posto ao lado,</p>",
+    "<p id=\"p78\">Garboso, o tambor<br/>Avança em redor<br/>Do campo de amor...</p>",
+    "<p id=\"p79\">Com força, soldado!<br/>A passo dobrado!<br/>Bem bamboleado!</p>",
+    "<p id=\"p80\">Amores te bafejem.<br/>Que as moças te beijem.<br/>Que os moços te invejem.</p>",
+    "<p id=\"p81\">Mas ai, ó soldado!<br/>Ó triste alienado!<br/>Por mais exaltado</p>",
+    "<p id=\"p82\">Que o toque reclame,<br/>Ninguem que te chame...<br/>Ninguem que te ame...</p>",
+    "<p id=\"p83\">Ao meu coração um peso de ferro<br/>Eu hei-de prender na volta do mar.<br/>Ao meu coração um peso de ferro...<br/>Lançal-o ao mar.</p>",
+    "<p id=\"p84\">Quem vae embarcar, que vae degredado...<br/>As penas do amor não queira levar...<br/>Marujos, erguei o cofre pesado,<br/>Lançae-o ao mar.</p>",
+    "<p id=\"p85\">E hei-de mercar um fecho de prata.<br/>O meu coração é o cofre sellado.<br/>A sete chaves: tem dentro uma carta...<br/>--A ultima, de antes do teu noivado.</p>",
+    "<p id=\"p86\">A sete chaves,--a carta encantada!<br/>E um lenço bordado... Esse hei-de-o levar,<br/>Que é para o molhar na agua salgada<br/>No dia em que emfim deixar de chorar...</p>",
+    "<h2 id=\"p87\">CREPUSCULAR</h2>",
+    "<p id=\"p88\">Ha no ambiente um murmurio de queixume,<br/>De desejos de amor, d&#x27;ais comprimidos...<br/>Uma ternura esparsa de balidos,<br/>Sente-se esmorecer como um perfume.</p>",
+    "<p id=\"p89\">As madre-silvas murcham nos silvados<br/>E o arôma que exhalam pelo espaço,<br/>Tem delíquios de gôso e de cansaço<br/>Nervosos, femininos, delìcados.</p>",
+    "<p id=\"p90\">Sentem-se espasmos, agonias d&#x27;ave,<br/>Inaprehensiveis, minimas, serênas...<br/>--Tenho entre as mãos as tuas mãos pequenas.<br/>O meu olhar no teu olhar suave.</p>",
+    "<p id=\"p91\">As tuas mãos tão brancas d&#x27;anemia...<br/>Os teus olhos tão meigos de tristeza...<br/>--É este enlanguescer da natureza,<br/>Este vago sofrer do fim do dia.</p>",
+    "<p id=\"p92\">Se andava no jardim,<br/>Que cheiro de jasmím!<br/>Tão branca do luar!</p>",
+    "<p id=\"p93\">. . . . . . . . . . . . .<br/>. . . . . . . . . . . . .<br/>. . . . . . . . . . . . .</p>",
+    "<p id=\"p94\">. . . . . . . . . . . . .<br/>. . . . . . . . . . . . .<br/>. . . . . . . . . . . . .</p>",
+    "<p id=\"p95\">Eis tenho-a junto a mim.<br/>Vencida, é minha, emfim,<br/>Após tanto a sonhar...</p>",
+    "<p id=\"p96\">Porque entristeço assim?...<br/>Não era ella, mas sim<br/>(O que eu quiz abraçar),</p>",
+    "<p id=\"p97\">A hora do jardim...<br/>O aroma de jasmim...<br/>A onda do luar...</p>",
+    "<p id=\"p98\">Depois das bodas de oiro,<br/>Da hora promettida,<br/>Não seí que mau agoiro<br/>Me ennoiteceu a vida...</p>",
+    "<p id=\"p99\">Temo de regressar...<br/>E mata-me a saudade...<br/>--Mas de me recordar<br/>Não sei que dôr me invade.</p>",
+    "<p id=\"p100\">Nem quero prosseguir,<br/>Trilhar novos caminhos,<br/>Meus pobres pés, dorir,<br/>Já roxos dos espinhos.</p>",
+    "<p id=\"p101\">Nem ficar... e morrer...<br/>Perder-te, imagem vaga...<br/>Cessar... Não mais te vêr...<br/>Como uma luz se apaga...</p>",
+    "<p id=\"p102\">O meu coração desce,<br/>Um balão apagado...<br/>--Melhor fôra que ardesse,<br/>Nas trevas, incendiado.</p>",
+    "<p id=\"p103\">Na bruma fastidienta,<br/>Como um caixão á cova...<br/>--Porque antes não rebenta<br/>De dôr violenta e nova?!</p>",
+    "<p id=\"p104\">Que apêgo ainda o sustem?<br/>Atomo miserando...<br/>--Se o esmagasse o trem<br/>D&#x27;um comboio arquejando!...</p>",
+    "<p id=\"p105\">O inane, vil despojo<br/>Da alma egoista e fraca!<br/>Trouxesse-o o mar de rojo<br/>Levasse-o na ressaca.</p>",
+    "<p id=\"p106\">Chorae arcadas<br/>Do víôloncello!<br/>Convulsionadas,<br/>Pontes aladas<br/>De pesadelo...</p>",
+    "<p id=\"p107\">De que esvoaçam,<br/>Brancos, os arcos...<br/>Por baixo passam,<br/>Se despedaçam,<br/>No rio, os barcos.</p>",
+    "<p id=\"p108\">Fundas, soluçam<br/>Caudaes de chôro...<br/>Que ruinas, (ouçam)!<br/>Se se debruçam,<br/>Que sorvedouro!...</p>",
+    "<p id=\"p109\">Trémulos astros...<br/>Soidões lacustres...<br/>--Lemes e mastros...<br/>E os alabastros<br/>Dos balaustres!</p>",
+    "<p id=\"p110\">Urnas quebradas!<br/>Blocos de gelo...<br/>--Chorae arcadas,<br/>Despedaçadas,<br/>Do viôloncello.</p>",
+    "<h2 id=\"p111\">AO LONGE OS BARCOS DE FLORES</h2>",
+    "<p id=\"p112\">Só, incessante, um som de flauta chora,<br/>Viuva, gracil, na escuridão tranquilla,<br/>--Perdida voz que de entre as maís se exila,<br/>--Festões de som dissimulando a hora.</p>",
+    "<p id=\"p113\">Na orgia, ao longe, que em clarões scintilla<br/>E os labios, branca, do carmim desflora...<br/>Só, incessante, um som de flauta chora,<br/>Viuva, gracil, na escuridão tranquilla.</p>",
+    "<p id=\"p114\">E a orchestra? E os beijos? Tudo a noite, fora,<br/>Cauta, detem. Só modulada trila<br/>A flauta flebil... Quem ha-de remil-a?<br/>Quem sabe a dôr que sem razão deplora?</p>",
+    "<p id=\"p115\">Só, incessante, um som de flauta chora...</p>",
+    "<h2 id=\"p116\">EM UM RETRATO</h2>",
+    "<p id=\"p117\">De sob o cómoro quadrangular<br/>Da terra fresca que me ha-de inhumar,</p>",
+    "<p id=\"p118\">E depois de já muito ter chovido,<br/>Quando a herva alastrar com o olvido,</p>",
+    "<p id=\"p119\">Ainda, amigo, o mesmo meu olhar<br/>Ha-de ir humilde, atravessando o mar,</p>",
+    "<p id=\"p120\">Envolver-te de preito enternecido,<br/>Como o de um pobre cão agradecido.</p>",
+    "<p id=\"p121\">Voz debil que passas,<br/>Que humilima gemes<br/>Não sei que desgraças...</p>",
+    "<p id=\"p122\">Dir-se-hia que pedes.<br/>Dir-se-hia que tremes,<br/>Unida ás paredes,</p>",
+    "<p id=\"p123\">Se vens, ás escuras,<br/>Confiar-me ao ouvido<br/>Não sei que amarguras...</p>",
+    "<p id=\"p124\">Suspiras ou fallas?<br/>Porque é o gemido,<br/>O sopro que exhalas?</p>",
+    "<p id=\"p125\">Dir-se-hia que rezas.<br/>Murmuras baixinho<br/>Não sei que tristezas...</p>",
+    "<p id=\"p126\">--Ser teu companheiro?<br/>Não sei o caminho.<br/>Eu sou estrangeiro.</p>",
+    "<p id=\"p127\">--Passados amores?--<br/>Animas-te, dizes<br/>Não sei que terrores...</p>",
+    "<p id=\"p128\">Fraquinha, deliras.<br/>--Projectos felizes?--<br/>Suspiras. Expiras.</p>",
+    "<p id=\"p129\">Na cadeia os bandidos presos!<br/>O seu ar de contemplativos!<br/>Que é das feras de olhos acesos?!<br/>Pobres dos seus olhos captivos.</p>",
+    "<p id=\"p130\">Passeiam mudos entre as grades,<br/>Parecem peixes n&#x27;um aquario.<br/>--Campo florido das Saudades<br/>Porque rebentas tumultuario?</p>",
+    "<p id=\"p131\">Serenos... Serenos... Serenos...<br/>Trouxe-os algemados a escolta.<br/>--Extranha taça de venenos<br/>Meu coração sempre em revolta.</p>",
+    "<p id=\"p132\">Coração, quietinho... quietinho...<br/>Porque te insurges e blasfemas?<br/>Pschiu... Não batas... De vagarinho...<br/>Olha os soldados, as algemas!</p>",
+    "<h2 id=\"p133\">FINAL</h2>",
+    "<p id=\"p134\">Ó cores virtuaes que jazeis subterraneas,<br/>--Fulgurações azues, vermelhos de hemoptyse,<br/>Represados clarões, chromaticas vesanias--,<br/>No limbo onde esperaes a luz que vos baptise,</p>",
+    "<p id=\"p135\">As palpebras cerrae, anciosas não veleis.</p>",
+    "<p id=\"p136\">Abôrtos que pendeis as frontes côr de cidra,<br/>Tão graves de scismar, nos bocaes dos museus,<br/>E escutando o correr da agua na clepsydra,<br/>Vagamente sorris, resignados e atheus,</p>",
+    "<p id=\"p137\">Cessae de cogitar, o abysmo não sondeis.</p>",
+    "<p id=\"p138\">Gemebundo arrulhar dos sonhos não sonhados,<br/>Que toda a noite erraes, doces almas penando,<br/>E as azas laceraes na aresta dos telhados,<br/>E no vento expiraes em um queixume brando,</p>",
+    "<p id=\"p139\">Adormecei. Não suspireis. Não respireis.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "INSCRIPÇÃO"
+    },
+    {
+      "paragraph": 2,
+      "title": "SONÊTOS"
+    },
+    {
+      "paragraph": 7,
+      "title": "ESTATUA"
+    },
+    {
+      "paragraph": 12,
+      "title": "PHONOGRAPHO"
+    },
+    {
+      "paragraph": 65,
+      "title": "POESIAS"
+    },
+    {
+      "paragraph": 87,
+      "title": "CREPUSCULAR"
+    },
+    {
+      "paragraph": 111,
+      "title": "AO LONGE OS BARCOS DE FLORES"
+    },
+    {
+      "paragraph": 116,
+      "title": "EM UM RETRATO"
+    },
+    {
+      "paragraph": 133,
+      "title": "FINAL"
+    }
+  ],
+  "paragraphCount": 140,
+  "wordCount": 2601,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "22330",
+    "url": "https://www.gutenberg.org/ebooks/22330",
+    "edition": "Clepsydra. Poêmas de Camillo Pessanha. Lisboa, Edições Lusitania, 1920.",
+    "transcriptionCredits": "Tiago Tejo."
+  },
+  "description": "Clepsydra, de Camilo Pessanha. Edição em português a partir de 1920, com a grafia da fonte preservada.",
+  "shareDescription": "Clepsydra, de Camilo Pessanha. Leitura online, PDF e EPUB.",
+  "pdfPages": 22,
+  "downloads": {
+    "pdf": {
+      "filename": "Clepsydra_Camilo_Pessanha.pdf",
+      "bytes": 579210,
+      "sha256": "8f9035a495478f5df3a4477fb03a251955927a857ea2e82a5d006e49a05e45f6"
+    },
+    "epub": {
+      "filename": "Clepsydra_Camilo_Pessanha.epub",
+      "bytes": 415237,
+      "sha256": "d58f6ec77c6ad09dd0a1014a9c0ab2f906a84894ed0892929bd595ba425990fc"
+    }
+  }
+}

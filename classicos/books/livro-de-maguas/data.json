@@ -1,0 +1,1102 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5c3a28",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "id": "livro-de-maguas",
+  "title": "Livro de Máguas",
+  "originalTitle": "Livro de Máguas",
+  "author": "Florbela Espanca",
+  "language": "pt-PT",
+  "collection": "Poesia",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-10",
+  "publishedDate": "2026-12-10",
+  "releaseTag": "classicos-livro-de-maguas-20261210",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-livro-de-maguas-20261210/",
+  "titlePage": {
+    "title": "Livro de Máguas",
+    "author": "Florbela Espanca",
+    "collection": "Poesia",
+    "genre": "Poesia",
+    "dateLabel": "Dezembro de 2026",
+    "specialCollection": ""
+  },
+  "technical": [
+    "<b>Livro de Máguas · Florbela Espanca</b>",
+    "Edição digital de Prazeres Interrompidos, 2026.<br/>Biblioteca Universal · Poesia.",
+    "Edição-fonte: Livro de Máguas. Lisboa, Tipografia Maurício, 1919.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/ebooks/17610\">Project Gutenberg, eBook n.º 17610</a>.",
+    "Transcrição: Rita Farinha e Online Distributed Proofreading Team, a partir de imagens da Biblioteca Nacional de Portugal.",
+    "Grafia da transcrição-fonte preservada.<br/>Texto original em domínio público em Portugal.",
+    "Epígrafes de Eugénio de Castro (1869–1944) e Paul Verlaine (1844–1896), na edição de 1919.",
+    "Capa e contracapa: imagens criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "paragraphs": [
+    "<h2 id=\"p0\"><i>A meu Pai</i></h2>",
+    "<h2 id=\"p1\">Ao meu melhor amigo</h2>",
+    "<h2 id=\"p2\">Á querida Alma irmã da minha,</h2>",
+    "<h2 id=\"p3\"><i>Ao meu Irmão</i></h2>",
+    "<p id=\"p4\">Procuremos sòmente a Beleza, que a vida <br/> É um punhado infantil de areia resequida, <br/> Um som dágua ou de bronze e uma sombra que passa...</p>",
+    "<p id=\"p5\">Eugénio de Castro.</p>",
+    "<p id=\"p6\">Isolés dans l'amour ainsi qu'en un bois noir, <br/> Nos deux coeurs, exalant leur tendresse paisible, <br/> Seront deux rossignols qui chantent dans le soir.</p>",
+    "<p id=\"p7\">Verlaine.</p>",
+    "<h2 id=\"p8\"><span id=\"src-0\"></span>Êste livro...</h2>",
+    "<p id=\"p9\">Êste livro é de máguas. Desgraçados <br/> Que no mundo passais, chorae ao lê-lo! <br/> Sòmente a vossa dor de Torturados <br/> Pode, talvez, senti-lo... e compreendê-lo...</p>",
+    "<p id=\"p10\">Este livro é p'ra vós, Abençoados <br/> Os que o sentirem, sem sêr bom nem belo! <br/> Bíblia de tristes... Ó Desventurados, <br/> Que a vossa imensa dôr se acalme ao vê-lo!</p>",
+    "<p id=\"p11\">Livro de Máguas... Dôres... Ansiedades! <br/> Livro de Sombras... Névoas... e Saudades! <br/> Vai pelo mundo... (Trouxe-o no meu seio...)</p>",
+    "<p id=\"p12\">Irmãos na Dôr, os olhos razos de agua, <br/> Chorae comigo a minha imensa mágua, <br/> Lendo o meu livro só de máguas cheio!...</p>",
+    "<h2 id=\"p13\"><span id=\"src-11\"></span>Vaidade</h2>",
+    "<p id=\"p14\">Sonho que sou a Poetisa eleita, <br/> Aquela que diz tudo e tudo sabe, <br/> Que tem a inspiração pura e perfeita, <br/> Que reúne num verso a imensidade!</p>",
+    "<p id=\"p15\">Sonho que um verso meu tem claridade <br/> Para encher todo o mundo! E que deleita <br/> Mesmo aqueles que morrem de saudade! <br/> Mesmo os de alma profunda e insatisfeita!</p>",
+    "<p id=\"p16\">Sonho que sou Alguem cá neste mundo... <br/> Aquela de saber vasto e profundo, <br/> Aos pés de quem a terra anda curvada!</p>",
+    "<p id=\"p17\">E quando mais no ceu eu vou sonhando, <br/> E quando mais no alto ando voando, <br/> Acordo do meu sonho...</p>",
+    "<p id=\"p18\">E não sou nada!...</p>",
+    "<h2 id=\"p19\"><span id=\"src-22\"></span>Eu...</h2>",
+    "<p id=\"p20\">Eu sou a que no mundo anda perdida, <br/> Eu sou a que na vida não tem norte, <br/> Sou a irmã do Sonho, e desta sorte <br/> Sou a crucificada... a dolorida...</p>",
+    "<p id=\"p21\">Sombra de névoa ténue e esvaecida, <br/> E que o destino amargo, triste e forte, <br/> Impele brutalmente para a morte! <br/> Alma de luto sempre incompreendida!...</p>",
+    "<p id=\"p22\">Sou aquela que passa e ninguem vê...<br/> Sou a que chamam triste sem o sêr... <br/> Sou a que chora sem saber porquê...</p>",
+    "<p id=\"p23\">Sou talvez a visão que Alguem sonhou, <br/> Alguem que veio ao mundo p'ra me vêr, <br/> E que nunca na vida me encontrou!</p>",
+    "<h2 id=\"p24\"><span id=\"src-26\"></span>Castelã da Tristêsa</h2>",
+    "<p id=\"p25\">Altiva e couraçada de desdem, <br/> Vivo sòsinha em meu castelo: a Dôr! <br/> Passa por êle a luz de todo o amôr.... <br/> E nunca em meu castelo entrou alguem!</p>",
+    "<p id=\"p26\">Castelã da Tristêsa, vês?... A quem?!... <br/> ―E o meu olhar é interrogadôr― <br/> Perscruto, ao longe, as sombras do sol-pôr... <br/> Chora o silêncio... nada... ninguem vem...</p>",
+    "<p id=\"p27\">Castelã da Tristêsa, porque choras<br/> Lendo, toda de branco, um livro de oras, <br/> Á sombra rendilhada dos vitrais?...</p>",
+    "<p id=\"p28\">Á noite, debruçada p'las ameias, <br/> Porque rezas baixinho?... Porque anseias?... <br/> Que sonho afagam tuas mãos reais?...</p>",
+    "<h2 id=\"p29\"><span id=\"src-27\"></span>Tortura</h2>",
+    "<p id=\"p30\">Tirar dentro do peito a Emoção, <br/> A lucida Verdade, o Sentimento! <br/> ―E ser, depois de vir do coração, <br/> Um punhado de cinza esparso ao vento!...</p>",
+    "<p id=\"p31\">Sonhar um verso d'alto pensamento, <br/> E puro como um rythmo d'oração! <br/> ―E ser, depois de vir do coração, <br/> O pó, o nada, o sonho dum momento!...</p>",
+    "<p id=\"p32\">São assim ôcos, rudes, os meus versos:<br/> Rimas perdidas, vendavaes dispersos, <br/> Com que eu iludo os outros, com que minto!</p>",
+    "<p id=\"p33\">Quem me déra encontrar o verso puro, <br/> O verso altivo e forte, extranho e duro, <br/> Que dissesse, a chorar, isto que sinto!!</p>",
+    "<h2 id=\"p34\"><span id=\"src-28\"></span>Lágrimas ocultas</h2>",
+    "<p id=\"p35\">Se me ponho a scismar em outras éras <br/> Em que ri e cantei, em que era qu'rida, <br/> Parece-me que foi noutras esféras, <br/> Parece-me que foi numa outra vida...</p>",
+    "<p id=\"p36\">E a minha triste bôca dolorida <br/> Que dantes tinha o rir das primavéras, <br/> Esbate as linhas graves e severas <br/> E cae num abandôno de esquecida!</p>",
+    "<p id=\"p37\">E fico, pensativa, olhando o vago...<br/> Toma a brandura plácida dum lago <br/> O meu rôsto de monja de marfim...</p>",
+    "<p id=\"p38\">E as lágrimas que choro, branca e calma, <br/> Ninguem as vê brotar dentro da alma! <br/> Ninguem as vê cair dentro de mim!</p>",
+    "<h2 id=\"p39\"><span id=\"src-29\"></span>Torre de névoa</h2>",
+    "<p id=\"p40\">Subi ao alto, á minha Torre esguia, <br/> Feita de fumo, névoas e luar, <br/> E puz-me, comovida, a conversar <br/> Com os poetas mortos, todo o dia.</p>",
+    "<p id=\"p41\">Contei-lhes os meus sonhos, a alegria <br/> Dos versos que são meus, do meu sonhar, <br/> E todos os poetas, a chorar, <br/> Responderam-me então: «Que fantasia,</p>",
+    "<p id=\"p42\">Creança doida e crente! Nós tambêm<br/> Tivemos ilusões, como ninguem, <br/> E tudo nos fugiu, tudo morreu!...»</p>",
+    "<p id=\"p43\">Calaram-se os poetas, tristemente... <br/> E é desde então que eu choro amargamente <br/> Na minha Torre esguia junto ao Ceu!...</p>",
+    "<h2 id=\"p44\"><span id=\"src-30\"></span>A minha Dôr</h2>",
+    "<p id=\"p45\"><i>A Você</i></p>",
+    "<p id=\"p46\">A minha Dôr é um convento ideal <br/> Cheio de claustros, sombras, arcarias, <br/> Aonde a pedra em convulsões sombrias <br/> Tem linhas dum requinte escultural.</p>",
+    "<p id=\"p47\">Os sinos teem dobres d'agonias <br/> Ao gemer, comovidos, o seu mal... <br/> E todos teem sons de funeral <br/> Ao bater horas, no correr dos dias...</p>",
+    "<p id=\"p48\">A minha Dôr é um convento. Ha lírios<br/> Dum roxo macerado de martírios, <br/> Tão belos como nunca os viu alguem!</p>",
+    "<p id=\"p49\">Nesse triste convento aonde eu móro, <br/> Noites e dias reso e grito e chóro! <br/> E ninguem ouve... ninguem vê... ninguem...</p>",
+    "<h2 id=\"p50\"><span id=\"src-31\"></span>Dizêres íntimos</h2>",
+    "<h2 id=\"p51\">DIZÊRES INTIMOS</h2>",
+    "<p id=\"p52\">É tão triste morrer na minha idade! <br/> E vou ver os meus olhos, penitentes <br/> Vestidinhos de rôxo, como crentes <br/> Do soturno convento da Saudade!</p>",
+    "<p id=\"p53\">E logo vou olhar (com que ansiedade!...) <br/> As minhas mãos esguias, languescentes, <br/> De brancos dedos, uns bébés doentes <br/> Que hão de morrer em plena mocidade!</p>",
+    "<p id=\"p54\">E ser-se novo é ter-se o Paraiso,<br/> É ter-se a estrada larga, ao sol, florida, <br/> Aonde tudo é luz e graça e riso!</p>",
+    "<p id=\"p55\">E os meus vinte e tres anos... (Sou tão nova!) <br/> Dizem baixinho a rir: «Que linda a vida!...» <br/> Responde a minha Dôr: «Que linda a cova!»</p>",
+    "<h2 id=\"p56\"><span id=\"src-1\"></span>As minhas Ilusões</h2>",
+    "<p id=\"p57\">Hora sagrada dum entardecer <br/> D'Outono, á beira mar, côr de safira. <br/> Sôa no ar uma invisivel lira... <br/> O sol é um doente a enlanguescer...</p>",
+    "<p id=\"p58\">A vaga estende os braços a suster, <br/> Numa dôr de revolta cheia de ira, <br/> A doirada cabeça que delira <br/> Num último suspiro, a estremecer!</p>",
+    "<p id=\"p59\">O sol morreu... e veste luto o mar...<br/> E eu vejo a urna d'oiro, a baloiçar, <br/> Á flôr das ondas, num lençol d'espuma!</p>",
+    "<p id=\"p60\">As minhas Ilusões, dôce tesoiro, <br/> Tambem as vi levar em urna d'oiro, <br/> No Mar da Vida, assim... uma por uma...</p>",
+    "<h2 id=\"p61\"><span id=\"src-2\"></span>Neurastenia</h2>",
+    "<p id=\"p62\">Sinto hoje a alma cheia de tristesa! <br/> Um sino dobra em mim, Ave Marias! <br/> Lá fôra, a chuva, brancas mãos esguias, <br/> Faz na vidraça rendas de Venesa...</p>",
+    "<p id=\"p63\">O vento desgrenhado, chora e resa <br/> Por alma dos que estão nas agonias! <br/> E flocos de neve, aves brancas, frias, <br/> Batem as azas pela Natureza...</p>",
+    "<p id=\"p64\">Chuva... tenho tristesa! Mas porquê?!<br/> Vento... tenho saudades! Mas de quê?! <br/> Ó neve que destino triste o nosso!</p>",
+    "<p id=\"p65\">Ó chuva! Ó vento! Ó neve! Que tortura! <br/> Gritem ao mundo inteiro esta amargura, <br/> Digam isto que sinto que eu não posso!!...</p>",
+    "<h2 id=\"p66\"><span id=\"src-3\"></span>Pequenina</h2>",
+    "<p id=\"p67\"><i>Á Maria Helena Falcão Risques</i></p>",
+    "<p id=\"p68\">És pequenina e ris... A bôca breve <br/> É um pequeno idílio côr de rosa... <br/> Haste de lírio frágil e mimosa! <br/> Cofre de beijos feito sonho e neve!</p>",
+    "<p id=\"p69\">Dôce quimera que a nossa alma deve <br/> Ao Ceu que assim te fez tão graciosa! <br/> Que nesta vida amarga e tormentosa <br/> Te fez nascer como um perfume leve!</p>",
+    "<p id=\"p70\">O ver o teu olhar faz bem á gente...<br/> E cheira e sabe, a nossa bôca, a flôres <br/> Quando o teu nome diz, suavemente...</p>",
+    "<p id=\"p71\">Pequenina que a Mãe de Deus sonhou, <br/> Que ela afaste de ti aquelas dôres <br/> Que fizeram de mim isto que sou!</p>",
+    "<h2 id=\"p72\"><span id=\"src-4\"></span>A Maior Tortura</h2>",
+    "<p id=\"p73\"><i>A um grande poeta de Portugal</i></p>",
+    "<p id=\"p74\">Na vida, para mim, não ha deleite. <br/> Ando a chorar convulsa noite e dia... <br/> E não tenho uma sombra fugidía <br/> Onde poise a cabeça, onde me deite!</p>",
+    "<p id=\"p75\">E nem flôr de lilaz tenho que enfeite <br/> A minha atroz, imensa nostalgia!... <br/> A minha pobre Mãe tão branca e fria <br/> Deu-me a beber a Magua no seu leite!</p>",
+    "<p id=\"p76\">Poeta, eu sou um cardo despresado, <br/> A urze que se pisa sob os pés. <br/> Sou, como tu, um riso desgraçado!</p>",
+    "<p id=\"p77\">Mas a minha tortura inda é maior: <br/> Não ser poeta assim como tu és, <br/> Para gritar num verso a minha Dôr!...</p>",
+    "<h2 id=\"p78\"><span id=\"src-5\"></span>A Flôr do Sonho</h2>",
+    "<p id=\"p79\">A Flôr do Sonho alvissima, divina <br/> Miraculosamente abriu em mim, <br/> Como se uma magnolia de setim <br/> Fosse florir num muro todo em ruina.</p>",
+    "<p id=\"p80\">Pende em meio seio a haste branda e fina <br/> E não posso entender como é que, emfim, <br/> Essa tão rara flôr abriu assim!... <br/> Milagre... fantasia... ou talvez, sina...</p>",
+    "<p id=\"p81\">Ó Flôr que em mim nascêste sem abrolhos, <br/> Que tem que sejam tristes os meus olhos <br/> Se eles são tristes pelo amôr de ti?!...</p>",
+    "<p id=\"p82\">Desde que em mim nascêste em noite calma, <br/> Voou ao longe a aza da minh'alma <br/> E nunca, nunca mais eu me entendi...</p>",
+    "<h2 id=\"p83\"><span id=\"src-6\"></span>Noite de Saudade</h2>",
+    "<p id=\"p84\">A Noite vem poisando devagar <br/> Sobre a terra que inunda de amargura... <br/> E nem sequer a benção do luar <br/> A quiz tornar divinamente pura...</p>",
+    "<p id=\"p85\">Ninguem vem atraz dela a acompanhar <br/> A sua dôr que é cheia de tortura... <br/> E eu oiço a Noite imensa soluçar! <br/> E eu oiço soluçar a Noite escura!</p>",
+    "<p id=\"p86\">Porque és assim tão 'scura, assim tão triste?! <br/> É que, talvez, ó Noite, em ti existe <br/> Uma Saudade egual á que eu contenho!</p>",
+    "<p id=\"p87\">Saudade que eu nem sei donde me vem... <br/> Talvez de ti, ó Noite!... Ou de ninguem!... <br/> Que eu nunca sei quem sou, nem o que tenho!!</p>",
+    "<h2 id=\"p88\"><span id=\"src-7\"></span>Angustia</h2>",
+    "<p id=\"p89\">Tortura do pensar! Triste lamento! <br/> Quem nos déra calar a tua voz! <br/> Quem nos déra cá dentro, muito a sós, <br/> Estrangular a hidra num momento!</p>",
+    "<p id=\"p90\">E não se quer pensar!... E o pensamento <br/> Sempre a morder-nos bem, dentro de nós... <br/> Qu'rer apagar no Ceu―Ó sonho atroz!― <br/> O brilho duma estrela, com o vento!...</p>",
+    "<p id=\"p91\">E não se apaga, não... nada se apaga!<br/> Vem sempre rastejando como a vaga... <br/> Vem sempre perguntando. «O que te resta?...»</p>",
+    "<p id=\"p92\">Ah! não ser mais que o vago, o infinito! <br/> Ser pedaço de gelo, ser granito, <br/> Ser rugido de tigre na floresta!</p>",
+    "<h2 id=\"p93\"><span id=\"src-8\"></span>Amiga</h2>",
+    "<p id=\"p94\">Deixa-me ser a tua amiga, Amôr; <br/> A tua amiga só, já que não queres <br/> Que pelo teu amôr seja a melhor <br/> A mais triste de todas as mulheres.</p>",
+    "<p id=\"p95\">Que só, de ti, me venha mágua e dôr <br/> O que me importa a mim?! O que quiséres <br/> É sempre um sonho bom! Seja o que fôr <br/> Bemdito sejas tu por m'o dizêres!</p>",
+    "<p id=\"p96\">Beija-me as mãos, Amôr, devagarinho...<br/> Como se os dois nascessemos irmãos, <br/> Aves cantando, ao sol, no mesmo ninho...</p>",
+    "<p id=\"p97\">Beija-mas bem!... Que fantasia louca <br/> Guardar assim, fechados, nestas mãos, <br/> Os beijos que sonhei p'rá minha bôca!...</p>",
+    "<h2 id=\"p98\"><span id=\"src-9\"></span>Desejos vãos</h2>",
+    "<p id=\"p99\">Eu qu'ria ser o Mar d'altivo porte <br/> Que ri e canta, a vastidão imensa! <br/> Eu qu'ria ser a pedra que não pensa, <br/> A Pedra do caminho, rude e forte!</p>",
+    "<p id=\"p100\">Eu qu'ria ser o Sol, a luz intensa, <br/> O bem do que é humilde e não tem sorte! <br/> Eu qu'ria ser a arvore tôsca e densa <br/> Que ri do mundo vão e até da morte!</p>",
+    "<p id=\"p101\">Mas o Mar tambêm chora de tristesa... <br/> As Arvores tambêm, como quem resa, <br/> Abrem, aos Ceus, os braços, como um crente!</p>",
+    "<p id=\"p102\">E o Sol altivo e forte, ao fim dum dia, <br/> Tem lágrimas de sangue na agonia! <br/> E as Pedras... essas... pisa-as toda a gente!...</p>",
+    "<h2 id=\"p103\"><span id=\"src-10\"></span>Peor velhice</h2>",
+    "<p id=\"p104\">Sou velha e triste. Nunca o alvorecer <br/> Dum riso são andou na minha bôca! <br/> Gritando que me acudam, em voz rouca, <br/> Eu, naufraga da Vida, ando a morrer!</p>",
+    "<p id=\"p105\">A Vida que ao nascer enfeita e touca <br/> D'alvas rosas, a fronte da mulher, <br/> Na minha fronte mística de louca <br/> Martírios só poisou a emurchecer!</p>",
+    "<p id=\"p106\">E dizem que sou nova... A mocidade <br/> Estará só, então, na nossa idade, <br/> Ou está em nós e em nosso peito mora?!...</p>",
+    "<p id=\"p107\">Tenho a peor velhice, a que é mais triste, <br/> Aquela onde nem sequer existe <br/> Lembrança de ter sido nova... outróra...</p>",
+    "<h2 id=\"p108\"><span id=\"src-12\"></span>A um livro</h2>",
+    "<p id=\"p109\">No silêncio de cinzas do meu Ser <br/> Agita-se uma sombra de cypreste. <br/> Sombra roubada ao livro que ando a ler, <br/> A esse livro de máguas que me deste.</p>",
+    "<p id=\"p110\">Extranho livro aquele que escreveste <br/> Artista da saudade e do sofrer! <br/> Extranho livro aquele em que puzéste <br/> Tudo o que eu sinto, sem poder dizer!</p>",
+    "<p id=\"p111\">Leio-o e folhêio, assim, toda a minh'alma! <br/> O livro que me déste é meu e psalma <br/> As orações que choro e rio e canto!...</p>",
+    "<p id=\"p112\">Poeta egual a mim, ai quem me déra <br/> Dizer o que tu dizes!... Quem soubéra <br/> Velar a minha Dôr desse teu manto!...</p>",
+    "<h2 id=\"p113\"><span id=\"src-13\"></span>Alma perdida</h2>",
+    "<p id=\"p114\">Toda esta noite o rouxinol chorou, <br/> Gemeu, rezou, gritou perdidamente! <br/> Alma de rouxinol, alma da gente, <br/> Tu és, talvez, alguem que se finou!</p>",
+    "<p id=\"p115\">Tu és, talvez, um sonho que passou, <br/> Que se fundiu na Dôr, suavemente... <br/> Talvez sejas a alma, alma doente <br/> D'alguem que quiz amar e nunca amou!</p>",
+    "<p id=\"p116\">Toda a noite choraste... e eu chorei <br/> Talvez porque, ao ouvir-te, adivinhei <br/> Que ninguem é mais triste do que nós!</p>",
+    "<p id=\"p117\">Contaste tanta coisa á noite calma, <br/> Que eu pensei que tu eras a minh'alma <br/> Que chorasse perdida em tua voz!...</p>",
+    "<h2 id=\"p118\"><span id=\"src-14\"></span>De joelhos</h2>",
+    "<p id=\"p119\">«Bendita seja a Mãe que te gerou.» <br/> Bendito o leite que te fez crescer. <br/> Bendito o berço aonde te embalou <br/> A tua ama, p'ra te adormecer!</p>",
+    "<p id=\"p120\">Bendita essa canção que acalentou <br/> Da tua vida o dôce alvorecer... <br/> Bendita seja a lua que inundou <br/> De luz, a terra, só para te vêr...</p>",
+    "<p id=\"p121\">Benditos sejam todos que te amarem, <br/> As que em volta de ti ajoelharem, <br/> Numa grande paixão fervente e louca!</p>",
+    "<p id=\"p122\">E se mais que eu, um dia, te quiser <br/> Alguem, bendita seja essa Mulher, <br/> Bendito seja o beijo dessa bôca!!</p>",
+    "<h2 id=\"p123\"><span id=\"src-15\"></span>Languidez</h2>",
+    "<p id=\"p124\">Tardes da minha terra, dôce encanto, <br/> Tardes duma puresa d'açucenas, <br/> Tardes de sonho, as tardes de novenas, <br/> Tardes de Portugal, as tardes d'Anto.</p>",
+    "<p id=\"p125\">Como eu vos quero e amo! Tanto! Tanto!... <br/> Horas benditas, leves como pênas, <br/> Horas de fumo e cinza, horas serênas, <br/> Minhas horas de dôr em que eu sou santo!</p>",
+    "<p id=\"p126\">Fecho as palpebras rôxas, quasi pretas, <br/> Que poisam sôbre duas violetas, <br/> Azas leves cançadas de voar...</p>",
+    "<p id=\"p127\">E a minha bôca tem uns beijos mudos... <br/> E as minhas mãos, uns pálidos veludos, <br/> Traçam gestos de sonho pelo ar...</p>",
+    "<h2 id=\"p128\"><span id=\"src-16\"></span>Para quê?!</h2>",
+    "<p id=\"p129\">Tudo é vaidade neste mundo vão... <br/> Tudo é tristesa; tudo é pó, é nada! <br/> E mal desponta em nós a madrugada, <br/> Vem logo a noite encher o coração!</p>",
+    "<p id=\"p130\">Até o amôr nos mente, essa canção <br/> Que o nosso peito ri á gargalhada, <br/> Flôr que é nascida e logo desfolhada, <br/> Pétalas que se pisam pelo chão!...</p>",
+    "<p id=\"p131\">Beijos d'amôr! P'ra quê?!... Tristes vaidades! <br/> Sonhos que logo são realidades, <br/> Que nos deixam a alma como morta!</p>",
+    "<p id=\"p132\">Só acredita neles quem é louca! <br/> Beijos d'amor que vão de bôca em bôca, <br/> Como pobres que vão de porta em porta!...</p>",
+    "<h2 id=\"p133\"><span id=\"src-17\"></span>Ao vento</h2>",
+    "<p id=\"p134\">O vento passa a rir, torna a passar, <br/> Em gargalhadas asp'ras de demente; <br/> E esta minh'alma trágica e doente <br/> Não sabe se ha de rir, se ha de chorar!</p>",
+    "<p id=\"p135\">Vento de voz tristonha, voz plangente, <br/> Vento que ris de mim, sempre a troçar, <br/> Vento que ris do mundo e do amar, <br/> A tua voz tortura toda a gente!...</p>",
+    "<p id=\"p136\">Vale-te mais chorar, meu pobre amigo! <br/> Desabafa essa dôr a sós comigo, <br/> E não rias assim!... Ó vento, chóra!</p>",
+    "<p id=\"p137\">Que eu bem conheço, amigo, êsse fadário <br/> Do nosso peito ser como um Calvario, <br/> E a gente andar a rir p'la vida fóra!!...</p>",
+    "<h2 id=\"p138\"><span id=\"src-18\"></span>Tédio</h2>",
+    "<p id=\"p139\">Passo pálida e triste. Oiço dizer <br/> «Que branca que ela é! Parece morta!» <br/> E eu que vou sonhando, vaga, absorta, <br/> Não tenho um gesto, ou um olhar sequer...</p>",
+    "<p id=\"p140\">Que diga o mundo e a gente o que quizer! <br/> ―O que é que isso me faz?... O que me importa?... <br/> O frio que trago dentro gela e corta <br/> Tudo que é sonho e graça na mulher!</p>",
+    "<p id=\"p141\">O que é que isso me importa?! Essa tristesa <br/> É menos dôr intensa que friesa, <br/> É um tédio profundo de viver!</p>",
+    "<p id=\"p142\">E é tudo sempre o mesmo, eternamente... <br/> O mesmo lago plácido, dormente... <br/> E os dias, sempre os mesmos, a correr...</p>",
+    "<h2 id=\"p143\"><span id=\"src-19\"></span>A minha Tragédia</h2>",
+    "<p id=\"p144\">Tenho ódio á luz e raiva á claridade <br/> Do sol, alegre, quente, na subida. <br/> Parece que a minh'alma é perseguida <br/> Por um carrasco cheio de maldade!</p>",
+    "<p id=\"p145\">Ó minha vã, inutil mocidade <br/> Trazes-me embriagada, entontecida!... <br/> Duns beijos que me déste, noutra vida, <br/> Trago em meus lábios rôxos, a saudade!...</p>",
+    "<p id=\"p146\">Eu não gosto do sol, eu tenho medo <br/> Que me leiam nos olhos o segrêdo <br/> De não amar ninguem, de ser assim!</p>",
+    "<p id=\"p147\">Gosto da Noite imensa, triste, preta, <br/> Como esta extranha e doida borboleta <br/> Que eu sinto sempre a voltejar em mim!...</p>",
+    "<h2 id=\"p148\"><span id=\"src-20\"></span>Sem remédio</h2>",
+    "<p id=\"p149\">Aqueles que me teem muito amôr <br/> Não sabem o que sinto e o que sou... <br/> Não sabem que passou, um dia, a Dôr, <br/> Á minha porta e, nesse dia, entrou.</p>",
+    "<p id=\"p150\">E é desde então que eu sinto êste pavôr, <br/> Este frio que anda em mim, e que gelou <br/> O que de bom me deu Nosso Senhor! <br/> Se eu nem sei por onde ando e onde vou!!</p>",
+    "<p id=\"p151\">Sinto os passos da Dôr, essa cadência <br/> Que é já tortura infinda, que é demência! <br/> Que é já vontade doida de gritar!</p>",
+    "<p id=\"p152\">E é sempre a mesma mágua, o mesmo tédio, <br/> A mesma angústia funda, sem remédio, <br/> Andando atraz de mim, sem me largar!...</p>",
+    "<h2 id=\"p153\"><span id=\"src-21\"></span>Mais triste</h2>",
+    "<p id=\"p154\">É triste, diz a gente, a vastidão <br/> Do Mar imenso! E aquela voz fatal <br/> Com que êle fala, agita o nosso mal! <br/> E a Noite é triste como a Extrema Unção!</p>",
+    "<p id=\"p155\">É triste e dilacera o coração <br/> Um poente do nosso Portugal! <br/> E não veem que eu sou... eu... afinal, <br/> A coisa mais maguada das que o são?!...</p>",
+    "<p id=\"p156\">Poentes d'agonia trago-os eu <br/> Dentro de mim e tudo quanto é meu <br/> É um triste poente d'amargura!</p>",
+    "<p id=\"p157\">E a vastidão do Mar, toda essa agua <br/> Trago-a dentro de mim num Mar de Mágua! <br/> E a Noite sou eu própria! A Noite escura!!</p>",
+    "<h2 id=\"p158\"><span id=\"src-23\"></span>Velhinha</h2>",
+    "<p id=\"p159\">Se os que me viram já cheia de graça <br/> Olharem bem de frente para mim, <br/> Talvez, cheios de dôr, digam assim: <br/> «Já ela é velha! Como o tempo passa!...»</p>",
+    "<p id=\"p160\">Não sei rir e cantar por mais que faça! <br/> Ó minhas mãos talhadas em marfim, <br/> Deixem esse fio d'oiro que esvoaça! <br/> Deixem correr a vida até ao fim!</p>",
+    "<p id=\"p161\">Tenho vinte e tres anos! Sou velhinha! <br/> Tenho cabelos brancos e sou crente... <br/> Já murmuro orações... falo sòsinha...</p>",
+    "<p id=\"p162\">E o bando côr de rosa dos carinhos <br/> Que tu me fazes, olho-os indulgente, <br/> Como se fosse um bando de nètinhos...</p>",
+    "<h2 id=\"p163\"><span id=\"src-24\"></span>Em busca do Amôr</h2>",
+    "<h2 id=\"p164\">EM BUSCA DO AMOR</h2>",
+    "<p id=\"p165\">O meu Destino disse-me a chorar: <br/> «Pela estrada da Vida vae andando; <br/> E, aos que vires passar, interrogando <br/> Acerca do Amôr que has de êncontrar.»</p>",
+    "<p id=\"p166\">Fui pela estrada a rir e a cantar, <br/> As contas do meu sonho desfiando... <br/> E noite e dia, á chuva e ao luar, <br/> Fuí sempre caminhando e perguntando...</p>",
+    "<p id=\"p167\">Mesmo a um velho eu perguntei: «Velhinho, <br/> Viste o Amôr acaso em teu caminho?» <br/> E o velho estremeceu... olhou... e riu...</p>",
+    "<p id=\"p168\">Agora pela estrada, já cançados <br/> Voltam todos p'ra traz, desanimados... <br/> E eu paro a murmurar: Ninguem o viu!...»</p>",
+    "<h2 id=\"p169\"><span id=\"src-25\"></span>Impossivel</h2>",
+    "<p id=\"p170\">Disseram-me hoje, assim, ao vêr-me triste: <br/> «Parece Sexta Feira de Paixão. <br/> Sempre a scismar, scismar, d'olhos no chão, <br/> Sempre a pensar na dôr que não existe...</p>",
+    "<p id=\"p171\">O que é que tem?! Tão nova e sempre triste! <br/> Faça por 'star contente! Pois então?!...» <br/> Quando se sofre o que se diz é vão... <br/> Meu coração, tudo, calado ouviste...</p>",
+    "<p id=\"p172\">Os meus males ninguem mos adivinha... <br/> A minha Dôr não fala, anda sòsinha... <br/> Dissesse ela o que sente! Ai quem me déra!...</p>",
+    "<p id=\"p173\">Os males d'Anto toda a gente os sabe! <br/> Os meus... ninguem... A minha Dôr não cabe <br/> Nos cem milhões de versos que eu fizéra!...</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    },
+    {
+      "kind": "verse",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "A meu Pai"
+    },
+    {
+      "paragraph": 1,
+      "title": "Ao meu melhor amigo"
+    },
+    {
+      "paragraph": 2,
+      "title": "Á querida Alma irmã da minha,"
+    },
+    {
+      "paragraph": 3,
+      "title": "Ao meu Irmão"
+    },
+    {
+      "paragraph": 8,
+      "title": "Êste livro..."
+    },
+    {
+      "paragraph": 13,
+      "title": "Vaidade"
+    },
+    {
+      "paragraph": 19,
+      "title": "Eu..."
+    },
+    {
+      "paragraph": 24,
+      "title": "Castelã da Tristêsa"
+    },
+    {
+      "paragraph": 29,
+      "title": "Tortura"
+    },
+    {
+      "paragraph": 34,
+      "title": "Lágrimas ocultas"
+    },
+    {
+      "paragraph": 39,
+      "title": "Torre de névoa"
+    },
+    {
+      "paragraph": 44,
+      "title": "A minha Dôr"
+    },
+    {
+      "paragraph": 50,
+      "title": "Dizêres íntimos"
+    },
+    {
+      "paragraph": 51,
+      "title": "DIZÊRES INTIMOS"
+    },
+    {
+      "paragraph": 56,
+      "title": "As minhas Ilusões"
+    },
+    {
+      "paragraph": 61,
+      "title": "Neurastenia"
+    },
+    {
+      "paragraph": 66,
+      "title": "Pequenina"
+    },
+    {
+      "paragraph": 72,
+      "title": "A Maior Tortura"
+    },
+    {
+      "paragraph": 78,
+      "title": "A Flôr do Sonho"
+    },
+    {
+      "paragraph": 83,
+      "title": "Noite de Saudade"
+    },
+    {
+      "paragraph": 88,
+      "title": "Angustia"
+    },
+    {
+      "paragraph": 93,
+      "title": "Amiga"
+    },
+    {
+      "paragraph": 98,
+      "title": "Desejos vãos"
+    },
+    {
+      "paragraph": 103,
+      "title": "Peor velhice"
+    },
+    {
+      "paragraph": 108,
+      "title": "A um livro"
+    },
+    {
+      "paragraph": 113,
+      "title": "Alma perdida"
+    },
+    {
+      "paragraph": 118,
+      "title": "De joelhos"
+    },
+    {
+      "paragraph": 123,
+      "title": "Languidez"
+    },
+    {
+      "paragraph": 128,
+      "title": "Para quê?!"
+    },
+    {
+      "paragraph": 133,
+      "title": "Ao vento"
+    },
+    {
+      "paragraph": 138,
+      "title": "Tédio"
+    },
+    {
+      "paragraph": 143,
+      "title": "A minha Tragédia"
+    },
+    {
+      "paragraph": 148,
+      "title": "Sem remédio"
+    },
+    {
+      "paragraph": 153,
+      "title": "Mais triste"
+    },
+    {
+      "paragraph": 158,
+      "title": "Velhinha"
+    },
+    {
+      "paragraph": 163,
+      "title": "Em busca do Amôr"
+    },
+    {
+      "paragraph": 164,
+      "title": "EM BUSCA DO AMOR"
+    },
+    {
+      "paragraph": 169,
+      "title": "Impossivel"
+    }
+  ],
+  "paragraphCount": 174,
+  "wordCount": 3215,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "17610",
+    "url": "https://www.gutenberg.org/ebooks/17610",
+    "edition": "Livro de Máguas. Lisboa, Tipografia Maurício, 1919.",
+    "transcriptionCredits": "Rita Farinha e Online Distributed Proofreading Team, a partir de imagens da Biblioteca Nacional de Portugal."
+  },
+  "description": "Livro de Máguas, de Florbela Espanca. Edição em português a partir de 1919, com a grafia da fonte preservada.",
+  "shareDescription": "Livro de Máguas, de Florbela Espanca. Leitura online, PDF e EPUB.",
+  "pdfPages": 24,
+  "downloads": {
+    "pdf": {
+      "filename": "Livro_De_Maguas_Florbela_Espanca.pdf",
+      "bytes": 549868,
+      "sha256": "bc1e50f532b67587a15d7da90a5f7bd8cdf1abc7ba72739b8ac31b37d5fa59a8"
+    },
+    "epub": {
+      "filename": "Livro_De_Maguas_Florbela_Espanca.epub",
+      "bytes": 389383,
+      "sha256": "2625c847eb89a7720c51f58a2eea9ac1f2e1a6b751d6d40f7b7ada4bd418eb22"
+    }
+  }
+}
