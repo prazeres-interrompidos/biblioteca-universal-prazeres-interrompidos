@@ -5667,5 +5667,625 @@
       "border": "#cfbeb6",
       "track": "#d4b8a9"
     }
+  },
+  {
+    "id": "a-reliquia",
+    "title": "A Reliquia",
+    "originalTitle": "A Reliquia",
+    "author": "Eça de Queiroz",
+    "collection": "Romances",
+    "pdfPages": 290,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Reliquia_Eca_De_Queiroz.pdf",
+        "bytes": 1563349,
+        "sha256": "af1b586e414291786badace25d66e177c8ee2a2afbcf75847274820781330ace"
+      },
+      "epub": {
+        "filename": "A_Reliquia_Eca_De_Queiroz.epub",
+        "bytes": 1020234,
+        "sha256": "49e26ba953e7900913437eca755e46c0612e09d5b449aba4dc1472911798e972"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-reliquia-20261210/",
+    "language": "pt-PT",
+    "description": "A Reliquia, de Eça de Queiroz. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "a-illustre-casa-de-ramires",
+    "title": "A Illustre Casa de Ramires",
+    "originalTitle": "A Illustre Casa de Ramires",
+    "author": "Eça de Queiroz",
+    "collection": "Romances",
+    "pdfPages": 382,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Illustre_Casa_De_Ramires_Eca_De_Queiroz.pdf",
+        "bytes": 1759621,
+        "sha256": "aa74e1891fca95193e2e78294b6b03825c41506626687aed6b5b3becd4f22866"
+      },
+      "epub": {
+        "filename": "A_Illustre_Casa_De_Ramires_Eca_De_Queiroz.epub",
+        "bytes": 1070420,
+        "sha256": "637a761131db5dea7b93e4a98842c0d983dfc015cdbfc75c3db36f3dd7e06a01"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-illustre-casa-de-ramires-20261210/",
+    "language": "pt-PT",
+    "description": "A Illustre Casa de Ramires, de Eça de Queiroz. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "a-morgadinha-dos-cannaviaes",
+    "title": "A Morgadinha dos Cannaviaes",
+    "originalTitle": "A Morgadinha dos Cannaviaes",
+    "author": "Júlio Dinis",
+    "collection": "Romances",
+    "pdfPages": 582,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Morgadinha_Dos_Cannaviaes_Julio_Dinis.pdf",
+        "bytes": 2233208,
+        "sha256": "0072af119584c5f473ba15cc5afe9c538df3363b3fc54099ab4492b44099dbf0"
+      },
+      "epub": {
+        "filename": "A_Morgadinha_Dos_Cannaviaes_Julio_Dinis.epub",
+        "bytes": 1327694,
+        "sha256": "7fc93a3876be69f6ff0014a377fcfde4c915eb8f184e08565a938949092bef5b"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-morgadinha-dos-cannaviaes-20261210/",
+    "language": "pt-PT",
+    "description": "A Morgadinha dos Cannaviaes, de Júlio Dinis. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "amor-de-salvacao",
+    "title": "Amor de Salvação",
+    "originalTitle": "Amor de Salvação",
+    "author": "Camilo Castelo Branco",
+    "collection": "Romances",
+    "pdfPages": 176,
+    "downloads": {
+      "pdf": {
+        "filename": "Amor_De_Salvacao_Camilo_Castelo_Branco.pdf",
+        "bytes": 1322919,
+        "sha256": "3b5d45dc45b5f80f06853aeb6918c9802c1be188bdc933deff909082aa0ce3a6"
+      },
+      "epub": {
+        "filename": "Amor_De_Salvacao_Camilo_Castelo_Branco.epub",
+        "bytes": 922191,
+        "sha256": "1efb422fc811f4920ac8fadbd547a9155b8b1489e0f9cc624cb02b323f4c87e0"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-amor-de-salvacao-20261210/",
+    "language": "pt-PT",
+    "description": "Amor de Salvação, de Camilo Castelo Branco. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "o-olho-de-vidro",
+    "title": "O Olho de Vidro",
+    "originalTitle": "O Olho de Vidro",
+    "author": "Camilo Castelo Branco",
+    "collection": "Romances",
+    "pdfPages": 165,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Olho_De_Vidro_Camilo_Castelo_Branco.pdf",
+        "bytes": 1178927,
+        "sha256": "ef4fb0888cbfa46d839548186bf8fca386d53996c920ddba6467319b60a2191f"
+      },
+      "epub": {
+        "filename": "O_Olho_De_Vidro_Camilo_Castelo_Branco.epub",
+        "bytes": 810214,
+        "sha256": "6318cade3784b20fc9487cb7323a37008fd1fc2a798c0cafde6306f07aced7b8"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-olho-de-vidro-20261210/",
+    "language": "pt-PT",
+    "description": "O Olho de Vidro, de Camilo Castelo Branco. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "historia-de-portugal-tomo-i",
+    "title": "Historia de Portugal — Tomo I",
+    "originalTitle": "Historia de Portugal — Tomo I",
+    "author": "Oliveira Martins",
+    "collection": "História",
+    "pdfPages": 277,
+    "downloads": {
+      "pdf": {
+        "filename": "Historia_De_Portugal_Tomo_I_Oliveira_Martins.pdf",
+        "bytes": 1642850,
+        "sha256": "9950662272a61ce10d7f1631226d9f2275d24387a97b27d406ad732035a81459"
+      },
+      "epub": {
+        "filename": "Historia_De_Portugal_Tomo_I_Oliveira_Martins.epub",
+        "bytes": 1096689,
+        "sha256": "4d7b60435a66f3218fb011817a3af6bcaee7c29a5883c059aa10267445ea07bf"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-historia-de-portugal-tomo-i-20261210/",
+    "language": "pt-PT",
+    "description": "Historia de Portugal — Tomo I, de Oliveira Martins. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "viriatho",
+    "title": "Viriatho",
+    "originalTitle": "Viriatho",
+    "author": "Teófilo Braga",
+    "collection": "Romances",
+    "pdfPages": 242,
+    "downloads": {
+      "pdf": {
+        "filename": "Viriatho_Teofilo_Braga.pdf",
+        "bytes": 1351200,
+        "sha256": "3e38d4206fd317a1782f3077c424f8d7162944cceecffab1d1e8a2b13775cc82"
+      },
+      "epub": {
+        "filename": "Viriatho_Teofilo_Braga.epub",
+        "bytes": 870339,
+        "sha256": "f7ca1be63600f2a12ebd1bb5ec54aa22eec1da0ab52722d370d276f39cbc73ba"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-viriatho-20261210/",
+    "language": "pt-PT",
+    "description": "Viriatho, de Teófilo Braga. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "a-velhice-do-padre-eterno",
+    "title": "A Velhice do Padre Eterno",
+    "originalTitle": "A Velhice do Padre Eterno",
+    "author": "Guerra Junqueiro",
+    "collection": "Poesia",
+    "pdfPages": 119,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Velhice_Do_Padre_Eterno_Guerra_Junqueiro.pdf",
+        "bytes": 1525651,
+        "sha256": "ac46b51a84420eed70252db62e3baf69bb24dfd95461a21694ba6f9c98cdc86f"
+      },
+      "epub": {
+        "filename": "A_Velhice_Do_Padre_Eterno_Guerra_Junqueiro.epub",
+        "bytes": 1184158,
+        "sha256": "d9e0eb2e41273eb8a325a8b0395c3dc0ccc44440d3c5fb5b7e76101308b30afa"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-velhice-do-padre-eterno-20261210/",
+    "language": "pt-PT",
+    "description": "A Velhice do Padre Eterno, de Guerra Junqueiro. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "cartas-de-inglaterra",
+    "title": "Cartas de Inglaterra",
+    "originalTitle": "Cartas de Inglaterra",
+    "author": "Eça de Queiroz",
+    "collection": "Crónicas",
+    "pdfPages": 159,
+    "downloads": {
+      "pdf": {
+        "filename": "Cartas_De_Inglaterra_Eca_De_Queiroz.pdf",
+        "bytes": 1304286,
+        "sha256": "17ce95d418e69cf0272dd7315a312e8ac62adef0e8d1f1b69dbdecc465dfc889"
+      },
+      "epub": {
+        "filename": "Cartas_De_Inglaterra_Eca_De_Queiroz.epub",
+        "bytes": 924866,
+        "sha256": "d60a76d111ce381957e1896dafe3a4a5e6325099f6fc27bb3a6b94765607702c"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-cartas-de-inglaterra-20261210/",
+    "language": "pt-PT",
+    "description": "Cartas de Inglaterra, de Eça de Queiroz. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "o-romance-de-um-homem-rico",
+    "title": "O Romance de um Homem Rico",
+    "originalTitle": "O Romance de um Homem Rico",
+    "author": "Camilo Castelo Branco",
+    "collection": "Romances",
+    "pdfPages": 217,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Romance_De_Um_Homem_Rico_Camilo_Castelo_Branco.pdf",
+        "bytes": 1433767,
+        "sha256": "de4a2f4503a13931f48d426d53ed3685ded8c924242b9bd4fa01b919e183be06"
+      },
+      "epub": {
+        "filename": "O_Romance_De_Um_Homem_Rico_Camilo_Castelo_Branco.epub",
+        "bytes": 982284,
+        "sha256": "f02d7a29e0ffd423073103fc0cd80a6a4fbbe775a26149cd1ed73465b6ee7d78"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-romance-de-um-homem-rico-20261210/",
+    "language": "pt-PT",
+    "description": "O Romance de um Homem Rico, de Camilo Castelo Branco. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "o-retrato-de-venus",
+    "title": "O Retrato de Venus",
+    "originalTitle": "O Retrato de Venus",
+    "author": "Almeida Garrett",
+    "collection": "Poesia",
+    "pdfPages": 63,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Retrato_De_Venus_Almeida_Garrett.pdf",
+        "bytes": 1026789,
+        "sha256": "ad7ed157e308aed56a881b41862a0ee1558e9e967823d519b6d39ddd830823f3"
+      },
+      "epub": {
+        "filename": "O_Retrato_De_Venus_Almeida_Garrett.epub",
+        "bytes": 784189,
+        "sha256": "44c4ab4da6d78746554d115b8a0dcb68e6c08fc3fe0012dcd4c74a7068eb6320"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-retrato-de-venus-20261210/",
+    "language": "pt-PT",
+    "description": "O Retrato de Venus, de Almeida Garrett. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "a-desforra-de-baccarat",
+    "title": "A Desforra de Baccarat",
+    "originalTitle": "A Desforra de Baccarat",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "pdfPages": 17,
+    "downloads": {
+      "pdf": {
+        "filename": "A_Desforra_De_Baccarat_Fialho_De_Almeida.pdf",
+        "bytes": 998388,
+        "sha256": "e2b1d37e92139d9b23bae2744b04ca4f7a1db1bb6cd23141d843a360b1730010"
+      },
+      "epub": {
+        "filename": "A_Desforra_De_Baccarat_Fialho_De_Almeida.epub",
+        "bytes": 803758,
+        "sha256": "3025adc5c11e323f3470927d923bd953b7196daee483f0c9649829fd3e28b792"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-desforra-de-baccarat-20261210/",
+    "language": "pt-PT",
+    "description": "A Desforra de Baccarat, de Fialho de Almeida. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "o-sineiro-de-santa-agatha",
+    "title": "O Sineiro de Santa-Agatha",
+    "originalTitle": "O Sineiro de Santa-Agatha",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "pdfPages": 32,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Sineiro_De_Santa_Agatha_Fialho_De_Almeida.pdf",
+        "bytes": 1105837,
+        "sha256": "d0ae8ac14dc94377ce19388e7896fecf27b120e84f36c0ac2c1cd6a6dbdac503"
+      },
+      "epub": {
+        "filename": "O_Sineiro_De_Santa_Agatha_Fialho_De_Almeida.epub",
+        "bytes": 874974,
+        "sha256": "c83b05ed194707e2af4a46f59451c4c9b2f9423fa1a058a27201ec03fec67bc2"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-sineiro-de-santa-agatha-20261210/",
+    "language": "pt-PT",
+    "description": "O Sineiro de Santa-Agatha, de Fialho de Almeida. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "theoria-do-medalhao",
+    "title": "Theoria do Medalhão",
+    "originalTitle": "Theoria do Medalhão",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 15,
+    "downloads": {
+      "pdf": {
+        "filename": "Theoria_Do_Medalhao_Machado_De_Assis.pdf",
+        "bytes": 968553,
+        "sha256": "1c3d6fabf3cbe8f092cfb0775b3386fb11b7767a5b7c8acfb1e3a70dcbe82e89"
+      },
+      "epub": {
+        "filename": "Theoria_Do_Medalhao_Machado_De_Assis.epub",
+        "bytes": 777021,
+        "sha256": "4834f979690902a4780f71972d7a53dfecb472ae9208b9942f5541ee01dde134"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-theoria-do-medalhao-20261210/",
+    "language": "pt-BR",
+    "description": "Theoria do Medalhão, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "o-emprestimo",
+    "title": "O Emprestimo",
+    "originalTitle": "O Emprestimo",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 14,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Emprestimo_Machado_De_Assis.pdf",
+        "bytes": 937963,
+        "sha256": "a5769019241d1c1ce0e710b7c914fba8ff24de7e2db4f8b7244c44d4ce5f69b7"
+      },
+      "epub": {
+        "filename": "O_Emprestimo_Machado_De_Assis.epub",
+        "bytes": 751410,
+        "sha256": "b8201f3529b552ae092c5a23f539caaf83c8f38aed4a8674874f2dfdff8f36ad"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-emprestimo-20261210/",
+    "language": "pt-BR",
+    "description": "O Emprestimo, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "pae-contra-mae",
+    "title": "Pae contra Mãe",
+    "originalTitle": "Pae contra Mãe",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 17,
+    "downloads": {
+      "pdf": {
+        "filename": "Pae_Contra_Mae_Machado_De_Assis.pdf",
+        "bytes": 931699,
+        "sha256": "4a22da3449fc0757acda9c64f97fc1a69fc95f5ba4bde10841320c5e7f3047ba"
+      },
+      "epub": {
+        "filename": "Pae_Contra_Mae_Machado_De_Assis.epub",
+        "bytes": 739717,
+        "sha256": "f8991b973b2a0871b57bedab3b5613796bab0b972745f7548eafbed0c013ddde"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-pae-contra-mae-20261210/",
+    "language": "pt-BR",
+    "description": "Pae contra Mãe, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "anecdota-do-cabriolet",
+    "title": "Anecdota do cabriolet",
+    "originalTitle": "Anecdota do cabriolet",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 13,
+    "downloads": {
+      "pdf": {
+        "filename": "Anecdota_Do_Cabriolet_Machado_De_Assis.pdf",
+        "bytes": 1008135,
+        "sha256": "d202991e5d668fc62416e89d1b12203303f0dddc709e30e78009161f0d490e3c"
+      },
+      "epub": {
+        "filename": "Anecdota_Do_Cabriolet_Machado_De_Assis.epub",
+        "bytes": 804643,
+        "sha256": "a97d1c7e406ceae483b9b53ed2d5344e434c5e8d90c5855057b4b814ec706bb7"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-anecdota-do-cabriolet-20261210/",
+    "language": "pt-BR",
+    "description": "Anecdota do cabriolet, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "ierece-a-guana",
+    "title": "Ierecê a Guaná",
+    "originalTitle": "Ierecê a Guaná",
+    "author": "Visconde de Taunay",
+    "collection": "Contos",
+    "pdfPages": 45,
+    "downloads": {
+      "pdf": {
+        "filename": "Ierece_A_Guana_Visconde_De_Taunay.pdf",
+        "bytes": 1159012,
+        "sha256": "b338b6ea910975c2804bee36460674b13117bffd71bc40d62d537885c5ce1805"
+      },
+      "epub": {
+        "filename": "Ierece_A_Guana_Visconde_De_Taunay.epub",
+        "bytes": 924667,
+        "sha256": "a5f3ead092b1504bd85a0aa7146454f0a6132b3e53e2b770852185bae52eac1d"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-ierece-a-guana-20261210/",
+    "language": "pt-BR",
+    "description": "Ierecê a Guaná, de Visconde de Taunay. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "o-vigario-das-dores",
+    "title": "O Vigario das Dores",
+    "originalTitle": "O Vigario das Dores",
+    "author": "Visconde de Taunay",
+    "collection": "Contos",
+    "pdfPages": 27,
+    "downloads": {
+      "pdf": {
+        "filename": "O_Vigario_Das_Dores_Visconde_De_Taunay.pdf",
+        "bytes": 1065709,
+        "sha256": "2ddf32a0dabac1520e4467f1783edaed6a2a560040c27a8e171f1138b8241540"
+      },
+      "epub": {
+        "filename": "O_Vigario_Das_Dores_Visconde_De_Taunay.epub",
+        "bytes": 854326,
+        "sha256": "2bed88a6cfe86cd641cda003d41acc67f61fb814c6203850305f483820bcac9c"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-vigario-das-dores-20261210/",
+    "language": "pt-BR",
+    "description": "O Vigario das Dores, de Visconde de Taunay. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "juca-o-tropeiro",
+    "title": "Juca, o Tropeiro",
+    "originalTitle": "Juca, o Tropeiro",
+    "author": "Visconde de Taunay",
+    "collection": "Contos",
+    "pdfPages": 50,
+    "downloads": {
+      "pdf": {
+        "filename": "Juca_O_Tropeiro_Visconde_De_Taunay.pdf",
+        "bytes": 1204268,
+        "sha256": "ebe9231e58d647b62b4d8614e7428ee5b4090ce37b3e8ef05d0f0f6dbe69dbe5"
+      },
+      "epub": {
+        "filename": "Juca_O_Tropeiro_Visconde_De_Taunay.epub",
+        "bytes": 951208,
+        "sha256": "b41d9e6df992c5089bb6c1d4c76276fe94f92249db034bbdde837682220e5770"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-juca-o-tropeiro-20261210/",
+    "language": "pt-BR",
+    "description": "Juca, o Tropeiro, de Visconde de Taunay. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5c3a28",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
   }
 ]
