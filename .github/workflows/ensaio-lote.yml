@@ -1,0 +1,81 @@
+name: Validar transferência de lote
+on:
+  push:
+    branches: [ensaio/lotes-releases]
+    paths: ['.github/workflows/ensaio-lote.yml', 'scripts/release_batch.py', 'scripts/batch_fixture.py']
+  workflow_dispatch:
+    inputs:
+      publish:
+        type: boolean
+        default: false
+        description: Publicar lote aprovado
+permissions: {}
+concurrency:
+  group: lotes-biblioteca-releases
+  cancel-in-progress: false
+jobs:
+  receive:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      manifest_sha: ${{ steps.prepare.outputs.manifest_sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - id: prepare
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          mkdir -p "$RUNNER_TEMP/batch"
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            export MAIN_HEAD="$(gh api repos/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/branches/main --jq .commit.sha)"
+            python scripts/batch_fixture.py >> "$GITHUB_OUTPUT"
+          else
+            test "$GITHUB_REF" = refs/heads/main
+            cfg=.github/approved-release-batch.json
+            id="$(jq -er '.draft_release_id | numbers | select(.>0 and floor==.)' "$cfg")"
+            expected="$(jq -er '.manifest_sha256 | select(test("^[0-9a-f]{64}$"))' "$cfg")"
+            prefix=repos/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos
+            gh api "$prefix/releases/$id" > "$RUNNER_TEMP/source.json"
+            jq -e --argjson id "$id" '.id==$id and .draft and .tag_name=="entrada-lote-aprovado" and ([.assets[].name]|sort)==["batch.zip","manifest.json"]' "$RUNNER_TEMP/source.json"
+            for name in batch.zip manifest.json; do
+              asset="$(jq -er --arg n "$name" '.assets[]|select(.name==$n and .size<=250000000)|.id' "$RUNNER_TEMP/source.json")"
+              gh api -H 'Accept: application/octet-stream' "$prefix/releases/assets/$asset" > "$RUNNER_TEMP/batch/$name"
+            done
+            echo "manifest_sha=$expected" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: batch-input
+          path: ${{ runner.temp }}/batch/
+          retention-days: 1
+          if-no-files-found: error
+  validate:
+    needs: receive
+    runs-on: ubuntu-latest
+    permissions: {contents: read}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/download-artifact@v4
+        with: {name: batch-input, path: input}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED: ${{ needs.receive.outputs.manifest_sha }}
+        run: python scripts/release_batch.py input/manifest.json input/batch.zip --manifest-sha "$EXPECTED"
+  publish:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish
+    needs: [receive, validate]
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/download-artifact@v4
+        with: {name: batch-input, path: input}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED: ${{ needs.receive.outputs.manifest_sha }}
+        run: python scripts/release_batch.py input/manifest.json input/batch.zip --manifest-sha "$EXPECTED" --publish
