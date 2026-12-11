@@ -9676,5 +9676,190 @@
     },
     "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-le-cure-de-cucugnan-v1/",
     "description": "Le curé de Cucugnan, de Alphonse Daudet. Lettres de mon moulin, 1895."
+  },
+  {
+    "id": "mateo-falcone",
+    "title": "Mateo Falcone",
+    "author": "Prosper Mérimée",
+    "originalTitle": "Mateo Falcone",
+    "language": "fr",
+    "collection": "Contos",
+    "pdfPages": 21,
+    "downloads": {
+      "epub": {
+        "filename": "mateo-falcone.epub",
+        "bytes": 352848,
+        "sha256": "dcf387a142d0667e400ad3b96466bcd710b927fd09ca58d13ff1879f18618a61"
+      },
+      "pdf": {
+        "filename": "mateo-falcone.pdf",
+        "bytes": 703777,
+        "sha256": "6c3463edc8b530cb80a4defd10cb849bcc1c18f1903ad2bdce72802a0e3ce788"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-08-20261211/",
+    "description": "Mateo Falcone, de Prosper Mérimée. Colomba et autres contes et nouvelles, 1845."
+  },
+  {
+    "id": "tamango",
+    "title": "Tamango",
+    "author": "Prosper Mérimée",
+    "originalTitle": "Tamango",
+    "language": "fr",
+    "collection": "Contos",
+    "pdfPages": 28,
+    "downloads": {
+      "epub": {
+        "filename": "tamango.epub",
+        "bytes": 254797,
+        "sha256": "72e675af44d3a9b23070efaf664f93cf0012049c5c60ecc8fa35ecff39cfabd3"
+      },
+      "pdf": {
+        "filename": "tamango.pdf",
+        "bytes": 616149,
+        "sha256": "41c40128b11a8952196fe0467894988ca71e2b4f3f450d7b026fa5849bbaa28a"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-08-20261211/",
+    "description": "Tamango, de Prosper Mérimée. Colomba et autres contes et nouvelles, 1845."
+  },
+  {
+    "id": "fantasticheria",
+    "title": "Fantasticheria",
+    "author": "Giovanni Verga",
+    "originalTitle": "Fantasticheria",
+    "language": "it",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "fantasticheria.pdf",
+        "bytes": 456588,
+        "sha256": "9b779b2b359b9a9a552ca29fd6b05b432b94e1c9a5f8bf13e8ef5b89c8aff38e"
+      },
+      "epub": {
+        "filename": "fantasticheria.epub",
+        "bytes": 319629,
+        "sha256": "f8375a555c0ad1808d53ce5c63b6a96a56680d130f72653cfc460e7a094a3947"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-08-20261211/",
+    "description": "Fantasticheria, de Giovanni Verga. Vita dei campi, 1881."
+  },
+  {
+    "id": "cavalleria-rusticana",
+    "title": "Cavalleria rusticana",
+    "author": "Giovanni Verga",
+    "originalTitle": "Cavalleria rusticana",
+    "language": "it",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "cavalleria-rusticana.pdf",
+        "bytes": 444933,
+        "sha256": "03d555a0d702e5e616548613df9de3be7efd51e3c9d5eaef743073e4101d6e61"
+      },
+      "epub": {
+        "filename": "cavalleria-rusticana.epub",
+        "bytes": 308277,
+        "sha256": "e074a5e575bec9ff21185cea9efb9f9d418ebdbf8f58e18879de5da2dce60c33"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-08-20261211/",
+    "description": "Cavalleria rusticana, de Giovanni Verga. Vita dei campi, 1881."
+  },
+  {
+    "id": "la-lupa",
+    "title": "La Lupa",
+    "author": "Giovanni Verga",
+    "originalTitle": "La Lupa",
+    "language": "it",
+    "collection": "Contos",
+    "pdfPages": 8,
+    "downloads": {
+      "epub": {
+        "filename": "la-lupa.epub",
+        "bytes": 406213,
+        "sha256": "e7491ffdf901e23cc834e8861ca4f8bd2e498866fa9c39a2f33e0e3bd981e1c1"
+      },
+      "pdf": {
+        "filename": "la-lupa.pdf",
+        "bytes": 540261,
+        "sha256": "2f7ba6e36b3e1abddd5e355a528ca5171d344d411428ba8c92fdaabf350e93f6"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-08-20261211/",
+    "description": "La Lupa, de Giovanni Verga. Vita dei campi, 1881."
+  },
+  {
+    "id": "la-roba",
+    "title": "La roba",
+    "author": "Giovanni Verga",
+    "originalTitle": "La roba",
+    "language": "it",
+    "collection": "Contos",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "la-roba.pdf",
+        "bytes": 575164,
+        "sha256": "26fd60669fff5a79f5df398dfa3b7cff2438d031539f1734363f7b2ce535be42"
+      },
+      "epub": {
+        "filename": "la-roba.epub",
+        "bytes": 440215,
+        "sha256": "fd855af98626fe670bdf28683769f21d339c67496017a7d770a856a0c1b625c1"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-08-20261211/",
+    "description": "La roba, de Giovanni Verga. Novelle rusticane, Turim, F. Casanova Editori e C., 1885."
+  },
+  {
+    "id": "liberta",
+    "title": "Libertà",
+    "author": "Giovanni Verga",
+    "originalTitle": "Libertà",
+    "language": "it",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "liberta.pdf",
+        "bytes": 510377,
+        "sha256": "95b017df304aa0d16f301ef563961529c0b3558252af2336b83a400a98a10e2f"
+      },
+      "epub": {
+        "filename": "liberta.epub",
+        "bytes": 373421,
+        "sha256": "dd76843d1e805a868e9c9ad79a6d0364547819311648c0df5cc12a438b0f88e5"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-08-20261211/",
+    "description": "Libertà, de Giovanni Verga. Novelle rusticane, Turim, F. Casanova Editori e C., 1885."
+  },
+  {
+    "id": "malaria",
+    "title": "Malaria",
+    "author": "Giovanni Verga",
+    "originalTitle": "Malaria",
+    "language": "it",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "epub": {
+        "filename": "malaria.epub",
+        "bytes": 306948,
+        "sha256": "1f3849203b1d55909c0521ccaed141a07b97328b4c98dbdd632c6f89155e4b73"
+      },
+      "pdf": {
+        "filename": "malaria.pdf",
+        "bytes": 444014,
+        "sha256": "b5cce02b5634e8acb9423767e224211fbe2dd774bf5d5799d5946018ecc437c0"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-08-20261211/",
+    "description": "Malaria, de Giovanni Verga. Novelle rusticane, Turim, F. Casanova Editori e C., 1885."
   }
+
 ]
