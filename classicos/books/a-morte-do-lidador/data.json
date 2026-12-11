@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "id": "a-morte-do-lidador",
+  "title": "A Morte do Lidador",
+  "originalTitle": "A Morte do Lidador",
+  "author": "Alexandre Herculano",
+  "language": "pt-PT",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-11",
+  "publishedDate": "2026-12-11",
+  "releaseTag": "biblioteca-universal-30-edicoes-20261211",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+  "technical": [
+    "<b>A Morte do Lidador · Alexandre Herculano</b>",
+    "Biblioteca Universal · Contos. Edição de Prazeres Interrompidos, 2026.",
+    "Edição-fonte: Lendas e Narrativas, tomo II. Transcrição a partir da Biblioteca Nacional de Portugal. A coletânea saiu em 1851.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/17005/pg17005-images.html#id00445\">Project Gutenberg, eBook n.º 17005</a>.",
+    "Transcrição: Produced by João Miguel Neves and the Online Distributed Proofreading Team at www.pgdp.net. (This file was produced from images generously made available by National Library of Portugal (Biblioteca Nacional de Portugal).).",
+    "Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "titlePage": {
+    "title": "A Morte do Lidador",
+    "author": "Alexandre Herculano",
+    "collection": "Contos",
+    "genre": "Contos",
+    "specialCollection": "Um livro, um conto",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "paragraphs": [
+    "<h2 id=\"s0\">A MORTE DO LIDADOR</h2>",
+    "<p id=\"s1\">(1170)</p>",
+    "<p id=\"s2\">1</p>",
+    "<p id=\"s3\">\"Pagens! que arreiem o meu ginete murzello; e vós dae-me o meu\nlorigão de malha de ferro, e a minha boa toledana. Senhores\ncavalleiros, hoje contam-se noventa e cinco annos que recebi o\nbaptismo, oitenta que visto armas, setenta que sou cavalleiro, e\nquero celebrar tal dia fazendo uma entrada por terras da frontaria\ndos mouros.\"</p>",
+    "<p id=\"s4\">Isto dizia na sala de armas do castello de Béja Gonçalo Mendes\nda Maia, a quem, pelas muitas batalhas que pelejára, e por seu\nvalor indomavel chamavam o Lidador. Affonso Henriques, depois do\ninfeliz successo de Badajoz, e feitas pazes com elrei de Leão,\no nomeára fronteiro da cidade de Béja, de pouco conquistada aos\nmouros. Os quatro Viegas, filhos do bom velho Egas Moniz, estavam\ncom elle, e outros muitos cavalleiros afamados, entre os quaes\nD. Ligel de Flandres, e Mem Moniz, tio dos quatro Viegas.</p>",
+    "<p id=\"s5\">\"A la fé—disse Mem Moniz—-que a festa de vossos annos, senhor\nGonçalo Mendes, será mais de mancebo cavalleiro, que de capitão\nencanecido e prudente. Deu-vos elrei esta frontaria de Béja para\nbem a haverdes de guardar, e não sei eu se arriscado é saír hoje\ná campanha, que dizem os escutas, chegados ao romper d'alva,\nque o famoso Almoleimar corre por estes arredores com dez vezes\nmais lanças do que todas as que estão encostadas nos lanceiros\ndesta sala de armas.\"</p>",
+    "<p id=\"s6\">\"Voto a Christo—atalhou o Lidador—que não cria eu que o senhor\nrei me houvesse posto nesta torre de Béja para estar assentado á\nlareira da chaminé, como uma velha dona, a espreitar de quando\nem quando por uma séteira, se cavalleiros mouros vinham correr\nté a barbacan, para lhes cerrar as portas, e ladrar-lhes do cimo\nda torre da menagem, como usam os villãos. Quem achar que são\nduros de mais os arnezes dos infiéis póde ficar-se aqui.\"</p>",
+    "<p id=\"s7\">\"Bem dicto! bem dicto!\"—clamaram, dando grandes risadas, os\ncavalleiros mancebos.</p>",
+    "<p id=\"s8\">\"Por minha boa espada!\"—gritou Mem Moniz, atirando com o\nguante-ferrado ás lageas do pavimento—\"que mente pela gorja quem\ndisser que eu ficarei aqui, havendo dentro de dez leguas em redor\nlide com mouros. Senhor Gonçalo Mendes, podeis montar em vosso\nginete, e veremos qual das nossas lanças bate primeiro em adarga\nmourisca.\"</p>",
+    "<p id=\"s9\">\"A cavallo, a cavallo!\"—gritou outra vez a chusma, com grande\nalarido.</p>",
+    "<p id=\"s10\">D'alli a pouco ouvia-se o retumbar dos sapatos de ferro de muitos\ncavalleiros descendo os degraus de marmore da torre de Béja,\ne passados alguns instantes soava só o tropear dos cavallos\natravessando a ponte levadiça das fortificações exteriores, que\ndavam para a banda da campanha, por onde costumava apparecer\na mourisma.</p>",
+    "<p id=\"s11\">2</p>",
+    "<p id=\"s12\">Era um dia do mez de Julho, duas horas depois da alvorada, e\ntudo estava em grande silencio dentro da cerca de Béja: batia o\nsol nas pedras esbranquiçadas dos muros e torres que a defendiam:\nao longe, pelas immensas campinas, que avizinham o teso, sobre\nque a povoação está assentada, viam-se ondear as searas maduras,\ncultivadas por mãos de agarenos para seus novos senhores christãos.\nRegados por lagrymas de escravos tinham sido esses campos quando\nem formoso dia de inverno os sulcou o ferro do arado; por lagrymas\nde servos seriam outra vez humedecidos, quando no mez de Agosto\na paveia, cerceada pela fouce, pendesse sobre a mão do ceifeiro:\nchôro de amargura havia ahi, como cinco seculos antes o houvera:\nentão de christãos conquistados, hoje de mouros vencidos. A cruz\nbasteava-se outra vez sobre o crescente quebrado; os corucheus\ndas mesquitas convertiam-se em campanarios de sés, e a voz do\nalmuhaden trocava-se por toada de sinos, que chamavam á oração\nentendida por Deus. Era esta a resposta dada pela raça goda aos\nfilhos d'Africa e do Oriente, que diziam mostrando os alfanges:—\"é\nnossa a terra de Hespanha.\"—O dicto do arabe foi desmentido; mas a\nresposta gastou oito seculos a escrever-se: Pelaio entalhou com a\nespada a primeira palavra della nos cerros das Asturias; a ultima\ngravaram-na Fernando e Isabel com os pelouros de suas bombardas\nnos pannos das muralhas da formosa Granada: e a esta escriptura,\nestampada em alcantis de montanhas, em campos de batalha, nos\nportaes e torres dos templos, nos lanços dos muros das cidades\ne castellos, accrescentou no fim a mão da providencia:—\"assim\npara todo o sempre!\"</p>",
+    "<p id=\"s13\">Nesta lucta de vinte gerações andavam lidando as gentes do Alemtejo.\nO servo mouro olhava todos os dias para o horisonte, onde se\nenxergavam as serranias do Algarve: de lá esperava elle salvação,\nou ao menos vingança; ao menos um dia de combate, e corpos de\nchristãos estirados na veiga para pasto dos açores bravios. A\nvista do sangue enxugava-lhes por algumas horas as lagrymas,\nembora os valentes d'Africa houvessem de fugir vencidos; embora\nas aves de rapina tivessem tambem abundante ceva em cadaveres\nde seus irmãos! E este ameno dia de julho devia ser um desses\ndias porque suspirava o servo ismaelita.</p>",
+    "<p id=\"s14\">Almoleimar descêra com seus cavalleiros ás campinas de Béja.\nPelas horas mortas da noite viam-se as almenáras das suas atalaias\nnos pincaros das serras remotas, semelhantes ás luzinhas, que\nem descampados e tremedaes accendem as bruxas em noites de seus\nfolguedos; bem longe éstavam as almenáras, mas bem perto sentiam\nos escutas o resfolegar e o tropear de cavallos, e o ranger de\nfolhas seccas, e o tinir a espaços de alfange batendo em ferro\nde canelleira, ou de coxote. Ao romper d'alva os cavalleiros\ndo Lidador saíam mais de dous tiros de bésta alem das velhas\nmuralhas de Béja; tudo, porém, estava em silencio, e só aqui e\nalli as searas calcadas davam rebate de que por aquelles sitios\ntinham vagueado almogaures mouros, como o leão do deserto rodeia\npelo quarto de modorra as habitações dos pastores alem das encostas\ndo Atlas.</p>",
+    "<p id=\"s15\">No dia em que Gonçalo Mendes da Maia, o velho fronteiro de Béja,\ncumpria os noventa e cinco annos, ninguem saíra, pelo arrebol da\nmanhan, a correr o campo; e, todavia, nunca tão de perto chegára\nAlmoleimar; porque uma frecha fôra pregada á mão em um grosso\ncarvalho, que sombreava uma fonte, a pouco mais de tiro de funda\ndos muros do castello. Era que nesse dia deviam ir mais longe os\ncavalleiros christãos: o Lidador pedíra aos pagens o seu lorigão\nde malha de ferro, e a sua boa toledana.</p>",
+    "<p id=\"s16\">3</p>",
+    "<p id=\"s17\">Trinta fidalgos, flor da cavallaria, corriam á redea solta pelas\ncampinas de Béja; trinta, não mais, eram elles; mas orçavam por\ntrezentos os homens d'armas, escudeiros e pagens que os acompanhavam.\nEntre todos avultava em robustez e grandeza de membros o Lidador,\ncujas barbas brancas lhe ondeavam como frocos de neve sobre o\npeitoral da cota d'armas, e o terrivel Lourenço Viegas, a quem\npelos espantosos golpes da sua espada chamavam o Espadeiro. Era\nformoso espectaculo e esvoaçar dos balsões e signas, fóra de suas\nfundas, e soltos ao vento, o scintillar das cervilheiras, as\ncores variegadas das cotas, e as ondas de pó, que se alevantavam\ndebaixo dos pés dos ginetes, como as alevanta o bulcão de Deus,\nvarrendo a face da campina resequida, em tarde ardente de verão.</p>",
+    "<p id=\"s18\">Ao largo, muito ao largo, dos muros de Béja vai a atrevida cavalgada\nem demanda dos mouros; e no horisonte não se vêem senão os topos\npardo-azulados das serras do Algarve, que parece fugirem tanto\nquanto os cavalleiros caminham. Nem um pendão mourisco, nem um\nalbornoz branco alveja ao longe sobre um cavallo murzello. Os\ncorredores christãos volteiam na frente da linha dos cavalleiros,\ncorrem, cruzam para um e outro lado, embrenham-se nos matos, e\ntranspõem-nos em breve; entram pelos cannaviaes dos ribeiros;\napparecem, somem-se, tornam a saír ao claro: mas no meio de tal\nlidar apenas se ouve o trote compassado dos ginetes, e o grito\nmonotono da cigarra, pousada nos raminhos da giesteira.</p>",
+    "<p id=\"s19\">A terra que pisam é já de mouros; é já além da frontaria. Se\nolhos de cavalleiros portuguezes soubessem olhar para trás indo\nem som de guerra, os que para trás de si os volvessem a custo\nenxergariam Béja. Bastos pinhaes começavam já a cobrir mais ondeado\nterritorio, cujos outeirinhos aqui e alli se alteavam suaves como\nseio de virgem em viço de mocidade. Pelas faces tostadas dos\ncavalleiros cobertos de pó corria o suor em bagas, e os ginetes\nalagavam de escuma as redes de ferro acaireladas de ouro, que\nos defendiam. A um signal do Lidador a cavalgada parou; era\nnecessario repousar, que o sol ía no zenith e abrazava a terra:\ndescavalgaram todos á sombra de um azinhal, e sem desenfrear os\nginetes deixaram-nos pascer alguma relva, que crescia nas bordas\nde um arroio vizinho.</p>",
+    "<p id=\"s20\">Tinha passado meia hora: por mandado do velho Fronteiro de Béja\num almogavar montou a cavallo, e aproximou-se á rédea solta de\numa selva extensa, que corria á mão direita: pouco, porém, correu;\numa frecha despedida dos bosques sibilou no ar: o almogavar gritou\npor Jesus: a frecha tinha-se-lhe embebido no lado: o cavallo\nparou de repente, e elle, erguendo os braços ao ar com as mãos\nabertas, cahiu de bruços, tombando para o chão, e o ginete partiu\ndesenfreado através das veigas, e desappareceu na selva. O almogavar\ndormia o ultimo somno dos valentes em terra de inimigos, e os\ncavalleiros da frontaria de Béja viram o seu trance do repousar\neterno.</p>",
+    "<p id=\"s21\">\"A cavallo! a cavallo!\"—bradou a uma voz toda a lustrosa companhia\ndo Lidador; e o tinido dos guantes ferrados, batendo na cobertura\nde malha dos ginetes, soou unisono, quando todos os cavalleiros\ncavalgaram de um pulo: e os ginetes rincharam de prazer, como\naspirando os combates.</p>",
+    "<p id=\"s22\">Uma grita medonha troou ao mesmo tempo além do pinhal da\ndireita.—\"Allah! Almoleimar!\"—era o que dizia a grita.</p>",
+    "<p id=\"s23\">Enfileirados em uma longa linha, os cavalleiros arabes saíram á\nrédea solta de trás da escura selva que os encubria: o seu numero\nexcedia cinco vezes o dos soldados da cruz: as suas armaduras\nlisas e polidas contrastavam com a rudeza das dos christãos,\napenas defendidos por pesadas cervilheiras de ferro, e por grossas\ncotas de malha do mesmo metal: mas as lanças destes eram mais\nrobustas, e as suas espadas mais volumosas do que as cimitarras\nmouriscas. A rudeza e a força da raça gothico-romana íam ainda\nmais uma vez provar-se com a destreza e com a perícia arabes.</p>",
+    "<p id=\"s24\">4</p>",
+    "<p id=\"s25\">Como uma longa fita de muitas côres, recamada de fios d'ouro, e\nreflectindo ao longe mil accidentes de luz, a extensa e profunda\nlinha dos cavalleiros mouros sobresaía na veiga entre as searas\npallidas que cubriam o campo: defronte delles os trinta cavalleiros\nportuguezes, com trezentos homens d'armas, pagens, e escudeiros\ncubertos dos seus escuros involtorios, e lanças em riste, esperavam\no brado de accommetter. Quem visse aquelle punhado de christãos,\ndiante da copia d'infiéis que os esperavam, diria que, não com\nbrios de cavalleiros, mas com fervor de martyres, se offereciam\na desesperado trance. Porém, não pensava assim Almoleimar, nem os\nseus soldados, que bem conheciam a têmpera das espadas e lanças\nportuguezas, e a rijeza dos braços que as meneavam. De um contra\ndez devia ser o eminente combate; mas se havia ahi algum coraçâo\nque batesse descompassado, algumas faces descoradas, não era\nentre os companheiros do Lidador que tal coração batia ou que\ntaes faces descoravam.</p>",
+    "<p id=\"s26\">Pouco a pouco a planura que separava as duas hostes tinha-se\nembebido debaixo dos pés dos cavallos, como no torculo se embebe\na folha de papel saindo para o outro lado convertida em estampa\nprimorosa. As lanças iam feitas: o Lidador bradára Sanctiago; e\no nome de Allah soára em um só grito por toda a fileira mourisca.</p>",
+    "<p id=\"s27\">Encontraram-se! Duas muralhas fronteiras, balouçadas por violento\nterremoto, desabando, não fariam mais ruido, ao bater em pedaços\numa contra a outra, que este recontro de infiéis e christãos: as\nlanças topando em cheio nos escudos tiravam delles um som profundo,\nque se misturava com o estalar das que voavam despedaçadas. Do\nprimeiro encontro muitos cavalleiros vieram ao chão: um mouro\nrobusto foi derribado por Mem Moniz, que lhe falsou as armas,\ne traspassou o peito com o ferro de sua grossa lança.</p>",
+    "<p id=\"s28\">Deixando-a depois cahir, o velho desembainhou a espada, e gritou\nao Lidador, que perto delle estava:</p>",
+    "<p id=\"s29\">\"Senhor Gonçalo Mendes, alli tendes, no peito daquelle perro,\naberta a séteira por onde eu, velha dona assentada á lareira,\ncostumo vigiar a chegada de inimigos, para lhes ladrar como alcateia\nde villãos do cimo da torre de menagem.\"</p>",
+    "<p id=\"s30\">O Lidador não lhe pôde responder. Quando Mem Moniz proferia as\nultimas palavras, elle topára em cheio com o terrivel Almoleimar.\nAs lanças dos dous contendores haviam-se feito pedaços, e o alfange\ndo mouro cruzou-se com a boa toledana do Fronteiro de Béja.</p>",
+    "<p id=\"s31\">Como duas torres de sete seculos, cujo cimento o tempo petrificou,\nos dous capitães inimigos estavam um defronte do outro, firmes\nem seus possantes cavallos: as faces pallidas e enrugadas do\nLidador tinham ganhado a immobilidade que dá, nos grandes perigos,\no habito de os affrontar: mas no rosto de Almoleimar divisavam-se\ntodos os signaes de um valor colerico e impetuoso. Cerrando os\ndentes com força, descarregou um golpe tremendo sobre o seu\nadversario: o Lidador recebeu-o no escudo, onde o alfange se\nembebeu inteiro, e procurou ferir Almoleimar entre o fraldão e\na couraça; mas a pancada falhou, e a espada desceu, faiscando,\npelo coxote do mouro, que já desencravára o alfange. Tal foi a\nprimeira saudação dos dous cavalleiros inimigos.</p>",
+    "<p id=\"s32\">\"Brando é o teu escudo, velho infiel; mais bem temperado é o\nmetal do meu arnez. Veremos agora se na tua touca de ferro se\nembotam os fios deste alfange.\"</p>",
+    "<p id=\"s33\">Isto disse Almoleimar, dando uma risada; e a cimitarra bateu\nem cima da cervilheira do Lidador com a mesma violencia com que\nbate no fundo do valle penedo desconforme desprendido do pincaro\nda montanha.</p>",
+    "<p id=\"s34\">O Fronteiro vacillou, deu um gemido, e os braços ficaram-lhe\npendentes: a espada ter-lhe-hia cahido no chão, se não estivesse\npresa ao punho do cavalleiro por uma cadeia de ferro: o ginete,\nsentindo as redeas frouxas, fugiu um bom pedaço pela campanha\na todo o galope.</p>",
+    "<p id=\"s35\">Mas o Lidador tornou a si: uma forte soffreada avisou o ginete\nde que seu senhor não morrêra. Á redea solta lá volta o Fronteiro\nde Béja; escorre-lhe o sangue, involto em escuma, pelos cantos\nda bôca: traz os olhos torvos de ira: ai de Almoleimar!</p>",
+    "<p id=\"s36\">Semelhante ao vento de Deus, Gonçalo Mendes da Maia passou por\nentre christãos e mouros: os dous contendores viram-se, e, como\no leão e o tigre, correram um para o outro: as espadas reluziram\nno ar: mas o golpe do Lidador era simulado, e o ferro, mudando\nde movimento no ar, foi bater de ponta no gorjal de Almoleimar,\nque cedeu á violenta estocada; e o sangue, saindo ás golfadas,\ncortou a ultima maldicção do agareno.</p>",
+    "<p id=\"s37\">Mas a espada deste tambem não errára o golpe: vibrada com ancia,\ncolhêra pelo hombro esquerdo o velho Fronteiro, e, rompendo a\ngrossa malha do lorigão, penetrára na carne até o osso; e ainda\nmais uma vez a mesma terra bebeu nobre sangue godo misturado\ncom sangue arabe.</p>",
+    "<p id=\"s38\">\"Perro maldicto! Sabe lá no inferno que a espada de Gonçalo Mendes\né mais rija que a sua cervilheira.\"</p>",
+    "<p id=\"s39\">E, dizendo isto, o Lidador cahiu amortecido: um dos seus homens\nde armas voou a soccorre-lo; mas o ultimo golpe d'Almoleimar\nfôra o brado da sepultura para o fronteiro de Béja: os ossos do\nhombro do bom velho estavam como triturados, e as carnes rasgadas\npendiam-lhe para um e outro lado involtas nas malhas descosidas\ndo lorigão.</p>",
+    "<p id=\"s40\">5</p>",
+    "<p id=\"s41\">Entretanto os mouros íam de vencida: Mem Moniz, D. Ligel, Godinho\nFafes, Gomes Mendes Gedeão, e os outros cavalleiros daquella\nlustrosa companhia tinham practicado maravilhosas façanhas. Mas\nentre todos tornava-se notavel o Espadeiro. Com um pesado montante\nnas mãos, cuberto de pó, suor e sangue, pelejava a pé; que o\nseu agigantado ginete cahíra morto de muitos tiros de frecha e\nlançadas. De roda delle não se viam senão cadaveres e membros\ndestroncados, por cima dos quaes trepavam, para logo recuarem\nou baquearem no chão, os mais ousados cavalleiros arabes. Como\num promontorio de escarpados alcantis, Lourenço Viegas estava\nimmovel e sobranceiro no meio do embate daquellas vagas de\npelejadores, que vinham desfazer-se contra o terrivel montante\ndo filho de Egas Moniz.</p>",
+    "<p id=\"s42\">Quando o Fronteiro cahiu, o grosso dos mouros fugia já para alem\ndo pinhal; mas os mais valentes pelejavam ainda á roda do seu\ncapitão mal ferido. O Lidador tinha sido posto em cima d'umas andas,\nfeitas de troncos e franças de arvores; e quatro escudeiros, que\nrestavam vivos dos dez que comsigo trouxera, o haviam transportado\npara a caga da cavalgada. O tinir dos golpes era já mui frouxo,\ne sumia-se no som dos gemidos, pragas, e lamentos, que soltavam\nos feridos derramados pela veiga ensanguentada. Se os mouros,\nporém, levavam, fugindo, vergonha e damno, a victoria não saíra\nbarata aos portuguezes. Viam perigosamente ferido o seu velho\ncapitão, e tinham perdido alguns cavalleiros de conta, e a maior\nparte dos homens de armas, escudeiros e pagens.</p>",
+    "<p id=\"s43\">Foi n'este ponto, que ao longe se viu erguer uma nuvem de pó,\nque voava rapida para o logar da peleja: mais perto, aquelle\nturbilhão rareou, vomitando do seio um basto esquadrão de arabes;\nos mouros que fugiam, deram volta e gritaram:</p>",
+    "<p id=\"s44\">\"Ali-Abu-Hassan! Só Deus é Deus, e Mohammed o seu propheta!\"</p>",
+    "<p id=\"s45\">Era, com effeito, Ali-Abu-Hassan, rei de Tangere, que estava\ncom seu exercito sobre Mertola, e que viera com mil cavalleiros\nem soccorro de Almoleimar.</p>",
+    "<p id=\"s46\">6</p>",
+    "<p id=\"s47\">Cansados do largo combater, reduzidos a menos de metade em numero,\ne cubertos de feridas, os cavalleiros de Christo invocaram o seu\nnome, e fizeram o signal da cruz. O Lidador perguntou com voz\nfraca a um pagem, que estava ao pé das andas, que nova revolta\nera aquella.</p>",
+    "<p id=\"s48\">\"Os mouros foram soccorridos por um grosso esquadrão:—respondeu\ntristemente o pagem.—A Virgem Maria nos acuda, que os senhores\ncavalleiros parece recuarem já.\"</p>",
+    "<p id=\"s49\">O Lidador cerrou os dentes com força, e levou a mão á cincta.<br/>\n\nBuscava a sua boa toledana.<br/>\n</p>",
+    "<p id=\"s50\">\"Pagem, quero um cavallo. Onde está a minha espada?</p>",
+    "<p id=\"s51\">\"Aqui a tenho, senhor. Mas estaes tão quebrado de forças!….\"</p>",
+    "<p id=\"s52\">\"Silencio! A espada, e um bom ginete.\"</p>",
+    "<p id=\"s53\">O pagem deu-lhe a espada, e foi pelo campo buscar um ginete,\ndos muitos que andavam já sem dono. Quando voltou com elle, o\nLidador, pallido e cuberto de sangue, estava em pé, e dizia,\nfalando comsigo:</p>",
+    "<p id=\"s54\">\"Por Sanctiago, que não morrerei como villão de Behetria, onde\nentrou cavalgada de mouros!\"</p>",
+    "<p id=\"s55\">E o pagem ajudou-o a montar a cavallo.</p>",
+    "<p id=\"s56\">Ei-lo vae o velho Fronteiro de Béja! Semelhava um espectro erguido\nde pouco em campo de finados: debaixo de muitos pannos involtos\nno braço e hombro esquerdo levava a propria morte; nos fios da\nespada, que a mão direita mal sustinha, levava porventura ainda\na morte de muitos outros!</p>",
+    "<p id=\"s57\">7</p>",
+    "<p id=\"s58\">Para onde mais travada e accesa andava a peleja se encaminhou\no Lidador. Os christãos affrouxavam diante daquella multidão\nd'infiéis, entre os quaes mal se enxergavam as cruzes vermelhas\npintadas nas cimeiras dos portuguezes. Dous cavalleiros, porém, com\nvulto feroz, os olhos turvados de colera, e as armaduras crivadas\nde golpes, sustinham todo o peso da batalha. Eram estes o Espadeiro\ne Mem Moniz. Quando o Fronteiro assim os viu offerecidos a certa\nmorte, algumas lagrymas lhe cahiram pelas faces, e esporeando\no ginete, com a espada erguida abriu caminho por entre infiéis\ne christãos, e chegou aonde os dous, cada um com seu montante\nnas mãos, faziam larga praça no meio dos inimigos.</p>",
+    "<p id=\"s59\">\"Bem vindo, Gonçalo Mendes!—disse Mem Moniz.—Quizeste assistir\ncomnosco a esta festa de morte? Vergonha era, de feito, que\nestivesses fazendo teu passamento, com todo o repouso, deitado\nlá na çaga, em quanto eu, velha dona, espreito os mouros com\nmeu sobrinho juncto desta lareira….\"</p>",
+    "<p id=\"s60\">\"Implacaveis sois vós outros, cavalleiros de Riba-Douro,\"—respondeu\no Lidador em voz sumida,—\"que não perdoaes uma palavra sem malicia.\nLembra-te Mem Moniz de que bem depressa estaremos todos diante\ndo justo juiz.\"</p>",
+    "<p id=\"s61\">\"Velhos sois; bem o mostraes!\"—acudiu o Espadeiro.—\"Não cureis de\nvans porfias, mas de morrer como valentes. Demos nestes perros,\nque não ousam chegar-se a nós. Ávante, e Sanctiago!\"</p>",
+    "<p id=\"s62\">\"Ávante, e Sanctiago!\"—responderam Gonçalo Mendes e Mem Moniz:\ne os tres cavalleiros deram rijamente nos mouros.</p>",
+    "<p id=\"s63\">8</p>",
+    "<p id=\"s64\">Quem hoje ouvir recontar os bravos golpes que no mez de Julho\nde 1170 se deram na veiga da frontaria de Béja, nota-los-ha de\nfabulas sonhadas; porque nós homens corruptos e enfraquecidos\npor ocios e prazeres de vida afeminada, medimos por nosso animo\ne forças as forças e o animo dos bons cavalleiros portuguezes\ndo seculo doze; e todavia esses golpes ainda soam através das\neras nas tradições e chronicas, tanto christans como agarenas.</p>",
+    "<p id=\"s65\">Depois de deixar assignadas muitas armaduras mouriscas, o Lidador\nvibrára pela ultima vez a espada, e abríra o elmo e o craneo\nde um cavalleiro arabe. O violento abalo que soffreu, fez-lhe\nrebentar em torrentes o sangue da ferida, que recebêra das mãos de\nAlmoleimar, e cerrando os olhos, cahiu morto ao pé do Espadeiro,\nde Mem Moniz, e de Affonso Hermigues de Bayão, que com elles se\najunctára. Repousou finalmente Gonçalo Mendes da Maia de oitenta\nannos de combates!</p>",
+    "<p id=\"s66\">Já a este tempo christãos e mouros se haviam descido dos cavallos,\ne pelejavam a pé. Traziam-se assim á vontade, e recrescia a crueza\nda batalha. Entre os cavalleiros de Béja espalhou-se logo a nova da\nmorte do seu capitão, e não houve ahi olhos que ficassem enxutos.\nO despeito do proprio Mem Moniz deu logar á dor, e o velho de\nRiba-Douro exclamou entre soluços:</p>",
+    "<p id=\"s67\">\"Gonçalo Mendes, és morto! Nós todos quantos aqui somos, não\ntardará que te sigamos; mas ao menos, nem tu nem nós ficaremos\nsem vingança!\"</p>",
+    "<p id=\"s68\">\"Vingança!\"—bradou o Espadeiro, com voz rouca, e rangendo os\ndentes. Deu alguns passos, e viu-se o seu montante reluzir como\numa centelha em céu procelloso.</p>",
+    "<p id=\"s69\">Era Ali-Abu-Hassan: Lourenço Viegas o conhecêra pelo timbre real\ndo morrião.</p>",
+    "<p id=\"s70\">9</p>",
+    "<p id=\"s71\">Se já vivestes vida de combates em cidade sitiada, tereis visto\nmuitas vezes um vulto negro, que em linha diagonal corta os ares,\nsussurrando e gemendo. Rapido, como um pensamento criminoso em\nalma honesta, elle chegou das nuvens á terra, antes que vos\nlembrasseis do seu nome. Se encontrou na passagem angulo de torre\nsecular, o marmore converte-se em pó; se atravessou pelas ramas\nde arvore basta e frondosa, a folha mais virente e fragil, o\nraminho mais tenro é dividido, como se com cutelo subtilissimo\nmão de homem lhe houvera cerceado attentamente uma parte: e,\ntodavia, não é um ferro açacalado: é um globo de ferro; é a bomba,\nque passa, como a maldicção de Deus. Depois, debaixo della o\nchão achata-se, e a terra espadana aos ares; e como agitada,\ndespedaçada por cem mil demonios, aquella machina do inferno\nestoura, e de roda della ha um zumbir sinistro: são mil fragmentos;\nsão mil mortes que se derramam ao longe. Então faz-se um grande\nsilencio, e após o silencio vêem-se corpos destroncados, poças\nde sangue, arcabuzes quebrados, e ouve-se o gemer dos feridos\ne o estertor de moribundos….</p>",
+    "<p id=\"s72\">Tal desceu o montante do Espadeiro, bôto já de milhares de golpes,\nque o cavalleiro tinha descarregado. O elmo de Ali-Abu-Hassan\nfaiscou, voando em pedaços pelos ares, e o ferro christão,\nesmigalhando o craneo do infiél, abriu-o até os dentes.\nAli-Abu-Hassan cahiu.</p>",
+    "<p id=\"s73\">\"Lidador! Lidador!\"—disse Lourenço Viegas, com voz comprimida.\nAs lagrymas misturavam-se-lhe nas faces com o suor, o pó, e o\nsangue do agareno, de que ficou coberto. Não pôde dizer mais\nnada.</p>",
+    "<p id=\"s74\">Tão espantoso golpe aterrou os mouros: os portuguezes seriam já\napenas sessenta entre cavalleiros e homens d'armas; mas pelejavam\ncomo desesperados, e resolvidos a morrer. Mais de mil inimigos\njuncavam o campo de involta com os christãos. A morte de\nAli-Abu-Hassan foi o signal da fugida.</p>",
+    "<p id=\"s75\">Os portuguezes, senhores do campo, celebravam com prantos a victoria.\nPoucos havia que não estivessem feridos; nenhum que não tivesse\nas armas falsadas e rotas. O Lidador e os demais cavalleiros de\ngrande conta, que naquella jornada tinham acabado, atravessados em\ncima de ginetes foram conduzidos a Béja. Após aquelle tristissimo\nprestito íam os cavalleiros a passo lento, e um sacerdote templario,\nque fôra na cavalgada, com a espada cheia de sangue mettida na\nbainha, psalmeava em voz baixa aquellas palavras do livro da\nSabedoria:</p>",
+    "<p id=\"s76\">\"<i>Justorum autem animæ in manu Dei sunt, et non tanget illos tormentum\nmortis.</i>\"</p>",
+    "<p id=\"s77\">       *       *       *       *       *</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "A MORTE DO LIDADOR"
+    }
+  ],
+  "paragraphCount": 78,
+  "wordCount": 4058,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "17005",
+    "url": "https://www.gutenberg.org/cache/epub/17005/pg17005-images.html#id00445",
+    "edition": "Lendas e Narrativas, tomo II. Transcrição a partir da Biblioteca Nacional de Portugal. A coletânea saiu em 1851.",
+    "transcriptionCredits": "Produced by João Miguel Neves and the Online Distributed Proofreading Team at www.pgdp.net. (This file was produced from images generously made available by National Library of Portugal (Biblioteca Nacional de Portugal).)"
+  },
+  "description": "A Morte do Lidador, de Alexandre Herculano. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "A Morte do Lidador, de Alexandre Herculano. Leitura online, PDF e EPUB.",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#56331f",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635248",
+    "border": "#cfbfb6",
+    "track": "#d4b9a9"
+  },
+  "pdfPages": 18,
+  "downloads": {
+    "pdf": {
+      "filename": "a-morte-do-lidador_alexandre-herculano.pdf",
+      "bytes": 902866,
+      "sha256": "b3ff635381cd0dcde5d7ba656cdb1682302ebac58f6952699934fe68cf83660a"
+    },
+    "epub": {
+      "filename": "a-morte-do-lidador_alexandre-herculano.epub",
+      "bytes": 829201,
+      "sha256": "ff88215f6f7af5ed219fd3d55a70396682a8b880d0237b68add48c877febbb40"
+    }
+  }
+}

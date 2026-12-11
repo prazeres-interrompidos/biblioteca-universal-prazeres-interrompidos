@@ -1,0 +1,1995 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "id": "luar-de-janeiro",
+  "title": "Luar de Janeiro",
+  "originalTitle": "Luar de Janeiro",
+  "author": "Augusto Gil",
+  "language": "pt-PT",
+  "collection": "Poesia",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-11",
+  "publishedDate": "2026-12-11",
+  "releaseTag": "biblioteca-universal-30-edicoes-20261211",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+  "technical": [
+    "<b>Luar de Janeiro · Augusto Gil</b>",
+    "Biblioteca Universal · Poesia. Edição de Prazeres Interrompidos, 2026.",
+    "Edição-fonte: Lisboa, edição da empreza d’A Lanterna, 1909. Volume de poesia.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/17962/pg17962-images.html\">Project Gutenberg, eBook n.º 17962</a>.",
+    "Transcrição: Produced by Rita Farinha and the Online Distributed Proofreading Team at www.pgdp.net (This file was produced from images generously made available by National Library of Portugal (Biblioteca Nacional de Portugal).).",
+    "Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "titlePage": {
+    "title": "Luar de Janeiro",
+    "author": "Augusto Gil",
+    "collection": "Poesia",
+    "genre": "Poesia",
+    "specialCollection": "",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "paragraphs": [
+    "<p id=\"s0\">Áquelles que virem, neste volume de liricas, uma reviravolta effectuada\nsobre a génese d'<i>O Canto da Cigarra</i> objectarei, com antecipada promessa\nde facil prova, que os dois livros teem uma tão intima ligação como a\nexistente entre os pontos extremos da curva d'amplitude dum pêndulo.</p>",
+    "<p id=\"s1\">Aos que me censurem pela circumstancia de não ter logrado, na minha\nsubalterna categoria de poeta menor, firmar-me numa posição d'equilibrio\nestavel, pergunto, em tom humilde, quem é que neste confuso seculo de\nlatente misticismo humanitario, de demolidora negação e d'anciedade\nconjunctamente afflictiva e sceptica, terá a coragem de dizer que o\nencontrou—já não quero como artista, porque a esse as influencias\nambientes lhe communicam entre-cruzadas e descoordenadas vibrações—mas\nna propria e mais serena esphera do pensamento. Se algum de vós me\nretorquir com o <i>eureka</i> do antigo geometra, ou é um sectario, ou um\ncaturra,—ou um simples.</p>",
+    "<p id=\"s2\">Sabio, como o de Syracusa, é que não é…</p>",
+    "<p id=\"s3\">Adeante.</p>",
+    "<p id=\"s4\">Novembro de (1)909.</p>",
+    "<p id=\"s5\">O auctor</p>",
+    "<p id=\"s6\">De la musique encore et toujours</p>",
+    "<p id=\"s7\">       *       *       *       *       *</p>",
+    "<p id=\"s8\">Que ton vers soit la bonne aventure<br/>\n\nÉparse au vent crispé du matin<br/>\n\nQui va fleurant la menthe et le thym,<br/>\n\n<i>Et tout le reste est litterature</i>.<br/>\n</p>",
+    "<p id=\"s9\">Verlaine</p>",
+    "<p id=\"s10\">Et c'est pourquoi ce livre-ci (qu'il était peut-être bon d'écrire) nous\nsavons, toi et moi, a quels mysterieux balbutiements le réduirait le\ntête-à-tête—et tout ce que je n'ai pas dit, qu'il ne fallait pas dire.\nEt tu sais combien de pages menteuses devront, pour des motifs de\nfaiblesse personnelle ou de nécessité invencible, accompagner la bonne\npage, celle que ce livre encore annonce et ordone—<i>tu sais, tu\ncomprends et tu pardonnes</i>…</p>",
+    "<p id=\"s11\">Charles Morice.</p>",
+    "<p id=\"s12\"><i>A Coelho de Carvalho</i></p>",
+    "<p id=\"s13\">     <i>Tout court</i>, porque não ha adjectivos que não empallideçam ante a<br/>\n\n     claridade dos seus talentos.<br/>\n</p>",
+    "<p id=\"s14\">Luar de janeiro,<br/>\n\nFria claridade<br/>\n</p>",
+    "<p id=\"s15\">Á luz delle foi talvez<br/>\n\nQue primeiro<br/>\n\nA bocca dum português<br/>\n\nDisse a palavra saudade…<br/>\n</p>",
+    "<p id=\"s16\">Luar de platina,<br/>\n\nLuar que allumia<br/>\n\nMas que não aquece,<br/>\n\nPhotographia<br/>\n\nD'alegre menina<br/>\n\nQue ha muitos annos já… envelhecesse.<br/>\n</p>",
+    "<p id=\"s17\">Luar de janeiro,<br/>\n\nO gelo tornado<br/>\n\nLuminosidade…<br/>\n\nRosa sem cheiro,<br/>\n\nAmor passado<br/>\n\nDe que ficasse apenas a amizade…<br/>\n</p>",
+    "<p id=\"s18\">Luar das nevadas,<br/>\n\nAlgido e lindo,<br/>\n\nJanellas fechadas,<br/>\n\nFechadas as portas<br/>\n\nE elle fulgindo,<br/>\n\nLimpido e lindo,<br/>\n\nComo boquinhas de creanças mortas,<br/>\n\nNa morte geladas<br/>\n\n—E ainda sorrindo…<br/>\n</p>",
+    "<p id=\"s19\">Luar de janeiro,<br/>\n\nLuzente candeia<br/>\n\nDe quem não tem nada,<br/>\n\n—Nem o calor dum brazeiro,<br/>\n\nNem pão duro para a ceia,<br/>\n\nNem uma pobre morada…<br/>\n</p>",
+    "<p id=\"s20\">Luar dos poetas e dos miseraveis,<br/>\n\nComo se um laço estreito nos unisse,<br/>\n\nSão similhaveis<br/>\n\nO nosso mau destino e o que tens…<br/>\n</p>",
+    "<p id=\"s21\">De nós, da nossa dôr, a turba—ri-se<br/>\n\n—E a ti, sagrado ladram-te os cães!<br/>\n</p>",
+    "<p id=\"s22\">[Figura: A linda imagem pertence ao arruinado Mosteiro do Calvario,\nd'Evora, e constitue a unica mas encantadora manifestação d'arte desse\npobrissimo convento. Foi doado ás monjas que o occupavam, por D. Izabel\nJuliana de Souza Coutinho, forçada noiva de José de Carvalho, filho do\nMarquez de Pombal. D. Izabel esteve enclausurada no Mosteiro do\nCalvario, por ordem do duro ministro, até se resolver a acceitar a mão\ndo filho. Depois da morte do rei D. José, foi o matrimonio annullado,\nvindo D. Izabel a formar o tronco da casa Palmella pelo casamento com D.\nAlexandre de Souza. (Notas extrahidas dum artigo do erudito antiquario\neborense Sr. José Barata. In <i>Serões</i>, Junho de (1)907)</p>",
+    "<p id=\"s23\">O menino Jesus será obra de Machado de Castro?]</p>",
+    "<h2 id=\"s24\">SEXTILHAS A UM MENINO JESUS D'EVORA</h2>",
+    "<p id=\"s25\"><i>A João Barreira</i></p>",
+    "<p id=\"s26\">«Em Evora vi um menino…<br/>\n\n…Que a dois annos não chegava<br/>\n\n…Era de maravilhar»…<br/>\n</p>",
+    "<p id=\"s27\">Garcia de Rezende. <i>Miscellanea.</i></p>",
+    "<p id=\"s28\">Num convento solitario<br/>\n\nD'Evora, cidade clara,<br/>\n\nClaro celleiro de pão,<br/>\n\nExiste uma imagem rara<br/>\n\nObra dum imaginario<br/>\n\nDos tempos que já lá vão…<br/>\n</p>",
+    "<p id=\"s29\">É um menino Jesus,<br/>\n\nDe bochechinha brunida<br/>\n\nCôr de maçã camoeza,<br/>\n\nMas no seu rosto transluz<br/>\n\nUma expressão dolorida<br/>\n\nQue enche a gente de tristeza…<br/>\n</p>",
+    "<p id=\"s30\">De tantissimas imagens<br/>\n\nNenhuma vi que mais prenda,<br/>\n\nQue maior ternura expanda,<br/>\n\nCom suas calças de renda,<br/>\n\nSeu vestido de ramagens,<br/>\n\n—E corôa posta á banda…<br/>\n</p>",
+    "<p id=\"s31\">Gordo, nedio, bem trajado,<br/>\n\nDeveria ser feliz,<br/>\n\nDeveria estar sorrindo;<br/>\n\nMas o seu olhar maguado,<br/>\n\nTão maguado, tão lindo,<br/>\n\nQue não o é, bem n'o diz…<br/>\n</p>",
+    "<p id=\"s32\">Se não fosse por ser Deus<br/>\n\nE o seu poder infinito<br/>\n\nTer sempre que o demonstrar,<br/>\n\nCá na terra e lá nos ceus,<br/>\n\nEstenderia o beicito<br/>\n\n—E desatava a chorar!…<br/>\n</p>",
+    "<p id=\"s33\">Corre o tempo descuidado,<br/>\n\nPassa uma hora, outra hora,<br/>\n\nAtraz desta outras se vão<br/>\n\nE, quem o vê, encantado,<br/>\n\nSem se poder ir embora<br/>\n\nNuma perpetua attração…<br/>\n</p>",
+    "<p id=\"s34\">Eu entrei com sol a pino.<br/>\n\nPouco depois da chegada<br/>\n\n(Pouco a mim me pareceu)<br/>\n\nDeixei de ver o Menino…<br/>\n\nNão era a vista cançada,<br/>\n\n—Foi a noite que desceu…<br/>\n</p>",
+    "<p id=\"s35\">Mesmo assim lá ficaria<br/>\n\nAbsorto em muda prece<br/>\n\nDe quem mal sabe rezar,<br/>\n\nSe o sacristão não viesse,<br/>\n\nCom rodas de Senhoria,<br/>\n\nDizer-me que ia fechar…<br/>\n</p>",
+    "<p id=\"s36\">Pudesse tel-o trazido<br/>\n\nE não fosse eu rico, apenas<br/>\n\nDe phantasias, d'esp'ranças,<br/>\n\nPunha-o num nicho florido<br/>\n\nPor sobre as camas pequenas<br/>\n\nDum hospital de creanças…<br/>\n</p>",
+    "<p id=\"s37\">Dum hospital modelar<br/>\n\nSustentado por meus bens,<br/>\n\nEntre olaias e roseiras,<br/>\n\nCheio de sol, cheio d'ar,<br/>\n\nE em que as boas enfermeiras<br/>\n\n—Seriam as proprias mães…<br/>\n</p>",
+    "<p id=\"s38\">A mais ampla enfermaria<br/>\n\nDesse escolhido local<br/>\n\nDe bondade e soffrimento<br/>\n\n—Era o fundo natural<br/>\n\nDa funda melancolia<br/>\n\nDo Menino do convento…<br/>\n</p>",
+    "<h2 id=\"s39\">BALLADA DA NEVE</h2>",
+    "<p id=\"s40\">Il pleure dans mon coeur<br/>\n\nComme il pleut sur la ville.<br/>\n</p>",
+    "<p id=\"s41\">Verlaine</p>",
+    "<p id=\"s42\"><i>A Vicente Arnoso</i></p>",
+    "<p id=\"s43\">Batem leve, levemente<br/>\n\nComo quem chama por mim…<br/>\n\nSerá chuva? Será gente?<br/>\n\nGente não é certamente<br/>\n\nE a chuva não bate assim…<br/>\n</p>",
+    "<p id=\"s44\">É talvez a ventania;<br/>\n\nMas ha pouco, ha poucochinho,<br/>\n\nNem uma agulha bolia<br/>\n\nNa quieta melancolia<br/>\n\nDos pinheiros do caminho…<br/>\n</p>",
+    "<p id=\"s45\">Quem bate assim levemente<br/>\n\nCom tão estranha leveza<br/>\n\nQue mal se ouve, mal se sente?…<br/>\n\nNão é chuva, nem é gente,<br/>\n\nNem é vento com certeza.<br/>\n</p>",
+    "<p id=\"s46\">Fui ver. A neve cahia<br/>\n\nDo azul cinzento do ceu<br/>\n\nBranca e leve, branca e fria…<br/>\n\n—Ha quanto tempo a não via!<br/>\n\nE que saudades, Deus meu!<br/>\n</p>",
+    "<p id=\"s47\">Olho-a atravez da vidraça.<br/>\n\nPoz tudo da côr do linho.<br/>\n\nPassa gente e quando passa<br/>\n\nOs passos imprime e traça<br/>\n\nNa brancura do caminho…<br/>\n</p>",
+    "<p id=\"s48\">Fico olhando esses signaes<br/>\n\nDa pobre gente que avança<br/>\n\nE noto, por entre os mais,<br/>\n\nOs traços miniaturais<br/>\n\nDuns pézitos de creança…<br/>\n</p>",
+    "<p id=\"s49\">E descalcinhos, doridos…<br/>\n\nA neve deixa inda vel-os<br/>\n\nPrimeiro bem definidos,<br/>\n\n—Depois em sulcos compridos,<br/>\n\nPorque não podia erguel-os!…<br/>\n</p>",
+    "<p id=\"s50\">Que quem já é peccador<br/>\n\nSoffra tormentos, emfim!<br/>\n\nMas as creanças, Senhor,<br/>\n\nPorque lhes daes tanta dôr?!…<br/>\n\nPorque padecem assim?!…<br/>\n</p>",
+    "<p id=\"s51\">E uma infinita tristeza<br/>\n\nUma funda turbação<br/>\n\nEntra em mim, fica em mim prêsa.<br/>\n\nCae neve na natureza…<br/>\n\n—E cae no meu coração.<br/>\n</p>",
+    "<h2 id=\"s52\">TOADA PARA AS MÃES ACALENTAREM OS FILHOS</h2>",
+    "<p id=\"s53\"><i>A Bertha Cayolla Gil Vianna</i>, minha sobrinha</p>",
+    "<p id=\"s54\">Oh Desgraça! vae-te embora,<br/>\n\nQue esta linda criancinha<br/>\n\nAndou no meu ventre e agora<br/>\n\nTrago-a nos braços. É minha!…<br/>\n</p>",
+    "<p id=\"s55\">Do berço, segue-me os passos;<br/>\n\nOnde eu vou, seus olhos vão…<br/>\n\nE quando a aperto nos braços<br/>\n\n—Abraço o meu coração.<br/>\n</p>",
+    "<p id=\"s56\">Quando o seu chôro receio,<br/>\n\nEmbalo-a, faço que acceite<br/>\n\nA alegria do meu seio<br/>\n\nNa brancura do meu leite…<br/>\n</p>",
+    "<p id=\"s57\">E quando assim não descança,<br/>\n\nQue tristezas me consomem!<br/>\n\n—Mas antes chore em creança<br/>\n\nQue depois, quando fôr homem…<br/>\n</p>",
+    "<p id=\"s58\">Se ao dal-o ao mundo soffri<br/>\n\nTormentos, ancias mortaes,<br/>\n\nDesgraça, vae-te d'aqui,<br/>\n\nO que pretendes tu mais?!<br/>\n</p>",
+    "<p id=\"s59\">Bate as azas, mas ao voares,<br/>\n\nNão me apagues esta estrella.<br/>\n\nSe alguem d'aqui precisares,<br/>\n\n—Aqui me tens, em vez della!<br/>\n</p>",
+    "<p id=\"s60\">Tocam ás ave-marias.<br/>\n\nFoi-se o sol. Não vem a lua.<br/>\n\nLuzinha que me allumias,<br/>\n\nQue sorte será a tua?…<br/>\n</p>",
+    "<p id=\"s61\">Riquezas tenhas tão grandes,<br/>\n\nE tal bondade tambem,<br/>\n\nQue ao redor d'onde tu andes<br/>\n\nNão fique pobre ninguem.<br/>\n</p>",
+    "<p id=\"s62\">Que a todos chegue a ventura:<br/>\n\nToda a bocca tenha pão,<br/>\n\nToda a nudez cobertura,<br/>\n\nToda a dôr, consolação…<br/>\n</p>",
+    "<p id=\"s63\">Mas se o oiro é mau caminho,<br/>\n\n—Antes tu venhas a ser<br/>\n\nO pobre mais pobrezinho<br/>\n\nDe quantos pobres houver.<br/>\n</p>",
+    "<p id=\"s64\">Iremos por esses montes<br/>\n\nAltos e azues, como os céus…<br/>\n\nQue onde ha fructos e onde ha fontes,<br/>\n\n—Está a meza de Deus!<br/>\n</p>",
+    "<p id=\"s65\">E, quando a neve cahir<br/>\n\nE as seivas adormecerem,<br/>\n\nIremos então pedir…<br/>\n\n(Acceitar o que nos derem!)<br/>\n</p>",
+    "<p id=\"s66\">Andaremos á mercê<br/>\n\nDos genios bons, e dos falsos,<br/>\n\nLeguas e leguas a pé,<br/>\n\nRotinhos, magros, descalços…<br/>\n</p>",
+    "<p id=\"s67\">E onde houver urzes e tojos,<br/>\n\nPedras que rasgam a pelle,<br/>\n\nPorei o corpo de rôjos<br/>\n\n—Passarás por cima delle!<br/>\n</p>",
+    "<p id=\"s68\">Dorme, dorme, meu menino,<br/>\n\nFoi-se o sol. Nasceu a lua.<br/>\n\nQual será o teu destino?<br/>\n\nQue sorte será a tua?…<br/>\n</p>",
+    "<p id=\"s69\">Se um crime tens de fazer,<br/>\n\nAntes fique vago um throno,<br/>\n\nAntes um palacio a arder,<br/>\n\n—Do que uma enxada sem dono…<br/>\n</p>",
+    "<p id=\"s70\">Se, porém, no teu destino,<br/>\n\nHa tão cruentos signaes,<br/>\n\nDorme, dorme, meu menino,<br/>\n\n—Não tornes a acordar mais!<br/>\n</p>",
+    "<h2 id=\"s71\">O NOSSO LAR</h2>",
+    "<p id=\"s72\"><i>A Antonio Arroyo</i></p>",
+    "<p id=\"s73\">«Sonhar a vida é apenas entretel-a.<br/>\n\nPartamos della para nós, senão<br/>\n\nLá vae o coração para uma estrella<br/>\n\nE fica a gente sem o coração!»<br/>\n</p>",
+    "<p id=\"s74\"><i>GUEDES TEIXEIRA</i>. <i>Esperança Nossa</i></p>",
+    "<p id=\"s75\">Quem vir—como eu os vejo—decorrer<br/>\n\nAnnos e annos duma vida rasa<br/>\n\nEm miseraveis quartos d'aluguer,<br/>\n</p>",
+    "<p id=\"s76\">Frios no inverno e no estío em braza,<br/>\n\n—A um amôr sonhado de mulher<br/>\n\nAllía sempre o sonho duma casa…<br/>\n</p>",
+    "<p id=\"s77\">O aspecto duma casa raro mente,<br/>\n\nA côr, as linhas duma frontaria<br/>\n\nDão logo a perceber nitidamente,<br/>\n</p>",
+    "<p id=\"s78\">Melhor do que um vizinho o contaria,<br/>\n\nO genio e a indole da gente<br/>\n\nQue nella tem o lar, a moradia.<br/>\n</p>",
+    "<p id=\"s79\">Vejam esses <i>cottages</i> tanto em moda<br/>\n\nEntre os inglezes e os capitalistas,<br/>\n\nCom grades no jardim, a toda a roda…<br/>\n</p>",
+    "<p id=\"s80\">Impenetraveis ás alheias vistas…<br/>\n\nNão abrem nunca uma janella toda…<br/>\n\nSão mudos, graves, individualistas.<br/>\n</p>",
+    "<p id=\"s81\">E aquelles caixotões de pedra e cal<br/>\n\nQue surgem ao formar-se um bairro novo,<br/>\n\nNo constante engordar da Capital,<br/>\n</p>",
+    "<p id=\"s82\">(O que eu, aliás, muito aprecio e louvo…)<br/>\n\n—Não mostram bem, com o seu ar banal,<br/>\n\nA falta de caracter deste povo?<br/>\n</p>",
+    "<p id=\"s83\">Quando uma santa e pobre rapariga,<br/>\n\nEm cujo olhar se abranda o meu soffrer<br/>\n\nE a cujo coração o meu se liga,<br/>\n</p>",
+    "<p id=\"s84\">Puder chegar a ser minha mulher,<br/>\n\nEu quero então que a nossa casa diga<br/>\n\nBondade e alegria de viver.<br/>\n</p>",
+    "<p id=\"s85\">Terá um só andar. Grandes alturas<br/>\n\nCausam vertigens, trazem ambições.<br/>\n\nOs sonhos de riqueza e d'aventuras<br/>\n</p>",
+    "<p id=\"s86\">Enchem as almas de desillusões.<br/>\n\nA f'licidade vem ás creaturas<br/>\n\nDa pacificação dos corações.<br/>\n</p>",
+    "<p id=\"s87\">As portas sem degraus. Que sejam rentes<br/>\n\nDa terra. Portas largas e rasgadas,<br/>\n\nConvidativas, francas, attrahentes;<br/>\n</p>",
+    "<p id=\"s88\">Ao rez da terra, para as aleijadas\ne os tropegos velhinhos indigentes\nSe não cançarem a subir escadas…</p>",
+    "<p id=\"s89\">Amplas janellas para a natureza.<br/>\n\nQue o sol na sua clara irradiação<br/>\n\nDissipe atravez dellas a tristeza;<br/>\n</p>",
+    "<p id=\"s90\">Amplas—e baixas. Quem precise pão,<br/>\n\nE o vir da rua sobre a nossa meza,<br/>\n\nQue estenda o braço, que lhe lance a mão…<br/>\n</p>",
+    "<p id=\"s91\">Ao lado um horto e um jardim fragrante,<br/>\n\nSem grades aguçadas para o céu.<br/>\n\nA grade é agressiva, hostilisante,<br/>\n</p>",
+    "<p id=\"s92\">E sempre a impressão cruel me deu<br/>\n\nDum dono que bradasse ao caminhante:<br/>\n\n—Tudo isto aqui é meu, sómente meu…<br/>\n</p>",
+    "<p id=\"s93\">Sem gradeamento. Um murosito apenas<br/>\n\nRevestido de rosas de toucar,<br/>\n\nDe ariolas, de glicinias, de verbenas.<br/>\n</p>",
+    "<p id=\"s94\">Muro d'onde os que forem a passar<br/>\n\nVejam lilazes, cravos, assucenas…<br/>\n\n—E a paz, a doce paz do nosso lar.<br/>\n</p>",
+    "<h2 id=\"s95\">O QUE O FOGO POUPOU DUM POEMETO QUEIMADO</h2>",
+    "<p id=\"s96\"><i>Ao Conego Manuel do Nascimento Simão</i></p>",
+    "<h4 id=\"s97\">I</h4>",
+    "<p id=\"s98\">Escrevo em testamento este poema<br/>\n\nQue elle tenha, na angustia com que o ligo,<br/>\n\nO brilho rutilante duma gemma<br/>\n\nAchada nos farrapos dum mendigo…<br/>\n</p>",
+    "<p id=\"s99\">Ao vesperal crepusculo da vida<br/>\n\nE sob o olhar da morte é que o componho;<br/>\n\nErguendo assim, por minha despedida,<br/>\n\nO ultimo escalão dum alto sonho.<br/>\n</p>",
+    "<p id=\"s100\">Nesse degrau que d'entre os soes dispersos<br/>\n\nHade attingir a cúpula dos céus,<br/>\n\nDirei ao mundo os derradeiros versos,<br/>\n\nPorei o coração nas mãos de Deus!<br/>\n</p>",
+    "<p id=\"s101\">E as mãos de Deus que os astros têm guiado<br/>\n\nComo se leve pluma cada um fôra,<br/>\n\nHão de o sentir pesar, sollicitado<br/>\n\nPelo logar da terra onde ella móra…<br/>\n</p>",
+    "<h4 id=\"s102\">II</h4>",
+    "<p id=\"s103\">…Sei lá pintar!<br/>\n\nSe eu soubesse pintar, era pintor.<br/>\n</p>",
+    "<p id=\"s104\"><i>Guedes Teixeira</i></p>",
+    "<p id=\"s105\">Na mais alta cidade portuguêsa<br/>\n\nNasceu, para abrandar meu fundo mal,<br/>\n\nA mais santa, a mais cheia de pureza<br/>\n\nDas moças deste lindo Portugal.<br/>\n</p>",
+    "<p id=\"s106\">Os seus olhos são tristes e suggerem<br/>\n\nTodo um passado de resignação.<br/>\n\nSão tristes, certamente por não verem<br/>\n\nO rosto incomparavel onde estão…<br/>\n</p>",
+    "<p id=\"s107\">A voz é clara como as assucenas<br/>\n\nE dolorida, candida, modesta.<br/>\n\nÉ dolorida, porque sente penas<br/>\n\nD'abandonar a sua bocca honesta…<br/>\n</p>",
+    "<p id=\"s108\">O riso, que é em nótulas delidas<br/>\n\nVibra em seus labios tão rapidamente<br/>\n\nComo um beijo d'amor, ás escondidas,<br/>\n\nNa curva duma estrada em que vem gente…<br/>\n</p>",
+    "<p id=\"s109\">A mão della, uma vez, poisou na minha;<br/>\n\nPareceu-me ao sentir-lhe a commoção,<br/>\n\nQue era o seu proprio coração que eu tinha<br/>\n\nA palpitar dentro da minha mão…<br/>\n</p>",
+    "<p id=\"s110\">Se passa, ás tardes, e de traz cahindo,<br/>\n\nO sol abraza os longes da paizagem,<br/>\n\nA sombra que em sua frente vae seguindo<br/>\n\nÉ a luz—a abrir-se, p'ra lhe dar passagem…<br/>\n</p>",
+    "<p id=\"s111\">Se passa, acalma os corações maguados<br/>\n\nComo outr'ora as parabolas de Christo<br/>\n\nAcalmavam a dôr aos desgraçados.<br/>\n\nAcalma os corações?! Não… não é isto.<br/>\n</p>",
+    "<p id=\"s112\">As estrophes d'amor, a quem o sinta,<br/>\n\nDão um trabalho cheio de tormento;<br/>\n\nO tenebroso liquido da tinta<br/>\n\nApaga, rouba a côr ao sentimento.<br/>\n</p>",
+    "<p id=\"s113\">Quiz celebrar dum modo original<br/>\n\nAs finas graças do seu corpo. Errei-as.<br/>\n\nOh Fórma! És como um fato d'hospital.<br/>\n\nPalavras! Sois a nevoa das ideias…<br/>\n</p>",
+    "<h2 id=\"s114\">MELODIA CONFIDENCIAL</h2>",
+    "<p id=\"s115\">(De Albert Samain)</p>",
+    "<h5 id=\"s116\"> <i>A L.C.</i></h5>",
+    "<p id=\"s117\">      Num andamento<br/>\n\n      Discreto, lento,<br/>\n\nMal se ouve o pêndulo lavrado e antigo.<br/>\n</p>",
+    "<p id=\"s118\">      Vamos vogando<br/>\n\n      No lago brando<br/>\n\nE sem limites do silencio amigo…<br/>\n</p>",
+    "<p id=\"s119\">      O ultimo e cavo<br/>\n\n      Accorde do cravo<br/>\n\nFicou vibrando exclamativamente.<br/>\n</p>",
+    "<p id=\"s120\">      E, em espiral<br/>\n\n      Ascencional,<br/>\n\nCingiu-nos num abraço enlanguescente.<br/>\n</p>",
+    "<p id=\"s121\">      Na alcatifa macia<br/>\n\n      Entrou na agonia<br/>\n\nUma rosa sedenta e abandonada,<br/>\n</p>",
+    "<p id=\"s122\">      E a ambos nos invade<br/>\n\n      A mistica vontade<br/>\n\nD'entrar na morte, no não ser, no nada…<br/>\n</p>",
+    "<p id=\"s123\">      Com seu docel vermelho<br/>\n\n      Forrado d'oiro velho,<br/>\n\nQue evoca velhas eras d'esplendor,<br/>\n</p>",
+    "<p id=\"s124\">      O leito pesado,<br/>\n\n      Como um deus concentrado,<br/>\n\nRemembra obscuramente o nosso amor…<br/>\n</p>",
+    "<p id=\"s125\">      Na atmosphera morna<br/>\n\n      O teu corpo entorna<br/>\n\nUm perfume subtil, sensual, complexo,<br/>\n</p>",
+    "<p id=\"s126\">      Aroma inapagavel,<br/>\n\n      Philtro informulavel<br/>\n\nGerado á chama clara do teu sexo.<br/>\n</p>",
+    "<p id=\"s127\">      Teus olhos silentes<br/>\n\n      E transparentes<br/>\n\nTeem, no fundo, verdes melancolicos,<br/>\n</p>",
+    "<p id=\"s128\">      E as brazas do fogão,<br/>\n\n      Já quasi extinctas, dão<br/>\n\nClarões hypnotisantes e symbolicos…<br/>\n</p>",
+    "<p id=\"s129\">      Amêmo-nos assim<br/>\n\n      Com um amor sem fim,<br/>\n\nVerdadeiro na carne e nas ideias;<br/>\n</p>",
+    "<p id=\"s130\">      P'los dedos enlaçados<br/>\n\n      Sejamos penetrados<br/>\n\nD'amor, até ás mais miudinhas veias.<br/>\n</p>",
+    "<p id=\"s131\">      Em extasis intensos<br/>\n\n      Quedemo-nos suspensos<br/>\n\nPor sobre a terra ironica e brutal<br/>\n</p>",
+    "<p id=\"s132\">      Sem nada saber,<br/>\n\n      Sem nada ver,<br/>\n\n—Numa vida isolada e musical…<br/>\n</p>",
+    "<p id=\"s133\">      Não fales. Não?<br/>\n\n      Ou se o fizer's, então<br/>\n\nQue seja de vagar, muito baixinho,<br/>\n</p>",
+    "<p id=\"s134\">      Numa toada, leve<br/>\n\n      Como o halito breve<br/>\n\nDuns labios d'anjo numa pel' d'arminho…<br/>\n</p>",
+    "<h2 id=\"s135\">O PASSEIO DE SANTO ANTONIO</h2>",
+    "<p id=\"s136\"><i>A Columbano</i></p>",
+    "<p id=\"s137\">     La fleur des traditions nationales est flétrie. Mais libre a tous\n     de puiser, dans l'herbier cosmopolite des legendes, les admirables\n     pretextes à fiction qu'il recèle.</p>",
+    "<p id=\"s138\">    (<i>Litterature à Tout á L'Heure</i>.)</p>",
+    "<p id=\"s139\">Sahira Santo Antonio do convento,<br/>\n\nA dar o seu passeio costumado<br/>\n\nE a decorar, num tom rezado e lento,<br/>\n\nUm candido sermão sobre o peccado.<br/>\n</p>",
+    "<p id=\"s140\">Andando, andando sempre, repetia<br/>\n\nO divino sermão piedoso e brando,<br/>\n\nE nem notou que a tarde esmorecia,<br/>\n\nQue vinha a noite placida baixando…<br/>\n</p>",
+    "<p id=\"s141\">E andando, andando, viu-se num outeiro,<br/>\n\nCom arvores e casas espalhadas,<br/>\n\nQue ficava distante do mosteiro<br/>\n\nUma legua das fartas, das puxadas.<br/>\n</p>",
+    "<p id=\"s142\">Surprehendido por se vêr tão longe,<br/>\n\nE fraco por haver andado tanto,<br/>\n\nSentou-se a descançar o bom do monge,<br/>\n\nCom a resignação de quem é santo…<br/>\n</p>",
+    "<p id=\"s143\">O luar, um luar clarissimo nasceu.<br/>\n\nNum raio dessa linda claridade<br/>\n\nO Menino Jesus baixou do céu,<br/>\n\nPoz-se a brincar com o capuz do frade.<br/>\n</p>",
+    "<p id=\"s144\">Perto, uma bica d'agua murmurante<br/>\n\nJuntava o seu murmurio ao dos pinhaes.<br/>\n\nOs rouxinoes ouviam-se distante.<br/>\n\nO luar, mais alto, illuminava mais.<br/>\n</p>",
+    "<p id=\"s145\">De braço dado, para a fonte, vinha<br/>\n\nUm par de noivos todo satisfeito.<br/>\n\nElla trazia ao hombro a cantarinha,<br/>\n\nElle trazia… o coração no peito.<br/>\n</p>",
+    "<p id=\"s146\">Sem suspeitarem de que alguem os visse,<br/>\n\nTrocaram beijos ao luar tranquillo.<br/>\n\nO menino, porém, ouviu e disse:<br/>\n\n—Oh Frei Antonio, o que foi aquillo?…<br/>\n</p>",
+    "<p id=\"s147\">O santo, erguendo a manga de burel<br/>\n\nPara tapar o noivo e a namorada,<br/>\n\nMentiu numa voz doce como o mel:<br/>\n\n—Não sei que fosse. Eu cá não ouvi nada…<br/>\n</p>",
+    "<p id=\"s148\">Uma risada limpida, sonora,<br/>\n\nVibrou com timbres d'oiro no caminho.<br/>\n\n—Ouviste, Frei Antonio? Ouviste agora?<br/>\n\n—Ouvi, Senhor, ouvi. É um passarinho…<br/>\n</p>",
+    "<p id=\"s149\">—Tu não estás com a cabeça boa…<br/>\n\nUm passarinho a cantar assim!…<br/>\n\nE o pobre Santo Antonio de Lisboa<br/>\n\nCalou-se embaraçado, mas por fim,<br/>\n</p>",
+    "<p id=\"s150\">Córado como as véstes dos cardeaes,<br/>\n\nAchou esta sahida redemptora:<br/>\n\n—Se o Menino Jesus pregunta mais,<br/>\n\n…Queixo-me á sua mãe, Nossa Senhora!<br/>\n</p>",
+    "<p id=\"s151\">Voltando-lhe a carinha contra a luz<br/>\n\nE contra aquelle amôr sem casamento,<br/>\n\nPegou-lhe ao collo e acrescentou: Jesus,<br/>\n\nSão horas…<br/>\n\n      —E abalaram p'r'ó convento.<br/>\n</p>",
+    "<h2 id=\"s152\">UM GRÃO DE INCENSO</h2>",
+    "<p id=\"s153\"><i>A Lourenço Cayolla</i></p>",
+    "<p id=\"s154\">Entraste com ar cançado<br/>\n\nNuma egreja fria e triste.<br/>\n\nAjoelhei-me ao teu lado<br/>\n\n—E nem ao menos me viste…<br/>\n</p>",
+    "<p id=\"s155\">Ficaste a rezar alli,<br/>\n\nNaquella immensa tristeza.<br/>\n\nRezei tambem, mas a ti,<br/>\n\n—Que aos anjos tambem se reza…<br/>\n</p>",
+    "<p id=\"s156\">Ficaste a rezar até<br/>\n\nManhã dentro, manhã alta.<br/>\n\nComo é que tens tanta fé<br/>\n\n—E a caridade te falta?…<br/>\n</p>",
+    "<h2 id=\"s157\">A MÁSCARA</h2>",
+    "<p id=\"s158\"><i>A Santos Tavares</i></p>",
+    "<p id=\"s159\">Por acaso, parou na minha frente,<br/>\n\nDe <i>loup</i> e dóminó de seda negra,<br/>\n\nUma mulher d'olhar resplandecente<br/>\n\nE mento breve de figura grega.<br/>\n</p>",
+    "<p id=\"s160\">Tomei-lhe as mãos esguias entre as minhas…</p>",
+    "<p id=\"s161\">E os seus olhos doirados reluziram<br/>\n\nComo os punhaes ao sol, quando se tiram,<br/>\n\nAguçados e frios, das bainhas.<br/>\n</p>",
+    "<p id=\"s162\">—Máscara, quem és tu?</p>",
+    "<p id=\"s163\">—E tu quem és?…</p>",
+    "<p id=\"s164\">—Um homem que te viu e te deseja…</p>",
+    "<p id=\"s165\">E um riso vago, de desdem talvez,<br/>\n\nFloriu na sua bocca de cereja.<br/>\n</p>",
+    "<p id=\"s166\">Ergui-lhe as mãos asceticas. Beijei-as.</p>",
+    "<p id=\"s167\">Em vibrações entrecortadas, sêccas,<br/>\n\nTiniam taças irisadas, cheias.<br/>\n\nE uma phrase d'amôr, toda em colcheias,<br/>\n\nVibrava nas arcadas das rebecas.<br/>\n</p>",
+    "<p id=\"s168\">Levei-a para o vão duma janella.<br/>\n\n—Máscara, quem és tu?<br/>\n</p>",
+    "<p id=\"s169\">—Para que insistes?…</p>",
+    "<p id=\"s170\">Outro riso subiu da bocca della<br/>\n\nAos olhos enigmaticos e tristes.<br/>\n</p>",
+    "<p id=\"s171\">E descobriu a face. No capuz<br/>\n\nEmoldurou-se um rosto lindo e sério.<br/>\n</p>",
+    "<p id=\"s172\">Que differente porém do que eu supuz!</p>",
+    "<p id=\"s173\">A gente nunca deve entrar com luz<br/>\n\nNos divinos recantos do misterio…<br/>\n</p>",
+    "<h2 id=\"s174\">IN PROMPTUM PASTORAL</h2>",
+    "<p id=\"s175\"><i>A Amadeu de Freitas</i></p>",
+    "<p id=\"s176\">«Muito vence quem se vence<br/>\n\nMuito diz quem não diz tudo,<br/>\n\nPorque a um discreto pertence<br/>\n\nA tempo fazer-se mudo.»<br/>\n</p>",
+    "<p id=\"s177\">(<i>Copla do Infante D. Luiz</i>.)</p>",
+    "<p id=\"s178\">Sob este céu creador<br/>\n\nDe manhã vergiliana,<br/>\n\nApetece ser pastor<br/>\n\nE tocar frauta de cana;<br/>\n</p>",
+    "<p id=\"s179\">Não, pastor d'autos d'amor,<br/>\n\nD'eclogas frias e velhas,<br/>\n\nMas verdadeiro pastor<br/>\n\nDe verdadeiras ovelhas…<br/>\n</p>",
+    "<p id=\"s180\">Não conhecer o talento<br/>\n\nNem nada do que se ensina.<br/>\n\nEsta dôr do entendimento<br/>\n\nÉ peor do que se imagina…<br/>\n</p>",
+    "<p id=\"s181\">Guiar o meu coração<br/>\n\nNum ingenuo christianismo.<br/>\n\nEsta civilisação<br/>\n\nÉ cheia de pessimismo…<br/>\n</p>",
+    "<p id=\"s182\">Comer pão negro, pão duro,<br/>\n\nBeber o leite das peáras.<br/>\n\nPão de centeio é escuro,<br/>\n\n—Mas põe as almas ás claras…<br/>\n</p>",
+    "<p id=\"s183\">Amar alguma pastora<br/>\n\nCom palavras e com obras.<br/>\n\nEstas senhoras d'agora<br/>\n\nSão mais falsas do que as cóbras…<br/>\n</p>",
+    "<p id=\"s184\">E vêr crear com carinho,<br/>\n\nCom cuidados infinitos,<br/>\n\nÁ companheira, um filhinho…<br/>\n\nE ás ovelhas, borreguitos…<br/>\n</p>",
+    "<h2 id=\"s185\">MEDITAÇÕES SOBRE THEMAS DO ECCLESIASTES</h2>",
+    "<h4 id=\"s186\">I</h4>",
+    "<p id=\"s187\"><i>A Celestino Steffanina</i></p>",
+    "<p id=\"s188\">     Vaidade de vaidades, disse o Ecclesiastes: vaidade de vaidades, e\n     tudo vaidade.</p>",
+    "<p id=\"s189\">    (<i>Capit. I, v. 1</i>).</p>",
+    "<p id=\"s190\">Semeador de iniquidades,<br/>\n\nPorque é que mandas sobre os teus eguaes?!<br/>\n\nO mando o que é? <i>Vaidade de vaidades</i>,<br/>\n\nFumo que ao desfazer-se engrossa mais…<br/>\n</p>",
+    "<p id=\"s191\">Oh minha vista o que é que foi que viste<br/>\n\nCá neste mundo impiedoso e rudo?<br/>\n</p>",
+    "<p id=\"s192\"><i>Que só a vaidade existe</i>\n—Em todos nós, e em tudo!…</p>",
+    "<h4 id=\"s193\">II</h4>",
+    "<p id=\"s194\"><i>A Israel Anahory</i></p>",
+    "<p id=\"s195\">     Todas as coisas são difficeis; o homem não as póde explicar com\n     palavras. Os olhos não se fartam de vêr nem o ouvido se enche de\n     escutar.</p>",
+    "<p id=\"s196\">    (<i>Capit. I, v. 8</i>).</p>",
+    "<p id=\"s197\">Palavras são palavras… Nada dizem.<br/>\n\nTeias d'aranha que jámais impedem<br/>\n\nQue as ideias se escapem e deslizem…<br/>\n</p>",
+    "<p id=\"s198\">Nescios os homens são quando procedem<br/>\n\nComo quem a verdade sempre traja<br/>\n\nE nunca della se encontrou despido…<br/>\n</p>",
+    "<p id=\"s199\">Difficil é… o que mais simples haja<br/>\n\n—Quanto mais o que fôr mais escondido!…<br/>\n</p>",
+    "<p id=\"s200\">Para que uma verdade vá julgar,<br/>\n\nPara que um sentimento vá sentir,<br/>\n\nOlhos: não vos canceis nunca d'olhar<br/>\n\nE vós, ouvidos, não deixeis d'ouvir.<br/>\n</p>",
+    "<p id=\"s201\">      Mas por fim<br/>\n\n      Nem assim…<br/>\n</p>",
+    "<p id=\"s202\">O mais profundo pensamento<br/>\n\nÉ sempre insubsistente e aerio,<br/>\n\nPor que a todo o momento<br/>\n\n—Se perde no misterio…<br/>\n</p>",
+    "<h4 id=\"s203\">III</h4>",
+    "<p id=\"s204\"><i>A José Barbosa</i></p>",
+    "<p id=\"s205\">     Que é o que foi? É o mesmo que hade ser. Que é o que se fez? É o<br/>\n\n     mesmo que o que se hade fazer.<br/>\n</p>",
+    "<p id=\"s206\">  Que é o que foi?<br/>\n\n  —O mesmo que hade ser…<br/>\n</p>",
+    "<p id=\"s207\">A vida é como o passo egual dum boi<br/>\n\nQue vem dos campos ao anoitecer;<br/>\n\nCom o seu lento e resignado aspeito,<br/>\n\nAndou um passo, e logo um outro dá.<br/>\n</p>",
+    "<p id=\"s208\">  <i>Tudo quanto foi feito<br/>\n\n  De novo se fará</i>…<br/>\n</p>",
+    "<h4 id=\"s209\">IV</h4>",
+    "<p id=\"s210\"><i>A Ladislau Patricio</i></p>",
+    "<p id=\"s211\">     Os olhos do sabio estão na sua cabeça: o insensato anda em trevas:\n     e aprendi que era uma e mesma a morte dum e doutro.</p>",
+    "<p id=\"s212\">    (<i>Capit. II, v. 14</i>)</p>",
+    "<p id=\"s213\">O sabio tem os olhos da razão<br/>\n\nAlém desses que tu na fronte levas,<br/>\n\nOh nescio que sem guia e sem bordão<br/>\n\nVaes pela vida a caminhar nas trevas…<br/>\n</p>",
+    "<p id=\"s214\">      (<i>E d'ahi? E depois?<br/>\n\n      Se surge um incidente,<br/>\n\n      Fere indistinctamente<br/>\n\nOu ambos elles, ou qualquer dos dois</i>…)<br/>\n</p>",
+    "<h4 id=\"s215\">V</h4>",
+    "<p id=\"s216\"><i>A Adelaide Gil, minha irmã</i></p>",
+    "<p id=\"s217\">     Todas as coisas caminham a um logar: de terra foram feitas e em\n     terra se hão de tornar do mesmo modo.</p>",
+    "<p id=\"s218\">    (<i>Capit. III, v. 3</i>).</p>",
+    "<p id=\"s219\">Mas o que é, afinal, a perfeição?<br/>\n\nComo é que tudo, oh sabios, evolue<br/>\n\n<i>Se as coisas todas caminhando vão<br/>\n\nPara um egual e unico logar,<br/>\n\n  Se o pó que as constitue<br/>\n\n  Em pó se hade tornar</i>?<br/>\n</p>",
+    "<h4 id=\"s220\">VI</h4>",
+    "<p id=\"s221\"><i>A Eduardo Graça</i></p>",
+    "<p id=\"s222\">     Todas as coisas teem seu tempo e todas ellas passam debaixo do céu\n     segundo o termo que a cada uma foi prescripto.</p>",
+    "<p id=\"s223\">    (<i>Capit. III, v. 2</i>).</p>",
+    "<p id=\"s224\">Socega, coração attribulado,<br/>\n\nDe toda a dôr se apaga todo o traço.<br/>\n\nPois quanto ao mundo vem, traz já marcado<br/>\n\n<i>O seu tempo e tambem o seu espaço</i>…<br/>\n</p>",
+    "<p id=\"s225\">  E queira Deus, coração,<br/>\n\n  Que esta hora de anciedade<br/>\n\n  E de pranto e d'afflicção<br/>\n\n  —Nunca te cause saudade!…<br/>\n</p>",
+    "<h2 id=\"s226\">A CANÇÃO DAS PERDIDAS</h2>",
+    "<p id=\"s227\"><i>A Vianna da Motta</i></p>",
+    "<h4 id=\"s228\">I</h4>",
+    "<p id=\"s229\">Quem por amôr se perdeu<br/>\n\nNão chore, não tenha pena.<br/>\n\nUma das santas do céu<br/>\n\n—É Maria Magdalena…<br/>\n</p>",
+    "<h4 id=\"s230\">II</h4>",
+    "<p id=\"s231\">Minha mãe foi o que eu sou.<br/>\n\nEu sou o que tantas são.<br/>\n\nQue triste herança te dou,<br/>\n\nFilha do meu coração!<br/>\n</p>",
+    "<h4 id=\"s232\">III</h4>",
+    "<p id=\"s233\">Meu pae foi para o degredo<br/>\n\nEra eu inda pequena.<br/>\n\nSe não morresse tão cedo,<br/>\n\nMorria agora—de pena…<br/>\n</p>",
+    "<h4 id=\"s234\">IV</h4>",
+    "<p id=\"s235\">E ha no mundo quem afronte<br/>\n\nUma mulher quando cae!<br/>\n\nNasce agua limpa na fonte,<br/>\n\nQuem a suja é quem lá vae…<br/>\n</p>",
+    "<h4 id=\"s236\">V</h4>",
+    "<p id=\"s237\">Aquelle que me roubou<br/>\n\nA virtude de donzella<br/>\n\nSe outra honra lhe não dou,<br/>\n\n—É porque só tive aquella!…<br/>\n</p>",
+    "<h4 id=\"s238\">VI</h4>",
+    "<p id=\"s239\">Nós temos o mesmo fado,<br/>\n\nOh fonte d'agua cantante,<br/>\n\nQuem te quer, pára um boccado.<br/>\n\nQuem não quer, pássa adeante…<br/>\n</p>",
+    "<h4 id=\"s240\">VII</h4>",
+    "<p id=\"s241\">O meu amôr, por amal-o,<br/>\n\nPoz-me o peito numa chaga:<br/>\n\nDeu-me facadas. Deixal-o.<br/>\n\nMas ao menos não me paga!<br/>\n</p>",
+    "<h4 id=\"s242\">VIII</h4>",
+    "<p id=\"s243\">Nem toda a agua do mar<br/>\n\nPor estes olhos chorada<br/>\n\nDaria bem a mostrar<br/>\n\nO que eu sou de desgraçada!<br/>\n</p>",
+    "<h4 id=\"s244\">IX</h4>",
+    "<p id=\"s245\">Como querem vêr contente<br/>\n\nEste paiz desgraçado,<br/>\n\nSe dão só livros á gente<br/>\n\nNas escolas do peccado…<br/>\n</p>",
+    "<h4 id=\"s246\">X</h4>",
+    "<p id=\"s247\">Dormia o meu coração<br/>\n\nCançado de fingimento.<br/>\n\nBateste-me, e vae então<br/>\n\nAcordou nesse momento.<br/>\n</p>",
+    "<h4 id=\"s248\">XI</h4>",
+    "<p id=\"s249\">Se aquillo que a gente sente,<br/>\n\nCá dentro, tivesse vóz,<br/>\n\nMuita gente… toda a gente<br/>\n\nTeria pena de nós!<br/>\n</p>",
+    "<h2 id=\"s250\">CARTA A UM RAPAZ SENTIMENTAL</h2>",
+    "<p id=\"s251\">«Um mover d'olhos brando e piedoso<br/>\n\nSem vêr de quê; um riso brando e honesto<br/>\n\nQuasi forçado; um doce e humilde gesto<br/>\n\nDe qualquer alegria duvidoso<br/>\n</p>",
+    "<p id=\"s252\">       *       *       *       *       *</p>",
+    "<p id=\"s253\">Um encolhido ousar; uma brandura,<br/>\n\nUm medo sem ter culpa; um ar sereno,<br/>\n\nUm longo e obediente soffrimento.<br/>\n</p>",
+    "<p id=\"s254\">       *       *       *       *       *</p>",
+    "<p id=\"s255\">Camões</p>",
+    "<p id=\"s256\">Num quente e perturbante fim de tarde,<br/>\n\nCujo magnetico e profundo enlevo<br/>\n\nAinda agora em mim crepita e arde,<br/>\n\nComo se fosse a tarde em que te escrevo,<br/>\n</p>",
+    "<p id=\"s257\">Ergui os olhos distrahidamente,<br/>\n\nA ver se já brilhava alguma estrella<br/>\n\nNo concavo do céu opalescente<br/>\n\n—E vi, numa varanda, os olhos della…<br/>\n</p>",
+    "<p id=\"s258\">Do episodio que acabo de contar-te<br/>\n\nTão simples, tão banal, que dá vontade,<br/>\n\nPara lhe pôr um boccadinho d'arte,<br/>\n\nDe lhe roubar um pouco de verdade,<br/>\n</p>",
+    "<p id=\"s259\">Foi que este amor espiritual nasceu,<br/>\n\nNasceu, cresceu e se tornou eterno…<br/>\n\nRepara, amigo, como olhando o céu<br/>\n\nA gente, ás vezes, póde achar o inferno.<br/>\n</p>",
+    "<p id=\"s260\">Mas quem podia então adivinhal-o?<br/>\n\nO olhar dessa mulher era tão lindo<br/>\n\nQue deslumbrado me fiquei a olhal-o.<br/>\n\nDescera a noite. A lua ia subindo…<br/>\n</p>",
+    "<p id=\"s261\">Era lua cheia e, para mais, d'agosto;<br/>\n\nDava em toda a varanda. Assim, eu via<br/>\n\nAs fórmas portuguêsas do seu rosto<br/>\n\nNitidamente, como á luz do dia.<br/>\n</p>",
+    "<p id=\"s262\">E cá dentro de mim senti nascer<br/>\n\nA dúvida, a incerteza, a hesitação<br/>\n\nSobre o que mais desejaria ser:<br/>\n\nSe o noivo della, se o primeiro irmão…<br/>\n</p>",
+    "<p id=\"s263\">Uma estrella cadente reluziu<br/>\n\nPor sobre as torres da vizinha egreja,<br/>\n\nPensei commigo: Deus o decidiu:<br/>\n\nÉ minha noiva que Elle quer que seja.<br/>\n</p>",
+    "<p id=\"s264\">Não dizia ventura, mas desgraça,<br/>\n\nA claridade do signal aereo.<br/>\n\n(Na mesma direcção da egreja, passa<br/>\n\nA rua que vae dar ao cemiterio…)<br/>\n</p>",
+    "<p id=\"s265\">Porém, como querendo agradecer-me<br/>\n\nA decisão que attribuira a Deus,<br/>\n\nInclinou-se de leve para ver-me<br/>\n\nE os doces olhos demorou nos meus.<br/>\n</p>",
+    "<p id=\"s266\">Sob a caricia desse olhar cinzento,<br/>\n\nQue ao abaixar-se parecia negro,<br/>\n\nO coração que me batia lento,<br/>\n\nMudou o andamento para alegro.<br/>\n</p>",
+    "<p id=\"s267\">Uma hora decorreu. Outras passaram.<br/>\n\nPassaram, foram-se; e naquelle enleio<br/>\n\nQue tempo os nossos olhos conversaram!…<br/>\n\nEstava a noite já em mais de meio.<br/>\n</p>",
+    "<p id=\"s268\">Vinha dos montes uma brisa ardente.<br/>\n\nO céu ganhára tons d'azul cobalto.<br/>\n\nO luar cahia silenciosamente.<br/>\n\nNa sombra, os rouxinoes cantavam alto.<br/>\n</p>",
+    "<p id=\"s269\">Arrependidos, ou então, cançados<br/>\n\nDe se fitarem com demora em mim,<br/>\n\nOs seus olhos piedosos e sagrados<br/>\n\nAo dialogo d'amor puzeram fim.<br/>\n</p>",
+    "<p id=\"s270\">Desviára-os; e entre as palpebras discretas,<br/>\n\nPoisára-os nas mãos claras e pequenas,<br/>\n\nComo se foram duas borboletas<br/>\n\nVoando para duas assucenas.<br/>\n</p>",
+    "<p id=\"s271\">Ergueu-se. O busto delicado e fino<br/>\n\nTinha os suaves, religiosos traços<br/>\n\nDa Virgem num altar. Só o Menino<br/>\n\nFaltava na doçura dos seus braços…<br/>\n</p>",
+    "<p id=\"s272\">Num olhar impregnado de candura,<br/>\n\nDisse-me adeus e recolheu. Depois…<br/>\n\nA luminosa noite fez-se escura.<br/>\n\nCalaram-se na sombra os rouxinoes.<br/>\n</p>",
+    "<p id=\"s273\">Entrei em casa e quiz dormir. Raiára<br/>\n\nA madrugada sem que o conseguisse.<br/>\n\nQuem um sonho tão limpido sonhára,<br/>\n\nInutil se tornava que dormisse…<br/>\n</p>",
+    "<p id=\"s274\">Annos felizes neste amor gastei.<br/>\n\nVieram em seguida as horas más.<br/>\n\nO que nellas soffri, o que passei,<br/>\n\nUm dia, noutra carta, o saberás.<br/>\n</p>",
+    "<h2 id=\"s275\">MÃOS FRIAS CORAÇÃO QUENTE</h2>",
+    "<p id=\"s276\">Dez da manhã. Vento da\nserra. Tres graus negativos</p>",
+    "<p id=\"s277\"><i>Mãos frias, coração quente</i>!<br/>\n\nQuanta vez isto dizias<br/>\n\nCom o teu ar sorridente,<br/>\n\nApertando-me as mãos frias…<br/>\n</p>",
+    "<p id=\"s278\">Agora decerto o tenho<br/>\n\nNum brazeiro, num vulcão.<br/>\n\nO frio é tanto, é tamanho<br/>\n\nQue a penna cae-me da mão…<br/>\n</p>",
+    "<p id=\"s279\">Q'ria dizer-te o que penso<br/>\n\nE o que faço e premedito,<br/>\n\nMas posso lá ser extenso<br/>\n\nCom este frio maldito!<br/>\n</p>",
+    "<p id=\"s280\">Tu perdoas certamente,<br/>\n\nTu não te zangas, pois não?<br/>\n\n<i>Mãos frias, coração quente</i><br/>\n\n—Lá diz o velho rifão…<br/>\n</p>",
+    "<h2 id=\"s281\">NOIVA</h2>",
+    "<p id=\"s282\"><i>A João da Silva</i></p>",
+    "<p id=\"s283\">«Anda a dôr dissimulada<br/>\n\nMas ella dará seu fruito.»<br/>\n</p>",
+    "<p id=\"s284\">Crisfal</p>",
+    "<p id=\"s285\">     «<i>Vae ser pedida. Casa qualquer dia.</i>»</p>",
+    "<p id=\"s286\">     (<i>Trecho duma carta</i>)</p>",
+    "<p id=\"s287\">Tive noticias hoje a teu respeito:<br/>\n\n«Vae ser pedida. Casa qualquer dia».<br/>\n\nE o coração tranquillo no meu peito<br/>\n\n—Continuou a bater como batia…<br/>\n</p>",
+    "<p id=\"s288\">Surpreso duma tal serenidade,<br/>\n\nTodo eu, intimamente, me sondava:<br/>\n\nPois nem ciume? Nem sequer saudade?!<br/>\n\n—E nem ciumes, nem saudade achava…<br/>\n</p>",
+    "<p id=\"s289\">Saudades, não; que o teu amor antigo<br/>\n\nGuardam-no as cinzas (neste coração)<br/>\n\nComo em Pompeia aquelles grãos de trigo<br/>\n\nQue após centenas d'annos deram pão…<br/>\n</p>",
+    "<p id=\"s290\">Saudades! Mas de quê?! Pois não sei eu<br/>\n\nA lei antiga como o proprio mundo<br/>\n\nDe que o prazer mal chega, já morreu,<br/>\n\nE só a dôr nas almas cava fundo?<br/>\n</p>",
+    "<p id=\"s291\">Causei-te longas horas d'amargura,<br/>\n\nNão consegues voltar a ser feliz;<br/>\n\nA chaga que te abri não terá cura,<br/>\n\nE se curar—lá fica a cicatriz.<br/>\n</p>",
+    "<p id=\"s292\">Á luz dum juramento que trahiste<br/>\n\nTu has de vêr-me toda a vida pois.<br/>\n\nErgueste-o a Deus num dia amargo e triste<br/>\n\nE Deus casou-nos esse dia, aos dois…<br/>\n</p>",
+    "<p id=\"s293\">Ciumes tambem não, por te venderes.<br/>\n\nDesgraçadinha! Antes te houvesses dado;<br/>\n\nNão descerias tanto entre as mulheres,<br/>\n\nSeria mais humano o teu peccado.<br/>\n</p>",
+    "<p id=\"s294\">Porém, embora a tua falta aponte,<br/>\n\nP'ra mim és a que foste (ou que eu suppuz);<br/>\n\nO sol desapparece no horisonte<br/>\n\n—E a gente vê-o ainda a dar-nos luz…<br/>\n</p>",
+    "<p id=\"s295\">Póde a desgraça erguer em frente a mim<br/>\n\nAltas montanhas d'elevados cumes.<br/>\n\nO sol do amôr doiral-as-ha, e assim,<br/>\n\nVendo-o tão alto, não terei ciumes.<br/>\n</p>",
+    "<p id=\"s296\">Ciumes! <i>Elle</i> é que hade tel-os, quando,<br/>\n\nEm claras noites de luar silente,<br/>\n\nOuvir vibrar alguma voz, cantando<br/>\n\nOs versos que te fiz devotamente.<br/>\n</p>",
+    "<p id=\"s297\">Versos para te ungirem os ouvidos<br/>\n\nE os labios d'anemica e de santa,<br/>\n\nTão pobres, tão ingenuos, tão sentidos,<br/>\n\nQue o povo humilde os acolheu e os canta.<br/>\n</p>",
+    "<p id=\"s298\">Então, se te olhar bem, logo adivinha…<br/>\n\nLogo sombriamente se convence<br/>\n\nDe que a tua alma se fundiu na minha<br/>\n\n—E apenas o teu corpo lhe pertence.<br/>\n</p>",
+    "<h2 id=\"s299\">DE PROFUNDIS CLAMAVI AD TE DOMINE</h2>",
+    "<p id=\"s300\"><i>Á Leo</i></p>",
+    "<p id=\"s301\">Ao charco mais escuso e mais immundo<br/>\n\nChega uma hora no correr do dia<br/>\n\nEm que um raio de sol, claro e jocundo,<br/>\n\nO visita, o alegra, o alumía;<br/>\n</p>",
+    "<p id=\"s302\">Pois eu, nesta desgraça em que me afundo,<br/>\n\nNesta contínua e intérmina agonia,<br/>\n\nNem tenho uma hora só dessa alegria<br/>\n\nQue chega ás coisas infimas do mundo!…<br/>\n</p>",
+    "<p id=\"s303\">Deus meu, acaso a roda do destino<br/>\n\nA movimentam vossas mãos leaes<br/>\n\nNum aceno impulsivo e repentino,<br/>\n</p>",
+    "<p id=\"s304\">Sem que na cega turbulencia a domem?!<br/>\n\nSenhor! Não é um seixo o que esmagaes;<br/>\n\nOlhae que é—<i>o coração dum homem</i>!…<br/>\n</p>",
+    "<h2 id=\"s305\">JOANNINHA</h2>",
+    "<p id=\"s306\"><i>A Mayer Garção</i></p>",
+    "<p id=\"s307\">Descance de quando em quando…<br/>\n\nPassar assim toda a tarde<br/>\n\nSempre bordando, bordando,<br/>\n\nSem que um momento desista,<br/>\n\nAté faz pena! Não lhe arde<br/>\n\nNem se lhe perturba a vista?…<br/>\n</p>",
+    "<p id=\"s308\">Descance de quando em quando…<br/>\n\nErga os olhos do bordado<br/>\n\nE veja quem vae passando.<br/>\n\nO trabalho alegra a gente,<br/>\n\nMas assim, tão aturado,<br/>\n\n—Não lhe faz bem certamente.<br/>\n</p>",
+    "<p id=\"s309\">Erga a carinha tranquilla,<br/>\n\nErga esse rosto tão lindo<br/>\n\nE veja os moços da villa<br/>\n\nA passarem por aqui,<br/>\n\nUns descendo, outros subindo,<br/>\n\n—E todos d'olhos em si…<br/>\n</p>",
+    "<p id=\"s310\">Descance de quando em quando<br/>\n\nE veja se escolhe algum;<br/>\n\nJá é tempo d'ir pensando<br/>\n\nEm casar. Não é assim?…<br/>\n\nSe não lhe agrada nenhum,<br/>\n\n—Diga se gosta de mim.<br/>\n</p>",
+    "<p id=\"s311\">Desde os começos do outono<br/>\n\nQue eu a trago no sentido,<br/>\n\nNão como, não tenho sono,<br/>\n\nTudo me dá ralação?<br/>\n\nQuer-me para seu marido?<br/>\n\n—Diga que sim ou que não…<br/>\n</p>",
+    "<h2 id=\"s312\">QUANDO AS ANDORINHAS PARTIAM…</h2>",
+    "<p id=\"s313\"><i>A Cassianno Neves</i></p>",
+    "<p id=\"s314\">Bocca talhada em milagrosas linhas,<br/>\n\nA luz augmenta com o seu falar.<br/>\n</p>",
+    "<p id=\"s315\">Esta manhã um bando de andorinhas<br/>\n\nIa-se embora, atravessava o mar.<br/>\n</p>",
+    "<p id=\"s316\">Chegou-lhes ás alturas, pela aragem,<br/>\n\nUm adeus suave que ella lhes dissera,<br/>\n</p>",
+    "<p id=\"s317\">—E suspenderam todas a viagem,<br/>\n\nJulgando que voltára a primavera…<br/>\n</p>",
+    "<h2 id=\"s318\">A PARÁBOLA DO PUCARO D'AGUA</h2>",
+    "<p id=\"s319\">     Acreditaram os romanticos que a arte residia principalmente na\n     disformidade. Se atravez das proprias dores descessem ás profundas\n     realidades da vida, teriam observado que… o viver do povo encerra\n     em si uma poesia sagrada. Sentil-a e mostral-a não é tarefa de\n     machinista; para tal, não é necessario juntar-lhe effeitos\n     theatraes.</p>",
+    "<p id=\"s320\">     … O que é preciso é ter olhos para vêr na sombra, na pequenez e\n     na humildade, é um coração que auxilie a vista nestes recessos do\n     lar, nestas sombras de Rembrandt.</p>",
+    "<p id=\"s321\">    <i>MICHELET</i>. <i>O Povo</i></p>",
+    "<p id=\"s322\"><i>A Manuel Penteado</i></p>",
+    "<p id=\"s323\">Buscava em algum assunto adrede<br/>\n\nA versos que inculcassem novidade,<br/>\n\nQuando uma intensa e irreprimivel sêde<br/>\n\nMe fez voltar do sonho á realidade.<br/>\n</p>",
+    "<p id=\"s324\">E pedi agua (já se vê) que veio<br/>\n\nConsoante é d'uzo cá por entre o povo<br/>\n\nNum pucaro de barro ingenuo e feio,<br/>\n\nServindo-lhe de salva um prato côvo.<br/>\n</p>",
+    "<p id=\"s325\">Bebi o liquido dum trago só;<br/>\n\nE dito o «Deus te pague» habitual,<br/>\n\nSubi de novo a escada de Jacob<br/>\n\nNo heroico intuito de escalar o ideal…<br/>\n</p>",
+    "<p id=\"s326\">Mas o idealismo é como a nevoa ondeante<br/>\n\nQue os rios erguem pela madrugada;<br/>\n\nO olhar destingue-a, quando está distante,<br/>\n\nE da que nos rodeia—não vê nada…<br/>\n</p>",
+    "<p id=\"s327\">De que serve afinal tentar a gente<br/>\n\nReter, dentro das mãos, fumo de palha,<br/>\n\nSe aqui, aos nossos olhos, no existente,<br/>\n\nHa tanta coisa que os attráia e valha?…<br/>\n</p>",
+    "<p id=\"s328\">A agua vinda neste vaso fragil<br/>\n\nQue um ignorado artista modelou<br/>\n\nNum gesto—já mechanisado e agil—<br/>\n\nÁ força d'imitar o que encontrou,<br/>\n</p>",
+    "<p id=\"s329\">É um assunto cheio de belleza,<br/>\n\nCheio de claro e alto ensinamento.<br/>\n\nAssim na branda fala portuguêsa<br/>\n\nO désse eu, como o tenho em pensamento!…<br/>\n</p>",
+    "<p id=\"s330\">A agua é como a esp'rança<br/>\n\nQue a tudo se sujeita…<br/>\n\nOnde quer que se deita<br/>\n\nLá fica humildemente acommodada,<br/>\n\nSeja a concha da mão duma creança,<br/>\n\nOu a taça lendaria da ballada…<br/>\n</p>",
+    "<p id=\"s331\">Tanto sacia<br/>\n\nNum vaso tyrrêno dos da antiga Roma<br/>\n\n(Que um só valia<br/>\n\nO rútilo oiro d'avaro banqueiro)<br/>\n\nComo a que se toma<br/>\n\nNa argilla porosa,<br/>\n\nAlegre trabalho dum simples oleiro…<br/>\n</p>",
+    "<p id=\"s332\">E é<br/>\n\nAté<br/>\n\nBem mais saborosa<br/>\n\nNo barro suarento<br/>\n\nDeixado á janella,<br/>\n\nQue num opulento<br/>\n\nCopo lavrado<br/>\n\nQue seja pertença de rica baixella<br/>\n\nE sonho gentil, cinzel phantasista<br/>\n\nDalgum grande artista<br/>\n\nDos raros d'agora, ou do tempo afastado…<br/>\n</p>",
+    "<p id=\"s333\">Bichos humanos, féras em pé,<br/>\n\nSêde bondosos como a agua o é…<br/>\n</p>",
+    "<p id=\"s334\">No luzente alcantil da magnitude,<br/>\n\nOu no áspero declive da pobreza,<br/>\n\nNunca cerreis o espirito á virtude,<br/>\n\nNunca fecheis os olhos á belleza.<br/>\n\nQue todo o coração,<br/>\n\nDesde o sabio de genio ao cavador,<br/>\n\nSeja o Calix de paz e de perdão<br/>\n\nContendo a agua limpida e lustral<br/>\n\nDum irmanado e perpetuo amôr…<br/>\n</p>",
+    "<p id=\"s335\">Agua que limpe a mácula do mal<br/>\n\nE mitigue a miseria, a ancia, a magua<br/>\n\nDesta cruenta e impiedosa guerra<br/>\n\nEm que tantas creaturas se consomem.<br/>\n</p>",
+    "<p id=\"s336\">      Nem só da agua<br/>\n\n      Que vem da terra<br/>\n\n      Tem sêde o homem…<br/>\n</p>",
+    "<p id=\"s337\">Nasce uma fonte<br/>\n\nRumurejante<br/>\n\nNa encosta dum monte;<br/>\n</p>",
+    "<p id=\"s338\">E mal que do seio<br/>\n\nDa terra brotou,<br/>\n\nLogo o seu veio<br/>\n\nTransparente<br/>\n\nE diligente<br/>\n\nBuscou e achou<br/>\n\nMais baixo logar…<br/>\n</p>",
+    "<p id=\"s339\">E sempre descendo,<br/>\n\nE sempre a cantar,<br/>\n\nVae andando,<br/>\n\nGalgando,<br/>\n\nVencendo,<br/>\n\n(Ou tenta vencer…)<br/>\n\nFolha, raíz, areia, o que tolher<br/>\n\nA sua descida…<br/>\n</p>",
+    "<p id=\"s340\">Ao brotar da dura frágoa<br/>\n\n—É uma lagrima d'agua…<br/>\n</p>",
+    "<p id=\"s341\">Mas esse humilde fiozinho,<br/>\n\nQue um destino bom impelle,<br/>\n\nEncontra pelo caminho<br/>\n\nUm outro que é como elle…<br/>\n</p>",
+    "<p id=\"s342\">Reunem-se, fundem-se os dois,<br/>\n\nProseguem de companhia,<br/>\n\nE fica dupla depois<br/>\n\nA força que os leva e guia…<br/>\n</p>",
+    "<p id=\"s343\">Junta-se aos dois um terceiro,<br/>\n\nOutros confluindo vão,<br/>\n\nE o regato é já ribeiro<br/>\n\nE o ribeiro é rio então…<br/>\n</p>",
+    "<p id=\"s344\">E nada agora o domina<br/>\n\nAo fiozinho da fonte.<br/>\n\nEntre collina e collina,<br/>\n\nOu entre um monte e outro monte,<br/>\n</p>",
+    "<p id=\"s345\">Caminha sem descançar,<br/>\n\nCircula atravez do mundo<br/>\n\n—Até á beira do mar<br/>\n\nOmnipotente e profundo…<br/>\n</p>",
+    "<p id=\"s346\">Da altura em que estejaes (ou vos pareça;<br/>\n\nA vaidade é uma amante enganadora)<br/>\n\nQue o mais alto de vós se humilhe e desça<br/>\n\nComo se humilde e pobre sempre fôra…<br/>\n</p>",
+    "<p id=\"s347\">E que os demais desçam tambem de todo<br/>\n\nO orgulho e mando sobre escravas gentes<br/>\n\nAté ao valle, de lagrimas e lôdo<br/>\n\nOnde a miseria brada e range os dentes.<br/>\n</p>",
+    "<p id=\"s348\">E como as aguas que se vão juntando<br/>\n\nE juntas, e cantando, vão descendo,<br/>\n\nReuni o choro derramado, quando<br/>\n\nAtravessardes esse valle horrendo.<br/>\n</p>",
+    "<p id=\"s349\">E o atoleiro que se havia feito<br/>\n\nNo val, dantesco, pútrido, sombrio,<br/>\n\nMudar-se-ha no irrigante leito<br/>\n\nDum fertilisador e claro rio;<br/>\n</p>",
+    "<p id=\"s350\">E o rio, andando, andando, hade alargar<br/>\n\n—Com biliões de lagrimas vertidas—<br/>\n\nNum infinito e luminoso mar<br/>\n\nDe novas e amplas e cantantes vidas!<br/>\n</p>",
+    "<p id=\"s351\">Outubro de 1909.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 24,
+      "title": "SEXTILHAS A UM MENINO JESUS D'EVORA"
+    },
+    {
+      "paragraph": 39,
+      "title": "BALLADA DA NEVE"
+    },
+    {
+      "paragraph": 52,
+      "title": "TOADA PARA AS MÃES ACALENTAREM OS FILHOS"
+    },
+    {
+      "paragraph": 71,
+      "title": "O NOSSO LAR"
+    },
+    {
+      "paragraph": 95,
+      "title": "O QUE O FOGO POUPOU DUM POEMETO QUEIMADO"
+    },
+    {
+      "paragraph": 97,
+      "title": "I"
+    },
+    {
+      "paragraph": 102,
+      "title": "II"
+    },
+    {
+      "paragraph": 114,
+      "title": "MELODIA CONFIDENCIAL"
+    },
+    {
+      "paragraph": 116,
+      "title": "A L.C."
+    },
+    {
+      "paragraph": 135,
+      "title": "O PASSEIO DE SANTO ANTONIO"
+    },
+    {
+      "paragraph": 152,
+      "title": "UM GRÃO DE INCENSO"
+    },
+    {
+      "paragraph": 157,
+      "title": "A MÁSCARA"
+    },
+    {
+      "paragraph": 174,
+      "title": "IN PROMPTUM PASTORAL"
+    },
+    {
+      "paragraph": 185,
+      "title": "MEDITAÇÕES SOBRE THEMAS DO ECCLESIASTES"
+    },
+    {
+      "paragraph": 186,
+      "title": "I"
+    },
+    {
+      "paragraph": 193,
+      "title": "II"
+    },
+    {
+      "paragraph": 203,
+      "title": "III"
+    },
+    {
+      "paragraph": 209,
+      "title": "IV"
+    },
+    {
+      "paragraph": 215,
+      "title": "V"
+    },
+    {
+      "paragraph": 220,
+      "title": "VI"
+    },
+    {
+      "paragraph": 226,
+      "title": "A CANÇÃO DAS PERDIDAS"
+    },
+    {
+      "paragraph": 228,
+      "title": "I"
+    },
+    {
+      "paragraph": 230,
+      "title": "II"
+    },
+    {
+      "paragraph": 232,
+      "title": "III"
+    },
+    {
+      "paragraph": 234,
+      "title": "IV"
+    },
+    {
+      "paragraph": 236,
+      "title": "V"
+    },
+    {
+      "paragraph": 238,
+      "title": "VI"
+    },
+    {
+      "paragraph": 240,
+      "title": "VII"
+    },
+    {
+      "paragraph": 242,
+      "title": "VIII"
+    },
+    {
+      "paragraph": 244,
+      "title": "IX"
+    },
+    {
+      "paragraph": 246,
+      "title": "X"
+    },
+    {
+      "paragraph": 248,
+      "title": "XI"
+    },
+    {
+      "paragraph": 250,
+      "title": "CARTA A UM RAPAZ SENTIMENTAL"
+    },
+    {
+      "paragraph": 275,
+      "title": "MÃOS FRIAS CORAÇÃO QUENTE"
+    },
+    {
+      "paragraph": 281,
+      "title": "NOIVA"
+    },
+    {
+      "paragraph": 299,
+      "title": "DE PROFUNDIS CLAMAVI AD TE DOMINE"
+    },
+    {
+      "paragraph": 305,
+      "title": "JOANNINHA"
+    },
+    {
+      "paragraph": 312,
+      "title": "QUANDO AS ANDORINHAS PARTIAM…"
+    },
+    {
+      "paragraph": 318,
+      "title": "A PARÁBOLA DO PUCARO D'AGUA"
+    }
+  ],
+  "paragraphCount": 352,
+  "wordCount": 5885,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "17962",
+    "url": "https://www.gutenberg.org/cache/epub/17962/pg17962-images.html",
+    "edition": "Lisboa, edição da empreza d’A Lanterna, 1909. Volume de poesia.",
+    "transcriptionCredits": "Produced by Rita Farinha and the Online Distributed Proofreading Team at www.pgdp.net (This file was produced from images generously made available by National Library of Portugal (Biblioteca Nacional de Portugal).)"
+  },
+  "description": "Luar de Janeiro, de Augusto Gil. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Luar de Janeiro, de Augusto Gil. Leitura online, PDF e EPUB.",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#5f6a80",
+    "background": "#ecf1fa",
+    "text": "#2c313b",
+    "muted": "#485163",
+    "border": "#b6becf",
+    "track": "#a9b8d4"
+  },
+  "pdfPages": 44,
+  "downloads": {
+    "pdf": {
+      "filename": "luar-de-janeiro_augusto-gil.pdf",
+      "bytes": 720751,
+      "sha256": "5f0dccff5bcc5a164d35dbdb017990d6b21357eb6253d234bd3861c848c4cdbb"
+    },
+    "epub": {
+      "filename": "luar-de-janeiro_augusto-gil.epub",
+      "bytes": 604447,
+      "sha256": "96f0240bd5096b3f7397208a8f6898b93808cfe756ba36f64313ffc28dc47d65"
+    }
+  }
+}

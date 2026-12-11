@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "id": "a-convalescente",
+  "title": "A convalescente",
+  "originalTitle": "A convalescente",
+  "author": "João Marques de Carvalho",
+  "language": "pt-BR",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-11",
+  "publishedDate": "2026-12-11",
+  "releaseTag": "biblioteca-universal-30-edicoes-20261211",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+  "technical": [
+    "<b>A convalescente · João Marques de Carvalho</b>",
+    "Biblioteca Universal · Contos. Edição de Prazeres Interrompidos, 2026.",
+    "Edição-fonte: Contos Paraenses. Pará, Pinto Barbosa &amp; C., 1889.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/30341/pg30341-images.html#SECTION002000000\">Project Gutenberg, eBook n.º 30341</a>.",
+    "Transcrição: Produced by Pedro Saborano (produced from scanned imagesof public domain material from Google Book Search).",
+    "Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "titlePage": {
+    "title": "A convalescente",
+    "author": "João Marques de Carvalho",
+    "collection": "Contos",
+    "genre": "Contos",
+    "specialCollection": "Um livro, um conto",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "paragraphs": [
+    "<h1><span id=\"s0\">A convalescente</span> </h1>",
+    "<h3><span id=\"s1\">Ao dr. Alvares da Costa</span> </h3>",
+    "<p>Estava pallida e triste, encostada levemente á grade do camarote, n'aquella\nnoite de estréa.</p>",
+    "<p>Os seus olhos, negros como a sêda que o seu delicado corpo vestia, divagavam\npela platéa, indecisos, sem fixarem-se em ponto algum. Parecia uma d'essas\nmelancholicas personagens de George Sand, phantasticas e idéaes, bellas,\ntodavia, mesmo na falsidade da sua creação,—vivificada por um mysterio e\nconduzida áquella sala d'espectaculo, onde ostentavam-se as formosuras das moças da moda\ne as austeras sobrecasacas dos burguezes, sob a intensa luz do gaz.</p>",
+    "<p>E ella estava sempre pallida, encostada levemente á grade do camarote.</p>",
+    "<p>Nos labios tinha ingênuo sorriso, que espiritualisava-lhe a expressão da\nsympathica physionomia.</p>",
+    "<p>Um engraçado diabrête, primo d'ella, brincava-lhe com o leque.</p>",
+    "<p>Quem binoculisasse aquelle camarote, havia de sentir apoderar-se-lhe da alma\numa commoção de piedade, tal era a melancholica tristeza evolada d'esse logar,\nd'onde ella dirigia o seu negro, o seu profundo olhar para a platéa, cujo\nambiente saturava-se mais e mais dos effluvios de lindos lenços rendados, dos\nperfumosos lenços discretos das jovens damas....</p>",
+    "<p>E aquella encantadora creança que, sempre triste, encostava-se á grade do\ncamarote, apresentava na pallida physionomia os vestigios do soffrimento, que\ntanto a tornava sympathica aos olhos da burguezia austeramente séria sob a luz\nintensa do lustre.....</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "A convalescente"
+    },
+    {
+      "paragraph": 1,
+      "title": "Ao dr. Alvares da Costa"
+    }
+  ],
+  "paragraphCount": 9,
+  "wordCount": 213,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "30341",
+    "url": "https://www.gutenberg.org/cache/epub/30341/pg30341-images.html#SECTION002000000",
+    "edition": "Contos Paraenses. Pará, Pinto Barbosa & C., 1889.",
+    "transcriptionCredits": "Produced by Pedro Saborano (produced from scanned imagesof public domain material from Google Book Search)"
+  },
+  "description": "A convalescente, de João Marques de Carvalho. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "A convalescente, de João Marques de Carvalho. Leitura online, PDF e EPUB.",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#301812",
+    "background": "#faefec",
+    "text": "#3b2f2c",
+    "muted": "#634d48",
+    "border": "#cfbbb6",
+    "track": "#d4b2a9"
+  },
+  "pdfPages": 6,
+  "downloads": {
+    "pdf": {
+      "filename": "a-convalescente_joao-marques-de-carvalho.pdf",
+      "bytes": 776646,
+      "sha256": "bf65097f5c30e6efaef965d83bc9f345c397c158cf7e339bf1782809fde74fc0"
+    },
+    "epub": {
+      "filename": "a-convalescente_joao-marques-de-carvalho.epub",
+      "bytes": 750426,
+      "sha256": "604637a70122fbe66646eacece545663a570560d3112410acb04431d888d156f"
+    }
+  }
+}

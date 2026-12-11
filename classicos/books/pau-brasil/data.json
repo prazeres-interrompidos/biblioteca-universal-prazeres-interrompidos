@@ -1,0 +1,7135 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "id": "pau-brasil",
+  "title": "Pau Brasil",
+  "originalTitle": "Pau Brasil",
+  "author": "Oswald de Andrade",
+  "language": "pt-BR",
+  "collection": "Poesia",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-11",
+  "publishedDate": "2026-12-11",
+  "releaseTag": "biblioteca-universal-30-edicoes-20261211",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+  "technical": [
+    "<b>Pau Brasil · Oswald de Andrade</b>",
+    "Biblioteca Universal · Poesia. Edição de Prazeres Interrompidos, 2026.",
+    "Edição-fonte: Paris, Au Sans Pareil, 1925. Seleção editorial do texto de Oswald de Andrade.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/79326/pg79326-images.html\">Project Gutenberg, eBook n.º 79326</a>.",
+    "Transcrição: Laura Natal and The Online Distributed Proofreading Team at www.pgdp.net (This book was produced from images made available by the HathiTrust Digital Library.).",
+    "Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "titlePage": {
+    "title": "Pau Brasil",
+    "author": "Oswald de Andrade",
+    "collection": "Poesia",
+    "genre": "Poesia",
+    "specialCollection": "",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "paragraphs": [
+    "<p>A Blaise Cendrars por occasião da descoberta\ndo Brasil</p>",
+    "<p><b>Escapulario</b></p>",
+    "<p>No Pão de Assucar</p>",
+    "<p>De Cada Dia</p>",
+    "<p>Dae-nos Senhor</p>",
+    "<p>A Poesia</p>",
+    "<p>De Cada Dia</p>",
+    "<p><b>Falação</b></p>",
+    "<p>O Cabralismo. A civilização dos donatarios. A Querencia e a Exportação.\n</p>",
+    "<p>O Carnaval. O Sertão e a Favella. Pau-Brasil. Barbaro e nosso.\n</p>",
+    "<p>A formação ethnica rica. A riqueza vegetal. O minério. A cosinha. O\nvatapá, o ouro e a dansa.\n</p>",
+    "<p>Toda a historia da Penetração e a historia commercial da America.\nPau-Brasil.\n</p>",
+    "<p>Contra a fatalidade do primeiro branco aportado e dominando\ndiplomaticamente as selvas selvagens. Citando Virgilio para os\ntupiniquins. O bacharel.\n</p>",
+    "<p>Paiz de dores anonymas. De doutores anonymos. Sociedade de naufragos\neruditos.\n</p>",
+    "<p>Donde a nunca exportação de poesia. A poesia emmaranhada na cultura.\nNos cipós das metrificações.\n</p>",
+    "<p>Seculo vinte. Um estouro nos aprendimentos. Os homens que sabiam tudo\nse deformaram como babeis de borracha. Rebentaram de encyclopedismo.\n</p>",
+    "<p>A poesia para os poetas. Alegria da ignorancia que descobre. Pedr’\nAlvares.\n</p>",
+    "<p>Uma suggestão de Blaise Cendrars: Tendes as locomotivas cheias, ides\npartir. Um negro gira a manivella do desvio rotativo em que estaes. O\nmenor descuido vos fará partir na direcção opposta ao vosso destino.\n</p>",
+    "<p>Contra o gabinetismo, a palmilhação dos climas.</p>",
+    "<p>A lingua sem archaismos. Sem erudição. Natural e neologica. A\ncontribuição millionaria de todos os erros.</p>",
+    "<p>Passara-se do naturalismo á pyogravura domestica e á Kodak\nexcursionista.\n</p>",
+    "<p>Todas as meninas prendadas. Virtuoses de piano de manivella.\n</p>",
+    "<p>As procissões sahiram do bojo das fabricas.\n</p>",
+    "<p>Foi preciso desmanchar. A deformação atravez do impressionismo e do\nsymbolo. O lyrismo em folha. A apresentação dos materiaes.\n</p>",
+    "<p>A coincidencia da primeira construcçâo brasileira no movimento de\nreconstrucção geral. Poesia Pau Brasil.\n</p>",
+    "<p>Contra a argucia naturalista, a synthese. Contra a copia, a invenção e\na surpresa.\n</p>",
+    "<p>Uma perspectiva de outra ordem que a visual. O correspondente\ndo milagre physico em arte. Estrellas fechadas nos negativos\nphotographicos.\n</p>",
+    "<p>E a sábia preguiça solar. A rosa. A energia silenciosa. A hospitalidade.\n</p>",
+    "<p>Barbaros, pictorescose e credulos. Pau-Brasil. A floresta e a escola. A\ncosinha, o minério e a dansa. A vegetação. Pau Brasil.\n</p>",
+    "<h3>HISTORIA DO BRASIL</h3>",
+    "<h2 id=\"s1\">PERO VAZ CAMINHA<span id=\"s0\"/></h2>",
+    "<p><b>A descoberta</b></p>",
+    "<p>Seguimos nosso caminho por este mar de longo</p>",
+    "<p>Até a oitava da Paschoa</p>",
+    "<p>Topamos aves</p>",
+    "<p>E houvemos vista de terra</p>",
+    "<p><b>Os selvagens</b></p>",
+    "<p>Mostraram-lhes uma gallinha</p>",
+    "<p>Quasi haviam medo della</p>",
+    "<p>E não queriam pôr a mão</p>",
+    "<p>E depois a tomaram como espantados</p>",
+    "<p><b>Primeiro chà</b></p>",
+    "<p>Depois de dansarem</p>",
+    "<p>Diogo Dias</p>",
+    "<p>Fez o salto real</p>",
+    "<p><b>As meninas da gare</b></p>",
+    "<p>Eram tres ou quatro moças bem moças e bem gentis</p>",
+    "<p>Com cabellos mui pretos pelas espadoas</p>",
+    "<p>E suas vergonhas tão altas et tão saradinhas</p>",
+    "<p>Que de nós as muito bem olharmos</p>",
+    "<p>Não tinhamos nenhuma vergonha</p>",
+    "<h2 id=\"s2\">GANDAVO</h2>",
+    "<p><b>Hospedagem</b></p>",
+    "<p>Porque a mesma terra he tal</p>",
+    "<p>E tam favoravel aos que a vam buscar.</p>",
+    "<p>Que a todos agazalha e convida</p>",
+    "<p><b>Chorographia</b></p>",
+    "<p>Tem a forma de hua harpa</p>",
+    "<p>Confina com as altissimas terras dos Andes</p>",
+    "<p>E fraldas do Perú</p>",
+    "<p>As quaes são tão soberbas em cima da terra</p>",
+    "<p>Que se diz terem as aves trabalho em as passar</p>",
+    "<p><b>Salubridade</b></p>",
+    "<p>O ser ella tam salutifera e livre de enfermidades</p>",
+    "<p>Procede dos ventos que cruzam nella</p>",
+    "<p>E como todos procedem da parte do mar</p>",
+    "<p>Vem tam puros e coados</p>",
+    "<p>Que nam somente nam danam</p>",
+    "<p>Mas recream a accrescentam a vida do homem</p>",
+    "<p><b>Systema hydrographico</b></p>",
+    "<p>As fontes que ha na terra sam infinitas</p>",
+    "<p>Cujas aguas fazem crescer a muytos e muy grandes rios</p>",
+    "<p>Que por esta costa</p>",
+    "<p>Assi da banda do Norte como do Oriente</p>",
+    "<p>Entram no mar oceano</p>",
+    "<p><b>Paiz do ouro</b></p>",
+    "<p>Todos tem remedio de vida</p>",
+    "<p>E nenhum pobre anda pelas portas</p>",
+    "<p>A mendigar como nestes Reinos</p>",
+    "<p><b>Natureza morta</b></p>",
+    "<p>A esta fruita chamam Ananazes</p>",
+    "<p>Depois que sam maduras tem un cheiro muy suave</p>",
+    "<p>E como-se aparados feitos em talhada</p>",
+    "<p>E assi fazem os moradores por elle mais</p>",
+    "<p>E ós tem em mayor estima</p>",
+    "<p>Que outro nenhum pomo que aja na terra</p>",
+    "<p><b>Riquezas naturaes</b></p>",
+    "<p>Muitos metaes pepinos romans e figos</p>",
+    "<p>De muitas castas</p>",
+    "<p>Cidras limões a laranjas</p>",
+    "<p>Uma infinidade</p>",
+    "<p>Muitas cannas daçucre</p>",
+    "<p>Infinito algodam</p>",
+    "<p>Tambem ha muito páo brasil</p>",
+    "<p>Nestas capitanias</p>",
+    "<p><b>Festa da raça</b></p>",
+    "<p>Hu certo animal se acha tambem nestas partes</p>",
+    "<p>A que chamam Preguiça</p>",
+    "<p>Tem hua guedelha grande no toutiço</p>",
+    "<p>E se move com passos tam vagarosos</p>",
+    "<p>Que ainda que ande’ quinze dias aturado</p>",
+    "<p>Não vencerá distancia de hu tiro de pedra</p>",
+    "<h2 id=\"s3\">O CAPUCHINHO<br/>\nCLAUDE D’ABBEVILLE</h2>",
+    "<p><b>A moda</b></p>",
+    "<p>Les femmes n’ont point la lèvre percée</p>",
+    "<p>Mais en récompense</p>",
+    "<p>Elles ont les oreilles trouées</p>",
+    "<p>Et elles s’estiment aussi braves</p>",
+    "<p>Aves des rouleaux de bois dedans les trous</p>",
+    "<p>Que font les dames de pardeça</p>",
+    "<p>Avec leurs grosses perles et riches diamants</p>",
+    "<p><b>Çà e là</b></p>",
+    "<p>Cette coustume de marcher nud</p>",
+    "<p>Est merveilleusement difforme et deshonneste</p>",
+    "<p>N’estant peut estre si dangereuse</p>",
+    "<p>Ni si attrayante</p>",
+    "<p>Que les nouvelles inventions</p>",
+    "<p>Des dames de pardeça</p>",
+    "<p>Qui ruinent plus d’âmes</p>",
+    "<p>Que ne le font les filles indiennes</p>",
+    "<p><b>O paiz</b></p>",
+    "<p>Il y a une fontaine</p>",
+    "<p>Au beau milieu</p>",
+    "<p>Particulière en beauté</p>",
+    "<p>Et en bonté</p>",
+    "<p>Des eaux vives et très claires</p>",
+    "<p>Rejaillissent dicelle</p>",
+    "<p>Et ruissellet dedans la mer</p>",
+    "<p>Estant environnée</p>",
+    "<p>De palmiers guyacs myrtes</p>",
+    "<p>Sur lesquels</p>",
+    "<p>On voit souvent</p>",
+    "<p>Des monnes et guenons</p>",
+    "<h2 id=\"s4\">FREI VICENTE DO SALVADOR</h2>",
+    "<p><b>Paisagem</b></p>",
+    "<p>Cultivam-se palmares de cocos grandes</p>",
+    "<p>Principalmente á vista do mar</p>",
+    "<p><b>As aves</b></p>",
+    "<p>Ha aguias de sertão</p>",
+    "<p>E emas tão grandes como as de Africa</p>",
+    "<p>Umas brancas e outras malhadas de negro</p>",
+    "<p>Que com uma aza levantada ao alto</p>",
+    "<p>Ao modo de vela latina</p>",
+    "<p>Correm com o vento</p>",
+    "<p><b>Amor de inimiga</b></p>",
+    "<p>Posto que alguma</p>",
+    "<p>Pelo amor que lhe tem</p>",
+    "<p>Solta tambem o preso</p>",
+    "<p>E se vae com elle pera suas terras</p>",
+    "<p><b>Prosperidade de São Paulo</b></p>",
+    "<p>Ao redor desta villa</p>",
+    "<p>Estão quatro aldeias de gentio amigo</p>",
+    "<p>Que os padres da Companhia doutrinam</p>",
+    "<p>Fóra outro muito</p>",
+    "<p>Que cada dia desce do sertão</p>",
+    "<h2 id=\"s5\">FERNÃO DIAS PAES</h2>",
+    "<p><b>Carta</b></p>",
+    "<p>Partirei</p>",
+    "<p>Com quarenta homens brancos afóra eu</p>",
+    "<p>E meu filho</p>",
+    "<p>E quatro tropas de mossos meus</p>",
+    "<p>Gente escoteyra com polvora e chumbo</p>",
+    "<p>Vossa Senhoria</p>",
+    "<p>Deve considerar que este descobrimento</p>",
+    "<p>É o de maior consideração</p>",
+    "<p>Em rasam do muyto rendimento</p>",
+    "<p>E tambem esmeraldas</p>",
+    "<h2 id=\"s6\">FREI MANOEL CALADO</h2>",
+    "<p><b>Civilização pernambucana</b></p>",
+    "<p>As mulheres andam tão louçãs</p>",
+    "<p>E tão custosas</p>",
+    "<p>Que não se contentam com os tafetas</p>",
+    "<p>São tantas as joias com que se adornam</p>",
+    "<p>Que parecem chovidas em suas cabeças e gargantas</p>",
+    "<p>As perolas rubis e diamantes</p>",
+    "<p>Tudo são delicias</p>",
+    "<p>Não parece esta terra senão um retrato</p>",
+    "<p>Do terreal paraizo</p>",
+    "<h2 id=\"s7\">J. M. P. S.</h2>",
+    "<p>(da cidade do porto)</p>",
+    "<p><b>Vicio na fala</b></p>",
+    "<p>Para dizerem milho dizem mio</p>",
+    "<p>Para melhor dizem mió</p>",
+    "<p>Para peor pió</p>",
+    "<p>Para telha dizem têia</p>",
+    "<p>Para telhado dizem teado</p>",
+    "<p>E vão fazendo telhados</p>",
+    "<h2 id=\"s8\">PRINCIPE DOM PEDRO</h2>",
+    "<p><b>Carta ao patriarcha</b></p>",
+    "<p>Tendo pensamenteado toda a noite</p>",
+    "<p>Assentei passar revista aos Granadeiros</p>",
+    "<p>Assim se os enxergar esta tarde no Rossio</p>",
+    "<p>Não assente ver Bernarda</p>",
+    "<p>Encumbi ao Miquilina</p>",
+    "<p>E ao Major do Regimento dos Pardos</p>",
+    "<p>Para virem me dar parte</p>",
+    "<p>De tudo que se disser pelos Botequins</p>",
+    "<p>Estimarei que approve esta medida</p>",
+    "<p>E assento que melhores</p>",
+    "<p>E mais fieis e adherentes á causa do Brasil</p>",
+    "<p>Do que os Pardos meus amigos</p>",
+    "<p>Ninguem</p>",
+    "<h3>POEMAS DA COLONIZAÇÃO</h3>",
+    "<p><span id=\"s9\"/><b>A transação</b></p>",
+    "<p>O fazendeiro creara filhos</p>",
+    "<p>Escravos escravas</p>",
+    "<p>Nos terreiros de pitangas e jaboticabas</p>",
+    "<p>Mas um dia trocou</p>",
+    "<p>O ouro da carne preta e musculosa</p>",
+    "<p>As gabirobas e os coqueiros</p>",
+    "<p>Os monjolos e os bois</p>",
+    "<p>Por terras imaginarias</p>",
+    "<p>Onde nasceria a lavoura verde do café</p>",
+    "<p><b>Fazenda antiga</b></p>",
+    "<p>O Narciso marcineiro</p>",
+    "<p>Que sabia fazer moinhos e mesas</p>",
+    "<p>E mais o Casimiro da cosinha</p>",
+    "<p>Que aprendera no Rio</p>",
+    "<p>E o Ambrosio que atacou Seu Juca de faca</p>",
+    "<p>E suicidou-se</p>",
+    "<p>As desenove pretinhas gravidas</p>",
+    "<p><b>Negro fugido</b></p>",
+    "<p>O Jeronymo estava numa outra fazenda</p>",
+    "<p>Socando pilão na cosinha</p>",
+    "<p>Entraram</p>",
+    "<p>Grudaram nelle</p>",
+    "<p>O pilão tombou</p>",
+    "<p>Elle tropeçou</p>",
+    "<p>E cahiu</p>",
+    "<p>Montaram nelle</p>",
+    "<p><b>O recruta</b></p>",
+    "<p>O noivo da moça</p>",
+    "<p>Foi para a guerra</p>",
+    "<p>E prometteu se morresse</p>",
+    "<p>Vir escutar ella tocar piano</p>",
+    "<p>Mas ficou para sempre no Paraguay</p>",
+    "<p><b>Caso</b></p>",
+    "<p>A mulatinha morreu</p>",
+    "<p>E appareceu</p>",
+    "<p>Berrando no moinho</p>",
+    "<p>Socando pilão</p>",
+    "<p><b>O grammatico</b></p>",
+    "<p>Os negros discutiam</p>",
+    "<p>Que o cavallo sipantou</p>",
+    "<p>Mas o que mais sabia</p>",
+    "<p>Disse que era</p>",
+    "<p>Sipantarrou</p>",
+    "<p><b>O medroso</b></p>",
+    "<p>A assombração apagou a candeia</p>",
+    "<p>Depois no escuro veiu com a mão</p>",
+    "<p>Pertinho delle</p>",
+    "<p>Ver se o coração ainda batia</p>",
+    "<p><b>Scena</b></p>",
+    "<p>O canivete voou</p>",
+    "<p>E o negro comprado na cadeia</p>",
+    "<p>Estatelou de costas</p>",
+    "<p>E bateu coa cabeça na pedra</p>",
+    "<p><b>O capoeira</b></p>",
+    "<p>—Qué apanhá sordado</p>",
+    "<p>—O que?</p>",
+    "<p>—Qué apanhá?</p>",
+    "<p>Pernas e cabeças na calçada</p>",
+    "<p><b>Medo da Senhora</b></p>",
+    "<p>A escrava pegou a filhinha nascida</p>",
+    "<p>Nas costas</p>",
+    "<p>E se atirou no Parahyba</p>",
+    "<p>Para que a creança não fosse judiada</p>",
+    "<p><b>Levante</b></p>",
+    "<p>Contam que houve uma porção de enforcados</p>",
+    "<p>E as caveiras espetadas nos postes</p>",
+    "<p>Da fazenda deshabitada</p>",
+    "<p>Mivam de noite</p>",
+    "<p>No vento do matto</p>",
+    "<p><b>A roça</b></p>",
+    "<p>Os cem negros da fazenda</p>",
+    "<p>Comiam feijão e angú</p>",
+    "<p>Abobora chicorea e cambuquira</p>",
+    "<p>Pegavam uma roda de carro</p>",
+    "<p>Nos braços</p>",
+    "<p><b>Azorrague</b></p>",
+    "<p>—Chega! Perdôa!</p>",
+    "<p>Amarrados na escada</p>",
+    "<p>A chibata preparava os cortes</p>",
+    "<p>Para a salmoura</p>",
+    "<p><b>Relicario</b></p>",
+    "<p>No baile da Corte</p>",
+    "<p>Foi o Conde d’Eu quem disse</p>",
+    "<p>Pra Dona Bemvinda</p>",
+    "<p>Que farinha de Suruhy</p>",
+    "<p>Pinga do Paraty</p>",
+    "<p>Fumo de Baependy</p>",
+    "<p>É comê bebê pitá e cahi</p>",
+    "<p><b>Senhor feudal</b></p>",
+    "<p>Se Pedro Segundo</p>",
+    "<p>Vier aqui</p>",
+    "<p>Com historia</p>",
+    "<p>Eu boto elle na cadeia</p>",
+    "<h3>SÃO MARTINHO</h3>",
+    "<p><span id=\"s10\"/><b>Nocturno</b></p>",
+    "<p>Lá fóra o luar continua</p>",
+    "<p>E o trem divide o Brasil</p>",
+    "<p>Como un meridiano</p>",
+    "<p><b>Prosperidade</b></p>",
+    "<p>O café é o ouro silencioso</p>",
+    "<p>De que a geada orvalhada</p>",
+    "<p>Arma torrefacções ao sol</p>",
+    "<p>Passarinhos assoviam de calor</p>",
+    "<p>Eis-nos chegados á grande terra</p>",
+    "<p>Dos cruzados agricolas</p>",
+    "<p>Que no tempo de Fernão Dias</p>",
+    "<p>E da escravidão</p>",
+    "<p>Plantaram fazendas como sementes</p>",
+    "<p>E fizeram filhos nas senhoras e nas escravas</p>",
+    "<p>Eis-nos deante dos campos atavicos</p>",
+    "<p>Cheios de gallos e de rezes</p>",
+    "<p>Com porteiras e trilhos</p>",
+    "<p>Usinas e egrejas</p>",
+    "<p>Caçadas e frigorificos</p>",
+    "<p>Eleições tribunaes e colonias</p>",
+    "<p><b>Paisagem</b></p>",
+    "<p>O cafesal é um mar alinhavado</p>",
+    "<p>Na afflição humoristica dos passarinhos</p>",
+    "<p>Nuvens constroem cidades nos horizontes dos carreadores</p>",
+    "<p>E o fazendeiro olha os seus 800.000 pés coroados</p>",
+    "<p><b>Bucolica</b></p>",
+    "<p>Agora vamos correr o pomar antigo</p>",
+    "<p>Bicos aereos de patos selvagens</p>",
+    "<p>Tetas verdes entre folhas</p>",
+    "<p>E uma passarinhada nos vaia</p>",
+    "<p>Num tamarindo</p>",
+    "<p>Que decola para o anil</p>",
+    "<p>Arvores sentadas</p>",
+    "<p>Quitandas vivas de laranjas maduras</p>",
+    "<p>Vespas</p>",
+    "<p><b>Escola rural</b></p>",
+    "<p>As carteiras são feitas para anõezinhos</p>",
+    "<p>De pé ao chão</p>",
+    "<p>Ha uma pedra negra</p>",
+    "<p>Com syllabas escriptas a giz</p>",
+    "<p>A professora está de licença</p>",
+    "<p>E monta guarda a um canto numa vara</p>",
+    "<p>A bandeira alvi-negra de São Paulo</p>",
+    "<p>Enrolada no Brasil</p>",
+    "<p><b>Pae negro</b></p>",
+    "<p>Cheio de rotulos</p>",
+    "<p>Na cara nas muletas</p>",
+    "<p>Pedindo duas vezes a mesma esmola</p>",
+    "<p>Porque só enxerga uma nuvem de mosquitos</p>",
+    "<p><b>Assombração</b></p>",
+    "<p>6 horas</p>",
+    "<p>O Domingos Papudo</p>",
+    "<p>E a besta preta</p>",
+    "<p>Nadando no vento</p>",
+    "<p><b>Lei</b></p>",
+    "<p>Depois da creação do municipio novo</p>",
+    "<p>Plantado depressa nas ruas de poeira</p>",
+    "<p>Os bebés inumeraveis da colonia</p>",
+    "<p>Serão registados em Pradopolis</p>",
+    "<p><b>Tragedia Passional</b></p>",
+    "<p>Hoje acendem velas</p>",
+    "<p>Na cruz no matto</p>",
+    "<p>E ha uma inscripção</p>",
+    "<p>Dizendo que o cadaver da moça</p>",
+    "<p>Foi achado nel Rio del’ Onza</p>",
+    "<p><b>Morro Azul</b></p>",
+    "<p>Passarinhos</p>",
+    "<p>Na casa que ainda espera o Imperador</p>",
+    "<p>As antenas palmeiras escutam Buenos-Ayres</p>",
+    "<p>Pelo telephone sem fios</p>",
+    "<p>Pedaços de ceu nos campos</p>",
+    "<p>Ladrilhos no ceu</p>",
+    "<p>O ar sem veneno</p>",
+    "<p>O fazendeiro na rede</p>",
+    "<p>E a Torre Eiffel nocturna e sideral</p>",
+    "<p><b>O violeiro</b></p>",
+    "<p>Vi a sahida da lua</p>",
+    "<p>Tive um gosto singulá</p>",
+    "<p>Em frente da casa tua</p>",
+    "<p>São vortas que o mundo dá</p>",
+    "<p><b>Matte Chimarão</b></p>",
+    "<p>Depois da churrascada</p>",
+    "<p>Ao fogo e ao vento</p>",
+    "<p>O cavalleiro do gado</p>",
+    "<p>Trouxe ouro em pó</p>",
+    "<p>E uma cuia festiva</p>",
+    "<p>Para sorvermos a digestão</p>",
+    "<p><b>A laçada</b></p>",
+    "<p>O Bento cahiu como um toro</p>",
+    "<p>No terreiro</p>",
+    "<p>E o medico veiu de Chevrolet</p>",
+    "<p>Trazendo um prognostico</p>",
+    "<p>E toda a minha infancia nos olhos</p>",
+    "<p><b>Versos de Dona Carrie</b></p>",
+    "<p>A neblina nos segue como um convidado</p>",
+    "<p>Mas ha um clarão para as bandas de Loreto</p>",
+    "<p>Cafezaes</p>",
+    "<p>Cidades</p>",
+    "<p>Que a Paulista recorta</p>",
+    "<p>Corôa colhe e esparrama em safras</p>",
+    "<p>A nova poesia anda em Goffredo</p>",
+    "<p>Que nos espera de Ford</p>",
+    "<p>Numa roupa clara de fazenda</p>",
+    "<p>É elle quem cuida da plantação</p>",
+    "<p>E organiza a serraria como um poema</p>",
+    "<p>O team feminino nos bate</p>",
+    "<p>Mas Cendrars faz a ultima carambola</p>",
+    "<p>Soldado de todas as guerras</p>",
+    "<p>Foi elle quem salvou a França na Champagne</p>",
+    "<p>E os homens na partida de bilhar daquella noite</p>",
+    "<p>Terraço</p>",
+    "<p>Rede</p>",
+    "<p>Paineiras pelo ceo</p>",
+    "<p>As estrellas de Gonçalves Dias</p>",
+    "<p><b>Metalurgica</b></p>",
+    "<p>1.300° á sombra dos telheiros rectos</p>",
+    "<p>12.000 cavallos invisiveis pensando</p>",
+    "<p>40.000 toneladas de nickel amarello</p>",
+    "<p>Para sahir do nivel das aguas esponjosas</p>",
+    "<p>E uma estrada de ferro nascendo do solo</p>",
+    "<p>Os fornos entroncados</p>",
+    "<p>Dão o gusa e a escoria</p>",
+    "<p>A refinação planta barras</p>",
+    "<p>E là em baixo os operarios</p>",
+    "<p>Forjam as primeiras lascas de aço</p>",
+    "<h3>R P 1</h3>",
+    "<p><span id=\"s11\"/><b>3 de Maio</b></p>",
+    "<p>Aprendi com meu filho de dez annos</p>",
+    "<p>Que a poesia é a descoberta</p>",
+    "<p>Das coisas que eu nunca vi</p>",
+    "<p><b>Poema do Sanctuario</b></p>",
+    "<p>Já estive diversas vezes na Apparecida</p>",
+    "<p>Onde ha uma velha lucta</p>",
+    "<p>Que é uma antiga disputa</p>",
+    "<p>Entre duas casas commerciaes</p>",
+    "<p>Que querem ao mesmo tempo ser</p>",
+    "<p>Na ladeira de sol</p>",
+    "<p>A Verdadeira Casa Verde</p>",
+    "<p><b>Dithirambo</b></p>",
+    "<p>Meu amor me ensinou a ser simples</p>",
+    "<p>Como um largo de egreja</p>",
+    "<p>Onde não ha nem um sino</p>",
+    "<p>Nem um lapis</p>",
+    "<p>Nem uma sensualidade</p>",
+    "<p><b>Sol</b></p>",
+    "<p>Uma vez fui a Guará</p>",
+    "<p>A Guaratinguetá</p>",
+    "<p>E agora</p>",
+    "<p>Nesta hora de minha vida</p>",
+    "<p>Tenho uma vontade vadia</p>",
+    "<p>Como un photographo</p>",
+    "<p><b>Guararapes</b></p>",
+    "<p>Japonezes</p>",
+    "<p>Turcos</p>",
+    "<p>Migueis</p>",
+    "<p>Os hoteis parecem roupas alugadas</p>",
+    "<p>Negros como num compendio de historia patria</p>",
+    "<p>Mas que sujeito loiro</p>",
+    "<p><b>Walzertraum</b></p>",
+    "<p>Aqui dá arroz</p>",
+    "<p>Feijão batata</p>",
+    "<p>Leitão e patarata</p>",
+    "<p>Passam 18 trens por dia</p>",
+    "<p>Fóra os extraordinarios</p>",
+    "<p>E o trem leiteiro</p>",
+    "<p>Que leva leite para todos os bébés do Rio de Janeiro</p>",
+    "<p>Apitos antigos apitam</p>",
+    "<p>Sentimentalmente</p>",
+    "<p>Eu gosto dos sanctuarios</p>",
+    "<p>Das viagens</p>",
+    "<p>E de alguns hoteis</p>",
+    "<p>O Bertolini’s em Napoles</p>",
+    "<p>O d’Angleterre em Caen</p>",
+    "<p>Onde Brummel morreu</p>",
+    "<p>O hotel da Viuva Fernando na Apparecida</p>",
+    "<p>E um hotel sem nome</p>",
+    "<p>Na fronteira de Portugal</p>",
+    "<p>Onde uma mulher bonita</p>",
+    "<p>Quiz fazer pipi</p>",
+    "<p>Pela primeira vez</p>",
+    "<p><b>Fim e começo</b></p>",
+    "<p>A noite cahiu com licença de Camara</p>",
+    "<p>Se a noite não cahisse</p>",
+    "<p>Que seriam dos lampeões?</p>",
+    "<p><b>Cidade</b></p>",
+    "<p>Foguetes pipocam o ceu quando em quando</p>",
+    "<p>Ha uma moça magra que entrou no cinema</p>",
+    "<p>Vestida pela ultima fita</p>",
+    "<p>Conversas no jardim onde crescem bancos</p>",
+    "<p>Sapos</p>",
+    "<p>Olha</p>",
+    "<p>A illuminação é de hulha branca</p>",
+    "<p>Mamães estão chamando</p>",
+    "<p>A orchestra rabecôa na matta</p>",
+    "<p><b>Bonde</b></p>",
+    "<p>O transatlantico mesclado</p>",
+    "<p>Dlendlena e esguicha luz</p>",
+    "<p>Postretutas e famias sacolejam</p>",
+    "<p><b>Vadiagem mystica</b></p>",
+    "<p>Passei quasi toda a manhã na Basilica</p>",
+    "<p>Resando e olhando</p>",
+    "<p>Vi dois casamentos</p>",
+    "<p>Bentos</p>",
+    "<p>De fraque</p>",
+    "<p>O sachristão chama-se Seu Bentinho</p>",
+    "<p>E a gente logo que sahe da egreja</p>",
+    "<p>Cahe no rio espraiado</p>",
+    "<p>O hoteleiro de meu hotel</p>",
+    "<p>Tem côr de medalha de pescoço</p>",
+    "<p>E conta-me que já houve cafezaes</p>",
+    "<p>Nos pastos</p>",
+    "<p>Nos bambusaes</p>",
+    "<p>Se eu me casasse</p>",
+    "<p>Queria uma orchestra</p>",
+    "<p>Bem besta</p>",
+    "<p><b>Poema da Cachoeira</b></p>",
+    "<p>É a mesma estação rente do trem</p>",
+    "<p>Toda de pedra furadinha</p>",
+    "<p>Meu pae morou alguns annos aqui</p>",
+    "<p>Trabalhando</p>",
+    "<p>Um dia liquidou</p>",
+    "<p>Activo passivo</p>",
+    "<p>Cinco gallinhas</p>",
+    "<p>E deram-lhe uma passagem de presente</p>",
+    "<p>Para que eu nascesse em São-Paulo</p>",
+    "<p>Como não houvesse estrada de rodagem</p>",
+    "<p>Elle foi na de ferro</p>",
+    "<p>Comprando frutas pelo caminho</p>",
+    "<p><b>Carro restaurante</b></p>",
+    "<p>Portugal ao longo do Tejo</p>",
+    "<p>Para dentro de Portugal</p>",
+    "<p>Casas amontoadas no dia azul</p>",
+    "<p>Um queijo da Estrella</p>",
+    "<p>Figos e estrellas</p>",
+    "<p>Creme Brasil</p>",
+    "<p>Industria Vassourense</p>",
+    "<p>Doce de leite</p>",
+    "<p>Agua de Caxambú</p>",
+    "<p>A natureza</p>",
+    "<p>Sobre a mesa</p>",
+    "<p><b>Nova Yguassu</b></p>",
+    "<p>Confeitaria Tres Nações</p>",
+    "<p>Importação e Exportação</p>",
+    "<p>Açougue Ideal</p>",
+    "<p>Leiteria Moderna</p>",
+    "<p>Café do Papagaio</p>",
+    "<p>Armarinho União</p>",
+    "<p>No paiz sem peccados</p>",
+    "<p><b>Agente</b></p>",
+    "<p>Quartos para familias e cavalheiros</p>",
+    "<p>Predio de 3 andares</p>",
+    "<p>Construido para esse fim</p>",
+    "<p>Todos de frente</p>",
+    "<p>Mobiliados a estylo moderno</p>",
+    "<p>Modern Sstyle</p>",
+    "<p>Agua Telephone elevadores</p>",
+    "<p>Grande Terraço systema yankee</p>",
+    "<p>Donde se descortina o bello panorama</p>",
+    "<p>De Guanabara</p>",
+    "<p><b>Capital da Republica</b></p>",
+    "<p>Temperatura de bolina</p>",
+    "<p>O orgulho de ser branco</p>",
+    "<p>Na terra morena e conquistada</p>",
+    "<p>E a sahida para as praias calçadas</p>",
+    "<p>Arborizadas</p>",
+    "<p>A Avenida se abana com as folhas meúdas</p>",
+    "<p>Do Pau-Brasil</p>",
+    "<p>Politicos dormem ao calor do Norte</p>",
+    "<p>Mulheres se desconjuntam</p>",
+    "<p>Boccas lindas</p>",
+    "<p>Sujeitos de olheiras brancas</p>",
+    "<p>O Pão de Assucar artificial</p>",
+    "<h3>CARNAVAL</h3>",
+    "<p><span id=\"s12\"/><b>Nossa Senhora dos Cordões</b></p>",
+    "<p>Evohé</p>",
+    "<p>Protectora do Carnaval em Botafogo</p>",
+    "<p>Mãe do rancho victorioso</p>",
+    "<p>Nas pugnas de Momo</p>",
+    "<p>Auxiliadora dos artisticos trabalhos</p>",
+    "<p>Do barracão</p>",
+    "<p>Patrona do livro de ouro</p>",
+    "<p>Proteje nosso querido artista Pedrinho</p>",
+    "<p>Como o chamamos na intimidade</p>",
+    "<p>Para que o brilhante cortejo</p>",
+    "<p>Que vamos sobremetter á apreciação</p>",
+    "<p>Do culto povo carioca</p>",
+    "<p>E da Imprensa Brasileira</p>",
+    "<p>Acerrima defensora da Verdade e da Razão</p>",
+    "<p>Seja o mais luxuoso novo e original</p>",
+    "<p>E tenha o veredictum unanime</p>",
+    "<p>No grande prelio</p>",
+    "<p>Que dentro de poucas horas</p>",
+    "<p>Se travará entre as hostes aguerridas</p>",
+    "<p>Do Riso e da Loucura</p>",
+    "<p><b>Na Avenida</b></p>",
+    "<p>A banda de clarins</p>",
+    "<p>Annuncia com os seus clangorosos sons</p>",
+    "<p>A approximação do impetuoso cortejo</p>",
+    "<p>A commissão de frente</p>",
+    "<p>Composta</p>",
+    "<p>De distinctos cavalleiros da boa sociedade</p>",
+    "<p>Rigorosamente trajados</p>",
+    "<p>E montando fogosos corceis</p>",
+    "<p>Pede licença de chapeo na mão</p>",
+    "<p>20 creanças representando de vespas</p>",
+    "<p>Constituem a guarda de honra</p>",
+    "<p>Da Porta Estandarte</p>",
+    "<p>Que é precedida de 20 damas</p>",
+    "<p>Fantasiadas de pavão</p>",
+    "<p>Quando 40 homens do cõro</p>",
+    "<p>Conduzindo palmas</p>",
+    "<p>E artisticamente fantasiados de papoulas</p>",
+    "<p>Abrem a Allegoria</p>",
+    "<p>Do Palacio Floral</p>",
+    "<p>Entre luzes electricas</p>",
+    "<h3>SECRETARIO DOS AMANTES</h3>",
+    "<p>I<span id=\"s13\"/></p>",
+    "<p>Acabei de jantar um excellente jantar</p>",
+    "<p>116 francos</p>",
+    "<p>Quarto 120 francos com agua encanada</p>",
+    "<p>Chauffage central</p>",
+    "<p>Vês que estou bem de finanças</p>",
+    "<p>Beijos e coices de amor</p>",
+    "<p>II</p>",
+    "<p>Bestâo querido</p>",
+    "<p>Estou soffrendo</p>",
+    "<p>Sabia que ia soffrer</p>",
+    "<p>Que tristeza este appartamento de hotel</p>",
+    "<p>III</p>",
+    "<p>Granada é triste sem ti</p>",
+    "<p>Apezar do sol de ouro</p>",
+    "<p>E das rosas vermelhas</p>",
+    "<p>IV</p>",
+    "<p>Mi pensamiento hacia Medina del Campo</p>",
+    "<p>Ahora Sevilla envuelta en oro pulverizado</p>",
+    "<p>Los naranjos salpicados de frutos</p>",
+    "<p>Como una dadiva a mis ojos enamorados</p>",
+    "<p>Sin embargo que tarde la mia</p>",
+    "<p>V</p>",
+    "<p>Que alegria teu radio</p>",
+    "<p>Fiquei tâo contente</p>",
+    "<p>Que fui á missa</p>",
+    "<p>Na egreja toda gente me olhava</p>",
+    "<p>Ando desperdiçando belleza</p>",
+    "<p>Longe de ti</p>",
+    "<p>VI</p>",
+    "<p>Que distancia!</p>",
+    "<p>Nâo choro</p>",
+    "<p>Porque meus olhos ficam feios</p>",
+    "<h3>POSTES DA LIGHT</h3>",
+    "<p><span id=\"s14\"/><b>Pobre alimaria</b></p>",
+    "<p>O cavallo e a carroça</p>",
+    "<p>Estavam atravancados no trilho</p>",
+    "<p>E como o motorneiro se impacientasse</p>",
+    "<p>Porque levava os advogados para os escriptorios</p>",
+    "<p>Desatravancaram o vehiculo</p>",
+    "<p>E o animal disparou</p>",
+    "<p>Mas o lesto carroceiro</p>",
+    "<p>Trepou na bolea</p>",
+    "<p>E castigou o fugitivo atrelado</p>",
+    "<p>Com um grandioso chicote</p>",
+    "<p><b>Anhangabahu</b></p>",
+    "<p>Sentados num banco da America folhuda</p>",
+    "<p>O cow-boy e a menina</p>",
+    "<p>Mas um sujeito de meias brancas</p>",
+    "<p>Passa depressa</p>",
+    "<p>No Viaducto de ferro</p>",
+    "<p><b>Jardim da Luz</b></p>",
+    "<p>Engaiolaram o resto dos macacos</p>",
+    "<p>Do Brasil</p>",
+    "<p>Os repuxos desfallecem como velhos</p>",
+    "<p>Nos lagos</p>",
+    "<p>Almofadinhas e soldados</p>",
+    "<p>Gerações côr de rosa</p>",
+    "<p>Passaros que ninguem vê nas arvores</p>",
+    "<p>Instantaneos e cervejas geladas</p>",
+    "<p>Familias</p>",
+    "<p><b>O féra</b></p>",
+    "<p>Eil-o sentado num banco de pedra</p>",
+    "<p>Palido e polido</p>",
+    "<p>Como a Cleopatra dos sonetos</p>",
+    "<p>Espera as pequenas ingenuas</p>",
+    "<p>Que passam de braços</p>",
+    "<p>De bruços</p>",
+    "<p>Já se esqueceu do retrato na Policia</p>",
+    "<p>Tem a consciencia tranquilla</p>",
+    "<p>Dum legislador</p>",
+    "<p><b>Photographo ambulante</b></p>",
+    "<p>Fixador de corações</p>",
+    "<p>Debaixo de blusas</p>",
+    "<p>Album de dedicatorias</p>",
+    "<p>Maquereau</p>",
+    "<p>Tua objectiva pisca-pisca</p>",
+    "<p>Namora</p>",
+    "<p>Os sorrisos contidos</p>",
+    "<p>És a gloria</p>",
+    "<p>Offerenda de poesia ás dusias</p>",
+    "<p>Tripeça dos logradouros publicos</p>",
+    "<p>Bicho debaixo da arvore</p>",
+    "<p>Canhâo silencioso do sol</p>",
+    "<p><b>A procissão</b></p>",
+    "<p>Os chauffeurs ficam zangados</p>",
+    "<p>Porque precisam estacar deante da pequena procissão</p>",
+    "<p>Mas tiram os bonés e rezam</p>",
+    "<p>Procissão tão pequenina tão bonitinha</p>",
+    "<p>Perdida num bolso da cidade</p>",
+    "<p>Bandeirolas</p>",
+    "<p>Opas verdes</p>",
+    "<p>Creanças detentoras de primeiros premios</p>",
+    "<p>De bobice</p>",
+    "<p>Vão passo a passo</p>",
+    "<p>Bandeirolas</p>",
+    "<p>Opas verdes</p>",
+    "<p>Um andor nos hombros mulatos</p>",
+    "<p>De 4 filhas alvissimas de Maria</p>",
+    "<p>Nossa Senhora vae atraz</p>",
+    "<p>Num milagre de equilibrio</p>",
+    "<p>Mas o que mais eu gosto</p>",
+    "<p>Nesta procissão</p>",
+    "<p>E’ o Espirito Santo</p>",
+    "<p>Dourado</p>",
+    "<p>Para inspirar os homens</p>",
+    "<p>De minha terra</p>",
+    "<p>Bandeirolas</p>",
+    "<p>Opas verdes</p>",
+    "<p>O padre satisfeito</p>",
+    "<p>De ter parado o transito</p>",
+    "<p>Com Nosso Senhor nas mâos</p>",
+    "<p>E um dobrado atraz</p>",
+    "<p><b>Escola Berlites</b></p>",
+    "<p>Todos os alumnos têm a cara avida</p>",
+    "<p>Mas a professora suffragete</p>",
+    "<p>Maltrata as pobres dactylographas bonitas</p>",
+    "<p>E detesta</p>",
+    "<p>The spring</p>",
+    "<p>Der Frühling</p>",
+    "<p>La primavera scapigliata</p>",
+    "<p>Ha uma porção de livros para ser comprados</p>",
+    "<p>A gente fica meio esperando</p>",
+    "<p>As campainhas avisam</p>",
+    "<p>As portas se fecham</p>",
+    "<p>E’ formoso o pavão?</p>",
+    "<p>De que côr é o Senhor Seixas?</p>",
+    "<p>Senhor Lazaro traga-me tinta</p>",
+    "<p>Qual é a primeira letra do alphabeto?</p>",
+    "<p>Ah!</p>",
+    "<p><b>Atelier</b></p>",
+    "<p>Caipirinha vestida por Poiret</p>",
+    "<p>A preguiça paulista reside nos teus olhos</p>",
+    "<p>Que não viram Paris nem Piccadilly</p>",
+    "<p>Nem as exclamações dos homens</p>",
+    "<p>Em Sevilha</p>",
+    "<p>A’ tua passagem entre brincos</p>",
+    "<p>Locomotivas e bichos nacionaes</p>",
+    "<p>Geometrizam as athmospheras nitidas</p>",
+    "<p>Congonhas descora sob o pallio</p>",
+    "<p>Das procissões de Minas</p>",
+    "<p>A verdura no azul klaxon</p>",
+    "<p>Cortada</p>",
+    "<p>Sobre a poeira vermelha</p>",
+    "<p>Arranha-ceus</p>",
+    "<p>Fords</p>",
+    "<p>Viaductos</p>",
+    "<p>Um cheiro de café</p>",
+    "<p>No silencio emoldurado</p>",
+    "<p><b>Musica de manivella</b></p>",
+    "<p>Sente-se deante da victrola</p>",
+    "<p>E esqueça-se das vicissitudes da vida</p>",
+    "<p>Na dura labuta de todos os dias</p>",
+    "<p>Não deve ninguem que se prese</p>",
+    "<p>Descuidar dos prazeres da alma</p>",
+    "<p>Discos a todos os preços</p>",
+    "<p><b>A Europa curvou-se ante o Brasil</b></p>",
+    "<p>7 a 2</p>",
+    "<p>3 a 1</p>",
+    "<p>A injustiça de Cette</p>",
+    "<p>4 a 0</p>",
+    "<p>2 a 1</p>",
+    "<p>2 a 0</p>",
+    "<p>3 a 1</p>",
+    "<p>E meia duzia na cabeça dos portuguezes</p>",
+    "<p><b>Linha no escuro</b></p>",
+    "<p>É fita de risada</p>",
+    "<p>A creançada hurla como o vento</p>",
+    "<p>Mas os cotovellos se encontram</p>",
+    "<p>Se acotovellam e se apalpam</p>",
+    "<p>Mãos descem na calada da lua quadrangula</p>",
+    "<p>Emquanto a orchestra cavallos e letreiros galopam</p>",
+    "<p>Entre saias uma lixa humana se arredonda</p>",
+    "<p>Mas quando amanhece</p>",
+    "<p>A mulher qualquer</p>",
+    "<p>Desapparece</p>",
+    "<p><b>Pronominaes</b></p>",
+    "<p>Dê-me um cigarro</p>",
+    "<p>Diz a grammatica</p>",
+    "<p>Do professor e do alumno</p>",
+    "<p>E do mulato sabido</p>",
+    "<p>Mas o bom negro e o bom branco</p>",
+    "<p>Da Nação Brasileira</p>",
+    "<p>Dizem todos os dias</p>",
+    "<p>Deixa disso camarada</p>",
+    "<p>Me dá um cigarro</p>",
+    "<p><b>Bibliotheca Nacional</b></p>",
+    "<p>A Creança Abandonada</p>",
+    "<p>O doutor Coppelius</p>",
+    "<p>Vamos com Elle</p>",
+    "<p>Senhorita Primavera</p>",
+    "<p>Codigo Civil Brasileiro</p>",
+    "<p>A arte de ganhar no bicho</p>",
+    "<p>O Orador Popular</p>",
+    "<p>O Polo em Chammas</p>",
+    "<p><b>O combate</b></p>",
+    "<p>O altifalante parece um palhaço</p>",
+    "<p>Mexem toalhas</p>",
+    "<p>No ringue verde e amarello</p>",
+    "<p>Benedicto ataca e colloca</p>",
+    "<p>Directos direitos</p>",
+    "<p>Mas a sabedoria dos clinches destroe</p>",
+    "<p>A radio bandeirantes cinematiza a 100 leguas</p>",
+    "<p>Vamos gritar</p>",
+    "<p>Levou ás cordas o branco</p>",
+    "<p>Espatifemos as palhetas no ar</p>",
+    "<p>Mais um</p>",
+    "<p>Que bicho</p>",
+    "<p>Desfalleceu</p>",
+    "<p>Sob o ceu que é uma bandeira azul</p>",
+    "<p>Grandes kagados electricos processionam</p>",
+    "<p>A noite cahe</p>",
+    "<p>Como um swing</p>",
+    "<p><b>Aperitivo</b></p>",
+    "<p>A felecidade anda a pé</p>",
+    "<p>Na Praça Antonio Prado</p>",
+    "<p>São 10 horas azues</p>",
+    "<p>O café vae alto como a manhã de arranha-ceus</p>",
+    "<p>Cigarros Tietê</p>",
+    "<p>Automoveis</p>",
+    "<p>A cidade sem mythos</p>",
+    "<p><b>Ideal bandeirante</b></p>",
+    "<p>Tome este automovel</p>",
+    "<p>E vá ver o Jardin New-Garden</p>",
+    "<p>Depois volte á Rua da Bôa Vista</p>",
+    "<p>Compre o seu lote</p>",
+    "<p>Registe a escriptura</p>",
+    "<p>Boa firme e valiosa</p>",
+    "<p>E more nesse bairro romantico</p>",
+    "<p>Equivalente ao celebre</p>",
+    "<p>Bois de Boulogne</p>",
+    "<p>Prestações mensaes</p>",
+    "<p>Sem juros</p>",
+    "<p><b>O Gymnasio</b></p>",
+    "<p>Escutae o tenor boxeur Romão Gonçalves</p>",
+    "<p>Desafiador sem medo de Spalla e Benedicto</p>",
+    "<p>Trenador de Jack Johnson e do bravo Carpentier</p>",
+    "<p>Conforme a photographia</p>",
+    "<p>Vinde todos á Rua Padre João Manuel</p>",
+    "<p>Na Penha</p>",
+    "<p>Trenar ao ar livre</p>",
+    "<p>As senhoritas encontrarão</p>",
+    "<p>A Exma Sra Charlota Argentina boxista</p>",
+    "<p>E os marmanjos verão Romão</p>",
+    "<p>Detentor do record do mundo</p>",
+    "<p>De cantar e nadar vestido ao mesmo tempo</p>",
+    "<p>Acompanhado por uma banda de musica</p>",
+    "<p>Como se pode ver no cinema</p>",
+    "<p>E deante dos Reis da Belgica</p>",
+    "<p>E outros reis</p>",
+    "<p><b>Digestão</b></p>",
+    "<p>A couve mineira tem gosto de bife inglez</p>",
+    "<p>Depois do café e da pinga</p>",
+    "<p>O gozo de accender a palha</p>",
+    "<p>Enrolando o fumo</p>",
+    "<p>De Barbacena ou de Goyaz</p>",
+    "<p>Cigarro cavado</p>",
+    "<p>Conversa sentada</p>",
+    "<p><b>Reclame</b></p>",
+    "<p>Fala a graciosa actriz</p>",
+    "<p>Margarida Perna Grossa</p>",
+    "<p>Linda côr—que admiravel loção</p>",
+    "<p>Considero lindacôr o complemento</p>",
+    "<p>Da toelette feminina da mulher</p>",
+    "<p>Pelo seu perfume agradavel</p>",
+    "<p>E como tonico do cabello garçonne</p>",
+    "<p>Se entendam todas com Seu Fagundes</p>",
+    "<p>Unico depositório</p>",
+    "<p>Nos E. U. do Brasil</p>",
+    "<p><b>Bengalo</b></p>",
+    "<p>Bicos elasticos sob o jersey</p>",
+    "<p>Um maxixe escorrega dos dedos morenos</p>",
+    "<p>De Gilberta</p>",
+    "<p>Janella</p>",
+    "<p>Sotas e azes desertaram o ceo das estradas de rodagem</p>",
+    "<p>O piano fox-trota</p>",
+    "<p>Domingaliza</p>",
+    "<p>Um gallo canta no territorio do terreiro</p>",
+    "<p>A campainha telephona</p>",
+    "<p>Cretones</p>",
+    "<p>O cinema dos negocios</p>",
+    "<p>Planos de comprar uma ford</p>",
+    "<p>O piano fox-trota</p>",
+    "<p>Janella</p>",
+    "<p>Bondes</p>",
+    "<p><b>Passionaria</b></p>",
+    "<p>Meu amigo</p>",
+    "<p>Foi-me impossivel vir hoje</p>",
+    "<p>Porque Armando veiu commigo</p>",
+    "<p>Como se foras tú</p>",
+    "<p>Necessito muito de algum dinheiro</p>",
+    "<p>Arranja-m’o</p>",
+    "<p>Deixo-te um beijo na porta</p>",
+    "<p>Da garçonniere</p>",
+    "<p>E sou a sinceridade</p>",
+    "<p><b>Hippica</b></p>",
+    "<p>Saltos records</p>",
+    "<p>Cavallos da Penha</p>",
+    "<p>Correm jockeys de Higyenopolis</p>",
+    "<p>Os magnatas</p>",
+    "<p>As meninas</p>",
+    "<p>E a orchestra toca</p>",
+    "<p>Chá</p>",
+    "<p>Na sala de cocktails</p>",
+    "<h3>ROTEIRO DAS MINAS</h3>",
+    "<p><span id=\"s15\"/><b>Convite</b></p>",
+    "<p>São João del Rey</p>",
+    "<p>A fachada do Carmo</p>",
+    "<p>A egreja branca de São Francisco</p>",
+    "<p>Os morros</p>",
+    "<p>O corrego do Lenheiro</p>",
+    "<p>Ide a São João del Rey</p>",
+    "<p>De trem</p>",
+    "<p>Como os paulistas foram</p>",
+    "<p>A pé de ferro</p>",
+    "<p><b>Immutabilidade</b></p>",
+    "<p>Moça bonita em penca</p>",
+    "<p>Sete-Lagôas</p>",
+    "<p>Sabará</p>",
+    "<p>Cahete</p>",
+    "<p>O corrego que ainda tem ouro</p>",
+    "<p>Entre a estação e a cidade</p>",
+    "<p>E o mequetrefe</p>",
+    "<p>Vae tocar viola nas vendas</p>",
+    "<p>Porque a bateia está alli mesmo</p>",
+    "<p><b>Traituba</b></p>",
+    "<p>O sobrado parecia uma egreja</p>",
+    "<p>Curraes</p>",
+    "<p>E uma e outra arvore</p>",
+    "<p>Para amarrar os bois</p>",
+    "<p>O pomar de toda fruta</p>",
+    "<p>E a passarinhada</p>",
+    "<p>Joá na roça de milho</p>",
+    "<p>Carros de fumo puxados por 12 bois</p>",
+    "<p>Codorna tucano perdiz araponga</p>",
+    "<p>Jacú nhambú jurity</p>",
+    "<p><b>Semana santa</b></p>",
+    "<p>A matraca alegre</p>",
+    "<p>Debaixo do ceu de commemoração</p>",
+    "<p>Diz que a Tragedia passou longe</p>",
+    "<p>O Brasil é onde o sangue corre</p>",
+    "<p>E o ouro se encaixa</p>",
+    "<p>No coração da muralha negra</p>",
+    "<p>Recortada</p>",
+    "<p>Laminada</p>",
+    "<p>Verde</p>",
+    "<p><b>Procissão do enterro</b></p>",
+    "<p>A Veronica estende os braços</p>",
+    "<p>E canta</p>",
+    "<p>O pallio parou</p>",
+    "<p>Todos escutam</p>",
+    "<p>A voz na noite</p>",
+    "<p>Cheia de ladeiras accesas</p>",
+    "<p><b>Symbologia</b></p>",
+    "<p>Abranhão tem bigodes pretos</p>",
+    "<p>E sabia que Deus collocava o Anjo atraz delle</p>",
+    "<p>Isaac é innocente pequeno e núzinho</p>",
+    "<p>Os homens que carregam o caixão</p>",
+    "<p>Estão todos de branco</p>",
+    "<p>E descalços</p>",
+    "<p>O soldado romano</p>",
+    "<p>E’ zangadissimo</p>",
+    "<p>E tem cabello na cara</p>",
+    "<p>O padre sahiu para a rua</p>",
+    "<p>De dentro de um quadro antigo</p>",
+    "<p><b>São José del Rey</b></p>",
+    "<p>Bananeiras</p>",
+    "<p>O sol</p>",
+    "<p>O cansaço da illusão</p>",
+    "<p>Egrejas</p>",
+    "<p>O ouro na serra de pedra</p>",
+    "<p>A decadencia</p>",
+    "<p><b>Sabbado de alleluia</b></p>",
+    "<p>Serpentes de fogo procuram morder o ceo</p>",
+    "<p>E estouram</p>",
+    "<p>A praça publica está cheia</p>",
+    "<p>E a execução espera o arcebispo</p>",
+    "<p>Sahir da historia colonial</p>",
+    "<p>Longe vae tempo soltaram a lua</p>",
+    "<p>Como um balão de dentro da serra</p>",
+    "<p>Judas balança cahido numa arvore</p>",
+    "<p>Do ceu doirado e altissimo</p>",
+    "<p>Jardins</p>",
+    "<p>Palmeiras</p>",
+    "<p>Negros</p>",
+    "<p><b>Bumba meu boi</b></p>",
+    "<p>Descollocado</p>",
+    "<p>Arrebentado</p>",
+    "<p>Vae sahi</p>",
+    "<p>A companhia do arraiá</p>",
+    "<p>Da Boa Sorte</p>",
+    "<p>Sob o estandarte</p>",
+    "<p>A tourada dansa</p>",
+    "<p>Na musica nocturna</p>",
+    "<p><b>Resurreição</b></p>",
+    "<p>Um atropello de sinos processionaes</p>",
+    "<p>No silencio</p>",
+    "<p>Lá fóra tudo volta</p>",
+    "<p>A’ espectaculosa tranquilidade de Minas</p>",
+    "<p><b>Menina e moça</b></p>",
+    "<p>Gostei de todas as festas</p>",
+    "<p>Porque esse negocio de missa</p>",
+    "<p>E procissão</p>",
+    "<p>E’ só para os olhares</p>",
+    "<p>Vou agora triste no trem</p>",
+    "<p>Com aquella paixão</p>",
+    "<p>No coração</p>",
+    "<p>Vou emmagrecer</p>",
+    "<p>Junto ás palmeiras</p>",
+    "<p>Malditas</p>",
+    "<p>Da fazenda</p>",
+    "<p><b>Casa de Tiradentes</b></p>",
+    "<p>A Inconfidencia</p>",
+    "<p>No Brasil do ouro</p>",
+    "<p>A historia morta</p>",
+    "<p>Sem sentido</p>",
+    "<p>Vasia como a casa immensa</p>",
+    "<p>Maravilhas coloniaes nos tectos</p>",
+    "<p>A egreja abandonada</p>",
+    "<p>E o sol sobre muros de laranja</p>",
+    "<p>Na paz do capim</p>",
+    "<p><b>Chagas Doria</b></p>",
+    "<p>Picássos na parede branca</p>",
+    "<p>E mais nada</p>",
+    "<p>Sob o tecto de caixões</p>",
+    "<p>Mas na sachristia</p>",
+    "<p>Uma imagem barbuda</p>",
+    "<p>Arregalada de santidade</p>",
+    "<p>Me espera como uma creança de collo</p>",
+    "<p><b>Mappa</b></p>",
+    "<p>Ibitiruna</p>",
+    "<p>Campos sertanejos</p>",
+    "<p>Carmo da Matta</p>",
+    "<p>Tartaria</p>",
+    "<p>E a machina de brincadeira</p>",
+    "<p>Que corre dois dias</p>",
+    "<p>Atraz da barra do Paraopeba</p>",
+    "<p><b>Capella Nova</b></p>",
+    "<p>Salão Mocidade</p>",
+    "<p>Hotel do Chico</p>",
+    "<p>Uma egreja velha e côr de rosa</p>",
+    "<p>Na decoração dos bananaes</p>",
+    "<p>Dos coqueiraes</p>",
+    "<p><b>Documental</b></p>",
+    "<p>E’ o Oeste no sentido cinematographico</p>",
+    "<p>Um passaro caçoa do trem</p>",
+    "<p>Maior do que elle</p>",
+    "<p>A estação proxima chama-se Bom Successo</p>",
+    "<p>Floresta colinas cortes</p>",
+    "<p>E subito a fazenda nos coqueiros</p>",
+    "<p>Um grupo de meninas entra no film</p>",
+    "<p><b>Paisagem</b></p>",
+    "<p>Na athmosphera violeta</p>",
+    "<p>A madrugada desbota</p>",
+    "<p>Uma pyramide quebra o horizonte</p>",
+    "<p>Torres espirram do chão ainda escuro</p>",
+    "<p>Pontes trazem nos pulsos rios bramindo</p>",
+    "<p>Entre fogos</p>",
+    "<p>Tudo novo se desencapotando</p>",
+    "<p><b>Longo da linha</b></p>",
+    "<p>Coqueiros</p>",
+    "<p>Aos dois</p>",
+    "<p>Aos tres</p>",
+    "<p>Aos grupos</p>",
+    "<p>Altos</p>",
+    "<p>Baixos</p>",
+    "<p><b>Santa Quiteria</b></p>",
+    "<p>Palmas immensas</p>",
+    "<p>Sobem dos caules occultos</p>",
+    "<p>Cercas e cavallos</p>",
+    "<p>E a raça que se apruma</p>",
+    "<p><b>Approximação da capital</b></p>",
+    "<p>Trazem-nos poemas no trem</p>",
+    "<p>Azues e vermelhos</p>",
+    "<p>Como a terra e o horizonte</p>",
+    "<p>É um hotel rigorosamente familiar</p>",
+    "<p>Que offerece vantagens reaes</p>",
+    "<p>Aos dignos forasteiros</p>",
+    "<p>Havendo o maximo escrupulo na direcção da cosinha</p>",
+    "<p>Casas defendem o vosso proprio interesse</p>",
+    "<p>Proporcionando-vos uma economia</p>",
+    "<p>De 2$000, de 3$000</p>",
+    "<p>Impermeaveis</p>",
+    "<p>Borzeguins</p>",
+    "<p>Pyjamas</p>",
+    "<p><b>Barreiro</b></p>",
+    "<p>Estradas de rodagem</p>",
+    "<p>E o canto dos meninos azues da Gameleira</p>",
+    "<p>A paisagem nos abraça</p>",
+    "<p>Pontes</p>",
+    "<p>Alvenaria</p>",
+    "<p>Ninhos</p>",
+    "<p>Passarinhos</p>",
+    "<p>A escola e a fazenda de duzentos annos</p>",
+    "<p><b>Canção do Vira</b></p>",
+    "<p>Coa comade pode</p>",
+    "<p>Pode</p>",
+    "<p>Quá o quê</p>",
+    "<p>Afinca</p>",
+    "<p>Afinca</p>",
+    "<p><b>Lagoa Santa</b></p>",
+    "<p>Aguas azues no milagre dos mattos</p>",
+    "<p>Um cemiterio negro</p>",
+    "<p>Ruas de casas despencando a pique</p>",
+    "<p>No ceu reflectido</p>",
+    "<p><b>Viveiro</b></p>",
+    "<p>Bananeiras monumentaes</p>",
+    "<p>Mas no primeiro plano</p>",
+    "<p>O cachorro é maior que a menina</p>",
+    "<p>Côr de ouro fosco</p>",
+    "<p>As casas do valle</p>",
+    "<p>São habitadas pela passarada matinal</p>",
+    "<p>Que grita de longe</p>",
+    "<p>Junto á Capella</p>",
+    "<p>Ha um pintor</p>",
+    "<p>Marcolino de Santa Luzia</p>",
+    "<p><b>Sabará</b></p>",
+    "<p>Este corrego ha trezentos annos</p>",
+    "<p>Que attrahe os faiscadores</p>",
+    "<p>Debaixo das serras</p>",
+    "<p>No fundo da bateia lavada</p>",
+    "<p>O sol brilha como ouro</p>",
+    "<p>Outrora havia negros a cada metro de margem</p>",
+    "<p>Para virar o rio metalico</p>",
+    "<p>Que ia no dorso dos burros</p>",
+    "<p>E das caravellas</p>",
+    "<p>Borba Gato</p>",
+    "<p>Os paulistas trahidos</p>",
+    "<p>Sacrilegios</p>",
+    "<p>O vento</p>",
+    "<p><b>Ouro Preto</b></p>",
+    "<p>Vamos visitar São Francisco de Assis</p>",
+    "<p>Egreja feita pela gente de Minas</p>",
+    "<p>O sachristão que é vizinho da Maria Canna-Verde</p>",
+    "<p>Abre e mostra o abandono</p>",
+    "<p>Os pulpitos do Aleijadinho</p>",
+    "<p>O tecto do Athayde</p>",
+    "<p>Mas a dramatização finalizou</p>",
+    "<p>Ladeiras do passado</p>",
+    "<p>Esquartejamentos e conjurações</p>",
+    "<p>Sob o Itacolomy</p>",
+    "<p>Nos poços mecanicos policiados</p>",
+    "<p>Da Passagem</p>",
+    "<p>E em alguns maus alexandrinos</p>",
+    "<p>Só o Morro da Queimada</p>",
+    "<p>Fala do Conde de Assumar</p>",
+    "<p><b>Congonhas do Campo</b></p>",
+    "<p>Ha um hotel novo que se chama York</p>",
+    "<p>E lá em cima na palma da mão da montanha</p>",
+    "<p>A igreja no circulo architectonico dos Passos</p>",
+    "<p>Paineis quadros imagens</p>",
+    "<p>A religiosidade no socego do sol</p>",
+    "<p>Tudo puro como o Aleijadinho</p>",
+    "<p>Um carro de boi canta como um orgão</p>",
+    "<p><b>Occaso</b></p>",
+    "<p>No amphithetro de montanhas</p>",
+    "<p>Os prophetas do Aleijadinho</p>",
+    "<p>Monumentalizam a paisagem</p>",
+    "<p>As cupulas brancas dos Passos</p>",
+    "<p>E os cocares revirados das palmeiras</p>",
+    "<p>São degraus da arte de meu paiz</p>",
+    "<p>Onde ninguem mais subiu</p>",
+    "<p>Biblia de pedra sabão</p>",
+    "<p>Banhada no ouro das minas</p>",
+    "<h3>LOYDE BRASILEIRO</h3>",
+    "<p><span id=\"s16\"/><b>Canto do regresso a Patria</b></p>",
+    "<p>Minha terra tem palmares</p>",
+    "<p>Onde gorgeia o mar</p>",
+    "<p>Os passarinhos aqui</p>",
+    "<p>Não cantam como os de lá</p>",
+    "<p>Minha terra tem mais rosas</p>",
+    "<p>E quasi que mais amores</p>",
+    "<p>Minha terra tem mais ouro</p>",
+    "<p>Minha terra tem mais terra</p>",
+    "<p>Ouro terra amor e rosas</p>",
+    "<p>Eu quero tudo de lá</p>",
+    "<p>Não permitta Deus que eu morra</p>",
+    "<p>Sem que volte para lá</p>",
+    "<p>Não permitta Deus que eu morra</p>",
+    "<p>Sem que volte pra São Paulo</p>",
+    "<p>Sem que veja a Rua 15</p>",
+    "<p>E o progresso de São Paulo</p>",
+    "<p><b>Tarde de partida</b></p>",
+    "<p>Casas embandeiradas</p>",
+    "<p>De janellas</p>",
+    "<p>De Lisboa</p>",
+    "<p>Terremoto azul</p>",
+    "<p>Fixado</p>",
+    "<p>Nos nevoeiros historicos</p>",
+    "<p>O teu velho verde</p>",
+    "<p>Crepita de verdura</p>",
+    "<p>E de pharoes</p>",
+    "<p>Para o adeus da patria quinhentista</p>",
+    "<p>E o accaso dos Brasis</p>",
+    "<p><b>Cielo e mare</b></p>",
+    "<p>O mar</p>",
+    "<p>Canta como um canario</p>",
+    "<p>Um compatriota de bôa familia</p>",
+    "<p>Empanturra-se de whisky</p>",
+    "<p>No bar</p>",
+    "<p>Familias tristes</p>",
+    "<p>Alguns gigolôs sem effeito</p>",
+    "<p>Eu jogo</p>",
+    "<p>Ella joga</p>",
+    "<p>O navio joga</p>",
+    "<p><b>O cruzeiro</b></p>",
+    "<p>Primeiro pharol de minha terra</p>",
+    "<p>Tão alto que parece construido no ceu</p>",
+    "<p>Cruz imperfeita</p>",
+    "<p>Que marcas o calor das florestas</p>",
+    "<p>E os discurssos de 22 camaras de deputados</p>",
+    "<p>Silencio sobre o mar do Equador</p>",
+    "<p>Perto de Alpha e de Beta</p>",
+    "<p>Perdão dos analphabetos que contam casos</p>",
+    "<p>Accaso</p>",
+    "<p><b>Rochedos São Paulo</b></p>",
+    "<p>Everest da Atlantida</p>",
+    "<p>Vanguarda calcinada do Brasil</p>",
+    "<p>Ponto geocentrico eriçado</p>",
+    "<p>Contra as escarpas das ondas</p>",
+    "<p>Do Amazonas</p>",
+    "<p>Poleiro de Gago Coutinho</p>",
+    "<p><b>Fernando de Noronha</b></p>",
+    "<p>De longe pareces uma cathedral</p>",
+    "<p>Gravando a latitude</p>",
+    "<p>Terra habitada no mar</p>",
+    "<p>Pela minha gente</p>",
+    "<p>Entre contrafortes e penedos vulcanicos</p>",
+    "<p>Uma ladeira coberta de matto</p>",
+    "<p>Indica a colonia lado a lado</p>",
+    "<p>Um muro branco de cemiterio</p>",
+    "<p>A egreja</p>",
+    "<p>Quatro antenas</p>",
+    "<p>Levantadas entre a Europa e a America</p>",
+    "<p>Um pharol e um cruzeiro</p>",
+    "<p><b>Recife</b></p>",
+    "<p>Desenvoltura</p>",
+    "<p>Attração sinuosa</p>",
+    "<p>Da terra pernambucana</p>",
+    "<p>Tudo se enlaça</p>",
+    "<p>E absorve em ti</p>",
+    "<p>Rectilinea</p>",
+    "<p>Canna de assucar</p>",
+    "<p>Dobrada</p>",
+    "<p>Para deixar mais alta</p>",
+    "<p>Olinda</p>",
+    "<p>Plantada</p>",
+    "<p>Sobre uma onda linda</p>",
+    "<p>Do mar pernambucano</p>",
+    "<p>Mas os guindastes</p>",
+    "<p>São canhões que ficaram</p>",
+    "<p>Em memoria</p>",
+    "<p>Da defeza da Patria</p>",
+    "<p>Contra os hollandezes</p>",
+    "<p>Chaminés</p>",
+    "<p>Palmares do caes</p>",
+    "<p>Perpendiculares aos hangars</p>",
+    "<p>E ás broas negras d’oleo</p>",
+    "<p>Baluartes do progresso</p>",
+    "<p>Para render</p>",
+    "<p>Os velhos fortes</p>",
+    "<p>Carcomidos</p>",
+    "<p>Pelos institutos historicos</p>",
+    "<p>Na paisagem guerreira</p>",
+    "<p>Os coqueiros se empennacham</p>",
+    "<p>Como guerreiros em festa</p>",
+    "<p>Ruas imperiaes</p>",
+    "<p>Palmeiras imperiaes</p>",
+    "<p>Pontes imperiaes</p>",
+    "<p>As tuas moradias</p>",
+    "<p>Vestidas de azul e de amarello</p>",
+    "<p>Não contradizem</p>",
+    "<p>Os prazeres civilizados</p>",
+    "<p>Da Rua Nova</p>",
+    "<p>Nos teus parallelepipedos</p>",
+    "<p>Os melhores do mundo</p>",
+    "<p>Os automoveis</p>",
+    "<p>Do Novo Mundo</p>",
+    "<p>Cortam as pontes ancestraes</p>",
+    "<p>Do Capiberibe</p>",
+    "<p>Desenvoltura</p>",
+    "<p>Concreto sinuoso</p>",
+    "<p>Que liga o arranha-ceu</p>",
+    "<p>A’ bençam das tuas egrejas</p>",
+    "<p>Velhas</p>",
+    "<p>De abençoar</p>",
+    "<p>A gente corajosa</p>",
+    "<p>De Pernambuco</p>",
+    "<p><b>Escala</b></p>",
+    "<p>Sob um solzinho progressista</p>",
+    "<p>Ha gente parada no caes</p>",
+    "<p>Vendo um guindaste</p>",
+    "<p>Dar tiro no ceu</p>",
+    "<p><b>Versos bahianos</b></p>",
+    "<p>Tua orla Bahia</p>",
+    "<p>No beneficio destas aguas profundas</p>",
+    "<p>E o matto encrespado do Brasil</p>",
+    "<p>Uma jangada leva os teus homens morenos</p>",
+    "<p>De chapeu de palha</p>",
+    "<p>Pelos campos de batalha</p>",
+    "<p>Da Renascença</p>",
+    "<p>Este mesmo mar azul</p>",
+    "<p>Feito para as descidas</p>",
+    "<p>Dos hydroplanos de meu seculo</p>",
+    "<p>Frequentado rendez-vous</p>",
+    "<p>De Hollandezes de Condes e de Padres</p>",
+    "<p>Que Amaralina actualiza</p>",
+    "<p>Poste das saudades transatlanticas</p>",
+    "<p>Riscando o ocre photographico</p>",
+    "<p>Entre Itapoan e o pharol tropical</p>",
+    "<p>A bandeira nacional agita-se sobre o Brasil</p>",
+    "<p>A cidade alteia cupulas</p>",
+    "<p>Torres coqueiros</p>",
+    "<p>Arvores transbordando em mangas rosas</p>",
+    "<p>Até os navios ancorados</p>",
+    "<p>Forte de São Marcello</p>",
+    "<p>Panella de pedra da historia colonial</p>",
+    "<p>Cosinhando palmas</p>",
+    "<p>E as tuas ruas entreposto do Mundo</p>",
+    "<p>E os teus sertanejos asphaltados</p>",
+    "<p>E o teu anno de egrejas differentes</p>",
+    "<p>Com um grande dia santo</p>",
+    "<p>Cathedral da Bahia</p>",
+    "<p>Genuflexorio dos primeiros potentados</p>",
+    "<p>Confessionario dos inquisidores</p>",
+    "<p>Cathedral</p>",
+    "<p>E’s o fim do roteiro de Roberio Dias</p>",
+    "<p>Romance de Alencar</p>",
+    "<p>Encadernado em ouro</p>",
+    "<p>Por dentro</p>",
+    "<p>Mais grandiosa que São Pedro</p>",
+    "<p>Cathedral do Novo Mundo</p>",
+    "<p>Passa uma yole</p>",
+    "<p>Com remadores brancos</p>",
+    "<p>No occaso indigesto</p>",
+    "<p>De Itaparica</p>",
+    "<p><b>Noite no Rio</b></p>",
+    "<p>O Pão de Assucar</p>",
+    "<p>E’ Nossa Senhora da Apparecida</p>",
+    "<p>Coroada de luzes</p>",
+    "<p>Uma mulata passa nas Avenidas</p>",
+    "<p>Como uma rainha de palco</p>",
+    "<p>Talco</p>",
+    "<p>Facil</p>",
+    "<p>Arvores sem emprego</p>",
+    "<p>Dormem de pé</p>",
+    "<p>Ha um milhão de maxixes</p>",
+    "<p>Na preguiça</p>",
+    "<p>Que vem do fundo da colonia</p>",
+    "<p>Do mar</p>",
+    "<p>Da belleza de Dona Guanabara</p>",
+    "<p>Paixões de feerie</p>",
+    "<p>O Minas Geraes pisca para o Cruzeiro</p>",
+    "<p><b>Annuncio de São Paulo</b></p>",
+    "<p>Antes da chegada</p>",
+    "<p>Affixam nos offices de bordo</p>",
+    "<p>Um convite impresso em inglez</p>",
+    "<p>Onde se contam maravilhas de minha cidade</p>",
+    "<p>Sometimes called the Chicago of South America</p>",
+    "<p>Situada num planalto</p>",
+    "<p>2.700 pés acima do mar</p>",
+    "<p>E distando 79 kilometros do porto de Santos</p>",
+    "<p>Ella é uma gloria da America contemporanea</p>",
+    "<p>A sua sanidade é perfeita</p>",
+    "<p>O clima brando</p>",
+    "<p>E se tornou notavel</p>",
+    "<p>Pela belleza fóra do commum</p>",
+    "<p>Da sua construcção e da sua flora</p>",
+    "<p>A Secretaria da Agricultura fornece dados</p>",
+    "<p>Para os negocios que ahi se queiram realizar</p>",
+    "<p><b>Contrabando</b></p>",
+    "<p>Os alfandegueiros de Santos</p>",
+    "<p>Examinaram minhas malas</p>",
+    "<p>Minhas roupas</p>",
+    "<p>Mas se esqueceram de ver</p>",
+    "<p>Que eu trazia no coração</p>",
+    "<p>Uma saudade feliz</p>",
+    "<p>De Paris</p>",
+    "<p>LAUS DEO</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": [
+        "s0"
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": [
+        "s9"
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": [
+        "s10"
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": [
+        "s11"
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": [
+        "s12"
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": [
+        "s13"
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": [
+        "s14"
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": [
+        "s15"
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": [
+        "s16"
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 29,
+      "title": "HISTORIA DO BRASIL"
+    },
+    {
+      "paragraph": 30,
+      "title": "PERO VAZ CAMINHA"
+    },
+    {
+      "paragraph": 51,
+      "title": "GANDAVO"
+    },
+    {
+      "paragraph": 102,
+      "title": "O CAPUCHINHO CLAUDE D’ABBEVILLE"
+    },
+    {
+      "paragraph": 133,
+      "title": "FREI VICENTE DO SALVADOR"
+    },
+    {
+      "paragraph": 155,
+      "title": "FERNÃO DIAS PAES"
+    },
+    {
+      "paragraph": 167,
+      "title": "FREI MANOEL CALADO"
+    },
+    {
+      "paragraph": 178,
+      "title": "J. M. P. S."
+    },
+    {
+      "paragraph": 187,
+      "title": "PRINCIPE DOM PEDRO"
+    },
+    {
+      "paragraph": 202,
+      "title": "POEMAS DA COLONIZAÇÃO"
+    },
+    {
+      "paragraph": 297,
+      "title": "SÃO MARTINHO"
+    },
+    {
+      "paragraph": 424,
+      "title": "R P 1"
+    },
+    {
+      "paragraph": 571,
+      "title": "CARNAVAL"
+    },
+    {
+      "paragraph": 614,
+      "title": "SECRETARIO DOS AMANTES"
+    },
+    {
+      "paragraph": 648,
+      "title": "POSTES DA LIGHT"
+    },
+    {
+      "paragraph": 919,
+      "title": "ROTEIRO DAS MINAS"
+    },
+    {
+      "paragraph": 1179,
+      "title": "LOYDE BRASILEIRO"
+    }
+  ],
+  "paragraphCount": 1394,
+  "wordCount": 5708,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "79326",
+    "url": "https://www.gutenberg.org/cache/epub/79326/pg79326-images.html",
+    "edition": "Paris, Au Sans Pareil, 1925. Seleção editorial do texto de Oswald de Andrade.",
+    "transcriptionCredits": "Laura Natal and The Online Distributed Proofreading Team at www.pgdp.net (This book was produced from images made available by the HathiTrust Digital Library.)"
+  },
+  "description": "Pau Brasil, de Oswald de Andrade. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Pau Brasil, de Oswald de Andrade. Leitura online, PDF e EPUB.",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#674a33",
+    "background": "#faf2ec",
+    "text": "#3b322c",
+    "muted": "#635448",
+    "border": "#cfc1b6",
+    "track": "#d4bca9"
+  },
+  "pdfPages": 64,
+  "downloads": {
+    "pdf": {
+      "filename": "pau-brasil_oswald-de-andrade.pdf",
+      "bytes": 975391,
+      "sha256": "d7163fdad28e2a20dbe20fa3f861163e60fe456e77e0f796fd5bda1a9404a505"
+    },
+    "epub": {
+      "filename": "pau-brasil_oswald-de-andrade.epub",
+      "bytes": 848789,
+      "sha256": "d726d9498ea4a92be9da9baa73bf2b9b9376eb444195c9530c9dc465bcd90bd4"
+    }
+  }
+}

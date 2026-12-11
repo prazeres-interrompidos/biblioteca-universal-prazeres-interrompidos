@@ -1,0 +1,723 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "id": "a-outra",
+  "title": "A Outra",
+  "originalTitle": "A Outra",
+  "author": "D. João da Câmara",
+  "language": "pt-PT",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-11",
+  "publishedDate": "2026-12-11",
+  "releaseTag": "biblioteca-universal-30-edicoes-20261211",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+  "technical": [
+    "<b>A Outra · D. João da Câmara</b>",
+    "Biblioteca Universal · Contos. Edição de Prazeres Interrompidos, 2026.",
+    "Edição-fonte: Contos. Lisboa, Guimarães, Libanio &amp; C.ia, 1900.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/31905/pg31905-images.html#SECTION00030\">Project Gutenberg, eBook n.º 31905</a>.",
+    "Transcrição: Produced by Pedro Saborano (This file was produced fromimages generously made available by The Internet Archive).",
+    "Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "titlePage": {
+    "title": "A Outra",
+    "author": "D. João da Câmara",
+    "collection": "Contos",
+    "genre": "Contos",
+    "specialCollection": "Um livro, um conto",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "paragraphs": [
+    "<h1><span id=\"s0\">A OUTRA</span> </h1>",
+    "<p>Era em fins d'agosto, á hora do meio dia.</p>",
+    "<p>Havia um instante, que, na torre pequenina da egreja, o sacristão, com a\ncabeça abrigada do sol por um grande lenço de fundo vermelho com ramagens\namarellas, tinha feito soar vagarosamente as ave-marias.</p>",
+    "<p>Hora do descanço. Alguns dos que trabalhavam\nmais perto recolheram a casa para jantar e socegar um pedaço, durante a\nsesta.</p>",
+    "<p>Depois tudo pareceu adormecer na aldeia. Junto aos muros, enfileiradas todas\nna nesgasinha de sombra, as gallinhas dormitavam; os passaros nos salgueiraes,\nque sombreavam o ribeiro, tinham emmudecido. No interior das casas nenhum\nrumor, por entre a folhagem nenhuma viração. Até as carroças, nos pateos, com\nos varaes aprumados, pareciam, como n'um espreguiçamento, dispôr-se para o\nsomno.</p>",
+    "<p>O sol quasi a prumo dardejava sobre a aldeia os raios quentissimos,\nreverberados pelas paredes caiadas de fresco e pelos telhados novos vidrados,\nque pareciam em braza, e atravessava com elles as ramarias, enchendo o ribeiro\nde manchas movediças, multiformes, cheias de scintilações, como pedacinhos de\nmetal.</p>",
+    "<p>Era aquella a hora a que d'antes costumava recolher a casa o José Miguel, o\nmelhor caçador da aldeia, com a rede quasi a\ntrasbordar, tão cheia a trazia sempre de perdigotos e laparos.</p>",
+    "<p>Ainda elle vinha longe, já se ouviam os latidos alegres do cão, correndo na\nfrente.</p>",
+    "<p>Então a mulher, depois de haver posto a mesa, vinha para o limiar da porta,\nencostava-se á hombreira, e punha-se á espera, toda risonha, feliz, fresquinha\ncomo uma flôr, com o seu vestido de linho muito engommado.</p>",
+    "<p>Os que passavam iam-lhe dando as boas tardes.</p>",
+    "<p>—Não tarda ahi, diziam-lhe cumprimentando-a. E é como sempre: bolsa\ncheia e cartuxeira vasia.</p>",
+    "<p>*<br/>\n*      *</p>",
+    "<p>Tempos!... Tempos!</p>",
+    "<p>Havia quasi um mez que a pobre Marianna debalde esperava o marido áquella\nhora.</p>",
+    "<p>Agora, quando ouvia soar as ave-marias, vinha encostar a testa aos vidros da\njanella e, com as faces incendiadas, o ouvido\nattento, fitando os olhos numa casa que alvejava ao longe sobre a serra,\ndeixava correr em fio as lagrimas silenciosas.</p>",
+    "<p>E os que passavam, recolhendo ás casas, olhavam para ella com um modo tão\ntriste, que ainda mais a entristecia, e iam dizendo uns para os\noutros:—Coitadinha!</p>",
+    "<p>*<br/>\n*      *</p>",
+    "<p>O que lhe custava...! E quanto mais, ao recordar-se do outro verão que\npassára!</p>",
+    "<p>Para aquillo tinha casado, para mal decorrido um anno, um anno pouco mais,\nali se vêr sósinha, chorando o marido que lhe fugira!</p>",
+    "<p>Porque assim fôra rebelde aos conselhos do pae? Bem lh'o tinha elle prégado\nno proprio dia em que dera por aquelles amores!</p>",
+    "<p>O pobre mestre-escola, ouvindo-a conversar uma noite, á porta da rua, viera\nbuscal-a por um braço, arrastára-a pela escada até\nao quarto lá em cima, e ali, meneando a cabeça, de braços cruzados, lançando\nchispas pelos olhos, dissera-lhe apenas:—Senhora!</p>",
+    "<p>E ella começara a chorar e logo elle, ternissimo e afflicto, a enchera de\nbeijos.</p>",
+    "<p>Ainda não pensára n'aquillo...! Pois tão nova ainda, havia de assim\ndeixal-o? E então por quem? Pelo José Miguel, um valdevinos, um doido, um\nconquistador!</p>",
+    "<p>Recordára-lhe a morte da mãe que a deixára com trez annos entregue a elle, o\nque elle soffrera, os cuidados de que a rodeara, a educação que lhe dera.</p>",
+    "<p>Era á noite, noite muito serena, cheia de murmurios misteriosos, que se\nelevavam dos campos n'uma grande serenidade. Ouvia-se ao longe a queda das\naguas do ribeiro e o rodar das azenhas. A janella estava aberta e lá de fóra\nvinham perfumes quentes, fortes, no bafo carinhoso da primavera.</p>",
+    "<p>Junto da porta crescia uma roseira, que mettêra\npara dentro do quarto uma pernada insubmissa, toda cheia de cachos de rosas\npequeninas. Um rouxinol cantava no salgueiral, porque isto era no tempo dos\nninhos.</p>",
+    "<p>O mestre-escola approximou-se da janella e esteve por algum tempo respirando\naquelle ar que o refrescava agora, mas que lhe trouxe não sei que\nrecordações.</p>",
+    "<p>Olhou para a filha e viu-a crescida, com os peitos desenvolvidos, o pescoço\nmuito bem torneado, o cabello farto, enrolado no alto em duas tranças; viu-lhe\na carnadura branca, sadia e forte.</p>",
+    "<p>O rouxinol continuava a cantar e a pernada cheia de flores teve um movimento\nlanguido, vergando a um suspiro da noite.</p>",
+    "<p>O mestre-escola tomou uma respiração funda e fez um movimento d'hombros\nresignado.</p>",
+    "<p>—É preciso casar-te, não ha remedio.</p>",
+    "<p>Como por miudos se lembrava de toda a scena que tivera com o pae e dos\nconselhos que então lhe ouvira! Bem o previra elle que o José Miguel a havia de\nabandonar um dia, não porque fosse mau, mas porque\nera leviano, que havia de deixar a mulher como deixava agora as namoradas, que\ntinham sido, uma apoz outra, todas as raparigas da aldeia.</p>",
+    "<p>Que mal empregadas lagrimas ella chorára, até que afinal o pae consentira no\ncasamento!</p>",
+    "<p>Quantas vezes, feitas as pazes, tinham os trez commentado aquella\nhistoria!</p>",
+    "<p>*<br/>\n*      *</p>",
+    "<p>Um dia o mestre-escola fôra pelo Prior e outros convidado para uma caçada a\nque iria tambem o José Miguel.</p>",
+    "<p>Foi este quem, bastante atrapalhado, veio pela manhã bater-lhe á porta.</p>",
+    "<p>—Prompto, sr. Eustachio? Olhe que o Prior, ha mais de um quarto d'hora\nque está á sua espera no adro!</p>",
+    "<p>—Lá vou! lá vou! gritou de dentro o Eustachio.</p>",
+    "<p>E appareceu pouco depois, com a sua bota alta branca e o bonnet de pala\nverde, que usava havia dez annos.</p>",
+    "<p>—Adeus! disse ao José Miguel com máu modo.</p>",
+    "<p>—Sr. Eustachio...! respondeu este, cumprimentando-o, entre ironico e\natarantado.</p>",
+    "<p>E, erguendo os olhos, entreviu na unica janella do primeiro andar, detraz\ndas folhas da roseira, uma carinha muito bonita, mas muito triste, que lhe\nsorria por entre muitas lagrimas.</p>",
+    "<p>—Vamos! disse o Eustachio, pondo-se a caminho e olhando de revez para\no outro.</p>",
+    "<p>—Deixa estar, grande patife! ia pensando o José Miguel. Ainda hoje\nm'as has de pagar!</p>",
+    "<p>Chegaram ao adro, onde o Prior e mais dois amigos os esperavam com\nimpaciencia.</p>",
+    "<p>Depois de muitas recriminações e descomposturas, a que o Eustachio respondeu\ncom desculpas gaguejadas, começaram ali mesmo a caçada, porque a egreja era\nno fim da aldeia e no sopé d'um cabeço predilecto\ndas perdizes.</p>",
+    "<p>Vinte minutos depois, o cão do mestre-escola parava, e este, com o dedo no\ngatilho, esperava que as perdizes levantassem.</p>",
+    "<p>—Entra, cão!</p>",
+    "<p>Ouviram-se dois tiros; mas as perdizes foram-se voando com saude. O velho\ncaçador fez um movimento de máu genio.</p>",
+    "<p>Então o José Miguel, collocado um pouco mais longe, apontou serenamente,\ndescarregou por duas vezes a espingarda, e as perdizes, depois de por um\ninstante haverem batido convulsamente as azas, inclinaram as cabeças e\ndeixaram-se cahir a prumo, como coisas inertes.</p>",
+    "<p>—Que é lá isso? perguntou o Eustachio.</p>",
+    "<p>—O sr. não vê? disse-lhe o José Miguel, mostrando-lhe a caça morta.\nSão duas perdizes.</p>",
+    "<p>E depois baixinho para o Prior, mas não tão baixo que o Eustachio o não\nouvisse:</p>",
+    "<p>—E dois <em>bigodes</em>. Elle que os vá contando.</p>",
+    "<p>E contou-os, e não foram poucos.</p>",
+    "<p>Felizmente o Eustachio não era de reservas. O rapaz enthusiasmou-o.</p>",
+    "<p>—Bravo! dizia elle ao fim da tarde, com o olhito a luzir, o que era\ntambem d'umas beijocas a mais na borracha do Prior.</p>",
+    "<p>E depois, muito amigavelmente, pondo-lhe a mão no hombro:</p>",
+    "<p>—Sabes que tens quasi uma riqueza n'essa espingarda?</p>",
+    "<p>*<br/>\n*      *</p>",
+    "<p>Com que saudades a Marianna recordava esse momento em que, pela primeira\nvez, ouvira da bocca do pae um elogio ao namorado!</p>",
+    "<p>—Mas isto não obsta. Não quero! teimava ainda o Eustachio. Aquillo é\num cabeça no ar. Um dia deixa-te e ficas peor do que viuva!</p>",
+    "<p>Afinal consentira. Que lhe havia de fazer?</p>",
+    "<p>O José Miguel acirrára-se com aquella resistencia e, em vez de abandonar a\nrapariga, como fizéra ás outras, cada vez se mostrava mais assiduo junto da\nfilha do mestre-escola. A Marianna definhava-se, que era um dó vel-a.</p>",
+    "<p>O Eustachio, bem contra vontade, não teve outro remedio, consentiu.</p>",
+    "<p>*<br/>\n*      *</p>",
+    "<p>O bom tempo tem azas.</p>",
+    "<p>Com os olhos fitos na casa pequenina, que alvejava no alto da serra, a\ntriste chorava amargamente, lembrando-se d'aquelles primeiros mezes de casada e\ndas alegrias que tinha, quando ouvia ao longe os latidos do <em>Valente</em>,\nque voltava da caça.</p>",
+    "<p>Logo tirava da arca a toalha de linho muito alva, riscada pelo ferro; puxava\na mesa para defronte da janella, que uma parreira sombreava; dispunha-a com\nmuito cuidado, o logar d'ella e o d'elle, um defronte do outro, o cangirão cheio de vinho, o pão alvo partido\nem quartos, os pratos de fructa, que perfumavam a casa.</p>",
+    "<p>Então o <em>Valente</em> entrava muito bruto, saltando, muito desordeiro,\nquerendo que lhe abrissem a porta do pateo, para onde logo sahia a correr,\nenterrando o focinho na panella cheia de caldo e de grandes bocados de pão de\nmunição.</p>",
+    "<p>O José Miguel muito estafado, atirava para cima da arca a bolsa de caça,\nsorria ao ver aquelles arranjos e, enchendo a caneca do vinho muito fresco,\nbebia-o depois, de uma vez, d'olhos continuando a sorrir, soltando ao acabar um\nbello ah! de satisfação.</p>",
+    "<p>—Vamos a isto mulher, vamos a isto! dizia approximando da mesa a\ngrande cadeira de páu santo.</p>",
+    "<p>E, todo olhares gulosos, muito sorridente, de beiços estendidos, destapava a\nterrina e enterrava a concha nas sopas.</p>",
+    "<p>Emquanto ia comendo, vinham as historias do dia.</p>",
+    "<p>Ella pouco podia adeantar: estivera em casa trabalhando, não sabia nada de\nnovo.</p>",
+    "<p>Elle então contava façanhas do <em>Valente</em>, que, saciada a fome, muito\nsujo, muito lambusado, sentado a um canto, d'olhos meio-cerrados, esperava com\npaciencia o fim do jantar e a codea de queijo da sobremesa.</p>",
+    "<p>Estava muito velho, coitado do bicho! mas ainda nenhum lhe chegava.</p>",
+    "<p>Depois queixava-se da caça. As perdizes por aquelle calor andavam levadas da\nbreca! O que elle andára por aquelles mattos!</p>",
+    "<p>A mulher, sentada defronte d'elle, ria muito contente, mostrando-lhe os\ndentes muito brancos entre os labios vermelhos, com duas covinhas aos\ncantos.</p>",
+    "<p>Pois as perdizes andavam assim como elle dizia, e estava a rede ali tão\ncheia!</p>",
+    "<p>—Mas vê lá se outro consegue o mesmo, dizia o José Miguel todo\norgulhoso. É que d'aquillo e d'estas não ha outro que as tenha na aldeia.</p>",
+    "<p>E apontava para a espingarda e batia nas barrigas das pernas.</p>",
+    "<p>—São de ferro!</p>",
+    "<p>O mestre-escola vinha muita vez, depois do jantar, ter com elles á\nsobremesa, beber um copo de vinho e depenicar no queijo.</p>",
+    "<p>Caçador velho, muito conhecedor d'aquelles terrenos, gostava de dar\nconselhos ao genro, que o escutava attencioso.</p>",
+    "<p>Isto não obstava a que, sahindo juntos, o José Miguel, fizesse enfurecer o\nsogro, matando-lhe a caça que este errava.</p>",
+    "<p>—Ora anda lá, meu velho, resmungava muito alegre, apanha lá mais este,\npara a conta.</p>",
+    "<p>*<br/>\n*      *</p>",
+    "<p>Agora o José Miguel continuava a sahir todas as manhãs, mas só recolhia alta\nnoite. Ás vezes, nem recolhia, e ella, coitadita, levava as noites a chorar.</p>",
+    "<p>Quando o marido sahia, punha-se á janella e\nvia-o desapparecer por detraz da egreja, onde o sol nascente batia de chapa.\nPassados minutos, avistava-lhe o vulto, ao longe, na calva do pinhal. O\n<em>Valente</em> seguia-o cabisbaixo, triste, desconfiado, como que a extranhar\no dono. Desappareciam depois entre os pinheiros e ella já não podia cá debaixo\ntornar a avistal-os. Mas da chaminé da casa, que alvejava no alto, começava a\nelevar-se no ar muito sereno da manhã um penachinho de fumo azulado, que logo\nse desfazia no azul do céu.</p>",
+    "<p>Ella então deitava-se de bruços na cama, e chorava convulsamente.</p>",
+    "<p>*<br/>\n*      *</p>",
+    "<p>N'esse dia pela uma hora, o Eustachio entrou em casa da filha.</p>",
+    "<p>—O teu homem?</p>",
+    "<p>—Foi para a caça, respondeu a Marianna, sentando-se no leito e á\npressa limpando as lagrimas.</p>",
+    "<p>O mestre-escola trazia o bonnet de palla verde, a espingarda a tiracolo, o\npolvarinho e o chumbo. Não trazia a rede.</p>",
+    "<p>—Bem. Deixa-te estar. Escusas de te incommodar. Deita-te, filha, que\neu vou procural-o.</p>",
+    "<p>A Marianna quiz retel-o, extranhando-lhe os modos.</p>",
+    "<p>—Talvez o não encontre. Sabe Deus onde elle pára!</p>",
+    "<p>—Sabe-o Deus, sei-o eu e sabe-o a aldeia em peso, que é uma vergonha!\nrespondeu o Eustachio, apontando com a espingarda para o alto do pinhal. Olha,\nsabes o que vou fazer?</p>",
+    "<p>—Ó meu pae!... disse a rapariga, levantando-se do leito e vindo\nsegurar-lhe os braços.</p>",
+    "<p>—Deixa-me! Muito tenho eu esperado! Não teem mais que o castigo que\nambos merecem. Tu sabes quem ella é?</p>",
+    "<p>A Marianna disse que não com a cabeça.</p>",
+    "<p>Mas não havia de saber!...</p>",
+    "<p>—A Maria da Escusa, aquella cigana, que, não contente com ter dado\ncabo do marido, morto de desgostos, quer fazer outro tanto ao teu homem... e a\nti! Mas eu vou lá e mato-a, mato-a como quem mata uma loba!</p>",
+    "<p>E, apertando, nervoso, a espingarda contra o peito, saiu arrebatadamente.</p>",
+    "<p>A Marianna, cheia de susto, sem forças para seguir o pae, sem forças para\ngritar, deixou-se cahir no leito, desmaiada quasi, sem animo para pensar na\ndesgraça, que lhe estava acontecendo.</p>",
+    "<p>*<br/>\n*      *</p>",
+    "<p>Assim esteve por muito tempo. Despertaram a afinal uns latidos alegres, tão\nconhecidos d'ella. Sentou-se no leito. Os latidos approximaram-se, e por fim o\n<em>Valente</em> rompeu pelo quarto, saltando, cheio de fome, pedindo o jantar,\na arranhar na porta do pateo.</p>",
+    "<p>Ouviu então a voz do José Miguel. Vinha conversando com o pae e o que diziam\nnão era coisa triste, porque ambos riam ás gargalhadas.</p>",
+    "<p>A Marianna correu, muito chorosa, até á porta, e, muito excitada, cahiu\nsoluçando nos braços do marido.</p>",
+    "<p>—O que é isso? o que é isso? perguntava o Eustachio, tambem com um\nnósito na garganta. Choras então, porque eu te trouxe o homem? Se adivinhasse o\ndisparate, tinha o deixado lá ficar.</p>",
+    "<p>—Então, mulher, então? Que tens tu? dizia o José Miguel muito\ncommovido.</p>",
+    "<p>*<br/>\n*      *</p>",
+    "<p>Passada meia hora, arranjado o jantar á pressa, sentaram-se todos á mesa.</p>",
+    "<p>A curiosidade, que nem um dito, uma allusão deram motivo para saciar, sorria\nnos olhos vivos da Marianna.</p>",
+    "<p>Que se haveria passado?</p>",
+    "<p>Mas, quasi ao fim do jantar, o mestre-escola, que estava conversando muito\nanimadamente, enganou-se e, querendo beber á saude da filha, pegou no copo\nd'agua; o José Miguel, muito lampeiro, antes que o sogro désse pela distracção,\nlançou-lhe mão ao vinho e bebeu-o de um trago.</p>",
+    "<p>—Não é só na caça que se apanham <em>bigodes</em> sr. Eustachio.</p>",
+    "<p>—Não, não, respondeu o velho. E tu que o sabes d'hoje...!</p>",
+    "<p>O José Miguel fez-se muito vermelho, e, porque percebesse na mulher um\nsorriso em que a malicia apagára a tristeza, levantou-se da mesa e veio\nbeijal-a muito.</p>",
+    "<p>—Coitada da Marianna!</p>",
+    "<p>—Então ella... enganou-te?</p>",
+    "<p>—Porque falas n'isso? Que te importa? Que me importa?</p>",
+    "<p>A curiosidade da Marianna ainda não estava satisfeita.</p>",
+    "<p>—Com quem?... Dize... Dize... Com quem?</p>",
+    "<p>Então o mestre-escola, muito córado—era talvez da pinga? entendeu\ndever deixal-os sós, e sahiu a rir, com um arsinho trocista, muito contente, a\nesfregar as mãos.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "A OUTRA"
+    }
+  ],
+  "paragraphCount": 128,
+  "wordCount": 2453,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "31905",
+    "url": "https://www.gutenberg.org/cache/epub/31905/pg31905-images.html#SECTION00030",
+    "edition": "Contos. Lisboa, Guimarães, Libanio & C.ia, 1900.",
+    "transcriptionCredits": "Produced by Pedro Saborano (This file was produced fromimages generously made available by The Internet Archive)"
+  },
+  "description": "A Outra, de D. João da Câmara. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "A Outra, de D. João da Câmara. Leitura online, PDF e EPUB.",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#804f28",
+    "background": "#faf2ec",
+    "text": "#3b322c",
+    "muted": "#635448",
+    "border": "#cfc1b6",
+    "track": "#d4bca9"
+  },
+  "pdfPages": 16,
+  "downloads": {
+    "pdf": {
+      "filename": "a-outra_d-joao-da-camara.pdf",
+      "bytes": 847699,
+      "sha256": "1f7f967a7c1df048093cec30b94c10ddf35a0338d2b1a46fcb4412946444a13a"
+    },
+    "epub": {
+      "filename": "a-outra_d-joao-da-camara.epub",
+      "bytes": 788667,
+      "sha256": "d0fde2e4a0040989422de72918cce1979586635e092c5f08434a1f590054e986"
+    }
+  }
+}

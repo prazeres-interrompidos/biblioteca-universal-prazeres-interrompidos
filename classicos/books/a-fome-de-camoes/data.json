@@ -1,0 +1,970 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "id": "a-fome-de-camoes",
+  "title": "A Fome de Camões",
+  "originalTitle": "A Fome de Camões",
+  "author": "Gomes Leal",
+  "language": "pt-PT",
+  "collection": "Poesia",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-11",
+  "publishedDate": "2026-12-11",
+  "releaseTag": "biblioteca-universal-30-edicoes-20261211",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+  "technical": [
+    "<b>A Fome de Camões · Gomes Leal</b>",
+    "Biblioteca Universal · Poesia. Edição de Prazeres Interrompidos, 2026.",
+    "Edição-fonte: Lisboa, Empreza Litteraria Luso-Brazileira e Livraria Industrial, 1880. Poema em quatro cantos.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/21855/pg21855-images.html\">Project Gutenberg, eBook n.º 21855</a>.",
+    "Transcrição: Produced by Pedro Saborano. Para comentários àtranscrição visitept-scriba.blogspot.com/ (This book was producedfrom scanned images of public domain material from GoogleBook Search).",
+    "Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "titlePage": {
+    "title": "A Fome de Camões",
+    "author": "Gomes Leal",
+    "collection": "Poesia",
+    "genre": "Poesia",
+    "specialCollection": "",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "paragraphs": [
+    "<h2>CANTO PRIMEIRO</h2>",
+    "<h3>TRAGEDIA DA RUA</h3>",
+    "<p>Quando no mundo o Genio abandonado<br/>expira á fome e ao frio, indignamente,<br/>um livido remorso ensanguentado<br/>sacode o mundo tenebrosamente.<br/>Como o arrepio d'um terror sagrado,<br/>alguma cousa grita intimamente:<br/>como uma voz terrivel que suspira<br/>nas cordas vingativas d'uma Lyra.</p>",
+    "<p>E essa Lyra é só feita d'ameaças.<br/>Essa Lyra é só feita de vinganças.<br/>Essa Lyra só falla de desgraças,<br/>d'antigos crimes, de crueis lembranças.<br/>Essa Lyra espedaça e quebra as taças,<br/>calla os festins, e faz parar as danças,<br/>e essa Lyra ai! da tragica innocencia<br/>é a Lyra terrivel da Consciencia.</p>",
+    "<p>E a Lyra diz: O que fizeste, ó mundo!<br/>das grandes almas unicas, sagradas,<br/>das grandes frontes d'um sonhar profundo<br/>que eram as frontes as mais bem amadas?<br/>O que fizeste d'esse abysmo fundo<br/>de vontades mais rijas do que espadas,<br/>d'esses simples e santos corações<br/>que faziam chorar as multidões?</p>",
+    "<p>O que fizeste d'essas linguas d'ouro<br/>que sabiam pregar como os prophetas?<br/>Como enxugaste o seu comprido chôro?<br/>Como arrancaste as ponteagudas settas?<br/>O que fizeste, ó mundo! do thesouro<br/>que vós homens mortaes chamais poetas:<br/>mas cujo nome d'harmonias bellas<br/>só o sabem as Cousas e as Estrellas?</p>",
+    "<p>Deitaste ao lodo, á rua, e aviltamento<br/>esses que adora a Natureza inteira,<br/>esmagaste entre as pedras o talento,<br/>os seus craneos quebraste, na cegueira!<br/>As suas cinzas espalhaste ao vento!<br/>Profanaste os seus louros na poeira!<br/>E repousam sem lastimas nem lousas<br/>os que viam as lagrimas das Cousas!...</p>",
+    "<p>Por isso me ouvirás em toda a parte<br/>como um soluço e um grito vingador,<br/>n'uma alta torre, atraz d'um baluarte,<br/>entre os festins, nas convulsões do amor.<br/>Na paz, ou levantando o estandarte<br/>da guerra, escutarás a minha Dôr.<br/>Por que eu, ó mundo! guarda-o na lembrança,<br/>--Eu sou a Lyra, e a minha voz Vingança!</p>",
+    "<p>E o mundo escuta, indefinidamente,<br/>a voz da Lyra a protestar terrivel.<br/>Ouve-a na sombra, ou pelo sol poente,<br/>se o vento dobra o cannavial flexivel,<br/>ouve-a nos sonhos, ouve-a intimamente,<br/>n'uma continua musica inflexivel,<br/>até que emfim vencido n'esta liça<br/>o mundo clama: Faça-se a Justiça!--</p>",
+    "<p>Era uma noute livida e chuvosa,<br/>ermas as ruas, ermas as calçadas.<br/>Nada cortava a solidão brumosa,<br/>nem ais d'amor, nem gritos de facadas.<br/>Das nuvens colossaes acastelladas<br/>sómente a meia lua silenciosa,<br/>boiava em morto ceu ermo d'estrellas,<br/>como um navio que perdeu as vellas.</p>",
+    "<p>Quem é que cruza á chuva e á ventania,<br/>á meia noute, as ruas solitarias?<br/>És tu santa Miseria, que de dia<br/>foges da luz do Sol, o pai dos párias?<br/>Ou és tu Fome ou Vicio, que sem guia,<br/>vaes nas noutes sem lua, mortuarias,<br/>provocar o Deboxe e os estrangeiros<br/>á baça luz dos tristes candeeiros?</p>",
+    "<p>Ó Destino! ó Destino!--eu sei a historia<br/>de muitas das tragedias soluçantes,<br/>de muito nome que esqueceu a Gloria,<br/>de muitos prantos que cairam d'antes!<br/>Sei que riscam teus dedos flammejantes,<br/>como uma sina má, muita memoria,<br/>e que nada ha maior e mais escuro<br/>do que o brilhante e o bronze do teu muro!</p>",
+    "<p>Mas não quero contar o drama agora<br/>do Brilhante, do Leque, e do Farrapo,<br/>da meretriz que no bordel descóra,<br/>do amor do Charco, do histrião, do sapo;<br/>nem a farça de sangue a toda a hora,<br/>do Ouro e do Velludo--o rico trapo,<br/>nem a sina immoral sinistra e crua<br/>da historia diabolica da Rua.</p>",
+    "<p>Um dia eu contarei a extranha lenda<br/>ó Destino! dos teus encantamentos,<br/>seguirei, passo a passo, a tua senda<br/>ó Miseria! e direi os teus tormentos.<br/>Para que a alma da Ralé aprenda,<br/>contarei os crueis temperamentos,<br/>Direi o Incesto a amamentar os filhos,<br/>e o Parricida a esvasiar quartilhos.</p>",
+    "<p>Um dia accenderei a selva escura<br/>das almas que suffocam á nascença,<br/>das noutes só riscadas d'amargura,<br/>como um phosphoro risca a treva densa.<br/>E com a ponta d'um brilhante duro<br/>marcar-te-hei ó tragica Doença<br/>que vais, limpando as lagrimas internas,<br/>fazer um <i>toast</i> á Morte nas tabernas.</p>",
+    "<p>Um dia evocarei os teus mysterios,<br/>ó tragedia da Rua e os teus segredos,<br/>mais funestos que os tristes cemiterios,<br/>mais profundos que os bastos arvoredos:<br/>direi sonhos, desejos quasi ethereos,<br/>desejos que teem azas nos degredos,<br/>d'uma alma que ama o Azul, o Azul almeja,<br/>como a agulha da torre d'uma egreja.</p>",
+    "<p>Um dia esfiarei todo o rosario<br/>da Innocencia e da Fome aventureira,<br/>do Luxo, do Egoismo solitario,<br/>do Genio soluçante na trapeira,<br/>da Virtude embrulhada em seu sudario,<br/>pedindo esmolla á sua irmã rameira,<br/>e o Crime dando bailes d'apparato,<br/>em quanto o Justo expira no grabato.</p>",
+    "<p>Descobrirei as contas da Avareza<br/>junto ao esquife d'uma virgem bella,<br/>o Tedio bocejando á lauta meza,<br/>a Fome da mansarda na janella,<br/>a Inveja ululando contra a preza,<br/>como uiva á lua a lugubre cadella,<br/>e o Suicidio, nas manhãs geladas,<br/>espedaçando o craneo nas calçadas.</p>",
+    "<p>Um dia cantarei a ladainha<br/>da Desgraça e da Forma triumphante,<br/>da Espada que tilinta na bainha,<br/>da Mascara que ri e passa avante,<br/>da Fome que ergue as mãos e se definha,<br/>do Leque, da Batina, e do Brilhante<br/>das lagrimas mortaes do eterno Entrudo,<br/>das miserias do Cancro e do Velludo.</p>",
+    "<p>Por que tem muito que cantar o imperio<br/>e o inferno da Carne e dos desejos,<br/>porque é eterno e livido o mysterio<br/>da Morte. São eternos os almejos.<br/>Por que ha lagrimas do berço ao cemiterio,<br/>ha lagrimas no Amor e até nos beijos,<br/>prantos communs e de grotescos traços<br/>nas miserias dos reis e dos palhaços.</p>",
+    "<p>Porque tem muito que cantar as scenas<br/>ó Rua! das extranhas odysseas<br/>das tuas festas, procissões serenas,<br/>do negro sangue que te agita as veias.<br/>Por que ha remorsos, lagrimas e penas<br/>entre os motins e os frenesins das ceias.<br/>Por que n'esta funesta e eterna farça.<br/>ai! tanto chora o actor como o comparsa.</p>",
+    "<p>Por que ha bastantes corações vencidos,<br/>altos desejos que não mais voaram,<br/>sinistros ais e intimos gemidos<br/>lagrimas mudas que se não choraram.<br/>Sim, ha soluços que não são ouvidos,<br/>lagrimas mortas que se congelaram,<br/>n'uma miseria, um abandono nobre<br/>como um enterro n'uma rua pobre!</p>",
+    "<p>Porque ninguem conhece onde termina<br/>o tregeito que rí, soluça, engana,<br/>porque a eterna Mascara domina,<br/>e é uma esfinge cada face humana.<br/>Porque a Morte em nós ceifa uma ruina,<br/>quando nos rouba na aza deshumana,<br/>e esta mulher que ri com tanta graça,<br/>é talvez uma lagrima que passa!</p>",
+    "<p>Mas agora eu só conto o Irrevogavel,<br/>mais monstruoso do que um sonho ardente,<br/>conto a historia funesta, inexoravel,<br/>do Genio morto á fome, indignamente.<br/>Quero narrar o que é o innarravel!<br/>fazer sentir o que jámais se sente,<br/>fazer chorar o choro masculino<br/>Do Genio contra a noute do Destino!</p>",
+    "<p>O Genio é um archanjo refulgente<br/>que enrista a lança contra a escura Sorte,<br/>tem no seu gesto uma expressão potente,<br/>que diz: eu quero! e empallidece a Morte.<br/>Para o Vulgo porem vil inclemente,<br/>e o Destino esse cego antigo e forte,<br/>é um guerreiro tragico e proscripto,<br/>e a fronte tem como um luar maldito.</p>",
+    "<p>Este vulto, portanto, que caminha<br/>altas horas, ao frio das nortadas,<br/>é Camões que de fome se definha<br/>nas ruas de Lisboa abandonadas.<br/>É Camões a que a Sorte vil mesquinha<br/>faz em noutes de fome torturadas,<br/>elle o velho cantor d'heroes guerreiros!...<br/>vagar errante como os vis rafeiros.</p>",
+    "<p>Morreu-lhe o escravo, o seu fiel amigo,<br/>o seu amparo e seu bordão no mundo,<br/>morreu-lhe o humilde companheiro antigo,<br/>no seu peito deixando um vacuo fundo.<br/>Hoje pois triste, velho, sem abrigo,<br/>faminto, abandonado e vagabundo,<br/>tenta esmollar tambem pelas esquinas.<br/>Ó lagrimas!.. Ó glorias!.. Ó ruinas!..</p>",
+    "<p>Mas não estende o valoroso braço,<br/>que outr'ora trabalhou entre os guerreiros,<br/>a mão recusa-se a suster o passo<br/>dos transeuntes raros, sobranceiros.<br/>A Fome roe-o, curva-o o cançasso.<br/>Cospem-lhe a neve, a chuva, os aguaceiros.<br/>Ó calçadas fataes! nas enxurradas<br/>vae muito fel de lagrimas choradas.</p>",
+    "<p>Ó Capitães! Ó Capitães egoistas!<br/>duras velhas mais duras que o granito!<br/>ha caso mais sublime às vossas vistas<br/>que mais vos deva merecer um grito,<br/>mais negro, mais cruel para os artistas,<br/>mais sagrado, dramatico, infinito,<br/>que mais abale os nobres peitos francos<br/>que um Genio pobre e de cabellos brancos!?...</p>",
+    "<p>O Genio continua á ventania<br/>a errar pelas ruas silenciosas,<br/>como um espectro que dissipa o dia,<br/>como as grandes estatuas dolorosas.<br/>Assim a noute vaga, na agonia<br/>dos martyres das noutes trabalhosas,<br/>até que o sol jorrou pelas viellas,<br/>e ensanguentou os olhos das janellas.</p>",
+    "<p>Começam-se a ouvir esses rumores<br/>das capitaes egoistas acordadas,<br/>a musica dos carros chiadores<br/>que chegam das aldeias retiradas.<br/>Recomeçam as pombas seus amores<br/>sobre as brancas egrejas penduradas,<br/>e nas torres dos astros companheiras,<br/>a palpitar, nas glorias, as bandeiras.</p>",
+    "<p>Começam-se a ouvir as matutinas<br/>musicas da cidade, e as alegrias<br/>dos gallos com as notas crystallinas<br/>dos sinos com extranhas simphonias.<br/>O sol lava de glorias as collinas<br/>as torres, os beiraes, as gelosias,<br/>e como a moça que um amante beija<br/>avermelham-se os vidros d'uma egreja.</p>",
+    "<p>Dos passaros retinem os gorgeios<br/>nas arvores, nas pontas dos eirados,<br/>os vis riachos, os lodosos veios,<br/>correm ralhando, ao sol, precipitados,<br/>os cavallos remordem os seus freios,<br/>vão passando aldeões para os mercados,<br/>e atraz dos lentos carros os boieiros<br/>veem sombrios, graves, e trigueiros.</p>",
+    "<p>Somente ao Genio uma tristeza enorme<br/>entenebrece todos os ruidos,<br/>como um sombrio coração que dorme,<br/>que já não tem nem sonhos, nem gemidos!<br/>Só sente uma saudade extranha, informe,<br/>como aroma dos tempos revolvidos,<br/>das grandes selvas, sombras e palmeiras<br/>quando o sol desce as ingremes ladeiras.</p>",
+    "<p>Os aldeões tisnados dos trabalhos,<br/>recomeçando as horas das fadigas,<br/>recordam-lhes os épicos carvalhos<br/>a sombra, os bois, as sestas tão amigas!<br/>Fazem lembrar-lhe as curvas dos atalhos,<br/>a ermida, a fonte, os fenos, e as cantigas,<br/>que elle escutara, pelas luas claras,<br/>ás louras raparigas nas ceáras!</p>",
+    "<p>Lembram-lhe a India, os templos monstruosos,<br/>com seus deuses terriveis, singulares,<br/>as arvores de fructos venenosos,<br/>as bastas selvas, os gentis palmares!<br/>Lembram-lhe os tigres ruivos, sequiosos,<br/>que vão beber a rios como a mares,<br/>e pelas noites immortaes, eternas!<br/>o luar nas figueiras das cisternas</p>",
+    "<p>E elle quizera achar-se em alto monte,<br/>em cima tendo os astros por juizes,<br/>dizendo adeus ao sol no horisonte,<br/>acabar os seus dias infelizes:<br/>na boa terra Mãe deitar a fronte<br/>e entre as vegetações, entre as raizes,<br/>misturar sua vida e acerbas dores<br/>com as almas das plantas e das flores!</p>",
+    "<p>Para o velho cantor eram fugidos<br/>ai! como luz que para sempre expira,<br/>os bellos tempos jovens e lusidos,<br/>as mulheres ideaes que o Amor inspira!<br/>Rotos, á chuva, os tragicos vestidos,<br/>posta de parte, empoeirada a lyra,<br/>achava-se hoje n'uma rua, ó mundo,<br/>velho, faminto, pobre, e moribundo!</p>",
+    "<p>Sem ousar mendigar, como um vadio,<br/>vaga nas ruas da Cidade egoista.<br/>A tarde chega, o bello sol fugiu.<br/>A noute vem, que o coração contrista.<br/>Irrompe a lua sobre a verde crista<br/>d'um monte ao longe, e no lagedo, ao frio,<br/>o Genio cae emfim, hirto e sem falla,<br/>como um cadaver que se deita á valla.</p>",
+    "<p>N'este momento uma mulher gigante,<br/>que pareceu sair d'um pesadello,<br/>pallida e triste, qual saudade errante,<br/>deixando ao vento as ondas do cabello,<br/>tão magra como a Sombra, o seu semblante<br/>toldado d'um desgosto immenso e bello,<br/>chegou-se ao Genio hirto e abandonado,<br/>como a visão d'um sonho torturado.</p>",
+    "<p>E disse-lhe: Bem perto d'esta rua<br/>dar-te-hão, ó mendigo, uma guarida,<br/>não dormirás á lividez da lua<br/>e terás leito onde acabar a vida.<br/>Se a Sorte t'esmagou, a Sorte crua,<br/>ergue a cabeça pallida e abatida,<br/>e ri contente, ó triste, para a eça,<br/>que em breve vai findar a tua peça!</p>",
+    "<p>A mulher ajudou a levantal-o.<br/>Cingiu o braço ao Genio moribundo.<br/>A Morte que passava em seu cavallo<br/>deu-lhe um sorriso livido e profundo.<br/>--O teu semblante, ó velho, dá-me abalo,<br/>disse a mulher. Não é vulgar no mundo!<br/>Dize-me pois que cousas tenebrosas<br/>te hão cavado essas rugas dolorosas!</p>",
+    "<p>«Eu fui--o Genio disse--um malfadado<br/>cantor d'heroes e feitos dos antigos!<br/>Amei tudo que é grande e desejado,<br/>e terrivel luctei contra inimigos!<br/>Sentei-me no castello derrocado,<br/>no deserto solar, cruzei os p'rigos!<br/>E com saudade emfim d'estas collinas,<br/>quiz expirar-lhe, um dia, entre as ruinas!</p>",
+    "<p>«Ninhos fizeram no meu peito amores,<br/>como andorinhas sobre as cathedraes!<br/>Conheço o aroma das malditas flores!<br/>Sei os soluços dos compridos ais!<br/>Sobre o deserto pallido das Dôres,<br/>ninguem como eu peregrinou jamais!<br/>E pelas noutes regeladas, cruas,<br/>chorei com fome, errando, pelas ruas!</p>",
+    "<p>«Porém que porta negra agora abriste?<br/>Que aspecto é este morto e desolado?<br/>Acaso o inferno depois d'isto existe?<br/>Acaso é pesadello desmanchado?»<br/>--Cala-te! disse a Sombra magra e triste,<br/>Cala-te, ó Genio immenso, desgraçado!<br/>E com sorriso d'expressão fatal<br/>a Sombra concluiu--É o hospital!</p>",
+    "<h2>CANTO SEGUNDO</h2>",
+    "<h3>No Grabato do Hospital</h3>",
+    "<p>É alta a noute. A lampada vacilla,<br/>como um pranto, na vasta enfermaria.<br/>Um marmoreo suor frio scintilla<br/>sobre a fronte do Genio, na agonia.<br/>O Genio vae morrer; sobre a pupilla<br/>treme-lhe um pranto á luz bassa e sombria,<br/>mais triste do que o luto d'uma sina,<br/>e um soluço atravez d'uma ruina.</p>",
+    "<p>Junto do leito uma mulher extranha,<br/>com grandes olhos tristes e parados,<br/>contempla-lhe o suor frio que o banha,<br/>e abraça-o com seus braços descarnados.<br/>Como um sol que se põe n'uma montanha,<br/>são frios os seus olhos encovados,<br/>hirta, severa, tragica a postura,<br/>como imagem d'antiga sepultura.</p>",
+    "<p>«Já viste--diz-lhe o Genio--ó mulher triste!<br/>que me olhas com teus olhos impassiveis,<br/>morrer no mundo alguem? Acaso viste<br/>as lagrimas da morte irremissiveis!<br/>Acaso, ao magro peito já cingiste<br/>uns braços que emfim caem insensiveis,<br/>alguns braços d'irmão que te apertaram,<br/>e que até ás entranhas te gelaram?</p>",
+    "<p>«Já conheceste as grandes despedidas<br/>as despedidas sepulchraes, eternas?<br/>Já sabes quanto doe irem-se as vidas,<br/>formas, e almas que nos foram ternas?<br/>Sabes o fel das lagrimas vertidas,<br/>ou o sangue das lagrimas internas,<br/>n'um rosto amado, uns olhos, um cabello,<br/>que a alma sabe que não torna a vêl-o?!»</p>",
+    "<p>Ai! sim--a Mulher diz--com voz gelada<br/>que pareceu sair d'entre saudades,<br/>calcadas como lyrios n'uma estrada,<br/>terriveis como pallidas verdades.<br/>«Eu cruzei já os reinos e as cidades<br/>do luto, e da miseria desolada,<br/>e vi magoas, e gentes fallecer<br/>que ninguem viu, nem tornará a vêr!»</p>",
+    "<p>E continuou a olhal-o fixamente<br/>com o seu olhar tragico e marmoreo,<br/>e um suspiro vibrou profundamente,<br/>dolorido, no vasto dormitorio.<br/>Como atravez d'um sonho incoherente,<br/>n'este sonho da vida transitorio,<br/>O Genio leu, no seu olhar parado,<br/>todo o luto e terror do seu Passado.</p>",
+    "<p>«Ah! já sei quem tu és,--o Genio clama--<br/>na rapida scentelha d'um delirio.<br/>Tu és a Musa que apregôa a fama,<br/>a Musa meu amor e meu martyrio!<br/>Foste tu que accendeste em mim a chamma!<br/>N'essas palpebras roxas como um lyrio,<br/>na pallidez, nos labios desbotados,<br/>vejo a Musa dos genios desgraçados!</p>",
+    "<p>«Tu és a Musa sim d'esses errantes<br/>e tristes peregrinos do Ideal,<br/>d'esses loucos e extranhos viajantes<br/>que andam á busca d'uma flôr fatal,<br/>d'uma flôr de tons ricos, scintilantes,<br/>d'uma camelia azul e boreal:<br/>até que morrem n'uma praia nua,<br/>ou nos gelos, a um raio azul da lua!</p>",
+    "<p>«Foste tu que inspiraste sempre os cantos<br/>que eu dediquei á Gloria e á Natureza!<br/>Ah! foste tu que me enxugaste os prantos,<br/>e ao luar me fallaste de tristeza.<br/>Desci comtigo ao reino dos espantos!<br/>Comtigo á tarde fui pela deveza!<br/>Comtigo á noute fui, pelas florestas,<br/>apanhar <i>boas noutes</i> e giestas!</p>",
+    "<p>«Comtigo eu devassei esses segredos,<br/>das raizes, das Cousas, das Origens,<br/>do germinar dos lyrios e arvoredos,<br/>e fiz aos astros soluçar as virgens.<br/>Comtigo fui, nas pontas dos rochedos,<br/>debruçar-me do abysmo nas vertigens,<br/>e andei errante pelo mundo á tôa,<br/>como folha que vai n'uma lagôa!</p>",
+    "<p>«Mas hoje gela-me o suor na testa<br/>e convulsa-me o corpo um calafrio.<br/>Desejo, sonho, amor, nada me resta!<br/>Nada sacode meu cadaver frio!<br/>Comtigo não irei pela floresta!<br/>Não mais irei comtigo pelo rio!<br/>por que o sopro vital em mim expira,<br/>como as cordas que estallam d'uma lyra!</p>",
+    "<p>«Não sou a Musa,--disse a Sombra,--não!<br/>Mas tenho visto os prantos dos amantes,<br/>e a desolada e livida expressão<br/>dos seus gestos, nos ultimos instantes.<br/>As cristallinas lagrimas brilhantes<br/>tenho aparado n'esta magra mão;<br/>cerrado os olhos com meus frios dedos,<br/>e escutado os seus ultimos segredos!»</p>",
+    "<p>E, continuou a olhal-o fixamente,<br/>com o seu olhar tragico e marmoreo,<br/>e um suspiro vibrou profundamente<br/>dolorido, no vasto dormitorio.<br/>Como atravez d'um sonho incoherente,<br/>n'este sonho da vida transitorio,<br/>o Genio leu, no seu olhar parado,<br/>todo o luto e terror do seu Passado.</p>",
+    "<p>«Ah! já sei quem tu és,--o Genio brada--<br/>Conheço-o agora em teu olhar funesto.<br/>Leio-o na tua fronte amargurada,<br/>e na expressão sinistra do teu gesto.<br/>Tu és uma saudade aos pés calcada,<br/>o lyrio d'um desgosto extranho e mesto,<br/>tu és a prole da Lagrima e da Dôr.<br/>--És o sinistro e monstruoso Amor!</p>",
+    "<p>«Mas não és esse Amor doce e sereno,<br/>nascido da Belleza, o Amor antigo,<br/>irmão das Graças, lyrico e pequeno<br/>amando o rizo, o campo, e o sol amigo!<br/>És o Amor desolado como um threno,<br/>terrivel como o açoute d'um castigo,<br/>e empunhando na dextra ensanguentada<br/>um ramo de cyprestes e uma espada!</p>",
+    "<p>«Como eu soffri das largas cicatrises,<br/>que abriste no meu peito, sem piedade!<br/>Como eu cantei meus sonhos infelises!<br/>Como eu te amei ao sol da mocidade!<br/>Como inda sinto as pontas das raizes<br/>do amor que alimentei, e com saudade<br/>lembram-me as tardes que ia nos caminhos,<br/>pensando em ti, sentindo teus espinhos!</p>",
+    "<p>«Mas hoje mocidade, vida alento,<br/>tudo se foi, para não mais voltar!<br/>Vae dissipar-se tudo, como ao vento,<br/>do fim da tarde o fumo azul d'um lar<br/>Já sinto fluctuar-me o pensamento<br/>como uma flôr aquatica n'um mar,<br/>e nas paginas do livro dos meus ais<br/>a Sombra pôr o triste <i>nunca mais</i>!»</p>",
+    "<p>«Não sou o negro Amor, irmão da Pena<br/>--a Sombra disse--e não empunho espada,<br/>mas tenho visto a tenebrosa scena,<br/>da tragedia da Vida mallograda.<br/>Tenho visto a blasphemia que condemna,<br/>a lagrima que queima ensanguentada,<br/>a lagrima que gela e que não corre,<br/>como um desejo qu'estacou, e morre!»</p>",
+    "<p>E continuou a olhal-o fixamente<br/>com o seu olhar tragico e marmoreo,<br/>e um suspiro vibrou profundamente<br/>dolorido, no vasto dormitorio.<br/>Como atravez d'um sonho incoherente,<br/>n'este sonho da vida transitorio,<br/>o Genio leu, no seu olhar parado,<br/>todo o luto e terror do seu Passado.</p>",
+    "<p>«Conheço-te afinal,--n'um grande brado<br/>o Genio diz.--Tu és a velha Gloria,<br/>mas a Gloria do genio amaldiçoado,<br/>a Gloria das lagrimas da Historia!<br/>És a Gloria do genio e do soldado<br/>que expira soluçando e sem memoria,<br/>n'um doloroso e livido arrepio,<br/>como um cadaver que regeita o rio.</p>",
+    "<p>«Deves ter visto as penas penetrantes,<br/>como os bicos agudos do espinheiro,<br/>as desvelladas noutes soluçantes,<br/>mais negras do que o rosto d'um guerreiro,<br/>e as tristes magras mãos febrecitantes<br/>que te buscam a ti, n'um derradeiro<br/>esforço d'anciedade e de desdita,<br/>com a blasphemia e a lagrima maldita!</p>",
+    "<p>«Illusão! Illusão! sonho que encerra<br/>em si a pobre humanidade inteira,<br/>louros que faz buscar a morte e a guerra<br/>nuvem que foge, á hora derradeira!<br/>Gloria! nome vão, a quem a Terra<br/>busca, e só palpa a livida caveira,<br/>como pallidas flores das illusões,<br/>que esmagaram os pés das procissões!</p>",
+    "<p>«Gloria! nome vão! sonho e chimera,<br/>iris triumphante de vistosas côres,<br/>verme lusente que vagueia na hera,<br/>sonho d'estio entre luar e flores!<br/>Ó giesta gentil da Primavera,<br/>amendoeira da manhã d'amores,<br/>por que nos gelas do Destino á beira,<br/>como a chuva que molha uma bandeira!?</p>",
+    "<p>«Gloria! esphinge eterna que dominas<br/>com teu olhar prophetico do Incerto,<br/>que nos fazes sonhar verdes collinas;<br/>na poeira da areia do deserto,<br/>Harmonia longiqua, mas que perto,<br/>cremos ouvir, marchando entre ruinas,<br/>e que de repente nos fulmina e estalla,<br/>como um conviva que morreu na salla!</p>",
+    "<p>«Como eu te procurei por val e monte,<br/>e me rasguei nas lanças dos espinhos!<br/>Como eu vi teus acenos no horisonte<br/>a ensinar-me as veredas e os caminhos!<br/>Como eu te vi um dia n'uma ponte,<br/>n'um zimborio, n'uns campos entre ninhos,<br/>e outra vez, n'uma lua socegada,<br/>a galopar nas pedras d'uma estrada!</p>",
+    "<p>«Vi-te ainda outra vez, ao vento frio<br/>d'uma tremenda e lugubre procella.<br/>Estendias-me a mão, entre o assobio<br/>do nordeste e das ondas, branca e bella.<br/>Bem te vi, eras tu, e foi aquella<br/>santa energia, que hoje já fugiu,<br/>foi esse teu olhar que hoje desmaia,<br/>que exhausto e salvo me atirou á praia!</p>",
+    "<p>«Mas só hoje te vejo claramente!<br/>Só hoje, fundo, n'esses olhos leio!<br/>Tardaste muito em vir, Sombra inclemente!<br/>Já muito tarde o teu auxilio veio!<br/>Desalentado, pallido, doente,<br/>nenhum alento me commove o seio!<br/>Podes levar, ó Sombra! o teu thesouro.<br/>Não val tanto suor teu verde louro!»</p>",
+    "<p>«Não sou Amor, nem Musa, nem Gloria,<br/>--a Sombra disse--nem talentos faço.<br/>Mais terrivel, funesta é minha historia!<br/>Mais duro e horrendo o peso do meu braço!<br/>Não colho os louros; sitios onde passo<br/>traçam sulcos de sangue na memoria.<br/>Ah! mil vezes terrivel é meu nome<br/>tenebroso e profundo!... Eu sou a Fome.»</p>",
+    "<p>«A Fome!--o Genio clama--dando um grito,<br/>como um soluço ultimo estridente.<br/>A Fome me conduz para o infinito!<br/>A Fome é meu final, o meu poente!<br/>Foi isto que ganhou meu braço ardente,<br/>foi isto que ganhou meu estro escripto!<br/>a agonia e o suor n'um mundo ingrato,<br/>desillusões, e a enxerga d'um grabato!</p>",
+    "<p>«Ó illusões, ó nuvens peregrinas,<br/>horas da mocidade já fugidas!<br/>illusões ó princezas perseguidas<br/>galopando em phantasticas collinas,<br/>ó brancas cathedraes de pedra erguidas<br/>com as santas, á tarde, purpurinas<br/>vegetações, florestas, ideal<br/>recebei meu adeus no hospital!»</p>",
+    "<p>«Como tu, tenho visto,--disse a Fome--<br/>pender muita cabeça veneravel,<br/>muito craneo de genio, muito nome,<br/>que eu lancei no abysmo do insondavel.<br/>Muitos que a gloria céga e que consomme<br/>d'uma selvagem sede insaciavel,<br/>tenho cingido como a tristes noivos,<br/>e hoje estão nas raizes, e entre os goivos!</p>",
+    "<p>«Muitos tenho apertado entre meus dedos<br/>que se hão finado n'um febril delirio,<br/>e teem-me dito os ultimos segredos,<br/>com suas bocas lividas de lyrio.<br/>Dormem alguns á sombra d'arvoredos;<br/>mas outros para mais mortal martyrio,<br/>ninguem lhe importa em seu desprezo fundo<br/>onde estão os seus ossos sobre o mundo!</p>",
+    "<p>«Gigantes craneos de candente lava<br/>teem repousado no meu magro peito!<br/>Bem lindos corpos onde a morta crava<br/>seus dentes, dormem sob o ceu perfeito!<br/>Mas, quando um genio como tu, no leito<br/>mata ao abandono a geração escrava,<br/>pelo universo, cumplice sombrio,<br/>corre um remorso, como um calafrio.</p>",
+    "<p>«Por isso eu vim colher-te, inda tremente<br/>logo que expires, ó Genio, sem confortos,<br/>a lagrima de marmore imponente,<br/>que se gela nas palpebras dos mortos.<br/>Por que quero levar como presente<br/>aos principes, aos povos absortos,<br/>e aos astros a lagrima marmorea,<br/>que n'um grabato derramou a gloria!</p>",
+    "<p>«Mas, se acaso na terra e sobre os mares<br/>ninguem avaliar este teu pranto,<br/>acima irei das nuvens e dos ares<br/>dos astros, dos planetas, do Espanto:<br/>mais acima das Dores e dos Pezares,<br/>da Justiça sublime ao throno santo,<br/>ás solemnes e eternas regiões,<br/>pedir justiça ao pranto de Camões.»</p>",
+    "<p>Dizendo isto a Sombra descarnada<br/>debruçou-se do Genio sobre o leito.<br/>Camões morria já: hirta e gelada<br/>a Fome lhe crusou as mãos no peito:<br/>e a lagrima marmorea, regellada,<br/>lagrima que infunde pavido respeito,<br/>então colheu do rosto moribundo,<br/>--como um frio protesto contra o mundo.</p>",
+    "<h2>CANTO TERCEIRO</h2>",
+    "<h3>O Lençol do Genio</h3>",
+    "<p>O conde Vimioso em seu solar<br/>dá uma ceia a nobres e senhores;<br/>Estalam as risadas pelo ar.<br/>Pelos copos espumam os licores.<br/>A Gula e a Carne ali gosam a par:<br/>falla-se em caças, touros, e d'amores:<br/>e riem d'entre as suas pedrarias<br/>marquesas que hoje estão em galerias.</p>",
+    "<p>N'isto um extranho velho entra na salla,<br/>hirto e solemne, como um quadro antigo;<br/>seu porte triste pelos peitos cala,<br/>seu ar hostil é como d'inimigo.<br/>Os risos param, emmudece a falla,<br/>como ao ver um remorso, ou um castigo.<br/>Calam barões fallando de corseis,<br/>e as damas com as mãos cheias d'anneis.</p>",
+    "<p>E o velho disse:--Extranho é meu pedido!<br/>Extranho sim! no meio d'uma festa:<br/>mas venho por um morto protegido,<br/>e este pedido os labios não me cresta!<br/>Para um Genio de que hoje nada resta,<br/>para um Genio da fome consummido,<br/>um Genio infeliz! um apagado sol,<br/>venho pedir a esmolla d'um lençol!</p>",
+    "<p>O lugubre pedido n'um momento<br/>fez em todos roçar um calafrio:<br/>figurou-se-lhes o gesto macilento<br/>da morte, ao longe, em seu corcel sombrio:<br/>figurou-se-lhes a Febre, o Passamento,<br/>e a Doença em seu catre humido e frio,<br/>e as damas, os barões, e os cavalleiros<br/>perderam os sorrisos zombeteiros.</p>",
+    "<p>Porém o Conde dominando o gelo<br/>do terror que estragava a sua ceia,<br/>e desmaiava o busto grego e bello<br/>da mulher por quem todo se incendeia,<br/>com um riso que tem do orgulho o sello<br/>bradou ao velho cujo serio odeia:<br/>Que genio é esse então, bom velho honrado,<br/>que comparais ao sol já apagado!?</p>",
+    "<p>Todos riram. Um riso irresistivel<br/>omnipotente, intrepido, animal,<br/>pela sala estallou, bronco e terrivel,<br/>como um insulto e a folha d'um punhal,<br/>O rude velho tragico, impassivel,<br/>deixou passar aquelle vendaval,<br/>depois n'um rir, de eronico respeito,<br/>os longos braços encruzou no peito.</p>",
+    "<p>Zombai--o velho disse--altos senhores!<br/>e magnificas damas scintillantes,<br/>nas ricas pedrarias, plumas, flores,<br/>mais brancas do que os vossos diamantes!<br/>Zombai ao pé dos vinhos, dos licores,<br/>das baixellas lavradas, dos amantes,<br/>d'esta cousa tão comica e sem nome...<br/>d'um Genio pobre e que morreu de fome!</p>",
+    "<p>E o velho riu--Ah! de que serve, é certo,<br/>um Genio infeliz? um portador, de lyra!?<br/>de que serve dos Prantos no deserto<br/>um instrumento que uns sons doces tira?!<br/>Um Genio é lava que importuna ao perto,<br/>e um grande craneo que o talento inspira,<br/>se com seu canto consolou as almas....<br/>que coma o louro e as triumphantes palmas!...</p>",
+    "<p>Ah! que servem andar como pharoes,<br/>como Moyzés a conduzir um povo,<br/>alvoroçando as almas para os soes,<br/>n'um canto heroico, original e novo?<br/>Se com os prantos d'estes rouxinoes<br/>que alvoroçam e turbam, me commovo,<br/>talvez vos choque e ás almas verdadeiras,<br/>que não façam crescer as sementeiras!</p>",
+    "<p>E o velho riu. As glorias do Passado<br/>dos heroes e dos feitos d'outra edade<br/>nos castellos, no mar illimitado,<br/>hoje fazem sorrir a mocidade!<br/>As glorias d'avós só tem o lado<br/>poetico de dar solemnidade<br/>e grandes tons magnificos, imponentes,<br/>nas sallas, entre as tellas de parentes!</p>",
+    "<p>Elle, o Genio, cantou esses combates<br/>dos homens, e das forças do insondavel<br/>da eterna Dôr, naufragios, e os embates<br/>terriveis do que é fragil e mudavel!<br/>Castigou com a satyra os dilates<br/>do arbitrario, do injusto, e miseravel.<br/>Foi poeta, philosopho, e guerreiro.<br/>Só nunca conseguiu ser um toureiro!....</p>",
+    "<p>E o velho sorriu amargamente,<br/>com um sorriso caustico, sombrio,<br/>n'um riso superior em que se sente<br/>uma alma forte que jámais falliu.<br/>O Conde então, bradou-lhe secamente,<br/>com um grande ar todo solemne e frio:<br/>«Antes de tudo dir-me-has primeiro,<br/>se és fidalgo, peão, ou cavalleiro!</p>",
+    "<p>«E narra-nos depois, meudamente,<br/>a mim, aos cavalleiros e senhores,<br/>e ás preciosas damas, que ao presente<br/>t'escutam, piedosas sempre ás dôres:<br/>narra-nos essa historia surprehente<br/>d'esse genio infeliz, e esses horrores,<br/>que trazes, como vejo, na lembrança,<br/>com mais respeito que a dos pares de França.</p>",
+    "<p>De novo tudo riu. Toda a sonora<br/>e ampla salla echoou com as risadas.<br/>Viam-se rir as boccas côr d'aurora<br/>das magnificas damas decotadas.<br/>Duquezas louras, tranças côr d'amora,<br/>com bellas mãos, macias, delicadas,<br/>abafavam o riso em transparentes<br/>lenços lacerados entre os dentes.</p>",
+    "<p>O velho ergueu-se em toda a magestade<br/>e bradou n'uma voz terrivel, dura,<br/>que fez cessar de prompto a hilaridade,<br/>pelo tom nunca ouvido de amargura:<br/>--«Ah! infeliz, indigna Humanidade<br/>mil vezes infeliz! se a Creatura<br/>sempre se risse assim do que é sublime<br/>ou quando o mundo se infamou n'um crime!</p>",
+    "<p>Ah! infeliz mil vezes! se o que é nobre<br/>e o que é infame, ignobil, monstruoso,<br/>sob o Azul sagrado que nos cobre<br/>tivesse o mesmo aplauso victorioso!<br/>Maldito e excomungado fosse o pobre!<br/>e maldito o Destino criminoso!<br/>por trabalhar ainda para o mundo<br/>com um suor inutil e infecundo!</p>",
+    "<p>«Maldita fosse a Vida e o ardente beijo<br/>do Amor que produziu a Creação,<br/>maldito o Sonho e as azas do Desejo<br/>maldito o Pranto, a Ancia, e a Aspiração!<br/>Despenhada mil vezes sobre um brejo<br/>de insondavel miseria e humilhação<br/>o mundo se abysmasse n'um inferno<br/>do implacavel, ancioso gelo eterno!</p>",
+    "<p>«Maldito fosse tudo o que suspira,<br/>maldita a Dôr, mais o soluço Humano,<br/>maldita a Alma e a lagrima da Lyra,<br/>maldito tudo quanto é grande e insano!<br/>Que sobre o mundo horrivel, onde gyra<br/>a serpente da Idea no oceano<br/>da treva, o derradeiro homem horrendo<br/>expirasse, ainda rindo, e maldizendo!</p>",
+    "<p>«Agora, quanto a mim, ó altas damas<br/>magnificas, divinas, scintillantes,<br/>e cujos bellos olhos teem mais chammas<br/>do que os olhos dos rigidos brilhantes,<br/>antes d'ouvirdes os funestos dramas<br/>da fome, horrorisai-vos, sabei antes<br/>que eu sou só um plebeu vil que trabalha,<br/>e que saio das ondas da canalha!</p>",
+    "<p>«Senti tambem em mim o fogo ardente<br/>da Lyra perpassar-me pela fronte,<br/>e amei tudo o que é justo e que é potente,<br/>e meus irmãos chamei ao bosque e ao monte.<br/>Nos desertos castellos do Occidente,<br/>ás nuvens côr de sangue do horisonte,<br/>tambem eu fui sentar-me nas collinas,<br/>a chorar sobre as glorias e as ruinas!</p>",
+    "<p>«Mas o Genio infeliz, o vulto immenso<br/>o heroe cantor vencido pela morte<br/>esse que me perturba, quando penso<br/>no implacavel da tyrana Sorte,<br/>esse que já entrou no bosque denso,<br/>que já partiu o muro bronzeo e forte,<br/>que em breve vão deitar na escura valla,<br/>esse, só de eu fallar... treme-me a falla!»</p>",
+    "<p>O velho então contou a trabalhosa<br/>lenda do Genio, a musa, e seu destino,<br/>a intuição da Natureza rumorosa<br/>da flor, da sombra, e rio crystallino.<br/>Como o Sol pae das plantas, e da rosa,<br/>penhasco alcantillado e voz do sino,<br/>Vegetações, florestas, nuvens, ventos,<br/>e cellulas, raizes, pensamentos;</p>",
+    "<p>tudo que é vida que tem alma e sente,<br/>tudo que é flor suave e tem perfume,<br/>tudo que é aza e corta o ar luzente,<br/>tudo que é astro, brilha ou que tem lume,<br/>tudo que foge liquido e corrente,<br/>tudo que em corpo e alma se resume,<br/>tudo que é bello como o sol na alfombra<br/>ou fundo e triste como a voz da Sombra,</p>",
+    "<p>todo esse vasto Todo verde e bello,<br/>toda essa santa Natureza enorme,<br/>o luar como a folha d'um cutello,<br/>o minerio que crêem que só dorme,<br/>as heras nas ruinas do castello,<br/>os mulluscos e a larva humilde e informe,<br/>tudo isso bello ou feio que se ostenta,<br/>tem voz, tem alma, chora e se lamenta!</p>",
+    "<p>Mas que o Genio no meio d'isto tudo<br/>soffre mais, porque entende estes lamentos!<br/>Elle traduz a Dor d'isso que é mudo,<br/>e resume os geraes desolamentos!<br/>Não tendo contra a Sorte um outro escudo<br/>que não sejam seus fortes pensamentos,<br/>passa curvado n'um pesar profundo,<br/>--sentindo em si o mal de todo o mundo!</p>",
+    "<p>E todos escutavam silenciosos<br/>damas, barões, religiosamente,<br/>os sentidos geraes mysteriosos<br/>das palavras do velho extranho e ardente.<br/>E cuidavam ouvir os mil chorosos<br/>e soluçantes ais, longinquamente,<br/>das subterraneas Cousas infelizes:<br/>os ais da planta e os choros das raizes!</p>",
+    "<p>Elle pintou depois o Genio, quando<br/>deixou prender seu forte coração<br/>nos sorrisos d'um gesto puro e brando,<br/>e vagou na torrente da Paixão.<br/>Como feridos rouxinoes cantando,<br/>os seus versos resavam da afflição,<br/>das tragedias, desgraças e dos brados<br/>dos tristes corações despedaçados.</p>",
+    "<p>E as palavras sentidas, violentas<br/>do plebeu calavam pelos peitos,<br/>e sentiam-se ouvir como os tormentos<br/>dos grandes corações santos desfeitos.<br/>Parecia-se sentir as suarentas<br/>e desvelladas noutes sobre os leitos<br/>diamantes separados, solitarios,<br/>mais gelados que os leitos funerarios!</p>",
+    "<p>Desenhou-o depois triste e exilado,<br/>por todo o mundo errante peregrino,<br/>vagando como heroe, como soldado,<br/>açoutado do vento do Destino:<br/>e o seu rude pezar fundo e divino<br/>da grande viuvez do ente amado,<br/>pondo-o nas rochas tragico e proscripto,<br/>de braços levantados ao Infinito.</p>",
+    "<p>E todos escutavam, surprehendidos,<br/>essas desgraças barbaras sepultas<br/>no mysterio do olvido, e esses gemidos<br/>e essas sagradas lastimas inultas.<br/>Barões e cavalleiros commovidos<br/>enxugavam as lagrimas a occultas,<br/>e as pallidas senhoras soluçantes<br/>alagavam com prantos os brilhantes.</p>",
+    "<p>Depois pintou o horror da tempestade<br/>e o assobio dos ventos nas procellas,<br/>dos naufragios a lugubre verdade,<br/>um navio sem mastros e sem vellas.<br/>E o Genio do mar na immensidade,<br/>á fria claridade das estrellas,<br/>entre as ondas, os ventos, os espantos,<br/>salvando o grande o livro dos seus cantos.</p>",
+    "<p>Depois mostrou-o pallido, quebrado,<br/>no fundo d'uma lugubre enxovia,<br/>no declinar da vida, envergonhado,<br/>preso pela Injustiça, e Cobardia.<br/>Pintou ao fundo tragico e assentado,<br/>na misera masmorra humida e fria,<br/>o Desespero torvo e macilento,<br/>irmão magro e infernal do Desalento.</p>",
+    "<p>E do plebeu nas phrases singulares<br/>sentia-se o glacial dos luares frios,<br/>os rugidos dos ventos pelos mares,<br/>o desfazer das taboas dos navios:<br/>as fundas despedidas, e os pesares<br/>dos adeuses nos carceres sombrios,<br/>e um vento a soluçar como um açoite<br/>do Destino, rasgando a eterna noite.</p>",
+    "<p>E todos escutavam, surprehendidos,<br/>essas desgraças barbaras sepultas<br/>nos mysterios do olvido, esses gemidos<br/>e essas sagradas lastimas inultas!<br/>Barões e cavalleiros commovidos<br/>enxugavam as lagrimas a occultas,<br/>e as pallidas senhoras soluçantes<br/>banhavam com seus prantos os brilhantes.</p>",
+    "<p>Depois contou as noutes innarraveis<br/>da Miseria, e da Neve as ladainhas,<br/>sobre os gelos os grandes miseraveis,<br/>em attitudes tragicas, mesquinhas.<br/>Desenhou os carvalhos formidaveis<br/>em lugubres lençoes, as andorinhas<br/>fugidas, procurando outros paizes.<br/>E sempre! sempre a Fome! e os Infelizes!</p>",
+    "<p>Depois narrou a rude lucta immensa<br/>com todas as potencias da Desgraça,<br/>e o Genio atravessando a névoa densa,<br/>como um espectro livido que passa:<br/>as lagrimas da Fome e da Doença,<br/>e o mendigar do escravo sobre a praça,<br/>pedindo supplicante á turba e ao mundo<br/>esmola para um Genio moribundo.</p>",
+    "<p>Pintou a morte d'esse escravo amigo,<br/>e o Genio inda mais triste e no abandono<br/>da força d'esse servo, seu abrigo,<br/>dos amigos, dos nobres, e do throno.<br/>E o terrivel guerreiro do inimigo<br/>pintou em noutes lividas, sem somno,<br/>velho, dobrado, pelas névoas cruas,<br/>faminto á chuva, e ao vento, pelas ruas.</p>",
+    "<p>Pintou depois, chorando, a ultima scena<br/>e da tragedia o derradeiro acto,<br/>e essa cabeça pallida, serena,<br/>no frio travesseiro d'um grabato.<br/>Desenhou esse hospicio, uma gehena,<br/>onde vai terminar muito apparato,<br/>e depois, ai! depois, fria e fatal<br/>a desolada lagrima final!</p>",
+    "<p>Quando acabou, sentia-se na salla<br/>o ruido dos choros suffocados,<br/>e os soluços e as lastimas que exala<br/>a Dôr nos corações muito abalados.<br/>O Conde estava em pé, hirto, e sem falla,<br/>hirtos, sem falla, em pé, os convidados,<br/>e as damas atiravam soluçantes,<br/>ás plantas do plebeu os seus brilhantes.</p>",
+    "<p>«Guardai--o velho disse--altas senhoras!<br/>as vossas bellas joias preciosas,<br/>que já de nada servem n'estas horas<br/>ao que morreu, sem vossas mãos piedosas.<br/>Prendei-as novamente ás tranças louras,<br/>que o cantor, n'estas horas luctuosas,<br/>para ir enterrar-se, á luz do sol,<br/>carece só da esmola d'um lençol!</p>",
+    "<p>O Conde deu uma ordem. N'um momento<br/>um nitido lençol pagens trouxeram.<br/>Ao pegar-lhe no rosto macilento<br/>do plebeu as lagrimas correram.<br/>«Eu chóro--bradou elle--esse talento,<br/>esse craneo que as lagrimas arderam,<br/>e que em premio do genio que trabalha<br/>só teve por esmolla esta mortalha!</p>",
+    "<p>«Este lençol váe ser o teu sudario<br/>ó grande Genio! que rollaste á praia<br/>da Morte, desgostoso e solitario,<br/>mais branco do que a lua que desmaia.<br/>Quando soar teu sino funerario,<br/>e no teu craneo a campa rasa caia,<br/>chorai damas, barões, n'um chôro fundo<br/>a maior alma que deitou o mundo!</p>",
+    "<p>Essas faces chorai, as quaes araram,<br/>as lagrimas do abandono e da desgraça,<br/>as quaes como carvões rubros queimaram,<br/>ou como um vento d'areal que passa:<br/>este craneo chorai, de cuja taça<br/>as lagrimas de sangue s'entornaram,<br/>e este lençol sabei damas, barões<br/>vai embrulhar o corpo de Camões!</p>",
+    "<p>E novamente as lagrimas correram,<br/>e os soluços de novo rebentaram,<br/>as côres novamente se perderam,<br/>e os convivas em pé se levantaram:<br/>os lacaios o passo suspenderam,<br/>muitas damas mimosas desmaiaram,<br/>como caiem as lagrimas internas<br/>nas funeraes separações eternas.</p>",
+    "<p>O velho ia a sair. Porem o Conde<br/>o deteve e bradou:--«Que nome é o teu<br/>ó homem singular, onde s'esconde<br/>um peito que é mais nobre do que o meu?<br/>Por que reinos cruzaste? Dize aonde<br/>aprendeste, ó phantastico plebeu!<br/>a fallar das extranhas afflicções,<br/>d'um modo que sacode os corações...?!»</p>",
+    "<p>O velho então ergueu-se, em toda a altura<br/>do seu corpo potente e agigantado,<br/>e deixou ver a athletica figura,<br/>de sorte que pareceu ter-se elevado.<br/>E então, n'um tom terrivel d'amargura,<br/>que deixou todo o mundo alvoroçado,<br/>bradou num ai, n'um grito, extranho e novo<br/>--Sou o Pranto do Povo e volto ao Povo!</p>",
+    "<h2>CANTO QUARTO</h2>",
+    "<h3>A Lagrima de Marmore</h3>",
+    "<p>Essa lagrima immovel que se gela<br/>sobre as palpebras roxas dos finados,<br/>e que eu já vi rollar funesta e bella<br/>nas faces de dous entes bem amados,<br/>o que é que ella nos diz? que nos revella<br/>de profundos desejos decepados,<br/>d'inauditas ou intimas desgraças,<br/>que são as flores funebres das Raças?!</p>",
+    "<p>O que é que ella nos diz, que nos remove<br/>até ao mais profundo das entranhas,<br/>triste como flor onde não chove,<br/>no cume inacessivel das montanhas?!<br/>Dirá ella um desejo que já houve,<br/>cheio de dôr e aspirações extranhas,<br/>e expirou e morreu n'um mundo falso<br/>como um amor ao pé d'um cadafalso!?...</p>",
+    "<p>Quando a Fome colheu do moribundo<br/>a lagrima de marmore dorida,<br/>poz-se logo a caminho pelo mundo<br/>e foi vendel-a aos Principes da Vida.<br/>Mas alguns, num desdem fino e profundo,<br/>riram da triste offerta nunca ouvida:<br/>outros tiveram um horror absorto<br/>ao verem uma lagrima d'um morto!</p>",
+    "<p>Lembrou-se então d'um Principe potente<br/>que vive n'um payz todo de gelo,<br/>que ama tudo que é gélido, inclemente,<br/>e frio como a folha d'um cutello.<br/>Penetrou no palacio refulgente,<br/>todo cheio de marmore e ouro bello,<br/>e onde elle desvellava insomnias cruas<br/>no meio de milhões d'espadas nuas.</p>",
+    "<p>Quando o Cesar cruel viu esse pranto<br/>de que gostou seu genio monstruoso<br/>á Sombra disse--Acho um secreto encanta<br/>n'este gélido objecto curioso!...<br/>Deixa-a ficar que causará espanto<br/>ao meu povo selvagem tenebroso,<br/>e assim lhe ensine n'um terror mortal<br/>como é que gela a lagrima final!</p>",
+    "<p>Porém da noute no silencio frio<br/>quando o Cesar dormia no seu leito<br/>esta lagrima ao Principe sombrio<br/>infundia-lhe um tragico respeito.<br/>Das visões no terrivel desvario<br/>via da Morte o ultimo tregeito:<br/>e as caveiras sem olhos, nem narises,<br/>de todos os sinistros infelizes!</p>",
+    "<p>E a lagrima implacavel e severa<br/>accusava-o de todos os seus crimes<br/>dos seus instinctos tragicos de fera,<br/>dos mortaes que dobrava como vimes,<br/>dos irmãos e dos Paes que elle prendêra,<br/>e das almas viris, fortes, sublimes,<br/>a quem seu braço sem cessar enterra<br/>pelas entranhas humidas da terra!</p>",
+    "<p>E o Despota na lagrima parada<br/>lia a lenda de todos que sem nome<br/>sobre a neve, ou na mina bronzeada<br/>tinham morrido esqualidos de fome:<br/>via os prantos da plebe esfarrapada<br/>que n'um suor esteril se consome:<br/>e os clamores formidaveis, justiceiros,<br/>dos prantos de milhões de mineiros!...</p>",
+    "<p>Fugiu logo do leito insupportavel,<br/>e por todo o palacio vaga errante.<br/>De manhã chama a Sombra miseravel<br/>e entrega-lh'a, com mão febrecitante:<br/>Leva d'aqui--lhe grita--esse implacavel<br/>tormento, que é mais frio que um brilhante,<br/>porque de prantos tenho um cemiterio<br/>no gelo excepcional do meu imperio!</p>",
+    "<p>Lembrou-lhe então á Fome ir offertal-o<br/>de Roma ao mais sinistro inquisidor.<br/>Deixa á porta o seu pallido cavallo.<br/>Penetra cheia d'um mortal terror.<br/>Quando o sicario a viu sentiu abalo<br/>e disse á Fome--Eu gosto d'esta flor<br/>que florece nos mortos, como lyrios<br/>que gelaram nos olhos dos martyrios!</p>",
+    "<p>Porem da noute no silencio enorme,<br/>a fixidez da lagrima impassivel<br/>olhava-o como um olho frio e informe,<br/>e accusava-o de tudo que ha de incrivel,<br/>Accusava-lhe a alma, antro desforme;<br/>e estendia-lhe então n'um sonho horrivel<br/>de eternos prantos um gelado mar<br/>--como uma immovel solidão polar.</p>",
+    "<p>E ao bandido lembravam-lhe as torturas<br/>dos que vira morrer nos seus flagicios,<br/>de todas as sinistras creaturas<br/>a quem passara a esponja dos supplicios.<br/>E as disformes e energicas figuras,<br/>com blasphemias, gritavam-lhe os seus vicios,<br/>e entre injurias, mostravam, justiceiras<br/>os braços calcinados das fogueiras.</p>",
+    "<p>Envia de manhã chamar a Fome,<br/>e á Sombra grita com sorriso duro,<br/>podes levar a lagrima sem nome,<br/>e esconde-a bem no antro mais obscuro.<br/>Como uma pedra que o abysmo some<br/>faze que ella se suma; e no futuro<br/>não me tragas jamais estes espelhos<br/>dos que morreram contra os Evangelhos!</p>",
+    "<p>Quando a Fome largou os dous sicarios<br/>foi procurar o rei dos mais banqueiros,<br/>que era tambem senhor dos usurarios,<br/>cujos navios eram aos milheiros.<br/>O palacio valia os mil erarios<br/>dos principes mais ricos estrangeiros.<br/>E as suas sallas tinham cem figuras<br/>das mais raras e nuas esculpturas.</p>",
+    "<p>Quando o banqueiro viu a extranha offerta<br/>disse n'um tom ironico e orgulhoso,<br/>«A vida d'um poeta é pobre e incerta!<br/>Mais mesquinho o seu pranto angustioso!<br/>Comtudo, como a fome vil te aperta,<br/>guardarei este pranto curioso,<br/>e na alcova a porei, como memoria<br/>de que vai tudo Ouro, e nada a Gloria!</p>",
+    "<p>Porem, de noute no silencio fundo,<br/>a lagrima impassivel fixa, dura,<br/>recordava-lhe os prantos que no mundo<br/>fizera derramar a sua usura.<br/>E n'um estar immovel e profundo,<br/>como um espectro d'uma sina escura,<br/>todos choravam, n'este pesadello,<br/>--inconsolaveis lagrimas de gelo!</p>",
+    "<p>Levantou-se o banqueiro torturado<br/>e mal a aurora avermelhou a terra,<br/>chamou a Fome, e livido, aterrado,<br/>disse á Sombra--«Confessa-me o que encerra<br/>esse impassivel pranto amargurado<br/>que não sei o que tem me gela e aterra,<br/>tendo eu só n'estas salas cem figuras<br/>das mais ricas marmoreas esculpturas?»</p>",
+    "<p>«Não sei--a Sombra disse:--Teem-me dito<br/>o mesmo, muitos grandes assassinos.<br/>É que esse pranto foi talvez o grito<br/>do Genio contra o injusto dos destinos.<br/>É que o Genio é o açoute do Infinito<br/>contra os crimes, e os grandes desatinos,<br/>e mesmo sob os goivos mortuarios<br/>regela ainda as almas dos sicarios!</p>",
+    "<p>Depois d'isto ninguem mais quiz o pranto!<br/>Todos riam do extranho d'essa offerta.<br/>Uns fugiam da Fome com espanto.<br/>Outros julgavam-lhe a razão incerta.<br/>Uma virgem, porem, d'um rosto santo<br/>bradou, a face de rubor coberta:<br/>--Eu amei d'um poeta a fronte amada!<br/>Ai! quem déra essa lagrima gelada!</p>",
+    "<p>«Porem nada te dou, por que sou pobre,<br/>a ti que és pobre como eu sou tambem.<br/>Sobe acima do azul que a todos cobre,<br/>acima dos Despresos, do Desdem.<br/>Sobe acima da Dôr que é grande e nobre,<br/>mais acima dos astros, mais além<br/>do Egoismo, da Inveja, e da Cubiça,<br/>e vai leval-a ao throno da Justiça!</p>",
+    "<p>Então a Sombra abandonou o mundo,<br/>e ergueu-se logo acima das espheras,<br/>longe da Besta d'Ouro e Vicio immundo,<br/>para longe dos Tempos e das Eras,<br/>perto do abysmo do insondavel fundo,<br/>onde teem corpo as lucidas chimeras:<br/>montada n'um cavallo horrendo e feio,<br/>sem estribos, sem redeas, e sem freio.</p>",
+    "<p>Quando ella contemplou em baixo a terra,<br/>humillimo planeta grão d'areia<br/>preza do Tempo e insaciavel Guerra<br/>e onde a raça dos mortaes ondeia,<br/>ella que nada já commove e aterra,<br/>que nenhum pranto d'um estranho anceia,<br/>sentiu brotar no secco coração<br/>a rubra e extranha flor da Indignação.</p>",
+    "<p>Ella atravez passara d'almas, vidas,<br/>e dos martyres lugubres descalços,<br/>das jovens mães crueis infanticidas,<br/>das illusões e dos sorrisos falsos,<br/>atravez das eternas despedidas,<br/>dos crimes, dos incestos, cadafalsos,<br/>e de todos os crimes e desgraças<br/>que são os fructos tragicos das Raças.</p>",
+    "<p>Ella atravez passara d'essas almas<br/>aonde em prantos s'escreveu <i>jámais</i>,<br/>das grandes solidões das neves calmas,<br/>atravez das galés, dos hospitaes,<br/>atravez das blasphemias e dos ais,<br/>das glorias, dos triumphos, e das palmas,<br/>e atravez sempre! sempre! do gemido<br/>do Genio eternamente perseguido.</p>",
+    "<p>Por isso quando foi perto do throno<br/>da terrivel Justiça, da Immutavel,<br/>ia ainda indignada do abandono<br/>em que se afunda o Genio inconsolavel.<br/>Como os nordestes varrem pelo outomno<br/>as roseiras, assim ella implacavel,<br/>tinha varrido toda a piedade<br/>contra a dura e egoista Humanidade.</p>",
+    "<p>Mal a viu a Justiça disse--ó Fome<br/>o que é que trazes da sombria Terra?<br/>Trazes um ai do que morreu sem nome?<br/>Sonho de virgem que teu braço enterra?<br/>Trazes um riso que o infeliz consomme?<br/>Ultimo beijo em que um amor s'encerra?<br/>Trazes um grito, um desalento fundo?<br/>Trazes um pranto de que riu o mundo?</p>",
+    "<p>Trago mais que isso replicou sombria<br/>a magra Fome, apresentando o pranto:<br/>--Eu trago-te esta lagrima tão fria<br/>como o gume da Espada justo e santo.<br/>Eu trago-te este pranto d'agonia,<br/>e que a ti mesmo causará espanto,<br/>pranto que gelou como uma esperança,<br/>pranto que clama um grito de vingança!</p>",
+    "<p>A Fome então narrou, succintamente,<br/>a historia da lagrima marmorea.<br/>Narrou toda essa vida descontente,<br/>toda essa tragedia tão sem gloria;<br/>seu genio, seu destino, e febre ardente<br/>do Bello, e de gravar-se na memoria,<br/>e esse pranto tão triste e tão profundo,<br/>que só o quiz uma mulher no mundo!</p>",
+    "<p>Ao acabar ergueu-se ferozmente<br/>a Justiça em seu throno, commovida,<br/>e clamou com um brado omnipotente<br/>tal que as origens abalou da Vida:<br/>«--Eu juro pelo sangue do innocente,<br/>por mim, por esta lagrima caida,<br/>pelo Ceu, pela Dôr, e pelo Espaço,<br/>por minha espada, e força de meu braço;</p>",
+    "<p>por tudo que ha de justo e de terrivel,<br/>por tudo que ha de santo e d'implacavel,<br/>pelo pranto que cae no Invisivel,<br/>e o soluço que rolla no insondavel,<br/>que não destruo ó mundo, ó insensivel,<br/>planeta! essa vida miseravel,<br/>por ter havido uma mulher que quiz<br/>um desolado pranto d'infeliz!</p>",
+    "<p>«Mas já que o não quizeste ó Terra fria,<br/>quero-o eu, de continuo, na presença!<br/>Quero tel-o de noute, quer de dia,<br/>como um sonho constante em que se pensa!<br/>Quero ter esta lagrima sombria,<br/>para um dia lavrar tua sentença!<br/>Quero tel-o ante mim, como lembrança:<br/>para lembrar-me de que sou Vingança!</p>",
+    "<p>«Quero tel-o ante mim, ah! como um grito,<br/>que me recorde os tristes que sem nome<br/>hão estendido os braços no Infinito,<br/>na sêde de Justiça que os consome!<br/>Quero tel-o ante mim, como o afflicto<br/>brado do Genio que morreu á fome,<br/>e que vos prove d'esta espada os brilhos,<br/>de que vós, ó Poetas, sois meus filhos!»</p>",
+    "<p>Assim disse a Justiça. E desde então<br/>ante ella jaz o pranto eternamente,<br/>para provar que se não verte em vão<br/>a lagrima, na terra, do innocente:<br/>que a natureza é mãe, e o Genio irmão<br/>do espirito dos astros refulgente<br/>e que a Justiça sopra a sua ira<br/>nas cordas vingadoras d'uma Lyra.</p>",
+    "<p>Eu não sei se entendestes o sentido<br/>Occulto e justo d'esta allegoria,<br/>se fiz ondular bem a vosso ouvido<br/>os tenebrosos sons d'esta agonia?<br/>E vós, ó tristes! tristes! que haveis ido<br/>tranzidos repousar na valla fria,<br/>esquecidos, inglorios, sem um pranto<br/>a lagrima acceitai d'este meu canto!</p>",
+    "<p>Acceitai este canto, como preito<br/>craneos de lava que não orna o louro!<br/>e emfim morrestes, porque o vosso peito<br/>bateu nas pedras, d'entre as nuvens d'ouro.<br/>Acceitai n'esta lagrima o respeito,<br/>vós que encontrastes só riso e desdouro!<br/>e que em vez do festim do que trabalha,<br/>não tivestes nem louros, nem mortalha!</p>",
+    "<p>Acceitai n'esta lagrima o protesto<br/>de muitas gerações de rebellados<br/>contra o abandono insolito e funesto<br/>do mundo silencioso aos vossos brados!<br/>Em vez do riso, insulto, e do doesto,<br/>acceitai nossos pezames irados,<br/>e n'este canto, ó mortas existencias!<br/>os protestos de muitas Consciencias!</p>",
+    "<p>E tu, ó mundo, aprende-o! D'ora avante<br/>não mates mais o Genio que irradia!<br/>Não s'ergam nunca mais ao ceu distante,<br/>Contra ti, magros braços d'agonia!<br/>Por que hoje, sabe-o bem! fixa e brilhante,<br/>está clamando e bradando noute e dia,<br/>acima d'Odios, Prantos, e Cubiça,<br/>a lagrima marmorea ante a Justiça.</p>",
+    "<h4>FIM.</h4>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "CANTO PRIMEIRO"
+    },
+    {
+      "paragraph": 1,
+      "title": "TRAGEDIA DA RUA"
+    },
+    {
+      "paragraph": 45,
+      "title": "CANTO SEGUNDO"
+    },
+    {
+      "paragraph": 46,
+      "title": "No Grabato do Hospital"
+    },
+    {
+      "paragraph": 83,
+      "title": "CANTO TERCEIRO"
+    },
+    {
+      "paragraph": 84,
+      "title": "O Lençol do Genio"
+    },
+    {
+      "paragraph": 131,
+      "title": "CANTO QUARTO"
+    },
+    {
+      "paragraph": 132,
+      "title": "A Lagrima de Marmore"
+    },
+    {
+      "paragraph": 170,
+      "title": "FIM."
+    }
+  ],
+  "paragraphCount": 171,
+  "wordCount": 6964,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "21855",
+    "url": "https://www.gutenberg.org/cache/epub/21855/pg21855-images.html",
+    "edition": "Lisboa, Empreza Litteraria Luso-Brazileira e Livraria Industrial, 1880. Poema em quatro cantos.",
+    "transcriptionCredits": "Produced by Pedro Saborano. Para comentários àtranscrição visitept-scriba.blogspot.com/ (This book was producedfrom scanned images of public domain material from GoogleBook Search)"
+  },
+  "description": "A Fome de Camões, de Gomes Leal. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "A Fome de Camões, de Gomes Leal. Leitura online, PDF e EPUB.",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#694d3b",
+    "background": "#faf2ec",
+    "text": "#3b322c",
+    "muted": "#635348",
+    "border": "#cfbfb6",
+    "track": "#d4baa9"
+  },
+  "pdfPages": 46,
+  "downloads": {
+    "pdf": {
+      "filename": "a-fome-de-camoes_gomes-leal.pdf",
+      "bytes": 701092,
+      "sha256": "6098f3057b8dd9d7f1bc3035b7e86f91833e220ba2959d52d5d6a796326131f1"
+    },
+    "epub": {
+      "filename": "a-fome-de-camoes_gomes-leal.epub",
+      "bytes": 589424,
+      "sha256": "7cb7e8967dce99e5c89102a760c54deaa3c09ec011cc3574855f7df0010f537e"
+    }
+  }
+}

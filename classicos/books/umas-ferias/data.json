@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "id": "umas-ferias",
+  "title": "Umas férias",
+  "originalTitle": "Umas férias",
+  "author": "Machado de Assis",
+  "language": "pt-BR",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-11",
+  "publishedDate": "2026-12-11",
+  "releaseTag": "biblioteca-universal-30-edicoes-20261211",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+  "technical": [
+    "<b>Umas férias · Machado de Assis</b>",
+    "Biblioteca Universal · Contos. Edição de Prazeres Interrompidos, 2026.",
+    "Edição-fonte: Reliquias de Casa Velha. Rio de Janeiro e Paris, H. Garnier, 1906.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/67935/pg67935-images.html#Umas_ferias\">Project Gutenberg, eBook n.º 67935</a>.",
+    "Transcrição: Rita Farinha, Alberto Manuel Brandão Simões and the Online Distributed Proofreading Team at www.pgdp.net (This file was produced from images generously made available by Brasiliana Digital.).",
+    "Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "titlePage": {
+    "title": "Umas férias",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "genre": "Contos",
+    "specialCollection": "Um livro, um conto",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "paragraphs": [
+    "<h2 id=\"s0\">Umas férias</h2>",
+    "<p>Vieram dizer ao mestre-escola que alguem lhe queria falar.</p>",
+    "<p>—Quem é?</p>",
+    "<p>—Diz que meu senhor não o conhece, respondeu o preto.</p>",
+    "<p>—Que entre.</p>",
+    "<p>Houve um movimento geral de cabeças na direcção da porta do corredor,\npor onde devia entrar a pessoa desconhecida. Eramos não sei quantos\nmeninos na escola. Não tardou que apparecesse uma figura rude, tez\nqueimada, cabellos compridos, sem signal de pente, a roupa amarrotada,\nnão me lembra bem a côr nem a fazenda, mas provavelmente era brim\npardo. Todos ficaram esperando o que vinha dizer o homem, eu mais\nque ninguem, porque elle era meu tio, roceiro, morador em Guaratiba.\nChamava-se tio Zéca.</p>",
+    "<p>Tio Zéca foi ao mestre e falou-lhe baixo. O mestre fêl-o sentar, olhou\npara mim, e creio que lhe perguntou alguma cousa, porque tio Zéca\nentrou a falar demorado, muito explicativo. O mestre insistiu, elle\nrespondeu, até que o mestre, voltando-se para mim, disse alto:</p>",
+    "<p>—Sr. José Martins, póde sair.</p>",
+    "<p>A minha sensação de prazer foi tal que venceu a de espanto. Tinha dez\nannos apenas, gostava de folgar, não gostava de aprender. Um chamado\nde casa, o proprio tio, irmão de meu pae, que chegára na vespera de\nGuaratiba, era naturalmente alguma festa, passeio, qualquer cousa.\nCorri a buscar o chapéo, metti o livro de leitura no bolso e desci\nas escadas da escola, um sobradinho da rua do Senado. No corredor\nbeijei a mão a tio Zéca. Na rua fui andando ao pé delle, amiudando os\npassos, e levantando a cara. Elle não me dizia nada, eu não me atrevia\na nenhuma pergunta. Pouco depois chegavamos ao collegio de minha irmã\nFelicia; disse-me que esperasse, entrou, subiu, desceram, e fomos os\ntres caminho de casa. A minha alegria agora era maior. Certamente havia\nfesta em casa, pois que iamos os dous, ella e eu; iamos na frente,\ntrocando as nossas perguntas e conjecturas. Talvez annos de tio Zéca.\nVoltei a cara para elle; vinha com os olhos no chão, provavelmente para\nnão cair.</p>",
+    "<p>Fomos andando. Felicia era mais velha que eu um anno. Calçava sapato\nraso, atado ao peito do pé por duas fitas cruzadas, vindo acabar acima\ndo tornozello com laço. Eu, botins de cordavão, já gastos. As calcinhas\ndella pegavam com a fita dos sapatos, as minhas calças, largas, caíam\nsobre o peito do pé; eram de chita. Uma ou outra vez paravamos, ella\npara admirar as bonecas á porta dos armarinhos, eu para ver, á porta\ndas vendas, algum papagaio que descia e subia pela corrente de ferro\natada ao pé. Geralmente, era meu conhecido, mas papagaio não cança\nem tal edade. Tio Zéca é que nos tirava do espectaculo industrial ou\nnatural. Andem, dizia elle em voz sumida. E nós andavamos, até que\noutra curiosidade nos fazia deter o passo. Entretanto, o principal era\na festa que nos esperava em casa.</p>",
+    "<p>—Não creio que sejam annos de tio Zéca, disse-me Felicia.</p>",
+    "<p>—Porqué?</p>",
+    "<p>—Parece meio triste.</p>",
+    "<p>—Triste, não, parece carrancudo.</p>",
+    "<p>—Ou carrancudo. Quem faz annos tem a cara alegre.</p>",
+    "<p>—Então serão annos de meu padrinho...</p>",
+    "<p>—Ou de minha madrinha...</p>",
+    "<p>—Mas porque é que mamãe nos mandou para a escola?</p>",
+    "<p>—Talvez não soubesse.</p>",
+    "<p>—Ha de haver jantar grande...</p>",
+    "<p>—Com doce...</p>",
+    "<p>—Talvez dancemos.</p>",
+    "<p>Fizemos um accordo: podia ser festa, sem anniversario de ninguem. A\nsorte grande, por exemplo. Occorreu-me tambem que podiam ser eleições.\nMeu padrinho era candidato a vereador; embora eu não soubesse bem o que\nera candidatura nem vereação, tanto ouvira falar em victoria proxima\nque a achei certa e ganha. Não sabia que a eleição era ao domingo, e o\ndia era sexta-feira. Imaginei bandas de musica, vivas e palmas, e nós,\nmeninos, pulando, rindo, comendo cocadas. Talvez houvesse espectaculo\ná noite; fiquei meio tonto. Tinha ido uma vez ao theatro, e voltei\ndormindo, mas no dia seguinte estava tão contente que morria por lá\ntornar, posto não houvesse entendido nada do que ouvira. Vira muita\ncousa, isso sim, cadeiras ricas, thronos, lanças compridas, scenas que\nmudavam á vista, passando de uma sala a um bosque, e do bosque a uma\nrua. Depois, os personagens, todos principes. Era assim que chamavamos\naos que vestiam calção de seda, sapato de fivella ou botas, espada,\ncapa de velludo, gorra com pluma. Tambem houve bailado. As bailarinas\ne os bailarinos falavam com os pés e as mãos, trocando de posição e um\nsorriso constante na boca. Depois os gritos do publico e as palmas...</p>",
+    "<p>Já duas vezes escrevi palmas; é que as conhecia bem. Felicia, a quem\ncommuniquei a possibilidade do espectaculo, não me pareceu gostar\nmuito, mas tambem não recusou nada. Iria ao theatro. E quem sabe se não\nseria em casa, theatrinho de bonecos? Iamos nessas conjecturas, quando\ntio Zéca nos disse que esperassemos; tinha parado a conversar com um\nsujeito.</p>",
+    "<p>Parámos, á espera. A idéa da festa, qualquer que fosse, continuou a\nagitar-nos, mais a mim que a ella. Imaginei trinta mil cousas, sem\nacabar nenhuma, tão precipitadas vinham, e tão confusas que não as\ndistinguia; póde ser até que se repetissem. Felicia chamou a minha\nattenção para dous moleques de carapuça encarnada, que passavam\ncarregando cannas,—o que nos lembrou as noites de Santo Antonio e\nS. João, já lá idas. Então falei-lhe das fogueiras do nosso quintal,\ndas bichas que queimámos, das rodinhas, das pistolas e das danças com\noutros meninos. Se houvesse agora a mesma cousa... Ah! lembrou-me que\nera occasião de deitar á fogueira o livro da escola, e o della tambem,\ncom os pontos de costura que estava aprendendo.</p>",
+    "<p>—Isso não, acudiu Felicia.</p>",
+    "<p>—Eu queimava o meu livro.</p>",
+    "<p>—Papae comprava outro.</p>",
+    "<p>—Emquanto comprasse, eu ficava brincando em casa; aprender é muito\naborrecido.</p>",
+    "<p>Nisto estavamos, quando vimos tio Zéca e o desconhecido ao pé de nós.\nO desconhecido pegou-nos nos queixos e levantou-nos a cara para elle,\nfitou-nos com seriedade, deixou-nos e despediu-se.</p>",
+    "<p>—Nove horas? Lá estarei, disse elle.</p>",
+    "<p>—Vamos, disse-nos tio Zéca.</p>",
+    "<p>Quiz perguntar-lhe quem era aquelle homem, e até me pareceu conhecel-o\nvagamente. Felicia tambem. Nenhum de nós acertava com a pessoa; mas\na promessa de lá estar ás nove horas dominou o resto. Era festa,\nalgum baile, comquanto ás nove horas costumassemos ir para a cama.\nNaturalmente, por excepção, estariamos accordados. Como chegassemos\na um rego de lama, peguei da mão de Felicia, e transpuzemol-o de um\nsalto, tão violento que quasi me caiu o livro. Olhei para tio Zéca, a\nver o effeito do gesto; viu-o abanar a cabeça com reprovação. Ri, ella\nsorriu, e fomos pela calçada adeante.</p>",
+    "<p>Era o dia dos desconhecidos. Desta vez estavam em burros, e um dos dous\nera mulher. Vinham da roça. Tio Zéca foi ter com elles ao meio da rua,\ndepois de dizer que esperassemos. Os animaes pararam, creio que de si\nmesmos, por tambem conhecerem a tio Zéca, idéa que Felicia reprovou\ncom o gesto, e que eu defendi rindo. Teria apenas meia convicção;\ntudo era folgar. Fosse como fosse, esperámos os dous, examinando o\ncasal de roceiros. Eram ambos magros, a mulher mais que o marido, e\ntambem mais moça; elle tinha os cabellos grisalhos. Não ouvimos o que\ndisseram, elle e tio Zéca; vimol-o, sim, o marido olhar para nós com\nar de curiosidade, e falar á mulher, que tambem nos deitou os olhos,\nagora com pena ou cousa parecida. Emfim apartaram-se, tio Zéca veiu ter\ncomnosco e enfiámos para casa.</p>",
+    "<p>A casa ficava na rua proxima, perto da esquina. Ao dobrarmos esta,\nvimos os portaes da casa forrados de preto,—o que nos encheu de\nespanto. Instinctivamente parámos e voltámos a cabeça para tio Zéca.\nEste veiu a nós, deu a mão a cada um e ia a dizer alguma palavra que\nlhe ficou na garganta; andou, levando-nos comsigo. Quando chegámos,\nas portas estavam meio cerradas. Não sei se lhes disse que era um\narmarinho. Na rua, curiosos. Nas janellas fronteiras e lateraes,\ncabeças agglomeradas. Houve certo reboliço quando chegámos. É natural\nque eu tivesse a boca aberta, como Felicia. Tio Zéca empurrou uma das\nmeias portas, entrámos os tres, elle tornou a cerral-a, metteu-se pelo\ncorredor e fomos á sala de jantar e á alcova.</p>",
+    "<p>Dentro, ao pé da cama, estava minha mãe com a cabeça entre as mãos.\nSabendo da nossa chegada, ergueu-se de salto, veiu abraçar-nos entre\nlagrimas, bradando:</p>",
+    "<p>—Meus filhos, vosso pae morreu!</p>",
+    "<p>A commoção foi grande, por mais que o confuso e o vago entorpecessem\na consciencia da noticia. Não tive forças para andar, e teria medo de\no fazer. Morto como? morto porque? Estas duas perguntas, se as metto\naqui, é para dar seguimento á acção; naquelle momento não perguntei\nnada a mim nem a ninguem. Ouvia as palavras de minha mãe, que se\nrepetiam em mim, e os seus soluços que eram grandes. Ella pegou em nós\ne arrastou-nos para a cama, onde jazia o cadaver do marido; e fez-nos\nbeijar-lhe a mão. Tão longe estava eu daquillo que, apezar de tudo,\nnão entendêra nada a principio; a tristeza e o silencio das pessoas que\nrodeavam a cama, ajudaram a explicar que meu pae morrêra devéras. Não\nse tratava de um dia santo, com a sua folga e recreio, não era festa,\nnão eram as horas breves ou longas, para a gente desfiar em casa,\narredada dos castigos da escola. Que essa queda de um sonho tão bonito\nfizesse crescer a minha dôr de filho não é cousa que possa affirmar\nou negar; melhor é calar. O pae alli estava defunto, sem pulos,\nnem danças, nem risadas, nem bandas de musica, cousas todas tambem\ndefuntas. Se me houvessem dito á saida da escola porque é que me iam lá\nbuscar, é claro que a alegria não houvera penetrado o coração, donde\nera agora expellida a punhadas.</p>",
+    "<p>O enterro foi no dia seguinte ás nove horas da manhã, e provavelmente\nlá estava aquelle amigo de tio Zeca que se despediu na rua, com a\npromessa de ir ás nove horas. Não vi as cerimonias; alguns vultos,\npoucos, vestidos de preto, lembra-me que vi. Meu padrinho, dono de um\ntrapiche, lá estava, e a mulher tambem, que me levou a uma alcova dos\nfundos para me mostrar gravuras. Na occasião da saida, ouvi os gritos\nde minha mãe, o rumor dos passos, algumas palavras abafadas de pessoas\nque pegavam nas alças do caixão, creio eu: «—vire de lado,—mais á\nesquerda,—assim,—segure bem...» Depois, ao longe, o coche andando e\nas seges atraz delle...</p>",
+    "<p>Lá iam meu pae e as férias! Um dia de folga sem folguedo! Não, não\nfoi um dia, mas oito, oito dias de nojo, durante os quaes alguma vez\nme lembrei do collegio. Minha mãe chorava, cosendo o luto, entre duas\nvisitas de pesames. Eu tambem chorava; não via meu pae ás horas do\ncostume, não lhe ouvia as palavras á mesa ou ao balcão, nem as caricias\nque dizia aos passaros. Que elle era muito amigo de passaros, e tinha\ntres ou quatro, em gaiolas. Minha mãe vivia calada. Quasi que só falava\nás pessoas de fóra. Foi assim que eu soube que meu pae morrêra de\napoplexia. Ouvi esta noticia muitas vezes; as visitas perguntavam pela\ncausa da morte, e ella referia tudo, a hora, o gesto, a occasião: tinha\nido beber agua, e enchia um copo, á janella da área. Tudo decorei, á\nforça de ouvil-o contar.</p>",
+    "<p>Nem por isso os meninos do collegio deixavam de vir espiar para dentro\nda minha memoria. Um delles chegou a perguntar-me quando é que eu\nvoltaria.</p>",
+    "<p>—Sabbado, meu filho, disse minha mãe, quando lhe repeti a pergunta\nimaginada; a missa é sexta-feira. Talvez seja melhor voltar na segunda.</p>",
+    "<p>—Antes sabbado, emendei.</p>",
+    "<p>—Pois sim, concordou.</p>",
+    "<p>Não sorria; se pudesse, sorriria de gosto ao ver que eu queria voltar\nmais cedo á escola. Mas, sabendo que eu não gostava de aprender, como\nentenderia a emenda? Provavelmente, deu-lhe algum sentido superior,\nconselho do ceu ou do marido. Em verdade, eu não folgava, se lerdes\nisto com o sentido de rir. Com o de descançar tambem não cabe, porque\nminha mãe fazia-me estudar, e, tanto como o estudo, aborrecia-me a\nattitude. Obrigado a estar sentado, com o livro nas mãos, a um canto ou\ná mesa, dava ao diabo o livro, a mesa e a cadeira. Usava um recurso que\nrecommendo aos preguiçosos: deixava os olhos na pagina e abria a porta\ná imaginação. Corria a apanhar as flechas dos foguetes, a ouvir os\nrealejos, a bailar com meninas, a cantar, a rir, a espancar de mentira\nou de brincadeira, como fôr mais claro.</p>",
+    "<p>Uma vez, como désse por mim a andar na sala sem ler, minha mãe\nreprehendeu-me, e eu respondi que estava pensando em meu pae. A\nexplicação fel-a chorar, e, para dizer tudo, não era totalmente\nmentira; tinha-me lembrado o ultimo presentinho que elle me déra, e\nentrei a vel-o com o mimo na mão.</p>",
+    "<p>Felicia vivia tão triste como eu, mas confesso a minha verdade, a\ncausa principal não era a mesma. Gostava de brincar, mas não sentia\na ausencia do brinco, não se lhe dava de acompanhar a mãe, coser com\nella, e uma vez fui achal-a a enxugar-lhe os olhos. Meio vexado, pensei\nem imital-a, e metti a mão no bolso para tirar o lenço. A mão entrou\nsem ternura, e, não achando lenço, saiu sem pesar. Creio que ao gesto\nnão faltava só originalidade, mas sinceridade tambem.</p>",
+    "<p>Não me censurem. Sincero fui longos dias calados e reclusos. Quiz\numa vez ir para o armarinho, que se abriu depois do enterro, onde o\ncaixeiro continuou a servir. Conversaria com este, assistiria á venda\nde linhas e agulhas, á medição de fitas, iria á porta, á calçada, á\nesquina da rua... Minha mãe suffocou este sonho pouco depois delle\nnascer. Mal chegára ao balcão, mandou-me buscar pela escrava; lá fui\npara o interior da casa e para o estudo. Arrepelei-me, apertei os dedos\ná guiza de quem quer dar murro; não me lembra se chorei de raiva.</p>",
+    "<p>O livro lembrou-me a escola, e a imagem da escola consolou-me. Já então\nlhe tinha grandes saudades. Via de longe as caras dos meninos, os\nnossos gestos de troça nos bancos, e os saltos á saida. Senti cair-me\nna cara uma daquellas bolinhas de papel com que nos espertavamos\nuns aos outros, e fiz a minha e atirei-a ao meu supposto espertador.\nA bolinha, como acontecia ás vezes, foi cair na cabeça de terceiro,\nque se desforrou depressa. Alguns, mais timidos, limitavam-se a fazer\ncaretas. Não era folguedo franco, mas já me valia por elle. Aquelle\ndegredo que eu deixei tão alegremente com tio Zeca, parecia-me agora\num céo remoto, e tinha medo de o perder. Nenhuma festa em casa, poucas\npalavras, raro movimento. Foi por esse tempo que eu desenhei a lapis\nmaior numero de gatos nas margens do livro de leitura; gatos e porcos.\nNão alegrava, mas distrahia.</p>",
+    "<p>A missa do setimo dia restituiu-me á rua; no sabbado não fui á escola,\nfui á casa de meu padrinho, onde pude falar um pouco mais, e no domingo\nestive á porta da loja. Não era alegria completa. A total alegria\nfoi segunda-feira, na escola. Entrei vestido de preto, fui mirado\ncom curiosidade, mas tão outro ao pé dos meus condiscipulos, que me\nesqueceram as férias sem gosto, e achei uma grande alegria sem férias.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "Umas férias"
+    }
+  ],
+  "paragraphCount": 50,
+  "wordCount": 2542,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "67935",
+    "url": "https://www.gutenberg.org/cache/epub/67935/pg67935-images.html#Umas_ferias",
+    "edition": "Reliquias de Casa Velha. Rio de Janeiro e Paris, H. Garnier, 1906.",
+    "transcriptionCredits": "Rita Farinha, Alberto Manuel Brandão Simões and the Online Distributed Proofreading Team at www.pgdp.net (This file was produced from images generously made available by Brasiliana Digital.)"
+  },
+  "description": "Umas férias, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Umas férias, de Machado de Assis. Leitura online, PDF e EPUB.",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#432b22",
+    "background": "#faf0ec",
+    "text": "#3b302c",
+    "muted": "#634f48",
+    "border": "#cfbdb6",
+    "track": "#d4b5a9"
+  },
+  "pdfPages": 14,
+  "downloads": {
+    "pdf": {
+      "filename": "umas-ferias_machado-de-assis.pdf",
+      "bytes": 625811,
+      "sha256": "d960a16a1b7f90d56bc392c93b599c8c81a30ef9b1f72a19a5caec3ab914c159"
+    },
+    "epub": {
+      "filename": "umas-ferias_machado-de-assis.epub",
+      "bytes": 576182,
+      "sha256": "a074d70000d2eaefb8187ccaf2ff6b1187bed67167153a5f7438e41556271a20"
+    }
+  }
+}

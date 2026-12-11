@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "id": "o-velhinho",
+  "title": "O Velhinho",
+  "originalTitle": "O Velhinho",
+  "author": "Gonçalves Crespo",
+  "language": "pt-BR",
+  "collection": "Poesia",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-11",
+  "publishedDate": "2026-12-11",
+  "releaseTag": "biblioteca-universal-30-edicoes-20261211",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+  "technical": [
+    "<b>O Velhinho · Gonçalves Crespo</b>",
+    "Biblioteca Universal · Poesia. Edição de Prazeres Interrompidos, 2026.",
+    "Edição-fonte: Nocturnos. Lisboa, Imprensa Nacional, 1882. Soneto dedicado a J. Cesar Machado.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/44211/pg44211-images.html#:~:text=O%20VELHINHO\">Project Gutenberg, eBook n.º 44211</a>.",
+    "Transcrição: Produced by Rita Farinha and the Online DistributedProofreading Team at www.pgdp.net (This file wasproduced from images generously made available by NationalLibrary of Portugal (Biblioteca Nacional de Portugal).).",
+    "Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "titlePage": {
+    "title": "O Velhinho",
+    "author": "Gonçalves Crespo",
+    "collection": "Poesia",
+    "genre": "Poesia",
+    "specialCollection": "",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "paragraphs": [
+    "<h3>O VELHINHO</h3>",
+    "<h5>A J. Cesar Machado</h5>",
+    "<p>Aquelle que ali vae triste e cançado</p>",
+    "<p>E mais tremente que os juncaes do brejo.<br/>\nFoi outrora o mais bello e o mais amado<br/>\nEntre os moços do antigo logarejo.</p>",
+    "<p>Nas fitas d'esse labio desmaiado</p>",
+    "<p>Quantas mulheres tremulas de pejo<br/>\nNão sorveram os néctares do beijo<br/>\nDos trigaes sobre o leito perfumado!</p>",
+    "<p>Hoje é velhinho, e falla dos francezes</p>",
+    "<p>Aos rapazes da eschola, e ás raparigas<br/>\nQue não cançam de ouvil-o... As mais das vezes</p>",
+    "<p>Sobre a ponte, sósinho, ouve as cantigas</p>",
+    "<p>Das que lavam no rio, e o olhar extende<br/>\nAo sol que ao longe na agonia esplende...</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "O VELHINHO"
+    },
+    {
+      "paragraph": 1,
+      "title": "A J. Cesar Machado"
+    }
+  ],
+  "paragraphCount": 10,
+  "wordCount": 105,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "44211",
+    "url": "https://www.gutenberg.org/cache/epub/44211/pg44211-images.html#:~:text=O%20VELHINHO",
+    "edition": "Nocturnos. Lisboa, Imprensa Nacional, 1882. Soneto dedicado a J. Cesar Machado.",
+    "transcriptionCredits": "Produced by Rita Farinha and the Online DistributedProofreading Team at www.pgdp.net (This file wasproduced from images generously made available by NationalLibrary of Portugal (Biblioteca Nacional de Portugal).)"
+  },
+  "description": "O Velhinho, de Gonçalves Crespo. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "O Velhinho, de Gonçalves Crespo. Leitura online, PDF e EPUB.",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#804d32",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b8a9"
+  },
+  "pdfPages": 6,
+  "downloads": {
+    "pdf": {
+      "filename": "o-velhinho_goncalves-crespo.pdf",
+      "bytes": 811370,
+      "sha256": "e6949c3eb537bc14bee08dfdff25ee1da085af500f18f7f1a4f39bfdeebf7c11"
+    },
+    "epub": {
+      "filename": "o-velhinho_goncalves-crespo.epub",
+      "bytes": 785887,
+      "sha256": "0da6a6070cf1f0d9ec592964c2d49be5d06131e770271f2990cb76f3c8a11b8e"
+    }
+  }
+}

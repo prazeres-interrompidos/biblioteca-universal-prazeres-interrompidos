@@ -7527,5 +7527,935 @@
       "border": "#cfc1b6",
       "track": "#d4bca9"
     }
+  },
+  {
+    "id": "a-morte-do-lidador",
+    "title": "A Morte do Lidador",
+    "originalTitle": "A Morte do Lidador",
+    "author": "Alexandre Herculano",
+    "collection": "Contos",
+    "pdfPages": 18,
+    "downloads": {
+      "pdf": {
+        "filename": "a-morte-do-lidador_alexandre-herculano.pdf",
+        "bytes": 902866,
+        "sha256": "b3ff635381cd0dcde5d7ba656cdb1682302ebac58f6952699934fe68cf83660a"
+      },
+      "epub": {
+        "filename": "a-morte-do-lidador_alexandre-herculano.epub",
+        "bytes": 829201,
+        "sha256": "ff88215f6f7af5ed219fd3d55a70396682a8b880d0237b68add48c877febbb40"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-PT",
+    "description": "A Morte do Lidador, de Alexandre Herculano. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#56331f",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4b9a9"
+    }
+  },
+  {
+    "id": "a-outra",
+    "title": "A Outra",
+    "originalTitle": "A Outra",
+    "author": "D. João da Câmara",
+    "collection": "Contos",
+    "pdfPages": 16,
+    "downloads": {
+      "pdf": {
+        "filename": "a-outra_d-joao-da-camara.pdf",
+        "bytes": 847699,
+        "sha256": "1f7f967a7c1df048093cec30b94c10ddf35a0338d2b1a46fcb4412946444a13a"
+      },
+      "epub": {
+        "filename": "a-outra_d-joao-da-camara.epub",
+        "bytes": 788667,
+        "sha256": "d0fde2e4a0040989422de72918cce1979586635e092c5f08434a1f590054e986"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-PT",
+    "description": "A Outra, de D. João da Câmara. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#804f28",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635448",
+      "border": "#cfc1b6",
+      "track": "#d4bca9"
+    }
+  },
+  {
+    "id": "hamlet",
+    "title": "Hamlet",
+    "originalTitle": "Hamlet",
+    "author": "Ana de Castro Osório",
+    "collection": "Contos",
+    "pdfPages": 8,
+    "downloads": {
+      "pdf": {
+        "filename": "hamlet_ana-de-castro-osorio.pdf",
+        "bytes": 757211,
+        "sha256": "ab087ebc324d3b820b5e2262fc7b7890ca137c9c8ac1aeb2ee49e2323739cae7"
+      },
+      "epub": {
+        "filename": "hamlet_ana-de-castro-osorio.epub",
+        "bytes": 716539,
+        "sha256": "6892c4683c6b33961cf32c067f7b7bd09020cd600da72ecd7ce506eaa835e31a"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-PT",
+    "description": "Hamlet, de Ana de Castro Osório. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#584235",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4b9a9"
+    }
+  },
+  {
+    "id": "o-guarda-do-cemiterio",
+    "title": "O guarda do cemiterio",
+    "originalTitle": "O guarda do cemiterio",
+    "author": "Rodrigo Paganino",
+    "collection": "Contos",
+    "pdfPages": 26,
+    "downloads": {
+      "pdf": {
+        "filename": "o-guarda-do-cemiterio_rodrigo-paganino.pdf",
+        "bytes": 880522,
+        "sha256": "00220208279376211942168f401f1e29e356aa9d6c5297dcaf4569add1dcbc02"
+      },
+      "epub": {
+        "filename": "o-guarda-do-cemiterio_rodrigo-paganino.epub",
+        "bytes": 787247,
+        "sha256": "add01cb47d3a1737b6149fb55185d175a1965ebd5279979f81cd928159fa0762"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-PT",
+    "description": "O guarda do cemiterio, de Rodrigo Paganino. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#301e18",
+      "background": "#faf0ec",
+      "text": "#3b302c",
+      "muted": "#634f48",
+      "border": "#cfbcb6",
+      "track": "#d4b4a9"
+    }
+  },
+  {
+    "id": "o-engeitado",
+    "title": "O Engeitado",
+    "originalTitle": "O Engeitado",
+    "author": "Alberto Braga",
+    "collection": "Contos",
+    "pdfPages": 36,
+    "downloads": {
+      "pdf": {
+        "filename": "o-engeitado_alberto-braga.pdf",
+        "bytes": 918269,
+        "sha256": "bfdca34a9378f9fc075f2886663812273c43bc751688d014a798ec1092182fb9"
+      },
+      "epub": {
+        "filename": "o-engeitado_alberto-braga.epub",
+        "bytes": 794812,
+        "sha256": "1a7a52251c034ea183b483c659d3142ca7860c4c6e61e75a99e2049792ec8d4b"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-PT",
+    "description": "O Engeitado, de Alberto Braga. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#2c1c15",
+      "background": "#faf0ec",
+      "text": "#3b302c",
+      "muted": "#635048",
+      "border": "#cfbdb6",
+      "track": "#d4b6a9"
+    }
+  },
+  {
+    "id": "luar-de-janeiro",
+    "title": "Luar de Janeiro",
+    "originalTitle": "Luar de Janeiro",
+    "author": "Augusto Gil",
+    "collection": "Poesia",
+    "pdfPages": 44,
+    "downloads": {
+      "pdf": {
+        "filename": "luar-de-janeiro_augusto-gil.pdf",
+        "bytes": 720751,
+        "sha256": "5f0dccff5bcc5a164d35dbdb017990d6b21357eb6253d234bd3861c848c4cdbb"
+      },
+      "epub": {
+        "filename": "luar-de-janeiro_augusto-gil.epub",
+        "bytes": 604447,
+        "sha256": "96f0240bd5096b3f7397208a8f6898b93808cfe756ba36f64313ffc28dc47d65"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-PT",
+    "description": "Luar de Janeiro, de Augusto Gil. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5f6a80",
+      "background": "#ecf1fa",
+      "text": "#2c313b",
+      "muted": "#485163",
+      "border": "#b6becf",
+      "track": "#a9b8d4"
+    }
+  },
+  {
+    "id": "dispersao",
+    "title": "Dispersão",
+    "originalTitle": "Dispersão",
+    "author": "Mário de Sá-Carneiro",
+    "collection": "Poesia",
+    "pdfPages": 20,
+    "downloads": {
+      "pdf": {
+        "filename": "dispersao_mario-de-sa-carneiro.pdf",
+        "bytes": 518847,
+        "sha256": "f3f341756ff8160f9fb589b8fcee12680810145b3d11c1f54ccd1e513f8180fd"
+      },
+      "epub": {
+        "filename": "dispersao_mario-de-sa-carneiro.epub",
+        "bytes": 457968,
+        "sha256": "01b1a526e6bae73fd353ecab681b13f6b4a0871c609be0dd9cdb5905bcfb13cd"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-PT",
+    "description": "Dispersão, de Mário de Sá-Carneiro. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#806146",
+      "background": "#faf3ec",
+      "text": "#3b332c",
+      "muted": "#635548",
+      "border": "#cfc1b6",
+      "track": "#d4bda9"
+    }
+  },
+  {
+    "id": "manhas-de-cascaes",
+    "title": "Manhãs de Cascaes",
+    "originalTitle": "Manhãs de Cascaes",
+    "author": "Alberto Pimentel",
+    "collection": "Crónicas",
+    "pdfPages": 180,
+    "downloads": {
+      "pdf": {
+        "filename": "manhas-de-cascaes_alberto-pimentel.pdf",
+        "bytes": 1227768,
+        "sha256": "fa6aafd5335ea61cd194bbe62150d684fde0d271ce5943924f04b6adba55de94"
+      },
+      "epub": {
+        "filename": "manhas-de-cascaes_alberto-pimentel.epub",
+        "bytes": 733827,
+        "sha256": "070001e37bc52b0d1a1e787c685e636f881d51cbe6876c1d58e58ff7d1a9b497"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-PT",
+    "description": "Manhãs de Cascaes, de Alberto Pimentel. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#4c4130",
+      "background": "#faf5ec",
+      "text": "#3b352c",
+      "muted": "#635948",
+      "border": "#cfc5b6",
+      "track": "#d4c3a9"
+    }
+  },
+  {
+    "id": "habitacoes-operarias",
+    "title": "Habitações Operarias",
+    "originalTitle": "Habitações Operarias",
+    "author": "Teixeira Bastos",
+    "collection": "Ensaios",
+    "pdfPages": 42,
+    "downloads": {
+      "pdf": {
+        "filename": "habitacoes-operarias_teixeira-bastos.pdf",
+        "bytes": 974606,
+        "sha256": "e1564018a1469341bf3293f051c913af6220b9e7c59f46e0d8007c5a0859232b"
+      },
+      "epub": {
+        "filename": "habitacoes-operarias_teixeira-bastos.epub",
+        "bytes": 824065,
+        "sha256": "5181e13b3b608fcd5f653446cfc04bc58345929c16823ae703b53ac21ac341d1"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-PT",
+    "description": "Habitações Operarias, de Teixeira Bastos. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#564532",
+      "background": "#faf3ec",
+      "text": "#3b342c",
+      "muted": "#635648",
+      "border": "#cfc3b6",
+      "track": "#d4c0a9"
+    }
+  },
+  {
+    "id": "a-fome-de-camoes",
+    "title": "A Fome de Camões",
+    "originalTitle": "A Fome de Camões",
+    "author": "Gomes Leal",
+    "collection": "Poesia",
+    "pdfPages": 46,
+    "downloads": {
+      "pdf": {
+        "filename": "a-fome-de-camoes_gomes-leal.pdf",
+        "bytes": 701092,
+        "sha256": "6098f3057b8dd9d7f1bc3035b7e86f91833e220ba2959d52d5d6a796326131f1"
+      },
+      "epub": {
+        "filename": "a-fome-de-camoes_gomes-leal.epub",
+        "bytes": 589424,
+        "sha256": "7cb7e8967dce99e5c89102a760c54deaa3c09ec011cc3574855f7df0010f537e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-PT",
+    "description": "A Fome de Camões, de Gomes Leal. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#694d3b",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfbfb6",
+      "track": "#d4baa9"
+    }
+  },
+  {
+    "id": "paisagens-da-china-e-do-japao",
+    "title": "Paisagens da China e do Japão",
+    "originalTitle": "Paisagens da China e do Japão",
+    "author": "Wenceslau de Moraes",
+    "collection": "Crónicas",
+    "pdfPages": 130,
+    "downloads": {
+      "pdf": {
+        "filename": "paisagens-da-china-e-do-japao_wenceslau-de-moraes.pdf",
+        "bytes": 1287484,
+        "sha256": "180d867e3d4d4133b11cdd110fea2f323a16861a76c2a479256223cd0dde9e0c"
+      },
+      "epub": {
+        "filename": "paisagens-da-china-e-do-japao_wenceslau-de-moraes.epub",
+        "bytes": 850429,
+        "sha256": "6c7859147ef19c2d31135420bf7b6e5be80291b24608909d4d77ae8ccfeca8b8"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-PT",
+    "description": "Paisagens da China e do Japão, de Wenceslau de Moraes. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#586338",
+      "background": "#f6faec",
+      "text": "#373b2c",
+      "muted": "#5c6348",
+      "border": "#c8cfb6",
+      "track": "#c9d4a9"
+    }
+  },
+  {
+    "id": "pelo-mundo-fora",
+    "title": "Pelo mundo fóra",
+    "originalTitle": "Pelo mundo fóra",
+    "author": "Maria Amália Vaz de Carvalho",
+    "collection": "Viagens",
+    "pdfPages": 154,
+    "downloads": {
+      "pdf": {
+        "filename": "pelo-mundo-fora_maria-amalia-vaz-de-carvalho.pdf",
+        "bytes": 1374959,
+        "sha256": "58c2aaf7c819c625a102632b798894792fa3012915dc921bcc9f71243fd7b8d0"
+      },
+      "epub": {
+        "filename": "pelo-mundo-fora_maria-amalia-vaz-de-carvalho.epub",
+        "bytes": 880193,
+        "sha256": "bdfe025dc215cb4d7c1b2b68c1435302ff475391490f8ae24aefe5c5cfd77818"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-PT",
+    "description": "Pelo mundo fóra, de Maria Amália Vaz de Carvalho. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5b3117",
+      "background": "#faf1ec",
+      "text": "#3b322c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4b9a9"
+    }
+  },
+  {
+    "id": "o-que-fazem-mulheres",
+    "title": "O que fazem mulheres",
+    "originalTitle": "O que fazem mulheres",
+    "author": "Camilo Castelo Branco",
+    "collection": "Romances",
+    "pdfPages": 164,
+    "downloads": {
+      "pdf": {
+        "filename": "o-que-fazem-mulheres_camilo-castelo-branco.pdf",
+        "bytes": 1214930,
+        "sha256": "f839db9d3f91c07c1a214e9fbca88606ba734ef6e258063fc10da29fe43af92d"
+      },
+      "epub": {
+        "filename": "o-que-fazem-mulheres_camilo-castelo-branco.epub",
+        "bytes": 730213,
+        "sha256": "e102ed9fbe358aa99dc733844c0d39ca76d0000b2ddb1b58a184714a6f2085da"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-PT",
+    "description": "O que fazem mulheres, de Camilo Castelo Branco. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#80593c",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
+    "id": "o-milhafre",
+    "title": "O Milhafre",
+    "originalTitle": "O Milhafre",
+    "author": "Eça de Queiroz",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "o-milhafre_eca-de-queiroz.pdf",
+        "bytes": 785088,
+        "sha256": "1702d68b7772212960df76e6167660e7f80bc1fb3456abeadbc2f65df7aee8d2"
+      },
+      "epub": {
+        "filename": "o-milhafre_eca-de-queiroz.epub",
+        "bytes": 733998,
+        "sha256": "7de6215bc42868e82eec435f704a4274ee80e0976920683f43bbbf10eb4222ad"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-PT",
+    "description": "O Milhafre, de Eça de Queiroz. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#342815",
+      "background": "#faf5ec",
+      "text": "#3b352c",
+      "muted": "#635948",
+      "border": "#cfc5b6",
+      "track": "#d4c3a9"
+    }
+  },
+  {
+    "id": "a-saudade-portuguesa",
+    "title": "A saudade portuguesa",
+    "originalTitle": "A saudade portuguesa",
+    "author": "Carolina Michaëlis de Vasconcelos",
+    "collection": "Ensaios",
+    "pdfPages": 106,
+    "downloads": {
+      "pdf": {
+        "filename": "a-saudade-portuguesa_carolina-michaelis-de-vasconcelos.pdf",
+        "bytes": 1362332,
+        "sha256": "6cc12e2c7378392aeb1bb46e6c850459513be6ee03f87e01790619223d182808"
+      },
+      "epub": {
+        "filename": "a-saudade-portuguesa_carolina-michaelis-de-vasconcelos.epub",
+        "bytes": 986979,
+        "sha256": "063c18c9be17bdb22b5419f6f706d0cb80880fa5ef0fc8e7b93434edae00e9e0"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-PT",
+    "description": "A saudade portuguesa, de Carolina Michaëlis de Vasconcelos. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#5b311a",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbfb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "helena-machado-de-assis",
+    "title": "Helena",
+    "originalTitle": "Helena",
+    "author": "Machado de Assis",
+    "collection": "Romances",
+    "pdfPages": 206,
+    "downloads": {
+      "pdf": {
+        "filename": "helena-machado-de-assis_machado-de-assis.pdf",
+        "bytes": 1466463,
+        "sha256": "5f7ce9ff506723a86ce45d74f7bd8fe9f18d0d326e1cfa42b17392b10970380a"
+      },
+      "epub": {
+        "filename": "helena-machado-de-assis_machado-de-assis.epub",
+        "bytes": 843382,
+        "sha256": "e30ecfbf2b11aa2aa927a402a449499b91b9b35c51c9e6e7a7b38e708d742b0d"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-BR",
+    "description": "Helena, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#4b3824",
+      "background": "#faf3ec",
+      "text": "#3b342c",
+      "muted": "#635648",
+      "border": "#cfc2b6",
+      "track": "#d4bfa9"
+    }
+  },
+  {
+    "id": "marcha-funebre",
+    "title": "Marcha funebre",
+    "originalTitle": "Marcha funebre",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 14,
+    "downloads": {
+      "pdf": {
+        "filename": "marcha-funebre_machado-de-assis.pdf",
+        "bytes": 612902,
+        "sha256": "3b8cc539195b834776f4931fe07838dd71c05db31f5877849db1a9fe9a806c2c"
+      },
+      "epub": {
+        "filename": "marcha-funebre_machado-de-assis.epub",
+        "bytes": 558307,
+        "sha256": "f9a5c3c3441459f4103dbcc4b2df62a4ed7022c7a03c8d35603da630c55c16db"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-BR",
+    "description": "Marcha funebre, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#804d2c",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4baa9"
+    }
+  },
+  {
+    "id": "suje-se-gordo",
+    "title": "Suje-se gordo!",
+    "originalTitle": "Suje-se gordo!",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "suje-se-gordo_machado-de-assis.pdf",
+        "bytes": 613767,
+        "sha256": "2a5475d48c3029f5fa7efd719ca8bf08932e901c82053e58225e2c8ff348d393"
+      },
+      "epub": {
+        "filename": "suje-se-gordo_machado-de-assis.epub",
+        "bytes": 565913,
+        "sha256": "908be7371f417fab672e151a6b43d593ac0b3807b9e2393d6c4c736a62262745"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-BR",
+    "description": "Suje-se gordo!, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#4f3321",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfbfb6",
+      "track": "#d4baa9"
+    }
+  },
+  {
+    "id": "umas-ferias",
+    "title": "Umas férias",
+    "originalTitle": "Umas férias",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 14,
+    "downloads": {
+      "pdf": {
+        "filename": "umas-ferias_machado-de-assis.pdf",
+        "bytes": 625811,
+        "sha256": "d960a16a1b7f90d56bc392c93b599c8c81a30ef9b1f72a19a5caec3ab914c159"
+      },
+      "epub": {
+        "filename": "umas-ferias_machado-de-assis.epub",
+        "bytes": 576182,
+        "sha256": "a074d70000d2eaefb8187ccaf2ff6b1187bed67167153a5f7438e41556271a20"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-BR",
+    "description": "Umas férias, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#432b22",
+      "background": "#faf0ec",
+      "text": "#3b302c",
+      "muted": "#634f48",
+      "border": "#cfbdb6",
+      "track": "#d4b5a9"
+    }
+  },
+  {
+    "id": "a-convalescente",
+    "title": "A convalescente",
+    "originalTitle": "A convalescente",
+    "author": "João Marques de Carvalho",
+    "collection": "Contos",
+    "pdfPages": 6,
+    "downloads": {
+      "pdf": {
+        "filename": "a-convalescente_joao-marques-de-carvalho.pdf",
+        "bytes": 776646,
+        "sha256": "bf65097f5c30e6efaef965d83bc9f345c397c158cf7e339bf1782809fde74fc0"
+      },
+      "epub": {
+        "filename": "a-convalescente_joao-marques-de-carvalho.epub",
+        "bytes": 750426,
+        "sha256": "604637a70122fbe66646eacece545663a570560d3112410acb04431d888d156f"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-BR",
+    "description": "A convalescente, de João Marques de Carvalho. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#301812",
+      "background": "#faefec",
+      "text": "#3b2f2c",
+      "muted": "#634d48",
+      "border": "#cfbbb6",
+      "track": "#d4b2a9"
+    }
+  },
+  {
+    "id": "que-bom-marido",
+    "title": "Que bom marido!",
+    "originalTitle": "Que bom marido!",
+    "author": "João Marques de Carvalho",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "que-bom-marido_joao-marques-de-carvalho.pdf",
+        "bytes": 717790,
+        "sha256": "5a4e4461c7bb006fab000dc3b92dffacd6de134a7483776186bb5c5878f968f9"
+      },
+      "epub": {
+        "filename": "que-bom-marido_joao-marques-de-carvalho.epub",
+        "bytes": 667787,
+        "sha256": "232648b18401f839fa9f07c25e2111c1b375d20b2a1cbf3152eb9cce70794d91"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-BR",
+    "description": "Que bom marido!, de João Marques de Carvalho. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#503525",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4b9a9"
+    }
+  },
+  {
+    "id": "a-neta-da-cabocla-de-ourem",
+    "title": "A neta da cabocla de Ourém",
+    "originalTitle": "A neta da cabocla de Ourém",
+    "author": "João Marques de Carvalho",
+    "collection": "Contos",
+    "pdfPages": 16,
+    "downloads": {
+      "pdf": {
+        "filename": "a-neta-da-cabocla-de-ourem_joao-marques-de-carvalho.pdf",
+        "bytes": 767424,
+        "sha256": "d01059e04d2049029a1958f7e8a884eb014b38da9bbd1548222e10a9d79dbddf"
+      },
+      "epub": {
+        "filename": "a-neta-da-cabocla-de-ourem_joao-marques-de-carvalho.epub",
+        "bytes": 702024,
+        "sha256": "448bec7e25c68f7b94a40484ee1696da9fff71fcc7b995a413a133c6afb197b0"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-BR",
+    "description": "A neta da cabocla de Ourém, de João Marques de Carvalho. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#643626",
+      "background": "#faf0ec",
+      "text": "#3b302c",
+      "muted": "#634f48",
+      "border": "#cfbcb6",
+      "track": "#d4b4a9"
+    }
+  },
+  {
+    "id": "a-pesca-do-deodato",
+    "title": "A pesca do Deodato",
+    "originalTitle": "A pesca do Deodato",
+    "author": "João Marques de Carvalho",
+    "collection": "Contos",
+    "pdfPages": 14,
+    "downloads": {
+      "pdf": {
+        "filename": "a-pesca-do-deodato_joao-marques-de-carvalho.pdf",
+        "bytes": 781339,
+        "sha256": "0d874ea970e00b9a94e6d81f779898da7d2ba530014d615ade3ae352140cdf2f"
+      },
+      "epub": {
+        "filename": "a-pesca-do-deodato_joao-marques-de-carvalho.epub",
+        "bytes": 728936,
+        "sha256": "16fdc6000944c2eee1efa6a476ef84872fdad3b6d0a17962bf359888ea865dd0"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-BR",
+    "description": "A pesca do Deodato, de João Marques de Carvalho. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#4d3220",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4baa9"
+    }
+  },
+  {
+    "id": "o-velhinho",
+    "title": "O Velhinho",
+    "originalTitle": "O Velhinho",
+    "author": "Gonçalves Crespo",
+    "collection": "Poesia",
+    "pdfPages": 6,
+    "downloads": {
+      "pdf": {
+        "filename": "o-velhinho_goncalves-crespo.pdf",
+        "bytes": 811370,
+        "sha256": "e6949c3eb537bc14bee08dfdff25ee1da085af500f18f7f1a4f39bfdeebf7c11"
+      },
+      "epub": {
+        "filename": "o-velhinho_goncalves-crespo.epub",
+        "bytes": 785887,
+        "sha256": "0da6a6070cf1f0d9ec592964c2d49be5d06131e770271f2990cb76f3c8a11b8e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-BR",
+    "description": "O Velhinho, de Gonçalves Crespo. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#804d32",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "historia-diplomatica-do-brazil-o-reconhecimento-do-imperio",
+    "title": "Historia diplomatica do Brazil — O Reconhecimento do Imperio",
+    "originalTitle": "Historia diplomatica do Brazil — O Reconhecimento do Imperio",
+    "author": "Oliveira Lima",
+    "collection": "História",
+    "pdfPages": 244,
+    "downloads": {
+      "pdf": {
+        "filename": "historia-diplomatica-do-brazil-o-reconhecimento-do-imperio_oliveira-lima.pdf",
+        "bytes": 1649099,
+        "sha256": "cfeeecc32ed0050e87a371f4a8fbd5d3c9789d767a76718dd43405680b36830f"
+      },
+      "epub": {
+        "filename": "historia-diplomatica-do-brazil-o-reconhecimento-do-imperio_oliveira-lima.epub",
+        "bytes": 836504,
+        "sha256": "fbc416b9655fb652bbb946f913b638f89dac259bfada01fcbfc698d40e840466"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-BR",
+    "description": "Historia diplomatica do Brazil — O Reconhecimento do Imperio, de Oliveira Lima. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#806045",
+      "background": "#faf3ec",
+      "text": "#3b332c",
+      "muted": "#635448",
+      "border": "#cfc1b6",
+      "track": "#d4bda9"
+    }
+  },
+  {
+    "id": "manuel-de-moraes",
+    "title": "Manuel de Moraes",
+    "originalTitle": "Manuel de Moraes",
+    "author": "J. M. Pereira da Silva",
+    "collection": "Romances",
+    "pdfPages": 136,
+    "downloads": {
+      "pdf": {
+        "filename": "manuel-de-moraes_j-m-pereira-da-silva.pdf",
+        "bytes": 1276857,
+        "sha256": "1cf3d16b6b4cda4265d5cf0cdbf95f06d276f55b48251d2c3f301253d87df4fa"
+      },
+      "epub": {
+        "filename": "manuel-de-moraes_j-m-pereira-da-silva.epub",
+        "bytes": 845699,
+        "sha256": "7e8d7e7a5ae42f9d3271bcc2af2a165d42f1aea51fdb913d9ccb51a3a5e492f0"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-BR",
+    "description": "Manuel de Moraes, de J. M. Pereira da Silva. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#4a3223",
+      "background": "#faf1ec",
+      "text": "#3b322c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4baa9"
+    }
+  },
+  {
+    "id": "os-jesuitas-e-o-ensino",
+    "title": "Os jesuitas e o ensino",
+    "originalTitle": "Os jesuitas e o ensino",
+    "author": "João Pandiá Calógeras",
+    "collection": "História",
+    "pdfPages": 80,
+    "downloads": {
+      "pdf": {
+        "filename": "os-jesuitas-e-o-ensino_joao-pandia-calogeras.pdf",
+        "bytes": 1039281,
+        "sha256": "9d1b66ea11611ca79a45b9fa076287f7935d1d13184ac2c113553b08c1fcfa23"
+      },
+      "epub": {
+        "filename": "os-jesuitas-e-o-ensino_joao-pandia-calogeras.epub",
+        "bytes": 760439,
+        "sha256": "55a6fb68d91a8893adb26222f34205147eef1099088f7fcc77fd8573ee2047ae"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-BR",
+    "description": "Os jesuitas e o ensino, de João Pandiá Calógeras. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#4f321f",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4baa9"
+    }
+  },
+  {
+    "id": "pau-brasil",
+    "title": "Pau Brasil",
+    "originalTitle": "Pau Brasil",
+    "author": "Oswald de Andrade",
+    "collection": "Poesia",
+    "pdfPages": 64,
+    "downloads": {
+      "pdf": {
+        "filename": "pau-brasil_oswald-de-andrade.pdf",
+        "bytes": 975391,
+        "sha256": "d7163fdad28e2a20dbe20fa3f861163e60fe456e77e0f796fd5bda1a9404a505"
+      },
+      "epub": {
+        "filename": "pau-brasil_oswald-de-andrade.epub",
+        "bytes": 848789,
+        "sha256": "d726d9498ea4a92be9da9baa73bf2b9b9376eb444195c9530c9dc465bcd90bd4"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-BR",
+    "description": "Pau Brasil, de Oswald de Andrade. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#674a33",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635448",
+      "border": "#cfc1b6",
+      "track": "#d4bca9"
+    }
+  },
+  {
+    "id": "talitha",
+    "title": "Talitha",
+    "originalTitle": "Talitha",
+    "author": "Artur Pinto da Rocha",
+    "collection": "Teatro",
+    "pdfPages": 134,
+    "downloads": {
+      "pdf": {
+        "filename": "talitha_artur-pinto-da-rocha.pdf",
+        "bytes": 1014406,
+        "sha256": "a702d5877fc0cec5dfff361b12077bf5f937ad2ace73de2fbd8d0752d7418a67"
+      },
+      "epub": {
+        "filename": "talitha_artur-pinto-da-rocha.epub",
+        "bytes": 704220,
+        "sha256": "807f04edd6d571a52fe885fd8834fe8164dcc031e43cd9e0482c1a6c2dca3dca"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-BR",
+    "description": "Talitha, de Artur Pinto da Rocha. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#523322",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbfb6",
+      "track": "#d4b8a9"
+    }
+  },
+  {
+    "id": "indice-chronologico-dos-factos-mais-notaveis-da-historia-do-brasil",
+    "title": "Indice chronologico dos factos mais notaveis da Historia do Brasil",
+    "originalTitle": "Indice chronologico dos factos mais notaveis da Historia do Brasil",
+    "author": "Agostinho Marques Perdigão Malheiro",
+    "collection": "História",
+    "pdfPages": 116,
+    "downloads": {
+      "pdf": {
+        "filename": "indice-chronologico-dos-factos-mais-notaveis-da-historia-do-brasil_agostinho-marques-perdigao-malheiro.pdf",
+        "bytes": 1287062,
+        "sha256": "2f0b65e60729707ed37b19bc694715dcb56218fad1cba47af7ae3a8d99c7a102"
+      },
+      "epub": {
+        "filename": "indice-chronologico-dos-factos-mais-notaveis-da-historia-do-brasil_agostinho-marques-perdigao-malheiro.epub",
+        "bytes": 883490,
+        "sha256": "bd2592b8725cc551cb99c7b2e06a6680b1a4c68fba97e5acf5439c7caf7eca37"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+    "language": "pt-BR",
+    "description": "Indice chronologico dos factos mais notaveis da Historia do Brasil, de Agostinho Marques Perdigão Malheiro. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#6e4c31",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635448",
+      "border": "#cfc1b6",
+      "track": "#d4bca9"
+    }
   }
 ]

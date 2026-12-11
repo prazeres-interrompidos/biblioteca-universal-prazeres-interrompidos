@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "id": "hamlet",
+  "title": "Hamlet",
+  "originalTitle": "Hamlet",
+  "author": "Ana de Castro Osório",
+  "language": "pt-PT",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-11",
+  "publishedDate": "2026-12-11",
+  "releaseTag": "biblioteca-universal-30-edicoes-20261211",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+  "technical": [
+    "<b>Hamlet · Ana de Castro Osório</b>",
+    "Biblioteca Universal · Contos. Edição de Prazeres Interrompidos, 2026.",
+    "Edição-fonte: Infelizes (Historias vividas). Lisboa, Libanio &amp; Cunha, 1898.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/27155/pg27155-images.html#SECTION004\">Project Gutenberg, eBook n.º 27155</a>.",
+    "Transcrição: Produced by Pedro Saborano and the Online DistributedProofreading Team at www.pgdp.net (This book wasproduced from scanned images of public domain materialfrom the Google Print project.).",
+    "Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "titlePage": {
+    "title": "Hamlet",
+    "author": "Ana de Castro Osório",
+    "collection": "Contos",
+    "genre": "Contos",
+    "specialCollection": "Um livro, um conto",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "paragraphs": [
+    "<h1><span id=\"s0\"/> <br/>\nHAMLET </h1>",
+    "<h2><span id=\"s1\">HAMLET</span> </h2>",
+    "<p>Quem o via, embrulhado em flanellas,\napoiando-se a um grosso bambú, sorumbatico, fugindo a todo o convivio,\napparecendo só de longe com a mulher e filhitos, procurando as estradas\ndesertas para passear, tudo sujeitando á hygiene,—decerto nunca imaginaria\nque a sua lucida intelligencia de subtil penetração e réplica prompta nas\nmais intricadas questões cahiria n'aquelle phantasmagorico sonho de\ngrandezas, que o levou á cella d'um hospital de alienados.</p>",
+    "<p>Jurisconsulto erudito, advogado eloquente e cuidadoso, tinha sempre\nque fazer;\nmas são poucos os lucros n'uma terra onde a propriedade está accumulada em\nmeia duzia de felizes e só os pobres se mettem com <i>justiças</i>.</p>",
+    "<p>Vivia modestamente, n'um grande orgulho de trabalhador. Não queria favores\nde ninguem. Se tivesse muito, muito daria; pedir, nunca!...</p>",
+    "<p>E, subito, de volta d'uma estação d'aguas, eis que elle muda\ncompletamente. Luxo, passeios, viagens, projectos de compras, tantos e taes,\ndescriptos com tal apparencia de logica, com tão ardente enthusiasmo de\nphrase, que chegava—não a convencer-nos da realidade de taes sonhos, mas a\nfazer nos viver na hallucinante miragem em que o seu espirito se perdia.</p>",
+    "<p>Depois que, no regresso da villegiatura, vira representar o <i>Hamlet</i>,\napaixonára-se pela loira e ideal Ophelia, por essa pallida figura tão\nintensamente dramatica na sua passividade de amorosa, tão angelicamente\nresignada e feminil, que é já uma forma palpavel do ideal... Verdadeiras e\ndignas de piedade as suas lagrimas—symbolisando todas as que no mundo teem\nvertido olhos de tristes despresados.</p>",
+    "<p>E o sympathico doutor, um bom, um sincero, um sentimental, apaixonára-se por essa\nirmã da sua alma, que vae desfolhando as niveas flores do seu dôce amôr, cedo\nqueimado pela ingratidão.</p>",
+    "<p>A crueza de Hamlet resgatou-a elle, levantando no seu coração de romantico\num templo auriluzente onde a incensava com a myrrha do seu talento, que a\nloucura, parece, exacerbára, requintára, fazendo-o subir ás etherias regiões\nonde as mais solidas cabeças sentem vertigens!...</p>",
+    "<p>Todas as mulheres passaram a ser para elle suaves Ophelias; n'ellas via a\namada, o seu puro ideal; adorava-as como se essa adoração fosse ainda uma\nhomenagem rendida á dama dos seus pensamentos—alma de cavalleiro\ntrovadoresco, vencendo emfim a gelida couraça da materialidade burgueza.</p>",
+    "<p>A medicina, o amôr e o delirio das grandezas eram as suas ideias fixas. E\nentão—vendo uma loira e anemica rapariga de silencioso porte, obrigava-a a\nbeber aguas de Vidago e gritava com grandes braçadas enthusiastas: «beba,\nbeba, que eu hei-de fazer d'um pastel de nata um pastel de carne!...» Logo\nrespondia irado a um primo, que, por troça, aconselhava uns tamancos e passeios\npelas serras como remedio mais efficaz: «fallou o livro Caixa!... Uma\nestrella de tamancos!... É uma blasphemia sideral!...»</p>",
+    "<p>Tinha agudezas de ditos que nos punham em duvidas. Doido?!... Se isso\npodia ser, fallando elle tão prodigiosamente bem, encontrando com tanta\nfacilidade a memoria da sua juventude!</p>",
+    "<p>A sua palavra quente, d'uma fluencia correntia e d'um enternecimento tão\nsincero que pelas lagrimas tinha arrancado muito perdão aos jurados\ncommovidos—tomára um tom d'inspirado, quasi prophetico!</p>",
+    "<p>Doido, doido!?... E que seriamos nós, que o não comprehendiamos? A\nimperceptivel linha que separa o juizo da loucura tremia diante da nossa\nduvida.</p>",
+    "<p>Os seus pobres nervos exacerbados estalavam em ditos faiscantes,\ndesfaziam-se em lagrimas, espalhavam o seu immenso talento em estilhaços—e\napezar d'isso tão brilhante!—como aerolithos, atravessando a deprimente vida\nprovinciana. Fazia-nos uma atmosphera de sonho, de desvairamento e d'exotismo;\nque a terriola já parecia—<i>una casa de locos sin locura</i>!...</p>",
+    "<p>Elle, que só por muito favor pegava d'antes no violão, recordava agora\ntodas as antigas musicas com uma revivescencia da sua vida bohemia\nd'estudante. Cantava, com a mesma alegria da mocidade, a triumphal recita do\nquinto anno.</p>",
+    "<p>Fazia pena ver o pobre violão dobrar-se todo para gemer trechos de musica\njá passados de moda ha mais de vinte annos. E mais pena ainda ve-lo tão\nalegre, d'essa alegria que tanta vontade de chorar nos causa!</p>",
+    "<p>Ia ao cemiterio conversar com a mãe—affirmava. Narrava, em voz\nestrangulada, extraordinarias coisas que, parece, ella lhe dizia baixinho...\nEssa familiaridade com o desconhecido fazia errar em torno de nós as sombras\ndos bons mortos... uma nevoa revoluteante de estranhos sonhos...</p>",
+    "<p>Que as cabeças não andavam lá muito seguras, não!...</p>",
+    "<p>Quando o levaram para o hospital, despediu-se radiante—certo de que ia\nser o director, projectando grandes reformas e esperando encontrar lá a sua\npallida Ophelia, absorvida n'um delicioso sonho feito de sorrisos de noivos e\nde camelias idas na corrente de luar...</p>",
+    "<p>Com os seus cabellos fluctuantes, as suas mãos translucidas desfolhando\nflores, arrastando as alvinitentes vestes—ella o aguardava...</p>",
+    "<p>Assim se extinguiu aquelle brilhantissimo espirito! Assim ficou silenciosa\naquella eloquentissima voz, que fazia repuxar lagrimas aos olhos dos mais\nferozes julgadores! Assim morreu aquelle coração de romanticos\narrebatamentos, naufragando na banalidade ultima da vida material!</p>",
+    "<p>Setembro de 96.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "HAMLET"
+    },
+    {
+      "paragraph": 1,
+      "title": "HAMLET"
+    }
+  ],
+  "paragraphCount": 23,
+  "wordCount": 790,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "27155",
+    "url": "https://www.gutenberg.org/cache/epub/27155/pg27155-images.html#SECTION004",
+    "edition": "Infelizes (Historias vividas). Lisboa, Libanio & Cunha, 1898.",
+    "transcriptionCredits": "Produced by Pedro Saborano and the Online DistributedProofreading Team at www.pgdp.net (This book wasproduced from scanned images of public domain materialfrom the Google Print project.)"
+  },
+  "description": "Hamlet, de Ana de Castro Osório. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Hamlet, de Ana de Castro Osório. Leitura online, PDF e EPUB.",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#584235",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635248",
+    "border": "#cfbfb6",
+    "track": "#d4b9a9"
+  },
+  "pdfPages": 8,
+  "downloads": {
+    "pdf": {
+      "filename": "hamlet_ana-de-castro-osorio.pdf",
+      "bytes": 757211,
+      "sha256": "ab087ebc324d3b820b5e2262fc7b7890ca137c9c8ac1aeb2ee49e2323739cae7"
+    },
+    "epub": {
+      "filename": "hamlet_ana-de-castro-osorio.epub",
+      "bytes": 716539,
+      "sha256": "6892c4683c6b33961cf32c067f7b7bd09020cd600da72ecd7ce506eaa835e31a"
+    }
+  }
+}

@@ -1,0 +1,1910 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "id": "os-jesuitas-e-o-ensino",
+  "title": "Os jesuitas e o ensino",
+  "originalTitle": "Os jesuitas e o ensino",
+  "author": "João Pandiá Calógeras",
+  "language": "pt-BR",
+  "collection": "História",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-11",
+  "publishedDate": "2026-12-11",
+  "releaseTag": "biblioteca-universal-30-edicoes-20261211",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+  "technical": [
+    "<b>Os jesuitas e o ensino · João Pandiá Calógeras</b>",
+    "Biblioteca Universal · História. Edição de Prazeres Interrompidos, 2026.",
+    "Edição-fonte: Rio de Janeiro, Imprensa Nacional, 1911.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/31197/pg31197-images.html\">Project Gutenberg, eBook n.º 31197</a>.",
+    "Transcrição: Produced by Pedro Saborano (produced from scanned imagesof public domain material from Google Book Search).",
+    "Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "titlePage": {
+    "title": "Os jesuitas e o ensino",
+    "author": "João Pandiá Calógeras",
+    "collection": "História",
+    "genre": "História",
+    "specialCollection": "",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "paragraphs": [
+    "<p>Algumas linhas premonitorias são necessarias para explicar a razão de ser,\nem sua forma primitiva, desta reimpressão de nosso estudo sôbre os jesuitas e o\nensino.<span id=\"s1\"/><span id=\"s0\"/></p>",
+    "<p>Destinado originariamente á <em>Revista Americana</em>, terminou sua\nredacção antes de expedido o recente decreto federal, que reformou a instrucção\npublica. A este, portanto, não se podia referir.</p>",
+    "<p>A presente tiragem, embora posterior á Lei Organica, não apresenta um texto\nmodificado, no sentido de se pronunciar sobre o acto governamental.</p>",
+    "<p>Não vae nesse silencio louvor, nem vituperio: assignala, apenas, a\ninsufficiencia do escopo. O novo Codigo encerra algumas medidas boas quanto ao\nmagisterio superior; outras, menos felizes, attinentes ao chamado cyclo\nsecundario, ligadas a providencias que se preconisam.</p>",
+    "<p>Emmudeceu sobre o estagio basilar, essencial, do ensino primario. No ponto\ndominante do problema, o <em>punctum vitae</em> da formação mental, os moldes\nofficiaes regrediram do que já estava conquistado, vencedoras varias campanhas\nnesse rumo no seio do Congresso.</p>",
+    "<p>Desfalleceu nesse transe em mãos do Govêrno a causa da educacão nacional.\n</p>",
+    "<p>Sabedores de pedagogia dirão as vantagens ou os inconvenientes das normas\nrecem-edictadas.</p>",
+    "<p>Todos os homens publicos, porém, cumpre ponderem as consequencias graves do\nabandono em que continúa o periodo primeiro da cultura intellectual. Ahi se\ntrata, não nos cancemos de repetil-o, do problema politico, maximo entre os\nmaiores, da elaboração do caracter brasileiro, com todos os seus derivados na\nvida de nosso paiz, em seu govêrno, nas soluções dos conflictos entre a\nintellectualidade e as crenças.</p>",
+    "<p>Esse ensaio de philosophia politica tentamos esboçar nas paginas que seguem.\n</p>",
+    "<p><span>Junho de 1911</span></p>",
+    "<h2> <span id=\"s2\">INDICE</span></h2>",
+    "<p> <span><span>Pagina.</span></span></p>",
+    "<p><a href=\"#s1\">Preambulo</a> <span>III</span></p>",
+    "<p><a href=\"#s2\">Indice</a> <span>V</span></p>",
+    "<p><a id=\"s3\" href=\"#s9\">I—Fundação da Ordem. Suas\n    tendencias</a> <span>1</span></p>",
+    "<p><a id=\"s4\" href=\"#s11\">II—Criticas contra os\n    jesuitas. Decadencia. Reorganização</a>  <span>13</span></p>",
+    "<p><a id=\"s5\" href=\"#s12\">III—Aspecto brasileiro do\n    problema.</a> <span>25</span></p>",
+    "<p><a id=\"s6\" href=\"#s13\">IV—Sobrevivencia das\n    tradições do regimen imperial. Agnosticismo da Constituição republicana</a>\n  <span>35</span></p>",
+    "<p><a id=\"s7\" href=\"#s15\">V—Missão do Estado</a> <span>47</span></p>",
+    "<p><a id=\"s8\" href=\"#s16\">VI—Laicidade e ensino</a>\n  <span>57</span></p>",
+    "<h2> <span id=\"s9\">I<br/>\n<em>Fundação da Ordem. Suas tendencias</em></span></h2>",
+    "<p>Não ha, talvez, exemplo mais flagrante de injustiça collectiva do que a\nreputação opprobriosa dos jesuitas. Feitas todas as reservas sôbre seus\nmethodos de disciplina e sua casuistica, não haveria exaggêro em dizer que\nelles são os grandes calumniados da historia.</p>",
+    "<p>Razão de sobra tem Monod<a id=\"s10\" href=\"#s17\"><sup>[1]</sup></a> quando nota que nunca se falou da Companhia\ncom serenidade e espirito imparcial, figurando sempre os escriptos sôbre ella\nem um dos dous extremos: a apologia sem limites, nas obras da seus adeptos; o\npamphleto sem critica, nas accusações de seus detractores. A verdade, a\nprobidade scientifica e o amor á justiça parece estarem banidos de tal\nliteratura.</p>",
+    "<p>E, entretanto, representam os discipulos de Inigo de Loyola um dos factos\nmais importantes da humanidade, e nenhuma noção completa se pode ter da\nevolução das idéas, da historia das religiões, do progresso intellectual e do\nsurto moral do homem, sem estudar sua collaboração continua, preponderante\nmesmo no seio do Catholicismo, no elaborar a mentalidade das successivas\ngerações que regeram o Occidente a partir do seculo <span>XVI</span>, e os\nconceitos dogmaticos definitivamente impressos no clero, desde o Concilio\nTridentino até o Concilio do Vaticano.</p>",
+    "<p>Tanto bastaria, entretanto, para investigar sua historia com o espirito\ncalmo e desprevenido de preconceitos que deve presidir á analyse dos factos e\ndos elementos formadores da propria vida.</p>",
+    "<p>Quando, a 15 de Agosto de 1534, na capella de Montmartre, Ignacio e seus\nseis companheiros lançaram as primeiras bases da sua associação, não iam seus\ndesignios além da conversão dos musulmanos da Terra\nSanta. Si fôsse impossivel realisá-la, elles se collocariam á disposição do\nPapa, que lhes haveria de designar o modo por que pudessem salvar suas almas.\n</p>",
+    "<p>A ultima hypothese se verificou. De Veneza, onde se reuniram, já elevado a\ndez o numero de socios, tiveram de tornar para trás em 1535, a conselho de\nPaulo III, em vesperas de iniciar nova cruzada contra os turcos, com o\nimperador Carlos Quinto e a Republica das lagunas. Voltou-se então Loyola para\na missão interior, cuja necessidade, em pleno schisma reformista, se lhe\nevidenciou tão indispensavel e urgente quanto a propaganda da fé entre os\nincréos.</p>",
+    "<p>Nesse anno, teve a Curia de estudar os estatutos da Companhia de Jesus.\nFê-lo com pouca sympathia, causando delongas, impondo restricções, e somente em\n23 de Setembro de 1540 a bulla, prophetica em muitos sentidos, <em>Regimen\nmilitantis ecclesiæ</em>, confirmou a nova Ordem.</p>",
+    "<p>Era exclusivamente uma associação sacerdotal para a missão interior,\ntrazendo como caracterisco o voto especial de fidelidade ao Summo Pontifice, a\nquem prestava obediencia incondicional, identica á disciplina dos exercitos.\nDella se serviu desde logo Paulo III, como de tropa auxiliar posta a seu\ndispôr.</p>",
+    "<p>Sua primeira tarefa foi a conversão das massas irreligiosas: pêlo catecismo,\npara as creanças; pêlo tribunal da penitencia, para os adultos; pêla prédica,\npara a generalidade dos homens. Devia salientá-la, em tudo, seu zêlo por obras\ninspiradas no amor do proximo, applicando sempre a bella maxima do Fundador:\n«Ser tudo para todos, afim de merecer a confiança de todas as almas».</p>",
+    "<p>Breve alargou-se a esphera da propaganda. Francisco Xavier, primeiro de uma\nlegião de missionarios, foi evangelisar o Oriente.</p>",
+    "<p>A actividade intellectual e moral, e a promptidão, bem como a habilidade com\nque desempenhava suas incumbencias, grangearam á Ordem a inteira confiança\npontificia e tambem a da Curia, que, de principio, vira com pouca fé fundar-se\numa congregação nova. Foi-lhe entregue a reforma de conventos, onde a\ndisciplina afrouxara.</p>",
+    "<p>Começaram seus membros de leccionar na Universidade Romana. Foram enviados\nem missão de combate á heresia. Receberam, sem discutir, encargos secretos de\nalta politica, incumbidos de sublevar a Irlanda catholica contra seus soberanos\ningleses, fautores do schisma, que os varios\n<em>prayer-books</em> evidenciavam. Seu prestigio, fama e valimento subiram\nlogo, tanto que foram jesuitas os theologos pontificios no Concilio Tridentino,\nLainez e Salmeron; jesuitas, ainda, os coadjutores da missão que levou á\nAlemanha, como legado, o grande Cardeal Morone; jesuita, sempre, o segundo\napostolo da Germania, van der Hondt, o immortal Canisius.</p>",
+    "<p>Cresceu sua reputação de saber: de toda a parte chegavam pedidos de mestres\nque se incumbissem de reger as cadeiras das universidades. Em seis annos, o\nensino superior estava dominado pêla Ordem, mas é preciso lembrar que tal\ntransformação de seu rumo primitivo não se dera por iniciativa de Loyola,\nconstrangido a ceder a pedidos de protectores da nova associação. Acceitando a\nincumbencia, embora a contragosto, organisou-a e deu-lhe, com a maior energia e\nhabilidade, o cunho especial que a caracterisa entre todas. Dahi resultou, pêlo\nsuccesso de seus fructos, um quasi monopolio do ensino em muitas regiões\ncatholicas e mesmo em Estados protestantes.</p>",
+    "<p>Fôram incalculaveis as consequencias da escola catholica dirigida por elles\nem puro país da Reforma. A ella se deve, em parte, a reconquista romana nessas\nzonas que Roma já reputava perdidas.</p>",
+    "<p>Por um novo desvio de sua orientação primeira, êste jubilosamente acceito\npor Ignacio, a Ordem encetou o combate extrenuo, sem treguas nem transigencias,\ncom o Protestantismo. Ao bispo de Modena, Morone, cabe provavelmente a\niniciativa da mudança de roteiro. Antes, e até 1552, a lucta contra a heresia,\na prédica dos jesuitas, fôra obra individual de cada um delles, ou imposta por\necclesiasticos de hierarchia elevada, ou solicitações de amigos da Ordem. A\ntodas as tentativas se mantivera extranho o Fundador.</p>",
+    "<p>Da ida á Allemanha, em 1542, como legado pontificio acolytado por jesuitas,\nresultara em Morone a convicção da necessidade de prégar a contra-reforma nos\npaíses infectados do virus lutherano, não com sacerdotes latinos, mas com\nmissionarios oriundos daquellas mesmas regiões. Dahi a fundação do Collegio\nGermanico, em Roma, clarividente creação do Cardeal, mais do que de Loyola.</p>",
+    "<p>Loyola adoptou a idéa, deu-lhe organisação genial e vasta, e considerou a\nextirpação do êrro protestante como alvo capital da acção jesuitica. De 1554\ndata seu plano de campanha contra a Reforma, cujo\nalcance só mais tarde os papas comprehenderam, plano applicado, sem falhas, a\npartir de 1573, após a remodelação feita por Gregorio XIII.</p>",
+    "<p>Para a duplice mudança nos intuitos primeiros de Santo Ignacio ao fundar a\nCompanhia de Jesus, em ponto nenhum tivera elle a iniciativa. Em ambas as\ncircumstancias, obedecera á ordem ou solicitação de influencias que não pudera\nevitar: a Curia, os Wittelsbach, os Habsburg, Morone e alguns bispos. Feita a\nmudança, applicou aos novos conceitos toda a sua incomparavel qualidade de\norganisador.</p>",
+    "<p>A partir de 1555, pouco mais de vinte annos após a fundação em Paris da\nhumilde sociedade de conversão dos musulmanos, a transformação dera-se inteira\ne absoluta, e as Constituições elaboradas pêlo vidente Navarro davam á\nCompanhia sua feição definitiva de congregação catholica educadora e de Ordem\nmilitante anti-reformista. O alto ideal que propugnava era a soberania do Papa\ne da fé catholica.</p>",
+    "<p>Estes titulos houveram sido sufficientes para grangearem posição de destaque\nno exercito monachal os admiraveis servidores da maior gloria de Deus. Maiores\ntitulos, entretanto, lograram pelos raros dotes no cumprimento de sua missão,\ndados a época em que surgiram e o partido que abraçaram na lucta, muita vez\nsecular, entre os papas e os concilios.</p>",
+    "<p>Vinha a Europa trabalhada por fermentos de dissolução religiosa. Luther,\nCalvin e Zwingli, invocando a auctoridade dos Evangelhos contra a doutrina\nromanista, ao mesmo tempo que, em nome da liberdade humana, affirmavam os\ndireitos da analyse individual, rebellavam-se contra as crenças impostas e\ncontra os abusos e os escandalos correntes na Sé Apostolica. Taes escandalos\nforneceram o principal elemento de propaganda do novo crédo, por entre\npopulações cansadas de exacções.</p>",
+    "<p>No proprio seio das potencias catholicas existia poderosa corrente\nreformista, perigosissima mesmo para a inteireza do dogma, pois visavam os\nnovadores sanear a Egreja na cabeça e nos membros, desde o supremo poder\npontificio até os ultimos ramusculos da frondosa hierarchia.</p>",
+    "<p>Era a submissão fatal do papado ao predominio conciliar, a pureza da\nrevelação sujeita ás oscillações das maiorias de assembléas deliberantes.</p>",
+    "<p>Tudo fêz a Santa Sé para se oppor a tal descalabro. E si, em 1545, Paulo III\ncedeu ás reiteradas solicitações de Carlos Quinto, e convocou, em Trento, o\ngrande concilio, do qual devia sair purgado o catholicismo, fixado o dogma e\nextirpados os abusos, só o fez depois de assegurar-se de auxiliares\npreciosissimos: os Habsburg, a côrte portuguesa, os Wittelsbach e, acima de\ntudo, a tropa de escol, que eram os jesuitas. Esses, e esses tão somente, eram\ninteira e absolutamente dedicados aos intuitos da Curia, emquanto os demais\nestabeleciam condições.</p>",
+    "<p>No proprio Concilio, e apesar da condemnação preliminar da heresia\nprotestante, muitas sympathias encontrava a Reforma quanto ás Santas\nEscripturas, ao peccado original, á justificação pêla fé; o Augustinianismo\nainda possuia fortes adeptos. Triumphou Lainez, obtendo da assembléa\nœcumenica a confirmação da doutrina escolastica medieval sôbre a\njustificação, rechassada a de Santo Agostinho.</p>",
+    "<p>A França e a Allemanha exigiam concessões gravissimas—casamento dos\nsacerdotes, communhão sob as duas especies, uso da lingua vulgar na liturgia,\nreforma dos conventos, e, principalmente, reforma do proprio Papado. O Cardeal\nMorone, diplomata habilissimo, que soube mudar as disposições do Imperador\nFernando I, pôde evitar que as exigencias tivessem satisfacção, com grave\nprejuizo para a unidade da Egreja.</p>",
+    "<p>Expor, sem restricções nem refolhos que os prelados-diplomatas tinham de\nobservar para se não tornar irreductivel a opposição; expor o ponto de vista\nintegral da Curia, do Papa, de seu Geral: a infallibilidade papal, a supremacia\nabsoluta do Summo Pontifice sôbre os bispos, sua superioridade sôbre as\npotencias terrenas—foi a tarefa do jesuita. Este progamma\necclesiastico-politico Lainez defendeu com singular elevação e videncia, e a\nCompanhia sempre propugnou té o triumpho definitivo no Concilio do Vaticano, em\n1870, mais de três seculos depois de inicialmente formulado.</p>",
+    "<p>Desde Trento, Catholicismo e Companhia de Jesus são inseparaveis,\nestreitamente e indissoluvelmente unidos seculos afora.</p>",
+    "<p>Era fatal a preeminencia dos jesuitas na hierarchia catholica, amigos dos\nmomentos difficeis, defensores abnegados até o sacrificio, heroes de uma lucta\nsem tregoas a bem da Egreja.</p>",
+    "<p>E si esta era a rota seguida por elles no seio da catholicidade, acção por\nassim dizer intrinseca, nenhum esfôrço poupavam, antes prodigalisavam seu labor\npara chamarem á grey as ovelhas desgarradas, e assegurarem o predominio dos\nprincipios por elles proprios abraçados e defendidos. E era logica e inevitavel\ntal orientação, ultimo e definitivo rebento do espirito monachal, em sua lenta\nevolução, desde os solitarios da Thebaida e os stylitas até a admiravel\nfloração mystica, fraternal e humana, que eram os filhos de Francisco de Assis.\n</p>",
+    "<p>Facil seria traçar os pontos capitaes dessa curva ascendente, visando os\nmais altos fins altruistas da salvação das almas e da caridade christã: do\neremita, ou da colonia de eremitas, onde se busca a sanctificação individual,\nao mosteiro, no qual o amor fraterno se impõe egual ao alvo da perfeição\nsubjectiva.</p>",
+    "<p>O isolamento primitivo dos monges foi dentro em breve substituido por sua\nprogressiva subordinação ás exigencias da Egreja. Primando sôbre tudo, no\nconceito monachal, o ascetismo tende progressivamente a ceder a primeira plana\nás obras praticas de amor ao proximo, de caridade secular. E, em ambas as\nordens de idéas, no adoravel <em>Poverello</em> de Assis, encontramos o exemplo\nque Inigo seguiu com submissão absoluta e intuição genial: na obediencia\npassiva, que o <em>perinde ac cadaver</em> jesuita copiou literalmente do Santo\nStigmatisado; na obra social, que a Companhia de Jesus desenvolveu seguindo o\nrumo das Ordens mendicantes. Dest'arte, ao clero secular vieram trazer\nconcurrencia formidavel as novas associações monasticas, que dentro em pouco\ncomprehenderam ser sua missão principal a prédica e a salvação das almas.</p>",
+    "<p>A esses meios de agir sôbre a massa dos crentes, accrescentaram os jesuitas\na funcção educadora, em grau mais alto e mais perfeito do que seus\nantecessores, a ponto de serem quatro quintos de seus membros ou professores ou\nestudantes. O successo de seus methodos pode avaliar-se pêlo numero de alumnos,\nque, em 1660, Böhmer calcula ter sido de 150.000.</p>",
+    "<p>A <em>Ratio Studiorum</em> do Geral Claudio Aquaviva, redigida em 1599, e\nantes as regras pedagogicas de Ignacio, resumiam as experiencias do Collegio\nRomano; não traziam ideal novo de ensino, mas introduziam na escola o que se\njulgava incarná-lo.</p>",
+    "<p>Além disso, cuidavam os jesuitas muito de polir as maneiras de seus\ndiscipulos, afeiçoando-os á vida em meios mais cultos do que o da maioria de\nseus alumnos. Davam gratuito o ensino. Não sobrecarregavam programmas com os\nrudimentos de grego, hebraico, arithmetica e geographia, que figuravam na\nescola protestante; os castigos corporaes eram rarissimos; a doutrina religiosa\ntambem lhes era extranha, reservada antes ao confissionario.</p>",
+    "<p>Por outro lado, a emulação, talvez levada ao exaggero, e a delação mutua\nsystematisada mantinham em constante exercicio o cerebro dos estudantes. A\nprotecção da Companhia acompanhava seus filhos espirituaes pêla vida afora.\nAssim, por esse conjuncto de circumstancias e pela superioridade de suas\nescolas sôbre as demais, até meiados do seculo <span>XVII</span>, foram\npreferidas pêlas familias catholicas, e mesmo, como o provam os annaes dos\ncollegios, pelos proprios protestantes.</p>",
+    "<p>Orientada a formação intellectual para a uniformidade, para a obediencia ás\nregras preestabelecidas, é natural que as iniciativas ahi rareassem e que\nproduzissem taes normas a subordinação confissional. O methodo, um dos mais\npoderosos meios de dominio usados pêla Companhia, perdurou até que, do espirito\nanalysta, brotaram typos pedagogicos mais elevados, que desthronaram aos poucos\na escola jesuita.</p>",
+    "<p>A direcção das consciencias na vida real completava a obra iniciada pêla\nescola.</p>",
+    "<p>Não era usual, até o seculo <span>XVI</span>, a confissão frequente dos\nfiéis. Só em momentos de grande afflicção, em circumstancias particularmente\nsolennes, se approximavam do tribunal da penitencia. Mas, quando se desenhou a\ntendencia de fazer do confessor o assistente moral, o conselheiro sempre ouvido\ndo christão, ninguem mais do que Loyola preconisou e fomentou a evolução, na\nqual via um dos melhores meios de combater o peccado. Dentro em pouco, o\njesuita confessor gosou de fama egual á do professor jesuita, e tanto quanto a\ncathedra e a grammatica latina, diz Böhmer, poderia o confissionario symbolisar\na Companhia.</p>",
+    "<p>Extraordinario exito colheram como directores, principalmente pêla\nindulgencia que revelavam, pêla extrema restricção que impunham ao conceito de\npeccado mortal, pêlo ambito correspondente que davam á noção de peccado venial,\nao complexo de cousas licitas. Dêsse laxismo ao desapparecimento dos sãos\nprincipios da moral, havia um passo, facil e\nrapidamente transposto pelos casuistas; aliás a Ordem, por mais de uma vez,\nrepudiou toda solidariedade com estes ultimos. Mas a area de tolerancia era\nvasta, e em tempos perturbados como o periodo das guerras de religião,\nnaturalmente preferiam-se os directores de consciencia mais cordatos.</p>",
+    "<p>Assim, a contragosto da Ordem, e mesmo contra suas indicações, se viram\nalguns de seus membros forçados a acceitar cargos e encargos junto a principes\ne reis.</p>",
+    "<p>Na situação especial dêsses sacerdotes, era-lhes impossivel evitar a\npolitica, pois pêla direcção da consciencia régia fatalmente teriam de pesar\nactos, intenções e planos dos governos. E redobrou a intensidade do influxo\nquando, em França, a partir de 1670, tiveram de desempenhar funcção analoga á\ndum ministerio dos cultos moderno. Em numerosos casos intervieram no sentido\ndas soluções preconisadas pêla Ordem: attestam-no as guerras suspensas pêla paz\nda Westphalia, a revogação do edito de Nantes, a perseguição ao jansenismo e\ntantos outros fastos da historia.</p>",
+    "<p>A influencia da Companhia, emquanto se manteve forte, sã e disciplinada, só\npodia exercer-se em sentido nocivo aos interesses nacionaes dos differentes\npovos.</p>",
+    "<p>Associação essencialmente internacional, com o caracteristico de verdadeira\nmilicia papalina, só lhe era licito pensar e agir como até hoje age e pensa a\nEgreja—em conjuncto e impessoalmente—alheia a fronteiras politicas, pois não\nha patrias nem differenciações nacionaes para as almas de que cura o\nCatholicismo.</p>",
+    "<p>Universal em sua essencia e em sua manifestação, á Egreja como responsavel\npêla salvação das almas, tanto quanto ao jesuitismo, seu meio de acção, era e é\nvedado raciocinar sob a pressão de limitados e estreitos interesses regionaes.\n</p>",
+    "<p>Dahi frequentes conflictos entre o papel politico do confessor regio e seu\ndever religioso: sentimento nacional de um lado, exigencia do principio\ninternacional do outro. Nunca tolerou a Ordem, emquanto viveu o espirito que\npresidira á sua fundação, qualquer subordinação de seu escopo universal ás\nconveniencias dos governos locaes, a quem, entretanto, lealmente procurava\nservir. Nisto residiu sua fôrça por largos annos. A decadencia começou quando\nos jesuitas se afastaram de sua origem.</p>",
+    "<p>Durante longos prazos, por três generalatos, pôde a Companhia manter-se\nessencialmente hespanhola, e só se disseminou na Italia, graças á profunda\nhespanholização da peninsula apenina. Em 1581, eleito Preposto Geral o astuto\nnapolitano Claudio Aquaviva, após a curta presidencia do belga Everardo\nMercurián, grande foi o desgosto na provincia iberica por ver passar\ndefinitivamente para outras terras a direcção que, desde Ignacio, se mantivera\nprivilegio seu. A revolta manifestou-se por tentativas de reformar a Regra,\nfazendo desapparecer a autocracia creada por Loyola, dando-lhe como succedaneo\numa sorte de federação, na qual as provincias, pelo menos a Hespanha, fôssem\ngovernadas por vigarios geraes.</p>",
+    "<p>Já era outro, não o do Fundador, o espirito da Ordem, onde taes insurreições\ncontra a obediencia passiva se podiam manifestar. Logrou Aquaviva annullar\ntodas as tentativas, até que Clemente VIII ordenou a revisão das Constituições.\nAinda assim, conseguiu afastar da Congregação geral os elementos dyscolos,\nentre elles o celebre Mariana, chefe da conspiração. A assembléa da Ordem, não\nencontrando como censurar Aquaviva, após inquerito por êste solicitado, deu-lhe\nganho de causa e permittiu fôsse o director effectivo das deliberações\ncollectivas. Tanto valeu impedir quaesquer alterações da Regra; e as proprias\ncorrigendas, impostas pêlo Papa, resultaram inefficazes.</p>",
+    "<p>Mas, para manter inflexivel a disciplina e consolidar a victoria da Regra de\nSanto Ignacio nas mãos de Aquaviva, fôra mister se seguissem no generalato\nhomens da mesma tempera e de habilidade egual á dêsse extraordinario jesuita,\nvencedor a um tempo de Felippe II da Hespanha, da Inquisição e de Clemente\nVIII. Foi, porém, eleito seu successor o <em>Anjo da Paz</em>, Mutio\nVitelleschi, meiga creatura, que solicitava ou aconselhava quando devera\nordenar. Sentiu-se immediato o resultado da falta de energia na direcção da\nCompanhia, e dentro em poucos annos a autocracia foi cedendo o logar a uma\noligarchia composta dos mais graduados jesuitas, dos provinciaes, dos chefes\ndas casas professas. Relaxado o laço disciplinar, a dissolução da Ordem se\nmanifestou em todos os ramos. O voto de pobreza foi illudido, feitas as doações\nnão mais á Companhia, mas a determinados estabelecimentos, dos quaes o\noutorgante se tornava administrador. A gratuidade do ensino mantinha-se,\nmas os educandos se recrutavam nas classes\nabastadas, afim de offerecerem compensações as dadivas das familias. O voto de\nobediencia ao Papa mal podia ligar quem desrespeitava a hierarchia ferrea\ninstituida por Loyola.</p>",
+    "<p>A sociedade de Jesus entregou-se então ao commercio, á industria, aos\nnegocios bancarios, á usura. De todos os lados chegavam ao Geral queixas da\navidez de seus soldados, da sua ganancia no commercio e na captação de\nriquezas.</p>",
+    "<p>Entregues a tal dissolução de costumes e a taes desvios de seu ideal\nprimitivo, não podiam os chefes da milicia dominar de muito o nivel médio dos\ncommandados. Começou então a serie de superiores frouxos, sybaritas, gosadores,\ndescuidados da vida interior para só curarem dos proventos de cargos, onde as\ndivicias abundavam. Quando apparecia um que outro Goswin Nickel, ou González de\nSantillana, o poder usurpado pelos membros da Ordem e o relaxamento da Regra\nnão permittiam a acção saneadora do Geral.</p>",
+    "<p>Desappareceu assim a seriedade com que se entregaram á sua primitiva missão.\nO ensino ankylosou-se nas formas antigas. Novos methodos surgiam para\nsatisfazer a necessidades novas, e a nada os jesuitas attendiam, mantendo,\nimmutaveis, normas já envelhecidas. Onde os seminarios obedeciam á sua\ninspiração, a ignorancia do clero avultou. Nem mais o monopolio da instrucção\nconseguiram manter, e de todo lado surgiam com os novos ideaes pedagogicos,\nnovas escolas, novos programmas.</p>",
+    "<p>Phenomeno analogo se notou na economia da Ordem dentro na Egreja, no dogma\nque defendiam: e viu-se então jesuitas acompanhando o gallicanismo do govêrno\nde Luiz XIV e escrevendo contra a infallibilidade papal e a supremacia do bispo\nde Roma. Em 1687, foram condemnadas taes obras a ser queimadas por mãos do\ncarrasco.</p>",
+    "<p>Intolerantes em sua missão, quando encontravam concurrentes de outras\ncongregações, despertavam rancores extremos por parte das Ordens mais antigas,\nás quaes offendiam e perseguiam, tratando-as com menospreço. Do mesmo modo\nagiam com as auctoridades ecclesiasticas, baseados nas bullas de Paulo III e\nseus successores até Gregorio XIV, que lhes asseguravam o privilegio de terem\ncomo chefe directo o papa e não dependerem do ordinario local, e lhes conferiam\nfaculdades quasi illimitadas.</p>",
+    "<p>Em suas controversias, eram tenacissimos na argumentação e nos meios postos\nem pratica para fazer triumphar a todo transe suas convicções. Defendendo as\ntheses da Egreja, não conheciam limites a seus esforços. Quando seu ponto de\nvista discordava da opinião da Curia, sabiam ameaçar e fazer pressão sôbre o\nPapa, acenando-lhe com a convocação do Concilio Œcumenico. Foi prova\neloquente disto a attitude dos jesuitas na sua longa disputa com os dominicanos\nde Hespanha sôbre a doutrina da graça; avocada a disputa perante a Curia, o\nPapa inclinou-se para a these dominicana, e os jesuitas tanto ameaçaram que\nClemente VIII falleceu, sem ousar contrariar a poderosa Companhia.</p>",
+    "<p>Era natural que taes falhas lhes augmentassem o numero de desaffectos, e\nque, baseados nellas, se congregassem inimigos para mover guerra á Ordem.</p>",
+    "<p>Não será exaggero lembrar que no seculo <span>XVII</span>, a opinião da\nFrança dictava a lei para a Europa. E nesse país, exactamente, a lucta se\ndesenhou com mais intensidade e maior odio. Não eram somente as congregações\nrivaes, humilhadas, que revidavam golpes antigos. Eram os adversarios da\nprimeira hora, tambem: o Parlamento e a Universidade—as duas maiores\nauctoridades no direito e nas letras,—que nunca haviam desarmado e agora\nrenovavam seus ataques.</p>",
+    "<p>Era ainda o jansenismo, que os jesuitas haviam perseguido por suas\nsympathias augustinianas e pêla grande acceitação encontrada nas espheras mais\ncultas e mais altas da sociedade francesa; era o jansenismo que, por intermedio\nde Pascal e de Port-Royal, lhes perturbava a vida com fundadas e terriveis\ncriticas moraes e religiosas.</p>",
+    "<p>Por mais que a Curia lhes viesse em auxilio, e embora a bulla\n<em>Unigenitus</em> censurasse officialmente a nova philosophia religiosa,\nficou o fermento da analyse, e, em segrêdo, nas almas mais elevadas, um\nespirito novo ia formulando novas exigencias de vida em uma doutrina que a\nCompanhia porfiava por manter immutavel, rigida e hieraticamente amortalhada\nnos actos Tridentinos. E era logico e inevitavel assim procedesse, tal a\nfatalidade de origem e de missão da milicia pontificia creada por Ignacio.</p>",
+    "<p>Por sua vez, o influxo protestante, tão cruelmente combatido pela Egreja\nmilitante, vingava-se, pondo em confronto seus methodos de ensino e suas possibilidades philosophicas com a escola,\njá em franca decadencia, dos jesuitas, e a paralysação intellectual decorrente\nde sua pedagogia.</p>",
+    "<p>A par do declinio da Ordem, exaggerando vicios e falhas consecutivos ao\nabandono da primitiva Regra, alçava-se e fructificava o espirito analytico\nprogressivamente predominante nos meios cultos. E, dentro em pouco, somente o\nrei e algumas altas auctoridades ecclesiasticas defendiam os jesuitas,\nformidavelmente guerreados pelos mais puros representantes da intellectualidade\ne dos sentimentos religiosos da França.</p>",
+    "<p>Que uma causa geral—a decadencia do Instituto pelo desrespeito ás\nConstituições de Loyola—agia para precipitar a crise, nenhuma duvida pode\nsuscitar, pois queixas identicas, exprobações eguaes se faziam ouvir em todos\nos países.</p>",
+    "<p>Não foi a França quem primeiro supprimiu a Ordem, em suas fronteiras: foi\nPortugal em 1759. Mas, em menos de dez annos, a medida se tinha generalisado, e\nde todos os governos tinham emanado os actos de expulsão nos respectivos\nterritorios: em 1763, em França, após o escandaloso processo Lavalette, que foi\no processo da Ordem, a vingança do Parlamento, da Universidade e de Port-Royal;\nem 1767, na Hespanha, em Napoles e na Sicilia; em 1768, em Parma e Malta.</p>",
+    "<p>Culminou a reacção com o breve de 1773, de Clemente XIV, deferindo as\nreclamações de todos os Bourbons—de França, Hespanha e Sicilia—e ordenando a\ncompleta e total suppressão da Companhia de Jesus.</p>",
+    "<p>Nos países acatholicos, na Prussia e na Russia, junto aos principes mais\nlouvados pelos philosophos, Frederico e Catharina, os jesuitas encontraram\nabrigo contra a intolerancia, reinante nos arraiaes de seus adversarios. Assim\nmesmo, pouco durou a protecção prussiana, pois em 1776 tiveram de abandonar\naquelle Estado e de refugiar-se na Russia, onde aguardaram sua reorganisação e\nseu restabelecimento.</p>",
+    "<h2> <span id=\"s11\">II<br/>\n<em>Criticas contra os jesuitas. Decadencia. Reorganização</em></span></h2>",
+    "<p>Era immenso o acervo de serviços prestados pelos jesuistas ao Catholicismo,\nfôssem quaes fôssem os desvios posteriores.</p>",
+    "<p>A missão exterior tinha fundado imperios nas reducções paraguayas,\nestabelecido colonias christãs no Congo africano, onde Livingstone achou tribus\nque delles tinham apprendido a ler e a escrever. Na selva amazonica, no\nextremo-oriente, nos grandes lagos canadenses, na India central, na Malasia, em\ntoda parte a roupeta do jesuita testimunhava o ardor apostolico da Ordem e seu\nincansavel zêlo na lucta contra os infiéis.</p>",
+    "<p>A missão interior reconquistara para a orthodoxia mais de metade dos países\njá dominados pêla Reforma. A França permaneceu a filha primogenita da Egreja, e\ncoroou seu esfôrço anti-protestante pêla revogação do edito de Nantes, em 1685.\nA Allemanha e a Austria, de quasi inteiramente adhesas a Luther e Melanchton,\ndividiram a meio os territorios confissionaes. Na Italia, toda heresia pereceu.\nE em todos esses logares, os grandes triumphadores foram os jesuitas, e a elles\nse deve a reintegração no gremio da fé das regiões contaminadas.</p>",
+    "<p>Á Egreja prestavam o incomparavel auxilio de sua voz e de seu esforço\nincessante, com o fito de lhe manter com inteira pureza, nas grandes Assembléas\ndo Catholicismo, seu duplice caracteristico essencial de doutrina fundada na\nrevelação e na auctoridade, livrando-a do virus dissolvente e lethal do\nparlamentarismo conciliario.</p>",
+    "<p>Ao espirito humano permittiram, pêla resistencia victoriosa ás tendencias\nfragmentadoras da Reforma, evoluir e crescer em um ambiente regido pêla\ndisciplina mental, impedindo assim disseminação improficua pêlas innumeras\norientações individuaes, incapazes, naquella phase\nhistorica, de produzir o esfôrço collectivo necessario ao progresso ascensional\nda humanidade.</p>",
+    "<p>Deante de tão grande benemerencia para a Egreja, e tambem para o pensamento\nsocial, como explicar os odios, leigos e religiosos, que a Companhia desperta,\na ponto de seu nome ser correntemente usado como synonymo de hypocrisia,\nastucia malfazeja, ganancia e falta de escrupulos?</p>",
+    "<p>Pôsto de lado o fructo da campanha de malquerença das Ordens mais antigas,\nsupplantadas pelos jesuitas, persiste ainda a formidavel mole de accusações\nmovidas por seus adversarios, philosophos e protestantes, governantes e\ngovernados, clero e povo. Cedo teve inicio a grita, e foi-se repetindo e\npropagando, hauridas as censuras principalmente no immortal pamphleto das\n<em>Provinciales</em>, de Pascal, nos <em>Extraits des assertions</em>\npublicados pêlo Parlamento de Paris por occasião do processo Lavalette, no\n<em>Discursus de erroribus qui in forma gubernationis Societatis Jesu\noccurrunt</em> do celebre Mariana, e na audaciosa fabula das falsas <em>Monita\nSecreta</em>. Citadas taes fontes, de parcialidade absoluta contra as regras de\nSanto Ignacio, é obvia a suspeição das criticas que nellas encontram assento.\n</p>",
+    "<p>Ha, em Pascal, a par de insufficiente conhecimento das\n<em>Constitutiones</em>, intuição admiravel de certas tendencias da Companhia.\nA sua obra, entretanto, reçuma por demais o mal contido rancor do jansenista\nperseguido, e a lucta de Port-Royal contra a orthodoxia official.</p>",
+    "<p>As <em>Assertions</em> são verdadeira obra de má fé. A longa hostilidade com\na Companhia permittiu á magistratura de França enxergar nos abusos do padre\nLavalette, na Martinica, uma occasião de se vingar da Ordem, aproveitada com\npouca lealdade. As respostas dos jesuitas, mostrando a improcedencia, a\ninexactidão dos assertos da publicação parlamentar, enfraqueceram, quasi\nannullaram o valor do libello.</p>",
+    "<p>O livro do padre Mariana, que não ousou publicá-lo em vida, é o reflexo do\nespirito particularista das provincias ibericas, especialmente da Hespanha,\nquando esta, descontente com a eleição de Aquaviva para Geral de uma Ordem até\nentão preponderantemente hespanhola, quis attenuar a auctoridade incontrastada\ndo superior e dar certa autonomia ás circumscripções nacionaes. Para isso,\nteve de escrever o processo accusatorio da\nconcentração de toda a vida no cabeça da Companhia, e a regra de fiscalisação\nmutua, descambando na delação constante, vigente entre seus membros.</p>",
+    "<p>O caso das <em>Monita Secreta</em> é de audacia inaudita. Quiseram os\nadversarios da Sociedade de Jesus attribuir seus triumphos e seu enriquecimento\na uma regra secreta, que se contrapunha ao admiravel <em>Institutum Societatis\nJesu</em>, e em virtude da qual se tornava conducta commum ou normal\nexactamente o que mais se exprobava, como abuso e crime, a seus membros. Ora,\numa associação de poderes concentrados como essa, uma monarchia dirigida pelos\nconceitos de um homem só, na phrase de Gregorio XIV, sociedade cuja fôrça\nresidia na permanencia immutavel das regras dadas pêlo Fundador, não precisava\nde doutrina secreta; antes soffreria com o conflicto fatal entre a massa dos\nfiéis do credo publico e o pugillo de iniciados na norma esoterica.</p>",
+    "<p>Nos lustros que precederam a guerra de Trinta Annos, e mais tarde no periodo\nque viu surgir o celebre edito de Restituição, que generalisou a questão e\ndesencadeou a procella, veiu a lume uma literatura de pamphletos, visando os\npontos de vista antagonicos dos contendores religiosos, e combatendo ou\ndefendendo os jesuitas, justamente considerados os representantes directos do\npensamento pontificio, norteado pêlo restabelecimento da unidade da fé nos\npaíses de Reforma, e pêla attribuição de meios assecuratorios da manutenção do\nculto. Pessoa profundamente conhecedora do <em>Institutum</em>, um jesuita\nrenegado talvez (e foi citado, sem provas embora, o nome de Hyeronimus\nZahorowski), fêz circular, a principio, copias manuscriptas, e, a partir de\n1614, a edição de Cracovia das <em>Monita privata Societatis Jesu</em>.</p>",
+    "<p>Era a deformação, systematicamente pejorativa, dos principios prégados e\npostos em practica pêla Companhia. O protesto de todas as auctoridades maiores\nfez-se ouvir, mas a malquerença contra a Ordem, junto á analogia de trechos\nentre a regra verdadeira e a contrafacção pamphletaria, deram curso á\nplausibilidade da versão de duas doutrinas, publica uma e clandestina a outra,\ne reforçaram o ambiente de malevolencia já existente.</p>",
+    "<p>Hoje em dia, nenhum historiador serio liga importancia a tal calumnia. Na\népoca em que se divulgaram, as <em>Monita</em> foram arma do mais alto valor\ncontra a Companhia.</p>",
+    "<p>Do conjuncto de criticas e de invectivas, ficava, entretanto, um residuo,\nque parece ter sido justo, commedido e exacto, pêla inteira conformidade com as\nnormas estabelecidas por Loyola.</p>",
+    "<p>A piedade, no conceito dos jesuitas, tornava-se exercicio automatico,\ngymnastica intellectual, visando subordinar a consciencia á direcção exterior,\ná letra dos casuistas, dando primasia absoluta a uma virtude unica—a\nobediencia—, e esta nas suas três manifestações dos actos, das vontades e das\nintelligencias. Era o <em>perinde ac cadaver</em>.</p>",
+    "<p>O ensino proprio e o alheio, no dizer de Macaulay, eram levados até onde\npodia comportá-lo a cultura, sem que degenerasse em emancipação intellectual.\n</p>",
+    "<p>Na direcção das consciencias, o laxismo ia tão longe que os casuistas\njesuitas, hespanhoes em sua maioria, sendo, entretanto, em geral, homens de\nmoral inatacavel, permittiram se firmasse a convicção erronea de haver uma\nmoral peculiar á Ordem, ethica na qual as distincções subtis, o abuso da\nrestricção mental, a latitude do conceito de peccado venial, o conceito\nestrictissimo de peccado mortal, a arguta acrobacia da direcção de intenção,\ntudo eram outros tantos factores para se accusar a Companhia de hypocrita, de\nprotectora dos peores desvios, de accommodaticia para com as mais graves\naberrações.</p>",
+    "<p>A politica, dirigida por elles, não mais collimava altos designios\nnacionaes. Orientava-se pêlas conveniencias internacionaes do Catholicismo e da\nOrdem, e, em geral, arruinava os países que a acceitavam. Assim, a intima\nligação dos jesuitas com o legado pontificio Chigi durante longo tempo\ndifficultou a pacificação da Allemanha na guerra de Trinta Annos, mau grado os\nimmensos prejuizos que dahi decorriam para os povos conflagrados. O fanatismo\ndo partido catholico era açulado pêla Ordem, para o fim de, em virtude do\nprincipio de applicação usual <em>cujus regio, ejus religio</em>, se obterem\nconversões em massa na redistribuição de provincias protestantes por principes\nadhesos á Egreja.</p>",
+    "<p>O empobrecimento moral e material da França foi consequencia da revogação do\nedito de Nantes, triumpho assignalado da Companhia na sua campanha contra os\nreformados.</p>",
+    "<p>O despovoamento da Bohemia seguiu-se á victoria austriaca sôbre o elemento\ntcheque, e em dezenas de milhar se computaram as familias expulsas de suas\nantigas casas, graças á applicação inexoravel do\nplano de saneamento confissional ideado pelos jesuitas Lamormaini e Philippi.\n</p>",
+    "<p>A Polonia foi victima da intervenção politica continua da congregação. Em\nPortugal accelerou a decadencia de um país que se exhauria em tentativas\ncoloniaes desproporcionadas com seus recursos em homens e meios materiaes.\nFelippe II deu o primeiro golpe e o mais funesto na grandeza e no poderio da\nHespanha, mas os desastres que se seguiram revelaram o influxo deleterio da\nSociedade de Jesus.</p>",
+    "<p>E, com esses, outros exemplos poderiam ser citados, que justificariam o\nconceito de Monod: «Sempre que os jesuitas exerceram acção preponderante, na\nAustria, na Bohemia, na Polonia, nos países latinos, seu reinado foi\nacompanhado do empobrecimento economico e da decadencia intellectual».</p>",
+    "<p>Tal correlação, junta ás consequencias do progressivo desvio da Companhia da\nprimitiva regra de Ignacio, tem sido mal interpretada pêlo vulgo, e a\ntudo—males advindos ás sociedades civis, enriquecimento desmedido das casas da\nOrdem, enfraquecimento moral das consciencias regidas pêlo <em>distinguo</em>\nda casuistica, nivel abastardado do ensino pêla pedagogia auctoritaria—a tudo\nse ligava a prevenção de assim agirem os filhos de Loyola com o fito de tudo\ndestruir para sôbre os escombros edificar o imperio de sua propria Associação,\ngarantindo liberdade plena para seus membros e impondo submissão aos demais\nviventes, polvo sombrio a sugar a vida da collectividade.</p>",
+    "<p>É esse o reflexo das luctas a que já nos temos referido, mais uma prova de\nquão pouco influem raciocinio e calma nas correntes sentimentaes da multidão.\n</p>",
+    "<p>Nenhuma doutrina fundamentalmente damninha ou immoral—contraria ao\ninteresse collectivo, em summa—, pode duradouramente predominar, pois a\nconvergencia espontanea de tendencias superiores, e socialmente vantajosas,\nelimina aos poucos a tendencia regressiva que qualquer doutrina representa. É o\nque se teria dado com os jesuitas, si verdadeiras foram as accusações que lhes\nmoviam seus adversarios.</p>",
+    "<p>Um dêstes, porém, e dos mais intelligentes, Voltaire, bem os defende de taes\nincrepações, quando pondera: «Nenhuma seita,\nnenhuma sociedade teve jamais ou poderá ter o intuito preconcebido de corromper\nos homens».</p>",
+    "<p>No seu afan de salvar eternamente as creaturas, de «ser tudo para todos,\npara ganhar a confiança de todas as almas», não tinham remedio os discipulos do\nNavarro immortal sinão multiplicar os pontos de contacto com o seculo, afim de\nse insinuarem em todas as classes e em todas ellas dirigirem a vida, collimando\na eternidade.</p>",
+    "<p>Toda convicção profunda, principalmente em se tratando de problemas sociaes,\né operante em sua essencia.</p>",
+    "<p>E desde que, contra as determinações primeiras do Fundador e mau grado a\nreserva imposta pelas assembléas da Ordem, se viram arrastados á direcção de\nconsciencias régias, a intervenção dos jesuitas na politica era fatal e\ninevitavel, e fôra illogico suppor que tal se desse, contravindo os fundamentos\nda associação: predominio absoluto das conveniencias religiosas sôbre todas as\nconsiderações terrenas; acção internacional de seus membros ao envés das\nexigencias das collectividades nacionaes, lembrados de que universal é a Egreja\ne sem limites o Verbo-Divino; noção de humanidade contraposta á de patria. E só\ntraíram tal missão os jesuitas, quando se accentuou a decadencia da Companhia.\n</p>",
+    "<p>É possivel que no tribunal da penitencia, em uma épocha agitada como foram o\nseculo <span>XVI</span> e o seguinte, quando as consciencias viviam\nperturbadas por paixões terriveis e actos de violencia, é possivel que a\ntolerancia e a benevolencia fôssem dictadas em parte pêlo dever politico de\nattrahir o maior numero de fiéis, certos como estavam os socios de Santo\nIgnacio da superioridade de sua acção, de seu triumpho final no bem e na\npureza. Mas, por certo, nem foi o movel unico de sua actividade, nem, talvez,\nsiquer o mais valioso.</p>",
+    "<p>Era velha a lucta entre a severidade e a indulgencia nos fastos da Igreja, e\nencontrava forma remota no contraste entre as imprecações de Isaias e de\nEzequiel e a meiguice de Christo.</p>",
+    "<p>Fora da Sociedade encontravam-se laxistas. E, no seio della, a subtileza na\nanalyse dos determinantes do acto culposo procedia essencialmente do amor ao\nproximo, que procurava encontrar attenuantes da falta, nem só restringindo os\ncasos graves, passiveis de fulminação capital, como alargando a noção de\nvenialidade.</p>",
+    "<p>Mas o que mais contribuiu para crear a fama depreciadora da moral applicada\npêla Companhia, foram as obras de theologia de Escobar, Busenbaum, Laymann,\nSánchez e outros, onde os mais escabrosos casos vinham estudados e attenuados á\nluz de distincções de tal subtilidade, que se pôde sustentar ser permittida\npelos jesuitas a pratica de todos os peccados.</p>",
+    "<p>O êrro, entretanto, era duplice.</p>",
+    "<p>Nem só taes obras não aconselhavam pratica alguma, apenas estudavam faltas\njá commettidas (o que é essencial no julgamento do alcance moral dos\ncompendios). Visavam, além disso, guiar e instruir o director de consciencias\nem circumstancias espinhosas, procurando prever todos os desvios possiveis (e\nnisto residia grave cinca) e apurar, para cada um, o grau de responsabilidade e\nde culpa do delinquente. Não sem razão foram considerados verdadeiros manuaes\ndo direito penal ecclesiastico, inteiramente comparaveis á literatura penal\nmoderna; ambas destinadas aos juizes e aos philosophos, aos auctores nunca se\ndevia accusar de provocadores da realisação de crimes que infringissem a lei\nvigente. E, entretanto, essa censura fez-se aos casuistas...</p>",
+    "<p>Não nos occupamos dos desvios excepcionaes dêste ou daquelle membro da\nOrdem: o juizo formulado abrange a esta em seu conjuncto.</p>",
+    "<p>Tanto o influxo politico da Ordem, como suas normas ethicas, postos de lado\nos abusos, nada tinham de systematicamente contrario á moral.</p>",
+    "<p>Eram conceitos antagonicos que se degladiavam: um, puramente religioso,\ninternacional e superior ás cousas do mundo, tudo subordinava ás exigencias\nœcumenicas da Egreja; outro, admittia a iniciativa individual, mesmo no\nexame da lei revelada, circumscrevia-se aos limites de uma patria, não\nreconhecendo superioridade alienigena, pois ao proprio poder proclamava como\ndimanando directamente de Deus, e resultava do espirito de analyse favoneado\npêla Reforma, das conveniencias nacionaes, do individualismo avido de se\nfortalecer.</p>",
+    "<p>Seria a escola, fatalmente, a arena da contenda, pois ahi se formaria a\nmentalidade das novas gerações de combatentes.</p>",
+    "<p>De um lado, a escola jesuita, baseada na auctoridade dos textos, contando,\nantes que aquilatando, os testimunhos e as opiniões, immobilisada nas noções pedagogicas do seculo <span>XVI</span>,\nimpermeavel ás novas correntes intellectuaes, nada concedera ás exigencias\nnovas da nova phase social.</p>",
+    "<p>De outro lado, a escola regida por protestantes ou imbuida do espirito\nphilosophico, de jansenismo ou de outros matizes mentaes, favorecia\niniciativas, cultivando o <em>eu</em>, prégando a liberdade.</p>",
+    "<p>Contrapõe-se o surto individual á obediencia passiva, a exuberancia de\nmovimento á immobilidade hieratica, obra de vida opposta á rigidez da morte.\n</p>",
+    "<p>Estas mesmas virtudes, entretanto, que levavam o pensamento emancipado a\naugmentar a intensidade da existencia pêlo auxilio prestado ás forças\nanimadoras de suas proprias fontes, em seu nascedouro intellectual; essas\nmesmas virtudes aconselhavam á Egreja, tradicional e voltada para o passado,\nproteger as instituições que tão leal e fielmente traduziam seu modo peculiar\nde encarar e solver o problema capital da salvação das almas. Catholicismo e\njesuitismo, no bom sentido do termo, estavam por demais unidos, intimamente\nligados, como a essencia e uma das suas manifestações, para que pudessem\nperennemente estar divorciados. Era inevitavel cessasse o dissidio. Pouco\ndurou, de facto: apenas o pontificado de Clemente XIV.</p>",
+    "<p>Não fôra, porém, inteiramente innocua para a disciplina da Ordem a\nresistencia á bulla de suppressão.</p>",
+    "<p>O nucleo de socios que se haviam revoltado contra a deliberação pontificia e\ntinham encontrado protecção junto a principes acatholicos, violara francamente\no voto de obediencia; e, em sociedades fortemente organisadas, como a\nCompanhia, as brechas na muralha da disciplina são pontos fracos por onde\nirrompem todos os abusos.</p>",
+    "<p>Bem se viu quanto fôra prejudicial a infracção da Regra, quando,\nrestabelecida a Ordem pêlo breve <em>Sollicitudo omnium</em> de Pio VII, em\n1814, tiveram os Geraes de luctar contra a insubordinação de varios dos seus\nsoldados. Só por 1820, restabelecida a séde no Gesú de Roma, pôde o Geral\nAloysio Fortis sanear a Companhia e novamente impor-lhe a primitiva obediencia.\n</p>",
+    "<p>Felizmente para a Sociedade, coube-lhe a fortuna de eleger uma serie de\nGeraes notaveis, capazes de comprehender a nova situação social e de agir de\nacordo com ella. Philippe Roothan foi o maior de\ntodos, mas sua obra foi dignamente continuada por Beckx, Anderledy, Martin e\nWernz.</p>",
+    "<p>Constitue honra altissima para a Sociedade de Jesus o apêgo invencivel ás\nConstituições de seu Fundador. Nas maiores difficuldades e provações, nunca\nquiseram apartar-se dellas e sempre as consideraram intangiveis. Quando\nconsultado pêlo Papa sôbre modificações da Regra, que evitariam a bulla de\nsuppressão da Ordem, respondeu o Geral Ricci, que bem sabia as agruras\ndecorrentes de sua resposta e morreu preso no castello Sant'Angelo: «<em>Sint\nut sunt, aut non sint!</em>» Com taes precedentes, a reorganisação levada a\ncabo por Philippe Roothan e seus successores não podia visar modificações de\nessencia: crearam, apenas, novos modos de agir, sempre de acordo, entretanto,\ncom o intuito primeiro de Inigo.</p>",
+    "<p>Roothan evitou empresas directas de acção catholica, fora dos quadros da\nCuria. Em compensação, redobrou de esforços junto a esta, e, por seu\nintermedio, pôs em practica suas normas de dominio universal das consciencias.\nCada vez mais augmentou seu valimento juncto á hierarchia ecclesiastica.\nEgrejas nacionaes não podiam mais subsistir, e, em Roma, as mais altas\nauctoridades acceitavam plenamente o influxo e a collaboração intelligente do\njesuita.</p>",
+    "<p>Tanto bastava para tornar predominante o pensamento de Loyola nas\ndeliberações do clero.</p>",
+    "<p>Dentro em pouco os factos vieram provar a valia de sua voz: Affonso de\nLiguori, mestre da casuistica adoptada pêla Ordem, foi canonisado e proclamado\ndoutor da Egreja, dando assim sancção universal aos methodos de theologia moral\nusados pelos jesuitas; a proclamação, pêlo Papa exclusivamente, do dogma da\nImmaculada Conceição, foi ainda um asserto da superioridade pontificia sôbre o\nconcilio; os Syllabus de 1864 e de 1907, a condemnação do modernismo, foram\noutras tantas affirmações da immutabilidade dos conceitos da Egreja; os dogmas\ndo primado da Santa Sé, da infallibidade papal e do episcopado universal do\nSummo Pontifice, pêlo Concilio do Vaticano, em 1870, valeram pelo solenne\ntriumpho da obra de Lainez em Trento.</p>",
+    "<p>Podem lastimar quantos veneram a admiravel obra do Catholicismo, que, com\ntaes recusas de admittir concepções modernas, a Egreja voluntariamente se\ncolloque á margem das idéas contemporaneas e se\ncondemne a quedar extranha e hostil a todo progresso e a toda conquista de\nniveis mais altos de civilisação. É incontestavel, entretanto, que tal attitude\nde intransigencia absoluta só pode inspirar o profundo respeito, de que são\ndignas as convicções sinceras.</p>",
+    "<p>Por isso mesmo que se trata de convicções, não podiam os membros da\nCompanhia permanecer inactivos. O proselytismo, comtudo, tomou aspecto novo.\nNão mais se nota a intervenção directa sob a forma politica, mas ainda se move,\nora prégando doutrina junto aos dirigentes, ora agitando as almas religiosas.\nAhi, exactamente, se encontra a explicação da diversidade de sua vida nas\nnações protestantes e nos povos catholicos: junto ás primeiras, age sôbre a\nminoria dos habitantes, e, para afastar difficuldades com os poderes publicos,\nevita cuidadosamente a politica e limita-se a evangelisar as massas; junto aos\nultimos, sua acção varia conforme a posição reciproca do Estado e da Egreja,\ndominadora em se tratando de uma religião official, com tendencias muita vez\ninvasoras no regimen concordatario, exigindo relações liberaes nos casos da\nagnosticismo constitucional por parte do Estado.</p>",
+    "<p>Em todas as circumstancias, seu esfôrço se exerce como em missão interior, e\nesse é o fim principal de sua obra escolar.</p>",
+    "<p>O velho ideal da Companhia—a escola livre, a Egreja livre, o mando absoluto\nda Egreja no mundo—deve certamente despertar grandes sympathias nos países de\nregimem agnostico, pois os dous primeiros termos da trilogia merecem todo apoio\nde quantos reconhecem a differença necessaria entre o dominio temporal e o\ndominio espiritual. Em ambos, trata-se de assumpto reservado á livre escolha\ndos interessados. Mas a Egreja só admitte a liberdade para si e não para a\ncommunhão. Quanto ao terceiro termo, o predominio da Egreja, cabe á livre\nconcurrencia das opiniões em contraste conquistar a confiança das almas, ao\nEstado cumprindo manter neutralidade absoluta na contenda, dando, a todos os\ncredos, eguaes direitos e egual protecção no seu exercicio. É facil, portanto,\ninferir dahi os elementos favoraveis que o regimen agnostico assegura a todas\nas confissões.</p>",
+    "<p>Os novos Geraes bem comprehenderam as vantagens da situação, e o esforço da\nCompanhia norteou-se no sentido de alta intellectualidade, dirigida a\npropaganda pêlo jornal, pêlo livro, pêlas revistas\nscientificas, contraposta a trabalhos analogos feitos por adversarios seus.\nAinda nesta phase, a literatura da Ordem foi militante contra a impiedade,\nfôssem quaes fôssem sua origem e sua manifestação.</p>",
+    "<p>Alterou-se, pois, profundamente o modo por que os jesuitas intervinham para\nassegurar o advento da monarchia espiritual absoluta que sonhavam para o mundo.\n</p>",
+    "<p>Na politica propriamente dita, sua acção confunde-se com a de Roma, pois\nhoje em dia elles a inspiram por intermedio da Curia. Na direcção das\nconsciencias, já nao possuem a primasia que lhes era attribuida no seculo\n<span>XVI</span> e no seguinte.</p>",
+    "<p>Resta, portanto, sua nobilissima tentativa de conquista pêla escola, alvo\nverdadeiro de sua missão interior: a evangelisação das almas e a formação do\nespirito da mocidade, que um dia governará. Pouco importa si o processo é\nlento: a Egreja, tanto quanto o Estado, tem por dever considerar os factos\nsociaes <em>sub specie æternitatis</em>. </p>",
+    "<h2> <span id=\"s12\">III<br/>\n<em>Aspecto brasileiro do problema.</em></span></h2>",
+    "<p>Coincidiram a depuração da Ordem, sua volta aos intuitos primitivos de Santo\nIgnacio e o rejuvenescimento de seu ardor missionario com o periodo de luctas e\nde gestação confusa de que proveio a emancipação politica da America\nmeridional.</p>",
+    "<p>No Brasil, ruira a obra pombalina. Viera, entretanto, substituida pêlo\nespirito nascido da Encyclopedia, da Revolução francesa e da ascendencia\ncrescente da investigação analytica. Sem se elevarem até o conceito da\nseparação dos dominios, o temporal distincto do espiritual, taes factores\ngeraram o molde em que se vasou a Carta constitucional do Imperio: a\npreeminencia do poder civil ao lado da religião official, a intervenção\nregalista nos negocios ecclesiasticos.</p>",
+    "<p>Do choque de elementos tão dispares resultaria o mau estar reciproco da\nEgreja e do Estado durante os sessenta e sete annos do regimen monarchico.</p>",
+    "<p>Os esforços dos defensores do Catholicismo por manterem puro o dogma; a\nreivindicação constante do poder publico de seu direito de superintender e\nregulamentar o exercicio do culto no que tivesse de commum com as necessidades\ncorrentes da vida civil, traducção empirica do conceito, confusamente sentido\nembora, da discriminação necessaria das provincias da actividade espiritual e\nda actividade civil; os reclamos de mais em mais energicos desta ultima,\nmanifestados em movimentos, como a maçonaria, ás vezes injustissimos em sua\npropaganda, por excesso de espirito sectario em seus juizos sôbre Roma; todas\nessas correntes desencontradas feriam-se e abalroavam, levando profundamente\nagitado o país. Culminou a desordem de 1871 a 1875, quando incandesceu a famosa\nlucta que se chamou a questão religiosa.</p>",
+    "<p>Serenou a atmosphera com o advento da Republica. A separação das duas\ncompetencias, desde logo feita por acto de 7 de Janeiro de 1890, permittiu a\nlivre expansão das exigencias espirituaes dos crentes.</p>",
+    "<p>Nesse ambiente de paz viviam e evoluiam os credos religiosos, quando actos\ndo passado Govêrno da Republica, procurando impedir o desembarque em nossos\nportos de membros da Companhia de Jesus, expulsos de Portugal, vieram pôr\nnovamente em destaque um dos problemas mais serios, mais graves, mais urgentes\ne mais descurados de quantos devem occupar as cogitações dos homens publicos de\nnossa terra: a obra collaboradora da Egreja no desenvolvimento progressivo do\nBrasil.</p>",
+    "<p>A medida, em si, era indefensavel, de ridicula, iniqua e revoltante.\nRidicula, por não haver como fazê-la respeitar, tantos e tão faceis os meios de\nilludir a argucia policial dos incumbidos de reconhecer os jesuitas entre os\ncentenares de passageiros transatlanticos. Iniqua e revoltante, por vir crear,\ncontra o agnosticismo firmado na Constituição Federal, uma forma nova de\ndelicto, crime de crenças e de idéas, causa de perseguição e de desrespeito ás\ngarantias asseguradas a todos os habitantes dêste país e a quantos lhe procuram\nas plagas. Dobradamente iniqua, si nos lembrarmos de quanto o Brasil deve aos\nfilhos de Inigo de Loyola, e de que á fundação da nacionalidade presidiram, em\népochas varias, os vultos augustos de Manoel da Nobrega, Anchieta e Antonio\nVieira.</p>",
+    "<p>Não basta, entretanto, para condemnar a iniciativa infeliz, allegar sua\ninconstitucionalidade. Satisfaria tal processo, apenas, aos espiritos afeitos\nao judiciarismo estreito, enxergando somente o caso concreto e sua conformidade\ncom as normas vigentes.</p>",
+    "<p>Mais alta deve ser a indagação, para que seus fructos provem proficuos. O\naspecto social do phenomeno deve sobrepujar ás demais caracteristicas, o\n<em>fieri</em> de que resulta, os antecedentes que o geraram, as consequencias\npossiveis. Não é um facto esporadico, de geração espontanea. É um producto de\nfactores seculares, causa, a seu turno, de novos phenomenos universaes, que\ncumpre analysar.</p>",
+    "<p>Como isolar o <em>attimo fuggente</em>, e fixá-lo, especimen de museu, em\ncategorias predeterminadas? Como immobilisar o essencialmente transitorio e\npassageiro, o que nunca é, e sempre evolve? Seria\nreproduzir as photographias dos movimentos, dos quaes cada placa revela uma\nphase e não o conjuncto. Fôra verdadeira libertinagem de espirito, nunca o\nexame sincero que inspira pensadores.</p>",
+    "<p>Na analyse das tendencias, das series a que pertencem os problemas\ninquiridos, das relações mutuas que originaram; no evoluir dos conceitos; nas\nnecessidades antigas a satisfazer; nos reclamos das exigencias de hoje; nos\nrumos previsiveis da sociedade de amanhã; nesse complexo de noções,\nexperimentaes ou ideaes, se encontra a decifração, quiçá nem siquer entrevista,\ndo enigma, insoluvel aos olhos de muitos, da vida, tomada em seu conjuncto\nintrinseco e nas suas relações com o cosmos.</p>",
+    "<p>Incomprehensivel e sem remedios se afigura a desordem nas provincias do\ndominio espiritual onde concorrem, é de esperar que transitoriamente, as\nconfissões religiosas e o Estado: o ensino e, em alguns casos, as convicções\ndeterminadoras da direcção politica.</p>",
+    "<p>Tal estado de duvida só se manifesta, entretanto, em se encarando os factos\nisoladamente, sem nexo causal no tempo e no espaço. Cessa a confusão, e\naclara-se o horizonte, se os examinarmos do ponto de vista relativo,\nrestabelecida a perspectiva historica na evolução das idéas, das doutrinas e\ndas aspirações.</p>",
+    "<p>É, pois, no passado, tambem, que devemos haurir as lições que explicam o\nfacies actual do problema: na antiga constituição das ordens religiosas; nas\nregras firmadas pelos Concilios; nas luctas do regalismo e do espirito\ngallicano contra a universalidade da Egreja Catholica, luctas que repercutiram\nem nossa Constituição Imperial; nos corollarios da separação da Egreja e do\nEstado, decorrente da proclamação da Republica; no aspecto novo que apresenta\ndesde ahi a formação intellectual e moral das gerações que surgem.</p>",
+    "<p>Não se poderia imaginar, em país christão, constrangimento maior para as\nEgrejas derivadas das lições admiraveis do Nazareno, do que o ambiente creado\npêlo Estatuto de 25 de Março 1824.</p>",
+    "<p>Aos acatholicos era apenas tolerado o culto, contanto que suas reuniões se\nfizessem em edificios sem signal exterior, capaz de os distinguir dos demais,\ndesignando-os como templos. Era a medo, por tolerancia, que se exerciam os\nactos solennisadores das mais importantes occupações humanas para todos os\nidealistas, os reclamos da fé.</p>",
+    "<p>Em Roma, nos tempos do Imperio fundado pelos Cesares, tão latitudinaria em\nassumptos religiosos, mesmo nos periodos das perseguições, as confrarias\nfunerarias, em que se tinham transformado as pequenas colonias christãs,\nencontravam sossêgo e inteira liberdade de celebrar os ritos em seus\ncemeterios, as catacumbas, protegidas contra qualquer invasão pêlo respeito\nsagrado da propriedade que caracterisa a lei romana. Menos tolerante, a\nConstituição imperial do Brasil fazia do exercicio do culto, para os\nacatholicos, uma occupação furtiva, sequestrada á ampla luz da publicidade,\ncercada de precauções contra olhares indiscretos. Felizmente, o bom senso dos\ngovernantes e a diffusão generalisada de normas mais razoaveis de pensar sôbre\nopiniões alheias divergentes, vieram corrigir na pratica o que tinha de\nintransigente o duro texto da lei.</p>",
+    "<p>Mais grave, do ponto de vista dogmatico, era a situação dos catholicos,\nmembros da religião adoptada pêlo Estado.</p>",
+    "<p>Instituição divina, extranha ás regras e aos modos de resolver das potencias\ntemporaes, haurindo sua fôrça na revelação e suas leis nas deliberações\nconciliarias e na acção ininterrupta dos seus papas, a Egreja Catholica não\npode negar sua origem, acceitando a collaboração dos governos, como potencias\ntemporaes, para os actos reguladores de sua vida interna, quer quanto ao dogma,\nquer quanto á disciplina e hierarchia ecclesiastica. Por isso, inteira e\nindiscutivel razão assiste aos redactores do Syllabus, condemnando <em>in\nlimine</em> todos esses compromissos com o Seculo. É, por parte delles e de seu\nponto de vista, uma altissima affirmação de lealdade e de fé.</p>",
+    "<p>Comprehende-se, portanto, quanto foi deleterio á pureza do Catholicismo no\nBrasil o influxo official, imbuido de gallicanismo e inflexivel em suas\ndescabidas exigencias regalistas. Foi a lucta de todos os dias, o conflicto\nperenne entre duas concepções antagonicas, em que a Egreja, desarmada, cedia á\nimposição do mais forte, mal resalvando os principios eternos de sua acção. O\ncaso iniquo da prisão dos bispos não foi sinão um accidente escandaloso nessa\nsequencia de choques entre Roma e o Brasil. O clero tornou-se um ramo do\nfunccionalismo publico. As determinações de ordem espiritual só chegavam aos\nministros do culto, incumbidos de as applicar, após a depuração pelos orgãos\nadministrativos prepostos á superintendencia governamental dos negocios\necclesiasticos. Dessa passagem, por vezes\nverdadeira filtração de actos que deveram escapar á analyse do poder temporal,\nnão raro saíam deturpadas, do ponto de vista dogmatico e disciplinar, as\ndeliberações da Curia.</p>",
+    "<p>A idéa fixa de constituir uma egreja nacional mutilara a vida conventual,\ncerceando-a em sua origem—pêla extincção do noviciado—e ferindo-a nos seus\nrecursos—pêlas leis de amortisação. Extinguia-se por tal forma o clero\nregular. Nos seminarios rareavam cada vez mais as vocações religiosas. Nas\nfreguesias, insuficientes quanto ao numero de fiéis, o parocho, desinteressado\nmuita vez de sua missão divina, como funccionario publico retribuido, ia\nalheiando de si a alma de suas ovelhas e nos seus ensinamentos transformava o\nestudo do catecismo em mero exercicio mnemonico formal, em vez de salutar\ninvestigação de essencia.</p>",
+    "<p>Era o amesquinhamento systematico. Sobrepunha-se o govêrno regalista do\nImperio á auctoridade com que, em assumptos de fé, devera falar a Egreja.</p>",
+    "<p>Como ficar sorpreso si, em circumstancias tão adversas, ia aos poucos\namortecendo o espirito apostolico de que deve estar inspirado todo pastor\nd'almas? O proprio ambiente social anesthesiava as virtudes heroicas daquelles\nque, com sacrificio da propria commodidade, iriam curar das alheias exigencias\neternas.</p>",
+    "<p>E eram consequencia damninha de tal situação as vacancias das sédes\nparochiaes, a invasão de clero famelico vindo de além-mar, pouco afeito ás\nnecessidades da alma brasileira, principalmente nas zonas pobres do país, nas\nquaes a deserção dos sacerdotes creara um estado de vago deismo, profundamente\nimpregnado de crenças e praticas fetichistas trazidas pêla escravidão negra.\nQue o digam, até hoje, os clerigos incumbidos das missões interiores!...</p>",
+    "<p>Cessou, como por encanto, tal desconforto, desde o momento em que,\nproclamada a Republica, se tornou lei um dos principios fundamentaes\npropugnados durante a propaganda: a inteira liberdade de cultos. Esse foi um\ndos inesqueciveis serviços politicos do Govêrno Provisorio.</p>",
+    "<p>Comprehendendo que, nos primeiros tempos do triumpho, a fôrça e o prestigio\ndos vencedores não encontrariam contraste, assentaram em solver definitivamente\nvarios problemas capitaes que vinham dividindo a Nação. Alguns, como a\nfederação das provincias e a secularisação de varios actos, dantes reservados\nás auctoridades religiosas, já eram triumphantes na\nopinião, e figuravam até no programma de um dos partidos monarchicos. Outros,\ncomo a plena liberdade de pensamento, embora menos divulgados, reuniam o\nassentimento de quasi todos os pensadores, em ambos os arraiaes da politica\nimperial. Permittiram os actos do Provisorio apressar o advento de soluções\npêlas quaes anseiava a grande maioria dos dirigentes, sem choques, sem\nprotestos, antes com o applauso de todos.</p>",
+    "<p>Várias eram, entretanto, as formas possiveis de applicação do preceito novo.\nSabiamente, ainda, o Govêrno escolheu a mais lata, a mais generosa, a mais\ndesprendida, a mais respeitosa dos escrupulos da immensa maioria dos catholicos\nbrasileiros.</p>",
+    "<p>E, ao publicar-se o decreto da separação, divulgada a forma por que seria\nentendido, pôde a Pastoral collectiva do Episcopado brasileiro saudá-lo como um\nacto de redempção da Egreja.</p>",
+    "<p>A Constituinte sanccionou e completou as medidas tomadas pêlo Govêrno\nrevolucionario: manteve a inteira liberdade de pensar e prohibiu quaesquer\nrelações de alliança ou dependencia entre o Estado e a Egreja, fundando assim o\nagnosticismo, que deve reinar nas espheras officiaes, agindo como orgãos da\ncollectividade.</p>",
+    "<p>Verificado que as estipulações do Estatuto de 24 de Fevereiro eram\napplicadas na letra e no espirito, teve inicio um progresso notavel na\norganisação religiosa do país. Incrementaram-se as missões acatholicas;\nabriram-se numerosos collegios regidos por discipulos desta ou daquella\nvariação protestante; erigiram-se templos e casas de oração em logares\nreconditos do sertão e nas capitaes; a propaganda continua, incessante, ampliou\nseu circulo de prédica, e não ha exaggero em affirmar que constituem um nucleo\nrespeitavel os fiéis dos credos divergentes do Catholicismo.</p>",
+    "<p>Egualmente notavel foi o impulso dado á grande massa de crentes da religião\ndominante. Nenhuma, quanto esta, soube valer-se das liberdades concedidas pêlo\nregimen que acabara de se instituir.</p>",
+    "<p>Abriu-se nova era para o clero regular. Repovoaram-se os cenobios: pelos\nnoviços, que se admittiram de novo, e pêla acceitação de frades naturalisados.\nOutras congregações fundaram casas no Brasil. Procurou-se, com segurança de\nvistas e alta intuição psychologica, estreitar o contacto entre os fiéis e seus\ndirectores, pêla multiplicação das parochias e pêla\ndivisão das dioceses demasiado extensas. Os ministros do culto, não sendo mais\npensionistas do Thesouro, foram obrigados, tanto pêla sua vocação, como pêlas\nexigencias de sua vida, a apertar os laços que os prendiam a seus fregueses,\nenobrecendo o influxo reciproco de ambos, custeiado o culto pelos seus\nreligionarios, mantido e elevado o prestigio do sacerdote pêla supremacia moral\nde sua missão e pêlo desassombro e abnegação com que a desempenhasse.</p>",
+    "<p>Mais tarde, si não desde já, se fará justiça ao grande progresso que tal\nmedida representa na elevação da vida interior do homem, na honestidade com que\na vida interior dirige e superintende aos actos da vida de relação.</p>",
+    "<p>Pouco tempo depois, começou em França a agitação de que provieram as leis\nsôbre as congregações, o rompimento da Concordata de 1801, os inventarios e as\nexpulsões <em>manu militari</em> dos que protestavam, ainda que pacificamente,\ncontra as usurpações do poder civil.</p>",
+    "<p>O Brasil foi um dos refugios dêsses exilados pêla intolerancia sectaria, e,\nem breve, casas de congregados dos dous sexos foram fundadas em pontos varios\ndo territorio nacional.</p>",
+    "<p>Ordens pura e exclusivamente contemplativas não se estabeleceram aqui.\nNumerosas foram as que se dedicaram á educação, especialmente no grau\nsecundario. Os trappistas crearam verdadeira escola agricola em Tremembé. Os\nbenedictinos mantiveram cursos primarios e secundarios frequentadissimos. Os\nsalesianos fundaram missões e especialisaram-se no ensino profissional e no\nensino secundario. Os lazaristas, velhos hospedes do Brasil, conservaram suas\nantigas casas. Os jesuitas continuaram em seus velhos collegios e installaram\nnovos sem o menor protesto.</p>",
+    "<p>Em toda a parte, notou-se o mesmo empenho de organisar a obra admiravel da\nconquista moral do país pêla educação, emprehendimento altissimo, que attesta a\nvivacidade, a pujança, a sinceridade da fé, motriz de tão alto escopo.</p>",
+    "<p>Mas esta immensa tarefa pedagogica nunca despertou a attenção dos governos\nrepublicanos, como devera ter acontecido, não para a reprimir ou perseguir, mas\npara a estudar e lhe seguir o exemplo, afim de dar com a escola leiga o\ncontrapêso necessario, indispensavel, mesmo, á escola confissional.</p>",
+    "<p>Inerte quanto ao desenvolvimento desta ultima, o Estado cuidava apenas de\nmanter e estreitar suas relações extra-officiaes com os representantes do\nculto. Em algumas circumscripções politicas, mal se velam os subsidios\nindirectos fornecidos a determinadas egrejas. Em outras, o acôrdo se manifesta\nno terreno partidario e politico, trazendo verdadeiras allianças. Era geral,\nportanto, o ambiente de concordia reinante entre o poder temporal civil e o\npoder espiritual ecclesiastico.</p>",
+    "<p>Neste meio, de paz e de collaboração sympathica, estalou a ordem impedindo o\ndesembarque dos jesuitas expulsos de Lisboa. Si bem as noticias de Portugal\ntenham sido, nestes ultimos tempos, de uma nebulosidade extranha, e seja\ndifficil conhecer a verdade entre tanta versão contradictoria, quiseram\napplicar a essa congregação o conceito de <em>moines ligueurs</em>, que os\nechos repetiam em França no periodo de lucta das leis Waldeck-Rousseau e\nCombes.</p>",
+    "<p>Mesmo si a accusação procedesse além-Atlantico, na vigencia de uma religião\nde Estado, como generalisá-la e acceitá-la no Brasil, com o regimen\nconfissional separatista, com relações mutuas inteiramente outras? Jesuitas ha\nna America portuguesa desde os primeiros annos da fundação da Ordem, e sem\nelles é inexplicavel nossa propria historia. Nunca impediram, e constantemente\nauxiliaram a marcha progressiva de nossa terra. E como olvidar tal passado, que\nnos põe em debito de gratidão para com a Companhia, a pretexto de ser um\nelemento de desordem, e ter uma politica obscurantista que nos levaria ao\nregresso social?</p>",
+    "<p>Investiguemos o caso.</p>",
+    "<p>Postos de lado exaggeros e inexactidões creados sôbre os jesuitas pêlo\ndesconhecimento de sua historia e pêla hostilidade, nem sempre escrupulosa, de\nseus desaffectos, tem sua pedagogia, tem seus methodos de ensino, seu escopo na\npreparação mental dos discipulos, que, já agora, fornecem a base mais segura\npara julgar de sua valia na collaboração prestada ao progresso de um país.</p>",
+    "<p>Não fôra a situação social que atravessamos, de plena transição entre um\npassado que se desfez e uma méta futura ainda desconhecida, e por certo a\nsolução do caso quedaria entregue ao livre debate, á concurrencia entre as\ndoutrinas que aspiram reger a universalidade das consciencias. Problema\nessencialmente espiritual, ao Estado ficaria vedado\nintervir no pleito. Em países de opinião publica forte, organisada, consciente,\ntal disputa é possivel, e não se justifica a intervenção do poder temporal no\ndominio das convicções.</p>",
+    "<p>Outra a feição do problema em países de meia-cultura, nos quaes o\ndesequilibrio ethnico, mantido e que convém por emquanto manter, pêlo affluxo\nde immigrantes, crea uma instabilidade mental facil de ser explorada; onde o\nanalphabetismo domina e as heranças de longo passado fetichista ainda se\nmanifestam nas crendices, polluindo a pureza do alto espiritualismo\nverdadeiramente religioso, enfraquecendo ou mesmo annullando a intensidade da\nvida interior.</p>",
+    "<p>Ahi, a missão do Estado é preparar a elevação progressiva do ensino popular,\naté o ponto em que, attingida a maioridade mental, possa ficar entregue ao\nlivre confronto das confissões o preparo espiritual das novas gerações.</p>",
+    "<p>Dêsse dever decorre a obrigação moral por parte do Estado de não esmagar\ncrença alguma, de assegurar a todos o ambiente de paz e da tolerancia a que tem\ndireito. Ao mesmo tempo, a deficiencia intrinseca do meio onde a competição vae\nexercer-se; a differença de elementos de vida dos varios credos; a longa posse\nexclusiva do Catholicismo e sua preponderancia esmagadora na massa nacional\naconselham aos espiritos reflectidos a não dar a protecção indirecta, que\nconsistiria em entregar a lucta pêlo predominio a adversarios, nús e\ndesarmados, uns, contra outro, munido de todos os apetrechos forjados na\nmultisecular situação privilegiada de que gosou.</p>",
+    "<p>O meio unico de resguardar a solução definitiva do problema espiritual é o\nensino provisoriamente entregue ao Estado com o correctivo da concurrencia\ncrescente por parte das instituições, religiosas ou leigas, analogas ás\nofficiaes, mas com a differença essencial seguinte: o Estado ministrando um\nensino rigorosamente agnostico, as escolas livres seguindo sua orientação\npropria, acautelada apenas do Codigo Penal. E no caso de, ainda em periodo de\ntransição, se exigir uma prova publica de habilitação, seja esta dada\npublicamente, sem indagar da proveniencia dos candidatos, perante o mesmo jury\navaliador dos meritos.</p>",
+    "<p>Não se conseguiria tal resultado, si, desde já, fosse enfraquecida a\nintervenção official nos varios graus do ensino, e, principalmente, no primario\ne no secundario. Dahi resultaria o predominio\ndos mais bem apparelhados no momento actual, as escolas inspiradas nos\nconceitos pedagogicos da Companhia. E isto, do ponto de vista social, seria\nfranco regresso a periodo de intolerancia e de desrespeito ás crenças alheias,\nregresso que se não poderia hoje em dia admittir. Nem ha neste asserto a menor\nsombra de injuria: é a consequencia honesta e inevitavel de toda convicção\nprofunda e exclusiva, e, por isso mesmo, operante.</p>",
+    "<p>É, pois, do ponto de vista do ensino, e dêste tão somente, que cabe apreciar\no influxo da Sociedade de Jesus, examinar seus methodos e seu alvo, em\nconfronto com os conceitos modernos sôbre a educação, com as normas de\nliberdade espiritual instituidas pêlo direito constitucional de nossa épocha.\n</p>",
+    "<p>Cumpre ainda comparar a mentalidade oriunda das escolas leigas com a que se\nforma nas escolas confissionaes, especialmente as da Companhia.</p>",
+    "<p>Finalmente, é mister investigar si se acham em presença systemas\nantagonicos, si o conflicto eventual se pode evitar.</p>",
+    "<h2> <span id=\"s13\">IV<br/>\n<em>Sobrevivencia das tradições do regimen imperial.</em><br/>\n<em>Agnosticismo da Constituição republicana</em></span></h2>",
+    "<p>Limitando o exame aos orgãos incumbidos de executar a lei e dar realidade\ntangivel a seu pensamento, talvez se possa sem pessimismo tornar patente que a\ncomprehensão official do problema do ensino por muito tempo se resumiu: no grau\nprimario, em vulgarisar a leitura, a escripta e os rudimentos de arithmetica;\nno grau secundario, abandonar o curso de humanidades á concurrencia privada,\nmodelada por poucos institutos officiaes; no grau superior, onde predominam os\nestabelecimentos officiaes, acceitar a collaboração da iniciativa individual.\nNesses dous ultimos estadios, a admissão nas escolas só se regula pêlas\nfacilidades financeiras dos paes; não é absolutamente uma como que promoção\nseleccionada dos melhores elementos revelados nas escolas primarias.</p>",
+    "<p>Forma-se, dest'arte, nos niveis superiores, uma aristocracia culta, fundada\nna riqueza mais do que no talento. As proprias excepções confirmam o asserto, e\nprovam quanto o systema fere os principios basicos de uma sociedade\nverdadeiramente democratica.</p>",
+    "<p>Claro que existem numerosas excepções nesse modo de encarar o problema, e os\nesforços feitos em S. Paulo, com grande exito, no Rio, e em alguns outros\nEstados, bem mostram que o assumpto preoccupa os governos e lhes inspira\nprogressos paulatinos, si bem que, infelizmente, por demais desconnexos.</p>",
+    "<p>No circulo dos pensadores, dos sociologos, dos theoristas em geral, tal\nconceito, fundamente erroneo, não encontra guarida; mas á formal condemnação\nintellectual não se segue a repulsa pratica ou a instituição de processos\npedagogicos mais acordes com as normas hoje geralmente preconisadas para formar\na mentalidade da juventude. E, nesses termos, continua a predominar o habito\nrotineiro das administrações publicas, não raro mal\npreparadas para a comprehensão integral do delicado problema e para a direcção\ndos meios de prover ás exigencias indeclinaveis da cultura progressiva da\nmocidade, que se resumem no indispensavel advento de uma educação\nfundamentalmente nacional, no que tem de mais alto.</p>",
+    "<p>E, entretanto, encontram certa justificativa ou, antes, certa explicação\npara a sua norma de agir os mantenedores de um ideal pedagogico que, rapido,\nlevaria á estagnação mental e social os educandos, a sociedade de amanhã,\nportanto.</p>",
+    "<p>A inercia perpetuou regras, talvez comprehensiveis no regimen monarchico de\nreligião official, mas inteiramente descabidas no regimen separatista\ninaugurado pêla Republica.</p>",
+    "<p>Ao proclamar-se esta, nenhuma doutrina lograva acceitação universal nos\narraiaes dos vencedores. Talvez, mesmo, poucos dos novos governantes tivessem\ncogitado do novo aspecto da questão educacional, uma vez firmada a liberdade de\npensamento, e se julgassem aptos a solver um dos problemas mais arduos da\npsychologia humana, formar homens de bem, obedientes ás regras da moral, sem\nferir o agnosticismo que o Estado devia honestamente respeitar, por honra\npropria e para dar livre expansão ás confissões religiosas.</p>",
+    "<p>Benjamin Constant, espirito afeito ás altas indagações moraes, sentiu o\nvacuo deixado pêla abolição da disciplina confissional no que ella pudesse ter\ntido de activo, de creador na mente das creanças, embora não houvesse a Egreja\ncatholica dominante sufficientemente exercido sua acção neste rumo, talvez\nembalada pêla falsa certeza da perennidade de uma situação privilegiada, a que\no progresso do Brasil veio pôr termo, equiparando perante o Estado leigo os\ncredos divergentes.</p>",
+    "<p>A fundação das cathedras de moral nos institutos de ensino superior obedeceu\na essa preoccupação.</p>",
+    "<p>Fortemente combatida, sua creação pouca vida teve, e deveria resultar\nephemera como aconteceu, pois á disciplina visada cumpriria tomar conta da\ncreança no periodo em que se formam sentimentos, idéas, habitos, afim de\nconstituir aos poucos o ambiente em que viesse a mover-se o homem, crear o\ncomplexo de regras, com sancções interiores, directoras de sua vida.</p>",
+    "<p>Na escola primaria—como disciplina despertada no animo infantil, mais do\nque preleccionada—; nas escolas normaes—como estudo theorico e pratico,\ncollimando fins pedagogicos—; nas escolas de philosophia—sciencia investigada\nem um conjuncto de altas indagações mentaes—; em todos esses institutos, a\nmoral se achava em seu logar proprio, ora ministrando regras de vida, ora\napurada em analyse e aulas dos docentes.</p>",
+    "<p>Mas em cursos profissionaes, no sentido estricto da palavra, escolas de\nengenharia, de medicina, de arte militar, a cadeira de moral sairia menos util,\npor encontrar o ambiente moral do alumno já formado na edade de entrar para\ntaes estabelecimentos, por destoar do genero peculiar de raciocinio proprio ás\nespecialisações, por visar pontos de detalhe, e não o complexo das noções\nbasilares da existencia, entre as quaes a moral deve figurar.</p>",
+    "<p>O combate contra o plano de Benjamin Constant, embora alvejasse o ensino\nsuperior, repercutiu nos graus inferiores. Nada se fez para preencher na escola\nprimaria, onde se formaria a <em>psyche</em> commum dos brasileiros, a tarefa\nde suscitar sentimentos communs, aspirações generalisadas, esforços de\nprogresso interior ininterrupto, gravitação incessante para o bem, missão que,\nem regimen unitario, caberia á Egreja, e que, na vigencia da liberdade de\npensamento, deveria recair sôbre o professor elementar, fôrça insubstituivel\npara a formação dos laços unionaes decorrentes da communhão de ideal, de\naspirações e de processos.</p>",
+    "<p>A estagnação foi facilitada pêlo elemento politico, que, receando augmentar\no acervo de difficuldades da phase inicial da Republica, manteve com o maior\nzêlo o pessoal director de todos os serviços. Permanecendo inalteradas as\nauctoridades superiores prepostas ao ensino, triumphou o predominio quasi\ninvencivel da rotina e dos habitos burocraticos, que dão tanto peso ás opiniões\npeculiares, aos meios administrativos sôbre quantas iniciativas buscam innovar,\nisto é perturbar habitos adquiridos, exigir novos esforços materiaes e mentaes,\nviolar a placidez da applicação, quasi mecanica, de leis e regulamentos aos\ncasos occurentes, pouco variaveis e já estudados uma vez por todas.</p>",
+    "<p>A hostilidade da entrosagem administrativa ao esfôrço novo, despertado pêlo\nproblema educacional, que se vinha impor á solução\ndos governantes, tinha como collaboradora a norma legada pêlo Imperio em\nmateria de ensino. Como extranhar que, fortes pêla tradição que representavam,\npêlo manuseio das leis que applicavam, as auctoridades literarias tivessem\nconseguido manter a orientação anterior á quéda do antigo regimen? Por outro\nlado, como levar-lhes a mal desconhecerem um problema novo, que os proprios\ntriumphadores mal lobrigavam, e que, ainda insolvido hoje, constitue um labéo\npara as instituições republicanas de nosso país?!... Era natural, pois, se\nmantivesse ao mecanismo antigo o mesmo funccionamento, já inadequado aos\nphenomenos posteriores.</p>",
+    "<p>Como attenuante, pode ser allegado o analphabetismo geral do sertão. As\nestatisticas offerecem base pouca segura, por não estarem assimiladas, por sua\nnotoria deficiencia. Qualquer algarismo que se cite, vem, portanto, viciado\ndesde a origem.</p>",
+    "<p>Seria optimismo, em todo caso, acreditar superior a 20% o numero dos que\nsabem ler e escrever. Em taes condições, pouco valeria incitar as almas a vôos\nmais altos, quando chumbadas inseparavelmente ao solo pêla ignorancia absoluta.\nMelhor e mais util seria, de resultados immediatos e mais efficazes, dar a taes\nespiritos adormecidos o impulso inicial da instrucção rudimentar.</p>",
+    "<p>Ficaria perdido todo esfôrço gasto em tentativas de sublimar intelligencias,\namodorradas na treva do abandono mental secular. Das proprias disciplinas\nensinadas na escola, quantas se gravariam permanentemente nos cerebros incultos\nde taes desvalidos intellectuaes, e quantos exemplos ainda hoje se citariam de\nregresso ao desconhecimento primitivo?</p>",
+    "<p>As difficuldades immensas offerecidas pêla ausencia de meios de communicação\nvinham complicar o caso. Admittido se tivesse formado uma doutrina pedagogica,\ngeralmente acceita, de nivel mais alto do que a craveira adoptada até então, si\ncontinuassem os professores os mesmos, o unico meio de os iniciar em sua nova\ntarefa seria a inspecção amiudada das escolas, o contacto intimo com\nfunccionarios convenientemente preparados, que ministrassem os elementos do\nprogramma preconisado, lhes guiassem os passos vacillantes na nova rota,\nabrissem horizontes novos no campo da educação infantil. A vinda por turmas dos\nprofessores ruraes á séde da circumscripção literaria, ou á capital do Estado,\nlhes daria o viatico indispensavel á estrada que se\nlhes apontava para o desempenho de suas funcções. Remedios faceis em zonas\nprovidas de meios rapidos de locomoção, cortadas de vias-ferreas, ou em centros\npopulosos.</p>",
+    "<p>Mas essas eram excepções, relativamente muito raras, no vasto territorio\nnacional, ainda hoje, vinte annos depois, com menos de 22.000 kilometros de\nestradas de ferro para seus 8 1/2 milhões de kilometros quadrados de\nsuperfície, sem estradas de rodagem, dignas do nome, tendo apenas os máos\ntrilhos abertos nas serranias e nos chapadões pêlas tropas sertanejas e pêlo\ntradicional carro de bois. É preciso não ter viajado o interior do Brasil, não\nter visto escolas, tristes casebres sem soalho nem forro, destituidas de tudo\nquanto hoje se exige para a mais modesta habitação, quanto mais para uma\nescola; não ter percorrido as distancias immensas de freguesia a freguesia, e\ndellas aos pontos centraes, onde se poderiam haurir recursos, intellectuaes e\nmateriaes; é preciso o desconhecimento do meio, para acreditar na possibilidade\nde generalisar taes reformas e melhoramentos por occasião da quéda da\nMonarchia.</p>",
+    "<p>O sertão as inutilisaria sem lucta, por simples inercia.</p>",
+    "<p>E ainda para que tal reorganisação se pudesse dar, fôra mister houvesse uma\nnorma a propagar, uma nova doutrina a evangelisar, um novo codigo pedagogico a\npôr em effectividade. Nenhuma dessas condições iniciaes existia.</p>",
+    "<p>O escopo das auctoridades literarias não variara, e os methodos rotineiros\ncontinuavam em plena voga. Nenhuma esperança, pois, desabrochava quanto á\nformação de uma camada professoral, com ideaes mais altos, mais proximos do\nalvo de todos os esforços no ensino. E quanto ao elemento antigo, o corpo de\ndocentes ruraes, raras eram as excepções ás quaes se pudesse pedir a méra\ntentativa de comprehender que, em pedagogia, alguma cousa ha acima da cartilha\nde A. B. C., decorada nas aulas e cantada cadenciadamente pêlas creanças, os\nclassicos exercicios graphicos dos pauzinhos, debuxados a principio e copiados\na mão livre mais tarde, como preliminar aos segredos da escripta corrida e do\nbastardinho, as quatro operações fundamentaes da arithmetica.</p>",
+    "<p>Uma renovação do ensino primario importava, pois, na renovação do\nprofessorado, na creação de um corpo docente imbuido do novo credo e de suas\npraticas, na constituição de um escol que pudesse e\nsoubesse contribuir para o preparo intellectual dos professores das escolas\nnormaes, na reforma destas e no exito de uma escola normal primaria superior,\nda qual saissem os professores das escolas normaes communs, os inspectores do\nensino primario, as auctoridades literarias, em summa.</p>",
+    "<p>Nada disso existia. E como conspirassem contra tal revolução do ensino (o\ntermo não é excessivo) as commodidades da rotina, as asperezas do meio, a\nausencia de um novo codigo pedagogico, a deficiencia do elemento docente, como\ntaes fôssem os obices ao esfôrço salvador, de nada se cuidou. Continuou a\npratica antiga a amadornar os cerebros, impedindo o surto mental da mocidade.\nUm que outro pensador, consciente da gravidade do problema, procurava, por si,\ndar as soluções que o caso comportasse, com a evidente inferioridade\nsystematica do desequilibrio caracteristico do autodidacta.</p>",
+    "<p>E, entretanto, o agnosticismo do Estado estava impondo o abandono do\ncarreiro antigo e a escolha de nova trilha para a obra escolar republicana.</p>",
+    "<p>Ao envés de uma religião official, quisera a Republica dar egual tratamento\na todas as confissões, e para isto separara das provincias da fé a orbita das\nacções humanas, na qual a razão é conselheira unica, e neste terreno\nestabelecera sua competencia e actividade, vedado o intervir na elaboração das\nconvicções espiritualistas.</p>",
+    "<p>Certo, a palavra «razão» deve ser interpretada <em>latissimo sensu</em>,\nabrangendo a intelligencia, a consciencia, o sentimento, a successão verificada\ndos factos. Ainda assim, deixa larga zona intacta, na qual somente a crença\npode imperar. Como observa Renouvier<a id=\"s14\" href=\"#s18\"><sup>[2]</sup></a>, por maiores sejam os esforços officiaes no\nsentido de augmentar o valor instructivo e educativo do ensino, é fôrça\nreconhecer não haver uma doutrina leiga capaz de preencher o vacuo moral dos\nespiritos e dos corações. Dahi a falta de coordenação; a como que incoherencia\ndos principios formulados pala razão pura; os conflictos continuos entre o\ninteresse immediato e os reclamos de um ideal superior; a imposição do util\nprevalecendo muita vez sôbre a exigencia do bem. Dahi, ainda, a observação tão\nfunda do mesmo philosopho: «De dia para dia\naugmenta a convicção de que a instrucção, instrumento do raciocinio, não é o\nque constitue ou o que realmente informa a razão, menos ainda o que gera os\nsentimentos motores do coração humano. Nega-se que os conhecimentos\nscientificos possam jamais supplementar as crenças moraes ou destrui-las».</p>",
+    "<p>De facto, para o sentimento se devem dirigir todos os esforços educativos,\npois esse é o motor principal das acções humanas.</p>",
+    "<p>Por isso, ao cessar o ensino religioso, houve em realidade uma diminuição no\nvalor dos processos pedagogicos, onde tal ensino fôra feito segundo o espirito\ndos evangelhos, sem se ater á letra arida do catecismo. Falava o expositor em\nnome de um dogma revelado, traduzindo a Verdade Eterna, com a auctoridade do\nInfinito Poder e da Suprema Bondade. Sempre que tal orientação foi seguida, e\nsem analysar as premissas em que se fundava, a educação do sentimento se\nrevelava mais intensa, reagindo com mais vigor na vida interior de que decorre\na actividade externa do homem.</p>",
+    "<p>Essa não foi, porém, e por mal nosso, a regra mais geralmente adoptada, que\nreduzira a explanação da doutrina, na maior parte dos casos, a méro exercicio\nmnemonico. Era obvia a inviabilidade da semente, já morta, lançada no cerebro\ninfantil.</p>",
+    "<p>Que o não fôsse, entretanto, e, ainda assim, como poderia o Estado\nprender-se na auctoridade de um dogma, sem desrespeitar outros credos\nigualmente dignos de reverencia? E como, por tal forma, manifestar sua\npreferencia em circulo de actividade vedado á sua intervenção normal, e no qual\nera claramente incompetente? A solução unica possivel e acceitavel seria: nas\nregras de viver que fatalmente teria de pregar aos educandos, pêlo exemplo,\npêla palavra, pelos actos, adoptar como norma ensinar o melhor de quanto se\npensa, diz ou fez, com espirito eclectico, sem exclusivismo em suas conclusões.\nPara isso, agir sôbre todos os moveis incitadores da acção: o dever, a honra,\nos sentimentos affectivos, o interesse bem entendido, o amor-proprio, o receio\nda critica dos homens de bem, as noções de um ideal mais nobre.</p>",
+    "<p>Para dar a taes lições o pêso, a auctoridade e o poder persuasivo de que\ntanto hão mistér, varios obices teriam de superar.\n</p>",
+    "<p>Insufficiente experiencia psychologica, porque a materia a preleccionar é de\ndata recente; ainda sem a auréola que o tempo sóe dar ás verdades longamente\nouvidas e transmittidas; porque o assumpto inquirido, a moral, é por demais\nvasto, evolutivo e contingente.</p>",
+    "<p>Resistencia intrinseca á divulgação, porque o modo de a fazer, de docente a\ndiscipulo, não obedece a um methodo já scientificamente preciso, por falta de\nauctoridade decorrente da escassez de pontos de referencia verificados; da\nvariabilidade dos conceitos; dos conflictos essenciaes, conforme o ponto de\nvista adoptado; das controversias originadas na subordinação acceita para os\nconceitos elementares.</p>",
+    "<p>Fraqueza dos professores, notadamente nos países catholicos, porque a longa\nseparação do dominio temporal do dominio espiritual mantida pêla Egreja nas\ncousas da consciencia, mal preparara os representantes do primeiro a tratarem\nde assumptos que dizem respeito directamente á formação psychica da creança.\nDahi a inferioridade da prédica da escola.</p>",
+    "<p>Falta de unidade, por se tratar do problema do <em>eu</em> analysado\nexperimentalmente pelo proprio interessado, sujeito, pois, á multiplice causa\nde erro da observação imperfeita, da parcialidade do observador, dos conflictos\ninteriores entre a conveniencia e o ideal; falta, em resumo, do nexo capaz de\nequiparar-se ao forte liame que une, prende e enfeixa em um todo unico o\nconjuncto de preceitos oriundos da revelação, no ensino sacerdotal.</p>",
+    "<p>Raridade dos professores, dignos dêsse nome, aptos a fazerem do desempenho\nde sua missão um verdadeiro trato de almas, depurando, aos poucos e com amor,\nda ganga que os envolve os elementos sãos e brilhantes, que se encontram na\nmente infantil; educadores proprios a formar almas vivas e palpitantes e não\nméras cópias de um typo official, exemplar fundido por decreto.</p>",
+    "<p>Coefficientes peculiares á infancia: inattenção e incapacidade de se\nconcentrar ante o interesse despertado por phenomenos externos; frivolidade;\nleviandade de pensamento; esquivança a questões mais arduas, mais sêccas, de\naspecto menos sorridente.</p>",
+    "<p>Certo, o preparo da sociedade leiga para dirigir a formação das consciencias\nmuito deixa a desejar. Consequencia do tradicional\nexclusivismo com que o Catholicismo dominava esta provincia, vedando aos leigos\nintervir nas cousas da alma, ainda perturbado e aggravado pêla crise profunda\nreinante em todos os cerebros quanto ás crenças em geral, aos proprios\nelementos alicerçaes da sociedade, ás mesmas bases da vida humana no que ella\nse distingue dos animaes.</p>",
+    "<p>E é necessario esforço immenso para, gradativamente, ir constituindo o corpo\nde observações, o conjuncto de noções, os principios de sã relatividade, as\nordens imperativas do ideal superior, que deve ministrar essa regra de vida,\ninterna e externa, que é a moral.</p>",
+    "<p>Acima de tudo, o ensino não pode nem deve ser questão de palavras,\ngymnastica verbal onde a memoria tenha o unico papel.</p>",
+    "<p>Quer-se que taes ensinamentos não sejam somente retidos pêlo cerebro, mas\nlhe penetrem a substancia, até se tornarem estados permanentes da consciencia;\nmais até, que valham por principios activos, formem o ambiente do individuo, e\npresidam á elaboração obscura de todos os actos humanos, feitas assim taes\nnormas o coordenador e o inspirador das causas motrizes ultimas do coração,\ndest'arte fortalecidas e disciplinadas.</p>",
+    "<p>Por que forma obter taes resultados, entretanto, sinão pêla pratica e pêla\nexposição diuturna das regras correspondentes, até que a repetição do gesto\ncree o habito, e este se incorpore na consciencia juvenil como relação normal e\nsã? Bastaria tal ponderação para justificar o ensino leigo da moral, sem\npreconceitos, sem pretenções a invadir os páramos da fé revelada, antes\ncollaborador natural e efficaz do ensino religioso, como <em>substratum</em>\ncommum a todos os credos, e, ainda no sentido philosophico do termo, por\nestabelecer a unidade entre a regra, o dogma, os sentimentos e os actos.</p>",
+    "<p>Mas, para ahi chegar, que thesouros de paciencia, de bondade, de intuição\nsuperior será preciso prodigalisar!... Que situação extraordinaria ahi se crea\npara o Mestre, quanto se exige delle para o collocar, quando não em\ncontraposição, em confronto com o Sacerdote que até hoje monopolisou tal\ndisciplina nos países catholicos! E só por êste preço, entretanto, poderá o\nensino leigo ser uma sorgente de vida. É, pois, pela cultura intellectual,\nintensivamente feita, que as idéas novas corrigirão, depurarão ou levarão cada\nvez mais alto os conceitos anteriores á conquista\ndas normas essenciaes da actividade espiritual e, como consequencia, da\nactividade que nos fere os sentidos. Pêla sublimação da vida interior, virão a\ncrescente dignidade, elevação e utilidade social da vida exterior.</p>",
+    "<p>Entregar-se a seu sacerdocio com dedicação absoluta; dar a propria alma ás\ncreanças que educa; penetrar-lhes a alma e deixar-se penetrar pêla mentalidade\ninfantil, tal o conjuncto de condições que devem presidir á obra do professor,\nque queira mostrar-se á altura de tão melindrosa e nobre incumbencia.\nFelizmente os ha, e a elles se deve, em todos os países, o que já hoje se pode\nconsiderar firmado nos dominios do ensino da moral.</p>",
+    "<p>Assim, conseguiram pôr em relevo, de modo a crear estados mentaes\npermanentes, militantes por vezes, certas noções basilares sôbre a justiça, o\ndireito e dever social, a dignidade essencial e suprema do homem e seu destino\nmoral.</p>",
+    "<p>Souberam mostrar que elle é chamado a construir livremente sua propria\nsorte, para isso normalisando e dando regras ao chaos interior das tendencias\ndesencontradas, dos impulsos cegos, dos instinctos obscuros e das nobres\naspirações generosas; ou ainda, citando sempre o egregio Pécaut, extrahindo do\nindividuo apparente e natural o homem verdadeiro e occulto, unico digno dêsse\nnome augusto, e fim de todos os esforços educativos, egualmente distanciado do\ndeterminismo absoluto e do naturalismo sceptico e indulgente de Montaigne.</p>",
+    "<p>Foi-lhes dado expor convincentemente que a regra moral é secular, opposta ao\nascetismo, curando da sanidade da alma de forma a penetrar, como espirito, a\nmateria da vida, exalçando-a sôbre a animalidade.</p>",
+    "<p>A elles, ainda, se deve o alto predominio dado hoje em dia ás noções de\nresponsabilidade pessoal e de solidariedade fraterna de todos os homens, que\ntornam interdependentes todos os seres, no progresso como na decadencia, na\nascensão para a luz como no mergulhar em trevas, e que fazem menos arduas as\ntentativas collectivas, visando fins eternos, mau grado o estreito ambito das\nexistencias individuaes.</p>",
+    "<p>Graças a taes educadores pôde o ensino nortear-se por um ideal sito no\nfuturo, abrindo illimitado campo ás esperanças humanas, ao envés do rumo\nseguido na direcção ecclesiastica do espirito da\nmocidade, direcção que proclama a perfeição suprema o passado, devendo, pois, a\neducação ser um longo esforço para um alvo circumscripto.</p>",
+    "<p>É sempre devido a esses excellentes obreiros, philosophos, homens de Estado\ne docentes, que pôde o conceito moderno do ensino elevar-se acima da simples\nquestão de execução de programmas didacticos, e valer mais pêlo espirito, pêla\nalma que o impregna e vivifica, do que pêlo cuidado e esmiuçado das disciplinas\ntransmittidas.</p>",
+    "<p>Em nossas sociedades progressivamente democraticas, o suffragio universal\nimpunha, correlatamente, a instrucção primaria universal, gratuita, portanto.\nDahi a ineluctavel necessidade do ensino normal e leigo da moral, como remedio\nunico para respeitar todos os cultos.</p>",
+    "<p>Já representaria grande progresso obter que todos pudessem conhecer, de modo\na utilisá-las, as materias preleccionadas na escola primaria. Seria ainda\ninsufficiente, entretanto, si, pêla ausencia de um nexo central coordenador,\ntodas as disciplinas não viessem concorrer, além do serviço prestado\nparticularmente ao individuo, para a evolução ascensional do homem, pêla altura\ncada vez maior que alcançam dominar no mundo da ethica. Esse, o intuito da\nescola primaria: preparar uma democracia intelligente, justa, e fraternal,\nunida por uma cultura commum, guiada por sentimentos progressistas communs,\nessencialmente unos, extremes de intolerancia ou de sectarismo. O sentimento da\ndignidade unido ao da responsabilidade moral, dentro em pouco fariam da\nmultidão anonyma, inconsciente e impulsiva, um povo capaz de inquirir, de\nanalysar, de escolher, de se governar.</p>",
+    "<p>É sempre a bella phrase lembrada por Pécaut: «pêla alma da escola, ir ao\nencontro da propria alma do país». Dessa forma se constituirá em todos os graus\nda hierarchia social uma escol de caracteres fortes, de espiritos sãos, capazes\nde iniciativas, de governar a si proprios e de preparar as soluções para os\nproblemas novos que surgem todos os dias.</p>",
+    "<p>Trata-se, portanto, de descobrir as caracteristicas individuaes, onde\nexistam, de favorecer as iniciativas, de animar o esfôrço singular, de promover\na cultura intensiva da originalidade digna, de\nprocurar na maxima diversidade de manifestações servir a unidade de rumo\ncollectivo, de fazer convergir para o bem do país o labor intellectual e moral\nde seus filhos.</p>",
+    "<p>É, portanto, a educação nacional que a escola leiga, em todos os seus graus,\nprocura instituir.</p>",
+    "<h2> <span id=\"s15\">V<br/>\n<em>Missão do Estado</em></span></h2>",
+    "<p>E foi a educação nacional o fundamento do legislador constituinte ao\nestabelecer a laicidade em todos os institutos de ensino publicos.</p>",
+    "<p>Mais do que a qualquer outro, ao grau primario interessava sobremodo a regra\nconstitucional, por se applicar á generalidade dos jovens brasileiros, emquanto\nsomente um numero limitado cursaria escolas secundarias e superiores.</p>",
+    "<p>Nestas, o systema de aquilatar o preparo do alumno, pelos exames publicos\nperante commissões especiaes, exigia confronto de doutrinas, cotêjo de\nopiniões, que obrigava a fugir do exclusivismo confissional. Das proprias\nmaterias dos cursos, muitas obrigavam por sua natureza a raciocinar mediante\nprocessos estrictamente logicos, fortalecendo assim o poder de analyse do\neducando.</p>",
+    "<p>A edade era outro coefficiente favoravel á eclosão de processos mentaes\nsãos, pois o cerebro do adulto já viria com o cunho da escola primaria e com\nmais facilidade para julgar por si.</p>",
+    "<p>Finalmente, a escolha dêste ou daquelle methodo de ensino, orientado por\nessa ou aquella philosophia, racionalista ou espiritualista, puramente\nirreligiosa ou christã em sua essencia, a escolha seria revelação das crenças e\nobra do livre arbitrio do interessado, e, em nome da liberdade de pensamento,\ninaccessivel como tal á intervenção externa, em todo Estado sincera e\nhonestamente agnostico.</p>",
+    "<p>Socialmente, o lado interessante e grave da questão é que neste meio culto\nse recrutam os directores da evolução do país, e na direcção se reflecte o\nfeitio especial da mentalidade formada nas diversas escolas.</p>",
+    "<p>Por isso mesmo, das confissões militantes, animadas de espirito de\nproselytismo, as mais ardentes visam exactamente o chamado ensino secundario e o ensino superior para ahi assentarem sua\ntenda de combate ao que coherentemente apontam como êrro e germen mortal para a\nsociedade, de acôrdo com o dogma que lhes motiva a fé.</p>",
+    "<p>Este aspecto cumpre observado pelos homens de Estado, afim de saberem a\nnorma mais acertada de agir em bem dos interesses collectivos, respeitando\ntodos os credos, e, para isso, impedindo o advento de situações que permitiam\nser violado o principio essencial—a liberdade de pensar.</p>",
+    "<p>Para dar ás noções que diffunde a auctoridade indiscutivel da verdade\nprovada, a escola moderna limita-se a ensinar segundo a razão.</p>",
+    "<p>Seria o sensualismo, inexoravel e duro, si lhe não viesse attenuar a crueza\ndos contornos a moral com seus vôos para as mais altas regiões do altruismo. Em\ntodo caso, as exigencias intrinsecas do roteiro, adoptado pêlo Estado para sua\nobra escolar, impõem o agnosticismo como regra, afim de dar o cunho das\nchamadas verdades scientificas ás affirmações feitas nos institutos docentes. É\no reconhecimento publico de que são inaccessiveis á razão humana os debates e\nindagações sôbre as causas primeiras, que somente as relações e nunca o\nabsoluto se tornam sensiveis.</p>",
+    "<p>Mas, por mais que se tente limitar a analyse ao verificavel e demonstravel,\né innata a tendencia do espirito a ir além. Bastaria para justificá-lo a\nangustia das eternas interrogações sôbre o porquê da vida, sôbre o cosmos, o\nlogar do homem na natureza, a finalidade de seu destino. Abrir os olhos, já é\nver-se assediado pêlo mysterio. E, embora se proclame a inutilidade da\ncogitação sôbre o incognoscivel, não ha cerebro que se detenha perante o enigma\nperpetuo que domina a existencia e hesite em transpor o limiar da região\ndefesa.</p>",
+    "<p>Ninguem se satisfaz com uma simples negativa, tão metaphysica e expressão de\narbitrariedade mental como a affirmativa contraria.</p>",
+    "<p>A temporalidade da missão do Estado não lhe permitte ir além de seu papel de\nmantenedor da ordem, dispensador de justiça e despertador de energias.</p>",
+    "<p>Cabe-lhe instituir mais equitativa distribuição das vantagens da vida\ncollectiva; dar felicidade commum a todos os homens; repartir imparcialmente os\nencargos; promover, finalmente, a verdadeira egualdade e a fraternidade humana,\nfazendo desapparecer a injustissima e feroz\ndistincção vigente de classes, privilegiadas pêla artificial repartição das\nriquezas e das commodidades, materiaes e espirituaes, que as acompanham; manter\no ambiente de liberdade absoluta. Taes incumbencias, porém, por mais que se\ninspirem no altruismo, na moral mais pura e elevada, movem-se no circulo das\nacções terrenas, das verdades demonstraveis, das conveniencias bem entendidas,\ndas exigencias de um idealismo tangivel e relativo. Muito longe estão do mundo\nreservado á fé, que as confissões porfiam por conquistar.</p>",
+    "<p>A falta de competencia do Estado é, portanto, evidente, e para intervir em\nassumptos de fé teria de sair dos limites de sua tarefa e exercer um acto de\nfôrça, escolhendo sem criterio proprio uma doutrina entre as varias theses em\npresença. Si, individualmente, um homem pode exercer esse direito, genuinamente\npessoal, que auctoridade para proceder por forma egual assistiria ao Estado,\nrepresentante de um conjuncto de opiniões, desencontradas nesse terreno, e que\nsó se podem manter unidas em associação cohesa, eliminadas as causas de\ndissidio e, entre estas, a que mais avulta, o credo espiritualista?</p>",
+    "<p>A natureza das cousas, portanto; a divergencia das confissões contendoras; a\nmesma reverencia merecida por ellas, indistinctamente; os conflictos e\nviolencias possiveis contra as demais, decorrentes da supremacia\nartificialmente creada para uma dellas; esse complexo de considerações, já\nsanccionadas pelos annaes das guerras de religião e pêlas controversias dos\ntempos modernos, proporcionou o triumpho mais completo do espirito relativo: a\ninstituição da liberdade de crenças, afastadas todas da tutella official,\nvivendo e prosperando de acôrdo com suas virtudes intrinsecas, com sua\nfaculdade de satisfazer ás aspirações ansiosas das almas na sua sêde do Bem, da\nJustiça e da Felicidade.</p>",
+    "<p>Sendo o agnosticismo do Estado uma das maiores conquistas do espirito\nliberal, merece estudado com particular interesse tudo quanto possa perturbar a\nposse em que já se acha a sociedade de tão alto bem.</p>",
+    "<p>Entre os factores de maior importancia na constituição do ambiente em que\ntaes problemas se discutem e solvem, está seguramente o ensino.</p>",
+    "<p>Poderá sobrevir algum conflicto entre os elementos sociaes formados na\nescola confissional e os que saírem da escola leiga, conflicto em que possa\nperigar o principio superior da liberdade de pensamento?</p>",
+    "<p>Cumpre preliminarmente notar que não é esta uma questão a solver pêla\nmaioria de pareceres: um divergente, que exista entre milhões de\ncorreligionarios, terá tanto direito a ser respeitado em sua crença quanto os\nmembros da seita dominante. Examinemos, pois, a orientação educadora, de\nconfronto com as exigencias dos principaes grupos religiosos, e tambem com\naquellas dos partidarios da negação pura e simples, quasi sempre\nsystematicamente hostil, de toda actividade supra-sensivel.</p>",
+    "<p>Não insistamos sôbre esta ultima. Exemplos recentes provaram que, em nome de\nmal entendida e desvirtuada liberdade de pensar, os pseudo-livres pensadores\nentendiam admiravelmente o modo de organisar os processos de perseguição.</p>",
+    "<p>A estreiteza sectaria renovou em nossos dias, no dominio das idéas, sem a\nmesma escusa de alta espiritualidade—a salvação das almas—os rigores da\nEgreja catholica nos seculos de heresia.</p>",
+    "<p>Existe afinidade sentimental e intellectual estreita entre os autos-da-fé e\nas leis francesas sôbre as congregações, as violencias dos inventarios\nprocessados <em>manu militari</em> e as expulsões em massa por motivos de\ncrenças. Pertencem á mesma familia espiritual os algozes calvinistas de Servet,\nos inquisidores que mandaram Giordano Bruno ao supplicio e Galileu á\nretractação da verdade, os delatores leigos da questão das <em>fiches</em> e os\nanti-clericaes exaltados que hoje multiplicam os obices á livre prédica\nconfissional. São, aqui como lá, manifestações de intolerancia e de sectarismo.\n</p>",
+    "<p>Si viessem a triumphar seus methodos na orientação leiga do Estado, nova éra\nde perseguição se abriria, e a liberdade de pensamento só existiria para quem\npensasse e instruisse de acordo com os dominadores do dia. Valeria por uma\ninquisição leiga, as <em>dragonnades</em> do atheismo em delirio. Nenhuma\nintelligencia normal poderia tolerar similhante estado de cousas. Nenhum\nEstado, digno do nome, acoroçoaria a livre propaganda dêsse evangelho de odio.\n</p>",
+    "<p>A preponderancia da Sociedade de Jesus no seio do Catholicismo é de tal\nordem, que não será exaggêro nem injustiça considerar o ensino ministrado por ella como caracteristico da pedagogia\necclesiastica. As tendencias que favorece são as que deveriam prevalecer\ndefinitivamente na sociedade theocratica sonhada pêla Egreja universal. Ora é\nexactamente na immutabilidade dos conceitos desta, no ensino, como em todo o\nmais, que ella se tem collocado em crescente hostilidade aos reclamos dos\ncontemporaneos.</p>",
+    "<p>Todos os esforços educadores inspiram-se intensamente no objectivo de fazer\nda formação mental da mocidade uma obra viva de sinceridade, de boa fé para\ncomsigo e para com os outros, de labor collectivo para o melhoramento do\nindividuo e da humanidade, pondo no futuro, sem limites, o alvo ideal alentador\nda acção, obra de tolerancia, de respeito mutuo, de sacrificio, de abnegação,\nprocurando comprehender o êrro alheio para perdoar e corrigir, persuadindo. Só\nse desenvolve, pois, nas auras da liberdade.</p>",
+    "<p>No pensamento pedagogico e moral dos jesuitas, a liberdade só se tolera para\nexercer uma vez unica o acto que a deve aniquilar: a submissão absoluta á\nregra, ao superior, ao dogma, ás conveniencias da Ordem, pautada, cumpre\nacrescentar, por uma elevadissima noção de seu dever para com Deus e a Egreja,\nmas intolerante, exclusiva, combatente e incapaz de infringir seu ideal\nprimitivo de obediencia passiva.</p>",
+    "<p>Que auxilio poderia, pois, prestar a uma sociedade voltada para o futuro,\nprenhe das admiraveis realizações das utopias de hoje, em que auxiliaria a tão\nformidavel evolução o influxo de um homem que deu sua alma, no conceito de\nMichelet? E, como consequencia de seus methodos abafadores de toda\noriginalidade, accrescenta o grande historiador: «todos tiveram merito,\ninstrucção; alguns foram heroes, de admiravel persistencia e coragem, mas, em\nmeio de tanto valor, nenhum talento superior».</p>",
+    "<p>Educadores admiraveis da vontade, ensinaram-lhe somente a obedecer. Sua\nmoral deixou de ser a disciplina vivificante, fortalecedora das energias da\nalma, para se tornar uma acrobacia esteril entre os textos e as opiniões dos\ndoutores em theologia. Deslocaram, da consciencia para a auctoridade, o ponto\nnodal de sua ethica; a obediencia, em vez da responsabilidade, tornou-se o\nextracto essencial de sua pedagogia; seu formalismo matou no brôto todas as\niniciativas.</p>",
+    "<p>Assim conseguiram discipulos excepcionalmente preparados para o grau secundario do esforço mental, que se\ncaracterisa pêlo exito em descobrir consequencias formaes, pêla capacidade de\nachar os corollarios de um asserto qualquer, pêla explanação de theses alheias;\nesfôrço, enfim, subordinado á existencia dos grandes actos de creação mental,\nque assignala indelevelmente a obra dos pensadores egregios.</p>",
+    "<p>Ainda ahi, a obediencia e o respeito ao preestabelecido suppririam o\naniquilamento da fôrça creadora individual.</p>",
+    "<p>Com esta grande deficiencia, o ensino jesuita não permittiu a originalidade,\na iniciativa benefica, e só preparou reproducções de um certo feitio mental, de\nvalor social infimo, si olharmos para o impulso motor da humanidade na sua\nevolução ascensional.</p>",
+    "<p>Essa mesma obediencia á Regra apresenta graves perigos politicos.</p>",
+    "<p>Não se acha o Estado em face de uma simples congregação docente, com\nprogrammas mais ou menos perfeitos: a propria Egreja, universal em sua essencia\ne nas suas tendencias, ergue-se deante delle, com um programma politico, além\nde suas normas moraes e divinas. E no programma politico, que os Syllabus\nconcretisaram e as recentes encyclicas sôbre o modernismo e sôbre S. Carlos\nBorromeu vieram relembrar aos catholicos, são profligadas numerosas conquistas\nliberaes, que não foram, entretanto, obra de perseguição contra a Egreja, sim\nprova de reverencia aos demais cultos e, acima de tudo, á liberdade humana.</p>",
+    "<p>É, portanto, perfeitamente admissivel que o proselytismo, digna e honesta\nconsequencia de toda convicção operante, se transforme nas escolas regidas pêla\nCompanhia, que sempre se salientou na vanguarda, em lucta aberta contra os\nprincipios de que se gloriam todos os espiritos emancipados: o respeito ás\ncrenças alheias, a protecção a toda actividade lealmente inspirada por uma\nconvicção, a sinceridade e a fé no progresso social.</p>",
+    "<p>Nem ha nisto simples hypothese formulada sôbre plausibilidades. A historia\ndessa milicia do Papa incarna um longo esfôrço por fazer predominar seus pontos\nde vista dogmaticos, educacionaes e politicos.</p>",
+    "<p>A recente lucta em França contra as Congregações, sejam quaes forem os\nexcessos sectarios, foi provocada pêla acção politica do espirito jesuita, e não seria tarefa difficil balisar pêlos\nperiodos de maior actividade da Sociedade os actos de reacção do poder civil,\nsem apreciar até que ponto estes ultimos desobedeceram aos principios moraes,\nque a laicidade proclama, nem analysar o passado de rancores accumulados que\nexplodiram no combate levado ao Catholicismo pêlo gabinete Waldeck-Rousseau, e\nsobretudo pêlo de Combes.</p>",
+    "<p>Ainda hontem divulgou-se nas Côrtes hespanholas a correspondencia do Cardeal\nCascajares, preconisando a fusão dos dous ramos dynasticos rivaes daquelle\npaís, com o fito de formar um grande partido catholico monarchico, projecto\nfavoneado por Leão XIII, o Cardeal Rampolla e o Imperador da Austria.</p>",
+    "<p>A historia de nossos dias archiva a formação de partidos catholicos\nnacionaes, com intuitos mais ou menos claramente inspirados pêlo programma\npolitico da Egreja œcumenica.</p>",
+    "<p>Não é, pois, visionario quem alludir ao grande problema politico interno\ncreado pêla separação da Egreja do Estado e oriundo do conflicto possivel entre\no conceito theologico do homem e da sociedade, e a mentalidade que presidiu á\norganisação republicana, e até hoje se mantém nas suas leis organicas;\nconflicto que pode romper, na lucta pêla victoria entre os dous ideaes, quando\ndas escolas, leigas umas, confissionaes outras, sairem e pelejarem os\ndirectores da politica nacional de amanhã, reflectindo a contenda mais funda\nentre essas duas concepções da propria vida.</p>",
+    "<p>E é licito indagar si se trata mesmo de previsão, ou de simples indicação de\ntendencias já hoje manifestas e que tem posto á prova a fidelidade do Estado\nagnostico ás suas affirmações de neutralidade confissional.</p>",
+    "<p>Tal divergencia não é de se receiar quanto ás escolas filiadas ás innumeras\nvariações protestantes. Schisma aberto em nome da liberdade individual na\ninterpretação dos textos sagrados, seu principio essencial age continua e\nperpetuamente como fermento para, sem cessar, favorecer e alentar novas\ncorrentes religiosas e auctorisar a mutabilidade do dogma. Não permitte,\nportanto, a grande centralisação confissional, que dá ao Catholicismo e seus\norgãos de acção o poder e a preponderancia que tem na vida espiritual dos\npovos.</p>",
+    "<p>Além disso, a tendencia analytica do Protestantismo e a austeridade de seus\nhabitos mentaes coincidem por demais com os caracteristicos do espirito de investigação scientifica para que se não\ndeem entre os dous allianças tacitas e comprehensão reciproca. Ao dogma sempre\naberto á corrigenda individual, corresponde o conceito moral em via de\nconstante melhoramento progressivo.</p>",
+    "<p>É geral, hoje em dia, a coexistencia sympathica da laicidade com as\nconfissões derivadas da Reforma.</p>",
+    "<p>De dous pontos do horizonte, portanto, podem sobrevir as tempestades: do\nespirito sectario, systematicamente hostil ao Catholicismo e pedindo medidas\nrepressoras; da propaganda dos artigos politicos do Syllabus, pelos fiéis da\nreligião romana.</p>",
+    "<p>Ao primeiro, deve o Estado oppor, com brandura, mas inexoravelmente, sua\ntarefa de protector equanime de todos os modos de pensar, de orgão alheio ás\ndisputas espirituaes e, por isso mesmo, egual respeitador de todas as\ndivergencias. Não o deve fazer, entretanto, do ponto de vista erroneo de uma\nironia superior. Nos varios credos não lhe é licito enxergar susperstições que\ncumpra extirpar. Em nome de que principio o faria, si representa a inteira\nliberdade de pensamento?</p>",
+    "<p>E como eliminá-las todas, o que seria escolha de um credo tambem—o\natheismo—, si proclama não possuir o criterio da verdade absoluta e age na\nesphera essencialmente relativa dos phenomenos, das manifestações sensiveis,\nportanto?</p>",
+    "<p>Mas seria insufficiente uma attitude puramente negativa. Para libertar as\ncrenças, como convém á plenitude da vida social, com o homem, digam o que\ndisserem, e mau grado as excepções individuaes, um idealista impenitente,\ncumpre considerá-las a todas com sympathia e agradecer-lhes o alto serviço que\nprestam á mentalidade humana, á dignidade crescente da existencia, á moralidade\ncada vez superior do individuo e da aggremiação, ao aperfeiçoamento da vida\ncollectiva, pêlo desenvolvimento e intensificação da vida interior do homem.\n</p>",
+    "<p>Outra e mais ardua é a missão do Estado quanto ao ataque sempre renascente\ndos restauradores do conceito antigo, exalçado pêlo Catholicismo nas\ncondemnações de 1864 e de 1907, ao formular a lista dos dizeres fulminados pêla\nEgreja. Mas, para ser proficua, a acção do Estado deve, serena, evitar armas e\nprocessos utilisados por seus adversarios, o que valeria por uma abdicação e\npor uma confissão do nenhum valor do agnosticismo,\nprégado como fórmula definidora da separação de poderes.</p>",
+    "<p>É, portanto, tratando os catholicos com a mesma profunda sympathia devida a\ntodas as demais convicções, e ainda com a maior gratidão pelos immensos\nserviços prestados á humanidade, que o Estado deverá organisar a defesa da obra\nleiga; não para aggredir a êste ou áquelle dogma; sim para manter o ambiente de\nneutralidade espiritual mais propicio para a livre concurrencia de todas as\nconfissões, assegurando assim o triumpho áquellas que mais dignas se mostrarem\nda direcção das consciencias.</p>",
+    "<p>É, pois, na organisação leiga de um ensino, forte em seus varios graus, e\naccurado nos meios postos em acção para augmentar o valor moral e social do\nhomem, que se encontra a defesa do agnosticismo contra as investidas dos\npartidarios do exclusivismo religioso e da suppressão de conquistas, que o\nespirito liberal de todos os cerebros politicamente emancipados consideram\ndefinitivamente incorporadas no patrimonio da Sociedade.</p>",
+    "<p>Como organisá-lo, entretanto? </p>",
+    "<h2> <span id=\"s16\">VI<br/>\n<em>Laicidade e ensino</em></span></h2>",
+    "<p>O inicio da sabedoria está em conhecer o êrro. Confessemos, lisamente, que\nnão existe ainda a obra escolar destinada a formar, sem liames confissionaes,\nmas tambem sem sectarismo anti-religioso, as camadas de jovens,\nprogressivamente mais poderosos pêla instrucção e pêla educação, fortes por seu\nvalor intellectual e por seu descortino moral, mocidade com que a democracia\ntem o direito de contar para construir aos poucos, na cidade futura, seu ideal\nde justiça e de bondade por que anseiam os pobres e os soffredores.</p>",
+    "<p>Esboçam-se, apenas, em alguns Estados, as linhas da empresa leiga, andaimes\ndum edificio ainda por erigir. E essas mesmas tentativas, sem coordenação de\nregião a região, ameaçam quebrar mais um dos laços que prendem as\ncircumscripções federadas. Em algumas, o descaso é quasi absoluto. Cumpre,\npois, a bem da permanencia e do progresso do instituto republicano, enfeixar os\nesforços dispersos em um esforço collectivo, synergico, fortemente inspirado\npêlo indispensavel advento de um ambiente, intellectual e moral a um tempo,\ncommum ao Brasil inteiro, sem embargo das particularisações inevitaveis, para\nque, em cada zona, o ensino corresponda ás exigencias peculiares della.</p>",
+    "<p>Esta obra pedagogica nacional é mister encetar, desde já, com intuitos\nnacionaes e não locaes, elo e não fermento dispersivo entre os brasileiros.</p>",
+    "<p>A vastidão do escopo, o serviço que visa, o dever nacional do fortalecimento\ndos laços federaes, tudo está a indicar que a execução de ministerio tão alto\nnão pode ficar somente á mercé dos apertos financeiros dos Estados. Esta missão\ndeve estar assegurada e garantida, sejam quaes forem as deficiencias regionaes,\ne isso não como um auxilio prestado á circumscripção deficitaria, sim como\ncumprimento simples de indeclinavel necessidade collectiva. Tanto vale dizer que á União não pode ser indifferente a forma\npor que a tarefa é posta em pratica nas varias zonas do Brasil, nem lhe é\nlicito nesse rumo permittir attenuação na intensidade, na sequencia e no\ncaracter nacional da actividade escolar.</p>",
+    "<p>Felizmente, as duvidas existentes a principio sôbre a possibilidade de\nintervenção do Govêrno Federal nos dominios da escola primaria já estão\ndissipadas por actos do Congresso, affirmando a competencia cumulativa da União\ne dos Estados na quadra inicial do ensino. Bastaria para justificá-la attentar\nnas consequencias da forma politica adoptada pêlo Brasil.</p>",
+    "<p>Constituida pêla união perpetua e indissoluvel das antigas provincias, a\nRepublica desde logo teve de attender ás necessidades vitaes das\ncircumscripções, asphyxiadas por uma centralisação demasiada. A federação\nsurgiu como formula solvedora do problema.</p>",
+    "<p>Como sóe acontecer em todas as crises, a reacção foi além da acção que a\nprovocara, e, fructo da guerra excessiva movida ao principio unitario,\ncommetteu o êrro de disjungir o processo da essencia na actividade juridica, e\npermittir a formação de vinte e um codigos differentes, para um país acostumado\ná salutar unidade do direito.</p>",
+    "<p>Somente agora, a interpretação judiciaria, pêlo crescente numero de casos\nnos quaes o Supremo Tribunal tem reivindicado a competencia federal, está\nalargando a orbita da lei geral por um processo constructivo analogo ao que\nsoffreu o direito constitucional norte-americano. Feliz do Brasil, si dêsse\nrumo surgir a volta do país á primitiva unidade de seu codigo formal.</p>",
+    "<p>Entretanto, no estado actual, um dos mais fortes elementos do nexo unional,\na base da vida processual, foi substituido por uma fragmentação de\ncompetencias, que enfraquecem as relações e a intimidade do commercio juridico\nentre brasileiros. O maior numero de reclamos das populações sertanejas\nencontra solução junto aos poderes regionaes, ficando completo o cyclo\nadministrativo dentro no proprio Estado: outro factor poderosissimo de\nafastamento do centro governativo geral do país.</p>",
+    "<p>Esse centro, como expressão do conjuncto nacional, exerce sôbre os membros\nfederados sua acção onerosa mais do que seu concurso benefico, isso na forma\nmais directamente percebida pêla população. O imposto é mais sensivel do que o\ncomplexo de serviços indispensaveis á dignidade\nnacional, prestados, portanto, aos Estados, mas de modo indirecto, sem que lhes\nsaibam apreciar a valia—taes a defesa do territorio, a diplomacia, a faina\nlegislativa, o fomento economico, o ensino superior.</p>",
+    "<p>Tudo, portanto, na legitima satisfacção das exigencias primaciaes das\nantigas provincias, tanto quanto o modo por que se faz sentir a intervenção\nfederal, tudo concorre para afrouxar os laços de unidade nacional estreitando a\nnoção regionalista.</p>",
+    "<p>Em taes condições, fôra o mais grave dos erros politicos da União, por\ninercia ou descaso impedir a formação natural dum ambiente commum de\nsentimentos, de aspirações, de processos mentaes, de progresso moral. De norte\na sul, em vasto amplexo, experimentariam todos os brasileiros a sensação de\nconstituirem uma familia unica, que influiria na mentalidade individual e na\nmentalidade collectiva como uma fôrça nacional activa, operante, corroborando,\npêla unidade de consciencia moral e communhão de destino, para cada vez mais\navultar êste Brasil uno e grande que almejam todos os patriotas sinceros.</p>",
+    "<p>E o meio mais efficaz, mais elevado e mais seguro é organisar o ensino\nprimario, no qual, mais do que nos outros graus, se forma a <em>psyche</em> da\nnacionalidade. Esse, um dos motivos que levam a affirmar que a crise da\nmentalidade brasileira é a crise da escola primaria.</p>",
+    "<p>Certo, a acção nem será facil nem prompta.</p>",
+    "<p>Não seria justificavel que a União custeasse os gastos da instrucção publica\npor todo o territorio. Bastaria, para realisar sua grande obra educadora, ter\nem cada Estado—ou, nos Estados pequenos, grupando-os—uma escola normal\nprimaria superior, com o fito de formar os professores das escolas normaes\ncommuns, os directores de escolas primarias grupadas e os inspectores de\nensino. Utilissima instituição, esta ultima, orgão essencial para manter a\nunidade doutrinaria entre os docentes isolados e conservar-lhes sempre acceso o\nanimo apostolico em que se inspira o verdadeiro educador; instituição ainda por\nser creada, pois o arremêdo de inspecção ora existente em alguns Estados é\nprejudicial mais do que util, por terem recaído as nomeações em pessoal\npedagogicamente inapto a desempenhar tão ardua missão, meros burocratas que\nfalseam o espirito do professorado, limitando sua tarefa á regularidade das\nfuncções administrativas, deixando no olvido, por a\ndesconhecerem, a elevada incumbencia de que estão investidos no preparo do\ncampo espiritual, onde devem germinar as searas de amanhã.</p>",
+    "<p>Complementarmente, para que os institutos primarios superiores continuassem\nanimados do mesmo espirito nacional, impedindo a immobilidade mental e moral\npêla constante competição entre os lentes, premiando os mais dignos no\nsacerdocio docente; para dar esse caracter geral á formação do corpo de\neducadores, cumpriria crear na Capital da Republica um instituto superior de\npedagogia, theorico e experimental, no qual se preparassem os candidatos ás\ncadeiras das escolas normaes primarias superiores.</p>",
+    "<p>Ficaria assim fechada a cupola do ensino elementar, lançando sôbre o Brasil\ntodo a rede dos estabelecimentos de educação nacional. Seu nobilissimo fim de\nelevar o nivel moral e intellectual das massas, collimando a estricta\nsolidariedade de todas as regiões do país, instituindo um ideal sublimado de\nliberdade e de responsabilidade, de fraternidade humana, e de destino social de\ntodos os esforços; tal fim dentro em breve se resumiria no culto á Patria, e\ndella faria a grande religião nacional.</p>",
+    "<p>A acção governamental no chamado ensino secundario é, a um tempo, menos\nampla, mais facil, egualmente urgente e de resultados mais promptos.</p>",
+    "<p>O modo pêlo qual se recrutam os discentes nos estabelecimentos secundarios\ntem por base quasi unica o grau de fortuna dos paes, e as mensalidades exigidas\npelos collegios não estão ao alcance da immensa maioria daquelles que mandam\nseus filhos á escola primaria. Existe ahi, portanto, um vicio de principio a\ncorrigir, afim de facilitar ao proletariado a possibilidade e os meios de\naperfeiçoar a instrucção de seus filhos, nos casos em que estes revelem\naptidões especiaes.</p>",
+    "<p>Quer pêla creação de logares inteiramente gratuitos conferidos aos alumnos,\nque mais distinctos se tiverem revelado nos exames finaes das escolas\nprimarias; quer pêla gratuidade absoluta concedida como regra aos filhos de\noperarios; de qualquer forma é indispensavel permittir o accesso dos lyceus aos\ndesvalidos da fortuna, afim de não ser privilegio da riqueza o adito á\ninstrucção secundaria e superior.</p>",
+    "<p>Claramente, não ha vantagem social em multiplicar, com a viciosa organisação\nvigente, o numero dos bachareis em letras. E o meio\npratico de diminuir a concurrencia é organisar fortemente o ensino primario,\nrealisando programmas estudados de forma a ministrarem aos alumnos as noções\nefficientes indispensaveis para que saibam reger a si e as suas relações com\nseus similhantes.</p>",
+    "<p>Aqui, é menos difficil agir, pois com a pessima estructura adoptada pelos\ncodigos, a maior parte dos collegios são equiparados aos institutos officiaes,\nexigindo portanto fiscalisação e tendo de obedecer ás normas editadas pêlo\nMinisterio do Interior. Ha o que não existe no grau primario: materia sôbre a\nqual actuar, quadros para a execução das ordens, auctoridade coordenadora\nsuperior, doutrina a pôr em pratica. Sem discutir as virtudes isoladas de cada\num dêsses elementos, meios de acção existem.</p>",
+    "<p>Seria banal repetir aqui o que vale a fiscalisação official, inventada,\nsalvo excepções rarissimas, para crear renda certa paga pelos fiscalisados aos\nfelizes fiscaes.</p>",
+    "<p>Não ha, pois, fiscalisação, ou, antes, ella serve apenas para dar a\nco-responsabilidade official nos abusos innumeros que se praticam em taes\ncollegios, que mais vendem approvações do que espargem luzes. O modêlo de\ninstrucção secundaria é, legalmente, o instituto official; modêlo fraco, é\ncerto, mas, inda assim, o que menos dista do verdadeiro estabelecimento\nsecundario. Infelizmente, apesar de lamurias officiaes e de trechos rhetoricos\ndos documentos apresentados ao Congresso Nacional, nada ha feito no rumo do\nreerguimento do ensino, quer nos modelos officiaes, quer nas casas equiparadas.\nManteve-se o mercado de pouco recommendaveis fabricantes de diplomas, e o\nprurido inqualificavel de grangear sympathias continuou por largo tempo a\ninstituir a mais deploravel anarchia e a mais criminosa tambem, nos cursos dos\nlyceus.</p>",
+    "<p>Foi norma o desamor dos Governos da Republica, desapercebidos da noção\nelevada de quanto, em regimen agnostico, era melindrosa a tarefada formação\nmental da mocidade. A preoccupação dos programmas substituiu o cuidado no\nensino. Um doentio amor á exhibição levou docentes e congregações a organisarem\npomposas listas de materias a preleccionar, triumphando, em cada materia, a\ncogitação pueril e inintelligente de exgottar o assumpto, como si tal cousa\nfosse simplesmente possivel. Mas a receptividade do educando, o trato psychico\nentre o lente e o discipulo, a impressão nos cerebros juvenis das disciplinas expostas, de modo a se tornarem estados\nde consciencia permanentes e motores da vida—tudo isso, detalhes de que não\nusam curar os responsaveis pêlo ensino.</p>",
+    "<p>Insinceridade e libertinagem de espirito campeiam infrenes. Ainda ahi, falta\nde ambiente moral, creado pêlo estagio educativo, onde se formam as crenças\nbasilares, impulsionadoras e directoras de toda existencia humana: a escola\nprimaria.</p>",
+    "<p>Além dêsses graves defeitos organicos, vicios de methodo, deficiencias\nintellectuaes, superficialidade nas provas de obediencia e respeito ás regras\nofficiaes, tidas por modelares. Ensino, exames, provas de sufficiencia,\nverificação da madureza do alumno, tudo se faz no interior do collegio com a\nassistencia do fiscal. Si êste nenhuma confiança profissional pode inspirar,\ndado o modo por que geralmente se fazem as nomeações; si os examinadores são os\nproprios professores, interessados no augmento dos discentes do estabelecimento\ne por isso mesmo tolerantes, afim de não perderem a frequencia; como podem\nmerecer fé os actos probatorios de maioridade intellectual?</p>",
+    "<p>Não é ensino similhante estado de cousas: é a comedia do ensino é a fraude e\ninfelizmente legalisada com a estampilha official.</p>",
+    "<p>E quanto se comprehende que os paes fujam da praga dos equiparados leigos,\nonde se perverte intellectualmente a mentalidade dos jovens, e prefiram os\nequiparados confissionaes!</p>",
+    "<p>Entregues á competencia indiscutivel de educadores de primeira ordem,\nprimeiros do ponto de vista especial em que se collocaram de acordo com os\nconceitos da religião, as casas de ensino confissionaes obedecem á norma, já\nvelha para as egrejas, já estudada e applicada por ellas em prazos seculares,\npara a qual se apparelharam por incessante actividade: a conquista das almas\npêla escola. E por isso mesmo que o alvo é altissimo, mais se cuida nos meios\nde triumpho e se multiplicam os sacrificios para vencer.</p>",
+    "<p>A perduradoura preferencia assim manifestada será a morte da laicidade, si o\nEstado si não precaver, reorganisando seus methodos didacticos e fazendo surgir\nno professorado o animo apostolico que creará a alma da escola.</p>",
+    "<p>Para tomar uma providencia immediata, que influa desde logo na seriedade do\npreparo dos alumnos, por que se não subtrairia aos collegios a averiguação de\nmadureza dos seus educandos?</p>",
+    "<p>Devidamente comprehendidas as provas de madureza, que não representam uma\nrecapitulação de materias, mas um meio de evidenciar até que ponto se\nincorporaram e tornaram principios activos na mente e na consciencia dos moços;\nporque não sujeitar seu julgamento ao criterio de commissões nomeadas pelo\nGovêrno Federal, extranhas a todos os collegios, perante as quaes os candidatos\nse apresentariam e exhibiriam suas aptidões? Assim se estabeleceria a unidade\nde criterio no julgamento do preparo dos interessados; ficaria eliminada a\nsuspeição de lentes, julgando e approvando seus proprios alumnos; despertaria a\nemulação entre os institutos congeneres.</p>",
+    "<p>Seria, para o exame de madureza, a applicação da nossa velha usança dos\nexames parcellados de preparatorios, tão anti-scientificos quão prejudiciaes,\nmas que apresentavam o merito da insuspeição dos juizes, além da unidade do\ncriterio julgador.</p>",
+    "<p>Dahi proviria ainda a desnecessidade da fiscalisação continua dos collegios\ncom funccionarios por elles retribuidos, sem a precisa auctoridade moral,\nportanto. Abertas, a quem quisesse se inscrever, as bancas de madureza, nenhuma\nvantagem adviria da equiparação e cessaria tal industria, que tanta vez\nespecula indignamente á sombra de um malfadado texto legal e da desidia dos\nGovernos.</p>",
+    "<p>Outro ponto merecedor de intervenção immediata seria a simplificação dos\nprogrammas. Porque sobrecarregá-los com materias das quaes, quando muito,\nnoções deficientissimas poderão ser esboçadas? Porque fingir desenvolvimentos,\nque não comportam nem o tempo, nem a capacidade receptiva de cerebros de 16\nannos, nem o preparo mental obtido no grau inferior, nem as exigencias\nulteriores da vida?</p>",
+    "<p>É verdadeira improbidade intellectual e moral a falta de correspondencia\nentre o pomposo programma e o curso realmente leccionado, entre os pincaros\ncollimados e a modestissima restinga em que se installa a aula.</p>",
+    "<p>Tem por fim o ensino fundamental, não formar sabios, sim somente jovens\nmunidos das noções precisas para regular a existencia, luctar contra os\nobstaculos, comprehender seu meio, ser util a si, e a seus similhantes. Porque,\npois, fingir nos programmas, ou mesmo na pratica, rudimentos de questões de\npura erudição, ou improprias ao destino social, collectivo da média? É obvio o\negoismo professoral em casos taes: a ostentação da\npropria cultura, a par do deleixo da missão espiritual juncto aos educandos.\n</p>",
+    "<p>Observações analogas poderiam ser feitas sôbre o ensino superior, menos\nopportunas, entretanto, do que as que ficaram notadas sôbre os graus\npreliminares. Por ora, a lucta intellectual entre o espirito leigo e as normas\nconfissionaes ainda não teve por theatro as faculdades que formam as nossas\nchamadas profissões liberaes.</p>",
+    "<p>Taes observações, tambem, poderiam ser resumidas na falta dêsse pendor\nespecialissimo da alma, que estabelece as correntes de reacção reciproca entre\na cathedra e o estudante, esse fluido peculiar, cordial, generoso que sagra\neducador o expositor da doutrina. Aqui, como no estagio secundario,\nencontrariamos elementos probantes para, de modo comprehensivo e generico,\naffirmar mais uma vez que a crise do ensino no Brasil é uma crise moral, a\ncrise da escola primaria.</p>",
+    "<p>Do cimo á base do edificio, o que se requer são professores dignos de\nexercer o altissimo sacerdocio, capazes de pôr em jogo todas as energias\noccultas da alma, que possuam o fervor communicativo dos apostolos, que não\nreduzam sua missão a uma simples exigencia do espirito, porventura apenas\ntarefa mnemonica, e sim uma obra evocadora dos recursos proprios do individuo,\numa chamada a postos de suas melhores faculdades, uma lenta mas incessante\nascensão ás mais puras regiões do bem, do bello e do consciente.</p>",
+    "<p>Obra de longo folego, não dispensa a collaboração do tempo. Exige paciente e\ncuidado preparo anterior. Impõe uma coordenação prévia de esforços, só possivel\ncom antecedencia notavel, antes de colligir resultados. Pouco importa: sobra\nauctoridade moral, e pode esperar serenamente a eclosão dêsse espirito novo\nquem fala e age em nome dos interesses de um país, permanentes por seculos\nporvindouros.</p>",
+    "<p>Mas, tambem, só pode germinar e dar fructos num ambiente de inteira\nliberdade, de respeito verdadeiro por todas as opiniões, neutralidade\nsympathica para com todos os systemas que buscam elevar a vida interior e\ntornar mais intenso seu influxo regedor nas acções humanas. Da neutralidade\nleiga sairá fortalecido o animo verdadeiramente religioso.</p>",
+    "<p>Grata missão para os espiritos sinceramente liberaes, lembrados de que todas\nas grandes conquistas moraes tiveram inicio no sonho—na utopia ou na demencia, diriam pessimistas—do pensador\nsolitario, em cuja meditação desabrocharam. Por ellas padeceram, martyres da\nfé, os precursores que as haviam prégado, irradiando sôbre os homens o\ndeslumbramento da Verdade que lhes illuminava a alma.</p>",
+    "<p>Para todos os crentes no progresso humano, missão grata e dulcissima, por\nlhes passar pêla mente a esperança de que, no conflicto contemporaneo de\nsentimentos e de idéas, em meio de tantas syntheses que aspiram a reger as\nconsciencias, astros de grandeza vária no ceu da espiritualidade, alguma\nclaridade se encontra—brilhando em puro azul, ou scentelha que mal se divisa\nabaixo do horizonte, nas brumas do vindouro—, luz em ambos os casos, á qual\ntalvez caiba renovar o milagre da Galiléa, e, fulgurante das scintillações da\nevidencia, guiar as gentes ao berço de novo Messias, perante o qual se\ndissiparão, nevoas ao clarão da aurora, as duvidas e incertezas sôbre os graves\nproblema dos Homem, da Vida, do Mundo.</p>",
+    "<p>5447—Rio de Janeiro—Imprensa Nacional—1911</p>",
+    "<p><a id=\"s17\" href=\"#s10\"><sup>[1]</sup></a> Introdução ao estudo\nde Boehmer sôbre os jesuitas. Nessa obra colhemos quasi todos os nossos\napontamentos sôbre a Companhia, muitas das considerações que damos a seguir.</p>",
+    "<p><a id=\"s18\" href=\"#s14\"><sup>[2]</sup></a> As opiniões dêste\nphilosopho são extrahidas das citações do livro de Pécaut sôbre <em>L'éducation\npublique et la vie nationale</em>. Desta obra admiravel, extrahimos\nnumerosissimos excerptos de que nos utilisamos no correr de nosso trabalho.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "paragraph",
+      "anchors": [
+        "s0",
+        "s1"
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 10,
+      "title": "INDICE"
+    },
+    {
+      "paragraph": 20,
+      "title": "I Fundação da Ordem. Suas tendencias"
+    },
+    {
+      "paragraph": 86,
+      "title": "II Criticas contra os jesuitas. Decadencia. Reorganização"
+    },
+    {
+      "paragraph": 147,
+      "title": "III Aspecto brasileiro do problema."
+    },
+    {
+      "paragraph": 200,
+      "title": "IV Sobrevivencia das tradições do regimen imperial. Agnosticismo da Constituição republicana"
+    },
+    {
+      "paragraph": 258,
+      "title": "V Missão do Estado"
+    },
+    {
+      "paragraph": 311,
+      "title": "VI Laicidade e ensino"
+    }
+  ],
+  "paragraphCount": 360,
+  "wordCount": 20506,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "31197",
+    "url": "https://www.gutenberg.org/cache/epub/31197/pg31197-images.html",
+    "edition": "Rio de Janeiro, Imprensa Nacional, 1911.",
+    "transcriptionCredits": "Produced by Pedro Saborano (produced from scanned imagesof public domain material from Google Book Search)"
+  },
+  "description": "Os jesuitas e o ensino, de João Pandiá Calógeras. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Os jesuitas e o ensino, de João Pandiá Calógeras. Leitura online, PDF e EPUB.",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#4f321f",
+    "background": "#faf2ec",
+    "text": "#3b322c",
+    "muted": "#635348",
+    "border": "#cfc0b6",
+    "track": "#d4baa9"
+  },
+  "pdfPages": 80,
+  "downloads": {
+    "pdf": {
+      "filename": "os-jesuitas-e-o-ensino_joao-pandia-calogeras.pdf",
+      "bytes": 1039281,
+      "sha256": "9d1b66ea11611ca79a45b9fa076287f7935d1d13184ac2c113553b08c1fcfa23"
+    },
+    "epub": {
+      "filename": "os-jesuitas-e-o-ensino_joao-pandia-calogeras.epub",
+      "bytes": 760439,
+      "sha256": "55a6fb68d91a8893adb26222f34205147eef1099088f7fcc77fd8573ee2047ae"
+    }
+  }
+}

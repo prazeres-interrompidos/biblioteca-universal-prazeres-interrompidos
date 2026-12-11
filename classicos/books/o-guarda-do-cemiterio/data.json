@@ -1,0 +1,802 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "id": "o-guarda-do-cemiterio",
+  "title": "O guarda do cemiterio",
+  "originalTitle": "O guarda do cemiterio",
+  "author": "Rodrigo Paganino",
+  "language": "pt-PT",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-11",
+  "publishedDate": "2026-12-11",
+  "releaseTag": "biblioteca-universal-30-edicoes-20261211",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+  "technical": [
+    "<b>O guarda do cemiterio · Rodrigo Paganino</b>",
+    "Biblioteca Universal · Contos. Edição de Prazeres Interrompidos, 2026.",
+    "Edição-fonte: Os contos do tio Joaquim, cap. VIII. Lisboa, Parceria Antonio Maria Pereira, 3.ª ed., 1900.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/63317/pg63317-images.html#VIII\">Project Gutenberg, eBook n.º 63317</a>.",
+    "Transcrição: Produced by Rita Farinha and the Online DistributedProofreading Team at www.pgdp.net (This book wasproduced from scanned images of public domain materialfrom the Google Books project.).",
+    "Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "titlePage": {
+    "title": "O guarda do cemiterio",
+    "author": "Rodrigo Paganino",
+    "collection": "Contos",
+    "genre": "Contos",
+    "specialCollection": "Um livro, um conto",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "paragraphs": [
+    "<h2 id=\"s0\">VIII<br/>\n<span>O guarda do cemiterio</span></h2>",
+    "<h3>I</h3>",
+    "<p>Era perto da noite. Voltava em companhia\ndo tio Joaquim d’uma feira, que se fazia\na duas leguas da quinta, onde estavamos.\nTinhamos mettido os cavallos a passo, e\ndepois de muito discorrer e matar tempo,\na conversação, que esmorecera gradualmente, parára\nde todo.</p>",
+    "<p>Não o sei ao certo, mas quero o crêr; a tristeza que\ntanto se sente no campo na hora em que o dia desapparece\npouco a pouco, influira para nos calar; e aquella\ndoce melancolia, que acompanha o crepusculo da tarde,\ne que tanto nos faz scismar e crêr, obrigára-nos a interromper\nas fallas, que perturbavam aquelle silencio\ngeral.</p>",
+    "<p>Só quem tem vivido fóra das cidades é que póde dar\nconta d’aquelle tempo de socego e de mudez, que determina\na passagem da noite para o dia, e muito particularmente\ndo dia para a noite.</p>",
+    "<p>As aves, os animaes, as arvores, as plantas e até a\nnatureza insensivel, parece que entristecem n’aquelles\nmomentos e que suspendem a vida, o movimento e o\nruido: como que permanecem por instantes n’um estado\nde duvida e de receio, e temem vêr desapparecer\nde todo essa luz, que é a sua vida, e que então se\nsome no horisonte, tinto por amor da sua ausencia com\ncôres de tristeza e de dó!</p>",
+    "<p>Outras vezes, no meio da geral callada, alguns ruídos\nse apercebem; mas esses como a susto, como mais\npara significarem o esmorecer da vida do que a sua\nanimação:—é o breve pio do mocho, é o som afastado\ndos chocalhos, são os timidos balidos dos rebanhos, é\no ramalhar das arvores com a viração da tarde ou o\nmurmurar longinquo e surdo das ondas do mar.</p>",
+    "<p>São essas as horas mais talhadas para a meditação,\npara a saudade ou para o amor; são as horas das aspirações\nvagas, dos desejos indefinidos, das fantasias e\ndas expansões; são as horas em que se eleva em nós,\num que quer que é estranho e superior a tudo que\nnos cerca e com que de habito lidamos; em que o homem\nsoffre e gosa, sente e crê, folga e padece; em que\no desalento e a esperança se travam em lucta; em que\no amor nos falla de prazer, a saudade da dôr e a imaginação\ndo infinito; em que se vive muito e se deseja\nmorrer; em que se sonha muito e se receia accordar;\nem que a virgem presente a primeira paixão, o homem\no primeiro amor, a creança o primeiro momento de\nviver, o velho a ultima hora; em que o passado e o futuro\nse enlaçam, um descoroçoado e sceptico, o outro\nenthusiasmado e crente; em que o mundo é pequeno\npara a alma, e a alma acanhada para o sentimento.</p>",
+    "<p>Em tudo isto eu pensava n’essa hora, e tão absorto\nía, que nem dava pelo caminho que levava: parecera-me\naté que se me ía fugindo a vida, como me parecia\nfugir o mundo, se o som compassado das ferraduras\ndos cavallos sobre as pedras da calçada, me não chamasse\ná realidade, marcando de continuo com a regularidade\nd’uma pendula, a extensão do espaço e o correr\ndo tempo.</p>",
+    "<p>De repente, n’uma volta que fazia a estrada, os cavallos\nfitaram as orelhas e pararam: sobresaltado, como\nque acordei, procurando descortinar que causa fôra a\nque os assustára.</p>",
+    "<p>Iamos passar pelo cemiterio da terra, separado da\nestrada por um parapeito de pouca altura, e limitado,\nda banda d’onde vinhamos, pela casa do guarda; do\nlado opposto, por uma egreja antiga, abandonada e\nem ruinas.</p>",
+    "<p>Nenhum logar mais adequado, nem accessorios mais\naccordes podia a morte escolher. Tudo alli fallava do\nseu poder, tudo concorria para a sua magestosa severidade.</p>",
+    "<p>Ruinas, desamparo e tristeza. A casa do guarda,\nque primeiro se offerecia á vista, ennegrecida pelo\ntempo, com as portas e janellas carunchosas e escavacadas,\ndeixando devassar o interior desguarnecido e\nmiseravel: o cemiterio sem aninho nem cultura, sem\nmonumentos, nem flôres, nem pedras, nem ruas, nem\ndisticos, nem retabulos; algumas cruzes toscas, por\nentre matagaes de ortigas, algumas arvores esgalhadas\nde longe a longe, umas e outras roidas pelos vermes,\nenfraquecidas pelos parasitas, mutiladas pela podridão:\ne ao longe a egreja, de tempos remotos, com\nas cantarias de grosso lavor lascadas ou caidas, as paredes\nesburacadas e musgosas, as grades ferrugentas\ne quebradas, as janellas sem vidros, as ogivas interrompidas,\nas arcadas soturnas a perderem-se na escuridão\ne a adivinharem-se pelos buracos da fachada,\nfrias, nuas, sós e tristes.</p>",
+    "<p>Apertava o coração e confrangia a alma; fazia mal\naquella vista.</p>",
+    "<p>Não havia sido entretanto nem a egreja, nem o cemiterio,\nnem a casa do guarda que tinham feito parar\nos cavallos, mas o proprio guarda, que estendido sobre\num poial, deante da porta se levantou para nos\ncumprimentar.</p>",
+    "<p>Parecia que a influencia sinistra d’aquellas paragens\nse estendera tambem áquelle homem: condizia com\ntudo que o cercava.</p>",
+    "<p>Era alto e ainda novo; mas o tempo e os pesares\ntinham-n’o curvado e encanecido. As feições eram duras,\ncarregadas e tristes, as faces cavadas e cheias de\nrugas, a pelle tostada e aspera, os cabellos mal tratados\ne grisalhos, as barbas compridas, em desordem e\ngrisalhas tambem; o corpo estava coberto de farrapos,\na cabeça resguardada por um velho chapeu já sem\nabas e os pés mettidos n’uns tamancos muito usados,\nque quando se levantou repercutiram por um modo\nestranho batendo nas pedras.</p>",
+    "<p>Era como a personificação do desconforto ao pé das\nruinas, como a desillusão da vida junto á morte.</p>",
+    "<p>O tio Joaquim, ao dar com os olhos n’elle, resmungou\npor entre dentes—até os brutos o temem;—correspondeu\na um—boas noites,—que nos dirigiu, metteu\no cavallo a meio trote, eu imitei-o, e dentro em\npouco tinhamos perdido tudo de vista.</p>",
+    "<p>Dias depois vim a saber pelo tio Joaquim quem era\no guarda do cemiterio, e qual a sua historia.</p>",
+    "<h3>II</h3>",
+    "<p>Manoel começára de pequeno n’um navio mercante,\ne em pouco chegára a piloto pelo seu bom porte e bravura.\nEra um rapaz valente como as armas, destemido\ncomo poucos, desembaraçado como ninguem a bordo\ne que entendia da manobra ás direitas.</p>",
+    "<p>Não havia tempo nem mar que lhe mettessem medo:\ne por mais d’uma vez salvára o navio em casos apurados,\npela sua presença de espirito.</p>",
+    "<p>Sempre alegre, sempre a cantar, parecia que não\nhavia tristezas que com elle entrassem, nem penas que\nse lhe pozessem diante.</p>",
+    "<p>Tinham-lhe nascido os dentes no mar, calhára no\nnavio, e fóra d’elle andava triste como o peixe fóra da\nagua; o pobre do rapaz, tambem, era engeitado, e vivia\ncá n’este mundo sem ninguem que lhe quizesse.</p>",
+    "<p>Chegou lhe entretanto occasião de deitar ferro em\namor e de arranjar amarra de má morte, pois quebrou\nno primeiro temporal e que deixou abrir-se e\nnaufragar o barco de encontro aos baixios da vida.</p>",
+    "<p>Manoel teria dezoito annos se tanto, quando uma\ntarde, indo em penitencia á egreja de Nossa Senhora\nda Penha a cumprir uma promessa que fizera em hora\nafflicta, encontrou a um canto da egreja, ajoelhada a\nrezar tambem, uma rapariga nova, bonita e toda coberta\nde luto.</p>",
+    "<p>Seguiu-a, soube onde morava, requestou-a e ajustaram\ncasamento, que só dependia d’uma viagem redonda\nao Brazil, em que o rapaz contava apurar os vintens\nde que precisava para pôr a casa. E assim, entre\npromessas e esperanças, viveram dois annos, que tanto\nmedeou entre o dia em que pela primeira vez se tinham\nvisto e aquelle em que ia partir para a malventurada\nviagem.</p>",
+    "<p>Foram os melhores da vida de ambos. Ái! quem tem\nvivido de illusões e de esperanças, sentindo um coração\na afinar pelo seu no pulsar e no tremer, uma alma\nunir-se á sua cada vez a mais a mais até se confundir\nde todo; quem tem a registar esses dias em que o\ntempo vôa nos instantes dos colloquios para descançar,\ne demorar-se nos seculos que os separam; quem tem\nencontrado sempre na dôr e no prazer companhia e\naffeição, amor sempre, dedicação e sentimento, como\nsó a mulher sabe ter, e a mulher que ama deve resignar-se\npara todas as provas, para todos os padecimentos,\nporque já antecipadamente tem gosado o maior\nquinhão de felicidade que a terra lhe póde dispensar.</p>",
+    "<p>N’este viver do ceu tinha passado Manoel dois annos,\ne tão breves lhe tinham parecido, que na hora da\ndespedida dava a vida inteira por um dia só mais que\nfosse.</p>",
+    "<p>Mas era preciso. O navio partiu e o piloto acompanhou-o\nem corpo, deixando a alma em terra, e com a\nalma a esperança e a vida.</p>",
+    "<p>Nos primeiros tempos esteve como doido. Por mais\nd’uma vez o navio correu perigo sem que elle désse\npor isso, sem que aquella valentia d’outros tempos\naccordasse nos momentos d’afflicção; parecia barco sem\nleme ou alma penada sem sepultura: de nada dava fé\nnem a coisa alguma attendia. Depois o tempo gastou\nas maguas, as rugas ficaram no rosto, a saudade no coração;\nmas o marinheiro tornou a ser o que era, menos\nna animação e na alegria, que d’essas só Martha\npodia dizer o que era feito.</p>",
+    "<p>Teve má sina a viagem. Avarias, arribadas, empates\nde vendas, difficuldades de carga demoraram tres annos\no <i>Corsario</i> em vez dos seis mezes, que deviam de\nser. Em Lisboa correu voz de que se perdera, e os\nproprios donos do barco descoroçoaram de o tornar a\nvêr.</p>",
+    "<p>Nos primeiros tempos Martha, sempre que podia,\nchegava ao escriptorio para saber noticias, depois foi-se\ndemorando mais até que por fim deixou de apparecer.\nBem sabia que Manoel, apenas saltasse em terra, correria\nonde ella morava: para que havia de perder\ntempo, de que precisava para viver e cuidar do enxoval?</p>",
+    "<p>Um dia soube que se perdera o <i>Corsario</i> com toda\na tripulação. Ficou por morta. Por dois mezes padeceu\nn’uma cama do hospital, depois melhorou pouco a\npouco, até que saiu tão boa como d’antes e mais formosa\nainda, porque a pallidez lhe augmentava a belleza.</p>",
+    "<p>Perto d’ella morava um rapaz, operario diligente e\nde bons costumes, novo tambem, laborioso e honrado:\nencontraram-se um dia na escada, e cumprimentaram-se.\nElla percebeu no visinho semelhanças do Manoel;\nchorou muito, mas pensou no operario toda a noite;\nde manhã, para espairecer saudades, estava na janella\nainda de madrugada, e vio o quando ia para o trabalho;\ndepois foi continuando a vêl-o, depois... as recordações\nde Manoel começaram a sumir-se-lhe pouco\na pouco da lembrança, como o navio, em que partira,\nfôra desapparecendo ao longe, pouco a pouco, nas\naguas do mar.</p>",
+    "<h3>III</h3>",
+    "<p>Entretanto o <i>Corsario</i> entrava a barra, de pannos\nlargos em tarde de primavera, como cysne nadando em\nlago de jardim. A marinhagem debruçava-se nas amuradas,\ne com os olhos namorava a terra, a que a prendia\no coração. O sol baixava, e a cidade estirada por\nesses montes fóra recortava-se sobre o fundo azul da\nserra de Monsanto, onde se reflectiam, já muito obliquos,\nos raios do poente.</p>",
+    "<p>Todos ou quasi todos têem visto Lisboa do mar e\ntodos se tem enlevado em suas formosuras; mas nem\ntodos sabem o que é vêr a terra onde se nasceu, onde\nse passou o melhor tempo da vida, onde estão amisades\ne amores, saudades e memorias, depois de mezes\npassados entre mar e ceu, a perderem-se e confundirem-se\num no outro: e de vastos, que são, a apertarem-nos,\na apertarem-nos a mais a mais o coração e a\nalma.</p>",
+    "<p>Para Manoel nem cidade, nem montes, nem rio, nem\nsol, nem ceu, nem coisa, que n’este mundo houvesse,\nvaliam a pena d’um olhar; uma casinha sómente, uma\nmulher e um amor, eram tudo, em que pensava, o que\nunicamente lhe prendia a attenção.</p>",
+    "<p>Para que de mais longe podesse vêr, apenas passára\nas torres, subira a uma gavia e d’ali esbugalhava os\nolhos para terra, como quem por elles queria que a\nalma fosse em procura de Martha. Mal o navio deitara\nferro, atirou-se a um escaler, e agarrado aos remos,\nporque a seu vêr ninguem os puchava com tanta ancia\ne tanto d’alma, voára, que não corrêra, até ao caes,\nonde d’um pulo saltou em terra.</p>",
+    "<p>Mas dados que foram os primeiros passos com os restos\nd’aquelle impeto que vinha de dentro, Manoel estacou\ne ficou pregado ao chão. Tremiam-lhe as pernas,\nesmorecia-lhe a vista, estonteava-lhe a cabeça, e o coração,\nesse, batia-lhe no peito, como azas de andorinha\nem horas de temporal.</p>",
+    "<p>Que seria de Martha? Morrera talvez: esquecel-o-ia,\no que fôra peior; porque nem a poderia chorar. Iria\nencontral-a casada, perdida!... Instantes de incerteza\ncomo aquelles envelhecem tanto, como annos sem descanço.\nFraquejou por um momento, cobrou animo depois,\ncomo o navio, que resiste a um furacão: e, quasi\nde corrida, deitou para o sitio em que a deixára n’outros\ntempos.</p>",
+    "<p>Tinha-se mudado, era já um mau agouro; as recordações\ndo passado deviam prendel-a áquella casa, se a\nabandonára fôra porque esquecera tambem essas recordações.</p>",
+    "<p>Manoel sentia apertar-se-lhe o coração ao bater á\nporta e ao dar com a cara d’uma visinha antiga que\noccupava aquella habitação.</p>",
+    "<p>Perguntou por Martha e soube o que succedêra accrescentado\nainda em cima pelas coscuvilhices de senhoras\nvisinhas.</p>",
+    "<p>Disseram-lhe que os amores de Martha estavam mais\nadiantados do que o deviam ser para corresponderem\nao seu bom porte d’outro tempo, e que se deixára a\nrua fôra porque todos ali a conheciam e todos murmuravam\nda sua vida; que na nova habitação podia estar\nmais á vontade, por isso a escolhêra; finalmente, e para\nencurtar razões, tantas coisas que fariam perder a paciencia,\na quem a tivesse bem callejada, quanto mais a\nquem tinha sangue na guelra e o ciume a ferver-lhe lá\npor dentro.</p>",
+    "<p>Ouviu, como se estivera sonhando, parecia-lhe tudo\nimpossivel. Martha, a sua Martha ser-lhe infiel, era para\ndar em doido. Tanto lh’o affirmaram, todavia, que o\nquiz experimentar, e, como o condemnado que vae para\na forca, seguiu para a morada nova da sua antiga\namante.</p>",
+    "<p>Era já noite, elle caminhava encostado ás paredes,\ne como quem receia cair. A dôr tambem embriaga, e\no marinheiro, que por tantas vezes resistira ao vinho\ne á aguardente, fraquejára áquelle padecer; era outro\nhomem, as palavras da velha tinham no mudado de\ntodo.</p>",
+    "<p>Ao voltar da esquina da rua indicada, viu de longe\nn’uma janella um vulto, que o coração conheceu, antes\nque os olhos o podessem adivinhar. Era Martha, dizia-lhe\no que sentia em si e os estremecimentos do seu\namor.</p>",
+    "<p>Mas quando, esquecido de tudo, ia soltar um grito\ne correr para a que tanto amava, um outro vulto que\nparára debaixo da janella, depois de ter fallado para\ncima e de lhe terem respondido, entrou a porta que\nlhe franqueavam e que pouco depois se cerrava sobre\nelle.</p>",
+    "<p>Martha desapparecera da janella e em breve aquella\ncasa ficára sepultada nas trevas, como o pobre Manoel\nno desalento e desconforto.</p>",
+    "<p>Já não tinha que duvidar, não era sonho, estava realmente\naccordado, os seus olhos não o enganavam; esperou\nentretanto, ora correndo como um perdido, ora\nparando como quem ia desfallecer, ora soltando palavras\nsem sentido, ora rugindo como uma fera, espumando\ncomo um possesso.</p>",
+    "<p>Perto da meia noite abriu se a janella, Martha appareceu\nde novo, o mesmo vulto saiu e encaminhou-se\npara onde estava Manoel, este como fóra de si, não vendo\nsenão sangue partiu para elle, com a faca de marinheiro\naberta: ouviram-se dois gritos, um corpo baquear no\nchão e uma voz de mulher, que pedia soccorro.</p>",
+    "<h3>IV</h3>",
+    "<p>Momentos depois já Manoel estava prezo: tinham\nacudido aos gritos de Martha, e tinham-no encontrado\ncom a faca ainda aberta defronte de um corpo caido\nno chão, e a golphar sangue por duas feridas profundas.</p>",
+    "<p>Era mais do que o bastante.</p>",
+    "<p>O depoimento da visinhança, o proprio testemunho\nde Martha, tudo concorreu para que o condemnassem.</p>",
+    "<p>Levaram-lhe porém em conta o bom passado, os negociantes\nrespeitaveis, donos do navio a attestarem o\nseu bom porte, uma tripulação em pezo de honrados e\nvelhos marinheiros encanecidos pelo tempo, e crestados\npelos soes da linha a dizerem: que elle tambem fôra\nhonrado.</p>",
+    "<p>Os jurados, santas creaturas, commoveram-se com\naquelle espectaculo; o advogado do réo, rapaz de esperanças,\nvociferou contra as leis de sangue, e discorreu\ncomo uma bocca de ouro sobre a alienação mental\ne as circumstancias attenuantes; o juiz sensibilisou-se\ntambem, e todos enternecidos condemnaram o réu...\na dez annos de grilheta.</p>",
+    "<p>Para um homem como Manoel, similhante affronta\nseria peior do que a morte, se no estado em que se\nachava, elle a podesse apreciar.</p>",
+    "<p>Depois que commettera o assassinato tinha ficado\ncomo louco, ou peior ainda, porque parecia idiota.</p>",
+    "<p>Um golpe d’aquelles, uma mudança d’aquella qualidade!</p>",
+    "<p>Quando esperava colher o fructo de uma vida trabalhosa\ne honrada nos braços da sua Martha, vêr-se de\nrepente criminoso, assassino e deshonrado; toldarem-se-lhe\nna cerração as estrellas, que o guiavam n’esta\nvida, o astro do amor, e o astro da honra: eram provações\nde sobra para deitarem por terra castellos mais\nfortes, e almas ainda mais valentes.</p>",
+    "<p>Manoel não morreu, mas fraquejou para sempre. O\nmesmo d’outros tempos nunca mais tornou a ser. Nunca\nmais o viram rir, cantar não o ouvio mais ninguem: e\nas rugas, que se lhe cavaram no rosto, tambem se lhe\nentalharam no coração.</p>",
+    "<p>O amigo da humanidade, que inventou as prisões em\ncommum e a grilheta, foi de certo um grande perverso.\nSó a um requinte de malvadez se póde attribuir\num invento que envolve e reune no mesmo castigo, na\nmesma atmosphera de perversão, innocentes e criminosos,\npois que assim comparados uns com outros se\npodem chamar: e que não contente com isso lhe accrescentou\na grilheta, <i>exposição ambulante</i>, aperfeiçoamento\nda que, em tempos de barbaridade, se applicava as\nmais das vezes a victimas do que a réus.</p>",
+    "<p>A influencia desmoralisadora d’aquelles dez annos\nnão alcançou todavia o antigo piloto: quasi que nem os\npercebeu, tudo era para elle extranho, inexplicavel, incomprehensivel;\num pesadello que durava muito, e de\nque esperava accordar um dia.</p>",
+    "<p>Entrára na cadeia de vinte e um annos; saia sexagenario,\neis toda a differença. Aquelles dez annos valiam-lhe\npor quarenta; e, mocidade, alegria, sentimento,\ncoração, vida, enthusiasmos d’outro tempo, crenças e\naspirações, tudo deixara ao sair, com a grilheta que\ndepozera.</p>",
+    "<p>Só não perdera um sonho atroz, que quasi todas as\nnoites o perseguia, e que, salvo pequenas mudanças,\nera sempre o seguinte:</p>",
+    "<p>Navegava a bordo do <i>Corsario</i>. De repente o Oceano\ntransformava-se em largo mar de sangue: debruçado\nna amurada via-se lá em baixo a braços com um homem,\nque lhe ia roubar a sua Martha, innocente como\nos anjos, pura como a estrella da manhã, serena como\no alvorecer de estio em alto mar, e que d’entre nuvens\nno céu lhe sorria amor. A lucta continuava encarniçada,\nelle fóra de si puchava pela faca; mas, por mais diligencia\nque fazia, só alcançava Martha, o seu contrario\nescorregava-se d’entre os braços escapando-se-lhe aos\ngolpes. Depois o mar de sangue envolvia-o todo, ia já\na affogar-se, e a voz de Martha eccoava-lhe aos ouvidos\nclamando; assassino, assassino. As ondas passavam-lhe\npor cima da cabeça, o marulho das aguas, o sussurro\ndo vento casavam-se com uma voz confusa, que lhe\nbaqueava nos miolos, dizendo-lhe: <i>não matarás</i>.</p>",
+    "<p>Nos primeiros tempos, em que saiu, ainda teve esperanças\nde voltar á vida antiga; mas todos, que procurava,\nse affastavam d’elle com terror. Desesperado,\nmomentos houve em que lhe passou pela cabeça vingar-se\nde uma sociedade, que castigava n’elle um crime\nmais dos outros do que seu, e seguir a estrada do\nmal, já que lh’a lembravam, e já que lhe tornavam todas\nas outras impraticaveis; mas o principio do bem\ne as idéas que recebera com a educação, predominaram\nsempre.</p>",
+    "<p>Custára-lhe muitas noites d’insomnias e de phrenesi,\nhoras de amargura, em que chegou a desejar a vida\nda cadeia, occasiões em que a ideia da morte lhe trabalhou\nmuito na cabeça.</p>",
+    "<p>Uma noite, pelas onze horas, vagueava pelo caes do\nSodré depois d’um dia passado em inuteis pesquizas de\ntrabalho, e em repetidas e semelhantes recusas. O céo\nestava carregado, o vento soprava em lufadas da barra,\no rio estava revolto, as aguas negras, a escuridão\nnegrejava em tudo. Debruçado sobre o caes, remontou-se\npelo pensamento áquella tarde em que, onze\nannos antes, desembarcára no mesmo sitio. Como\ntudo tinha mudado. Que alegrias então, que tristezas\nhoje! A agua começou a namoral-o debaixo, o desalento\na convidal-o em roda, ia a precipitar-se, um braço susteve-o,\numa voz exclamou: cobarde!—Era o braço de\num antigo companheiro, a voz d’um velho amigo, marinheiro\ncomo elle; mas muito mais pobre, muito mais\nvelho, e que pedia esmola encostado ao parapeito do\ncaes.</p>",
+    "<p>Aquella palavra e aquelle exemplo fizeram-n’o renunciar\npara sempre ao suicidio. Para não ser cobarde\nmuitas vezes em temporal desfeito se resolvera a morrer,\nagora, para que lh’o não chamassem, resignava-se\na viver. Era maior o sacrificio, mas para o compensar\nestava a ideia de que podia ser util ao velho Estevam:\ne a companhia d’um amigo que lhe apparecia nas proximidades\nda sepultura.</p>",
+    "<p>E... porque não havia de concorrer tambem?</p>",
+    "<p>A esperança, que mesmo sem fundamento algum,\nainda lhe dizia que vivesse, e o acompanhava, como\nsempre, nos mais atormentados lances?</p>",
+    "<p>No dia seguinte, com o peculio que por seu trabalho\njuntára na cadeia, comprava um velho barco de\npesca, e ambos tomavam posse da propriedade commum\nnão contentes, mas resignados, baptisando-a—<i>Desgraça</i>,—pelo\nmuito que ambos haviam padecido.</p>",
+    "<p>Se o trabalho faz minorar e esquecer as maguas,\nnenhum modo de vida se creou melhor para o esquecimento\ndo que a vida do pescador. A lida continua e\na lucta permanente com o mar e com o vento, a vigilia,\no emprego de todos os sentidos, trazem o que\nn’ella se emprega sempre voltado para o seu trafego\ne sempre estranho ao mundo com o qual só de leve\ntrata: e d’ahi para Manoel aquelle labutar tão semelhante\nao de outros tempos, aquella vida, reflexo da\noutra, reflexo pallido em que o rio substitue o mar,\nem que o barco substitue o navio, mas que nos lances\ne no trato, tanto lh’a recordava, era um paraiso, depois\nd’aquelle inferno porque passára.</p>",
+    "<p>Estevam, que o infortunio lhe offerecera por companheiro,\nserviu-lhe de amigo e de auxilio durante tres\nannos, em que gradualmente se lhe foram esvaecendo\nda lembrança os desgostos e as desillusões.</p>",
+    "<p>Se para Manoel podesse ainda haver felicidade, quasi\nque aquelles tres annos se poderiam dizer felizes.</p>",
+    "<p>Desde a tarde em que saltára em terra, entre receios\ne esperanças, nunca mais encontrára alma onde derramasse\nas amarguras, que trasbordavam da sua, nunca\ntivera ninguem que o comprehendesse, nem que avaliasse\na sua dôr. O companheiro de grilheta, que lhe\nhaviam jungido, era um scelerado, com tantas mortes e\ntantos crimes, que horrorisava ouvil-o, e ainda mais\nvêl-o rir das maguas de amor. Ás queixas de Manoel,\nrespondia com imprecações, e se elle insistia, dava-lhe\npara que o deixasse com semelhantes pieguices.</p>",
+    "<p>Depois que o soltaram, nunca nem um só, dos que\nd’antes o tratavam, lhe mostrou boa feição, todos fugiam\ndo <i>grilheta</i>, alcunha que lhe tinham posto e que lhe\nrecordava a antiga condemnação.</p>",
+    "<p>Porque, clamem embora os philosophos, a rehabilitação\nmoral para o criminoso pobre é impossivel, para\no rico é inutil, ninguem lhe toma contas nem do passado\nnem do presente: o miseravel, porém, traz a corrente\npresa toda a vida, todos lh’a notam, todos lhe\napontam para ella, e embora elle diga: <i>vejam o que\nhoje sou</i>; todos lhe tornam: <i>vemos o que foste hontem</i>.</p>",
+    "<p>Por isso aquelle companheiro, que o comprehendia,\naquella solidão que o não accusava, aquelle mar e\naquelle ceu, que lhe lembravam o perdão e o infinito,\nforam como um calmante para a sua dôr, como uma\nestação de descanço na sua jornada de padecer.</p>",
+    "<p>Estação, que durou pouco e que uma borrasca desfez,\nn’uma tarde, em que já recolhiam da pesca, seguindo\npelo Tejo acima, a procurar abrigo n’alguma\nd’aquellas enseadas naturaes, que o rio abre, nas proximidades\nde Sacavem.</p>",
+    "<p>A <i>Desgraça</i>, apezar do vento á popa, seguia pouco,\ne arfava muito porque havia força de corrente, e a vasante\nia com grande rapidez.</p>",
+    "<p>Principiava a escurecer e o vento a carregar com a\nnoite, alguns trovões ouviam-se ao longe, e um temporal\nrijo se apparelhava para em pouco. O barco já\nnão dava pelo leme, e a cada momento se enchia d’agua;—ir\npara diante era quasi impossivel, e á primeira\nonda mais rija, o casco já velho, podia abrir-se de popa\ná prôa. Posto que não conhecessem a praia, em risco\nde bater n’alguma pedra, tentaram atravessar, e encalhar\nquanto antes, depois de esforços sobrehumanos\npara luctar com o temporal; mas quando aproavam\npara terra uma rajada mais forte lhes levou a vella, e\numa onda apanhando o bote pelo costado, metteu-lhe\na borda debaixo d’agua, e virou-o logo.</p>",
+    "<p>Só os que têem vivido parte da sua vida no mar é\nque avaliam bem quanto custa ao marinheiro deixar as\ntaboas, em que tem navegado, sejam ellas de bote catraio\nou de navio d’alto bordo. Para Manoel e para Estevam\no barco era a fortuna, a familia, o mundo inteiro,\nque as aguas lhes queriam roubar.</p>",
+    "<p>Agarrados a elle, mal se via já, trabalharam quanto\npoderam para vêr se o salvavam; mas, baldados esforços,\no que conseguiam n’um quarto de hora, perdia-lh’o\nn’um segundo uma onda mais valente. E as\nforças a faltarem-lhes, e a respiração a difficultar-se-lhes,\ne os braços a renderem-se-lhes.</p>",
+    "<p>—Já de noite—não podendo mais, tiveram de o largar,\ne por um instincto de conservação, que nos não\ndeixa nunca, cuidaram de se salvar nadando para terra.\nNão era cedo: acontecia-lhes o que succedera ao barco,\ne quando mais cresciam para a praia, animando-se e\nclamando um pelo outro, porque não se podiam vêr,\nmais os affastava a corrente, que seguia com uma velocidade\nde espantar.</p>",
+    "<p>Estevam não luctou por muito tempo. Mais velho e\nmais cançado, uma onda abafou-lhe o ultimo grito, e\ngalgou-lhe por cima da cabeça, entrando-lhe pela bocca\naberta convulsivamente n’um extremo resfolegar. Manoel\ncom o desespero de afogado, reuniu todas as forças,\ne n’um extremo alento enterrou um braço no lodo\nda praia, para que a agua o não levasse, procurando\njá por instincto conservar a cabeça ao cimo d’agua\npara gritar, e tomar a respiração.</p>",
+    "<p>Succeder-lhe-ia em pouco o mesmo que a Estevam\nse da terra o não ouvissem; correram em seu soccorro\ncom luzes e cabos, nadaram para onde se ouviam os\ngritos, e agarraram-no pelos cabellos, quando exhausto\nde forças ia mergulhar tambem.</p>",
+    "<p>—Quasi que não respirava.</p>",
+    "<p>A Providencia velava por elle, era a segunda vez\nque o salvava.</p>",
+    "<p>De manhã quando Manoel deu accordo de si, viu-se\ndeitado n’uma esteira perto da chaminé, onde ardia um\nbom fogo, e ao pé d’elle um rapazito de dez a doze\nannos a vigiar lhe o somno: já não sentia a fadiga da\nvespera, e tinha recuperado as forças com o descanço;\nia para se levantar e agradecer aos que o tinham salvado,\nquando a creança, pondo-lhe a mão sobre o hombro\nlhe disse:</p>",
+    "<p>—Não se levante, faz-lhe mal, a mãe não quer; e\ncomo elle teimasse, gritou:—mãe, accuda cá, o homem\nquer levantar-se, quer ir-se embora.</p>",
+    "<p>Á voz da creança abriu-se uma porta, e uma mulher,\nque teria trinta annos, quando muito, e que apesar\nde cançada pelo trabalho, ainda era formosa, appareceu\nno limiar.</p>",
+    "<p>Manoel apenas a entreviu, com o lusco-fusco da madrugada,\nque illuminava fracamente a casa, deu um\ngrito, levantou-se cambaleando e enfiou pela porta meia\naberta para a estrada.</p>",
+    "<p>Ella ao reconhecel-o tambem, encostou-se ao umbral\nda porta para não cair no chão.</p>",
+    "<p>Era Martha.</p>",
+    "<h3>V</h3>",
+    "<p>O céu tinha limpado de noite, o dia amanhecera sereno,\ne o sol aquecia bastante, apesar de ser no outono.\nE aquella estrada, então, que era um descampado!</p>",
+    "<p>A meia hora de caminho, andando sabe Deus como,\ncom a cabeça pelos ares e a rasão quasi transtornada,\nManoel teve de parar, ou, para melhor dizer, de cair\nn’um poial, que estava á beira da estrada debaixo de\numa nogueira velha.</p>",
+    "<p>Se não estivesse já experimentado na infelicidade, o\npobre homem, que pela sua má sina parecia ter nascido\nnas horas da desgraça, finava-se alli de todo.</p>",
+    "<p>Mas a canceira do corpo venceu a labutação do espirito;\nas horas, que levára de volta com o mar, o dia\nque passára e este que ia correndo sem comer; aquella\nvista e aquelle abalo, tudo junto deitaram-no como desmaiado\nsobre o poial onde ficou a dormir, a pensar, ou\na esmorecer, que nem elle mesmo soube nunca o modo\nporque fôra, até que um velho visinho e que por mais\nde uma vez chegára ao humbral da porta a encarar\ncom elle, o fez tornar a si batendo-lhe no hombro e\nperguntando-lhe se tencionava ficar para sempre alli\nestendido.</p>",
+    "<p>Manoel para aquellas bandas não sabia caminho nem\ncarreira, e que o soubesse não tinha alma de o seguir.\nO velho compadeceu-se d’elle, porque pelo fato e pelo\nfallar, conheceu logo que era estranho ao logar; offereceu-lhe,\npara passar a noite, um bocado de esteira,\npara matar a fome um pedaço de pão e uma cabeça de\nsarda, e para companhia a sua pessoa e conversação.</p>",
+    "<p>Acceitou, e seguiu o seu hospedeiro como por demais:\ne, sem dar fé do que fazia, comeu, deitou-se, e\ndormiu a noite de um somno.</p>",
+    "<p>Só nos romances é que os heroes não dormem depois\nde fortes abalos; na vida vulgar, na vida de todos\ne de todos os dias, depois dos grandes padecimentos,\nvem o cançasso mesmo da dôr, e depois o somno, ás\nvezes mais profundo, mais descançado, do que nas\noccasiões triviaes.</p>",
+    "<p>Na manhã do dia seguinte Manoel acordava tranquillo\ne quasi feliz. Ao cabo de tanta lucta, de tantos\nlances, e de tão grandes golpes, aquelle remanso, que\no velho lhe offerecia, aquelle apartamento do mundo,\naquelle mesquinho oasis, entre um cemiterio e um ancião\nque para elle se inclinava e se debruçava sobre a\ncova; entre dois tumulos, mas sempre oasis para o\nseu mundo deserto de affeições e de esperanças, era\no socego, o esquecimento, quasi a felicidade, felicidade\nda morte, mas ainda assim agradavel para os que nada\nesperam da vida.</p>",
+    "<p>Diz um aphorismo, dictado talvez pela descrença,\nmas provado pela experiencia, que um dia de desgraça\nestreita mais amisades do que annos de ventura; contaram-se\na sua vida, communicaram-se as suas infelicidades,\ne deram-se o nome de amigos.</p>",
+    "<p>Não eram interesseiros os protestos; e por isso, bem\nsinceros.</p>",
+    "<p>Até á morte do velho, Manoel viveu na sua companhia;\nenterrou-o, chorou sobre a sua sepultura, herdou-lhe\na pobre habitação e o descubiçado emprego, e\nn’essa posse estava quando em companhia do tio Joaquim\no encontrei.</p>",
+    "<h3>VI</h3>",
+    "<p>Haviam decorrido dois annos depois que viera do\ncampo, e, com toda a sinceridade o confesso, nunca\nmais me lembrou em Lisboa, nem o guarda do cemiterio,\nnem a sua historia, que o bom do tio Joaquim\nme referira.</p>",
+    "<p>Tive de voltar áquelles sitios e seguindo o caminho\npor onde viera da feira, comecei a avivar recordações,\na recontar de mim para mim aquellas horas tão felizes,\ntão descuidadas, tão folgazãs, que me tinham corrido\npor aquelles descampados, e a vêr por entre as moitas\ndos vallados, que a primavera perfumava de aromas\ne esmaltava de flôres, as saudades queridas d’aquelles\nencantados tempos.</p>",
+    "<p>Ao voltar da estrada quasi no mesmo ponto, em que\nos cavallos se haviam detido dois annos atraz, deteve-se\ntambem o que eu montava; obrigando-me a abandonar\naquellas regiões do idealismo pela realidade de\ntempo e de logar.</p>",
+    "<p>Não conhecia os sitios, tive de me orientar, invocando\nreminescencias antigas, e confrontando paragens,\npara me certificar onde estava.</p>",
+    "<p>A egreja, a casa do guarda, o proprio cemiterio, pareciam\nremoçados pelo influxo de alguma divindade\nbemfazeja. Inspiravam ainda tristeza aquelles logares,\nmas uma doce e placida melancholia succedia-se agora\nao desconforto e desalento, que ao attentar n’aquellas\nruinas, nos arrefeciam a alma.</p>",
+    "<p>O musgo estendia por partes o seu luxuriante manto\nde verdura, contrastando com o negrejar das cantarias,\ne dando e ganhando esplendores com o realce.\nBandos de pombos esvoaçavam em roda das escalavradas\nparedes, casando os arrulhos, beijando-se, perseguindo-se\nem revira-voltas graciosas, cortando os ares\nem todos os sentidos com elegantes curvas, affagando-se\ne brincando, espalhando sobre aquellas ruinas suaves\nperfumes de alegria e de amor. Perto a casa, alvejando\npor entre as latadas de jasmineiros e madresilvas,\no velho poial limpo e rebocado sob um caramanchão\nde heliotropos, e até a nogueira velha parecia\nmais viçosa e risonha.</p>",
+    "<p>O cemiterio, que da pequena elevação, onde parára,\nse avistava todo, tinha as ruas limpas e orladas de alecrim\ne alfazema, as lapides mais desafogadas de matto,\nas cruzinhas mais negras, as arvores mais cuidadas,\no chão recamado de flôres.</p>",
+    "<p>Tudo era novo para mim, mas tudo melhorára com\na innovação, e despidas as rugas de uma velhice precoce\nou de uma mocidade gasta e devassa, apresentava-se\ntudo agora com as louçanias de uma virilidade\nrobusta, de uma existencia descançada, serena, quasi\nfestiva.</p>",
+    "<p>Aquelle rejuvenescer estendera-se tambem ao antigo\nhabitante, que havia visto outr’ora sujo, maltrapilho,\nalquebrado, velho até; e que via agora assomar á\nporta tão aceiado, tão esbelto, tão remoçado, que foi\npreciso que me cumprimentasse e que eu o ouvisse\nfallar, para perceber que era o mesmo.</p>",
+    "<p>Apeei-me e mais curioso de que uma mulher, ou do\nque qualquer homem dos que n’este vicio lhes levam\nas palmas, procurei indagar o porquê d’aquellas mudanças.</p>",
+    "<p>Talvez pelo respeito, que todos por aquelles logares\nme tinham, consegui de Manoel a confissão da sua\nvida na parte que não conhecia, e em que se operára\naquella transformação.</p>",
+    "<p>Em resumo foi o seguinte:</p>",
+    "<p>Tempos depois da morte do seu antecessor, Manoel\nacordára uma noite ao bater-lhe á porta o acompanhamento\nde um enterro, que, como todos sabem, costumam\nno campo, ser fóra de horas.</p>",
+    "<p>Atraz do caixão vinham chorando a viuva, o filho do\nfinado, e alguns visinhos, que os acompanhavam.</p>",
+    "<p>E... para que hei de torturar a curiosidade dos\nmeus leitores, se é que a despertei em alguns, a viuva\nera Martha e o filho, aquella creança que vigiára o\nsomno de Manoel.</p>",
+    "<p>Encontravam-se pela terceira vez, mas d’esta finalmente\npara não mais se apartarem senão no tempo\nconsagrado ao luto. Martha contou-lhe como o Miguel\nnão morrêra das facadas, como se tinham casado depois,\ne como de Lisboa tinham vindo para aquelles sitios viver\nna companhia de um tio do marido, dono da fazenda\nonde foram depositar o nosso naufrago.</p>",
+    "<p>Viram ambos n’aquelle inesperado encontro ao pé\nde um cadaver, a vontade da Providencia que os reunia\nemfim depois de tantos azares. Esta conclusão, que\nnem por isso depunha muito a favor da sua logica,\npois que o encontro mais naturalmente provinha da\noccupação de Manoel, recebeu sobejo apoio na mutua\naffeição, que nunca se sumira de todo e que renascia\nagora mais valente e duradoira.</p>",
+    "<p>Martha justificou-se a seu modo, e uma torrente de\nlagrimas rematou-lhe a peroração talvez artificial, mas\nde grande effeito para o seu auditorio. Manoel enterneceu-se,\nacreditou-a, e chorou tambem. E, regada\ncom as lagrimas de ambos, desabrochou rapida a flôr\ndo hymeneu.</p>",
+    "<p>Casaram, não tiveram muitos filhos, não tiveram\nmesmo nenhum, mas o Miguelsinho, a quem o padrasto\nestimava como a si proprio, foi cimento mais que bastante\npara aquelle templo modesto de felicidade conjugal.</p>",
+    "<p>Quando Manoel acabava a sua historia, apparecia\nMartha á janella chamando-o e lançando uns punhados\nde milho a um rancho de gallinhas, que andavam pela\nestrada defronte da porta; e por uma azinhaga proxima\nassomava o Miguel tocando umas vaccas e umas\novelhas, que recolhiam do pasto.</p>",
+    "<p>—É feliz!... Disse-lhe eu tão senhor de mim e\ncom uns ares tão sentenciosos e profundos como se fizera\numa grande descoberta.</p>",
+    "<p>—Sou, graças a estes, e (levando-me á porta do cemiterio\npara me indicar uma cruz abraçada por uma\ncorôa de perpetuas), graças tambem áquelle que me\nperdoou o meu crime.</p>",
+    "<p>—Ainda pensa em semelhante coisa?</p>",
+    "<p>—Se penso, quiz matal-o!</p>",
+    "<p>Uma hora depois voltava para Lisboa, se não contricto\nao menos pensativo. Aquelle espectaculo tinha-me\nvalido por duzias de sermões.</p>",
+    "<p>É verdade que Manoel dizia o que sabia, por experiencia\npropria: e a maior parte dos nossos padres, não\nsabem o que dizem.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "VIII O guarda do cemiterio"
+    },
+    {
+      "paragraph": 1,
+      "title": "I"
+    },
+    {
+      "paragraph": 20,
+      "title": "II"
+    },
+    {
+      "paragraph": 36,
+      "title": "III"
+    },
+    {
+      "paragraph": 54,
+      "title": "IV"
+    },
+    {
+      "paragraph": 100,
+      "title": "V"
+    },
+    {
+      "paragraph": 112,
+      "title": "VI"
+    }
+  ],
+  "paragraphCount": 139,
+  "wordCount": 6044,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "63317",
+    "url": "https://www.gutenberg.org/cache/epub/63317/pg63317-images.html#VIII",
+    "edition": "Os contos do tio Joaquim, cap. VIII. Lisboa, Parceria Antonio Maria Pereira, 3.ª ed., 1900.",
+    "transcriptionCredits": "Produced by Rita Farinha and the Online DistributedProofreading Team at www.pgdp.net (This book wasproduced from scanned images of public domain materialfrom the Google Books project.)"
+  },
+  "description": "O guarda do cemiterio, de Rodrigo Paganino. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "O guarda do cemiterio, de Rodrigo Paganino. Leitura online, PDF e EPUB.",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#301e18",
+    "background": "#faf0ec",
+    "text": "#3b302c",
+    "muted": "#634f48",
+    "border": "#cfbcb6",
+    "track": "#d4b4a9"
+  },
+  "pdfPages": 26,
+  "downloads": {
+    "pdf": {
+      "filename": "o-guarda-do-cemiterio_rodrigo-paganino.pdf",
+      "bytes": 880522,
+      "sha256": "00220208279376211942168f401f1e29e356aa9d6c5297dcaf4569add1dcbc02"
+    },
+    "epub": {
+      "filename": "o-guarda-do-cemiterio_rodrigo-paganino.epub",
+      "bytes": 787247,
+      "sha256": "add01cb47d3a1737b6149fb55185d175a1965ebd5279979f81cd928159fa0762"
+    }
+  }
+}

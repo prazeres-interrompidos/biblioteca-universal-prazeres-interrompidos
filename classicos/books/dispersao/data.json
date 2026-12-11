@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "id": "dispersao",
+  "title": "Dispersão",
+  "originalTitle": "Dispersão",
+  "author": "Mário de Sá-Carneiro",
+  "language": "pt-PT",
+  "collection": "Poesia",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-11",
+  "publishedDate": "2026-12-11",
+  "releaseTag": "biblioteca-universal-30-edicoes-20261211",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-30-edicoes-20261211/",
+  "technical": [
+    "<b>Dispersão · Mário de Sá-Carneiro</b>",
+    "Biblioteca Universal · Poesia. Edição de Prazeres Interrompidos, 2026.",
+    "Edição-fonte: Lisboa, edição do autor, 1914. Doze poesias.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/21799/pg21799-images.html\">Project Gutenberg, eBook n.º 21799</a>.",
+    "Transcrição: Produced by Tiago Tejo.",
+    "Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "titlePage": {
+    "title": "Dispersão",
+    "author": "Mário de Sá-Carneiro",
+    "collection": "Poesia",
+    "genre": "Poesia",
+    "specialCollection": "",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "paragraphs": [
+    "<p id=\"s0\">I—Partida</p>",
+    "<h2 id=\"s1\">PARTIDA</h2>",
+    "<p id=\"s2\">Ao ver escoar-se a vida humanamente<br/>\n\nEm suas aguas certas, eu hesito,<br/>\n\nE detenho-me ás vezes na torrente<br/>\n\nDas coisas geniais em que medito.<br/>\n</p>",
+    "<p id=\"s3\">Afronta-me um desejo de fugir<br/>\n\nAo misterio que é meu e me seduz.<br/>\n\nMas logo me triunfo. A sua luz<br/>\n\nNão ha muitos que a saibam reflectir.<br/>\n</p>",
+    "<p id=\"s4\">A minh'alma nostalgica de àlem,<br/>\n\nCheia de orgulho, ensombra-se entretanto,<br/>\n\nAos meus olhos ungidos sobe um pranto<br/>\n\nQue tenho a força de sumir tambem.<br/>\n</p>",
+    "<p id=\"s5\">Porque eu reajo. A vida, a natureza,<br/>\n\nQue são para o artista? Coisa alguma.<br/>\n\nO que devemos é saltar na bruma,<br/>\n\nCorrer no asul á busca da beleza.<br/>\n</p>",
+    "<p id=\"s6\">É subir, é subir àlem dos ceus<br/>\n\nQue as nossas almas só acumularam,<br/>\n\nE prostrados resar, em sonho, ao Deus<br/>\n\nQue as nossas mãos de aureola lá douraram.<br/>\n</p>",
+    "<p id=\"s7\">É partir sem temor contra a montanha<br/>\n\nCingidos de quimera e d'irreal;<br/>\n\nBrandir a espada fulva e medieval,<br/>\n\nA cada hora acastelando em Espanha.<br/>\n</p>",
+    "<p id=\"s8\">É suscitar côres endoidecidas,<br/>\n\nSer garra imperial enclavinhada,<br/>\n\nE numa extrema-unção d'alma ampliada,<br/>\n\nViajar outros sentidos, outras vidas.<br/>\n</p>",
+    "<p id=\"s9\">Ser coluna de fumo, astro perdido,<br/>\n\nForçar os turbilhões aladamente,<br/>\n\nSer ramo de palmeira, agua nascente<br/>\n\nE arco de ouro e chama distendido…<br/>\n</p>",
+    "<p id=\"s10\">Asa longinqua a sacudir loucura,<br/>\n\nNuvem precoce de subtil vapor,<br/>\n\nAnsia revolta de misterio e olor,<br/>\n\nSombra, vertigem, ascensão—Altura!<br/>\n</p>",
+    "<p id=\"s11\">E eu dou-me todo neste fim de tarde<br/>\n\nÁ espira aerea que me eleva aos cumes.<br/>\n\nDoido de esfinges o horizonte arde,<br/>\n\nMas fico ileso entre clarões e gumes!…<br/>\n</p>",
+    "<p id=\"s12\">Miragem rôxa de nimbado encanto—<br/>\n\nSinto os meus olhos a volver-se em espaço!<br/>\n\nAlastro, venço, chego e ultrapasso;<br/>\n\nSou labirinto, sou licorne e acanto.<br/>\n</p>",
+    "<p id=\"s13\">Sei a Distancia, compreendo o Ar;<br/>\n\nSou chuva de ouro e sou espasmo de luz;<br/>\n\nSou taça de cristal lançada ao mar,<br/>\n\nDiadema e timbre, elmo rial e cruz…<br/>\n</p>",
+    "<p id=\"s14\">. . . . . . . . . . . . . . .\n. . . . . . . . . . . . . . .</p>",
+    "<p id=\"s15\">O bando das quimeras longe assoma…<br/>\n\nQue apoteose imensa pelos ceus!<br/>\n\nA côr já não é côr—é som e aroma!<br/>\n\nVem-me saudades de ter sido Deus…<br/>\n</p>",
+    "<p id=\"s16\">       *       *       *       *       *</p>",
+    "<p id=\"s17\">Ao triunfo maior, àvante pois!<br/>\n\nO meu destino é outro—é alto e é raro.<br/>\n\nUnicamente custa muito caro:<br/>\n\nA tristeza de nunca sermos dois…<br/>\n</p>",
+    "<p id=\"s18\"><i>Paris—fevereiro de 1913.</i></p>",
+    "<p id=\"s19\">II—Escavação</p>",
+    "<h2 id=\"s20\">ESCAVAÇÃO</h2>",
+    "<p id=\"s21\">Numa ansia de ter alguma cousa,<br/>\n\nDivago por mim mesmo a procurar,<br/>\n\nDesço-me todo, em vão, sem nada achar,<br/>\n\nE a minh'alma perdida não repousa.<br/>\n</p>",
+    "<p id=\"s22\">Nada tendo, decido-me a criar:<br/>\n\nBrando a espada: sou luz harmoniosa<br/>\n\nE chama genial que tudo ousa<br/>\n\nUnicamente á força de sonhar…<br/>\n</p>",
+    "<p id=\"s23\">Mas a vitória fulva esvai-se logo…<br/>\n\nE cinzas, cinzas só, em vez do fogo…<br/>\n\n—Onde existo que não existo em mim?<br/>\n</p>",
+    "<p id=\"s24\">. . . . . . . . . . . . . . .\n. . . . . . . . . . . . . . .</p>",
+    "<p id=\"s25\">Um cemiterio falso sem ossadas,<br/>\n\nNoites d'amor sem bôcas esmagadas—<br/>\n\nTudo outro espasmo que principio ou fim…<br/>\n</p>",
+    "<p id=\"s26\"><i>Paris 1913—maio 3.</i></p>",
+    "<p id=\"s27\">III—Inter-sonho</p>",
+    "<h2 id=\"s28\">INTER-SONHO</h2>",
+    "<p id=\"s29\">Numa incerta melodia<br/>\n\nToda a minh'alma se esconde.<br/>\n\nReminiscencias de Aonde<br/>\n\nPerturbam-me em nostalgia…<br/>\n</p>",
+    "<p id=\"s30\">Manhã d'armas! Manhã d'armas!<br/>\n\nRomaria! Romaria!<br/>\n</p>",
+    "<p id=\"s31\">. . . . . . . . . . . . . . .</p>",
+    "<p id=\"s32\">Tacteio… dobro… resvalo…</p>",
+    "<p id=\"s33\">. . . . . . . . . . . . . . .</p>",
+    "<p id=\"s34\">Princesas de fantasia<br/>\n\nDesencantam-se das flores…<br/>\n</p>",
+    "<p id=\"s35\">. . . . . . . . . . . . . . .</p>",
+    "<p id=\"s36\">Que pesadelo tão bom…</p>",
+    "<p id=\"s37\">. . . . . . . . . . . . . . .</p>",
+    "<p id=\"s38\">Pressinto um grande intervalo,<br/>\n\nDeliro todas as côres,<br/>\n\nVivo em roxo e morro em som…<br/>\n</p>",
+    "<p id=\"s39\"><i>Paris 1913—maio 6.</i></p>",
+    "<p id=\"s40\">IV—Alcool</p>",
+    "<h2 id=\"s41\">ALCOOL</h2>",
+    "<p id=\"s42\">Guilhotinas, pelouros e castelos<br/>\n\nResvalam longemente em procissão;<br/>\n\nVolteiam-me crepusclos amarelos,<br/>\n\nMordidos, doentios de roxidão.<br/>\n</p>",
+    "<p id=\"s43\">Batem asas d'aureola aos meus ouvidos,<br/>\n\nGrifam-me sons de côr e de perfumes,<br/>\n\nFerem-me os olhos turbilhões de gumes,<br/>\n\nDesce-me a alma, sangram-me os sentidos.<br/>\n</p>",
+    "<p id=\"s44\">Respiro-me no ar que ao longe vem,<br/>\n\nDa luz que me ilumina participo;<br/>\n\nQuero reunir-me, e todo me dissipo—<br/>\n\nLuto, estrebucho… Em vão! Silvo pra àlem…<br/>\n</p>",
+    "<p id=\"s45\">Corro em volta de mim sem me encontrar…<br/>\n\nTudo oscila e se abate como espuma…<br/>\n\nUm disco de ouro surge a voltear…<br/>\n\nFecho os meus olhos com pavor da bruma…<br/>\n</p>",
+    "<p id=\"s46\">Que droga foi a que me inoculei?<br/>\n\nÓpio d'inferno em vez de paraíso?…<br/>\n\nQue sortilegio a mim proprio lancei?<br/>\n\nComo é que em dôr genial eu me eteriso?<br/>\n</p>",
+    "<p id=\"s47\">Nem ópio nem morfina. O que me ardeu,<br/>\n\nFoi alcool mais raro e penetrante:<br/>\n\nÉ só de mim que eu ando delirante—<br/>\n\nManhã tão forte que me anoiteceu.<br/>\n</p>",
+    "<p id=\"s48\"><i>Paris 1913—maio 4.</i></p>",
+    "<p id=\"s49\">V—Vontade de dormir</p>",
+    "<h2 id=\"s50\">VONTADE DE DORMIR</h2>",
+    "<p id=\"s51\">Fios d'ouro puxam por mim<br/>\n\nA soërguer-me na poeira—<br/>\n\nCada um para o seu fim,<br/>\n\nCada um para o seu norte…<br/>\n</p>",
+    "<p id=\"s52\">. . . . . . . . . . . . . . .</p>",
+    "<p id=\"s53\">—Ai que saudade da morte…</p>",
+    "<p id=\"s54\">. . . . . . . . . . . . . . .</p>",
+    "<p id=\"s55\">Quero dormir… ancorar…</p>",
+    "<p id=\"s56\">. . . . . . . . . . . . . . .</p>",
+    "<p id=\"s57\">Arranquem-me esta grandeza!<br/>\n\n—Pra que me sonha a beleza,<br/>\n\nSe a não posso transmigrar?…<br/>\n</p>",
+    "<p id=\"s58\"><i>Paris 1913—maio 6.</i></p>",
+    "<p id=\"s59\">VI—Dispersão</p>",
+    "<h2 id=\"s60\">DISPERSÃO</h2>",
+    "<p id=\"s61\">Perdi-me dentro de mim<br/>\n\nPorque eu era labirinto,<br/>\n\nE hoje, quando me sinto,<br/>\n\nÉ com saudades de mim.<br/>\n</p>",
+    "<p id=\"s62\">Passei pela minha vida<br/>\n\nUm astro doido a sonhar.<br/>\n\nNa ansia de ultrapassar,<br/>\n\nNem dei pela minha vida…<br/>\n</p>",
+    "<p id=\"s63\">Para mim é sempre ontem,<br/>\n\nNão tenho amanhã nem hoje:<br/>\n\nO tempo que aos outros foge<br/>\n\nCai sobre mim feito ontem.<br/>\n</p>",
+    "<p id=\"s64\">(O Domingo de Paris<br/>\n\nLembra-me o desaparecido<br/>\n\nQue sentia comovido<br/>\n\nOs Domingos de Paris:<br/>\n</p>",
+    "<p id=\"s65\">Porque um domingo é familia,<br/>\n\nÉ bem-estar, é singeleza,<br/>\n\nE os que olham a beleza<br/>\n\nNão tem bem-estar nem familia).<br/>\n</p>",
+    "<p id=\"s66\">O pobre moço das ansias…<br/>\n\nTu, sim, tu eras alguem!<br/>\n\nE foi por isso tambem<br/>\n\nQue te abismaste nas ansias.<br/>\n</p>",
+    "<p id=\"s67\">A grande ave dourada<br/>\n\nBateu asas para os ceus,<br/>\n\nMas fechou-as saciada<br/>\n\nAo ver que ganhava os ceus.<br/>\n</p>",
+    "<p id=\"s68\">Como se chora um amante,<br/>\n\nAssim me choro a mim mesmo:<br/>\n\nEu fui amante inconstante<br/>\n\nQue se traíu a si mesmo.<br/>\n</p>",
+    "<p id=\"s69\">Não sinto o espaço que encerro<br/>\n\nNem as linhas que projecto:<br/>\n\nSe me olho a um espelho, érro—<br/>\n\nNão me acho no que projecto.<br/>\n</p>",
+    "<p id=\"s70\">Regresso dentro de mim,<br/>\n\nMas nada me fala, nada!<br/>\n\nTenho a alma amortalhada,<br/>\n\nSequinha, dentro de mim.<br/>\n</p>",
+    "<p id=\"s71\">Não perdi a minha alma,<br/>\n\nFiquei com ela, perdida.<br/>\n\nAssim eu choro, da vida,<br/>\n\nA morte da minha alma.<br/>\n</p>",
+    "<p id=\"s72\">Saudosamente recordo<br/>\n\nUma gentil companheira<br/>\n\nQue na minha vida inteira<br/>\n\nEu nunca vi… Mas recordo<br/>\n</p>",
+    "<p id=\"s73\">A sua bôca doirada<br/>\n\nE o seu corpo esmaecido,<br/>\n\nEm um halito perdido<br/>\n\nQue vem na tarde doirada.<br/>\n</p>",
+    "<p id=\"s74\">(As minhas grandes saudades<br/>\n\nSão do que nunca enlacei.<br/>\n\nAi, como eu tenho saudades<br/>\n\nDos sonhos que não sonhei!…)<br/>\n</p>",
+    "<p id=\"s75\">E sinto que a minha morte—<br/>\n\nMinha dispersão total—<br/>\n\nExiste lá longe, ao norte,<br/>\n\nNuma grande capital.<br/>\n</p>",
+    "<p id=\"s76\">Vejo o meu ultimo dia<br/>\n\nPintado em rôlos de fumo,<br/>\n\nE todo asul-de-agonia<br/>\n\nEm sombra e àlem me sumo.<br/>\n</p>",
+    "<p id=\"s77\">Ternura feita saudade,<br/>\n\nEu beijo as minhas mãos brancas…<br/>\n\nSou amor e piedade<br/>\n\nEm face dessas mãos brancas…<br/>\n</p>",
+    "<p id=\"s78\">Tristes mãos longas e lindas<br/>\n\nQue eram feitas pra se dar…<br/>\n\nNinguem mas quís apertar…<br/>\n\nTristes mãos longas e lindas…<br/>\n</p>",
+    "<p id=\"s79\">E tenho pena de mim,<br/>\n\nPobre menino ideal…<br/>\n\nQue me faltou afinal?<br/>\n\nUm élo? Um rastro?… Ai de mim!…<br/>\n</p>",
+    "<p id=\"s80\">Desceu-me nalma o crepusculo;<br/>\n\nEu fui alguem que passou.<br/>\n\nSerei, mas já não me sou;<br/>\n\nNão vivo, durmo o crepusculo.<br/>\n</p>",
+    "<p id=\"s81\">Alcool dum sôno outonal<br/>\n\nMe penetrou vagamente<br/>\n\nA difundir-me dormente<br/>\n\nEm uma bruma outonal.<br/>\n</p>",
+    "<p id=\"s82\">Perdi a morte e a vida,<br/>\n\nE, louco, não enlouqueço…<br/>\n\nA hora foge vivida,<br/>\n\nEu sigo-a, mas permaneço…<br/>\n</p>",
+    "<p id=\"s83\">. . . . . . . . . . . . . . .\n. . . . . . . . . . . . . . .</p>",
+    "<p id=\"s84\">Castelos desmantelados,<br/>\n\nLeões alados sem juba…<br/>\n</p>",
+    "<p id=\"s85\">. . . . . . . . . . . . . . .\n. . . . . . . . . . . . . . .</p>",
+    "<p id=\"s86\"><i>Paris—Maio de 1913.</i></p>",
+    "<p id=\"s87\">VII—Estátua falsa</p>",
+    "<h2 id=\"s88\">ESTÁTUA FALSA</h2>",
+    "<p id=\"s89\">Só de ouro falso os meus olhos se douram;<br/>\n\nSou esfinge sem misterio no poente.<br/>\n\nA tristeza das coisas que não foram<br/>\n\nNa minha'alma desceu veladamente.<br/>\n</p>",
+    "<p id=\"s90\">Na minha dôr quebram-se espadas de ansia,<br/>\n\nGomos de luz em treva se misturam.<br/>\n\nAs sombras que eu dimano não perduram,<br/>\n\nComo Ontem, para mim, Hoje é distancia.<br/>\n</p>",
+    "<p id=\"s91\">Já não estremeço em face do segredo;<br/>\n\nNada me aloira já, nada me aterra:<br/>\n\nA vida corre sobre mim em guerra,<br/>\n\nE nem sequer um arrepio de medo!<br/>\n</p>",
+    "<p id=\"s92\">Sou estrela ébria que perdeu os ceus,<br/>\n\nSereia louca que deixou o mar;<br/>\n\nSou templo prestes a ruir sem deus,<br/>\n\nEstátua falsa ainda erguida ao ar…<br/>\n</p>",
+    "<p id=\"s93\"><i>Paris 1913—Maio 5.</i></p>",
+    "<p id=\"s94\">VIII—Quasi</p>",
+    "<h2 id=\"s95\">QUASI</h2>",
+    "<p id=\"s96\">Um pouco mais de sol—eu era brasa,<br/>\n\nUm pouco mais de asul—eu era àlem.<br/>\n\nPara atingir, faltou-me um golpe d'asa…<br/>\n\nSe ao menos eu permanecesse àquem…<br/>\n</p>",
+    "<p id=\"s97\">Assombro ou paz? Em vão… Tudo esvaído<br/>\n\nNum baixo mar enganador d'espuma;<br/>\n\nE o grande sonho despertado em bruma,<br/>\n\nO grande sonho—ó dôr!—quasi vivido…<br/>\n</p>",
+    "<p id=\"s98\">Quasi o amor, quasi o triunfo e a chama,<br/>\n\nQuasi o principio e o fim—quasi a expansão…<br/>\n\nMas na minh'alma tudo se derrama…<br/>\n\nEmtanto nada foi só ilusão!<br/>\n</p>",
+    "<p id=\"s99\">De tudo houve um começo… e tudo errou…<br/>\n\n—Ai a dôr de ser-quasi, dôr sem fim…—<br/>\n\nEu falhei-me entre os mais, falhei em mim,<br/>\n\nAsa que se elançou mas não voou…<br/>\n</p>",
+    "<p id=\"s100\">Momentos d'alma que desbaratei…<br/>\n\nTemplos aonde nunca pus um altar…<br/>\n\nRios que perdi sem os levar ao mar…<br/>\n\nAnsias que foram mas que não fixei…<br/>\n</p>",
+    "<p id=\"s101\">Se me vagueio, encontro só indicios…<br/>\n\nOgivas para o sol—vejo-as cerradas;<br/>\n\nE mãos d'heroi, sem fé, acobardadas,<br/>\n\nPoseram grades sobre os precipicios…<br/>\n</p>",
+    "<p id=\"s102\">Num impeto difuso de quebranto,<br/>\n\nTudo encetei e nada possuí…<br/>\n\nHoje, de mim, só resta o desencanto<br/>\n\nDas coisas que beijei mas não vivi…<br/>\n</p>",
+    "<p id=\"s103\">. . . . . . . . . . . . . . .\n. . . . . . . . . . . . . . .</p>",
+    "<p id=\"s104\">Um pouco mais de sol—e fôra brasa,<br/>\n\nUm pouco mais de asul—e fora àlem.<br/>\n\nPara atingir, faltou-me um golpe d'asa…<br/>\n\nSe ao menos eu permanecesse àquem…<br/>\n</p>",
+    "<p id=\"s105\"><i>Paris 1913—maio 13.</i></p>",
+    "<p id=\"s106\">IX—Como eu não possuo</p>",
+    "<h2 id=\"s107\">COMO EU NÃO POSSUO</h2>",
+    "<p id=\"s108\">Olho em volta de mim. Todos possuem—<br/>\n\nUm afecto, um sorriso ou um abraço.<br/>\n\nSó para mim as ansias se diluem<br/>\n\nE não possuo mesmo quando enlaço.<br/>\n</p>",
+    "<p id=\"s109\">Roça por mim, em longe, a teoria<br/>\n\nDos espasmos golfados ruivamente;<br/>\n\nSão extases da côr que eu fremiria,<br/>\n\nMas a minh'alma pára e não os sente!<br/>\n</p>",
+    "<p id=\"s110\">Quero sentir. Não sei… perco-me todo…<br/>\n\nNão posso afeiçoar-me nem ser eu:<br/>\n\nFalta-me egoismo pra ascender ao ceu,<br/>\n\nFalta-me unção pra me afundar no lodo.<br/>\n</p>",
+    "<p id=\"s111\">Não sou amigo de ninguem. Pra o ser<br/>\n\nForçoso me era antes possuir<br/>\n\nQuem eu estimasse—ou homem ou mulher,<br/>\n\nE eu não logro nunca possuir!…<br/>\n</p>",
+    "<p id=\"s112\">Castrado d'alma e sem saber fixar-me,<br/>\n\nTarde a tarde na minha dôr me afundo…<br/>\n\n—Serei um emigrado doutro mundo<br/>\n\nQue nem na minha dôr posso encontrar-me?…<br/>\n</p>",
+    "<p id=\"s113\">       *       *       *       *       *</p>",
+    "<p id=\"s114\">Como eu desejo a que ali vai na rua,<br/>\n\nTão agil, tão agreste, tão de amor…<br/>\n\nComo eu quisera emmaranha-la nua,<br/>\n\nBebê-la em espasmos d'harmonia e côr!…<br/>\n</p>",
+    "<p id=\"s115\">Desejo errado… Se a tivera um dia,<br/>\n\nToda sem véus, a carne estilisada<br/>\n\nSob o meu corpo arfando transbordada,<br/>\n\nNem mesmo assim—ó ansia!—eu a teria…<br/>\n</p>",
+    "<p id=\"s116\">Eu vibraria só agonisante<br/>\n\nSobre o seu corpo d'extases dourados,<br/>\n\nSe fosse aqueles seios transtornados,<br/>\n\nSe fosse aquele sexo aglutinante…<br/>\n</p>",
+    "<p id=\"s117\">De embate ao meu amor todo me rúo,<br/>\n\nE vejo-me em destroço até vencendo:<br/>\n\nÉ que eu teria só, sentindo e sendo<br/>\n\nAquilo que estrebucho e não possuo.<br/>\n</p>",
+    "<p id=\"s118\"><i>Paris—maio 1913.</i></p>",
+    "<p id=\"s119\">X—Alem-tedio</p>",
+    "<h2 id=\"s120\">ALEM-TEDIO</h2>",
+    "<p id=\"s121\">Nada me expira já, nada me vive—<br/>\n\nNem a tristeza nem as horas belas.<br/>\n\nDe as não ter e de nunca vir a tê-las,<br/>\n\nFartam-me até as coisas que não tive.<br/>\n</p>",
+    "<p id=\"s122\">Como eu quisera, emfim d'alma esquecida,<br/>\n\nDormir em paz num leito d'hospital…<br/>\n\nCansei dentro de mim, cansei a vida<br/>\n\nDe tanto a divagar em luz irreal.<br/>\n</p>",
+    "<p id=\"s123\">Outróra imaginei escalar os ceus<br/>\n\nÁ força de ambição e nostalgia,<br/>\n\nE doente-de-Novo, fui-me Deus<br/>\n\nNo grande rastro fulvo que me ardia.<br/>\n</p>",
+    "<p id=\"s124\">Parti. Mas logo regressei á dôr,<br/>\n\nPois tudo me ruíu… Tudo era igual:<br/>\n\nA quimera, cingida, era real,<br/>\n\nA propria maravilha tinha côr!<br/>\n</p>",
+    "<p id=\"s125\">Ecoando-me em silencio, a noite escura<br/>\n\nBaixou-me assim na queda sem remedio;<br/>\n\nEu proprio me traguei na profundura,<br/>\n\nMe sequei todo, endureci de tedio.<br/>\n</p>",
+    "<p id=\"s126\">E só me resta hoje uma alegria:<br/>\n\nÉ que, de tão iguais e tão vazios,<br/>\n\nOs instantes me esvoam dia a dia<br/>\n\nCada vez mais velozes, mais esguios…<br/>\n</p>",
+    "<p id=\"s127\"><i>Paris 1913—maio 15.</i></p>",
+    "<p id=\"s128\">XI—Rodopio</p>",
+    "<h2 id=\"s129\">RODOPIO</h2>",
+    "<p id=\"s130\">Volteiam dentro de mim,<br/>\n\nEm rodopio, em novelos,<br/>\n\nMilagres, uivos, castelos,<br/>\n\nForcas de luz, pesadelos,<br/>\n\nAltas torres de marfim.<br/>\n</p>",
+    "<p id=\"s131\">Ascendem helices, rastros…<br/>\n\nMais longe coam-me soís;<br/>\n\nHa promontorios, farois,<br/>\n\nUpam-se estatuas d'herois,<br/>\n\nOndeiam lanças e mastros.<br/>\n</p>",
+    "<p id=\"s132\">Zebram-se armadas de côr,<br/>\n\nSingram cortejos de luz,<br/>\n\nRuem-se braços de cruz,<br/>\n\nE um espelho reproduz,<br/>\n\nEm treva, todo o esplendor…<br/>\n</p>",
+    "<p id=\"s133\">Cristais retinem de medo,<br/>\n\nPrecipitam-se estilhaços,<br/>\n\nChovem garras, manchas, laços…<br/>\n\nPlanos, quebras e espaços<br/>\n\nVertiginam em segredo.<br/>\n</p>",
+    "<p id=\"s134\">Luas d'oiro se embebedam,<br/>\n\nRainhas desfolham lirios;<br/>\n\nContorcionam-se cirios,<br/>\n\nEnclavinham-se delirios.<br/>\n\nListas de som enveredam…<br/>\n</p>",
+    "<p id=\"s135\">Virgulam-se aspas em vozes,<br/>\n\nLetras de fogo e punhais;<br/>\n\nHa missas e bacanais,<br/>\n\nExecuções capitais,<br/>\n\nRegressos, apoteoses.<br/>\n</p>",
+    "<p id=\"s136\">Silvam madeixas ondeantes,<br/>\n\nPungem labios esmagados,<br/>\n\nHa corpos emmaranhados,<br/>\n\nSeios mordidos, golfados,<br/>\n\nSexos mortos d'anseantes…<br/>\n</p>",
+    "<p id=\"s137\">(Ha incenso de esponsais,<br/>\n\nHa mãos brancas e sagradas,<br/>\n\nHa velhas cartas rasgadas,<br/>\n\nHa pobres coisas guardadas—<br/>\n\nUm lenço, fitas, dedais…)<br/>\n</p>",
+    "<p id=\"s138\">Ha elmos, troféus, mortalhas,<br/>\n\nEmanações fugidias,<br/>\n\nReferencias, nostalgias,<br/>\n\nRuinas de melodias,<br/>\n\nVertigens, erros e falhas.<br/>\n</p>",
+    "<p id=\"s139\">Ha vislumbres de não-ser,<br/>\n\nRangem, de vago, neblinas;<br/>\n\nFulcram-se poços e minas,<br/>\n\nMeandros, pauis, ravinas<br/>\n\nQue não ouso percorrer…<br/>\n</p>",
+    "<p id=\"s140\">Ha vácuos, ha bolhas d'ar,<br/>\n\nPerfumes de longes ilhas,<br/>\n\nAmarras, lemes e quilhas—<br/>\n\nTantas, tantas maravilhas<br/>\n\nQue se não podem sonhar!…<br/>\n</p>",
+    "<p id=\"s141\"><i>Paris—maio 1913.</i></p>",
+    "<p id=\"s142\">XII—A Queda</p>",
+    "<h2 id=\"s143\">A QUEDA</h2>",
+    "<p id=\"s144\">E eu que sou o rei de toda esta incoerencia,<br/>\n\nEu proprio turbilhão, anseio por fixa-la<br/>\n\nE giro até partir… Mas tudo me resvala<br/>\n\nEm bruma e sonolencia.<br/>\n</p>",
+    "<p id=\"s145\">Se acaso em minhas mãos fica um pedaço d'ouro,<br/>\n\nVolve-se logo falso… ao longe o arremesso…<br/>\n\nEu morro de desdem em frente dum tesouro,<br/>\n\nMorro á mingua, de excesso.<br/>\n</p>",
+    "<p id=\"s146\">Alteio-me na côr á força de quebranto,<br/>\n\nEstendo os braços d'alma—e nem um espasmo venço!…<br/>\n\nPeneiro-me na sombra—em nada me condenso…<br/>\n\nAgonias de luz eu vibro ainda emtanto.<br/>\n</p>",
+    "<p id=\"s147\">Não me pude vencer, mas posso-me esmagar,<br/>\n\n—Vencer ás vezes é o mesmo que tombar—<br/>\n\nE como inda sou luz, num grande retrocesso,<br/>\n\nEm raivas ideais, ascendo até ao fim:<br/>\n\nÓlho do alto o gelo, ao gelo me arremesso…<br/>\n\n. . . . . . . . . . . . . . .<br/>\n\nTombei…<br/>\n\n         E fico só esmagado sobre mim!…<br/>\n</p>",
+    "<p id=\"s148\"><i>Paris 1913—maio 8.</i></p>",
+    "<p id=\"s149\">Mario de SÁ-CARNEIRO.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 1,
+      "title": "PARTIDA"
+    },
+    {
+      "paragraph": 20,
+      "title": "ESCAVAÇÃO"
+    },
+    {
+      "paragraph": 28,
+      "title": "INTER-SONHO"
+    },
+    {
+      "paragraph": 41,
+      "title": "ALCOOL"
+    },
+    {
+      "paragraph": 50,
+      "title": "VONTADE DE DORMIR"
+    },
+    {
+      "paragraph": 60,
+      "title": "DISPERSÃO"
+    },
+    {
+      "paragraph": 88,
+      "title": "ESTÁTUA FALSA"
+    },
+    {
+      "paragraph": 95,
+      "title": "QUASI"
+    },
+    {
+      "paragraph": 107,
+      "title": "COMO EU NÃO POSSUO"
+    },
+    {
+      "paragraph": 120,
+      "title": "ALEM-TEDIO"
+    },
+    {
+      "paragraph": 129,
+      "title": "RODOPIO"
+    },
+    {
+      "paragraph": 143,
+      "title": "A QUEDA"
+    }
+  ],
+  "paragraphCount": 150,
+  "wordCount": 2468,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "21799",
+    "url": "https://www.gutenberg.org/cache/epub/21799/pg21799-images.html",
+    "edition": "Lisboa, edição do autor, 1914. Doze poesias.",
+    "transcriptionCredits": "Produced by Tiago Tejo"
+  },
+  "description": "Dispersão, de Mário de Sá-Carneiro. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Dispersão, de Mário de Sá-Carneiro. Leitura online, PDF e EPUB.",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#806146",
+    "background": "#faf3ec",
+    "text": "#3b332c",
+    "muted": "#635548",
+    "border": "#cfc1b6",
+    "track": "#d4bda9"
+  },
+  "pdfPages": 20,
+  "downloads": {
+    "pdf": {
+      "filename": "dispersao_mario-de-sa-carneiro.pdf",
+      "bytes": 518847,
+      "sha256": "f3f341756ff8160f9fb589b8fcee12680810145b3d11c1f54ccd1e513f8180fd"
+    },
+    "epub": {
+      "filename": "dispersao_mario-de-sa-carneiro.epub",
+      "bytes": 457968,
+      "sha256": "01b1a526e6bae73fd353ecab681b13f6b4a0871c609be0dd9cdb5905bcfb13cd"
+    }
+  }
+}
