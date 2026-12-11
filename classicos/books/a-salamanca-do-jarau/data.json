@@ -1,0 +1,1889 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "id": "a-salamanca-do-jarau",
+  "title": "A Salamanca do Jarau",
+  "originalTitle": "A Salamanca do Jarau",
+  "author": "João Simões Lopes Neto",
+  "language": "pt-BR",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-11",
+  "publishedDate": "2026-12-11",
+  "releaseTag": "classicos-a-salamanca-do-jarau-20261211",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-salamanca-do-jarau-20261211/",
+  "technical": [
+    "<b>A Salamanca do Jarau · João Simões Lopes Neto</b>",
+    "Biblioteca Universal · Contos. Edição de Prazeres Interrompidos, 2026.",
+    "Edição-fonte: Lendas do Sul. Pelotas, Echenique &amp; C., 1913.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/2837/pg2837-images.html#id00076\">Project Gutenberg, eBook n.º 2837</a>.",
+    "Transcrição: Produced by Luiz Antônio Gusmão.",
+    "Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "titlePage": {
+    "title": "A Salamanca do Jarau",
+    "author": "João Simões Lopes Neto",
+    "collection": "Contos",
+    "genre": "Contos",
+    "specialCollection": "Um livro, um conto",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "paragraphs": [
+    "<p id=\"s0\">*A SALAMANCA DO JARAU*\n<i>A Alcides Maya</i></p>",
+    "<p id=\"s1\">O Serro do Jarau 1<br/>\n\nA salamanca 2<br/>\n</p>",
+    "<h2 id=\"s2\">I</h2>",
+    "<p id=\"s3\">Era um dia…,</p>",
+    "<p id=\"s4\">um dia, um gaúcho pobre, Blau, de nome, guasca de bom porte, mas que\nsó tinha de seu um cavalo gordo, o facão afiado e as estradas reais,\nestava conchavado de posteiro, ali na entrada do rincão; e nesse dia\nandava campeando um boi barroso.</p>",
+    "<p id=\"s5\">E no tranquito andava, olhando; olhando para o fundo das sangas;\npara o alto das coxilhas, ao comprido das canhadas; talvez deitado\nestivesse entre as carquejas — a carqueja é sinal de campo bom —,\npor isso o campeiro ás vezes alçava-se nos estribos e, de mão em\npala sobre os olhos, firmava mais a vista entorno; mas o boi\n]barroso, crioulo daquela querência, não aparecia; e Blau ia\ncampeiando, campeiando…</p>",
+    "<p id=\"s6\">Campeiando e cantando:</p>",
+    "<p id=\"s7\">“Meu bonito boi barroso,<br/>\n\nQue eu já contava perdido,<br/>\n\nDeixando o rastro na areia<br/>\n\nFoi logo reconhecido.<br/>\n</p>",
+    "<p id=\"s8\">“Montei no cavalo escuro<br/>\n\nE trabalhei logo de espora;<br/>\n\nE gritei — aperta, gente,<br/>\n\nQue o meu boi se vai embora! —<br/>\n</p>",
+    "<p id=\"s9\">“No cruzar uma picada,<br/>\n\nMeu cavalo relinchou,<br/>\n\nDei de rédea para a esquerda,<br/>\n\nE o meu boi me atropelou!<br/>\n</p>",
+    "<p id=\"s10\">“Nos tentos levava um laço<br/>\n\nDe vinte e cinco rodilhas.<br/>\n\nP’ra laçar o boi barroso<br/>\n\nLá no alto das coxilhas!<br/>\n</p>",
+    "<p id=\"s11\">“Mas o mato carrasquento<br/>\n\nOnde o boi ‘stava embretado,<br/>\n\nNão quis usar o meu laço<br/>\n\nP’ra não vê-lo retalhado<br/>\n</p>",
+    "<p id=\"s12\">“E mandei fazer um laço<br/>\n\nDa casca do jacaré,<br/>\n\nP’ra laçar meu boi barroso<br/>\n\nNum redomão pangaré.<br/>\n</p>",
+    "<p id=\"s13\">“E mandei fazer um laço<br/>\n\nDo couro da jacutinga,<br/>\n\nP’ra laçar meu boi barroso<br/>\n\nLá no passo da restinga.<br/>\n</p>",
+    "<p id=\"s14\">“E mandei fazer um laço<br/>\n\nDo couro da capivara<br/>\n\nP’ra laçar meu boi barroso<br/>\n\nNem que fosso à meia-cara;<br/>\n</p>",
+    "<p id=\"s15\">“Este era um laço de sorte,<br/>\n\nPois quebrou do boi a balda”…<br/>\n\n . . . . . . . . . . . . . . . .<br/>\n\n . . . . . . . . . . . . . . . .<br/>\n</p>",
+    "<p id=\"s16\">No tranquito ia, cantando, e pensando na sua pobreza,\nno atraso das suas cousas.</p>",
+    "<p id=\"s17\">No atraso das suas cousas, desde o dia em que topou — cara à cara!\n— com o Caipora num campestre da serra grande, p’ra lá,\nmuito longe no Botucaraí…</p>",
+    "<p id=\"s18\">A lua ia recém saindo…; e foi à boquinha da noite…</p>",
+    "<p id=\"s19\">Hora de agouro pois então!…</p>",
+    "<p id=\"s20\">Gaúcho valente que era dantes, ainda era valente agora; mas, quando\ncruzava o facão com qualquer paisano, o ferro da sua mão ia mermando\ne o do contrario o lanhava…</p>",
+    "<p id=\"s21\">Domador destorcido e parador, que, por só pabolajem gostava de\npaletear, ainda era domador agora; mas, quando gineteava mais\nfolheiro, ás vezes, num redepente, era volteado…</p>",
+    "<p id=\"s22\">De mão feliz para plantar, que não lhe chochava semente nem muda de\nraiz se perdia, ainda era plantador, agora; mas, quando a semeadura\nia apontando da terra, dava uma praga em toda, tanta, que benzedura\nnão vencia…; e o arvoredo do seu plantio crescia entecado e mal\nfloria, e quando dava fruta, era mixe e era azeda…</p>",
+    "<p id=\"s23\">E assim, por esse teor, as cousas corriam-lhe mal; e pensando nelas\no gaúcho pobre, Blau, de nome, ia, ao tranquito, campeiando, sem\ntopar co’o boi barroso.</p>",
+    "<p id=\"s24\">De repente, na volta duma reboleira, bem na beirada dum boqueirão,\nsofrenou o tostado…: ali em frente, quieto e manso, estava um\nvulto, de face tristinha e mui branca.</p>",
+    "<p id=\"s25\">Aquele vulto de face branca… aquela face tristonha!…</p>",
+    "<p id=\"s26\">Já ouvira falar dele, sim, não uma nem duas, mas muitas vezes…; e\nde homens que o procuravam, de todas as pintas, vindos de longe, num\npropósito, para endrominas de encantamentos…, conversas que se\nfalavam baixinho, como num medo; p’r’o caso, os que podiam não\ncontavam, porque uns, desandavam apatetados e vagavam por aí, sem\ndizer cousa com cousa, e outros calavam-se muito bem calados, talvez\npor juramento dado…</p>",
+    "<p id=\"s27\">Aquele vulto era o santão da salamanca do serro.</p>",
+    "<p id=\"s28\">Blau Nunes sofrenou o cavalo.</p>",
+    "<p id=\"s29\">Correu-lhe um arrepio no corpo, mas era tarde para recuar: um homem\né para outro homem!…</p>",
+    "<p id=\"s30\">E como era ele</p>",
+    "<p id=\"s31\">quem chegava, ele é que tinha de louvar; saudou:</p>",
+    "<p id=\"s32\">— Láus’ Sus’ Cris’!…3</p>",
+    "<p id=\"s33\">— Para sempre, amem! disse o outro, e logo ajuntou: O boi barroso\nvai trepando serro acima, vai trepando… Ele anda cumprindo\no seu fadário..4</p>",
+    "<p id=\"s34\">Blau Nunes pasmou do adivinho; mas respostou:</p>",
+    "<p id=\"s35\">— Vou no rastro!…</p>",
+    "<p id=\"s36\">— Está enredado…</p>",
+    "<p id=\"s37\">— Sou tapejara, sei tudo, palmo a palmo, até à boca preta do fumo\ndo serro…</p>",
+    "<p id=\"s38\">— Tu… tu, paisano, sabes a entrada da salamanca?…</p>",
+    "<p id=\"s39\">— É lá?… Então, sei, sei! A salamanca do serro do Jarau!…<br/>\n\nDesde a minha avó charrua, que eu ouvi falar!…<br/>\n</p>",
+    "<p id=\"s40\">— O que contava a tua avó?</p>",
+    "<p id=\"s41\">— A mãe da minha mãe dizia assim:</p>",
+    "<h2 id=\"s42\">II</h2>",
+    "<p id=\"s43\">— Na terra dos espanhóis, do outro lado do mar, havia uma cidade\nchamada—Salamanca — onde viveram os mouros, os mouros que eram\nmestres nas artes de magia; e era numa furna escura que eles\nguardavam o condão mágico, por causa da luz branca do sol,\nque diz’ que desmancha a força da bruxaria…</p>",
+    "<p id=\"s44\">O condão estava no regaço de uma fada velha, que era uma princesa\nmoça, encantada, e bonita como só ela!…</p>",
+    "<p id=\"s45\">Num mês de quaresma os mouros escarneceram muito do jejum dos\nbatizados, e logo perderam uma batalha muito pelejada; e vencidos\nforam obrigados ajoelharem-se ao pé da Cruz Bendita… e a baterem\nnos peitos, pedindo perdão…</p>",
+    "<p id=\"s46\">Então, depois, alguns, fingidos de cristãos, passaram o mar e vieram\ndar nestas terras sossegadas, procurando riquezas, ouro, prata,\npedras finas, gomas cheirosas… riquezas para levantar de novo o\nseu poder e alçar de novo a Meia-Lua sobre a Estrela de Belém…</p>",
+    "<p id=\"s47\">E para segurança das suas traças trouxeram escondida a fada velha,\nque era a sua formosa princesa moça…</p>",
+    "<p id=\"s48\">E devia ter mesmo muito força o condão, porque nem os navios se\nafundaram, nem os frades de bordo desconfiaram, nem os próprios\nsantos que vinham, não sentiram…</p>",
+    "<p id=\"s49\">Nem admira, porque o condão das mouras encantadas sempre aplastou a\nalma dos frades e não se importa com os santos do altar, porque\nesses são só imagens…</p>",
+    "<p id=\"s50\">Assim bateram nas praias da gente pampeana os tais mouros e mais\noutros espanhóis renegados. E como eles eram, todos, de alma\ncondenada, mal puseram pé em terra, logo na meia noite da primeira\nsexta-feira foram visitados pelo Diabo deles, que neste lado do\nmundo era chamado de Anhangá-pitã5 e mui respeitado. Então, mouros e\nrenegados disseram ao que vinham; e Anhangá-pitã folgou muito;\nfolgou, porque a gente nativa daquelas campanhas e destas serras era\ngente sem cobiça de riquezas, que só comia a caça, o peixe, a fruta\ne as raízes que Tupã despejava sem conta, para todos, das suas mãos\nsempre abertas e fazedoras…</p>",
+    "<p id=\"s51\">Por isso Anhangá-pitã folgou, porque assim minava para o peito dos\ninocentes as maldades encobertas que aqueles chegados traziam…; e\npois, escutando o que eles ambicionavam para vencer a Cruz com a\nforça do Crescente, o maldoso pegou do condão mágico — que navegara\nem navio bento e entre frades rezadores e santos milagrosos —,\nesfregou-o no suor do seu corpo e virou-o em pedra transparente; e\nlançando o bafo queimante do seu peito sobre a fada moura, demudou-a\nteiniaguá6 , sem cabeça. E por cabeça encravou então no novo corpo da\nencantada a pedra, aquela, que era o condão, aquele.</p>",
+    "<p id=\"s52\">E como já era sobre a madrugada, no crescimento da primeira luz do\ndia, do sol vermelho que ia querendo romper  dos confins por sobre o\nmar, por isso a cabeça de pedra transparente ficou vermelha como\nbrasa e tão brilhante que os olhos de gente vivente não podiam parar\nnele, ficando encandeiados, quase cegos!…</p>",
+    "<p id=\"s53\">E desfez-se a companhia até o dia da peleja da nova batalha. E\nchamaram — salamanca — à furna desse encontro; e o nome ficou\np’r’as furnas todas, em lembrança da cidade dos mestres mágicos.</p>",
+    "<p id=\"s54\">Levantou-se um ventarrão de tormenta e Anhangá-pitã, trazendo num\nbocó a teiniaguá, montou nele, de salto, e veio correndo sobre a\ncorrenteza do Uruguai, por léguas e léguas, até as suas nascentes,\nentre serranias macotas.</p>",
+    "<p id=\"s55\">Depois, desceu, sempre com ela; em sete noites de sexta-feira\nensinou-lhe a vaqueanajem de todas as furnas recamadas de tesouros\nescondidos… escondidos pelos cauílas, perdidos para os medrosos e\nachadio de valentes… E a mais desses, muitos outros tesouros que a\nterra esconde e que só os olhos do zaorís7 podem vispar…</p>",
+    "<p id=\"s56\">Então Anahangá-pitã, cansado pegou num cochilo pesado, esperando o\ncardume da desgraças novas, que deviam pegar p’ra sempre…</p>",
+    "<p id=\"s57\">Só não tomou tenência que a teiniaguá era mulher…</p>",
+    "<p id=\"s58\">Aqui está tudo o que eu sei, que a minha avó charrúa8 contava à minha\nmãe, e que ela já ouviu, como cousa velha, contar por outros que,\nesses, viram!…</p>",
+    "<p id=\"s59\">E Blau Nunes bateu o chapéu para o alto da cabeça, deu um safanão no\ncinto, aprumando o facão…; foi parando o gesto e ficou-se olhando,\nsem mira, para muito longe, para onde a vista não chegava mas onde o\nsonho acordado que havia nos seus olhos chegava de sobra e ainda\npassava… ainda passava, porque o sonho não tem\nlindeiros nem tapumes…</p>",
+    "<p id=\"s60\">Falou então</p>",
+    "<p id=\"s61\">o vulto de face branca e tristonha; falou em voz macia.\nE disse assim:</p>",
+    "<h3 id=\"s62\">III</h3>",
+    "<p id=\"s63\">É certo:</p>",
+    "<p id=\"s64\">não tomou tenência que a teiniaguá era mulher… Ouve paisano.</p>",
+    "<p id=\"s65\">No costado da cidade  onde eu vivia havia uma lagoa, larga e funda,\ncom uma ilha de palmital, no meio. Havia uma lagoa…</p>",
+    "<p id=\"s66\">A minha cabeça foi banhada na água  benta da pia, mas nela\nencontraram soberbos pensamentos maus… O meu peito foi ungido com\nos santos óleos, mas nele entrou a doçura que tanto amarga,\ndo pecado…</p>",
+    "<p id=\"s67\">A minha boca provou do sal piedoso… e nela entrou a frescura\nque requeima, dos beijos da tentadora…</p>",
+    "<p id=\"s68\">Mas, é que assim era o fado… ; tempo e homem virão para me\nlibertar, quebrando o encantamento que me amarra; duzentos anos hão\nde findar; eu esperarei no entanto, vivendo na minha tristeza seca,\ntristeza de arrependido que não chora…</p>",
+    "<p id=\"s69\">Tudo o que me volteia no ar tem seu dia de aquietar-se no chão…</p>",
+    "<p id=\"s70\">Era eu que cuidava dos altares e ajudava a missa dos santos padres\nna igreja de S. Tomé, do lado ao poente do grande rio Uruguai. Sabia\nbem acender os círios, feitos com a cera virgem das abelheiras da\nserra; e bem balançar o turíbulo, fazendo ondear a fumaça cheirosa\ndo rito; e bem tocar a santos, na quina do altar, dois degraus\nabaixo, à direita do padre; e dizia as palavras do missal; e nos\ndias de festa sabia repicar o sino; e bater as horas, e dobrar a\nfinados… Eu era o sacristão.</p>",
+    "<p id=\"s71\">Um dia, na hora do mormaço, todo o povo estava nas sombras,\nsesteando; nem voz grossa de homem, nem cantoria das moças, nem\nchoro de crianças: tudo sesteava. O sol faiscava nos pedregulhos\nlustrosos, e a luz parecia que tremia, peneirada no ar parado, sem\numa viração.</p>",
+    "<p id=\"s72\">Foi nessa hora que eu saí da igreja, pela portinha da sacristia,\nlevando no corpo a frescura da sombra benta, levando na roupa o\ncheiro da fumaça piedosa. E sai sem pensar em nada, nem de bem nem\nde mal; fui andando como levado…</p>",
+    "<p id=\"s73\">Todo o povo sesteava, por isso ninguém viu.</p>",
+    "<p id=\"s74\">A água da lagoa borbulhava toda, numa fervura, ronquejando tal e\nqual como uma marmita no borralho. Por certo que lá embaixo, dentro\nda terra é que estaria o braseiro que levantava aquela fervura que\ncozinhava os juncos e as traíras e pelava as pernas dos socós e\nespantava todos os mais bichos barulhentos daquelas águas…</p>",
+    "<p id=\"s75\">Eu vi, vi o milagre de ferver toda uma lagoa… ferver,\nsem fogo que se visse!</p>",
+    "<p id=\"s76\">A mão direita, pelo costume, andou a fazer o “Pelo Sinal”… e\nparou, pesada como chumbo; quis rezar um “Credo”, e a lembrança\ndele recuou; e voltar, correr e mostrar o Santíssimo… e tanger o\nsino em dobre… e chamar o padre superior, tudo para esconjurar\naquela obra do inferno… e nada fiz… sem força na vontade, nada\nfiz… nada fiz, sem governo no corpo!…</p>",
+    "<p id=\"s77\">E fui andando, como levado, para mais de perto ver,\ne não perder de ver o espantoso</p>",
+    "<p id=\"s78\">Porém logo outra força acalmou tudo; apenas a água fumegante\ncontinuou retorcendo os lodos remexidos, onde boiava toda uma\nmortandade dos viventes que morrem sem gritar…</p>",
+    "<p id=\"s79\">Era no fim de lançante comprido, estrada batida e limpa, de todos os\ndias as mulheres irem para a lavagem; e quando eu estava na beira da\nágua, vendo o que estava vendo, então rompeu dela um clarão, maior\nque o da luz a pino do dia, clarão vermelho, como dum sol morrente,\ne que luzia desde o fundão da lagoa e varava a água barrenta…</p>",
+    "<p id=\"s80\">E veio crescendo para a barranca, e saiu e tomou terra, e sem medo e\nsem ameaça veio andando para mim a sempre escapada maravilha…,\nmaravilha que os que nunca viram juravam sempre ser — verdade — e\nque eu, que estava vendo, ainda jurava ser — mentira! —</p>",
+    "<p id=\"s81\">Era a teiniaguá, de cabeça</p>",
+    "<p id=\"s82\">de cabeça de pedra luzente, por sem dúvida; dela já tinha ouvido ao\npadre superior a historia contada dum encontradiço que quase cegou\nde teimar em agarrá-la.</p>",
+    "<p id=\"s83\">Entrecerrei os olhos, coando a vista, cautelando perigo; mas a\nteiniaguá veio me chegando, deixando no chão um duro rastro d’água\nque escorria e logo secava, do seu corpinho verde de lagartixa\nengraçada e buliçosa…</p>",
+    "<p id=\"s84\">Lembrei-me — como quem olha dentro de cerração — lembrei-me do\ncorria na voz da gente sobre o entanguimento que traspassa o nosso\ncorpo na hora do encantamento: é como o azeite fino no couro\nressequido…</p>",
+    "<p id=\"s85\">Mas não perdi de todo a retentiva: pois que da água saía, é que na\nágua viveria. Ali perto, entre os capins, vi uma guampa e foi o\nquanto agarrei dela e enchi-a na lagoa, ainda escaldando, e frenteei\na teiniaguá que, da vereda que levava, entreparou-se, tremente,\nfirmando nas patinhas da frente, a cabeça cristalina, como curiosa,\nfaiscando…</p>",
+    "<p id=\"s86\">De olhos apertados, piscando, para me não atordoar dum golpe de\ncegueira, assentei no chão a guampa e preparando o bote, num\nrepente, entre susto e coragem, segurei a teiniaguá e meti-a para\ndentro dela!</p>",
+    "<p id=\"s87\">Neste passo senti o coração como que martelar-me no peito e cabeça\nsonando como um sino de catedral…</p>",
+    "<p id=\"s88\">Corri para o meu quarto, casa grande dos santos padres. Entrei pelo\ncemitério, por detrás da igreja, e desatinado, derrubei cruzes,\npisoteei ramos, calquei sepulturas!…</p>",
+    "<p id=\"s89\">Todo o povo sesteava; por isso ninguém viu.</p>",
+    "<p id=\"s90\">Fechei a guampa dentro da canastra e fiquei estatelado, pensando.</p>",
+    "<p id=\"s91\">Pelo falar do padre superior eu bem sabia que quem prendesse a<br/>\n\nteiniaguá ficava sendo o homem mais rico do mundo; mais rico que o<br/>\n\nPapa de Roma, e o imperador Carlos Magno e o rei da Trebizonda e os<br/>\n\nCavaleiros da Tábola…<br/>\n</p>",
+    "<p id=\"s92\">Nos livros que eu lia estes todos eram os mais ricos que conhecia.</p>",
+    "<p id=\"s93\">E eu, agora!…</p>",
+    "<p id=\"s94\">E não pensei mais dentro da minha cabeça, não; era uma cousa nova e\nesquisita: eu via, com os olhos, os pensamentos diante deles, como\nse fossem cousas que se pudesse tantear com as mãos…</p>",
+    "<p id=\"s95\">E foram se escancarando as portas de castelos e palácios, onde eu\nentrava e saía, subia e descia escadarias largas, chegava ás\njanelas, arredava reposteiros, deitava-me em trastes que nunca tinha\nvisto e servia-me em baielas estranhas, que eu não sabia\npara o que prestavam…</p>",
+    "<p id=\"s96\">E foram-se estendendo e alargando campos sem fim, perdendo o verde\nno azul das distancias, e ainda lindando com outras estancias, que\ntambém eram minhas e todas cheias de gadaria, rebanhos e manadas…</p>",
+    "<p id=\"s97\">E logo cancheava erva nos meus ervais, cerrados e altos\ncomo o mato virgem…</p>",
+    "<p id=\"s98\">E atulhava de planta colhida — milho, feijão, mandioca — os\nmeus paióis.</p>",
+    "<p id=\"s99\">E detrás das minhas camas, em todos os quartos dos meus palácios,\namontoava surrões de ouro em pó e pilhotes de barras de prata;\ndependuradas na galhação de cem cabeças de cervo, tinha bolsas de\ncouro e de veludo atochadas de diamantes, brancos como gotas d’água\nfiltrada em pedra, que os meus escravos — saídos mil, chegados\ndez —, tinham ido catar nas profundas do sertão, muito para lá duma\ncachoeira grande, em meia lua, chamada de Iguaçu, muito p’ra lá\ndoutra cachoeira grande, de sete saltos, chamada de Iguaíra…</p>",
+    "<p id=\"s100\">Tudo isto eu media e pesava e contava, até cair de cansaço; e mal\nque respirava um descanso, de novamente, de novamente pegava a\ncontar, a pesar, a medir…</p>",
+    "<p id=\"s101\">Tudo isto eu podia ter — e tinha, de meu, tinha! —, porque era\ndono da teiniaguá, que estava presa dentro da guampa, fechada na\ncanastra forrada de couro cru, taxeada de cobre,\ndobradiças de bronze!…</p>",
+    "<p id=\"s102\">Aqui ouvi o sino da torre badalando para a oração da meia-tarde…</p>",
+    "<p id=\"s103\">Pela primeira vez não fui eu que toquei: devia ser um dos padres,\nna minha falta.</p>",
+    "<p id=\"s104\">Todo o povo sesteava, por isso ninguém viu.</p>",
+    "<p id=\"s105\">Voltei a mim. Lembrei-me de que o animalzinho precisava alimento.</p>",
+    "<p id=\"s106\">Tranquei portas e janelas e saí para buscar um porongo de mel de\nlechiguana, por ser o mais fino.</p>",
+    "<p id=\"s107\">E fui; melei; e voltei.</p>",
+    "<p id=\"s108\">Abri sutil a porta e tornei a fechá-la ficando no escuro.</p>",
+    "<p id=\"s109\">E quando descerrei a janela e andei para a canastra a tirar a guampa\ne libertar a teiniaguá para comer o mel, quando ia fazer isso, os\npés se me enraizaram, os sentidos do rosto se ariscaram e o coração\nmermou no compassar do sangue!…</p>",
+    "<p id=\"s110\">Bonita, linda, bela, na minha frente estava uma moça!…</p>",
+    "<p id=\"s111\">Que disse:</p>",
+    "<h3 id=\"s112\">IV</h3>",
+    "<p id=\"s113\">— Eu sou a princesa moura encantada, trazida de outras terras por\nsobre um mar que os meus nunca sulcaram… Vim, e Anhangá-pitã\ntransformou-me em teiniaguá de cabeça luminosa, que outros chamam\no — carbúnculo — e temem e desejam, porque eu sou a rosa dos\ntesouros escondidos dentro da casca do mundo…</p>",
+    "<p id=\"s114\">Muitos tem me procurado com o peito somente cheio de torpeza, e eu\nlhes hei escapado das mãos ambicioneiras e dos olhos cobiçosos,\nrelampejando desdenhosa o lume vermelho da minha cabeça\ntransparente…</p>",
+    "<p id=\"s115\">Tu, não; tu não me procuraste ganoso… e eu subi ao teu encontro;\ne me bem trataste pondo água na guampa e trazendo mel fino para\no meu sustento.</p>",
+    "<p id=\"s116\">Si quiseres, tu, todas as riquezas que eu sei, entrarei de novo na\nguampa e irás andando e me levarás onde eu te encaminhar, e serás\nsenhor do muito, do mais, do tudo!…</p>",
+    "<p id=\"s117\">A teiniaguá que sabe dos tesouros, sou eu, mas sou também\na princesa moura…</p>",
+    "<p id=\"s118\">Sou jovem… sou formosa…, o meu corpo é rijo e não tocado!…</p>",
+    "<p id=\"s119\">E estava escrito que tu serias o meu par.</p>",
+    "<p id=\"s120\">Serás o meu par… se a cruz do teu rosário me não esconjurar… se\nnão, serás ligado ao meu flanco, para, quando quebrado\no encantamento, do sangue de nós ambos nascer uma nova gente,\nguapa e sábia, que nunca mais será vencida, porque terá todas as\nriquezas que eu sei e as que tu lhe carrearás por via dessas!…</p>",
+    "<p id=\"s121\">Si a cruz do teu rosário não me esconjurar…</p>",
+    "<p id=\"s122\">Sobre a cabeça da moura amarelejava nesse instante o crescente\ndos infiéis…</p>",
+    "<p id=\"s123\">E foi se adelgaçando</p>",
+    "<p id=\"s124\">no silêncio a cadencia em balante da fala induzidora.</p>",
+    "<p id=\"s125\">A cruz do meu rosário…</p>",
+    "<p id=\"s126\">Fui passando as contas, apressado e atrevido, começando na\nprimeira… e quando tenteei a ultima… e que entre as duas os meus\ndedos, formigando, deram com a Cruz do Salvador… fui levantando o\nCrucificado… bem em frente da bruxa, em salvatério… na altura do\nseu coração… na altura da sua garganta… da sua boca…\nna altura dos…</p>",
+    "<p id=\"s127\">E aí parou, porque olhos de amor, tão soberanos e cativos, em mil\nvidas de homem como o aroma sai da flor que vai apodrecendo…</p>",
+    "<p id=\"s128\">Cada noite</p>",
+    "<p id=\"s129\">era meu ninho o regaço da moura; mas quando batia a alva, ela\ndesaparecia ante a minha face cavada de olheiras…</p>",
+    "<p id=\"s130\">E crivado de pecados mortais, no adjutório da missa trocava os amém,\ne todo me estortegava e doía quando o padre lançava a benção sobre a\ngente ajoelhada, que rezava para alivio dos seus pobres pecados, que\nnem pecados eram, comparados com os meus…</p>",
+    "<p id=\"s131\">Uma noite ela quis misturar o mel do seu sustento com o vinho do\nsacrifício; e eu fui, busquei no altar o copo de ouro consagrado,\ntodo lavorado de palma e resplendores; e trouxe-o, transbordante,\ntransbordando…</p>",
+    "<p id=\"s132\">E embebedados caímos, abraçados.</p>",
+    "<p id=\"s133\">Sol nado, despertei</p>",
+    "<p id=\"s134\">estava cercado pelos santos padres.</p>",
+    "<p id=\"s135\">Eu, descomposto; no chão o copo, entornado; sobre o oratório,\ndesdobrada, uma charpa de seda, lavrada de bordaduras, exóticas,\nonde sobressaía uma meia-lua prendendo entre as aspas uma estrela…\nE acharam a canastra guampa e no porongo o mel… e até no ar\nfarejaram cheiro mulherengo… Nem tanto era preciso para ser logo\njungido em manilhas de ferro.</p>",
+    "<p id=\"s136\">Afrontei o arrocho da tortura, entre ossos e carnes amachucadas e\nunhas e cabelos repuxados. Dentro das paredes do segredo não havia\ngritos nem palavras grossas; os padres remordiam a minha alma,\nprometendo o inferno eterno e exprimiam o meu arquejo decifrando uma\nconfissão…; mas a minha boca não falou…, não falou por senha\nfirme da vontade, que não me palpitava confessar quem era ela\ne que era linda…</p>",
+    "<p id=\"s137\">E raivado entre dois amargos desesperos não atinava sair deles: se\ndas riquezas, que eu queria só p’ra mim, se do seu amor, que eu não\nqueria que fosse senão meu, inteiro e todo!</p>",
+    "<p id=\"s138\">Mas por senha da vontade a boca não falou.</p>",
+    "<p id=\"s139\">Fui sentenciado a morrer pela morte do garrote, que é infame;\ncondenado fui por ter dado passo errado com bicho imundo, que era\nbicho e mulher moura, falsa, sedutora e feiticeira.</p>",
+    "<p id=\"s140\">No adro e no largo da igreja o povo ajoelhado batia nos peitos,\nclamando a morte do meu corpo e a misericórdia para a minha alma.</p>",
+    "<p id=\"s141\">O sino começou dobrando a finados. trouxeram-me em braços, entre\nalabardas e lanças, e um cortejo moveu-se ,compassando a gente\nd’armas, os santos padres, o carrasco e o povaréu.</p>",
+    "<p id=\"s142\">Dobrando a finados… dobrando a finados…</p>",
+    "<p id=\"s143\">Era por mim.</p>",
+    "<h3 id=\"s144\">V</h3>",
+    "<p id=\"s145\">E quando, sem mais esperança nos homens nem no socorro do céu,\nchorei uma lágrima de adeus à teiniaguá encantada, dentro do meu\nsofrer floreteou uma réstia de saudade do seu cativo e soberano\namor…., como em rocha dura serpenteia ás vezes um fio de ouro\nalastrado e firme, como uma raiz que não quer morrer!…</p>",
+    "<p id=\"s146\">E aquela saudade parece que saiu para fora do meu peito, subiu aos\nolhos feita em lágrima e ponteou para algum rumo, ao encontro doutra\nsaudade rastreada sem engano…; parece, porque nesse momento um\nventarrão estourou sobre as águas da lagoa e a terra tremeu,\nsacudida, tanto, de as arvores desprenderem os seus frutos,  de os\nanimais estaquearem-se, medrosos, e de os homens caírem do cóc’ras,\nagüentando as armas, outros, de bruços, tateando o chão…</p>",
+    "<p id=\"s147\">E nas correntezas sem corpo, da ventania, redomoinhavam em chusma\nvozes de guaranis , esbravejando se soltasse o padecente…</p>",
+    "<p id=\"s148\">Para traz do cortejo, desfiando o som entre as poeiras grossas e\nfolhas secas levantadas, continuava o sino dobrando a finados…\ndobrando a finados!…</p>",
+    "<p id=\"s149\">Os santos padres, pasmados mas sisudos, rezavam encomendando a minha\nalma; em roda, boquejando, chinas, piás, índios velhos, soldados de\ncouraça e lança, e o alcaide, vestido de samarra amarela com dois\nleões vermelhos e a coroa del-rei brilhando em canutilho de ouro…</p>",
+    "<p id=\"s150\">A lágrima do adeus ficou suspensa, como uma cortina que embacia o\nclaro ver: e o palmital da lagoa, o boleado das coxilhas, o recorte\nda serra, tudo isto, que era grande e sozinho cada um enchia e\nsobrava para os olhos limpos dum homem, tudo isso eu enxergava\njunto, empastalhado e pouco, espelhando-se na lágrima suspensa, que\nse encrespava e adelgaçava, fazendo franjas entre as pestanas\nbalançantes dos meus olhos de condenado sem perdão…</p>",
+    "<p id=\"s151\">A menos de braça, estava o carrasco atento no garrote!</p>",
+    "<p id=\"s152\">Mas os olhos do meu pensamento, altanados e livres, esses, esses\nviam o corpo bonito, lindo, belo, da princesa moura, e recreiavam-se\nna luz cegante da cabeça encantada da teiniaguá, onde reinavam os\nolhos dela, olhos de amor, tão soberanos e cativos como em mil vidas\nde homens outros se não viram!…</p>",
+    "<p id=\"s153\">E por certo por essa força que nos ligava sem ser vista, como\nnaquele dia em que o povo sesteava e também nada viu… por força\ndessa força, quanto mais os padres e alguazis ordenavam que eu\nmorresse, mais pelo meu livramento forcejava o irado peito da\nencantada, não sei se de amor perdida pelo homem, se de orgulho\nperverso do perjuro, se da esperança de um dia ser humana…</p>",
+    "<p id=\"s154\">O fogo dos borralhos foi-se alteando em labaredas e saindo pelas\nquinchas dos ranchos, sem queimá-los..: as crianças de peito\nsoltaram palavras feitas, como gente grande…; e bandadas de urubus\napareceram e começaram a contradançar tão baixo, que se lhes ouvia o\nesfregar das penas contra o vento…, a contradançar, afiados para\numa carniça que ainda não havia porém que havia de haver…</p>",
+    "<p id=\"s155\">Mas os santos padres alinharam-se na sombra do Santíssimo e\nborrifaram de água benta o povo amedrontado; e seguiram como num\npropósito, encomendando a minha alma; o alcaide levantou o pendão\nreal e o carrasco varejou-me sobre o garrote, infâmia de minha\nmorte, por ter todo amores com mulher moura, falsa,\nsedutora e feiticeira…</p>",
+    "<p id=\"s156\">Rolou então, sobre o vento e nele foi a lágrima do adeus, que a\nsaudade distilara.</p>",
+    "<p id=\"s157\">Deu logo a lagoa um ronco bruto, nunca ouvido, tão dilatado e\nmonstruoso…: e rasgou—se cerce em um sangão medonho, entre largo\ne fundo… e lá no abismo, na caixa por onde ia já correndo, em\nborbotão, a água lamenta sujando as barrancas novas, lá eu vi e\ntodos e todos viram a teiniaguá de cabeça de pedra transparente,\nfogachando luminosa como nunca, a teiniaguá correr estrombando os\nbarrocais, até rasgar, romper, arruir a boca do sangão na alta\nbarranca do Uruguai, onde a correnteza em marcha despencou-se,\nespadanando em espumarada escura, como caudal de chuvas\ntormentosas!…</p>",
+    "<p id=\"s158\">A gente levantou p’r’o céu um vozear de lastimas e choros e gemidos.</p>",
+    "<p id=\"s159\">— Que a Missão de S. Tomé ia perecer… e dasabar a igreja… a\nterra expulsar os mortos do cemitério… que as crianças inocentes\niam perder a graça do batismo… e as mães secar o leite… e as\nroças o plantio, os homens a coragem…</p>",
+    "<p id=\"s160\">Depois de um grande silêncio balançou no ar, como esperando…</p>",
+    "<p id=\"s161\">Mas um milagre se fez: o Santíssimo de se próprio, perpassou a\naltura das cousas, e lá em cima, cortou no ar turvado a Cruz\nBendita!… o padre superior tremeu como em terçã e tartamudo e\ntrôpego marchou para o povoado; os acólitos seguiram, e o alcaide,\nos soldados, o carrasco e a indiada toda desandou, como em\nprocissão, emparvados, num assombro, e sem ter mais do que tremer,\nporque ventos, fogo, urubus e estrondos se humilharam,\nfenecendo, dominados!…</p>",
+    "<p id=\"s162\">Fiquei sozinho, abandonado, e no mesmo lugar e mesmos ferros posto.</p>",
+    "<p id=\"s163\">Fiquei sozinho, ouvindo com os ouvidos da minha cabeça as ladainhas\nque iam minguando, em retirada… mas também ouvindo com os ouvidos\ndo pensamento o chamado carinhoso da teiniaguá; os olhos do meu\nrosto viam a consolação da Maria Puríssima que se alonjava… mas os\nolhos do pensamento viam a tentação do riso mimoso da teiniaguá; o\nnariz do meu rosto tomava o faro do incenso que fugia, ardendo e\nperfumando as santidades… mas o faro do pensamento sorvia a\nessência das flores do mel fino de que a teiniaguá tanto gostava; a\nlíngua da minha boca estava seca, de agonia, dura, de terror,\namarga, de doença… mas a língua do pensamento saboreava os beijos\nda teiniaguá, doces e macios, frescos e sumarentos como polpa de\nguabiju colhido ao nascer do sol; o tato das minhas mãos tocava\nmanilhas de ferro, que me prendiam por braços e pernas… mas o tato\ndo pensamento roçava sôfrego pelo corpo da encantada, torneado e\nrijo, que se encolhia em ânsias, arrepiado como um lombo de jaguar\nno cio, que se estendia planchado como um corpo de cascavel em\nfúria…</p>",
+    "<p id=\"s164\">E tanto como ia entrando na cidade, ia eu chegando à barranca do\nUruguai; tanto como as gentes, lá, iam acabando as orações para\nalcançar a clemência divina, ia eu começando o meu fadário todo dado\nà teiniaguá, que me enfeitiçou de amor, pelo seu amor de princesa\nmoura, pelo seu amor de mulher, que vale mais que destino de\nhomem!…</p>",
+    "<p id=\"s165\">Sem peso de dores nos ossos e nas carnes, sem peso de ferros no\ncorpo, sem peso de remorsos na alma passei o rio para lado do\nNascente. A teiniaguá fechou os tesouros da outra banda e juntos\nfizemos então caminho para o Serro do Jarau, que ficou sendo o paiol\ndas riquezas de todas as salamancas dos outros lugares.</p>",
+    "<p id=\"s166\">Para a memória do dia tão espantoso lá ficou o sangão rasgado na\nbaixada da cidade de Santo Thomé,9 desde o tempo antigo das Missões.</p>",
+    "<h3 id=\"s167\">VI</h3>",
+    "<p id=\"s168\">Faz duzentos anos que aqui estou; aprendi sabedorias árabes e tenho\ntornado contentes alguns raros homens que bem sabem que a alma é um\npeso entre o mandar e o ser mandado…</p>",
+    "<p id=\"s169\">Nunca mais dormi; nunca mais nem fome, nem sede, nem dor,\nnem riso…</p>",
+    "<p id=\"s170\">Passeio no palácio maravilhoso, dentro deste Serro do Jarau, ando\nsem parar e sem cansaço; piso com pés vagarosos, piso torrões de\nouro em pó, que se desfazem como terra fofa; o areião dos jardins,\nque calco, enjoado, é todo feito de pedras verdes e amarelas e\nescarlates e azuis, rosadas, violetas… e quando a encantada passa\ntodas incendeiam-se num íris de cores rebrilhantes, como se cada uma\nfosse uma brasa viva faiscando sem a mais leve cinza…;  há poços\nlargos que estão atulhados de doblões e de onças e peças de jóias e\narmaduras, tudo ouro maciço do Peru e do México e das Minas Gerais,\ntudo cunhado com os troféus dos senhores reis de Portugal e de\nCastela e Aragão…</p>",
+    "<p id=\"s171\">E eu olho para tudo, enfarado de ter tanto e não poder gozar nada\nentre os homens, como quando era como eles e como eles gemia\nnecessidades e cuspia invejas, tendo horas de bom coração por dias\nde maldade e sempre aborrecimento do que possuía, ambicionando o que\nnão possuía…</p>",
+    "<p id=\"s172\">O encantamento que eu acompanhe os homens de alma forte e coração\nsereno que quiserem contratar a sorte nesta salamanca que eu tornei\nfamosa, do Jarau.</p>",
+    "<p id=\"s173\">Muitos tem vindo… e têm saído peiorados, para lá longe irem morrer\ndo medo aqui pegado, ou andarem pelos povoados assustando as gentes,\nloucos, ou pelos campos fazendo vida com os bichos brutos…</p>",
+    "<p id=\"s174\">Poucos toparam a parada… ah!… mas esses que toparam, tiveram o\nque pediram, que a rosa dos tesouros, a moura encantada não desmente\no que eu prometo, nem retoma o que dá!</p>",
+    "<p id=\"s175\">E todos os que chegam deixam um resgate de si próprios para nosso\nlivramento um dia…</p>",
+    "<p id=\"s176\">Mas todos os que vieram são altaneiros e vieram arrastados pela\nânsia da cobiça ou dos vícios, ou dos ódios: tu foste o único que\nveio sem pensar e o único que me saudou como um filho de Deus…</p>",
+    "<p id=\"s177\">Foste o primeiro, até agora; quando terceira saudação de cristão\nbafejar estas alturas, o encantamento cessará, porque eu estou\narrependido… e com Pedro Apostolo que três vezes negou Cristo foi\nperdoado, eu estou arrependido e serei perdoado.</p>",
+    "<p id=\"s178\">Está escrito que a salvação há de vir assim: e por bem de mim,\nquando cessar o meu cessará também o encantamento da teiniaguá:\nquando isso se der a salamanca desaparecerá, e todas as riquezas,\ntodas as pedras finas, todas as peças cunhadas, todos os\nsortilégios, todos os filtros para amar por força… para matar…\npara vencer… tudo, tudo, tudo se virará em fumaça que há de sair\npelo cabeço roto do serro, espalhada na rosa dos ventos pela rosa\ndos tesouros…</p>",
+    "<p id=\"s179\">Tu me saudaste — o primeiro, tu! — saudaste como cristão.</p>",
+    "<p id=\"s180\">Pois bem:</p>",
+    "<p id=\"s181\">alma forte e coração sereno!… Quem isso tem, entra na salamanca,\ntoca o condão mágico e escolhe o quanto quer…</p>",
+    "<p id=\"s182\">Alma forte e coração sereno! A furna escura está lá: entra! Entra!\nLá dentro sopra um vento quente que apaga qualquer torcida de\ncandeia… e tramado nele corre outro vento frio… que corta como\nserrilha e geada.</p>",
+    "<p id=\"s183\">Não há ninguém lá dentro… mas bem que se escuta voz de gente,\nvozes que falam… falam, mas não se entende o que dizem, porque são\nlínguas atroadas que falam, são os escravos da princesa moura, os\nespíritos da teiniaguá… Não há ninguém… não se vê ninguém: mas\nhá mãos que batem. como convidando, no ombro do que entra firme, e\nque empurram, como ainda ameaçando, o que recua com medo…</p>",
+    "<p id=\"s184\">Alma forte e coração sereno! Se entrares assim, se te portares lá\ndentro assim, podes então querer e serás servido!</p>",
+    "<p id=\"s185\">Mas governa o pensamento e segura a língua: o pensamento\ndos homens é que os levanta acima do mundo, e a sua\nlíngua é que os amesquinha…</p>",
+    "<p id=\"s186\">Alma forte e coração sereno!… Vai!</p>",
+    "<p id=\"s187\">Blau, o guasca,</p>",
+    "<p id=\"s188\">apoiou-se; meneou o flete e por de seguro ainda pelo cabresto\nprendeu-o a um galho de camboim que verga sem quebrar-se; rodou as\nesporas para o peito do pé; aprumou de jeito o facão;\nsantiguou-se, e seguiu…</p>",
+    "<p id=\"s189\">Calado fez; calado entrou…</p>",
+    "<p id=\"s190\">O sacristão levantou-se e o seu corpo desfez-se em sombra\nna sombra da reboleira.</p>",
+    "<p id=\"s191\">O silêncio que então se desdobrou era como o vôo parado das corujas:\nmetia medo…</p>",
+    "<h3 id=\"s192\">VII</h3>",
+    "<p id=\"s193\">Blau Nunes foi andando.</p>",
+    "<p id=\"s194\">Entrou na boca da toca apenas aí clareada e isso pouco, por causa\nda ramaria  que se cruzava nela; p’ra o fundo era tudo escuro…</p>",
+    "<p id=\"s195\">Andou mais, num corredor dumas braças: mais, ainda;\nsete corredores ancião deste.</p>",
+    "<p id=\"s196\">Blau Nunes foi andando.</p>",
+    "<p id=\"s197\">Enveredou por um deles; fez voltas e contravoltas, subiu, desceu.<br/>\n\nSempre escuro. Sempre silêncio.<br/>\n</p>",
+    "<p id=\"s198\">Mãos de gente, sem gente que ele visse, batiam-lhe no ombro.</p>",
+    "<p id=\"s199\">Numa cruzada de carreiros  sentiu ruído de ferros que se chocavam,\ntinir de muitas espadas, seu conhecido.</p>",
+    "<p id=\"s200\">Por então o escuro ia já mudado num luzir de vaga-lume.</p>",
+    "<p id=\"s201\">Grupos de sombras com feitio de homens pelavam de morte; nem pragas\nnem fuzilar d’olhos raivosos, porém furiosos eram os golpes que elas\niam talhando umas nas outras, no silencio.</p>",
+    "<p id=\"s202\">Blau teve um relance de parada, mas atentou logo no dizer do vulto\nde face branca e tristonha — Alma forte, coração sereno…</p>",
+    "<p id=\"s203\">E meteu o peito por entre o espinheiro, sentiu o corte delas, o fino\ndas pontas, o redondo dos copos… mas passou, sem nem olhar aos\nlados, num entono, escutando porém choros e gemidos dos peleadores.</p>",
+    "<p id=\"s204\">Mãos mais leves bateram-lhe no ombro, como carinhosas e satisfeitas.</p>",
+    "<p id=\"s205\">Outro mais ruído nenhum ouvia ele no ar quieto da furna que o\nrangido do cabrestilhos das suas esporas.</p>",
+    "<p id=\"s206\">Blau Nunes foi andando.</p>",
+    "<p id=\"s207\">Andando numa luz macia, que não dava sombra como os caminhos dum\ncupim era a furna, dando corredores sem conta, a todos os rumos; e\nao desembocar do em que vinha, justo num cotovelo dele, saltaram-lhe\naos quatro lados jaguares e pumas, de goela aberta e bafo quente,\npatas levantadas mostrando as unhas, a cola mosqueando,\nnuma fúria…</p>",
+    "<p id=\"s208\">E ele meteu o peito e passou, sentindo a cerda dura das feras\nroçarem-lhe o corpo; passou sem pressa nem vagar, escutando os urros\nque p’ra traz iam ficando e morrendo sem eco…</p>",
+    "<p id=\"s209\">As mãos, de braços que ele não via, em corpos que não sentia, mas\nque, certo o ladeavam, as mãos iam-lhe sempre afagando os ombros,\nsem bem o empurrar, mas atirando-o para adiante… adiante…</p>",
+    "<p id=\"s210\">A luz ia na mesma, cor da de vaga-lume, esverdeada e amarela…</p>",
+    "<p id=\"s211\">Blau Nunes foi andando.</p>",
+    "<p id=\"s212\">Agora era um lançante e ao fim dele parou num redondel topetado de\nossamentas de criaturas. Esqueletos, de pé, encostados uns nos\noutros, muitos, derreados , como numa preguiça; pelo chão caídas,\npartes deles, despencadas; caveiras soltas, dentes branqueando,\ntampos de cabeças, buracos de olhos; pernas e pés em passo de dança,\nalcatras e costelas meneando-se num vagar compassado,\noutras em saracoteio…</p>",
+    "<p id=\"s213\">Aí o seu braço direito quase moveu-se acima, como para fazer o sinal\nda cruz;… porém — alma forte, coração sereno! — meteu o peito e\npassou entre as ossadas, sentindo o bafio que elas soltavam das suas\njuntas bolorentas.</p>",
+    "<p id=\"s214\">As mãos, aquelas, sempre brandas, afagavam-lhe outra\nvez os ombros…</p>",
+    "<p id=\"s215\">Blau Nunes foi andando.</p>",
+    "<p id=\"s216\">O chão ia alteando-se, numa trepada forte que ele venceu sem\naumentar a respiração; e num desvão, a modo dum forno, teve de\npassar por uma como porta dele, e aí dentro era um jogo de línguas\nde fogo, vermelho e forte, como atiçado com lenha de nhanduvái; e\nrepuxos d’água saídos das paredes batiam nele e referviam, chiando,\nfazendo vapor; um ventarrão rondava ali dentro, enovelando águas e\nfogos, que era uma temeridade cortar aquele turbilhão…</p>",
+    "<p id=\"s217\">Outra vez ele meteu o peito e passou, sentindo o mormaço\ndas labaredas.</p>",
+    "<p id=\"s218\">As mãos do ar mais o palmeavam nos ombros, como querendo dizer—\nmuito bem!—</p>",
+    "<p id=\"s219\">Blau Nunes foi andando.</p>",
+    "<p id=\"s220\">Já tinha perdido a conta do tempo e do rumo que trazia; sentia no\nsilêncio como que um peso de arrobas; a claridade mortiça, porém já\nse lhe assentara nos olhos e tanto, que viu adiante, em sua frente e\ncaminho um corpo enroscado, sarapintado e grosso, batendo no chão\nuns chocalhos, grandes como ovos de téu-téu.</p>",
+    "<p id=\"s221\">Era boicininga, guarda desta passajem, que levantava a cabeça\nflechosa, lanceando o ar com a língua de cabelos, preta, firmando no\nvivente a escama dos olhos, luzindo, preto, como botões de veludo…</p>",
+    "<p id=\"s222\">Das duas prezas recurvas, grandes como as aspas dum tourito de\nsoberano, pingava uma gota escura que era a peçonha sobrante por um\nmuito jejum de mortandade, lá fora…</p>",
+    "<p id=\"s223\">A boicininga — a cascavel amaldiçoada — toda se meneava,\nchocalhando os guizos, como por aviso, fueirando o ar com a língua,\ncomo por prova…</p>",
+    "<p id=\"s224\">Uma serenada de suor minou na testa do paisano… porém ele meteu o\npeito e passou, vencendo sem olhar, a boicininga altear-se e\ndescair, chata e tremente… e passou, ouvindo o chocalho da que não\nperdoa, o silbido da que não esquece…</p>",
+    "<p id=\"s225\">E logo então, que era este o quinto passo de valentia que vencera\nsem temer — de alma forte e coração sereno — logo então as mãos\nvoantes anediaram-lhe o cabelo, palmearam-lhe mais\nchegadas os ombros.</p>",
+    "<p id=\"s226\">Blau Nunes foi andando.</p>",
+    "<p id=\"s227\">Desembocou num campestre, de gramado fofo, que tinha um cheiro doce\nque ele não conhecia; em toda a volta arvores enfloradas e\nestadeando frutos; passarinhada de penas vivas e cantoria alegre;\nveadinhos mansos; capororocas e outro muito bicharedo, que recreava\nos olhos; e listando a meio o campestre, brotado duma roca coberta\nde samambaias, um olho d'água, que saía em toalha e logo corria em\nriachinho, pipocando o quanto-quanto sobre areião solto, palhetado\nde malacachetas brancas, como uma farinha de prata…</p>",
+    "<p id=\"s228\">E logo uma roda de moças — cada qual que mais cativa! — uma ronda\nalegre saiu dentre o arvoredo, a cercá-lo, a seduzi-lo, a ele Blau,\ngaúcho pobre, que só mulheres de anáguas resvalonas conhecia…</p>",
+    "<p id=\"s229\">Vestiam-se em frouxo trançado de flores, outras de fios de contas,\noutras na própria cabeleira solta…; estas chegavam-lhe à boca\ncaramujos estrambóticos, cheios de bebida recendente e fumegando\nentre vidros frios, como de geada; dançavam outras num requebro\nmarcado como por música… outras lá, acenavam-lhe para a lindeza\ndos seus corpos, atirando no chão esteiras macias, num convite\naberto e ardiloso…</p>",
+    "<p id=\"s230\">Porém ele meteu o peito e passou, com as frontes golpeando, por\nmotivo do ar malicioso que seu bofe  respirava…;</p>",
+    "<p id=\"s231\">Blau Nunes foi andando.</p>",
+    "<p id=\"s232\">Entrou no arvoredo e foi logo rodeado por uma tropa de anões,\ncambaios e cabeçudos, cada qual melhor para galhofa, e todos em\npiruetas e mesuras, fandangueiros e volantins, pulando como\naranhões, armando lutas, fazendo caretas impossíveis\npara rostos de gente…</p>",
+    "<p id=\"s233\">Porém o paisano meteu o peito neles e passou, sem nem sequer um ar\nde riso no canto dos olhos…</p>",
+    "<p id=\"s234\">E com este, que era o último, contou os sete passos das provas.</p>",
+    "<p id=\"s235\">E logo então, aqui, surdiu-lhe em frente o vulto de face tristonha e\nbranca, que, certo, lhe andara nas pisadas, de companheiro — sem\ncorpo — e sem nunca lhe valer nos apuros do caminho;\ne tomou-lhe a mão.</p>",
+    "<p id=\"s236\">E Blau Nunes foi seguindo.</p>",
+    "<p id=\"s237\">Por detrás de um  cortinado como de escamas de peixe-dourado, havia\num socavão reluzente. E sentada numa banqueta transparente,\nfogueando cores como as do arco-íris, estava uma velha, carquincha e\ncurvada, e como tremendo de caduca.</p>",
+    "<p id=\"s238\">E segurava nas mãos uma varinha branca, que ela revirava e tangia, e\natava em nós que se destorciam, ficando sempre linheira.</p>",
+    "<p id=\"s239\">— Cunhã, disse o vulto, o paisano quer!</p>",
+    "<p id=\"s240\">— Tu, vieste; tu, chegaste; pede, tu, pois! respondeu a velha.</p>",
+    "<p id=\"s241\">E moveu e ergueu o corpo magro, dando estalos nas juntas e levantou\na varinha para o ar; logo o condão coriscou por sobre ela uma chuva\nde raios, mais que como num temporal desfeito das nuvens carregadas\ncairia. E disse:</p>",
+    "<p id=\"s242\">— Por sete provas que passaste, sete escolhas dar-te-ei…<br/>\n\nPaisano, escolhe!<br/>\n</p>",
+    "<p id=\"s243\">Para ganhar a parada em qualquer jogo;… de naipes, que as mãos\najeitam, de dados, que a sorte revira, de cavalos, que se cotejam,\ndo osso, que se sopesa, da rifa… queres?</p>",
+    "<p id=\"s244\">— Para tocar a viola e cantar… amarrando nas cordas dela o\ncoração das mulheres que te escutarem…, e que hão de sonhar\ncontigo, e ao teu chamado irão — obedientes, como aves varadas pelo\nolhar das cobras — deitar-se entregues ao dispor dos teus beijos,\nao apertar dos teus braços, ao resfolegar dos teus desejos…\nqueres?</p>",
+    "<p id=\"s245\">— Não! respondeu a boca, por mandado só do ouvido…</p>",
+    "<p id=\"s246\">— Para conhecer as ervas, as raízes, os sucos das plantas e assim\npoderes curar os males dos que tu estimares ou desfazer a saúde dos\nque aborreceres;… e saber simpatias fortes para dar sonhos ou\nloucura, para tirar a fome, relaxar o sangue, e gretar a pele e\nespumar os ossos… ou para ligar apartados, achar cousas perdidas,\ndescobrir invejas…; queres?</p>",
+    "<p id=\"s247\">— Não!</p>",
+    "<p id=\"s248\">— Para não errar o golpe — de tiro, lança ou faca — em teu\ninimigo, mesmo no escuro ou na distância, parado ou correndo, destro\nou prevenido, mais forte que tu ou astucioso…; queres?</p>",
+    "<p id=\"s249\">— Não!</p>",
+    "<p id=\"s250\">— Para seres ricaço de campo e gado e manadas de todo o pelo;\n… queres?</p>",
+    "<p id=\"s251\">— Não!</p>",
+    "<p id=\"s252\">— Para fazeres pinturas em tela, versos harmoniosos, novelas de\nsofrimentos, autos de chocarrice, músicas de consolar, lavores no\nouro, figuras no mármor’… queres?</p>",
+    "<p id=\"s253\">— Não!</p>",
+    "<p id=\"s254\">— Pois que em sete poderes te não fartas nada te darei, porque do\nque te foi prometido nada quiseste. Vai-te!</p>",
+    "<p id=\"s255\">Blau nem se moveu; e, carpindo dentro em si a própria rudeza, pensou\nno queria dizer e não podia e que era assim:</p>",
+    "<p id=\"s256\">—Teiniaguá encantada! Eu te queria a ti, porque tu és tudo!… És\ntudo o que eu não sei o que é, porém que atino que existe fora de\nmim, em volta de mim, superior a mim… Eu te queria a ti,\nteiniaguá encantada!…</p>",
+    "<p id=\"s257\">Mas uma escuridão fechada, como nem noite a mais escura dá parelha,\ncaiu sobre o silêncio que se fez, e uma força torceu o paisano.</p>",
+    "<p id=\"s258\">Blau Nunes arrastou um passo e outro e terceiro; e desandou caminho;\ne quanto ele andara em voltas e contravoltas, em subidas e descidas,\ntanto em direitura foi bater na boca da furna por onde havia\nentrado, sem engano.</p>",
+    "<p id=\"s259\">E viu atado e quieto o seu cavalo; em roda as mesmas restingas, ao\nlonge os mesmos descampados mosqueados de pontas de gado, a um lado,\no encordoado das coxilhas, a outro, numa aberta entre matos um claro\nprateado, que era a água do arroio.</p>",
+    "<p id=\"s260\">Memorou o que tinha acabado de ver e de ouvir e de responder;\ndormido, não tinha, nem susto lhe tirara o entendimento.</p>",
+    "<p id=\"s261\">E pensou que tendo tido oferta  de muito não lograria nada por\nquerer tudo;… e num arranco de raiva cega decidiu outra investida.</p>",
+    "<p id=\"s262\">Votou-se para entrar de novo… mas bateu co’o peito na parede dura\ndo serro. Terra maciça, mato cerrado, capins, limos… e nenhuma\nfloresta, nem brecha nem buraco, nem furna, caverna, toca, por onde\nescorresse um corpinho de guri, quanto mais passasse\nporte de homem!…</p>",
+    "<p id=\"s263\">Desanimado e penaroso, compôs o cavalo e montou; e ao dar de rédea\napareceu-lhe pelo lado de laçar o sacristão, o vulto de face branca\ne tristonha, que tristemente estendeu-lhe a mão, dizendo:</p>",
+    "<p id=\"s264\">— Nada quiseste; tiveste alma forte e coração sereno, tiveste, mas\nnão soubeste governar o pensamento nem segurar a língua:…</p>",
+    "<p id=\"s265\">Não te direi se bem fizeste ou mal.</p>",
+    "<p id=\"s266\">Mas como és pobre e isso te aflige, aceita este meu presente,\nque te dou.</p>",
+    "<p id=\"s267\">É uma onça de ouro que está furada pelo condão mágico; ele te dará\ntantas outras quantas quiseres, mas sempre de uma e nunca mais que\numa por vez; guarda-a em lembrança de mim!</p>",
+    "<p id=\"s268\">E o corpo do sacristão encantado desfez-se em sombra\nna sombra da reboleira…</p>",
+    "<p id=\"s269\">Blau Nunes meteu na guaiaca a onça furada, e deu de rédea.</p>",
+    "<p id=\"s270\">O sol tinha cambado e o Serro do Jarau já fazia sombra comprida\nsobre os bamburrais e restingas que lhe formavam assento.</p>",
+    "<h3 id=\"s271\">VII</h3>",
+    "<p id=\"s272\">Na troteada para o posto em que morava, um ranchote de beira chão\ntendo como porta um couro —, Blau rumeou para uma venda grande que\nsortia aquele vizindário, mesmo a troco de courama, cerda ou algum\ntambeiro; e como vinha de garganta seca e a cabeça atordoada\nmandou botar uma bebida.</p>",
+    "<p id=\"s273\">Bebeu; e puxou da guaiaca a onça e pagou; era tão mínima a despesa e\no câmbio que veio, tanto, que pasmou, olhando para ele, de tão\ndesacostumado que andava de ver dinheiro tanto, que chamasse seu…</p>",
+    "<p id=\"s274\">E de dedos engatanhados socou-o todo para dentro do afogado.</p>",
+    "<p id=\"s275\">Calado, montou de novo, retirando-se.</p>",
+    "<p id=\"s276\">No caminho foi pensando nas todas cousas que carecia e que iria\ncomprar. Entre aperos e armas e roupas, um lenço grande e umas\nbotas, outro cavalo, umas esporas e embelecos que pretendia, andava\ntudo por uma mão cheia de cruzados; e a si próprio perguntava se\naquela onça encantada, dada para indez, teria mesmo o condão de\nentropilhar outras muitas, tantas como as que precisava, e mais\nainda, outras e outras que seu desejo fosse despencando?!…</p>",
+    "<p id=\"s277\">Chegou ao posto, e como homem avisado, não falou do que fizera\ndurante o dia, apenas do boi barroso, que campeiou e não achou; e no\nseguinte, logo cedo saiu a campeiar a prova do prometido.</p>",
+    "<p id=\"s278\">Naquele mesmo negociante ajustou umas roupas tafulonas; e mais uma\nadaga de cabo e bainha com anéis de prata; e mais as esporas\ne um rebenque de argolão.</p>",
+    "<p id=\"s279\">Toda a compra passava de três onças.</p>",
+    "<p id=\"s280\">E Blau, as frontes latejando, a boca cerrada, num aperto que lhe\nfazia doer o carrinho, piscando os olhos, a respiração atropelada,\ntodo ele numa desconfiança, Blau, por debaixo do seu balandrau\nremendado começou a gargantear a guaiaca… e caiu uma onça… e\noutra… e outra!… As quatro, que por agora eram tão de jeito!…</p>",
+    "<p id=\"s281\">Mas não caíram duas e duas ou três e uma, ou as quatro, juntas,\nporém sim de uma a uma, as quatro, de cada vez só uma…</p>",
+    "<p id=\"s282\">Voltou ao rancho com a maleta atochada, mas como homem avisado,\nnão falou do acontecido.</p>",
+    "<p id=\"s283\">No outro dia seguiu a outro rumo, para outro negociante mais forte e\nde prateleiras mais variadas. Já levava alinhavado o sortimento que\nia fazer, e muito em ordem foi encomendando o aparte das cousas,\ntendo o cuidado para não querer nada de cortar, só peças inteiras,\nque era para, no caso de falhar a onça, recuar da compra, fazendo um\nfeio, é verdade, mas não sendo obrigado a pagar estrago algum. Notou\na conta, que andava por quinze onças, uns cruzados p’ra menos.</p>",
+    "<p id=\"s284\">E outra vez, por debaixo do seu balandrau remendado, começou a\ngargantear a guaiaca, e logo lhe foi caindo na mão uma onça… e\nsegunda… outra… e quarta, mais outra, e sexta… e assim de uma\nem uma, as quinze necessárias!</p>",
+    "<p id=\"s285\">O negociante ia recebendo e alinhando sobre o balcão conforme vinham\nminando da mão do pagador, e quando estavam todas disse,\nentre risonho e desconfiado:</p>",
+    "<p id=\"s286\">— Cuê-pucha!… cada das onça das suas parece que é um pinhão,\nque é preciso descascar à unha!…</p>",
+    "<p id=\"s287\">No terceiro dia passou na estrada uma cavalhada; Blau fez parar a\ntropa e ajustou uma quadrilha, apartada por ele, à sua vontade, e\ncomo facilitou o preço, fechou-se o trato.</p>",
+    "<p id=\"s288\">Ele e o capataz, sós no meio da cavalhada iam fazendo mover-se os\nanimais; no apinhado de todas Blau marcava a cabeça que mais lhe\nagradava pelo focinho, pelos olhos, pelas orelhas; com um sovéu\nfino, de armada pequena, reboleava por dentro e ia, certo, laçar o\nbagual escolhido; se ainda, sem ovas e bons cascos, aprazia-lhe,\ntirava-o então, como seu, para o potreiro do piquete.</p>",
+    "<p id=\"s289\">Olho de campeiro não errou vez alguma na escolha e trinta cavalos,\na flor, foram apartados custando quarenta e cinco onças.</p>",
+    "<p id=\"s290\">E enquanto a tropa verdeava e bebia, os tratistas foram para\na sombra duma figueira que havia na bira da estrada.</p>",
+    "<p id=\"s291\">Blau por debaixo do seu balandrau remendado, ainda desconfiado,\ncomeçou a gargantear a guaiaca… e foi logo aparando onça por onça,\numa, três, seis, dez, dezoito, vinte e cinco, quarenta,\nquarenta e cinco!…</p>",
+    "<p id=\"s292\">O vendedor, estranhando aquela novidade e demora,\nnão se conteve e disse:</p>",
+    "<p id=\"s293\">—Amigo! As suas onças parecem todas de gerivá, que só cai\numa de cada vez!…</p>",
+    "<p id=\"s294\">Depois desses três dias de prova, Blau acreditou na onça encantada.</p>",
+    "<p id=\"s295\">Arrendou um campo e comprou o gado, p’ra mais de dez mil cabeças,\naquerenciando.</p>",
+    "<p id=\"s296\">O negócio era muito acima de três mil onças, a pagar no recebimento.</p>",
+    "<p id=\"s297\">Aí o coitado perdeu quase o dia inteiro a gargantear a guaiaca e a\naparar onça a onça, uma atrás da outra, sempre uma a uma!…</p>",
+    "<p id=\"s298\">Cansou-lhe o braço; cansou-lhe o corpo; não falhava golpe, mas tinha\nde ser como martelada, que não se dá duas ao mesmo tempo…</p>",
+    "<p id=\"s299\">O vendedor, à espera que Blau completasse a soma, saiu, mateou,\nsesteou; e quando sobre à tarde voltou à ramada, lá estava ele\nainda aparando onça traz onça…</p>",
+    "<p id=\"s300\">Ao escurecer estava completo o ajuste.</p>",
+    "<p id=\"s301\">Começou a correr a fama da sua fortuna. E todos espantavam-se, por\nele, gaúcho despilchado de ontem, pobre, que só tinha de seu as\nchilcas, afrontar os abonados, assim, do pé para a mão… E também\nera falado do seu esquisito modo de pagar — que pagava sempre,\nvalha a verdade — só de onça por onça, uma depois de outra\ne nunca ao menos duas, acolheradas!…</p>",
+    "<p id=\"s302\">Aparecia gente a propor-lhe negócio, ainda de pouco preço, só para\nver como aquilo era; e para todos era o mesmo mistério…</p>",
+    "<p id=\"s303\">Mistério para o próprio Blau… muito rico… muito rico… mas de\nonça em onça, como tala de gerivá, que só cai de uma vez… como\npinhão da serra, que só descasca de um a um!…</p>",
+    "<p id=\"s304\">Mistério para Blau, muito rico… muito rico… mas todo dinheiro\nque ele recebia, que entrava das vendas feitas, todo dinheiro que\nlhe pagavam a ele, todo desaparecia, guardado na arca de ferro,\ndesaparecia como desfeito em ar…</p>",
+    "<p id=\"s305\">Muito rico… muito rico das onças que precisasse, e nunca faltaram\npara gastar no que lhe parecesse: bastava-lhe gargantear a guaiaca,\ne elas começavam a pingar;… mas nem uma das que recebia lhe\nficava, todas evaporavam-se, como água em tijolo quente…</p>",
+    "<h3 id=\"s306\">IX</h3>",
+    "<p id=\"s307\">Então começou a corre um boquejo de ouvido para ouvido… e era que\nele tinha parte com o diabo, e que o dinheiro dele era maldito\nporque, todos com quem tratava e recebiam das suas onças, todos\nentravam ao depois a fazer maus negócios e todos perdiam em\nprejuízos exatamente a quantia igual à de suas mãos recebida.</p>",
+    "<p id=\"s308\">Ele comprava e pagava e pagava à vista, é certo; o vendedor contava\ne recebia, é certo, mas o negócio empreendido por esse valor\nera prejuízo, garantido.</p>",
+    "<p id=\"s309\">Ele vendia e recebia, é certo; mas o valor recebido, que ele\nguardava e rondava sumia-se como um vento, e não era roubado nem\nperdido; era sumido, por si mesmo…</p>",
+    "<p id=\"s310\">O boquejar foi alastrando, e já diziam que aquilo, por certo, era\nmandinga arrumada na salamanca do Jarau, onde ele foi visto mais de\numa feita… e que lá é que se jogava a alma contra a sorte…</p>",
+    "<p id=\"s311\">E os mais vivarachos já faziam suas madrugadas sobre o Jarau; outros\nmais sorros, p’ra lá tocavam-se ao escurecer; outros, atrevidaços\niam à meia-noite, outros ainda ao primeiro cantar dos galos…</p>",
+    "<p id=\"s312\">E como nesse carreiro de precatados cada um fazia por ir de mais\nescondido, sucedeu que como sombras se pechavam entre as sombras das\nreboleiras, sem atinar co’a salamanca, ou sem topete para, na\nescuridão, quebrar aquele silêncio, chamando o santão,\nnum grito alto…</p>",
+    "<p id=\"s313\">No entanto, Blau começou a ser tratado de longe, como\num chimarrão rabioso…</p>",
+    "<p id=\"s314\">Já não tinha com quem pautear; churrasqueva solito, e mateava,\nrodeado dos cachorros, que uivavam, às vezes um, às vezes todos…</p>",
+    "<p id=\"s315\">A peonada foi saindo e conchavando-se noutras partes; os negociantes\nnada compravam-lhe e negaceavam para vender-lhe; os andantes\ncortavam o campo, para não pararem em seus galpões…</p>",
+    "<p id=\"s316\">Blau deu em cismar, e cisma foi que resolveu acabar com aquele\ncerco de isolamento, que o ralava e esmorecia…</p>",
+    "<p id=\"s317\">Montou a cavalo e foi ao serro. Na trepada sentiu nos dois lados\nbarulho nos bamburrais e nas restingas, mas pensou que seria alguma\nponta de gado chucro que disparava e não fez caso; foi trepando, nem\nguaraxaim corrido, nem tatu vadio; era gente, que se escondia\nuns dos outros e dele…</p>",
+    "<p id=\"s318\">Assim que chegou à reboleira do mato, tão sua conhecida e recordada,\ne como chegou, deu de cara com o vulto de face branca e tristonha, o\nsacristão encantado, o santão.</p>",
+    "<p id=\"s319\">Ainda desta vez, como era ele que chegava, a ele competia louvar;\nsaudou, como da outra:</p>",
+    "<p id=\"s320\">— Laus’ Sus’ Cris’!…</p>",
+    "<p id=\"s321\">— Para sempre, amém! respondeu o vulto.</p>",
+    "<p id=\"s322\">Então Blau, de a cavalo, atirou-lhe ao* pés a onça de ouro, dizendo:</p>",
+    "<p id=\"s323\">— Devolvo! Prefiro a minha pobreza dantes à riqueza desta onça, que\nnão se acaba, é verdade, mas que parece amaldiçoada, porque nunca\ntem parelha e separa o dono dos outros donos de onças!… Adeus!\nFica-te com Deus, sacristão!</p>",
+    "<p id=\"s324\">— Seja Deus louvado! disse o vulto e caiu de joelhos, de mãos\npostas, como numa reza.</p>",
+    "<p id=\"s325\">Pela terceira vez falaste no Nome Santo, tu, paisano, e com ele\nquebraste o encantamento!… Graças! Graças! Graças!…</p>",
+    "<p id=\"s326\">E neste mesmo instante, que era o da terceira vez que Blau saudava\nno Nome Santo, neste mesmo momento ouviu-se um imenso estouro, que\nretumbou naquelas vinte léguas em redor; o Serro do Jarau, tremeu de\nalto a baixo, até as suas raízes, nas profundas da terra, e logo em\ncima, no chapéu do espigão, apareceu, cresceu, subiu aprumo-se,\nbrilhou, apagou-se uma língua de fogo, alta como um pinheiro,\napagou-se e começou a sair fumaça negra, em rolos grandes, que o\nvento  ia tocando para longe, por cima do encordoado das coxilhas,\nsem rumo feito, porque a fumaceira inchava e desparramava-se no ar,\ndando voltas e contravoltas, torcendo-se, enroscando-se em altos e\nbaixos, num desgoverno, como uma tropa de gado alçado, que espirra e\nse desmancha como água passada em regador…</p>",
+    "<p id=\"s327\">Era a queima dos tesouros da salamanca, como dissera o sacristão.</p>",
+    "<p id=\"s328\">Sobre as caídas do Serro levantou-se um vozerio e tropel: eram os\nmaulas que andavam rastreiando a furna encantonada e que agora\nfugiam desguaritados, como filhotes de perdiz…</p>",
+    "<h3 id=\"s329\">X</h3>",
+    "<p id=\"s330\">Para os olhos de Blau o serro ficou como vidro transparente, e então\nviu ele o que lá dentro se passava: os brigões, os jaguares, os\nesqueletos, os anões, as lindas moças, a boicininga, tudo, torcido e\nenovelado, amontoado, revolvido, corcoveava dentro das labaredas que\nsubiam e apagavam-se dentro dos corredores, cada vez mais carregados\nde fumaça… e urros, gritos, tinidos, silbidos, gemidos, tudo se\nconfundia no tronar da voz maior que estrondeava no cabeço\nempenachado do serro.</p>",
+    "<p id=\"s331\">Ainda uma vez a velha carquincha transformou-se na teiniaguá… e a\nteiniaguá na princesa moura… a moura numa tapuia formosa;… e\nlogo o vulto de face branca e tristonha tornou à figura do sacristão\nde S. Tomé, o sacristão, por sua vez, num guasca  desempenado…</p>",
+    "<p id=\"s332\">E assim, quebrado o encantamento que suspendia fora da vida das\noutras aquelas criaturas vindas do tempo antigo e lugar distante,\naquele par, juntado e tangido pelo Destino,10 que é o senhor de todos\nnós, aquele par novo, de mãos dadas como namorados, deu as costas ao\nseu desterro, e foi descendo a pendente do coxilhão, até a várzea\nlimpa, plana e verde, serena e amornada pelo sol claro, toda bordada\nde boninas amarelas, de bibis roxas, e malmequeres brancos, como uma\ncancha convidante para uma cruzada de ventura, em viagem de alegria,\na caminho de repouso!…</p>",
+    "<p id=\"s333\">Blau Nunes também não quis mais ver; traçou sobre o seu peito uma\ncruz larga, de defesa, na testa do seu cavalo outra, e deu de rédea\ne despacito  foi baixando a encosta do serro, com o coração aliviado\ne retinindo como se dentro dele cantasse o passarinho verde…</p>",
+    "<p id=\"s334\">E agora estava certo de que era pobre como dantes que comeria em paz\ne seu churrasco…; e em paz o seu chimarrão, em paz a sua sesta,\nem paz a sua vida!…</p>",
+    "<p id=\"s335\">——————————————————————————————-</p>",
+    "<p id=\"s336\">Assim acabou a salamanca do Serro do Jarau, que aí durou duzentos\nanos,11 tantos se contam desde o tempo das Sete Missões,\nem que estas cousas principiaram.</p>",
+    "<p id=\"s337\">Anhangá-pitã, também, desde aí, não foi mais visto. Dizem que\ndesgostoso, anda escondido, por não haver tomado bem tenência que\na teiniaguá era mulher…</p>",
+    "<p id=\"s338\">*Elucidação*</p>",
+    "<p id=\"s339\">*1 Serro do Jarau* —Na Coxilha Geral de Sant’Ana, sobre a linha\ndivisória com a República do Uruguai.</p>",
+    "<p id=\"s340\">Fica um pouco ao N. da cidade de Quaraí, em campos da família\nAssumpção, de Pelotas. É o ponto culminante (…metros) daquela\nzona, sendo avistado de muito longe. No fim da guerra do\nFarrapos (1845) notaram-se sobre o espigão do Serro, e parecendo\ndele sair, grossos rolos de fumaça. É essa a primeira notícia\nque há do fenômeno.</p>",
+    "<p id=\"s341\">Outras combustões registraram-se depois, notadamente por 1904,\nem que se disse mesmo que havia expulsão de vapores ígneos.</p>",
+    "<p id=\"s342\">*2 Salamanca* —Furna encantada; provém a denominação da  cidade\nde Salamanca, na Espanha, onde existia, diz-se, uma célebre\nescola de magia, no tempo dos Mouros. A seguir a tradição local,\no célebre caudilho Bento Manoel deveu a sua sorte guerreira,\npolítica, de fortuna ao conchavo que ajustou na salamanca do\nJarau. Antes dele, alguns, mas depois, nenhum outro aí  obteve\nmais nada, desde — “que o serro pegou fogo” — quando acabou\no encantamento.</p>",
+    "<p id=\"s343\">*3 Laus’ Sus’ Cris’!* —Forma abreviada e estranha, é certo,\nporém expressiva da saudação — Louvado seja Jesus Cristo!\nOuvimo-la inúmeras vezes, em nossa infância.</p>",
+    "<p id=\"s344\">*4 Boi barroso* —É a vaga relembrança de um boi encantado, que\naparecia porém nunca era encontrado por mais procurado que\nfosse; e também denominação de uma antiga dança camponesa, cuja\nmúsica era ornada de versos que eram cantados durante\no folguedo.</p>",
+    "<p id=\"s345\">*5 Anhangá-pitã* — Literalmente, do tupi-guarani: diabo\nvermelho.</p>",
+    "<p id=\"s346\">*6 Teiniaguá* — Idem: lagartixa. A teiniaguá encantada também\nera chamada — carbúnculo, farol — e trazia engastada na cabeça\n“uma pedra preciosa que cintilava como brasa e de cor\nde rubim…</p>",
+    "<p id=\"s347\">Semelhante animal nunca puderam apanhar nem vivo nem morto,\nporque por suas irradiações desvia os olhos e mãos dos\nperseguidores”. (Rev°. C. Teschauer, S. J. na Rev. do\nInstº. do Ceará, 1911).</p>",
+    "<p id=\"s348\">*7 Zaorís* — V. adiante a lenda referente.</p>",
+    "<p id=\"s349\">*8 Charruas* — Tribo guerreira, indômita, acantonada sobre a\nCoxilha de Aedo, e dominando o rio Quaraí até o Uruguai e para\nL. até o rio Negro. As guerras e contínuas correrias que desde\n1750 até mais de um século depois afligiram o Rio Grande e o\nEstado Oriental dizimaram esta tribo (como a outras) hoje por\nbem dizer, extinta. Desse quase acabamento e a deturpação das\nlendas que entre tais gentes floresceram.</p>",
+    "<p id=\"s350\">*9 Cidade de Santo Tomé* — Na Argentina; sobre o Uruguai, entre\no Rio Icamaquã e a cidade rio-grandense de S. Borja.\n“Destruídas as reduções do Guaíra e expulsos pelos mamelucos,\nestabeleceram-se os missionários primeiro no centro do Rio\nGrande do Sul entre os rios Pardo e Jacuí. Mas só por poucos\nanos. Mais tarde, outra vez perseguidos e expulsos pelos mesmos,</p>",
+    "<p id=\"s351\">refugiaram-se uns para as hodiernas Sete Missões, os outros para\na margem direita do Uruguai, encorporando-se à redução de Santo\nTomé, de cujas ruínas se levantou depois a cidade do mesmo nome,\nquase em frente de S. Borja”. (Revo. C. Teschauer, citado)\nExiste no arrabalde de S. Tomé a famosa sanga, que aponta como\nprova do acontecimento e poder da teiniaguá encantada.</p>",
+    "<p id=\"s352\">*10 ,… tangido pelo Destino* — É característico este traço no\nindivíduo rio-grandense, que até por hábito doméstico emprega\ncomo vulgares as expressões — sorte, destino, fado — Na gente\ninculta torna-se curiosa a indistinta veneração prestada ao\ndivino e ao diabólico, como forças superiores que atuam\nsobre os homens.</p>",
+    "<p id=\"s353\">*11 …aí durou duzentos anos, etc.* — Coincide com a\nlamentação do sacristão encantado a era do período do mais calmo\ndas missões sobre o rio Uruguai, 1650, em que formou-se a lenda.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 2,
+      "title": "I"
+    },
+    {
+      "paragraph": 42,
+      "title": "II"
+    },
+    {
+      "paragraph": 62,
+      "title": "III"
+    },
+    {
+      "paragraph": 112,
+      "title": "IV"
+    },
+    {
+      "paragraph": 144,
+      "title": "V"
+    },
+    {
+      "paragraph": 167,
+      "title": "VI"
+    },
+    {
+      "paragraph": 192,
+      "title": "VII"
+    },
+    {
+      "paragraph": 271,
+      "title": "VII"
+    },
+    {
+      "paragraph": 306,
+      "title": "IX"
+    },
+    {
+      "paragraph": 329,
+      "title": "X"
+    }
+  ],
+  "paragraphCount": 354,
+  "wordCount": 10169,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "2837",
+    "url": "https://www.gutenberg.org/cache/epub/2837/pg2837-images.html#id00076",
+    "edition": "Lendas do Sul. Pelotas, Echenique & C., 1913.",
+    "transcriptionCredits": "Produced by Luiz Antônio Gusmão"
+  },
+  "description": "A Salamanca do Jarau, de João Simões Lopes Neto. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "A Salamanca do Jarau, de João Simões Lopes Neto. Leitura online, PDF e EPUB.",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#54371f",
+    "background": "#faf2ec",
+    "text": "#3b332c",
+    "muted": "#635448",
+    "border": "#cfc1b6",
+    "track": "#d4bca9"
+  },
+  "pdfPages": 44,
+  "downloads": {
+    "pdf": {
+      "filename": "a-salamanca-do-jarau_joao-simoes-lopes-neto.pdf",
+      "bytes": 939837,
+      "sha256": "9b2fef0cf98419a78304fb9893250c3a0d505a9bf1f9cc30b3a6fffeffc4700a"
+    },
+    "epub": {
+      "filename": "a-salamanca-do-jarau_joao-simoes-lopes-neto.epub",
+      "bytes": 801468,
+      "sha256": "6281edb01f7daec87e789f42a172a61d876ecde20274d282a0af47ada88f0ca9"
+    }
+  }
+}

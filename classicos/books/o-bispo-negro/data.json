@@ -1,0 +1,672 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "id": "o-bispo-negro",
+  "title": "O Bispo Negro",
+  "originalTitle": "O Bispo Negro",
+  "author": "Alexandre Herculano",
+  "language": "pt-PT",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-11",
+  "publishedDate": "2026-12-11",
+  "releaseTag": "classicos-o-bispo-negro-20261211",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-bispo-negro-20261211/",
+  "technical": [
+    "<b>O Bispo Negro · Alexandre Herculano</b>",
+    "Biblioteca Universal · Contos. Edição de Prazeres Interrompidos, 2026.",
+    "Edição-fonte: Lendas e Narrativas, tomo II. Transcrição de imagens da Biblioteca Nacional de Portugal. Primeira publicação da coletânea em 1851.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/17005/pg17005-images.html#id00328\">Project Gutenberg, eBook n.º 17005</a>.",
+    "Transcrição: Produced by João Miguel Neves and the Online Distributed Proofreading Team at www.pgdp.net. (This file was produced from images generously made available by National Library of Portugal (Biblioteca Nacional de Portugal).).",
+    "Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "titlePage": {
+    "title": "O Bispo Negro",
+    "author": "Alexandre Herculano",
+    "collection": "Contos",
+    "genre": "Contos",
+    "specialCollection": "Um livro, um conto",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "paragraphs": [
+    "<h2 id=\"s0\">O BISPO NEGRO</h2>",
+    "<p id=\"s1\">(1130)</p>",
+    "<p id=\"s2\">1</p>",
+    "<p id=\"s3\">Houve tempo em que a sé abandonada de Coimbra era formosa; houve\ntempo em que essas pedras, ora tisnadas pelos annos, eram ainda\npallidas, como as margens areentas do Mondego[1]. Então o luar,\nbatendo nos lanços dos seus muros, dava um reflexo de luz suavissima,\nmais rica de saudade que os proprios raios daquelle planeta guardador\ndos segredos de tantas almas, que crêem existir nelle, e só nelle,\numa intelligencia que as perceba.</p>",
+    "<p id=\"s4\">Então aquellas ameias e torres não haviam sido tocadas das mãos\nde homens, desde que os seus edificadores as tinham collocado sobre\nas alturas; e todavia já então ninguém sabia se esses edificadores\neram da nobre raça goda, se da dos nobres conquistadores arabes.</p>",
+    "<p id=\"s5\">Mas, quer filha dos valentes do norte, quer dos pugnacissimos\nsarracenos, ella era formosa na sua singella grandeza entre as\noutras sés das Hespanhas. Ahi succedeu o que ora ouvireis contar.</p>",
+    "<p id=\"s6\">2</p>",
+    "<p id=\"s7\">Aproximava-se o meiado do duodecimo seculo. O principe de Portugal\nAffonso Henriques depois de uma revolução feliz, tinha arrancado\no poder das mãos de sua mãe. Se a historia se contenta com o\ntriste espectaculo de um filho condemnando ao exilio aquella que\no gerou, a tradição carrega as tinctas do quadro, pintando-nos\na desditosa viuva do conde Henrique arrastando grilhões no fundo\nde um calabouço. A historia conta-nos o facto; a tradição os\ncostumes. A historia é verdadeira, a tradição verosimil; e o\nverosimil é o que importa ao que busca as lendas da patria.</p>",
+    "<p id=\"s8\">Em uma das torres do velho alcacer de Coimbra, encostado entre\nduas ameias, a horas que o sol fugia do horisonte, o principe\nconversava com Lourenço Viegas o Espadeiro, e com elle dispunha\nmeios e apurava traças para guerrear a mourisma.</p>",
+    "<p id=\"s9\">E lançou casualmente os olhos para o caminho que guiava ao alcacer,\ne viu o bispo D. Bernardo, que, montado em sua nedia mula, cavalgava\napressado pela encosta acima.</p>",
+    "<p id=\"s10\">\"Vêdes vós—disse elle ao Espadeiro—o nosso leal D. Bernardo,\nque para cá se encaminha? Negocio grave por certo o faz sair a\ntaes deshoras da crasta da sua sé. Desçamos á sala d'armas e\nvejamos o que elle quer.\"—E desceram.</p>",
+    "<p id=\"s11\">Grandes lampadarios ardiam já na sala d'armas do alcacer de Coimbra,\npendurados de cadeias de ferro chumbadas nos fechos dos arcos de\nvolta de ferradura, que sustentavam os tectos de grossa cantaria.\nPelos feixes de columnas delgadas, entre si separadas, mas ligadas\nnos fustes por uma base commum, pendiam corpos de armas, que\nreverberavam a luz das lampadas, e pareciam cavalleiros armados,\nque em silencio guardavam aquelle amplo aposento. Alguns homens\nde mesnada faziam retumbar as abobadas, passeando de um para\noutro lado.</p>",
+    "<p id=\"s12\">Uma portinha, que ficava em um angulo da quadra, abriu-se, e\nd'ella saíram o principe e Lourenço Viegas, que desciam da torre:\nquasi ao mesmo tempo assomou no grande portal de entrada o vulto\nveneravel e solemne do bispo D. Bernardo.</p>",
+    "<p id=\"s13\">\"Guarde-vos Deus, bispo de Coimbra! Que mui urgente negocio vos\ntraz aqui esta noite?—disse o principe a D. Bernardo.</p>",
+    "<p id=\"s14\">\"Más novas, senhor. Trazem-me aqui a mim letras do papa, que ora\nrecebi.\"</p>",
+    "<p id=\"s15\">\"E que quer de vós o papa?\"</p>",
+    "<p id=\"s16\">\"Que de sua parte vos ordene solteis vossa mãe…\"</p>",
+    "<p id=\"s17\">\"Nem pelo papa, nem por ninguem o farei.\"</p>",
+    "<p id=\"s18\">\"E manda-me que vos declare excommungado, se não quizerdes cumprir\nseu mandado.\"</p>",
+    "<p id=\"s19\">\"E vós que intentaes fazer?\"</p>",
+    "<p id=\"s20\">\"Obedecer ao successor de S. Pedro.\"</p>",
+    "<p id=\"s21\">\"Quê? D. Bernardo amaldiçoaria aquelle a quem deve o bago pontifical;\naquelle que o alevantou do nada? Vós, bispo de Coimbra,\nexcommungarieis o vosso principe, porque elle não quer pôr a\nrisco a liberdade desta terra remida das oppressões do senhor\nde Trava, e do jugo do rei de Leão; desta terra que é só minha\ne dos cavalleiros portuguezes?\"</p>",
+    "<p id=\"s22\">\"Tudo vos devo, senhor,—atalhou o bispo—salvo minha alma que\npertence a Deus, minha fé que devo a Christo, e a minha obediencia\nque guardarei ao papa.\"</p>",
+    "<p id=\"s23\">\"D. Bernardo! D. Bernardo!—disse o principe suffocado em\ncolera—lembrae-vos de que affronta que se me fizesse, nunca ficou\nsem paga!\"</p>",
+    "<p id=\"s24\">\"Quereis, senhor infante, soltar vossa mãe?\"</p>",
+    "<p id=\"s25\">\"Não! Mil vezes não!\"</p>",
+    "<p id=\"s26\">\"Guardae-vos!\"</p>",
+    "<p id=\"s27\">E o bispo saíu sem dizer mais palavra. Affonso Henriques ficou\npensativo por algum tempo; depois falou em voz baixa com Lourenço\nViegas o Espadeiro, e encaminhou-se para a sua camara. D'ahi a\npouco o alcacer de Coimbra jazia, como o resto da cidade, no\nmais profundo silencio.</p>",
+    "<p id=\"s28\">3</p>",
+    "<p id=\"s29\">Pela alvorada, muito antes de romper o sol no dia seguinte, Lourenço<br/>\n\nViegas passeava com o principe na sala d'armas do paço mourisco.<br/>\n</p>",
+    "<p id=\"s30\">\"Se eu proprio o vi, montado na sua boa mula, ir lá muito ao longe,\ncaminho da terra de Sancta Maria[2]! Na porta da sé estava pregado\num pergaminho com larga escriptura, que, segundo me affirmou um\nclerigo velho que ahi chegára quando eu olhava para aquella carta,\nera o que elles chamam o interdicto.—Isto dizia o Espadeiro,\nolhando para todos os lados, como quem receiava que alguem o\nouvisse.</p>",
+    "<p id=\"s31\">\"Que receias, Lourenço Viegas? Dei a Coimbra um bispo que me\nexcommunga, porque assim o quiz o papa: dar-lhe-hei outro que\nme absolva, porque assim o quero eu. Vem comigo á sé. Bispo D.\nBernardo, tarde será o arrepender-te da tua ousadia!\"</p>",
+    "<p id=\"s32\">D'alli a pouco as portas da sé estavam abertas, porque o sol\nera nado, e o principe, acompanhado de Lourenço Viegas e de dous\npagens, atravessava a igreja, e dirigia-se á crasta, onde ao\nsom de campa tangida tinha mandado ajunctar o cabido, com pena\nde morte para o que ahi faltasse.</p>",
+    "<p id=\"s33\">4</p>",
+    "<p id=\"s34\">Solemne era o espectaculo que apresentava a crasta da sé de Coimbra.\nO sol dava com todo o brilho de manhan purissima por entre os\npilares que sustinham as abobadas dos cubertos, que cercavam o\npateo interior. Ao longo desses cubertos caminhavam os conegos\ncom passos lentos, e as largas roupas ondeavam-lhes ao bafo suave\ndo vento matutino. No topo da crasta estava o principe em pé,\nencostado ao punho da espada, e um pouco atras delle Lourenço\nViegas e os dous pagens. Os conegos íam chegando, e formavam\num semicirculo a pouca distancia d'elrei, em cuja cervilheira\nde malha de ferro ferviam buliçosos os raios do sol.</p>",
+    "<p id=\"s35\">Toda a clerezia da sé estava alli apinhada, e o principe, sem\ndar palavra e com os olhos fitos no chão, parecia involto em\nfundo pensar. O silencio era completo.</p>",
+    "<p id=\"s36\">Por fim Affonso Henriques ergueu o rosto carrancudo e ameaçador,\ne disse:</p>",
+    "<p id=\"s37\">\"Conegos da sé de Coimbra, sabeis a que vem aqui o infante de<br/>\n\nPortugal?\"<br/>\n</p>",
+    "<p id=\"s38\">Ninguem respondeu palavra.</p>",
+    "<p id=\"s39\">\"Se o não sabeis, dir-vo-lo-hei eu,—proseguiu o principe:—vem\nassistir á eleição do bispo de Coimbra.\"</p>",
+    "<p id=\"s40\">\"Senhor, bispo havemos. Não cabe ahi nova eleição—disse o mais\nvelho e auctorisado dos conegos que estavam presentes, e que\nera o <i>adayão</i>.</p>",
+    "<p id=\"s41\">\"Amen:—responderam os outros.</p>",
+    "<p id=\"s42\">\"Esse que vós dizeis;—bradou o infante, cheio de colera—esse\njamais o será. Tirar-me quiz elle o nome de filho de Deus; eu\nlhe tirarei o nome de seu vigario. Juro que nunca em meus dias\nporá D. Bernardo pés em Coimbra: nunca mais da cadeira episcopal\nensinará um rebelde a fé das sanctas escripturas! Elegei outro:\neu approvarei vossa escolha.\"</p>",
+    "<p id=\"s43\">\"Senhor, bispo havemos. Não cabe ahi nova eleição:—repetiu o\nadayão.</p>",
+    "<p id=\"s44\">\"Amen:\"—responderam os mais.</p>",
+    "<p id=\"s45\">O furor de Affonso Henriques subiu de ponto com esta\nresistencia:—\"Pois bem!\"—disse elle, com a voz presa na garganta,\ndepois de um olhar terrivel que lançou pela assembléa, e de alguns\nmomentos de silencio.—\"Pois bem! Saí d'aqui, gente orgulhosa e\nmá! Saí, vos digo eu. Alguem por vós elegerá um bispo…\"</p>",
+    "<p id=\"s46\">Os conegos, fazendo profundas reverencias, encaminharam-se para\nas suas cellas, ao longo das arcarias da crasta.</p>",
+    "<p id=\"s47\">Entre os que alli se achavam, um negro, vestido de habitos clericaes,\ntinha estado encostado a um dos pilares, observando aquella scena:\nos seus cabellos revoltos contrastavam pela alvura com a pretidão\nda tez. Quando o principe falava, elle sorria-se e meneava a\ncabeça como quem approvava o dicto. Os conegos começavam a\nretirar-se, e o negro ía apoz elles. Affonso Henriques fez-lhe\num signal com a mão. O negro voltou para trás.</p>",
+    "<p id=\"s48\">\"Como has nome?\"—perguntou-lhe o principe.</p>",
+    "<p id=\"s49\">\"Senhor, hei nome Çolleima.[3]\"</p>",
+    "<p id=\"s50\">\"És bom clerigo?[4]\"</p>",
+    "<p id=\"s51\">\"Na companhia não ha dous que sejam melhores.\"</p>",
+    "<p id=\"s52\">\"Bispo serás, D. Çolleima. Vae tomar teus guisamentos, que hoje\nme cantarás missa.\"</p>",
+    "<p id=\"s53\">O clerigo recuou: naquella face tisnada viu-se uma contracção\nde susto.</p>",
+    "<p id=\"s54\">\"Missa não vos cantarei eu, senhor:—respondeu o negro com voz\ntrémula;—que para tal auto não tenho as ordens requeridas.\"</p>",
+    "<p id=\"s55\">\"D. Çolleima, repara bem no que te digo! Sou eu que te mando\nvás vestir as vestiduras de missa. Escolhe: ou hoje tu subirás\nos degraus do altar-mór da sé de Coimbra, ou a cabeça te descerá\nde cima dos hombros, e rolará pelas lageas deste pavimento.\"</p>",
+    "<p id=\"s56\">O clerigo curvou a fronte.</p>",
+    "<p id=\"s57\">\"<i>Kirie-eleyson … Kirie-eleyson … Kirie-eleyson!</i>\"—garganteava\nd'ahi a pouco D. Çolleima, revestido dos habitos episcopaes,\njuncto ao altar da capella-mór. O infante Affonso Henriques, o\nEspadeiro e os dous pagens, de joelhos, ouviam missa com profunda\ndevoção.</p>",
+    "<p id=\"s58\">5</p>",
+    "<p id=\"s59\">Era noite. Em uma das salas mouriscas dos nobres paços de Coimbra\nhavia grande sarau. Donas e donzellas, assentadas ao redor do\naposento, ouviam os trovadores repetindo ao som da viola e em\ntom monotono suas magoadas endechas, ou folgavam e riam com os\narremedilhos satyricos dos truões e farcistas. Os cavalleiros em\npé, ou falavam de aventuras amorosas, de justas e de bofordos,\nou de fossados e lides por terras de mouros fronteiros. Para um\ndos lados, porém, entre um labyrintho de columnas, que davam\nsaída para uma galeria exterior, quatro personagens pareciam\nentretidas em negocio mais grave do que os prazeres de noite de\nfolguedo o permittiam. Eram estas personagens Affonso Henriques,\nGonçalo Mendes da Maia, Lourenço Viegas, e Gonçalo de Sousa o\nBom. Os gestos dos quatro cavalleiros davam mostras de que elles\nestavam vivamente agitados.</p>",
+    "<p id=\"s60\">\"É o que affirma, senhor, o mensageiro—dizia Gonçalo de Sousa—que\nme enviou o abbade do mosteiro de Tibães, onde o cardeal dormiu\numa noite para não entrar em Braga. Dizem que o papa o envia\na vós, porque vos suppõe hereje. Em todas as partes por onde\no legado passou, em França e em Hespanha, vinham a lhe beijar\na mão reis, principes e senhores: a eleição de D. Çolleima não\npóde por certo ir ávante…\"</p>",
+    "<p id=\"s61\">\"Irá, irá!—respondeu o principe em voz tão alta que as suas\npalavras reboaram pelas abobadas do vasto aposento.—Que o legado\ntenha tento em si! Não sei eu se haveria ahi cardeal, ou\napostolico[5] que me estendesse a mão para eu lh'a beijar, que\npelo cotovello lh'a não cortasse fóra a minha boa espada. Que\nme importam a mim vilezas dos outros reis e senhores? Vilezas,\nnão as farei eu!\"</p>",
+    "<p id=\"s62\">Isto foi o que se ouviu daquella conversação: os tres cavalleiros\nfalaram com o principe ainda por muito tempo: mas em voz tão\nbaixa, que ninguem percebeu mais nada.</p>",
+    "<p id=\"s63\">6</p>",
+    "<p id=\"s64\">Dous dias depois o legado do papa chegava a Coimbra: mas o bom\ndo cardeal tremia em cima da sua nedia mula, como se maleitas\no houveram tomado. As palavras do infante tinham sido ouvidas\npor muitos, e alguem as havia repetido ao legado.</p>",
+    "<p id=\"s65\">Todavia, apenas passou a porta da cidade, revestindo-se de animo,\nencaminhou-se direito ao alcacer real.</p>",
+    "<p id=\"s66\">O principe saíu a recebe-lo acompanhado de senhores e cavalleiros.\nCom modos cortezes guiou-o á sala de seu conselho, e ahi se passou\no que ora ouvireis contar.</p>",
+    "<p id=\"s67\">O infante estava assentado em uma cadeira de espaldas: diante\ndelle o legado em um assento raso, posto em cima de um estrado\nmais elevado: os senhores e cavalleiros cercavam o filho do conde\nHenrique.</p>",
+    "<p id=\"s68\">\"Dom cardeal,—começou o principe—que viestes vós fazer a minha\nterra? Posto que de Roma só mal me tenha vindo, creio me trazeis\nagora algum ouro, que de seus grandes haveres me manda o senhor\npapa para estas hostes que faço, e com que guerreio noite e dia\nos infiéis da frontaria. Se isto trazeis, acceitar-vo-lo-hei:\ndepois, desembaraçadamente podeis seguir vossa viagem.\"</p>",
+    "<p id=\"s69\">No animo do legado a colera sobrepujou o temor, quando ouviu as\npalavras do principe, que eram de amargo escarneo.</p>",
+    "<p id=\"s70\">\"Não a trazer-vos riquezas,—atalhou elle—mas a ensinar-vos a fé\nvim eu; que della parece vos esquecestes, tractando violentamente\no bispo D. Bernardo, e pondo em seu logar um bispo sagrado com\nvossas manoplas, victoriado só por vós com palavras blasphemas\ne maldictas…\"</p>",
+    "<p id=\"s71\">\"Calae-vos, dom cardeal,—gritou Affonso Henriques—que mentís\npela gorja! Ensinar-me a fé?! Tão bem em Portugal como em Roma\nsabemos que Christo nasceu da Virgem; tão certo como vós outros\nromãos cremos na sancta Trindade. Se a outra cousa vindes, ámanhan\nvos ouvirei: hoje podeis-vos ir.\"</p>",
+    "<p id=\"s72\">E ergueu-se: os olhos chammejavam-lhe de furor. Toda a ousadia\ndo legado desappareceu como fumo, e, sem atinar com resposta,\nsaíu do alcacer.</p>",
+    "<p id=\"s73\">7</p>",
+    "<p id=\"s74\">O gallo tinha cantado tres vezes: pelo arrebol da manhan o cardeal\npartia aforradamente de Coimbra, cujos habitantes dormiam ainda\nrepousadamente.</p>",
+    "<p id=\"s75\">O principe foi um dos que despertaram mais tarde. Os sinos\nharmoniosos da sé costumavam acorda-lo tocando ás ave-marias:\nmas naquelle dia ficaram mudos; e quando elle se ergueu havia\nmais de uma hora que o sol subia para o alto dos ceus da banda\ndo oriente.</p>",
+    "<p id=\"s76\">\"Misericordia! misericordia!\"—gritavam devotamente homens e mulheres\ná porta do alcacer, com alarido infernal. O principe ouviu aquelle\nruido.</p>",
+    "<p id=\"s77\">\"Que vozes são estas que soam?\"—perguntou elle a um pagem.</p>",
+    "<p id=\"s78\">O pagem respondeu-lhe chorando:</p>",
+    "<p id=\"s79\">\"Senhor, o cardeal excommungou esta noite a cidade, e partiu:\nas igrejas estão fechadas; os sinos já não ha quem os toque;\nos clerigos fecham-se em suas pousadas. A maldicção do sancto\npadre de Roma cahiu sobre nossas cabeças.\"</p>",
+    "<p id=\"s80\">Outra vez soou á porta do alcacer:—Misericordia! Misericordia!\"</p>",
+    "<p id=\"s81\">\"Que enfreiem e selem um cavallo de batalha. Pagem, que enfreiem\ne selem o meu melhor corredor!\"</p>",
+    "<p id=\"s82\">Isto dizia o principe, encaminhando-se para a sala d'armas. Ahi\nenvergou á pressa um saio de malha, e pegou em um montante, que\napenas dous portuguezes dos de hoje valeriam a alevantar do chão.\nO pagem tinha saído, e d'alli a pouco o melhor cavallo de batalha\nque havia em Coimbra tropeava e rinchava á porta do alcacer.</p>",
+    "<p id=\"s83\">8</p>",
+    "<p id=\"s84\">Um clerigo velho, montado em uma alentada mula branca, vindo de\nCoimbra seguia o caminho da Vimieira, e de instante a instante\nespicaçava os ilhaes da cavalgadura com seus acicates de prata:\nem duas outras mulas íam ao lado delle dous mancebos com caras\ne meneios de beatos, vestidos de opas e tonsurados, mostrando\nem seu porte e idade que aprendiam ainda as pueris ou ouviam\nas grammaticaes[6]. Eram o cardeal, que se ía a Roma, e dous\nsobrinhos seus que o haviam acompanhado.</p>",
+    "<p id=\"s85\">Entretanto o principe partíra de Coimbra sósinho. Quando pela\nmanhan Gonçalo de Sousa e Lourenço Viegas o procuraram em seus\npaços, souberam que era partido após o legado. Temendo o caracter\nviolento de Affonso Henriques, os dous cavalleiros seguiram-lhe\na pista á redea solta, e íam já muito longe quando viram o pó\nque elle levantava correndo ao longo da estrada, e o scintillar\ndo sol batendo-lhe de chapa na cervilheira semelhante ao dorso\nde um crocodilo.</p>",
+    "<p id=\"s86\">Os dous fidalgos esporearam com mais força os ginetes e breve\nalcançaram o infante.</p>",
+    "<p id=\"s87\">\"Senhor, senhor, aonde ides sem vossos leaes cavalleiros, tão\ncedo e açodadamente?\"</p>",
+    "<p id=\"s88\">\"Vou pedir ao legado do papa que se amercêe de mim…\"</p>",
+    "<p id=\"s89\">A estas palavras os cavalleiros transpunham uma assomada que\nencobria o caminho: pela encosta abaixo ía o cardeal com os dous\nmancebos das opas e cabellos tonsurados.</p>",
+    "<p id=\"s90\">\"Oh!..—disse o principe. Esta unica interjeição lhe fugiu da\nbôca; mas que discurso houvera ahi que a igualasse? Era o rugido\nde prazer do tigre, no momento em que salta do fojo sobre a prêa\ndescuidada.</p>",
+    "<p id=\"s91\">\"<i>Memento mei, Domine, secundùm magnam misericordiam tuam!</i>\"—resou\no cardeal em voz baixa e trémula, quando ouvindo o tropear dos\ncavallos, voltou os olhos, e conheceu Affonso Henriques.</p>",
+    "<p id=\"s92\">Em um instante este o havia alcançado. Ao perpassar por elle,\ntravou-lhe do cabeção do vestido, e em um relance ergueu o montante:\nfelizmente os dous cavalleiros arrancaram as espadas, e cruzaram-nas\ndebaixo do golpe que já descia sobre a cabeça do legado: os tres\nferros feriram fogo; mas a pancada deu em vão, aliás o craneo\ndo pobre clerigo teria ido fazer mais de quatro redemoinhos nos\nares.</p>",
+    "<p id=\"s93\">\"Senhor, que vos perdeis, e nos perdeis, ferindo o ungido de<br/>\n\nDeus:\"—gritaram os dous fidalgos com vozes afflictas.<br/>\n</p>",
+    "<p id=\"s94\">\"Principe\"—disse o velho chorando—\"não me faças mal; que estou\ná tua mercê!\"—Os dous mancebos tambem choravam.</p>",
+    "<p id=\"s95\">Affonso Henriques deixou descahir o montante, e ficou em silencio\nalguns momentos.</p>",
+    "<p id=\"s96\">\"Estás á minha mercê:—disse elle por fim.—Pois bem! Viverás, se\ndesfizeres o mal que causaste. Que seja alevantada a excommunhão\nlançada sobre Coimbra, e jura-me em nome do apostolico, que nunca\nmais em meus dias será posto interdicto nesta terra portugueza,\nconquistada aos mouros por preço de tanto sangue. Em refens deste\npacto ficarão teus sobrinhos. Se no fim de quatro mezes de Roma\nnão vierem letras de bençam, tem tu por certo que as cabeças\nlhes voarão de cima dos hombros. Apraz-te este contracto?\"</p>",
+    "<p id=\"s97\">\"Senhor, sim!—respondeu o legado com voz sumida.</p>",
+    "<p id=\"s98\">\"Juras?\"</p>",
+    "<p id=\"s99\">\"Juro.\"</p>",
+    "<p id=\"s100\">\"Mancebos, acompanhae-me,\"</p>",
+    "<p id=\"s101\">Dizendo isto, o infante fez um aceno aos sobrinhos do legado,\nque com muitas lagrymas se despediu delles, e sósinho seguiu\no caminho da terra de Sancta Maria.</p>",
+    "<p id=\"s102\">D'ahi a quatro mezes D. Colleima dizia missa pontifical na\ncapella-mór da sé de Coimbra, e os sinos da cidade repicavam\nalegremente. Tinham chegado letras de bençam de Roma; e os sobrinhos\ndo cardeal, montados em boas mulas, íam cantando devotamente pelo\ncaminho da Vimieira o psalmo que começa:</p>",
+    "<p id=\"s103\"><i>In exitu Israel de Ægypto.</i></p>",
+    "<p id=\"s104\">Conta-se, todavia, que o papa levára a mal no principio, o pacto\nfeito pelo legado; mas que por fim tivera dó do pobre velho,\nque muitas vezes lhe dizia:</p>",
+    "<p id=\"s105\">\"Se tu, sancto padre, víras sobre ti um cavalleiro tão bravo\nter-te pelo cabeção, e a espada nua para te cortar a cabeça; e\nseu cavallo tão feroz arranhar a terra, que já te fazia a cova\npara te enterrar, não sómente deras as letras, mas o papado e\na cadeira apostolical.\"</p>",
+    "<p id=\"s106\">       *       *       *       *       *</p>",
+    "<h4 id=\"s107\">NOTA</h4>",
+    "<p id=\"s108\">A lenda precedente é tirada das chronicas de Acenheiro, rol de\nmentiras e disparates publicado pela nossa Academia, que teria\nprocedido mais judiciosamente em deixa-las no pó das bibliothecas,\nonde haviam jazido em paz por quasi tres seculos. A mesma lenda\ntinha sido inserida pouco anteriormente na chronica de Affonso\nHenriques por Duarte Galvão, formando a substancia de quatro\ncapitulos, que foram supprimidos na edição deste auctor, e que\nmereceram da parte do academico D. Francisco de S. Luiz uma <i>grave</i>\nrefutação. Toda a narrativa da prisão de D. Theresa, das tentativas\n<i>opposicionistas</i> do bispo de Coimbra, da eleição do bispo negro,\nda vinda do cardeal, e da sua fuga contrastam a historia daquella\nepocha. A tradição é falsa a todas as luzes: mas tambem é certo\nque ella se originou de algum acto de violencia praticado nesse\nreinado contra algum cardeal legado. Um historiador coevo, e, posto\nque estrangeiro, bem informado geralmente ácerca dos successos do\nnosso paiz, o inglez Rogerio de Hoveden, narra um facto acontecido\nem Portugal, que, pela analogia que tem com o conto do bispo\nnegro, mostra a origem da fabula. A narrativa do chronista está\nindicando que o acontecimento fizera certo ruído na Europa, e a\npropria confusão de datas e de individuos, que apparece no texto\nde Hoveden, mostra que o successo era anterior e andava já alterado\nna tradição. O que é certo é que o achar-se esta conservada fóra\nde Portugal desde o seculo duodecimo por um escriptor que Ruy\nde Pina e Acenheiro não leram (porque só foi publicado no seculo\ndecimo-setimo) prova que ella remonta entre nós, por maioria de\nrazão, tambem ao seculo duodecimo, embora desfigurada como já a\nvemos no chronista inglez. Eis a notavel passagem a que alludimos,\ne que se lê a pag. 640 da edição de Hoveden, por Savile:</p>",
+    "<p id=\"s109\">\"No <i>mesmo anno</i> (1187) o cardeal <i>Jacintho</i>, então legado em toda\na Hespanha, depôs muitos prelados <i>(abbates)</i> ou por culpas delles\nou por impeto proprio, e como quizesse depôr o bispo de Coimbra,\no rei <i>Affonso</i> (Henriques) não consentiu que elle fosse deposto,\ne mandou ao dicto cardeal que saísse da sua terra, quando não\ncortar-lhe-hia um pé.\"</p>",
+    "<p id=\"s110\">       *       *       *       *       *</p>",
+    "<p id=\"s111\">[1] A sé velha de Coimbra é no todo, ou na maxima parte\numa edificação dos fins do seculo duodecimo; mas acceitámos aqui\na tradição que lhe attribue uma remotissima antiguidade.</p>",
+    "<p id=\"s112\">[2] Hoje Terra da Feira, proxima do Porto, na estrada\nde Coimbra.</p>",
+    "<p id=\"s113\">[3] É notavel coincidencia a seguinte: Em 1088 <i>um\npresbytero, por nome Zoleima,</i> fez uma doação <i>á sé de Coimbra</i>.\nDesta doação se lembra Fr. Antonio Brandão M. L. P. 3.ª L. 8.º\nCap. 5.º pag. 13 col. 2.ª in fine.</p>",
+    "<p id=\"s114\">[4] <i>Clerigo</i> naquella epocha não significava só o\necclesiastico revestido do sacerdocio, mas sim qualquer individuo\nempregado no serviço do culto. D'ahi a frequente menção nos\ndocumentos, de <i>clerigos casados</i>.</p>",
+    "<p id=\"s115\">[5] Papa.</p>",
+    "<p id=\"s116\">[6] Estudos menores ou preparatorios. Assim parece se\nchamavam na idade média. <i>Darin lernt ich puerilia,</i> diz Hans Sachs\nno seu <i>Lebensbeschreibung</i>, e o bispo do Porto, D. Pedro Affonso,\naffirma de seu predecessor D. João Gomes: <i>erat bonus homo, et\nsinè aliqua malitia, sed jura aliqua non audiverat, immò nec\ngrammaticalia, quod est plus</i>.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "O BISPO NEGRO"
+    },
+    {
+      "paragraph": 107,
+      "title": "NOTA"
+    }
+  ],
+  "paragraphCount": 117,
+  "wordCount": 3548,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "17005",
+    "url": "https://www.gutenberg.org/cache/epub/17005/pg17005-images.html#id00328",
+    "edition": "Lendas e Narrativas, tomo II. Transcrição de imagens da Biblioteca Nacional de Portugal. Primeira publicação da coletânea em 1851.",
+    "transcriptionCredits": "Produced by João Miguel Neves and the Online Distributed Proofreading Team at www.pgdp.net. (This file was produced from images generously made available by National Library of Portugal (Biblioteca Nacional de Portugal).)"
+  },
+  "description": "O Bispo Negro, de Alexandre Herculano. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "O Bispo Negro, de Alexandre Herculano. Leitura online, PDF e EPUB.",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#302117",
+    "background": "#faf2ec",
+    "text": "#3b322c",
+    "muted": "#635348",
+    "border": "#cfc0b6",
+    "track": "#d4baa9"
+  },
+  "pdfPages": 18,
+  "downloads": {
+    "pdf": {
+      "filename": "o-bispo-negro_alexandre-herculano.pdf",
+      "bytes": 930092,
+      "sha256": "5d187f3bad7eafcaab07ceb6e100d4b6c7b5227d5f100ee49cc1f350671fc8ec"
+    },
+    "epub": {
+      "filename": "o-bispo-negro_alexandre-herculano.epub",
+      "bytes": 847812,
+      "sha256": "d896aa6cb4d6b92d02605c44dff265498ffe5d081d4cbcab2cb5be75a44d03fd"
+    }
+  }
+}

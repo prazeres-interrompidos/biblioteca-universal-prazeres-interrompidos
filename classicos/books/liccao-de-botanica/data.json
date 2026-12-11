@@ -1,0 +1,5082 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "id": "liccao-de-botanica",
+  "title": "Licção de botanica",
+  "originalTitle": "Licção de botanica",
+  "author": "Machado de Assis",
+  "language": "pt-BR",
+  "collection": "Teatro",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-11",
+  "publishedDate": "2026-12-11",
+  "releaseTag": "classicos-liccao-de-botanica-20261211",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-liccao-de-botanica-20261211/",
+  "technical": [
+    "<b>Licção de botanica · Machado de Assis</b>",
+    "Biblioteca Universal · Teatro. Edição de Prazeres Interrompidos, 2026.",
+    "Edição-fonte: Reliquias de Casa Velha. Rio de Janeiro e Paris, H. Garnier, 1906.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/67935/pg67935-images.html#Liccao_de_botanica\">Project Gutenberg, eBook n.º 67935</a>.",
+    "Transcrição: Rita Farinha, Alberto Manuel Brandão Simões and the Online Distributed Proofreading Team at www.pgdp.net (This file was produced from images generously made available by Brasiliana Digital.).",
+    "Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "titlePage": {
+    "title": "Licção de botanica",
+    "author": "Machado de Assis",
+    "collection": "Teatro",
+    "genre": "Teatro",
+    "specialCollection": "",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "paragraphs": [
+    "<h2 id=\"s0\">Licção de botanica</h2>",
+    "<h3>PESSOAS</h3>",
+    "<p>D. HELENA<br/>\nD. LEONOR<br/>\nD. CECILIA<br/>\nBARÃO SEGISMUNDO DE KERNOBERG<br/>\n</p>",
+    "<p>Logar da scena: Andarahy.</p>",
+    "<h3 id=\"s1\">ACTO UNICO</h3>",
+    "<p>Sala em casa de D. Leonor. Portas ao fundo, uma á direita do espectador.</p>",
+    "<h4>SCENA I</h4>",
+    "<p>D. LEONOR, D. HELENA, D. CECILIA</p>",
+    "<p>D. Leonor entra, lendo uma carta. D. Helena e D. Cecilia entram do\nfundo.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Já de volta!</p>",
+    "<p>D. CECILIA, <i>a D. Helena, depois de um silencio</i></p>",
+    "<p>Será alguma carta de namoro?</p>",
+    "<p>D. HELENA, <i>baixo</i></p>",
+    "<p>Creança!</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Não me explicarão isto?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Que é?</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Recebi ao descer do carro este bilhete. «Minha senhora. Permitta que o\nmais respeitoso vizinho lhe peça dez minutos de attenção. Vae n'isto um\ngrande interesse da sciencia». Que tenho eu com a sciencia?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Mas de quem é a carta?</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Do Barão Segismundo de Kernoberg.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Ah! o tio de Henrique!</p>",
+    "<p>D. LEONOR</p>",
+    "<p>De Henrique! Que familiaridade é essa?</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Titia, eu...</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Eu quê?... Henrique!</p>",
+    "<p>D. HELENA</p>",
+    "<p>Foi uma maneira de falar na ausencia... Com que então o Sr. Barão\nSegismundo de Kernoberg pede-lhe dez minutos de attenção, em nome e por\namor da sciencia. Da parte de um botanico é por força alguma egloga.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Seja o que fôr, não sei se deva receber um senhor a quem nunca vimos.\nJá o viram alguma vez?</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Eu nunca.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Nem eu.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Botanico e sueco: duas razões para ser gravemente aborrecido. Nada, não\nestou em casa.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Mas quem sabe, titia, se elle quer pedir-lhe... sim... um exame no\nnosso jardim?</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Ha por todo esse Andarahy muito jardim para examinar.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Não, senhora, ha de recebel-o.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Porque?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Porque é nosso vizinho, porque tem necessidade de falar-lhe, e, emfim,\nporque, a julgar pelo sobrinho, deve ser um homem distincto.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Não me lembrava do sobrinho. Vá lá; aturemos o botanico. (<i>Sae pela\nporta do fundo, á esquerda.</i>)</p>",
+    "<h4>SCENA II</h4>",
+    "<p>D. HELENA, D. CECILIA</p>",
+    "<p>D. HELENA</p>",
+    "<p>Não me agradeces?</p>",
+    "<p>D. CECILIA</p>",
+    "<p>O que?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Sonsa! Pois não adivinhas o que vem cá fazer o barão?</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Não.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Vem pedir a tua mão para o sobrinho.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Helena!</p>",
+    "<p>D. HELENA, <i>imitando-a</i></p>",
+    "<p>Helena!</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Juro...</p>",
+    "<p>D. HELENA</p>",
+    "<p>Que o não amas.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Não é isso.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Que o amas?</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Tambem não.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Mau! Alguma cousa ha de ser. <i>Il faut qu'une porte soit ouverte ou\nfermée.</i> Porta neste caso é coração. O teu coração ha de estar\nfechado ou aberto...</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Perdi a chave.</p>",
+    "<p>D. HELENA, <i>rindo</i></p>",
+    "<p>E não o pódes fechar outra vez. São assim todos os corações ao pé de\ntodos os Henriques. O teu Henrique viu a porta aberta, e tomou posse do\nlogar. Não escolheste mal, não; é um bonito rapaz.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Oh! uns olhos!</p>",
+    "<p>D. HELENA</p>",
+    "<p>Azues.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Como o ceu.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Louro...</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Elegante...</p>",
+    "<p>D. HELENA</p>",
+    "<p>Espirituoso...</p>",
+    "<p>D. CECILIA</p>",
+    "<p>E bom.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Uma perola. (<i>Suspira.</i>) Ah!</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Suspiras?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Que ha de fazer uma viuva, falando... de uma perola?</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Oh! tens naturalmente em vista algum diamante de primeira grandeza.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Não tenho, não; meu coração já não quer joias.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Mas as joias querem o teu coração.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Tanto peior para ellas: hão de ficar em casa do joalheiro.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Veremos isso. (<i>Sobe</i>) Ah!</p>",
+    "<p>D. HELENA</p>",
+    "<p>Que é?</p>",
+    "<p>D. CECILIA, <i>olhando para a direita</i>.</p>",
+    "<p>Um homem desconhecido que lá vem; ha de ser o barão.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Vou avisar titia. (<i>Sae pelo fundo, esquerda.</i>)</p>",
+    "<h4>SCENA III</h4>",
+    "<p>D. CECILIA, BARÃO</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Será devéras elle? Estou tremula... Henrique não me avisou de nada...\nVirá pedir-me?... Mas não, não, não póde ser elle... Tão moço!... (<i>O\nbarão apparece.</i>)</p>",
+    "<p>BARÃO, <i>á porta, depois de profunda cortezia</i></p>",
+    "<p>Creio que a Excellentissima senhora D. Leonor Gouvea recebeu uma\ncarta... Vim sem esperar a resposta.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>É o Sr. Barão Segismundo de Kernoberg? (<i>O barão faz um gesto\naffirmativo.</i>) Recebeu. Queira entrar e sentar-se. (<i>Áparte.</i>)\nDevo estar vermelha...</p>",
+    "<p>O BARÃO, <i>áparte, olhando para Cecilia</i></p>",
+    "<p>Ha de ser esta.</p>",
+    "<p>D. CECILIA, <i>áparte</i></p>",
+    "<p>E titia não vem... Que demora!... Não sei que lhe diga... estou tão\nvexada... (<i>O Barão tira um livro da algibeira e folhea-o.</i>) Se\neu pudesse deixal-o... É o que vou fazer. (<i>Sobe.</i>)</p>",
+    "<p>BARÃO, <i>fechando o livro e erguendo-se</i></p>",
+    "<p>V Ex. ha de desculpar-me. Recebi hoje mesmo este livro da Europa;\né obra que vae fazer revolução na sciencia; nada menos que uma\nmonographia das gramineas, premiada pela Academia de Stockolmo.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Sim? (<i>Áparte.</i>) Aturemol-o, póde vir a ser meu tio.</p>",
+    "<p>BARÃO</p>",
+    "<p>As gramineas têm ou não têm periantho? A principio adoptou-se a\nnegativa, posteriormente... V. Ex. talvez não conheça o que é o\nperiantho...</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Não, senhor.</p>",
+    "<p>BARÃO</p>",
+    "<p>Periantho compõe-se de duas palavras gregas: <i>peri</i>, em volta, e\n<i>anthos</i> flor.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>O envolucro da flor.</p>",
+    "<p>BARÃO</p>",
+    "<p>Acertou. É o que vulgarmente se chama calix. Pois as gramineas eram\ntidas... (<i>Apparece D. Leonor ao fundo.</i>) Ah!</p>",
+    "<h4>SCENA IV</h4>",
+    "<p><span>Os Mesmos</span>, D. LEONOR</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Desejava falar-me?</p>",
+    "<p>BARÃO</p>",
+    "<p>Se me dá essa honra. Vim sem esperar resposta á minha carta. Dez\nminutos apenas.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Estou ás suas ordens.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Com licença. (<i>Áparte, olhando para o ceu.</i>) Ah! minha Nossa\nSenhora! (<i>Retira-se pelo fundo.</i>)</p>",
+    "<h4>SCENA V</h4>",
+    "<p>D. LEONOR, BARÃO</p>",
+    "<p>(D. Leonor senta-se, fazendo um gesto ao Barão que a imita)</p>",
+    "<p>BARÃO</p>",
+    "<p>Sou o Barão Sigismundo de Kernoberg, seu vizinho, botanico de\nvocação, profissão e tradição, membro da Academia de Stockolmo, e\ncommissionado pelo governo da Suecia para estudar a flora da America\ndo Sul. V. Ex. dispensa a minha biographia? (<i>D. Leonor faz um gesto\naffirmativo.</i>) Direi sómente que o tio de meu tio foi botanico, meu\ntio botanico, eu botanico, e meu sobrinho ha de ser botanico. Todos\nsomos botanicos de tios a sobrinhos. Isto de algum modo explica minha\nvinda a esta casa.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Oh! o meu jardim é composto de plantas vulgares.</p>",
+    "<p>BARÃO, <i>gracioso</i></p>",
+    "<p>É porque as melhores flores da casa estão dentro de casa. Mas V. Ex.\nengana-se; não venho pedir nada do seu jardim.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Ah!</p>",
+    "<p>BARÃO</p>",
+    "<p>Venho pedir-lhe uma cousa que lhe ha de parecer singular.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Fale.</p>",
+    "<p>BARÃO</p>",
+    "<p>O padre desposa a egreja; eu desposei a sciencia. Saber é o meu estado\nconjugal; os livros são a minha familia. N'uma palavra, fiz voto de\ncelibato.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Não se case.</p>",
+    "<p>BARÃO</p>",
+    "<p>Justamente. Mas, V. Ex. comprehende que, sendo para mim ponto de fé que\na sciencia não se dá bem com o matrimonio, nem eu devo casar, nem... V.\nEx. já percebeu.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Cousa nenhuma.</p>",
+    "<p>BARÃO</p>",
+    "<p>Meu sobrinho Henrique anda estudando commigo os elementos da botanica.\nTem talento, ha de vir a ser um luminar da sciencia. Se o casamos, está\nperdido.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Mas...</p>",
+    "<p>BARÃO, <i>áparte</i></p>",
+    "<p>Não entendeu. (<i>Alto.</i>) Sou obrigado a ser mais franco. Henrique\nanda apaixonado por uma de suas sobrinhas, creio que esta que saiu\nd'aqui, ha pouco. Impuz-lhe que não voltasse a esta casa; elle\nresistiu-me. Só me resta um meio: é que V. Ex. lhe feche a porta.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Senhor barão!</p>",
+    "<p>BARÃO</p>",
+    "<p>Admira-se do pedido? Creio que não é polido nem conveniente. Mas é\nnecessario, minha senhora, é indispensavel. A sciencia precisa de mais\num obreiro: não o encadeiemos no matrimonio.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Não sei se devo sorrir do pedido...</p>",
+    "<p>BARÃO</p>",
+    "<p>Deve sorrir, sorrir e fechar-nos a porta. Terá os meus agradecimentos e\nas benções da posteridade.</p>",
+    "<p>D. LEONOR, <i>sorrindo</i></p>",
+    "<p>Não é preciso tanto; posso fechal-a de graça.</p>",
+    "<p>BARÃO</p>",
+    "<p>Justo. O verdadeiro beneficio é gratuito.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Antes, porém, de nos despedirmos, desejava dizer uma cousa e perguntar\noutra. (<i>O barão curva-se</i>) Direi primeiramente que ignoro se ha\ntal paixão da parte de seu sobrinho; em segundo logar, perguntarei se\nna Suecia estes pedidos são usuaes.</p>",
+    "<p>BARÃO</p>",
+    "<p>Na geographia intellectual não ha Suecia nem Brazil; os paizes\nsão outros: astronomia, geologia, mathematicas; na botanica são\nobrigatorios.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Todavia, á força de andar com flores... deviam os botanicos trazel-as\ncomsigo.</p>",
+    "<p>BARÃO</p>",
+    "<p>Ficam no gabinete.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Trazem os espinhos sómente.</p>",
+    "<p>BARÃO</p>",
+    "<p>V. Ex. tem espirito. Comprehendo a affeição de Henrique a esta casa.\n(<i>Levanta-se</i>) Promette-me então...</p>",
+    "<p>D. LEONOR, <i>levantando-se</i></p>",
+    "<p>Que faria no meu caso?</p>",
+    "<p>BARÃO</p>",
+    "<p>Recusava.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Com prejuizo da sciencia?</p>",
+    "<p>BARÃO</p>",
+    "<p>Não, porque nesse caso a sciencia mudaria de acampamento, isto é, o\nvizinho prejudicado escolheria outro bairro para seus estudos.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Não lhe parece que era melhor ter feito isso mesmo, antes de arriscar\num pedido inefficaz?</p>",
+    "<p>BARÃO</p>",
+    "<p>Quiz primeiro tentar fortuna.</p>",
+    "<h4>SCENA VI</h4>",
+    "<p>D. LEONOR, BARÃO, D. HELENA</p>",
+    "<p>D. HELENA, <i>entra e pára</i></p>",
+    "<p>Ah!</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Entra, não é assumpto reservado. O Sr. Barão de Kernoberg...(<i>Ao\nBarão</i>) É minha sobrinha Helena. (<i>A Helena.</i>) Aqui o Sr. Barão\nvem pedir que o não perturbemos no estudo da botanica. Diz que seu\nsobrinho Henrique está destinado a um logar honroso na sciencia, e...\nConclua, Sr. Barão.</p>",
+    "<p>BARÃO</p>",
+    "<p>Não convem que se case, a sciencia exige o celibato.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Ouviste?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Não comprehendo...</p>",
+    "<p>BARÃO</p>",
+    "<p>Uma paixão louca de meu sobrinho póde impedir que... Minhas senhoras,\nnão desejo roubar-lhes mais tempo... Confio em V. Ex., minha senhora...\nSer-lhe-hei eternamente grato. Minhas senhoras. (<i>Faz uma grande\ncortezia e sae.</i>)</p>",
+    "<h4>SCENA VII</h4>",
+    "<p>D. HELENA, D. LEONOR</p>",
+    "<p>D. LEONOR, <i>rindo</i></p>",
+    "<p>Que urso!</p>",
+    "<p>D. HELENA</p>",
+    "<p>Realmente...</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Perdôo-lhe em nome da sciencia. Fique com as suas hervas, e não nos\naborreça mais, nem elle nem o sobrinho.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Nem o sobrinho?</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Nem o sobrinho, nem o creado, nem o cão, se o houver, nem cousa nenhuma\nque tenha relação com a sciencia. Enfada-te? Pelo que vejo, entre o\nHenrique e a Cecilia ha tal ou qual namoro?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Se promette segredo... ha.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Pois acabe-se o namoro.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Não é facil. O Henrique é um perfeito cavalheiro; ambos são dignos um\ndo outro. Por que razão impediremos que dous corações...</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Não sei de corações, não hão de faltar casamentos a Cecilia.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Certamente que não, mas os casamentos não se improvisam nem se\nprojectam na cabeça; são actos do coração, que a egreja santifica.\nTentemos uma cousa.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Que é?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Reconciliemo-nos com o Barão.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Nada, nada.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Pobre Cecilia!</p>",
+    "<p>D. LEONOR</p>",
+    "<p>É ter paciencia, sujeite-se ás circumstancias... (<i>A D. Cecilia, que\nentra</i>) Ouviste?</p>",
+    "<p>D. CECILIA</p>",
+    "<p>O quê, titia?</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Helena te explicará tudo. (<i>A D. Helena baixo</i>) Tira-lhe todas as\nesperanças. (<i>Indo-se</i>) Que urso! que urso!</p>",
+    "<h4>SCENA VIII</h4>",
+    "<p>D. HELENA, D. CECILIA</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Que aconteceu?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Aconteceu... (<i>Olha com tristeza para ella.</i>)</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Acaba.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Pobre Cecilia!</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Titia recusou a minha mão?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Qual! O Barão é que se oppõe ao casamento.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Oppõe-se!</p>",
+    "<p>D. HELENA</p>",
+    "<p>Diz que a sciencia exige o celibato do sobrinho.</p>",
+    "<p>(<i>D. Cecilia encosta-se a uma cadeira</i>) Mas, socega; nem tudo está\nperdido; póde ser que o tempo...</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Mas quem impede que elle estude?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Mania de sabio. Ou então, evasiva do sobrinho.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Oh! não! é impossivel; Henrique é uma alma angelica! Respondo por elle.\nHa de certamente oppôr-se a semelhante exigencia...</p>",
+    "<p>D. HELENA</p>",
+    "<p>Não convem precipitar as cousas. O Barão póde zangar-se e ir-se embora.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Que devo então fazer?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Esperar. Ha tempo para tudo.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Pois bem, quando Henrique vier...</p>",
+    "<p>D. HELENA</p>",
+    "<p>Não vem, titia resolveu fechar a porta a ambos.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Impossivel!</p>",
+    "<p>D. HELENA</p>",
+    "<p>Pura verdade. Foi uma exigencia do Barão.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Ah! conspiram todos contra mim. (<i>Põe as mãos na cabeça</i>) Sou\nmuito infeliz! Que mal fiz eu a essa gente? Helena, salva-me! Ou eu\nmato-me! Anda, vê se descobres um meio...</p>",
+    "<p>D. HELENA, <i>indo sentar-se</i>.</p>",
+    "<p>Que meio?</p>",
+    "<p>D. CECILIA, <i>acompanhando-a</i>.</p>",
+    "<p>Um meio qualquer que não nos separe!</p>",
+    "<p>D. HELENA, <i>sentada</i>.</p>",
+    "<p>Ha um.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Qual? Dize.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Casar.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Oh! não zombes de mim! Tu tambem amaste, Helena; deves respeitar estas\nangustias. Não tornar a ver o meu Henrique é uma idéa intoleravel.\nAnda, minha irmãsinha. (<i>Ajoelha-se inclinando o corpo sobre o regaço\nde D. Helena.</i>) Salva-me! És tão intelligente, que has de achar por\nforça alguma idéa; anda, pensa!</p>",
+    "<p>D. HELENA, <i>beijando-lhe a testa</i>.</p>",
+    "<p>Creança! suppões que seja cousa tão facil assim?</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Para ti ha de ser facil.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Lisonjeira! (<i>Pega machinalmente no livro deixado pelo Barão sobre a\ncadeira.</i>) A boa vontade não póde tudo; é preciso... (<i>Tem aberto\no livro.</i>) Que livro é este?... Ah! talvez do Barão.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Mas vamos... continua.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Isto ha de ser sueco... trata talvez de botanica. Sabes sueco?</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Helena!</p>",
+    "<p>D. HELENA</p>",
+    "<p>Quem sabe se este livro póde salvar tudo? (<i>Depois de um instante de\nreflexão</i>) Sim, é possivel. Tratará de botanica?</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Trata.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Quem te disse?</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Ouvi dizer ao Barão, trata das...</p>",
+    "<p>D. HELENA</p>",
+    "<p>Das...</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Das gramineas.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Só das gramineas?</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Não sei; foi premiado pela Academia de Stockolmo.</p>",
+    "<p>D. HELENA</p>",
+    "<p>De Stockolmo. Bem. (<i>Levanta-se</i>).</p>",
+    "<p>D. CECILIA, <i>levantando-se</i></p>",
+    "<p>Mas que é?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Vou mandar-lhe o livro...</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Que mais?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Com um bilhete.</p>",
+    "<p>D. CECILIA, <i>olhando para a direita</i></p>",
+    "<p>Não é preciso; lá vem elle.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Ah!</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Que vaes fazer?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Dar-lhe o livro.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>O livro, e...</p>",
+    "<p>D. HELENA</p>",
+    "<p>E as despedidas.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Não comprehendo.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Espera e verás.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Não posso encaral-o; adeus.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Cecilia! (<i>D. Cecilia sae.</i>)</p>",
+    "<h4>SCENA IX</h4>",
+    "<p>D. HELENA, BARÃO</p>",
+    "<p>BARÃO, <i>á porta</i>.</p>",
+    "<p>Perdão, minha senhora; eu trazia um livro ha pouco...</p>",
+    "<p>D. HELENA, <i>com o livro na mão</i>.</p>",
+    "<p>Será este?</p>",
+    "<p>BARÃO, <i>caminhando para ella</i>.</p>",
+    "<p>Justamente.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Escripto em sueco, penso eu...</p>",
+    "<p>BARÃO</p>",
+    "<p>Em sueco.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Trata naturalmente de botanica.</p>",
+    "<p>BARÃO</p>",
+    "<p>Das gramineas.</p>",
+    "<p>D. HELENA, <i>com interesse</i>.</p>",
+    "<p>Das gramineas!</p>",
+    "<p>BARÃO</p>",
+    "<p>De que se espanta?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Um livro publicado...</p>",
+    "<p>BARÃO</p>",
+    "<p>Ha quatro mezes.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Premiado pela Academia de Stockolmo?</p>",
+    "<p>BARÃO, <i>admirado</i>.</p>",
+    "<p>É verdade. Mas...</p>",
+    "<p>D. HELENA</p>",
+    "<p>Que pena que eu não saiba sueco!</p>",
+    "<p>BARÃO</p>",
+    "<p>Tinha noticia do livro?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Certamente. Ando anciosa por lel-o.</p>",
+    "<p>BARÃO</p>",
+    "<p>Perdão, minha senhora. Sabe botanica?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Não ouso dizer que sim, estudo alguma cousa; leio quando posso. É\nsciencia profunda e encantadora.</p>",
+    "<p>BARÃO, <i>com calor</i>.</p>",
+    "<p>É a primeira de todas.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Não me atrevo a apoial-o, porque nada sei das outras, e poucas luzes\ntenho de botanica, apenas as que póde dar um estudo solitario e\ndeficiente. Se a vontade supprisse o talento...</p>",
+    "<p>BARÃO</p>",
+    "<p>Porque não? <i>Le génie, c'est la patience</i>, dizia Buffon.</p>",
+    "<p>D. HELENA, <i>sentando-se</i>.</p>",
+    "<p>Nem sempre.</p>",
+    "<p>BARÃO</p>",
+    "<p>Realmente, estava longe de suppôr que, tão perto de mim, uma pessoa tão\ndistincta dava algumas horas vagas ao estudo da minha bella sciencia.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Da sua esposa.</p>",
+    "<p>BARÃO, <i>sentando-se</i>.</p>",
+    "<p>É verdade. Um marido póde perder a mulher, e se a amar devéras, nada a\ncompensará neste mundo, ao passo que a sciencia não morre... Morremos\nnós, ella sobrevive com todas as graças do primeiro dia, ou ainda\nmaiores, porque cada descoberta é um encanto novo.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Oh! tem razão!</p>",
+    "<p>BARÃO</p>",
+    "<p>Mas, diga-me V. Ex.: tem feito estudo especial das gramineas.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Por alto... por alto...</p>",
+    "<p>BARÃO</p>",
+    "<p>Comtudo, sabe que a opinião dos sabios não admittia o periantho...\n(<i>D. Helena faz signal affirmativo.</i>) Posteriormente reconheceu-se\na existencia do periantho. (<i>Novo gesto de D. Helena.</i>) Pois este\nlivro refuta a segunda opinião.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Refuta o periantho?</p>",
+    "<p>BARÃO</p>",
+    "<p>Completamente.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Acho temeridade.</p>",
+    "<p>BARÃO</p>",
+    "<p>Tambem eu suppunha isso... Li-o, porém, e a demonstração é clarissima.\nTenho pena que não possa lel-o. Se me dá licença, farei uma traducção\nportugueza e daqui a duas semanas...</p>",
+    "<p>D. HELENA</p>",
+    "<p>Não sei se deva acceitar...</p>",
+    "<p>BARÃO</p>",
+    "<p>Acceite; é o primeiro passo para me não recusar segundo pedido.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Qual?</p>",
+    "<p>BARÃO</p>",
+    "<p>Que me deixe acompanhal-a em seus estudos, repartir o pão do saber\ncom V. Ex. É a primeira vez que a fortuna me depara uma discipula.\nDiscipula é, talvez, ousadia da minha parte...</p>",
+    "<p>D. HELENA</p>",
+    "<p>Ousadia, não; eu sei muito pouco; posso dizer que não sei nada.</p>",
+    "<p>BARÃO</p>",
+    "<p>A modestia é o aroma do talento, como o talento é o esplendor da\ngraça. V. Ex. possue tudo isso. Posso comparal-a á violeta,—<i>viola\nodorata</i> de Linneo,—que é formosa e recatada...</p>",
+    "<p>D. HELENA, <i>interrompendo</i></p>",
+    "<p>Pedirei licença á minha tia. Quando será a primeira licção?</p>",
+    "<p>BARÃO</p>",
+    "<p>Quando quizer. Póde ser amanhã. Tem certamente noticia da anatomia\nvegetal...</p>",
+    "<p>D. HELENA</p>",
+    "<p>Noticia incompleta.</p>",
+    "<p>BARÃO</p>",
+    "<p>Da physiologia?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Um pouco menos.</p>",
+    "<p>BARÃO</p>",
+    "<p>Nesse caso, nem a taxonomia, nem a phytographia...</p>",
+    "<p>D. HELENA</p>",
+    "<p>Não fui até lá.</p>",
+    "<p>BARÃO</p>",
+    "<p>Mas ha de ir... Verá que mundos novos se lhe abrem deante do espirito.\nEstudaremos, uma por uma, todas as familias, as orchideas, as\njasmineas, as rubiaceas, as oleaceas, as narciseas, as umbelliferas,\nas...</p>",
+    "<p>D. HELENA</p>",
+    "<p>Tudo, desde que se trata de flores.</p>",
+    "<p>BARÃO</p>",
+    "<p>Comprehendo: amor de familia.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Bravo! um comprimento!</p>",
+    "<p>BARÃO, <i>folheando o livro</i>.</p>",
+    "<p>A sciencia os permitte.</p>",
+    "<p>D. HELENA, <i>áparte</i>.</p>",
+    "<p>O mestre é perigoso. (<i>Alto.</i>) Tinham-me dito exactamente o\ncontrario; disseram-me que o Sr Barão era... não sei como diga...\nera...</p>",
+    "<p>BARÃO</p>",
+    "<p>Talvez um urso.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Pouco mais ou menos.</p>",
+    "<p>BARÃO</p>",
+    "<p>E sou.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Não creio.</p>",
+    "<p>BARÃO</p>",
+    "<p>Porque não crê?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Porque o vejo amavel.</p>",
+    "<p>BARÃO</p>",
+    "<p>Supportavel apenas.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Demais, imaginava-o uma figura muito differente, um velho macillento,\nmelenas caídas, olhos encovados.</p>",
+    "<p>BARÃO</p>",
+    "<p>Estou velho, minha senhora.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Trinta e seis annos.</p>",
+    "<p>BARÃO</p>",
+    "<p>Trinta e nove.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Plena mocidade.</p>",
+    "<p>BARÃO</p>",
+    "<p>Velho para o mundo. Que posso eu dar ao mundo senão a minha prosa\nscientifica?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Só uma cousa lhe acho inacceitavel.</p>",
+    "<p>BARÃO</p>",
+    "<p>Que é?</p>",
+    "<p>D. HELENA</p>",
+    "<p>A theoria de que o amor e a sciencia são incompativeis.</p>",
+    "<p>BARÃO</p>",
+    "<p>Oh! isso...</p>",
+    "<p>D. HELENA</p>",
+    "<p>Dá-se o espirito á sciencia e o coração ao amor. São territorios\ndifferentes, ainda que limitrophes.</p>",
+    "<p>BARÃO</p>",
+    "<p>Um acaba por annexar o outro.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Não creio.</p>",
+    "<p>BARÃO</p>",
+    "<p>O casamento é uma bella cousa, mas o que faz bem a uns, póde fazer\nmal a outros. Sabe que Mafoma não permitte o uso do vinho aos seus\nsectarios. Que fazem os turcos? Extraem o succo de uma planta, da\nfamilia das papaveraceas, bebem-no, e ficam alegres. Esse licor, se nós\no bebessemos, matar-nos-hia. O casamento, para nós, é o vinho turco.</p>",
+    "<p>D. HELENA, <i>erguendo os hombros</i>.</p>",
+    "<p>Comparação não é argumento. Demais, houve e ha sabios casados.</p>",
+    "<p>BARÃO</p>",
+    "<p>Que seriam mais sabios se não fossem casados.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Não fale assim. A esposa fortifica a alma do sabio. Deve ser um quadro\ndelicioso para o homem que despende as suas horas na investigação da\nnatureza, fazel-o ao lado da mulher que o ampara e anima, testemunha de\nseus esforços, socia de suas alegrias, attenta, dedicada, amorosa. Será\nvaidade de sexo? Póde ser, mas eu creio que o melhor premio do merito é\no sorriso da mulher amada. O applauso publico é mais ruidoso, mas muito\nmenos tocante que a approvação domestica.</p>",
+    "<p>BARÃO, <i>depois de um instante de hesitação e luta</i>.</p>",
+    "<p>Falemos da nossa licção.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Amanhã, se minha tia consentir. (<i>Levanta-se</i>) Até amanhã, não?</p>",
+    "<p>BARÃO</p>",
+    "<p>Hoje mesmo, se o ordenar.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Acredita que não perderei o tempo?</p>",
+    "<p>BARÃO</p>",
+    "<p>Estou certo que não.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Serei academica de Stockolmo?</p>",
+    "<p>BARÃO</p>",
+    "<p>Conto que terei essa honra.</p>",
+    "<p>D. HELENA, <i>cortejando</i>.</p>",
+    "<p>Até amanhã.</p>",
+    "<p>BARÃO, <i>o mesmo</i>.</p>",
+    "<p>Minha senhora! (<i>D. Helena sae pelo fundo, esquerda, o barão caminha\npara a direita, mas volta para buscar o livro que ficára sobre a\ncadeira ou sophá</i>).</p>",
+    "<h4>SCENA X</h4>",
+    "<p>BARÃO, D. LEONOR</p>",
+    "<p>BARÃO, <i>pensativo</i>.</p>",
+    "<p>Até amanhã! Devo eu cá voltar? Talvez não devesse, mas é interesse\nda sciencia... a minha palavra empenhada... O peior de tudo é que a\ndiscipula é graciosa e bonita. Nunca tive discipula, ignoro até que\nponto é perigoso... Ignoro? Talvez não... (<i>Põe a mão no peito</i>)\nQue é isto?... (<i>Resoluto</i>). Não, sicambro! Não has de adorar\no que queimaste! Eia, volvamos ás flores e deixemos esta casa para\nsempre. (<i>Entra D. Leonor</i>)</p>",
+    "<p>D. LEONOR, <i>vendo o barão</i>.</p>",
+    "<p>Ah!</p>",
+    "<p>BARÃO</p>",
+    "<p>Voltei ha dous minutos; vim buscar este livro. (<i>Comprimentando</i>)\nMinha senhora!</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Senhor Barão!</p>",
+    "<p>BARÃO, <i>vae até á porta, e volta</i>.</p>",
+    "<p>Creio que V. Ex. não me fica querendo mal?</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Certamente que não.</p>",
+    "<p>BARÃO, <i>comprimentando</i>.</p>",
+    "<p>Minha senhora!</p>",
+    "<p>LEONOR, <i>idem</i>.</p>",
+    "<p>Senhor Barão!</p>",
+    "<p>BARÃO, <i>vae até á porta e volta</i>.</p>",
+    "<p>A senhora D. Helena não lhe falou agora?</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Sobre quê?</p>",
+    "<p>BARÃO</p>",
+    "<p>Sobre umas licções de botanica...</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Não me falou em nada...</p>",
+    "<p>BARÃO, <i>comprimentando</i>.</p>",
+    "<p>Minha senhora!</p>",
+    "<p>D. LEONOR, <i>idem</i>.</p>",
+    "<p>Senhor Barão! (<i>Barão sae.</i>) Que exquisitão. Valia a pena\ncultival-o de perto.</p>",
+    "<p>BARÃO, <i>reapparecendo</i>.</p>",
+    "<p>Perdão...</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Ah!—Que manda?</p>",
+    "<p>BARÃO, <i>approxima-se</i>.</p>",
+    "<p>Completo a minha pergunta. A sobrinha de V. Ex. falou-me em receber\nalgumas licções de botanica. V. Ex. consente? (<i>Pausa.</i>) Ha de\nparecer-lhe exquisito este pedido, depois do que tive a honra de\nfazer-lhe ha pouco...</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Sr. Barão, no meio de tantas copias e imitações humanas...</p>",
+    "<p>BARÃO</p>",
+    "<p>Eu acabo: sou original.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Não ouso dizel-o.</p>",
+    "<p>BARÃO</p>",
+    "<p>Sou; noto, entretanto, que a observação de V. Ex. não responde á minha\npergunta.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Bem sei; por isso mesmo é que a fiz.</p>",
+    "<p>BARÃO</p>",
+    "<p>Nesse caso...</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Nesse caso, deixe-me reflectir.</p>",
+    "<p>BARÃO</p>",
+    "<p>Cinco minutos?</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Vinte e quatro horas.</p>",
+    "<p>BARÃO</p>",
+    "<p>Nada menos?</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Nada menos.</p>",
+    "<p>BARÃO, <i>comprimentando</i>.</p>",
+    "<p>Minha senhora!</p>",
+    "<p>D. LEONOR, <i>idem</i>.</p>",
+    "<p>Senhor Barão! (<i>Sae o barão.</i>)</p>",
+    "<h4>SCENA XI</h4>",
+    "<p>D. LEONOR, D. CECILIA</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Singular é elle, mas não menos singular é a idéa de Helena. Para que\nquererá ella aprender botanica?</p>",
+    "<p>D. CECILIA, <i>entrando</i>.</p>",
+    "<p>Helena! (<i>D. Leonor volta-se.</i>) Ah! é titia.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Sou eu.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Onde está Helena?</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Não sei, talvez lá em cima (<i>D. Cecilia dirige-se para o fundo.</i>)\nOnde vaes?...</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Vou...</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Acaba.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Vou concertar o penteado.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Vem cá; concerto eu. (<i>D. Cecilia approxima-se de D. Leonor</i>) Não\né preciso, está excellente. Dize-me: estás muito triste!</p>",
+    "<p>D. CECILIA, <i>muito triste</i></p>",
+    "<p>Não, senhora; estou alegre.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Mas, Helena disse-me que tu...</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Foi gracejo.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Não creio; tens alguma cousa que te afflige; has de contar-me tudo.</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Não posso.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Não tens confiança em mim?</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Oh! toda!</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Pois eu exijo... (<i>Vendo Helena, que apparece á porta do fundo,\nesquerda</i>) Ah! chegas a proposito.</p>",
+    "<h4>SCENA XII</h4>",
+    "<p>D. LEONOR, D. CECILIA, D. HELENA</p>",
+    "<p>D. HELENA</p>",
+    "<p>Para que?</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Explica-me que historia é essa que me contou o Barão?</p>",
+    "<p>D. CECILIA, <i>com curiosidade</i>.</p>",
+    "<p>O Barão?</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Parece que estás disposta a estudar botanica.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Estou.</p>",
+    "<p>D. CECILIA, <i>sorrindo</i></p>",
+    "<p>Com o Barão?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Com o Barão.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Sem o meu consentimento?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Com o seu consentimento.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Mas de que te serve saber botanica?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Serve para conhecer as flores dos meus <i>bouquets</i>, para não\nconfundir jasmineas com rubiaceas, nem bromelias com umbelliferas.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Com que?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Umbelliferas.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Umbe...</p>",
+    "<p>D. HELENA</p>",
+    "<p>...liferas. Umbelliferas.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Virgem santa! E que ganhas tu com esses nomes barbaros?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Muita cousa.</p>",
+    "<p>D. CECILIA, <i>áparte</i></p>",
+    "<p>Boa Helena! Comprehendo tudo.</p>",
+    "<p>D. HELENA</p>",
+    "<p>O periantho, por exemplo: a senhora talvez ignore a questão do\nperiantho... a questão das gramineas...</p>",
+    "<p>D. LEONOR</p>",
+    "<p>E dou graças a Deus!</p>",
+    "<p>D. CECILIA, <i>animada</i></p>",
+    "<p>Oh! deve ser uma questão importantissima!</p>",
+    "<p>D. LEONOR, <i>espantada</i>.</p>",
+    "<p>Tambem tu!</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Só o nome! Periantho! É nome grego, titia; um delicioso nome grego.\n(<i>Áparte.</i>) Estou morta por saber do que se trata.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Vocês fazem-me perder o juizo! Aqui andam bruxas, de certo. Periantho\nde um lado, bromelias de outro; uma lingua de gentios, avessa á gente\nchristã. Que quer dizer tudo isso?</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Quer dizer que a sciencia é uma grande cousa, e que não ha remedio\nsenão adorar a botanica.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Que mais?</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Que mais? Quer dizer que a noite de hoje ha de estar deliciosa,\ne podemos ir ao theatro lyrico. Vamos, sim? Amanhã é o baile do\nconselheiro, e sabbado o casamento da Julia Marcondes. Tres dias de\nfestas! Prometto divertir-me muito, muito, muito. Estou tão contente!\nRia-se, titia; ria-se e dê-me um beijo!</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Não dou, não, senhora. Minha opinião é contra a botanica, e isto mesmo\nvou escrever ao Barão.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Reflicta primeiro; basta amanhã!</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Ha de ser hoje mesmo! Esta casa está ficando muito sueca; voltemos a\nser brasileiras. Vou escrever ao urso. Acompanha-me, Cecilia; has de\ncontar-me o que ha. (<i>Saem.</i>)</p>",
+    "<h4>SCENA XIII</h4>",
+    "<p>D. HELENA, BARÃO</p>",
+    "<p>D. HELENA</p>",
+    "<p>Cecilia deitou tudo a perder... Não se póde fazer nada com creanças...\nTanto peior para ella. (<i>Pausa</i>) Quem sabe se tanto melhor para\nmim? Póde ser. Aquelle professor não é assaz velho, como convinha. Além\ndisso, ha nelle um ar de diamante bruto, uma alma apenas coberta pela\ncrosta scientifica, mas cheia de fogo e luz. Se eu viesse a arder ou\ncegar... (<i>Levanta os hombros</i>) Que idéa! Não passa de um urso,\ncomo titia lhe chama, um urso com patas de rosas.</p>",
+    "<p>BARÃO, <i>approximando-se</i>.</p>",
+    "<p>Perdão, minha senhora. Ao atravessar a chacara, ia pensando no nosso\naccordo, e, sinto dizel-o, mudei de resolução.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Mudou?</p>",
+    "<p>BARÃO, <i>approximando-se</i></p>",
+    "<p>Mudei.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Póde saber-se o motivo?</p>",
+    "<p>BARÃO</p>",
+    "<p>São tres. O primeiro é o meu pouco saber... Ri-se?</p>",
+    "<p>D. HELENA</p>",
+    "<p>De incredulidade. O segundo motivo...</p>",
+    "<p>BARÃO</p>",
+    "<p>O segundo motivo é o meu genio aspero e despotico.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Vejamos o terceiro.</p>",
+    "<p>BARÃO</p>",
+    "<p>O terceiro é a sua edade. Vinte e um annos, não?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Vinte e dous.</p>",
+    "<p>BARÃO</p>",
+    "<p>Solteira?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Viuva.</p>",
+    "<p>BARÃO</p>",
+    "<p>Perpetuamente viuva?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Talvez.</p>",
+    "<p>BARÃO</p>",
+    "<p>Nesse caso, quarto motivo: a sua viuvez perpetua.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Conclusão: todo o nosso accordo está desfeito.</p>",
+    "<p>BARÃO</p>",
+    "<p>Não digo que esteja; só por mim não o posso romper. V. Ex. porém\navaliará as razões que lhe dou, e decidirá se elle deve ser mantido.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Supponha que respondo affirmativamente.</p>",
+    "<p>BARÃO</p>",
+    "<p>Paciencia! obedecerei.</p>",
+    "<p>D. HELENA</p>",
+    "<p>De má vontade?</p>",
+    "<p>BARÃO</p>",
+    "<p>Não; mas com grande desconsolação.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Pois, Sr. Barão, não desejo violental-o; está livre.</p>",
+    "<p>BARÃO</p>",
+    "<p>Livre, e não menos desconsolado.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Tanto melhor!</p>",
+    "<p>BARÃO</p>",
+    "<p>Como assim?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Nada mais simples: vejo que é caprichoso e incoherente.</p>",
+    "<p>BARÃO</p>",
+    "<p>Incoherente, é verdade.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Irei procurar outro mestre.</p>",
+    "<p>BARÃO</p>",
+    "<p>Outro mestre! Não faça isso.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Porque?</p>",
+    "<p>BARÃO</p>",
+    "<p>Porque... (<i>Pausa</i>) V. Ex. é intelligente bastante para dispensar\nmestres.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Quem lh'o disse?</p>",
+    "<p>BARÃO</p>",
+    "<p>Adivinha-se.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Bem; irei queimar os olhos nos livros.</p>",
+    "<p>BARÃO</p>",
+    "<p>Oh! seria estragar as mais bellas flores do mundo!</p>",
+    "<p>D. HELENA, <i>sorrindo</i></p>",
+    "<p>Mas então nem mestres nem livros?</p>",
+    "<p>BARÃO</p>",
+    "<p>Livros, mas applicação moderada. A sciencia não se colhe de afogadilho;\né preciso penetral-a com segurança e cautella.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Obrigada. (<i>Estendendo-lhe a mão</i>) E visto que me recusa as suas\nlicções, adeus.</p>",
+    "<p>BARÃO</p>",
+    "<p>Já!</p>",
+    "<p>D. HELENA</p>",
+    "<p>Pensei que queria retirar-se.</p>",
+    "<p>BARÃO</p>",
+    "<p>Queria e custa-me. Em todo o caso, não desejava sair sem que V. Ex. me\ndissesse francamente o que pensa de mim. Bem ou mal?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Bem e mal.</p>",
+    "<p>BARÃO</p>",
+    "<p>Pensa então...</p>",
+    "<p>D. HELENA</p>",
+    "<p>Penso que é intelligente e bom, mas caprichoso e egoista.</p>",
+    "<p>BARÃO</p>",
+    "<p>Egoista!</p>",
+    "<p>D. HELENA</p>",
+    "<p>Em toda a força da expressão. (<i>Senta-se</i>) Por\negoismo,—scientifico, é verdade,—oppõe-se ás affeições de seu\nsobrinho; por egoismo, recusa-me as suas licções. Creio que o Sr. Barão\nnasceu para mirar-se no vasto espelho da natureza, a sós comsigo,\nlonge do mundo e seus enfados. Aposto que, desculpe a indiscreção da\npergunta,—aposto que nunca amou?</p>",
+    "<p>BARÃO</p>",
+    "<p>Nunca.</p>",
+    "<p>D. HELENA</p>",
+    "<p>De maneira que nunca uma flor teve a seus olhos outra applicação, além\ndo estudo?</p>",
+    "<p>BARÃO</p>",
+    "<p>Engana-se.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Sim?</p>",
+    "<p>BARÃO</p>",
+    "<p>Depositei algumas coroas de goivos no tumulo de minha mãe.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Ah!</p>",
+    "<p>BARÃO</p>",
+    "<p>Ha em mim alguma cousa mais do que eu mesmo. Ha a poesia das affeições\npor baixo da prova scientifica. Não a ostento, é verdade; mas sabe\nV. Ex. o que tem sido a minha vida? Um claustro. Cedo perdi o que\nhavia mais caro: a familia. Desposei a sciencia, que me tem servido\nde alegrias, consolações e esperanças. Deixemos, porém, tão tristes\nmemorias...</p>",
+    "<p>D. HELENA</p>",
+    "<p>Memorias de homem; até aqui eu só via o sabio.</p>",
+    "<p>BARÃO</p>",
+    "<p>Mas o sabio reapparece e enterra o homem. Volto á vida vegetativa...\nse me é licito arriscar um trocadilho em portuguez, que eu não sei bem\nse o é. Póde ser que não passe de apparencia. Todo eu sou apparencias,\nminha senhora, apparencias de homem, de linguagem e até de sciencia...</p>",
+    "<p>D. HELENA</p>",
+    "<p>Quer que o elogie?</p>",
+    "<p>BARÃO</p>",
+    "<p>Não; desejo que me perdôe.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Perdoar-lhe o que?</p>",
+    "<p>BARÃO</p>",
+    "<p>A incoherencia de que me accusava ha pouco.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Tanto perdôo que o imito. Mudo egualmente de resolução, e dou de mão ao\nestudo.</p>",
+    "<p>BARÃO</p>",
+    "<p>Não faça isso!</p>",
+    "<p>D. HELENA</p>",
+    "<p>Não lerei uma só linha de botanica, que é a mais aborrecivel sciencia\ndo mundo.</p>",
+    "<p>BARÃO</p>",
+    "<p>Mas o seu talento...</p>",
+    "<p>D. HELENA</p>",
+    "<p>Não tenho talento; tinha curiosidade.</p>",
+    "<p>BARÃO</p>",
+    "<p>É a chave do saber.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Que monta isso? A porta fica tão longe!</p>",
+    "<p>BARÃO</p>",
+    "<p>É certo, mas o caminho é de flores.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Com espinhos.</p>",
+    "<p>BARÃO</p>",
+    "<p>Eu lhe quebrarei os espinhos.</p>",
+    "<p>D. HELENA</p>",
+    "<p>De que modo?</p>",
+    "<p>BARÃO</p>",
+    "<p>Serei seu mestre.</p>",
+    "<p>D. HELENA, <i>levanta-se</i></p>",
+    "<p>Não! Respeito os seus escrupulos. Subsistem, penso eu, os motivos que\nallegou. Deixe-me ficar na minha ignorancia.</p>",
+    "<p>BARÃO</p>",
+    "<p>É a ultima palavra de V. Ex.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Ultima.</p>",
+    "<p>BARÃO, <i>com ar de despedida</i></p>",
+    "<p>Nesse caso... aguardo as suas ordens.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Que se não esqueça de nós.</p>",
+    "<p>BARÃO</p>",
+    "<p>Crê possivel que me esquecesse?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Naturalmente: um conhecimento de vinte minutos.</p>",
+    "<p>BARÃO</p>",
+    "<p>O tempo importa pouco ao caso. Não me esquecerei nunca mais destes\nvinte minutos, os melhores da minha vida, os primeiros que hei\nrealmente vivido. A sciencia não é tudo, minha senhora. Ha alguma cousa\nmais, além do espirito, alguma cousa essencial ao homem, e...</p>",
+    "<p>D. HELENA</p>",
+    "<p>Repare, Sr. Barão, que está falando á sua ex-discipula.</p>",
+    "<p>BARÃO</p>",
+    "<p>A minha ex-discipula tem coração, e sabe que o mundo intellectual\né estreito para conter o homem todo; sabe que a vida moral é uma\nnecessidade do ser pensante.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Não passemos da botanica á philosophia, nem tanto á terra, nem tanto ao\nceu. O que o sr. Barão quer dizer, em boa e mediana prosa, é que estes\nvinte minutos de palestra não o enfadaram de todo. Eu digo a mesma\ncousa. Pena é que fossem só vinte minutos, e que o Sr. Barão volte ás\nsuas amadas plantas; mas é força ir ter com ellas, não quero tolher-lhe\nos passos. Adeus! (<i>Inclinando-se como a despedir-se</i>)</p>",
+    "<p>BARÃO <i>comprimentando</i></p>",
+    "<p>Minha senhora! (<i>Caminha até á porta e pára.</i>) Não transporei mais\nesta porta?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Já a fechou por suas proprias mãos.</p>",
+    "<p>BARÃO</p>",
+    "<p>A chave está nas suas.</p>",
+    "<p>D. HELENA, <i>olhando para as mãos</i></p>",
+    "<p>Nas minhas?</p>",
+    "<p>BARÃO <i>approximando-se</i></p>",
+    "<p>De certo.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Não a vejo.</p>",
+    "<p>BARÃO</p>",
+    "<p>É a esperança. Dê-me a esperança de que...</p>",
+    "<p>D. HELENA <i>depois de uma pausa</i></p>",
+    "<p>A esperança de que...</p>",
+    "<p>BARÃO</p>",
+    "<p>A esperança de que... a esperança de...</p>",
+    "<p>D. HELENA, <i>que tem tirado uma flor de um vaso</i></p>",
+    "<p>Creio que lhe será mais facil definir esta flor.</p>",
+    "<p>BARÃO</p>",
+    "<p>Talvez.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Mas não é preciso dizer mais: adivinhei-o.</p>",
+    "<p>BARÃO, <i>alvoraçado</i></p>",
+    "<p>Adivinhou?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Adivinhei que quer a todo o trance ser meu mestre.</p>",
+    "<p>BARÃO, <i>friamente</i></p>",
+    "<p>É isso.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Acceito.</p>",
+    "<p>BARÃO</p>",
+    "<p>Obrigado.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Parece-me que ficou triste?...</p>",
+    "<p>BARÃO</p>",
+    "<p>Fiquei, pois que só adivinhou metade do meu pensamento. Não adivinhou\nque eu... porque o não direi? dil-o-hei francamente... Não adivinhou\nque...</p>",
+    "<p>D. HELENA</p>",
+    "<p>Que...</p>",
+    "<p>BARÃO, <i>depois de alguns esforços para falar</i>.</p>",
+    "<p>Nada... nada...</p>",
+    "<p>D. LEONOR, <i>dentro</i></p>",
+    "<p>Não admitto!</p>",
+    "<h4>SCENA XIV</h4>",
+    "<p>D. HELENA, BARÃO, D. LEONOR, D. CECILIA</p>",
+    "<p>D. CECILIA, <i>entrando pelo fundo com D. Leonor</i></p>",
+    "<p>Mas, titia...</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Não admitto, já disse! Não te faltam casamentos. (<i>Vendo o\nBarão.</i>) Ainda aqui!</p>",
+    "<p>BARÃO</p>",
+    "<p>Ainda e sempre, minha senhora.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Nova originalidade.</p>",
+    "<p>BARÃO</p>",
+    "<p>Oh! não! A cousa mais vulgar do mundo. Reflecti, minha senhora, e venho\npedir para meu sobrinho a mão de sua encantadora sobrinha. (<i>Gesto de\nCecilia</i>)</p>",
+    "<p>D. LEONOR</p>",
+    "<p>A mão de Cecilia!</p>",
+    "<p>D. CECILIA</p>",
+    "<p>Que ouço!</p>",
+    "<p>BARÃO</p>",
+    "<p>O que eu lhe pedia ha pouco era uma extravagancia, um acto de egoismo\ne violencia, além de descortezia que era, e que V. Ex. me perdôou,\nattendendo á singularidade das minhas maneiras. Vejo tudo isso agora...</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Não me opponho ao casamento, se fôr do agrado de Cecilia.</p>",
+    "<p>D. CECILIA, <i>baixo a D. Helena</i>.</p>",
+    "<p>Obrigada! Foste tu...</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Vejo que o Sr. Barão reflectiu.</p>",
+    "<p>BARÃO</p>",
+    "<p>Não foi só reflexão, foi tambem resolução.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Resolução?</p>",
+    "<p>BARÃO, <i>gravemente</i></p>",
+    "<p>Minha senhora, atrevo-me a fazer outro pedido.</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Ensinar botanica a Helena? Já me deu vinte e quatro horas para\nresponder.</p>",
+    "<p>BARÃO</p>",
+    "<p>Peço-lhe mais do que isso; V. Ex. que é, por assim dizer, irmã mais\nvelha de sua sobrinha, póde intervir junto della para... (<i>Pausa</i>)</p>",
+    "<p>D. LEONOR</p>",
+    "<p>Para...</p>",
+    "<p>D. HELENA</p>",
+    "<p>Acabo eu. O que o Sr. Barão deseja é a minha mão.</p>",
+    "<p>BARÃO</p>",
+    "<p>Justamente!</p>",
+    "<p>D. LEONOR, <i>espantada</i></p>",
+    "<p>Mas... Não comprehendo nada.</p>",
+    "<p>BARÃO</p>",
+    "<p>Não é preciso comprehender; basta pedir.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Não basta pedir; é preciso alcançar.</p>",
+    "<p>BARÃO</p>",
+    "<p>Não alcançarei?</p>",
+    "<p>D. HELENA</p>",
+    "<p>Dê-me tres mezes de reflexão.</p>",
+    "<p>BARÃO</p>",
+    "<p>Tres mezes é a eternidade.</p>",
+    "<p>D. HELENA</p>",
+    "<p>Uma eternidade de noventa dias.</p>",
+    "<p>BARÃO</p>",
+    "<p>Depois della, a felicidade ou o desespero?</p>",
+    "<p>D. HELENA, <i>estendendo-lhe a mão</i></p>",
+    "<p>Está nas suas mãos a escolha. (<i>A D. Leonor</i>) Não se admire tanto,\ntitia; tudo isto é botanica applicada.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "Licção de botanica"
+    },
+    {
+      "paragraph": 1,
+      "title": "PESSOAS"
+    },
+    {
+      "paragraph": 4,
+      "title": "ACTO UNICO"
+    },
+    {
+      "paragraph": 6,
+      "title": "SCENA I"
+    },
+    {
+      "paragraph": 55,
+      "title": "SCENA II"
+    },
+    {
+      "paragraph": 123,
+      "title": "SCENA III"
+    },
+    {
+      "paragraph": 149,
+      "title": "SCENA IV"
+    },
+    {
+      "paragraph": 159,
+      "title": "SCENA V"
+    },
+    {
+      "paragraph": 224,
+      "title": "SCENA VI"
+    },
+    {
+      "paragraph": 238,
+      "title": "SCENA VII"
+    },
+    {
+      "paragraph": 274,
+      "title": "SCENA VIII"
+    },
+    {
+      "paragraph": 385,
+      "title": "SCENA IX"
+    },
+    {
+      "paragraph": 557,
+      "title": "SCENA X"
+    },
+    {
+      "paragraph": 619,
+      "title": "SCENA XI"
+    },
+    {
+      "paragraph": 655,
+      "title": "SCENA XII"
+    },
+    {
+      "paragraph": 717,
+      "title": "SCENA XIII"
+    },
+    {
+      "paragraph": 929,
+      "title": "SCENA XIV"
+    }
+  ],
+  "paragraphCount": 987,
+  "wordCount": 5583,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "67935",
+    "url": "https://www.gutenberg.org/cache/epub/67935/pg67935-images.html#Liccao_de_botanica",
+    "edition": "Reliquias de Casa Velha. Rio de Janeiro e Paris, H. Garnier, 1906.",
+    "transcriptionCredits": "Rita Farinha, Alberto Manuel Brandão Simões and the Online Distributed Proofreading Team at www.pgdp.net (This file was produced from images generously made available by Brasiliana Digital.)"
+  },
+  "description": "Licção de botanica, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Licção de botanica, de Machado de Assis. Leitura online, PDF e EPUB.",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#80573d",
+    "background": "#faf1ec",
+    "text": "#3b322c",
+    "muted": "#635248",
+    "border": "#cfbfb6",
+    "track": "#d4baa9"
+  },
+  "pdfPages": 54,
+  "downloads": {
+    "pdf": {
+      "filename": "liccao-de-botanica_machado-de-assis.pdf",
+      "bytes": 954041,
+      "sha256": "586e25b1c5008ad3537c3e4bbf335dd9cd99001609206e2dd7aace465ebd7470"
+    },
+    "epub": {
+      "filename": "liccao-de-botanica_machado-de-assis.epub",
+      "bytes": 817443,
+      "sha256": "4849d344e537045c60e3817182696089b5cfc9c28586ce182e9958d2d85a2e3e"
+    }
+  }
+}

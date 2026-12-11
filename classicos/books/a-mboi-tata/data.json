@@ -1,0 +1,426 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "id": "a-mboi-tata",
+  "title": "A M’Boi-Tátá",
+  "originalTitle": "A M’Boi-Tátá",
+  "author": "João Simões Lopes Neto",
+  "language": "pt-BR",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-11",
+  "publishedDate": "2026-12-11",
+  "releaseTag": "classicos-a-mboi-tata-20261211",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-mboi-tata-20261211/",
+  "technical": [
+    "<b>A M’Boi-Tátá · João Simões Lopes Neto</b>",
+    "Biblioteca Universal · Contos. Edição de Prazeres Interrompidos, 2026.",
+    "Edição-fonte: Lendas do Sul. Pelotas, Echenique &amp; C., 1913.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/2837/pg2837-images.html#id00017\">Project Gutenberg, eBook n.º 2837</a>.",
+    "Transcrição: Produced by Luiz Antônio Gusmão.",
+    "Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "titlePage": {
+    "title": "A M’Boi-Tátá",
+    "author": "João Simões Lopes Neto",
+    "collection": "Contos",
+    "genre": "Contos",
+    "specialCollection": "Um livro, um conto",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "paragraphs": [
+    "<h2 id=\"s0\">A M’BOI-TÁTÁ</h2>",
+    "<h3 id=\"s1\">I</h3>",
+    "<p id=\"s2\">Foi assim:</p>",
+    "<p id=\"s3\">num campo muito antigo, muito, houve uma noite tão comprida que\npareceu que nunca mais haveria luz do dia.</p>",
+    "<p id=\"s4\">Noite escura como breu, sem lume no céu, sem vento, sem serenada e\nsem rumores, sem cheiro dos pastos maduros nem das\nflores da mataria.</p>",
+    "<p id=\"s5\">Os homens viveram abichornados, na tristeza dura; e porque churrasco\nnão havia, não mais sopravam labaredas nos fogões e passavam comendo\ncanjica insossa; os borralhos estavam se apagando e era preciso\npoupar os tições…</p>",
+    "<p id=\"s6\">Os olhos andavam tão enfarados da noite, que, ficavam parados, horas\ne horas, olhando sem ver as brasas vermelhas do nhanduvái… as\nbrasas somente, porque as faiscas, que alegram, não saltavam,\npor falta do sopro forte de bocas contentes.</p>",
+    "<p id=\"s7\">Naquela escuridão fechada nenhum tapejara seria capaz de cruzar\npelos trilhos do campo, nenhum flete crioulo teria faro nem ouvido\nnem vista para bater querência; até nem sorro daria no seu próprio\nrastro!</p>",
+    "<p id=\"s8\">E a noite velha ia andando… ia andando…</p>",
+    "<h3 id=\"s9\">II</h3>",
+    "<p id=\"s10\">Minto:</p>",
+    "<p id=\"s11\">no meio do escuro e do silêncio morto, de vez em quando, ora duma\nbanda ora doutra, de vez em quando uma cantiga forte, de bicho\nvivente, furava o ar; era o <i>téu-téu</i> ativo, que não dormia desde o\nentrar do último sol e que vigiava sempre, esperando a volta do sol\nnovo, que devia vir e que tardava tanto já…</p>",
+    "<p id=\"s12\">Só o <i>téu-téu</i> de vez em quando cantava; o seu — <i>quero quero!</i> —\ntão claro, vindo de lá do fundo da escuridão, ia agüentando a\nesperança dos homens, amontoados no redor avermelhado das brasas.</p>",
+    "<p id=\"s13\">Fora disto, tudo o mais era silêncio; e de movimento,\nentão, nem nada.</p>",
+    "<h3 id=\"s14\">III</h3>",
+    "<p id=\"s15\">Minto:</p>",
+    "<p id=\"s16\">na ultima tarde em que houve sol, quando o sol ia descambando para o\nlado para o outro lado das coxilhas, rumo do minuano, e de onde sobe\na estrela d’alva, nessa ultima tarde também desabou uma chuvarada\ntremenda; foi uma manga d’água que levou um tempão\na cair, e durou… e durou…</p>",
+    "<p id=\"s17\">Os campos foram inundados; as lagoas subiram e se largaram em fitas</p>",
+    "<p id=\"s18\">coleando os tacuruzais e banhados, que se juntaram, todos, num; os\npassos cresceram e todo aquele peso d’água correu para as sangas e\ndas sangas para os arroios, que ficaram bufando, campo fora, campo\nfora, afogando as canhadas, batendo no lombo das coxilhas. E nessas\ncoroas é que ficou sendo o paradouro da animalada, tudo misturado,\nno assombro. E era terneiros e pumas, tourada e potrilhos, perdizes\ne guaraxains, tudo amigo, de puro medo. E então!…</p>",
+    "<p id=\"s19\">Nas copas dos butiás vinham encostar-se bolos de formigas, as cobras\nse enroscavam na enrediça dos aguapés; e nas estivas do santa-fé e\ndas tiriricas boiavam os ratões e outros miúdos.</p>",
+    "<p id=\"s20\">E, como a água encheu todas as tocas, entrou também na da cobra\ngrande, a — <i>boi-guassú</i> — que, havia já muitas mãos de luas,\ndormia quieta, entanguida. Ela então acordou-se e saiu, rabiando.</p>",
+    "<p id=\"s21\">Começou depois a mortandade dos bichos e a <i>boi-guassú</i> pegou a\ncomer as carniças. Mas só comia os olhos e nada, nada mais.</p>",
+    "<p id=\"s22\">A água foi baixando, a carniça foi cada vez engrossando,\ne a cada hora mais olhos a cobra grande comia.</p>",
+    "<h3 id=\"s23\">IV</h3>",
+    "<p id=\"s24\">Cada bicho guarda no corpo o sumo do que comeu.</p>",
+    "<p id=\"s25\">A tambeira que só come trevo maduro, dá no leite o cheiro doce do\nmilho verde; o cerdo que come carne de bagual nem vinte alqueires de\nmandioca o limpam bem; e o socó tristonho e o biguá matreiro até no\nsangue tem cheiro de pescado. Assim também, nos homens, que até sem\ncomer nada, dam nos olhos a cor dos seus arrancos. O homem de olhos\nlimpos é guapo e mão aberta; cuidado com os vermelhos; mais cuidado\ncom os amarelos; e toma tenência doble com os raiados e baços!…</p>",
+    "<p id=\"s26\">Assim foi também, mais de outro jeito, com a <i>boi-guassú</i>,\nque tantos olhos comeu.</p>",
+    "<h3 id=\"s27\">V</h3>",
+    "<p id=\"s28\">Todos — tantos, tantos! que a cobra grande comeu —, guardavam\nentranhando e luzindo, um rastilho da ultima luz que eles viram do\núltimo sol, antes da noite grande que caiu… E os olhos — tantos,\ntantos! — com um pingo de luz cada um, foram sendo devorados; no\nprincipio um punhado, ao depois uma porção, depois um bocadão,\ndepois, como uma braçada…</p>",
+    "<h3 id=\"s29\">VI</h3>",
+    "<p id=\"s30\">E vai,</p>",
+    "<p id=\"s31\">como a <i>boi-guassú</i> não tinha pêlos como o boi, nem escamas como o\ndourado, nem penas como o avestruz, nem casca como o tatu, nem couro\ngrosso como a anta vai, o seu corpo foi ficando transparente\nclareado pelos miles de luzezinhas, dos tantos olhos que foram\nesmagados dentro dele, deixando cada qual sua pequena réstia de luz.\nE vai, afinal, a boi-guassú toda já era uma luzerna, um clarão sem\nchamas, já era um fogaréu azulado, de luz amarela e triste e fria,\nsaída dos olhos, que fora guardada neles, quando ainda estavam\nvivos…</p>",
+    "<h3 id=\"s32\">VII</h3>",
+    "<p id=\"s33\">Foi assim e foi por isso que os homens, quando pela primeira vez\nviram a <i>boi-guassú</i> tão demudada, não a conheceram mais. Não\nconheceram e julgando que era outra, muito outra, chamaram-na desde\nentão, de <i>boi-tátá</i>, cobra de fogo, <i>boi-tátá</i> , a <i>boi-tátá</i> !</p>",
+    "<p id=\"s34\">E muitas vezes a <i>boi-tátá</i>  rondou as rancherias, faminta, sempre\nque nem chimarrão. Era então que o téu-téu cantava, como bombeiro.</p>",
+    "<p id=\"s35\">E os homens, por curiosos, olhavam pasmados, para aquele grande\ncorpo de serpente, transparente — <i>tátá</i>, de fogo — que media mais\nbraças que três laços de conta e iam alumiando baçamente as\ncarquejas… E depois, choravam. Choravam, desatinados do perigo,\npois as suas lágrimas também guardavam tanta ou mais luz que só os\nolhos e a <i>boi-tátá</i>  ainda cobiçava os olhos vivos\ndos homens, que já os da carniça enfaravam…</p>",
+    "<h3 id=\"s36\">VIII</h3>",
+    "<p id=\"s37\">Mas, como dizia:</p>",
+    "<p id=\"s38\">na escuridão só avultava o clarão baço do corpo da <i>boi-tátá</i> , e\nera por ela que o <i>téu-téu</i> cantava de vigia, em todos\nos flancos da noite.</p>",
+    "<p id=\"s39\">Passado um tempo, a <i>boi-tátá</i>  morreu; de pura fraqueza morreu,\nporque os olhos comidos encheram-lhe o corpo mas não lhe deram\nsustância, pois que sustância não tem a luz que os olhos em si\nentranhada tiveram quando vivos…</p>",
+    "<p id=\"s40\">Depois de rebolar-se rabiosa nos montes de carniça, sobre os montes\npelados, sobre as carnes desfeitas, sobre as cabelamas soltas, sobre\nas ossamentas desparramadas, o corpo dela desmanchou-se,\ntambém como cousa da terra, que se estraga de vez.</p>",
+    "<p id=\"s41\">E foi então que a luz que estava preza se desatou por aí.</p>",
+    "<p id=\"s42\">E até pareceu cousa mandada: o sol apareceu de novo!</p>",
+    "<h3 id=\"s43\">IX</h3>",
+    "<p id=\"s44\">Minto:</p>",
+    "<p id=\"s45\">apareceu, sim, mas veio de sopetão. Primeiro foi se adelgaçando o\nnegrume, foram despontando as estrelas; e estas se foram sumindo no\ncoloreado do céu; depois foi sendo mais claro, mais claro, e logo,\nna lonjura, começou a subir uma lista de luz… depois a metade de\numa cambota de fogo… e já foi o sol que subiu, subiu, subiu até\nvir a pino e descambar, como dantes, e desta feita,\npara igualar o dia e a noite, em metades, para sempre.</p>",
+    "<h3 id=\"s46\">X</h3>",
+    "<p id=\"s47\">Tudo o que morre no mundo se junta à semente de onde nasceu, para\nnascer de novo: só a luz da <i>boi-tátá</i>  ficou sozinha,\nnunca mais se juntou com outra luz de que saiu.</p>",
+    "<p id=\"s48\">Ainda sempre se arrisca e só, nos lugares onde quanta\ncarniça houve, mais se infesta. E no inverno, de entanguida,\nnão aparece e dorme talvez entocada.</p>",
+    "<p id=\"s49\">Mas de verão, depois da quentura dos mormaços,\ncomeça então seu fadário.</p>",
+    "<p id=\"s50\">A <i>boi-tátá</i> , toda enroscada, como uma bola — <i>tátá</i>, de fogo! —\nempeça a correr pelo campo, coxilha abaixo, lomba acima,\naté que horas da noite!…</p>",
+    "<p id=\"s51\">É um fogo amarelo e azulado, que não queima a macega seca\nnem aquenta a água dos manantiais; e rola, gira, corre,\ncorcoveia e se despenca e arrebenta-se, apagando…\ne quando menos se espera, aparece, outra vez, do mesmo jeito!</p>",
+    "<p id=\"s52\">Maldito! T’esconjuro!</p>",
+    "<h3 id=\"s53\">XI</h3>",
+    "<p id=\"s54\">Quem encontra a <i>boi-tátá</i> pode até ficar cego… Quando alguém topa\ncom ela só tem dois meios de se livrar: ou ficar parado, muito\nquieto, de olhos apertados e sem respirar, até ir-se ela embora, ou\nse anda a cavalo, desenrodilhar o laço, fazer uma armada grande e\natirar-lha em cima, e tocar a galope, trazendo o laço de arrasto,\ntodo solto, até a ilhapa!</p>",
+    "<p id=\"s55\">A <i>boi-tátá</i> vem acompanhado o ferro da argola… mas de repente\nbatendo numa macega, toda se desmancha, e vai esfarinhando a luz,\npara emulitar-se de novo, com vagar, na aragem que ajuda.</p>",
+    "<h3 id=\"s56\">XII</h3>",
+    "<p id=\"s57\">Campeiro precatado! reponte o seu gado da <i>boi-tátá</i> : o pastiçal,\naí, faz peste…</p>",
+    "<p id=\"s58\">Tenho visto!</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "A M’BOI-TÁTÁ"
+    },
+    {
+      "paragraph": 1,
+      "title": "I"
+    },
+    {
+      "paragraph": 9,
+      "title": "II"
+    },
+    {
+      "paragraph": 14,
+      "title": "III"
+    },
+    {
+      "paragraph": 23,
+      "title": "IV"
+    },
+    {
+      "paragraph": 27,
+      "title": "V"
+    },
+    {
+      "paragraph": 29,
+      "title": "VI"
+    },
+    {
+      "paragraph": 32,
+      "title": "VII"
+    },
+    {
+      "paragraph": 36,
+      "title": "VIII"
+    },
+    {
+      "paragraph": 43,
+      "title": "IX"
+    },
+    {
+      "paragraph": 46,
+      "title": "X"
+    },
+    {
+      "paragraph": 53,
+      "title": "XI"
+    },
+    {
+      "paragraph": 56,
+      "title": "XII"
+    }
+  ],
+  "paragraphCount": 59,
+  "wordCount": 1412,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "2837",
+    "url": "https://www.gutenberg.org/cache/epub/2837/pg2837-images.html#id00017",
+    "edition": "Lendas do Sul. Pelotas, Echenique & C., 1913.",
+    "transcriptionCredits": "Produced by Luiz Antônio Gusmão"
+  },
+  "description": "A M’Boi-Tátá, de João Simões Lopes Neto. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "A M’Boi-Tátá, de João Simões Lopes Neto. Leitura online, PDF e EPUB.",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#2a313f",
+    "background": "#ecf1fa",
+    "text": "#2c313b",
+    "muted": "#485163",
+    "border": "#b6becf",
+    "track": "#a9b7d4"
+  },
+  "pdfPages": 10,
+  "downloads": {
+    "pdf": {
+      "filename": "a-mboi-tata_joao-simoes-lopes-neto.pdf",
+      "bytes": 734659,
+      "sha256": "ea0d43770c8e89252d072d84acd44e99d75ff2251456a0e3508456315bc9195a"
+    },
+    "epub": {
+      "filename": "a-mboi-tata_joao-simoes-lopes-neto.epub",
+      "bytes": 683304,
+      "sha256": "5e86a1d85928f9b55848a1f06b576d29d9938b9f8ca8bb735bdd491265f655c1"
+    }
+  }
+}

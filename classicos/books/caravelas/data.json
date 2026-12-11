@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "id": "caravelas",
+  "title": "Caravelas",
+  "originalTitle": "Caravelas",
+  "author": "Florbela Espanca",
+  "language": "pt-PT",
+  "collection": "Poesia",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-11",
+  "publishedDate": "2026-12-11",
+  "releaseTag": "classicos-caravelas-20261211",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-caravelas-20261211/",
+  "technical": [
+    "<b>Caravelas · Florbela Espanca</b>",
+    "Biblioteca Universal · Poesia. Edição de Prazeres Interrompidos, 2026.",
+    "Edição-fonte: Livro de «Sóror Saudade». Lisboa, edição da autora, 1923. Soneto autónomo.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/68691/pg68691-images.html#soneto13\">Project Gutenberg, eBook n.º 68691</a>.",
+    "Transcrição: Laura Natal Rodrigues (Images generously made available by Hathi Trust Digital Library.).",
+    "Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "titlePage": {
+    "title": "Caravelas",
+    "author": "Florbela Espanca",
+    "collection": "Poesia",
+    "genre": "Poesia",
+    "specialCollection": "",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "paragraphs": [
+    "<h4> <span id=\"s0\">CARAVELAS</span></h4>",
+    "<p>\n<span>Cheguei a meio da vida já cançada</span><br/>\n<span>De tanto caminhar! Já me perdi!</span><br/>\n<span>Dum estranho paiz que nunca vi</span><br/>\n<span>Sou neste mundo imenso a exilada.</span><br/>\n</p>",
+    "<p>\n<span>Tanto tenho aprendido e não sei nada.</span><br/>\n<span>E as torres de marfim que construí</span><br/>\n<span>Em trágica loucura as destruí</span><br/>\n<span>Por minhas próprias mãos de malfadada!</span><br/>\n</p>",
+    "<p>\n<span>Se eu sempre fui assim este Mar Morto:</span><br/>\n<span>Mar sem marés, sem vagas e sem porto</span><br/>\n<span>Onde vélas de sonhos se rasgaram!</span><br/>\n</p>",
+    "<p>\n<span>Caravelas doiradas a bailar...</span><br/>\n<span>Ai, quem me déra as que eu deitei ao Mar!</span><br/>\n<span>As que eu lancei á vida, e não voltaram!...</span>\n</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "CARAVELAS"
+    }
+  ],
+  "paragraphCount": 5,
+  "wordCount": 96,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "68691",
+    "url": "https://www.gutenberg.org/cache/epub/68691/pg68691-images.html#soneto13",
+    "edition": "Livro de «Sóror Saudade». Lisboa, edição da autora, 1923. Soneto autónomo.",
+    "transcriptionCredits": "Laura Natal Rodrigues (Images generously made available by Hathi Trust Digital Library.)"
+  },
+  "description": "Caravelas, de Florbela Espanca. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Caravelas, de Florbela Espanca. Leitura online, PDF e EPUB.",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#805534",
+    "background": "#faf2ec",
+    "text": "#3b322c",
+    "muted": "#635448",
+    "border": "#cfc1b6",
+    "track": "#d4bca9"
+  },
+  "pdfPages": 6,
+  "downloads": {
+    "pdf": {
+      "filename": "caravelas_florbela-espanca.pdf",
+      "bytes": 577973,
+      "sha256": "e170f91a9c4de78cba81b19aeba2f1ab758d07b877a8ba51a206625a4b47f2c0"
+    },
+    "epub": {
+      "filename": "caravelas_florbela-espanca.epub",
+      "bytes": 547590,
+      "sha256": "349e7c0a6a21a910f183255782d63fba09a906145be3fa4613e7b6d4991641a5"
+    }
+  }
+}

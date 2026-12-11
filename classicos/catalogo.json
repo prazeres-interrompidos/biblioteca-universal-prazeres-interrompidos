@@ -6907,5 +6907,625 @@
       "border": "#cfbeb6",
       "track": "#d4b8a9"
     }
+  },
+  {
+    "id": "o-bispo-negro",
+    "title": "O Bispo Negro",
+    "originalTitle": "O Bispo Negro",
+    "author": "Alexandre Herculano",
+    "collection": "Contos",
+    "pdfPages": 18,
+    "downloads": {
+      "pdf": {
+        "filename": "o-bispo-negro_alexandre-herculano.pdf",
+        "bytes": 930092,
+        "sha256": "5d187f3bad7eafcaab07ceb6e100d4b6c7b5227d5f100ee49cc1f350671fc8ec"
+      },
+      "epub": {
+        "filename": "o-bispo-negro_alexandre-herculano.epub",
+        "bytes": 847812,
+        "sha256": "d896aa6cb4d6b92d02605c44dff265498ffe5d081d4cbcab2cb5be75a44d03fd"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-bispo-negro-20261211/",
+    "language": "pt-PT",
+    "description": "O Bispo Negro, de Alexandre Herculano. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#302117",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4baa9"
+    }
+  },
+  {
+    "id": "echos-de-pariz",
+    "title": "Echos de Pariz",
+    "originalTitle": "Echos de Pariz",
+    "author": "Eça de Queiroz",
+    "collection": "Crónicas",
+    "pdfPages": 170,
+    "downloads": {
+      "pdf": {
+        "filename": "echos-de-pariz_eca-de-queiroz.pdf",
+        "bytes": 1513850,
+        "sha256": "624b29c107e88a2fd0bbc9aab2f4d4d26d7ebd144a0f6e102155a508142e0e10"
+      },
+      "epub": {
+        "filename": "echos-de-pariz_eca-de-queiroz.epub",
+        "bytes": 933866,
+        "sha256": "ebaba3ba5288d405d3d0ea3798e4165a559f3334b37be93c9ee9ccdd762e4e52"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-echos-de-pariz-20261211/",
+    "language": "pt-PT",
+    "description": "Echos de Pariz, de Eça de Queiroz. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#45352c",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4b9a9"
+    }
+  },
+  {
+    "id": "carlota-angela",
+    "title": "Carlota Angela",
+    "originalTitle": "Carlota Angela",
+    "author": "Camilo Castelo Branco",
+    "collection": "Romances",
+    "pdfPages": 178,
+    "downloads": {
+      "pdf": {
+        "filename": "carlota-angela_camilo-castelo-branco.pdf",
+        "bytes": 1504387,
+        "sha256": "146db52d5e1470dc490f2540c2f2ca16625adadf67ecdb4e799c3f6fc7d5e639"
+      },
+      "epub": {
+        "filename": "carlota-angela_camilo-castelo-branco.epub",
+        "bytes": 955731,
+        "sha256": "fce3032203dff3344a1b20f5ef516acb49a1b1a80cd016d812f657a797fe5969"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-carlota-angela-20261211/",
+    "language": "pt-PT",
+    "description": "Carlota Angela, de Camilo Castelo Branco. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#4d3022",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b7a9"
+    }
+  },
+  {
+    "id": "solteirao",
+    "title": "Solteirão",
+    "originalTitle": "Solteirão",
+    "author": "Ana de Castro Osório",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "solteirao_ana-de-castro-osorio.pdf",
+        "bytes": 870111,
+        "sha256": "91082c569fa1a4901b969321569908b73fa3c1b29f5b1d3d1363380c200a6e43"
+      },
+      "epub": {
+        "filename": "solteirao_ana-de-castro-osorio.epub",
+        "bytes": 814755,
+        "sha256": "792555da778088c3c076bd4404c6810787c2682d644b90ea36015376f1a7b3e9"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-solteirao-20261211/",
+    "language": "pt-PT",
+    "description": "Solteirão, de Ana de Castro Osório. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#4f331d",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635448",
+      "border": "#cfc1b6",
+      "track": "#d4bca9"
+    }
+  },
+  {
+    "id": "caravelas",
+    "title": "Caravelas",
+    "originalTitle": "Caravelas",
+    "author": "Florbela Espanca",
+    "collection": "Poesia",
+    "pdfPages": 6,
+    "downloads": {
+      "pdf": {
+        "filename": "caravelas_florbela-espanca.pdf",
+        "bytes": 577973,
+        "sha256": "e170f91a9c4de78cba81b19aeba2f1ab758d07b877a8ba51a206625a4b47f2c0"
+      },
+      "epub": {
+        "filename": "caravelas_florbela-espanca.epub",
+        "bytes": 547590,
+        "sha256": "349e7c0a6a21a910f183255782d63fba09a906145be3fa4613e7b6d4991641a5"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-caravelas-20261211/",
+    "language": "pt-PT",
+    "description": "Caravelas, de Florbela Espanca. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#805534",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635448",
+      "border": "#cfc1b6",
+      "track": "#d4bca9"
+    }
+  },
+  {
+    "id": "os-pobres",
+    "title": "Os Pobres",
+    "originalTitle": "Os Pobres",
+    "author": "Raul Brandão",
+    "collection": "Romances",
+    "pdfPages": 170,
+    "downloads": {
+      "pdf": {
+        "filename": "os-pobres_raul-brandao.pdf",
+        "bytes": 1413807,
+        "sha256": "7a9ad8674f1eb7850d6bc78ec6d0f390ee6643b4b090c43ccaa3fc083e094e22"
+      },
+      "epub": {
+        "filename": "os-pobres_raul-brandao.epub",
+        "bytes": 904377,
+        "sha256": "d268ad4485c095bb2dbc4651685eb1ec9a4021bf2977c268eed3e6d85b5b14fa"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-os-pobres-20261211/",
+    "language": "pt-PT",
+    "description": "Os Pobres, de Raul Brandão. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#372d21",
+      "background": "#faf4ec",
+      "text": "#3b342c",
+      "muted": "#635748",
+      "border": "#cfc3b6",
+      "track": "#d4c0a9"
+    }
+  },
+  {
+    "id": "o-culto-do-cha",
+    "title": "O culto do chá",
+    "originalTitle": "O culto do chá",
+    "author": "Wenceslau de Moraes",
+    "collection": "Ensaios",
+    "pdfPages": 28,
+    "downloads": {
+      "pdf": {
+        "filename": "o-culto-do-cha_wenceslau-de-moraes.pdf",
+        "bytes": 727155,
+        "sha256": "89ce150c5a8f252be6cad1ff4d78e8aa9029ef88271abf77a5ed7c772d34f832"
+      },
+      "epub": {
+        "filename": "o-culto-do-cha_wenceslau-de-moraes.epub",
+        "bytes": 617591,
+        "sha256": "da3c097136df9accbc80e423342640edf332fa1eb3c1cd2f65e289b15473366e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-culto-do-cha-20261211/",
+    "language": "pt-PT",
+    "description": "O culto do chá, de Wenceslau de Moraes. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#422f22",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4bba9"
+    }
+  },
+  {
+    "id": "o-baile-dos-velhos",
+    "title": "O Baile dos Velhos",
+    "originalTitle": "O Baile dos Velhos",
+    "author": "D. João da Câmara",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "o-baile-dos-velhos_d-joao-da-camara.pdf",
+        "bytes": 752573,
+        "sha256": "92b8153b169487b01683e7ca7bae9537143fb84dc649853c5134fdee817151d9"
+      },
+      "epub": {
+        "filename": "o-baile-dos-velhos_d-joao-da-camara.epub",
+        "bytes": 700675,
+        "sha256": "f0a8d6854afa160301350368ff345ea89ac6f105867c0d10537d23f4e79b31ef"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-baile-dos-velhos-20261211/",
+    "language": "pt-PT",
+    "description": "O Baile dos Velhos, de D. João da Câmara. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#744935",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635048",
+      "border": "#cfbeb6",
+      "track": "#d4b7a9"
+    }
+  },
+  {
+    "id": "o-annel-mysterioso",
+    "title": "O Annel Mysterioso",
+    "originalTitle": "O Annel Mysterioso",
+    "author": "Alberto Pimentel",
+    "collection": "Romances",
+    "pdfPages": 214,
+    "downloads": {
+      "pdf": {
+        "filename": "o-annel-mysterioso_alberto-pimentel.pdf",
+        "bytes": 1523643,
+        "sha256": "87d6cdd0951d87d99721dc8d99b8154dcb885600e6b0f84702c31231b4477547"
+      },
+      "epub": {
+        "filename": "o-annel-mysterioso_alberto-pimentel.epub",
+        "bytes": 866813,
+        "sha256": "faf2ef7e8f3a0af29e4a642a75d83ab963fa8ff2aa1a8475e4e5f3bb45bc691e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-annel-mysterioso-20261211/",
+    "language": "pt-PT",
+    "description": "O Annel Mysterioso, de Alberto Pimentel. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#412f23",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4baa9"
+    }
+  },
+  {
+    "id": "patria",
+    "title": "Pátria",
+    "originalTitle": "Pátria",
+    "author": "Guerra Junqueiro",
+    "collection": "Poesia",
+    "pdfPages": 158,
+    "downloads": {
+      "pdf": {
+        "filename": "patria_guerra-junqueiro.pdf",
+        "bytes": 1107512,
+        "sha256": "522dd4b4f1d8cb7af55eee589582528b5cb4e72fb9dd3e0668b0a103bf175f1a"
+      },
+      "epub": {
+        "filename": "patria_guerra-junqueiro.epub",
+        "bytes": 696324,
+        "sha256": "ad384be5f62b5558a8660daf8fd93892d0f987cc86c0abca7115bd7d2e7083c3"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-patria-20261211/",
+    "language": "pt-PT",
+    "description": "Pátria, de Guerra Junqueiro. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#20242c",
+      "background": "#ecf1fa",
+      "text": "#2c313b",
+      "muted": "#485163",
+      "border": "#b6becf",
+      "track": "#a9b7d4"
+    }
+  },
+  {
+    "id": "minha-formacao",
+    "title": "Minha formação",
+    "originalTitle": "Minha formação",
+    "author": "Joaquim Nabuco",
+    "collection": "Memórias",
+    "pdfPages": 210,
+    "downloads": {
+      "pdf": {
+        "filename": "minha-formacao_joaquim-nabuco.pdf",
+        "bytes": 1652409,
+        "sha256": "47452fce775fde29d40b6954765d15b2564a894948f9a61fc496636b01da7d3d"
+      },
+      "epub": {
+        "filename": "minha-formacao_joaquim-nabuco.epub",
+        "bytes": 918707,
+        "sha256": "f68343a9944b440736b041d02c7651e3b11a68656f7cdb3e9e564f0b30f4f3d2"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-minha-formacao-20261211/",
+    "language": "pt-BR",
+    "description": "Minha formação, de Joaquim Nabuco. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#6f5537",
+      "background": "#faf4ec",
+      "text": "#3b342c",
+      "muted": "#635748",
+      "border": "#cfc3b6",
+      "track": "#d4c0a9"
+    }
+  },
+  {
+    "id": "a-mboi-tata",
+    "title": "A M’Boi-Tátá",
+    "originalTitle": "A M’Boi-Tátá",
+    "author": "João Simões Lopes Neto",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "a-mboi-tata_joao-simoes-lopes-neto.pdf",
+        "bytes": 734659,
+        "sha256": "ea0d43770c8e89252d072d84acd44e99d75ff2251456a0e3508456315bc9195a"
+      },
+      "epub": {
+        "filename": "a-mboi-tata_joao-simoes-lopes-neto.epub",
+        "bytes": 683304,
+        "sha256": "5e86a1d85928f9b55848a1f06b576d29d9938b9f8ca8bb735bdd491265f655c1"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-mboi-tata-20261211/",
+    "language": "pt-BR",
+    "description": "A M’Boi-Tátá, de João Simões Lopes Neto. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#2a313f",
+      "background": "#ecf1fa",
+      "text": "#2c313b",
+      "muted": "#485163",
+      "border": "#b6becf",
+      "track": "#a9b7d4"
+    }
+  },
+  {
+    "id": "a-serenata-de-schubert",
+    "title": "A «Serenata» de Schubert",
+    "originalTitle": "A «Serenata» de Schubert",
+    "author": "João Marques de Carvalho",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "a-serenata-de-schubert_joao-marques-de-carvalho.pdf",
+        "bytes": 674447,
+        "sha256": "61de6cbc92d5ae079e32fd3348c163068a23e5d82b6f496b8218803151c7451d"
+      },
+      "epub": {
+        "filename": "a-serenata-de-schubert_joao-marques-de-carvalho.epub",
+        "bytes": 614934,
+        "sha256": "bb31d3592929ab6af2d4df4bcdc32181544ae6be362ee927086018b73fda87ed"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-serenata-de-schubert-20261211/",
+    "language": "pt-BR",
+    "description": "A «Serenata» de Schubert, de João Marques de Carvalho. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#3c2415",
+      "background": "#faf1ec",
+      "text": "#3b322c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4baa9"
+    }
+  },
+  {
+    "id": "na-arca",
+    "title": "Na Arca",
+    "originalTitle": "Na Arca",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "na-arca_machado-de-assis.pdf",
+        "bytes": 778727,
+        "sha256": "1f912a7a23cb4eccd36ac3897dfccd3578be9d287c961009b221095dd7e63d55"
+      },
+      "epub": {
+        "filename": "na-arca_machado-de-assis.epub",
+        "bytes": 727423,
+        "sha256": "b32eb3d35e58b12cea22aaaaa8232cb20739d63d1ca81bf0a159e8d1d887101b"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-na-arca-20261211/",
+    "language": "pt-BR",
+    "description": "Na Arca, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#734528",
+      "background": "#faf1ec",
+      "text": "#3b322c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4baa9"
+    }
+  },
+  {
+    "id": "verba-testamentaria",
+    "title": "Verba Testamentaria",
+    "originalTitle": "Verba Testamentaria",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 16,
+    "downloads": {
+      "pdf": {
+        "filename": "verba-testamentaria_machado-de-assis.pdf",
+        "bytes": 815715,
+        "sha256": "22e0894af1b44d40752cabbe24fa7a68e6de689a140762ff8a1dcd393e140c5a"
+      },
+      "epub": {
+        "filename": "verba-testamentaria_machado-de-assis.epub",
+        "bytes": 742518,
+        "sha256": "3a48a0e251a633347b341fedfd5884a8152050d3dbe0fbaab28f8783f851367e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-verba-testamentaria-20261211/",
+    "language": "pt-BR",
+    "description": "Verba Testamentaria, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#58351f",
+      "background": "#faf1ec",
+      "text": "#3b322c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4baa9"
+    }
+  },
+  {
+    "id": "liccao-de-botanica",
+    "title": "Licção de botanica",
+    "originalTitle": "Licção de botanica",
+    "author": "Machado de Assis",
+    "collection": "Teatro",
+    "pdfPages": 54,
+    "downloads": {
+      "pdf": {
+        "filename": "liccao-de-botanica_machado-de-assis.pdf",
+        "bytes": 954041,
+        "sha256": "586e25b1c5008ad3537c3e4bbf335dd9cd99001609206e2dd7aace465ebd7470"
+      },
+      "epub": {
+        "filename": "liccao-de-botanica_machado-de-assis.epub",
+        "bytes": 817443,
+        "sha256": "4849d344e537045c60e3817182696089b5cfc9c28586ce182e9958d2d85a2e3e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-liccao-de-botanica-20261211/",
+    "language": "pt-BR",
+    "description": "Licção de botanica, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#80573d",
+      "background": "#faf1ec",
+      "text": "#3b322c",
+      "muted": "#635248",
+      "border": "#cfbfb6",
+      "track": "#d4baa9"
+    }
+  },
+  {
+    "id": "camiran-a-kinikinao",
+    "title": "Camiran a Kinikinao",
+    "originalTitle": "Camiran a Kinikinao",
+    "author": "Visconde de Taunay",
+    "collection": "Contos",
+    "pdfPages": 32,
+    "downloads": {
+      "pdf": {
+        "filename": "camiran-a-kinikinao_visconde-de-taunay.pdf",
+        "bytes": 928662,
+        "sha256": "fe4288bcc3c45e4bf45a3afcb9be020c2c4d8bc5bf2e8c315f05bd7a6d0c712d"
+      },
+      "epub": {
+        "filename": "camiran-a-kinikinao_visconde-de-taunay.epub",
+        "bytes": 812163,
+        "sha256": "fc299f3d64ae3050b650baa2e3ec0bb3d9fb1b79f16223fc8a7ed8d6543ba5ad"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-camiran-a-kinikinao-20261211/",
+    "language": "pt-BR",
+    "description": "Camiran a Kinikinao, de Visconde de Taunay. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#72401f",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4baa9"
+    }
+  },
+  {
+    "id": "o-descobrimento-do-brazil",
+    "title": "O Descobrimento do Brazil",
+    "originalTitle": "O Descobrimento do Brazil",
+    "author": "Garcia Redondo",
+    "collection": "História",
+    "pdfPages": 54,
+    "downloads": {
+      "pdf": {
+        "filename": "o-descobrimento-do-brazil_garcia-redondo.pdf",
+        "bytes": 950038,
+        "sha256": "b93f77aae1f3666cdd6a0408eb42dad8a4f71145f34bc399d30abc6c3ff22cc0"
+      },
+      "epub": {
+        "filename": "o-descobrimento-do-brazil_garcia-redondo.epub",
+        "bytes": 746233,
+        "sha256": "372a0e06c765ab30c5ca20470eec055ac553bd8715fda941e93be031592a4942"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-descobrimento-do-brazil-20261211/",
+    "language": "pt-BR",
+    "description": "O Descobrimento do Brazil, de Garcia Redondo. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#2c1b13",
+      "background": "#faf1ec",
+      "text": "#3b312c",
+      "muted": "#635148",
+      "border": "#cfbeb6",
+      "track": "#d4b7a9"
+    }
+  },
+  {
+    "id": "os-deputados-brasileiros-nas-cortes-geraes-de-1821",
+    "title": "Os Deputados brasileiros nas Cortes Geraes de 1821",
+    "originalTitle": "Os Deputados brasileiros nas Cortes Geraes de 1821",
+    "author": "Manuel Emílio Gomes de Carvalho",
+    "collection": "História",
+    "pdfPages": 362,
+    "downloads": {
+      "pdf": {
+        "filename": "os-deputados-brasileiros-nas-cortes-geraes-de-1821_manuel-emilio-gomes-de-carvalho.pdf",
+        "bytes": 2302771,
+        "sha256": "93bc054b88199af7b4fa13f4090797b1682aaa8aaae6b40a6b88b1716d49d542"
+      },
+      "epub": {
+        "filename": "os-deputados-brasileiros-nas-cortes-geraes-de-1821_manuel-emilio-gomes-de-carvalho.epub",
+        "bytes": 1094707,
+        "sha256": "486e377b7b1740811a1bcb47bbce16a61016ee14f0ba47846d1ed07e65329ea4"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-os-deputados-brasileiros-nas-cortes-geraes-de-1821-20261211/",
+    "language": "pt-BR",
+    "description": "Os Deputados brasileiros nas Cortes Geraes de 1821, de Manuel Emílio Gomes de Carvalho. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#806350",
+      "background": "#faf2ec",
+      "text": "#3b322c",
+      "muted": "#635348",
+      "border": "#cfc0b6",
+      "track": "#d4baa9"
+    }
+  },
+  {
+    "id": "a-salamanca-do-jarau",
+    "title": "A Salamanca do Jarau",
+    "originalTitle": "A Salamanca do Jarau",
+    "author": "João Simões Lopes Neto",
+    "collection": "Contos",
+    "pdfPages": 44,
+    "downloads": {
+      "pdf": {
+        "filename": "a-salamanca-do-jarau_joao-simoes-lopes-neto.pdf",
+        "bytes": 939837,
+        "sha256": "9b2fef0cf98419a78304fb9893250c3a0d505a9bf1f9cc30b3a6fffeffc4700a"
+      },
+      "epub": {
+        "filename": "a-salamanca-do-jarau_joao-simoes-lopes-neto.epub",
+        "bytes": 801468,
+        "sha256": "6281edb01f7daec87e789f42a172a61d876ecde20274d282a0af47ada88f0ca9"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-a-salamanca-do-jarau-20261211/",
+    "language": "pt-BR",
+    "description": "A Salamanca do Jarau, de João Simões Lopes Neto. Edição em português com a grafia da fonte preservada.",
+    "audioTheme": {
+      "accent": "#54371f",
+      "background": "#faf2ec",
+      "text": "#3b332c",
+      "muted": "#635448",
+      "border": "#cfc1b6",
+      "track": "#d4bca9"
+    }
   }
 ]

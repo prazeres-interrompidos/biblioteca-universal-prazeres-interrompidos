@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "id": "na-arca",
+  "title": "Na Arca",
+  "originalTitle": "Na Arca",
+  "author": "Machado de Assis",
+  "language": "pt-BR",
+  "collection": "Contos",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-11",
+  "publishedDate": "2026-12-11",
+  "releaseTag": "classicos-na-arca-20261211",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-na-arca-20261211/",
+  "technical": [
+    "<b>Na Arca · Machado de Assis</b>",
+    "Biblioteca Universal · Contos. Edição de Prazeres Interrompidos, 2026.",
+    "Edição-fonte: Papeis Avulsos. Rio de Janeiro, Lombaerts &amp; C., 1882.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/57001/pg57001-images.html#NA_ARCA\">Project Gutenberg, eBook n.º 57001</a>.",
+    "Transcrição: Produced by Laura Natal Rodrigues &amp; Marc D&#x27;Hooghe at FreeLiterature (Images generously made available by theBibliotheca Brasiliana Cuita e José Mindlin, Acervo Digital).",
+    "Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "titlePage": {
+    "title": "Na Arca",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "genre": "Contos",
+    "specialCollection": "Um livro, um conto",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "paragraphs": [
+    "<h2> <span id=\"s0\">NA ARCA</span></h2>",
+    "<p>TRES CAPITULOS INEDITOS DO GENESIS</p>",
+    "<p><span id=\"s1\">CAPITULO A</span></p>",
+    "<p>1.—Então Noé disse a seus filhos Japhet, Sem\ne Cham:—«Vamos sair da arca, segundo a\nvontade do Senhor, nós, e nossas mulheres, e todos\nos animaes. A arca tem de parar no cabeço de uma\nmontanha; desceremos a ella.</p>",
+    "<p>2.—«Porque o Senhor cumpriu a sua promessa,\nquando me disse: Resolvi dar cabo de toda a carne;\no mal domina a terra, quero fazer perecer os homens.\nFaze uma arca de madeira; entra nella tu, tua mulher\ne teus filhos.</p>",
+    "<p>3.—«E as mulheres de teus filhos, e um casal\nde todos os animaes.</p>",
+    "<p>4.—«Agora, pois, se cumpriu a promessa do\nSenhor, e todos os homens pereceram, e fecharam-se\nas cataractas do céu; tornaremos a descer á terra, e\na viver no seio da paz e da concordia.»</p>",
+    "<p>5.—Isto disse Noé, e os filhos de Noé muito se\nalegraram de ouvir as palavras de seu pae; e Noé os\ndeixou sós, retirando-se a uma das camaras da arca.</p>",
+    "<p>6.—Então Japhet levantou a voz e disse:—«Aprazivel\nvida vai ser a nossa. A figueira nos dará\no fructo, a ovelha a lan, a vacca o leite, o sol a cladade\ne a noite a tenda.</p>",
+    "<p>7.—«Porquanto seremos unicos na terra, e toda\na terra será nossa, e ninguem perturbará a paz de\numa familia, poupada do castigo que feriu a todos\nos homens.</p>",
+    "<p>8.—«Para todo o sempre.» Então Sem, ouvindo\nfalar o irmão, disse:—«Tenho uma ideia.»\nAo que Japhet e Cham responderam:—«Vejamos\na tua ideia, Sem.»</p>",
+    "<p>9.—E Sem falou a voz de seu coração, dizendo:—«Meu\npae tem a sua familia; cada um de nós\ntem a sua familia; a terra é de sobra; podiamos viver\nem tendas separadas. Cada um de nós fará o que lhe\nparecer melhor: e plantará, caçará, ou lavrará a madeira,\nou fiará o linho.»</p>",
+    "<p>10.—E respondeu Japhet:—«Acho bem lembrada\na idea de Sem; podemos viver em tendas separadas.\nA arca vai descer ao cabeço de uma montanha;\nmeu pae e Chain descerão para o lado do nascente:\neu e Sem para o lado do poente. Sem occupará duzentos\ncovados de terra, eu outros duzentos.»</p>",
+    "<p>11.—Mas dizendo Sem:—«Acho pouco duzentos\ncovados»—, retorquiu Japhet: «Pois sejam\nquinhentos cada um. Entre a minha terra e a tua\nhaverá um rio, que as divida no meio, para se não\nconfundir a propriedade. Eu fico na margem esquerda\ne tu na margem direita;</p>",
+    "<p>12.—«Ea minha terra se chamará a terra de\nJaphet, e a tua se chamará a terra de Sem; e iremos\nás tendas um do outro, e partiremos o pão da alegria\ne da concordia.»</p>",
+    "<p>13.—E tendo Sem approvado a divisão, perguntou\na Japhet: «Mas o rio? a quem pertencerá a\nagua do rio, a corrente?</p>",
+    "<p>14.—«Porque nós possuimos as margens, e não\nestatuimos nada a respeito da corrente.» E respondeu\nJaphet, que podiam pescar de um e outro lado;\nmas, divergindo o irmão, propôz dividir o rio em duas\npartes, fincando um pau no meio. Japhet, porem,\ndisse que a corrente levaria o pau.</p>",
+    "<p>15.—E tendo Japhet respondido asssim, acudiu\no irmão:—«Pois que te não serve o pau, fico eu\ncom o rio, e as duas margens; e para que não haja\nconflicto, podes levantar um muro, dez ou doze covados,\npara lá da tua margem antiga.</p>",
+    "<p>16.—«E se com isto perdes alguma cousa, nem\né grande a differença, nem deixa de ser acertado, para\nque nunca jamais se turbe a concordia entre nós, segundo\né a vontade do Senhor.»</p>",
+    "<p>17.—Japhet porém replicou:—«Vae bugiar!\nCom que direito me tiras a margem, que é minha,\ne me roubas um pedaço de terra? Por ventura és\nmelhor do que eu.</p>",
+    "<p>18.—«Ou mais bello, ou mais querido de meu\npae? que direito tens de violar assim tão escandalosamente\na propriedade alheia?</p>",
+    "<p>19.—«Pois agora te digo que o rio ficará do\nmeu lado, com ambas as margens, e que se te atreveres\na entrar na minha terra, matar-te-hei como\nCaim matou a seu irmão.»</p>",
+    "<p>20.—Ouvindo isto, Cham atemorisou-se muito, e\ncomeçou a aquietar os dous irmãos,</p>",
+    "<p>21.—Os quaes tinham os olhos do tamanho de\nfigos e cor de braza, e olhavam-se cheios de colera\ne desprezo.</p>",
+    "<p>22.—A arca, porém, boiava sobre as aguas do\nabysmo.</p>",
+    "<h2> <span id=\"s2\">CAPITULO B</span></h2>",
+    "<p>1.—Ora, Japhet, tendo curtido a colera, começou\na espumar pela boca, e Okam fallou-lhe palavras de\nbrandura,</p>",
+    "<p>2.—Dizendo:—«Vejamos um meio de conciliar\ntudo; vou chamar tua mulher e a mulher de Sem.»</p>",
+    "<p>3.—Um e outro, porém, recusaram dizendo, que\no caso era de direito e não de persuasão.</p>",
+    "<p>4.—E Sem propoz a Japhet que compensasse os\ndez covados perdidos, medindo outros tantos nos fundos\nda terra delle. Mas Japhet respondeu:</p>",
+    "<p>5.—«Por que me não mandas logo para os confins\ndo mundo? Já te não contentas com quinhentos\ncovados; queres quinhentos e dez, e eu que fique\ncom quatrocentos e noventa.</p>",
+    "<p>6.—«Tu não tens sentimentos moraes? não sabes\no que é justiça? não ves que me esbulhas\ndescaradamente? e não percebes que eu saberei defender\no que é meu, ainda com risco de vida?</p>",
+    "<p>7.—«E que, se é preciso correr sangue, o sangue\nhade correr já e já,</p>",
+    "<p>8.—«Para te castigar a soberba e lavar a tua\niniquidade?»</p>",
+    "<p>9.—Então Sem avançou para Japhet; mas Cham\ninterpoz-se, pondo uma das mãos no peito de\ncada um;</p>",
+    "<p>10.—Emquanto o lobo e o cordeiro, que durante\nos dias do diluvio, tinham vivido na mais doce concordia,\nouvindo o rumor das vozes, vieram espreitar\na briga dos dous irmãos, e começaram a vigiar-se\num ao outro.</p>",
+    "<p>11.—E disse Cham:—«Ora, pois, tenho uma\nideia maravilhosa, que ha de accommodar tudo;</p>",
+    "<p>12.—«A qual me é inspirada pelo amor, que\ntenho a meus irmãos. Sacrificarei pois a terra que\nme couber ao lado de meu pae, e ficarei com o rio e\nas duas margens, dando-me vós uns vinte covados\ncada um.»</p>",
+    "<p>13.—E Sem e Japhet riram com desprezo e sarcasmo,\ndizendo:—«Vae plantar tamaras! Guarda\na tua ideia para os dias da velhice.» E puxaram as\norelhas e o nariz de Cham; e Japhet, mettendo\ndous dedos na boca, imitou o silvo da serpente, em\nar de surriada.</p>",
+    "<p>14.—Ora, Cham envergonhado e irritado, espalmou\na mão dizendo:—«Deixa estar!» e foi d'alli\nter com o pae e as mulheres dos dous irmãos.</p>",
+    "<p>15.—Japhet porém disse a Sem:—«Agora que\nestamos sós, vamos decidir este grave caso, ou seja\nde lingua ou de punho. Ou tu me cedes as duas\nmargens, ou eu te quebro uma costella.»</p>",
+    "<p>16.—Dizendo isto, Japhet ameaçou a Sem com\nos punhos fechados, emquanto Sem, derreando o\ncorpo, disse com voz irada: «Não te cedo nada, gatuno!»</p>",
+    "<p>17.—Ao que Japhet retorquiu irado: «gatuno\nés tu!»</p>",
+    "<p>18.—Isto dito, avançaram um para o outro e\natracaram-se. Japhet tinha o braço rijo e adestrado;\nSem era forte na resistencia. Então Japhet, segurando\no irmão pela cinta, apertou-o fortemente, bradando:\n«De quem é o rio?»</p>",
+    "<p>19.—E respondendo Sem:—«É meu!» Japhet\nfez um gesto para derrubal-o; mas Sem, que era\nforte, sacudiu o corpo e atirou o irmão para longe,\nJaphet, porém, espumando de colera, tornou a apertar\no irmão, e os dous luctaram braço a braço,</p>",
+    "<p>20.—Suando e bufando como touros.</p>",
+    "<p>21.—Na lucta, cairam e rolaram, esmurrando-se\num ao outro; o sangue saía dos narizes, dos\nbeiços, das faces; ora vencia Japhet,</p>",
+    "<p>22.—Ora vencia Sem; porque a raiva animava-os\negualmente, e elles luctavam com as mãos, os\npés, os dentes e as unhas; e a arca estremecia como\nse de novo se houvessem aberto as cataratas do céu.</p>",
+    "<p>23.—Então as vozes e brados chegaram aos ouvidos\nde Noé, ao mesmo tempo que seu filho Cham,\nque lhe appareceu clamando: «Meu pae, meu pae,\nse de Caim se tomará vingança sete vezes, e de Lamech\nsetenta vezes sete, o que será de Japhet e\nSem?»</p>",
+    "<p>24.—E pedindo Noé que explicasse o dito, Cham\nreferiu a discordia dos dous irmãos, e a ira que os\nanimava, e disse:—«Correi a aquietal-os.» Noé\ndisse:—«Vamos.»</p>",
+    "<p>25.—A arca, porém, boiava sobre as aguas do\nabysmo.</p>",
+    "<h2> <span id=\"s3\">CAPITULO C</span></h2>",
+    "<p>1.—Eis aqui chegou Noé ao logar onde luctavam\nos dous filhos,</p>",
+    "<p>2.—E achou-os ainda agarrados um ao outro, e\nSem debaixo do joelho de Japhet, que com o punho\ncerrado lhe batia na cara, a qual estava roxa e sangrenta.</p>",
+    "<p>3.—Entretanto, Sem, alçando as mãos, conseguiu\napertar o pescoço do irmão, e este começou a bradar: «Larga-me,\nlarga-me.»</p>",
+    "<p>4.—Ouvindo os brados, as mulheres de Japhet e\nSem acudiram tambem ao logar da lucta, e, vendo-os\nassim, entraram a soluçar e a dizer: «O que\nserá de nós? A maldição cahiu sobre nós e nossos\nmaridos.»</p>",
+    "<p>5.—Noé, porém, lhes disse: «Calai-vos, mulheres\nde meus filhos, eu verei de que se trata, e ordenarei\no que fôr justo .» E caminhando para os dous combatentes,</p>",
+    "<p>6.—Bradou: «Cessae a briga. Eu, Noé, vosso pae,\no ordeno e mando.» E ouvindo os dous irmãos o pae,\ndetiveram-se subitamente, e ficaram longo tempo atalhados\ne mudos, não se levantando nenhum d'elles.</p>",
+    "<p>7.—Noé continuou: «Erguei-vos, homens indignos\nda salvação e merecedores do castigo que feriu\nos outros homens.»</p>",
+    "<p>8.—Japhet e Sem ergueram-se. Ambos tinham\nferidos o rosto, o pescoço e as mãos, e as roupas salpicadas\nde sangue, porque tinham luctado com unhas\ne dentes, instigados de odio mortal.</p>",
+    "<p>9.—O chão tambem estava alagado de sangue, e\nas sandalias de um e outro, e os cabellos de um e\noutro,</p>",
+    "<p>10.—Como se o peccado os quizera marcar com o\nsello da iniquidade.</p>",
+    "<p>11.—As duas mulheres, porém, chegaram-se a\nelles, chorando e acariciando-os, e via-se-lhes a dor\ndo coração. Japhet e Sem não attendiam a nada, e\nestavam com os olhos no chão, medrosos de encarar\nseu pae.</p>",
+    "<p>12.—O qual disse: «Ora, pois, quero saber o motivo\nda briga.»</p>",
+    "<p>13.—Esta palavra accendeu o odio no coração de\nambos. Japhet, porém, foi o primeiro que falou e disse:</p>",
+    "<p>14.—«Sem invadiu a minha terra, a terra que\neu havia escolhido para levantar a minha tenda,\nquando as aguas houverem desapparecido e a arca\ndescer, segundo a promessa do Senhor;</p>",
+    "<p>15.—«E eu, que não tolero o esbulho, disse a\nmeu irmão: «Não te contentas com quinhentos covados\ne queres mais dez? «E elle me respondeu:\n«Quero mais dez e as duas margens do rio que ha\nde dividir a minha terra da tua terra.»</p>",
+    "<p>16.—Noé, ouvindo o filho, tinha os olhos em\nSem; e acabando Japhet, perguntou ao irmão:\n«Que respondes?»</p>",
+    "<p>17.—E Sem disse: «—Japhet mente, porque eu\nsó lhe tomei os dez covados de terra, depois que\nelle recusou dividir o rio em duas partes; e propondo-lhe\nficar com as duas margens, ainda consenti\nque elle medisse outros dez covados nos fundos das\nterras delle,</p>",
+    "<p>18.—«Para compensar o que perdia; mas a\niniquidade de Caim fallou nelle, e elle me feriu a\ncabeça, a cara e as mãos.»</p>",
+    "<p>19.—E Japhet interrompeu-o dizendo: «Porventura\nnão me feriste tambem? Não estou ensanguentado\ncomo tu? Olha a minha cara e o meu pescoço;\nolha as minhas faces, que rasgaste com as\ntuas unhas de tigre.»</p>",
+    "<p>20.—Indo Noé fallar, notou que os dous filhos\nde novo pareciam desafiar-se com os olhos. Então\ndisse: «Ouvi!» Mas os dous irmãos, cegos de\nraiva, outra vez se engalfinharam, bradando:—«De\nquem é o rio?»—«O rio é meu.»</p>",
+    "<p>21.—E só a muito custo puderam Noé, Cham e\nas mulheres de Sem e Japhet, conter os dous combatentes,\ncujo sangue entrou a jorrar em grande\ncopia.</p>",
+    "<p>22.—Noé, porém, alçando a voz, bradou:—Maldito\nseja o que me não obedecer. Elle será maldito,\nnão sete vezes, não setenta vezes sete, mas setecentas\nvezes setenta.</p>",
+    "<p>23.—«Ora, pois, vos digo que, antes de descer a\narca, não quero nenhum ajuste a respeito do logar\nem que levantareis as tendas.»</p>",
+    "<p>24.—Depois ficou meditabundo.</p>",
+    "<p>25.—E alçando os olhos ao céu, porque a portinhola\ndo tecto estava levantada, bradou com tristeza:</p>",
+    "<p>26.—«Elles ainda não possuem a terra e já\nestão brigando por causa dos limites. O que será\nquando vierem a Turquia e a Russia?»</p>",
+    "<p>27.—E nenhum dos filhos de Noé pôde entender\nesta palavra de seu pae.</p>",
+    "<p>28.—A arca, porém, continuava a boiar sobre as\naguas do abysmo.</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "NA ARCA"
+    },
+    {
+      "paragraph": 25,
+      "title": "CAPITULO B"
+    },
+    {
+      "paragraph": 51,
+      "title": "CAPITULO C"
+    }
+  ],
+  "paragraphCount": 80,
+  "wordCount": 1994,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "57001",
+    "url": "https://www.gutenberg.org/cache/epub/57001/pg57001-images.html#NA_ARCA",
+    "edition": "Papeis Avulsos. Rio de Janeiro, Lombaerts & C., 1882.",
+    "transcriptionCredits": "Produced by Laura Natal Rodrigues & Marc D'Hooghe at FreeLiterature (Images generously made available by theBibliotheca Brasiliana Cuita e José Mindlin, Acervo Digital)"
+  },
+  "description": "Na Arca, de Machado de Assis. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "Na Arca, de Machado de Assis. Leitura online, PDF e EPUB.",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#734528",
+    "background": "#faf1ec",
+    "text": "#3b322c",
+    "muted": "#635248",
+    "border": "#cfbfb6",
+    "track": "#d4baa9"
+  },
+  "pdfPages": 12,
+  "downloads": {
+    "pdf": {
+      "filename": "na-arca_machado-de-assis.pdf",
+      "bytes": 778727,
+      "sha256": "1f912a7a23cb4eccd36ac3897dfccd3578be9d287c961009b221095dd7e63d55"
+    },
+    "epub": {
+      "filename": "na-arca_machado-de-assis.epub",
+      "bytes": 727423,
+      "sha256": "b32eb3d35e58b12cea22aaaaa8232cb20739d63d1ca81bf0a159e8d1d887101b"
+    }
+  }
+}

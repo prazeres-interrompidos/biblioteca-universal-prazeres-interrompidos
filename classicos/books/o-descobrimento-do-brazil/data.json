@@ -1,0 +1,1397 @@
+{
+  "schemaVersion": 2,
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "editionYear": 2026,
+  "id": "o-descobrimento-do-brazil",
+  "title": "O Descobrimento do Brazil",
+  "originalTitle": "O Descobrimento do Brazil",
+  "author": "Garcia Redondo",
+  "language": "pt-BR",
+  "collection": "História",
+  "approved": true,
+  "publicationApproved": true,
+  "approvalDate": "2026-12-11",
+  "publishedDate": "2026-12-11",
+  "releaseTag": "classicos-o-descobrimento-do-brazil-20261211",
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-o-descobrimento-do-brazil-20261211/",
+  "technical": [
+    "<b>O Descobrimento do Brazil · Garcia Redondo</b>",
+    "Biblioteca Universal · História. Edição de Prazeres Interrompidos, 2026.",
+    "Edição-fonte: Conferência de 3 de junho de 1911. São Paulo, Casa Vanorden, 1911.",
+    "Fonte digital: <a href=\"https://www.gutenberg.org/cache/epub/24344/pg24344-images.html#O_DESCOBRIMENTO_DO_BRAZIL\">Project Gutenberg, eBook n.º 24344</a>.",
+    "Transcrição: Produced by Ricardo F. Diogo, Júlio Reis and the Online Distributed Proofreading Team at www.pgdp.net (This file was produced from images generously made available by The Internet Archive).",
+    "Texto original em domínio público em Portugal.",
+    "Capa e contracapa: ilustrações criadas com inteligência artificial para esta edição. Composição gráfica de Prazeres Interrompidos.",
+    "Distribuição gratuita."
+  ],
+  "titlePage": {
+    "title": "O Descobrimento do Brazil",
+    "author": "Garcia Redondo",
+    "collection": "História",
+    "genre": "História",
+    "specialCollection": "",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "paragraphs": [
+    "<h2><span id=\"s0\"/>O DESCOBRIMENTO DO BRAZIL</h2>",
+    "<h3>Prioridade dos portugueses no descobrimento da America</h3>",
+    "<p><i>O orador, depois de agradecer a presença do numeroso\ne luzido auditorio, que affluiu ao salão do Instituto Historico\npara ouvir a sua palavra rude e, depois de varias explicações\nque deu sobre o grande mappa que organisou para illustrar e\nesclarecer a sua conferencia, diz:</i></p>",
+    "<p><i>Minhas senhoras, meus senhores:</i></p>",
+    "<p>Na minha ultima viagem ao Velho Mundo,\nem 1906, achando-me na Suissa e querendo\nvisitar a exposição internacional de Milão, em\nvez de fazer a viagem directa e curta, indo de\nGenebra, onde estava, a Montreux e de Montreux\na Milão, preferi fazer uma grande volta,\nindo de Genebra a Lyon e a Marselha e percorrendo\ndepois toda essa extensa e deliciosa costa\ndo Mediterraneo que se chama Côte d'Azur.</p>",
+    "<p>Para que? Para entrar na Italia por Genova\ne prestar, antes de tudo, a minha homenagem\nde americano á memoria de Christovam Colombo,\nvisitando a casa onde elle nasceu.</p>",
+    "<p>Alli fui, pois, e alli estive no vetusto predio, onde,\nem 1450, viu a luz do dia o audacioso genovez,\nconforme reza a placa commemorativa collocada\nentre duas janellas antigas desastradamente vestidas\ná moderna com venezianas verdes.</p>",
+    "<p>Até então, eu suppunha, pelo que sabia, pelo\nque havia lido, que Christovam Colombo era o\ndescobridor da America, assim como suppunha\ntambem que Pedro Alvares Cabral era o descobridor\ndo Brazil.</p>",
+    "<p>Mas, veio-me depois ás mãos um livro—<i>A\ndescoberta do Brazil</i>—do sr. Faustino da Fonseca,\ne esse livro precioso, feito com o nobilissimo\nintuito de reivindicar para Portugal a gloria completa\ndo descobrimento do Novo Mundo, livro\nque, em abono da civilização portugueza, que, em\nabono dos nossos maiores, deveria ser traduzido\nem todas as linguas vivas para ser distribuido\nem todas as escolas do universo, veio mostrar-me,\ná luz de documentos authenticos e irrefutaveis,\nque nem o navegante genovez foi o primeiro a\nchegar ao Novo Mundo, nem Cabral o primeiro\na achar essa parte do Novo Mundo que se chama\no Brazil.</p>",
+    "<p>Colombo e Cabral—o primeiro ao aportar,\nem 1492, ás Antilhas, e o segundo, em 1500,\ná costa brazileira, não fizeram mais do que <i>reconhecer\ne tomar posse</i> officialmente de terras que\nmuitos annos antes já haviam sido descobertas\npor navegantes portuguezes.</p>",
+    "<p>Baseia-se o precioso livro do sr. Faustino da\nFonseca em doações feitas pelos reis portuguezes\naos primeiros navegantes que sulcaram o Atlantico,\nem tratados de limites, em correspondencias\nofficiaes, roteiros, mappas, relações, cartas de\ntestemunhas dos acontecimentos e outros documentos\nque o autor, no seu louvavel ardor patriotico,\nfoi descobrir e copiar com uma paciencia\nde benedictino nos archivos hespanhóes e açorianos\ne na Torre do Tombo.</p>",
+    "<p>É com esse fanal em punho, que dá por\nterra com todas as lendas, todos os erros e embustes\ndos historiadores que precederam o sr.\nFonseca, que eu venho, hoje, na medida das minhas\nfracas forças, ajudal-o a reivindicar para\nPortugal, não a gloria de haver descoberto o\nBrazil sómente, mas tambem a gloria de haver\ndescoberto a America.</p>",
+    "<p>Oxalá seja esse meu auxilio efficaz, oxalá possa\nelle levar a convicção ao animo dos que me\nouvem e dos que me lerem, para que possamos\ndizer todos, <i>una voce</i>, e fazendo a justiça tardia\na que tem direito a velha civilização portugueza:\nGloria a Portugal, descobridor do Novo Mundo!</p>",
+    "<p>Os conhecimentos geographicos dos antigos\neram limitadissimos, não conhecendo os europeus\nmais do que duas terças partes do seu continente,\no norte da Africa e o sudoeste da Asia,\nacreditando Ptolomeu que a Africa se estendia\naté ao polo antarctico, reduzindo assim o Oceano\nIndico a um simples lago ou pequeno mar interior.\nNessa época, o que se chama India comprehendia\na Indo-China, o Indostão, as ilhas e\nregiões do extremo Oriente. Era a India considerada\ncomo um paiz de fabulosas riquezas e\nnella dizia-se que habitava o Prestes João, soberano\nChristão, que reunia o poder temporal ao\nespiritual e era o summo pontifice do Oriente.</p>",
+    "<p>O Oceano Atlantico era tratado por mar tenebroso\ne considerado innavegavel, povoado por\nmonstros, coalhado de escolhos, coberto de nevoa\ndensa. Era um mar onde, para uns, reinava a\neterna calmaria podre, para outros, era constantemente\naçoutado por violentos tufões, de sorte\nque era uma barreira á communicação entre os\ndois hemispherios.</p>",
+    "<p>Não contentes de limitar a tão pouco os seus\nconhecimentos geographicos, os antigos inventavam\nlendas, semeavam o oceano de ilhas imaginarias,\nde estatuas e de columnas, que impediam\nos navegantes de marchar.</p>",
+    "<p>As columnas de Hercules fechavam o caminho\ndo Atlantico, outras duas columnas erguiam-se\nnum estreito, impedindo a entrada do mar da\nIndia. A phantasia não tinha diques e os mappas,\nprincipalmente o de Marco Polo, marcavam\nmilhares de ilhas em algumas das quaes se localizava\no paraiso, o purgatorio e o inferno! Na\nilha de Salomão, onde se dizia estar o cadaver\ndesse rei mulherengo, num maravilhoso palacio,\ntres estatuas faziam retroceder o navegante sob\npena de morte. O cabo Bojador era um ninho\nde serpentes e na ilha de Ceylão estava o tumulo\nde Adão!</p>",
+    "<p>Ainda em 1375 a costa africana só era conhecida\nde Ceuta até ao Cabo Bojador, e ainda em\n1436, já em pleno seculo XV, o mappa de André\nBianco, um mixto de christianismo e de paganismo,\nreproduz as lendas e figuras da edade\nmédia, collocando Jerusalém no centro do mundo\ne determinando o local do paraiso terrestre!...\nToda a terra conhecida resumia-se num unico\ncontinente. Tudo mais eram ilhas entre as quaes\nestava a de Cypango, onde Colombo julgou ter\nchegado em 1492, quando aportou ás Antilhas.</p>",
+    "<p>Lendas de origem portugueza só havia duas—a\ndo gigante Adamastor, no Cabo das Tormentas,\nque o grande épico dos Lusiadas tão\nlindamente narrou em verso sonoroso, e a do\ncavalleiro de pedra, na ilha do Corvo—mas\neste, ao contrario dos outros que intimavam o\nnavegante a retroceder, mandava-o avançar, apontava-lhe\no caminho a seguir, demandando novas\nregiões.</p>",
+    "<p>Taes eram os conhecimentos geographicos até\nao primeiro terço do seculo XV.</p>",
+    "<p>Foi então que appareceu o famoso projecto\ndo infante d. Henrique, projecto que revolucionou\no systema do mundo.</p>",
+    "<p>Até ahi só se conheciam dois caminhos para\nchegar ao Oriente, ambos por terra, ambos partindo\ndo Mediterraneo. Conhecida a India como\num paiz de riquezas fabulosas e tendo cessado\npara os portuguezes, com a tomada de Ceuta, o\ntrafico dos generos do sertão pelo Mediterraneo,\ncogitou o infante d. Henrique em chegar á India\npor um outro caminho—a via maritima, pelo\noccidente. Mas, para isso, tinha de affrontar o\nMar Tenebroso, esse oceano inçado de escolhos\ne de monstros, impenetravel e mysterioso. Como\no seu intuito era explorar as riquezas indianas\ne levar a fé aos musulmanos, com os quaes esperava\ncombater, elle sentiu a necessidade de um\nalliado e o alliado natural era o Prestes João,\no summo pontifice da christianidade indiana.</p>",
+    "<p>Era preciso, pois, procural-o, mas seguindo\npela via maritima.</p>",
+    "<p>«Provêm desta origem, diz o sr. Faustino da\nFonseca na sua obra admiravel, as explorações\npara o sul e para o occidente; as grandes viagens\ndo occidente e do oriente; o encontro de\nduas passagens a leste e a oéste,—o Cabo da\nBoa Esperança e o estreito de Magalhães; as\ndescobertas da costa da Africa e das ilhas do\nAtlantico, da America do Norte e do Brazil.»</p>",
+    "<p>«Obedece tudo a este proposito, subordina-se\ntudo a este projecto, são tudo soluções ao problema:\nos conselhos de Toscanelli e de Monetario,\no erro de Colombo, a audacia de Magalhães.»</p>",
+    "<p>Não é difficil provar que Colombo não descobriu\na America e que quando chegou ás Antilhas,\nem 1492, já a America havia sido descoberta\npelos portuguezes, muitos annos antes. O\ndifficil seria provar hoje, em face dos documentos\nencontrados pelo sr. Faustino da Fonseca e\ndos quaes me vou soccorrer nesta conferencia,\nque o ousado genovez fez tal descoberta.</p>",
+    "<p>Esmiucemos o interessante assumpto.</p>",
+    "<p>Quando o infante d. Henrique fundou a escola\nde Sagres com observatorio astronomico, para o\nqual fez vir cosmographos e mathematicos estrangeiros,\ne mandou construir nos seus estaleiros as\nprimeiras caravelas e ordenou que ellas sahissem,\npara o mar tenebroso e pelo occidente, dizendo\naos capitães que avançassem sem receio, fazendo-se\nao largo, já Gonçalves Zarco havia descoberto\na ilha da Madeira e já o infante conhecia\no livro de Marco Polo, que existia em Portugal\ndesde 1418, trazido pelo infante d. Pedro, que o\nrecebera como dadiva do senado de Veneza, assim\ncomo conhecia tambem o mappa do mesmo Marco\nPolo onde se veem as regiões do oriente muito proximas\ndas do occidente. No seu livro, Marco Polo\nassegurava que Catay estava no Atlantico (que\nelle chama o mar de Cyn) a pequena distancia\nda Europa e que, no Atlantico, estavam tambem\nCypango e outras ilhas de especiarias.</p>",
+    "<p>As primeiras caravelas, construidas e equipadas\npelo infante em 1431, começam a perscrutar\no mar vasto e, um dia, de uma dellas, Gonçalo\nVelho Cabral descobre as <i>Formigas</i>. Um anno\ndepois, em 1432, descobre ainda <i>Santa Maria</i>.\nAs expedições maritimas portuguezas, desde então,\nsuccedem-se ininterruptamente e, annos depois,\né descoberta grande parte das ilhas do archipelago\ndos Açores pelo mesmo Gonçalo Velho e\ndepois as do Cabo Verde (1460) por Antonio\nGomes e Diogo de Nola.</p>",
+    "<p>Em 1435, já o mappa-mundi de Bechario\nrepresenta a Antilia e outras ilhas, a oéste dos\nAçores, acompanhadas da seguinte legenda:—<i>Insule\nde novo reperte</i> (ilhas recentemente descobertas.)</p>",
+    "<p>Em 1436, um anno após, apparecem o mappa-mundi\nde André Bianco e o seu portulano\ncujas cartas já representam o mar de Baga, o\nmar dos Sargaços, as Antilhas e o Brazil, figurando\neste como se fosse uma grande ilha. Em\n1447, uma nau parte do Porto e descobre a\nGroelandia aonde os marinheiros desembarcaram.</p>",
+    "<p>No entretanto, do celebre promontorio de\nSagres, o infante d. Henrique vê sumirem-se no\nmar intermino as caravelas, que successivamente\niam partindo á descoberta, e já em 1448, numa\ncarta do portulano de André Bianco, tratando\ndos descobrimentos dos portuguezes, se regista o\nBrazil de uma forma precisa, na parte oéste e\nsul do Cabo de S. Roque, ao sul das ilhas do\nFogo e Brava de Cabo Verde, na sua verdadeira\nposição, em frente á costa africana, sendo designado\npor <i>ilha authentica</i> e assignalada a sua\ndistancia exacta de 1500 milhas do archipelago\nde Cabo Verde.</p>",
+    "<p>Esta carta do portulano de Bianco, bem como\nos anteriores de 1436 mostram, pois, meus senhores,\nque o Brazil foi descoberto em 1435, ou antes, por\nnavegantes portuguezes e que até das Antilhas já\nhavia noticia nessa época.</p>",
+    "<p>Mas, não fica nisto. As caravelas portuguezas\ncontinuam a singrar o mar tenebroso e, em\n1452, Diogo de Teive e seu filho João de\nTeive descobrem as ilhas Corvo e das Flores\ne chegam á latitude da terra que se chamou\nmais tarde «do Lavrador» (porque a descobriu\num portuguez deste nome) não desembarcando\nnella com receio do inverno.</p>",
+    "<p>Em 1460 morre o infante d. Henrique,\ndeixando reconhecida toda a costa africana até\nSerra Leôa e legando ainda á sua patria os\ndescobrimentos dos archipelagos dos Açores, de\nCabo Verde e do Brazil.</p>",
+    "<p>A morte do infante não faz, porém, arrefecer\no enthusiasmo lusitano pelos descobrimentos e já\ndois annos depois, em 1462, d. Affonso V, por\ncarta regia de 29 de outubro, faz doação a seu\nirmão o infante d. Fernando, filho adoptivo de\nd. Henrique e seu herdeiro universal, de uma\nterra achada no mar alto, a noroeste das ilhas\nCanarias e da Madeira, que Gonçalo Fernandes\nhavia descoberto. Essa terra não podia ser outra\nsenão a America.</p>",
+    "<p>Mezes antes, por carta régia de 19 de fevereiro,\nesse mesmo Affonso V havia feito doação\na João Vogado de duas ilhas por elle descobertas\nno <i>mar oceano</i>, ás quaes dera os nomes de Lono\ne Capraria. Nos documentos da época, a expressão\n<i>mar oceano</i> era usada para designar o mar que\nbanhava a America, que então ainda não tinha\nesse nome. Esta doação a João Vogado prova\nque as duas ilhas Lono e Capraria eram ilhas ou\npontos da costa americana.</p>",
+    "<p>Onze annos depois, em 1473, d. Affonso V,\npor carta régia de 12 de janeiro, faz doação á\nsua sobrinha d. Beatriz, filha do infante d. Fernando,\nde uma ilha que apparecera, em 1468,\natravés da ilha de Santiago, e que era uma das\nAntilhas, aonde só 24 annos depois aportou Colombo.\nConvém notar que esta descoberta é feita\npor navegadores portuguezes 5 annos antes da\nchegada de Colombo a Lisboa.</p>",
+    "<p>Do exposto se conclue que as proprias Antilhas\njá tinham sido descobertas pelos portuguezes\nmuitos annos antes de Colombo lá ir\ntomar dellas posse para a corôa da Hespanha.</p>",
+    "<p>Todas estas consecutivas viagens para o occidente\nformam uma série que já constitue uma\nbrilhante e indiscutivel documentação da prioridade\ndos portuguezes na descoberta da America.</p>",
+    "<p>Mas ha ainda outros e valiosos documentos\nque melhor provam esta asserção áquelles a quem\nella possa parecer um pouco vaga.</p>",
+    "<p>Vejamos quaes são.</p>",
+    "<p>Em 1472, tendo vagado a capitania da Ilha\nTerceira por fallecimento de Jacome de Bruges,\na infanta d. Beatriz fez doação a João Vaz Côrte\nReal da capitania dessa ilha, na parte de Angra,\ndoando a parte da Praia a Alvaro Martins.</p>",
+    "<p>Na carta de doação, encontram-se as seguintes\npalavras: «havendo eu, por informação, estar ora\nvaga a capitania da ilha Terceira de Jesus Christo...\npor se affirmar ser morto Jacome de Bruges...\nhouve por bem de a partir entre o dito João\nVaz e o dito Alvaro Martins, mandei ao dito\nJoão Vaz que escolhesse e elle escolheu a parte\nde Angra... E considerando eu, de outra parte,\n<i>os muitos e grandes serviços</i> que o dito João Vaz\nCôrte Real, fidalgo da casa do dito senhor meu\nfilho, tem feito ao infante meu senhor e seu\npadre que Deus haja (é o infante d. Fernando),\ne depois a mim e a elle, <i>em galardão</i> dos ditos\nserviços, lhe fiz mercê da dita capitania da ilha\nTerceira.»</p>",
+    "<p>Annos após, em 1488, confirmando essa doação,\no duque de Vizeu, filho de d. Beatriz, alludiu\naos <i>grandes serviços</i> de João Vaz Côrte Real a\nseus paes, dizendo: «querendo lhe fazer graça e\nmercê pelos <i>muitos serviços</i> que tem feito ao infante\nmeu senhor e padre, que Deus haja, e a\nmim, espero que ao deante fará.»</p>",
+    "<p>Quem era esse João Vaz Côrte Real, que assim\nera galardoado e que serviços relevantes eram\nesses que havia prestado para receber tal galardão?</p>",
+    "<p>Era um homem que, nesse mesmo anno de\n1472, vinha de chegar da <i>Terra Nova</i> ou <i>Terra\ndos Bacalhaus</i>, trazendo essa nova descoberta americana\npara a corôa portugueza, vinte annos antes\nde Colombo aportar ás Antilhas.</p>",
+    "<p>As provas desta descoberta de João Vaz não\nescasseiam e encontram-se:</p>",
+    "<p>1.º—Na carta relativa á America do Norte\ndo Atlas de Fernão Vaz Dourado, existente na\nTorre do Tombo, onde se lê, na parte referente\ná Terra Nova, a seguinte designação: <i>B. de João,\nTerra de João Vaz</i>.</p>",
+    "<p>2.º—No mappa-mundi do Atlas de Jomard,\nfeito em pergaminho por ordem de Henrique II\nda França (1547-1559), onde a mesma designação\npara a Terra Nova se encontra.</p>",
+    "<p>3.º—No mappa-mundi de Mercator, do mesmo\nAtlas de Jomard, onde vem por extenso, designando\na Terra Nova—<i>Terra de Joam Vaz</i>,\n<i>Rio de Joam Vaz</i>.</p>",
+    "<p>4.º—Num manuscripto feito entre 1672 e\n1711 nos Açores, onde melhor se conheciam os\ndescobrimentos de João Vaz, no qual é encontrada\na seguinte referencia á doação de d. Beatriz\na João Vaz: «Estando as cousas nesta forma,\nmorreu o capitão Bruges, não deixando herdeiros.\nChegaram então á ilha dois fidalgos que vinham\nde descobrir a <i>Terra do Bacalhau</i>; estes pediram\na ilha a d. Beatriz, mulher do infante d. Fernando,\npor serviços que lhe tinham feito, lhes\nfizesse mercê da capitania da ilha Terceira, a\nqual ella lhe concedeu. A João Vaz Côrte Real,\nque era um destes fidalgos, ficou a de Angra.»</p>",
+    "<p>5.º—Finalmente, nestes trechos das <i>Saudades\nda Terra</i>, de Gaspar Fructuoso, nascido nos Açores\nem 1522: «João Vaz Côrte Real, primeiro capitão\nda ilha Terceira da parte de Angra, por serviços\nque fez a el-rei de Portugal nas guerras contra\nCastella, andando por <i>capitão de grossa armada</i>;\ndo qual dizem que foi <i>tão grande aventureiro no\nmar que neste Reino não tem segundo</i>; e alguns\nquerem dizer que descobriu a mesma ilha Terceira\ne <i>algumas partes do ponente e do Brazil, Cabo\nVerde</i>, onde foi o primeiro que houve vista da\n<i>ilha do Fogo</i>... e vindo, como atrás tenho dito,\nJoão Vaz Côrte Real do <i>descobrimento da Terra\ndos Bacalhaus que, por mandado de el-rei foi fazer</i>,\nlhe foi dada a capitania de Angra, da Ilha Terceira\ne da ilha de S. Jorge... Dizem alguns que\nJacome de Bruges, primeiro capitão da ilha Terceira\nde Jesus Christo, era flamengo... e, estando-a\npovoando veio ter ahi João Vaz Côrte\nReal... e vinha do <i>descobrimento da Terra Nova\ndo Bacalhau</i> e o Jacome de Bruges o recolheu e\nlhe disse que lhe largaria metade da ilha, a qual\nacceitou, e depois Jacome de Bruges se foi para\nsua terra e desappareceu, de maneira que não\ntornou mais, e a infanta d. Beatriz, por vaga,\ndeu a ilha ao dito João Vaz Côrte Real.»</p>",
+    "<p>Não ha nada de mais positivo, de mais claro\ne comprovante, do que estes cinco documentos,\nque venho de citar, no ultimo dos quaes se allude,\nnada menos de trez vezes, ao descobrimento\nfeito por João Vaz Côrte Real da <i>Terra Nova</i> ou\n<i>Terra do Bacalhau</i>, na America do Norte, em\n1472, vinte annos antes de Colombo aportar\nás Antilhas.</p>",
+    "<p>Mas, não foram sómente João Vaz e outros\nnavegadores portuguezes, já citados, os precursores\nde Colombo na descoberta da America.</p>",
+    "<p>João Vaz Côrte Real tinha tres filhos—Vasco\nAnnes, Miguel e Gaspar Côrte Real—os quaes, como\no pae, foram ousados navegantes, principalmente\no ultimo, Gaspar, que ficou captivo dos indigenas\nnuma das suas viagens á America. A carta regia\nde 12 de maio de 1500, fazendo doação a Gaspar\nCôrte Real de terras que vae descobrir (carta\npassada poucos dias após a chegada de Cabral\nao Brazil, chegada essa de que ainda não havia\nnoticia em Portugal) regista importantes trabalhos\ndo mesmo Gaspar, anteriores ás duas viagens\nsuas de que ha noticia e refere-se <i>ás suas explorações\nmaritimas feitas com muito trabalho, despeza\ne perigos, realizadas por Gaspar á sua custa com\nseus navios e homens</i>. Diz ainda essa carta de\ndoação que <i>elle vae continuar a descobrir</i> ou reconhecer\n<i>ilhas e terra firme</i> das quaes lhe são\noutorgadas as capitanias.</p>",
+    "<p>A expressão vae <i>continuar a descobrir</i>, empregada\nna carta regia, significa que Gaspar já havia\nanteriormente feito descobertas.</p>",
+    "<p>Infelizmente, Gaspar Côrte Real, partindo de\nLisboa em 1501 para uma nova exploração na\nAmerica, por lá ficou captivo dos naturaes, voltando\ntodavia ao reino os dois navios que o\nhaviam acompanhado. Em 1502, seu irmão\nMiguel sahiu com outros dois navios no intuito\nde o procurar e remir, mas tambem não regressou.\nVasco Annes quiz ainda ir em busca dos\ndois irmãos, mas D. Manoel não lh'o consentiu.</p>",
+    "<p>Documentos posteriores ao desapparecimento\ndos dois irmãos, Gaspar e Miguel Côrte Real,\nregistam os seus feitos e os de seu pae João Vaz.\nTaes são: a carta régia de 17 de setembro de\n1506 e principalmente a 4 de maio de 1567, de\ndoação a Manoel Côrte Real, filho de Vasco\nAnnes e neto de João Vaz, na qual se encontra a\nseguinte phrase: «seu pae e tios mandaram descobrir\na Terra Nova».</p>",
+    "<p>Mas, anteriormente, a carta régia de 4 de\nnovembro de 1501, de d. Manoel—o venturoso—filho\ndo duque de Vizeu e de d. Beatriz,\nconcedendo a tença de 30.000 cruzados a Miguel\nCôrte Real por serviços feitos a d. João II, que\nfalleceu em 1495, fixa ás viagens maritimas dos\nCôrtes Reaes uma data anterior a 1495.</p>",
+    "<p>Ora, a sete de junho de 1494, d. João II\nassignou com a Hespanha o tratado de Tordesillas,\nabrangendo na demarcação portugueza não\nsó a costa do Brazil (aonde Pedro Alvares Cabral\nsó aportou <i>6 annos depois</i>) como a terra dos Côrtes\nReaes, isto é, a <i>Terra Nova</i> ou <i>dos Bacalhaus</i>, o\nque prova que a descoberta dessa terra é anterior\nainda a 1494. Por ultimo, Bartholomeu las Casas,\namigo de Colombo e companheiro do genovez\nnuma das suas viagens ás Antilhas, na sua <i>Historia\ndas Indias</i>, apontando ingenua e sinceramente\nas indicações que Colombo teve para ir\nás Antilhas, indicações, aliás, confessadas pelo\nproprio Colombo, cita, entre outras, as viagens\ndos Côrtes Reaes, empregando estas expressões:\n«Os Côrte Reaes que foram em diversos tempos\nbuscar <i>aquella terra</i>.»</p>",
+    "<p>E isto prova ainda que o descobrimento da\n<i>Terra Nova</i> ou <i>dos Bacalhaus</i> e, portanto, da\nAmerica, é anterior á primeira viagem de Colombo\nás Antilhas, isto é, anterior a 1492 e mesmo\nanterior a 1484, porque foi em 1484 que Colombo\nsahiu de Portugal, onde obteve taes indicações\ne onde viu e conheceu Miguel e Gaspar\nCôrte Real, filhos de João Vaz Côrte Real, e Affonso\nSanches, que descobriu as Antilhas de 1473 a\n1484. As expressões que Las Casas emprega, referindo-se\nás confissões feitas pelo seu amigo Colombo\nsão as seguintes, que reproduzo textualmente:\n«<i>Disse</i>, pois, Christovam Colombo entre\noutras cousas <i>que poz em seus livros por escripto</i>...\ne accrescentou mais que tinha visto dois filhos\ndo capitão que descobriu a ilha Terceira, que se\nchamavam Miguel e Gaspar Côrte Real, <i>ir em\ndiversos tempos a buscar aquella terra</i>.»</p>",
+    "<p><i>Aquella terra</i> era a <i>Terra Nova</i> ou <i>Terra dos\nBacalhaus</i>.</p>",
+    "<p>Ainda relatando Las Casas as indicações e informações\nque conduziram Colombo ás Antilhas,\ncita a viagem de Vicente Dias e mais uma outra\na respeito da qual assim se exprime: «uma caravela\nou navio que tinha sahido de um porto\nde Hespanha (não me recordo ter ouvido indicar\nqual fosse, ainda que creio que do reino de Portugal,\nse dizia)... veio... parar a estas Antilhas\ne que esta caravela foi a primeira que as descobriu.\nQue isto assim acontecesse alguns argumentos\nha para demonstral-o.»</p>",
+    "<p>E ajunta que o piloto dessa caravela, «que\nalguns escriptores hespanhóes chamam Affonso\nSanches e dão como natural de Cascaes, recolhido\npor Colombo em sua residencia na ilha da Madeira,\nao sentir perto a morte lhe revelara o segredo\ne lhe dera por escripto os rumos e caminhos\nque tinham levado e trazido por carta\nde marear e pelas alturas e paragem aonde estava\na ilha.»</p>",
+    "<p>Esta confissão de Las Casas, amigo e companheiro\nde viagem de Colombo, é importantissima.</p>",
+    "<p>Diz ainda Las Casas que, quando foi com Colombo\nao primeiro descobrimento de Cuba, «os\nindios vizinhos daquella déram noticia de terem\nchegado a esta ilha Hespanhola outros homens\nbrancos e barbados, como nós outros, <i>antes que\nnós outros não muitos annos</i>.»</p>",
+    "<p>Mas, não fica nisto.</p>",
+    "<p>Em 1501, Pietro Pasqualigo, referindo ao senado\nde Veneza a segunda viagem de Gaspar\nCôrte Real á America, disse que Gaspar e seus\ncompanheiros acreditavam que «a terra achada era\nfirme e estava ligada com a outra (Terra dos\nPapagaios ou Brazil) que o anno passado (1500)\nfoi descoberta por outras caravelas de S. Magestade,\nacreditando estar ligada com as Antilhas.»</p>",
+    "<p>Humboldt confirma este conceito, quando diz\n«que antes mesmo das viagens de Colombo a\nHonduras e Veragua, em outubro de 1501, já se\nsabia em Portugal que as terras do norte eram\ncobertas de neve e gelo, contiguas ás Antilhas e\ná terra dos Papagaios <i>novamente</i> achada.»</p>",
+    "<p>E admiradissimo, Humboldt accrescenta: «esta\n<i>adivinhação</i> que proclama, apesar da ausencia de\ntantos élos intermediarios, uma ligação continental\nentre o Brazil e as terras geladas do Lavrador\n<i>é muito surprehendente</i>.»</p>",
+    "<p>Nem foi <i>adivinhação</i> nem <i>cousa para surprehender</i>;\nos élos intermediarios, estabelecendo a\nligação continental entre o Brazil e as terras geladas\ndo Lavrador, existiam e eram conhecidos\ndos portuguezes pelas viagens e descobrimentos\nque haviam feito na sua pertinancia de procurar\no caminho para a India, navegando constantemente\npara o occidente e para o sul, desde 1431.\nOra, todos os documentos que citamos demonstram\nde um modo cabal e decisivo que os descobridores\nda Terra Nova e portanto da America do\nNorte foram João Vaz Côrte Real e seus filhos\ne que este descobrimento foi feito muitos annos\nantes que Colombo aportasse ás Antilhas.</p>",
+    "<p>Mas o estudo dos documentos portuguezes\ne castelhanos que o sr. Faustino da Fonseca\nexhumou da Torre do Tombo, dos archivos\naçorianos e hespanhóes e a que deu publicidade\nno seu luminoso livro, referentes ás viagens\nmaritimas dos seus antepassados, provam de\num modo incontestavel que desde 1435, ou antes\nhavia em Portugal conhecimento perfeito de terras\namericanas (o Brazil ou terra dos Papagaios com\na sua posição determinada no mappa de Bianco\ne a sua distancia de 1500 milhas entre as ilhas de\nCabo Verde e o Cabo de S. Roque precisamente\nmarcada no mesmo mappa) e tambem que,\ndesde 1475, as viagens dos portuguezes para\no occidente já se realizavam, não tanto no empenho\nde procurar por ahi o caminho para\nchegar á India, como no de «colonizar, de aproveitar\nas terras americanas e nellas commerciar,\ncomo se commerciava na costa africana e nas\nilhas dos seus mares.»</p>",
+    "<p>Era pelo sul da costa da Africa que os\nnavios da corôa portugueza procuravam o caminho\ndo oriente e as viagens á Guiné eram então\nprivativas dos navios reaes, não podendo os\nparticulares emprehendel-as. Já para o occidente\na navegação era francamente aberta ás naus\ndos particulares, dando-lhes ensejo ás descobertas\ne explorações commerciaes.</p>",
+    "<p>A carta de doação a Fernão Dulmo, em 1486\ne a confirmação do seu contracto com João\nAffonso Estreito, feita pela carta regia de D.\nJoão I, vem demonstrar de um modo cabal,\ncomo muito bem diz o sr. Faustino da Fonseca,\n«a existencia de trabalhos de mór importancia\nrelativos á America em que se não trata já da\ndescoberta, mas da posse effectiva, da conquista,\nda occupação.»</p>",
+    "<p>Nessa carta de doação diz o rei que Fernão\nDulmo, capitão da ilha Terceira, «lhe queria\ndar achada ao occidente uma grande ilha, ou\nilhas, ou terra firme por costa», ilha essa que\nse presumia ser a das Sete Cidades, e isto prova\n«que não se julgava ser a India, como pensava\nColombo, nem Catay, nem Cypango, terras\ndo oriente, que o genovez procurava e que até\nmorrer julgou ter descoberto.»</p>",
+    "<p>Era uma outra terra a que se dava o nome\nde Sete Cidades por causa de uma velha lenda.\nEffectivamente, o que Fernão Dulmo queria dar\nao rei <i>achada</i> era, não uma ilha, mas terra\nfirme, isto é, um continente.</p>",
+    "<p>Dava-lhe a carta regia poder e autoridade\npara tomar posse real e autual de todas ilhas\ne terra firme que descobrisse, «podendo enforcar,\nmatar e applicar toda outra pena criminal»\ne accrescentava que, «se as ilhas e terra firme\nnão quizessem sujeitar-se, elle rei mandaria com\nFernão Dulmo gentes e armadas de navios\npara as sujeitar.»</p>",
+    "<p>Tão amplas eram as autorizações e poderes\nconferidos a Fernão Dulmo, contrastando com\nas restricções feitas nas doações anteriores, nas\nquaes a corôa reservava para si «a alçada de\nmorte ou talhamento de membro,» que taes\nconcessões levam a crer, com relativa segurança,\nque na terra, que Dulmo queria dar\n<i>achada</i> ao seu rei, já elle havia estado, havendo\nencontrado resistencia á occupação por parte da\npopulação indigena.</p>",
+    "<p>Nessa terra do occidente, ou America, que\nDulmo queria dar <i>achada</i> á corôa portugueza,\njá elle estivera, portanto, em 1486, ou antes.\nQue tinha havido luctas na America entre os\ndonatarios e os indigenas prova-o ainda a carta\nde doação a Vasco Annes Côrte Real na qual\nse refere que Miguel Côrte Real (irmão de\nVasco Annes), ao partir, em busca de seu irmão\nGaspar, que ficara captivo das tribus americanas\nna terra onde aportara, ia «buscar, achar\ne remir o dito seu irmão.» Que Fernão Dulmo\nestivera na America em 1486, ou antes, prova-o\nainda o contracto por elle feito com João\nAffonso Estreito pelo qual este fazia todas as\ndespesas da expedição, e ainda o prazo marcado\npara irem e voltarem, ficando Dulmo\ncom o commando da frota durante os primeiros\n40 dias e assumindo-o João Affonso após\nesse tempo, o que significa que Fernão Dulmo\nestava seguro de attingir a terra achada em\n40 dias e que João Affonso não receiava empregar\no seu capital numa empresa temeraria,\nseguindo com o seu socio para o desconhecido.</p>",
+    "<p>Estabelecia o contracto que as caravelas\nseriam abastecidas para 6 mezes ou 180 dias\napproximadamente. E dahi se deduz que, sendo\nprecisos 80 dias para a viagem de ida e de\nvolta, ficavam 100 dias para a permanencia\nna America, para a exploração, marcação e divisão\ndas capitanias de que eram donatarios os\ndois associados e, finalmente, para a sujeição\ndos indigenas.</p>",
+    "<p>A confiança de João Affonso Estreito na\nexpedição era tal que, além de todas as despesas\ncom o abastecimento das caravelas e\nsua equipagem, ainda deu 6.000 reaes brancos\na Fernão Dulmo.</p>",
+    "<p>Ora, o conhecimento que temos de Colombo\nter gasto, posteriormente, 48 dias na sua primeira\nviagem de regresso das Antilhas, com\natrasos devidos a temporaes e a uma arribada\ná ilha de Santa Maria, e ainda o facto de\nPedro Alvares Cabral ter gasto 43 dias na sua\nviagem ao Brazil, <i>apesar da calmaria que encontrou</i>,\ne ainda a circumstancia de ter gasto\nColombo, exactamente, 40 dias na sua viagem\nde Cadiz á Dominica, prova que 40 dias era\no tempo, em média, preciso para ir da Europa\ná America e que, portanto, o facto de tal prazo\nter sido fixado no contracto de Dulmo com\nJoão Affonso Estreito mostra que Dulmo tinha\nperfeito conhecimento do tempo que era preciso\npara chegar á terra <i>achada</i> por elle em\n1486, ou antes, e que essa terra era positivamente\na America.</p>",
+    "<p>Desta expedição de Dulmo fazia parte um\nallemão chamado Martim Behaim, que o Dr.\nMonetario, ou Montaro, na sua carta a d. João II,\nchama Martinho Bohemio. Ora, este allemão,\nque, de 1484 a 1486, acompanhou Diogo Cão,\ncomo cosmographo, rezidindo nos Açores de\n1486 até 1490, seguia a opinião dos antigos\nde que o caminho para a India era pelo occidente.\nFoi, pois, nesta viagem de Dulmo que\nBehaim obteve o conhecimento da costa Americana,\no qual registou depois no globo que\nconstruiu ao regressar á Europa e que tambem\nrepresentou no mappa, que existia no erario do\nrei de Portugal e ao qual allude Pigaffeta. Nesse\nglobo terraqueo de Behaim foram representados\na peninsula da Florida, o golfo do Mexico e\nas Antilhas, embora sem estas denominações.\nEstes trabalhos geographicos de Behaim confirmam\nque Dulmo estivera na America do\nNorte e estabelecem de um modo preciso que\nas terras achadas por elle eram a Florida, as\nAntilhas e o golfo do Mexico.</p>",
+    "<p>Em 1499 fez d. Manuel doação a João Fernandes\nLavrador da capitania da ilha ou ilhas\nque elle <i>descobrir ou achar novamente</i>. Não tendo\nmeios para custear a expedição, João Fernandes\nLavrador associou-se a Francisco Fernandes\ne João Gonçalves, escudeiros, naturaes dos Açores,\ne com tres negociantes inglezes de Bristol, os\nquaes, provavelmente, forneceram o capital preciso,\ne com elles obteve do rei Henrique VII\nda Inglaterra nova carta de doação das terras\nque descobrisse.</p>",
+    "<p>A expedição seguiu a sua rota e conseguiu\ndescobrir a terra avistada em 1452 por Diogo\nde Teive e seu filho João de Teive, á qual foi\ndada o nome de Terra do Lavrador, que era\no do seu novo descobridor e donatario.</p>",
+    "<p>Ora, João Fernandes Lavrador, quando organizou\na expedição, já sabia da existencia da\nterra que <i>ia achar</i> porque nella estivera com\nPedro de Barcellos de janeiro a abril de 1492,\ne o fim de sua expedição com os negociantes\nde Bristol não era outro senão tomar posse da\nterra anteriormente achada.</p>",
+    "<p>Portanto, ainda alguns mezes antes de Colombo,\nque só a 8 de agosto de 1492 partiu\npara as Antilhas, dois navegantes portuguezes,\nJoão Fernandes Lavrador e Pedro de Barcellos\nhaviam estado na America.</p>",
+    "<p>Assim, synthetizando esta série de provas de\nida e estada de navegantes portuguezes na America,\nanteriormente a Colombo, encontra-se o\nseguinte quadro chronologico registador dessas\nviagens e descobrimentos:</p>",
+    "<p>1436—Regista André Bianco nas suas cartas\ne no seu portulano as descobertas do Brazil\nou Antilia, Mar de Baga e Mar de Sargaços.</p>",
+    "<p>1447—Um navio parte do Porto e vae á\nGroelandia onde os marinheiros desembarcam.</p>",
+    "<p>1448—Regista André Bianco nas suas cartas\na existencia do Brazil á distancia precisa de\n1500 milhas comprehendidas entre as ilhas do\nCabo Verde e o Cabo de S. Roque.</p>",
+    "<p>1452—Diogo de Teive e seu filho João\ndescobrem a ilha das Flores e chegam á latitude\nda terra do Lavrador.</p>",
+    "<p>1472—Descobre João Vaz Corte Real a\nTerra de João Vaz, ou Terra Nova, ou Terra\ndos Bacalhaus, na America do Norte.</p>",
+    "<p>1473-1484—Affonso Sanches descobre as Antilhas.</p>",
+    "<p>1487—Viagem á America de Fernão Dulmo\ne João Affonso Estreito, acompanhados de Martim\nBehaim, que registou, depois, no globo terraqueo\nque construiu e no mappa do erario\nreal portuguez, a existencia da peninsula da\nFlorida, das Antilhas e do golfo do Mexico.</p>",
+    "<p>1492—Descoberta, entre 30 de Janeiro e 14\nde abril, da terra do Lavrador, por João Fernandes\nLavrador e Pedro de Barcellos.</p>",
+    "<p>Todas estas viagens, todos estes descobrimentos\nsão anteriores á primeira viagem de\nColombo, realizada a 8 de Agosto de 1492 e\nestabelecem a prioridade dos navegantes portuguezes\nno descobrimento da America.</p>",
+    "<p>A carta do dr. Jeronymo Montaro, ou Monetario,\nde Nuremberg, a d. João II, em 1493,\nquando ainda ignorava a primeira viagem de\nColombo ás Antilhas, aconselhando o monarcha\nlusitano a que demandasse a India pelo caminho\ndo occidente, confirma o conhecimento que\ntinham os portuguezes das terras americanas.</p>",
+    "<p>Ignorando, como Colombo (que até morrer\nsuppoz sempre que chegando ás Antilhas havia\nchegado á India) que as terras do occidente\nconstituiam um novo continente, formando a\nparte quarta do universo até então conhecido,\no dr. Montaro elogia na sua carta o saber dos\nmareantes portuguezes, usando das seguintes\nexpressões: «sabios que navegaram a <i>largura\ndo mar</i>, que tomaram o caminho dos Açores\npor quadrantes chilindricos e astrolabio e outros\nengenhos, onde <i>nem frio nem calma os anojara</i>\ne mais navegaram a <i>praia oriental</i> sob uma\ntemperança (temperatura) muito temperada do\nar e do mar.»</p>",
+    "<p>Nestas expressões—<i>navegaram a largura do\nmar, tomando o caminho dos Açores</i>—(que era\no ponto de partida dos navegantes que iam ao\nnovo continente) põe Montaro em evidencia as\nviagens dos portuguezes á America, muito embora\nignorasse que essa terra era o Novo Mundo.\nEmpregou a expressão <i>praia oriental</i> suppondo\nsempre que era a India cujo caminho pelo\noriente já havia sido descoberto, cinco annos\nantes, por Bartholomeu Dias, quando em 1487\ndobrara o cabo da Boa Esperança, indo em\nbusca do reino do Prestes João.</p>",
+    "<p>Não admira que o dr. Montaro estivesse nessa\nignorancia quando Colombo permanecia nella e\ninsistia em acreditar que a America era a Asia\ne que, atravez della, havia um caminho por\nagua, que abreviava a viagem pelo occidente\npara a India.</p>",
+    "<p>Esse caminho, que o audaz e astuto genovez\nembalde procurou até morrer, existia de\nfacto, mas, em vez de abreviar, alongava a\nviagem para a India. Esse caminho, que elle\nnunca conseguiu achar, descobriu-o ainda um\nportuguez, Fernão de Magalhães, quando, a soldo\nda Hespanha, mas com marinheiros portuguezes\ne com o cosmographo portuguez Ruy Faleiro,\ntranspoz o estreito a que ligou o seu\nnome, no extremo sul da America, e fez a\nprimeira viagem de circumnavegação, dando a\nvolta ao mundo e confirmando a doutrina da\nespheroicidade da terra.</p>",
+    "<p>De tudo o que fica exposto resulta, meus\nsenhores, de um modo indiscutivel, com uma veracidade\nesmagadora, que não foi Colombo quem\nteve a prioridade na descoberta da America e que\nessa grande gloria cabe de direito e de facto aos\ndestemidos e desinteressados navegantes portuguezes\ndo seculo XV, que á America foram e que\nna America estiveram muito antes do genovez.</p>",
+    "<p>Qual delles, qual desses ousados lusos, precursores\nde Colombo, foi o primeiro a pôr o pé no\nsolo americano?</p>",
+    "<p>Evidentemente, aquelle que, em 1435, ou antes,\nsegundo o registo de André Bianco, descobriu\no Brazil. Desse, infelizmente, a historia não guardou\no nome. Mas, daquelles que foram á parte\nnorte da America e que lá estiveram, dando-lhe\no seu nome, ha noticia; e o que firmou o direito\ná prioridade na descoberta foi evidentemente João\nVaz Corte Real que, em 1472, vinte annos antes de\nColombo, descobriu a <i>Terra Nova</i>, que os mappas,\nportulanos e manuscriptos da época designaram\npor essa denominação, pela de <i>Terra dos Bacalhaus</i>,\npela de <i>Terra de João Vaz</i> e ainda de <i>Terra dos\nCorte Reaes</i>, em homenagem ao grande navegante\nluso e a seus filhos, que á mesma terra foram,\nno mesmo ardor empenhados de engrandecerem\na sua patria.</p>",
+    "<p>Mas, vejamos agora quem era Colombo e o\nque fez elle, não para <i>descobrir</i>, mas para <i>chegar</i>\ná America e de uma parte della tomar posse official\npara a corôa de Hespanha.</p>",
+    "<p>Por uma ironia da sorte, Colombo, nascido em\nGenova em 1450, veio ao mundo dois annos depois\ndaquelle (1448) em que André Bianco registou\nno seu mappa a existencia do Brazil a 1.500\nmilhas das ilhas de Cabo Verde, tres annos depois\nque um navio portuguez foi á Groenlandia, e\napenas dois annos antes daquelle em que o navegante\nportuguez Diogo de Teive chegou á latitude\nda Terra do Lavrador, terra americana que João\nFernandes Lavrador e Pedro de Barcellos ainda\ndescobriram e della tomaram posse em 1492, mezes\nantes de Colombo chegar pela primeira vez\nás Antilhas.</p>",
+    "<p>Filho de uma familia de operarios, era Colombo\num tecelão, que apenas apprendera a ler\ne a escrever e que, até aos 23 annos de edade, se\nconservara sem fazer estudos universitarios, sem\nseguir a carreira maritima, sem nada saber de\ncosmographia nem de pilotagem. Indo para Savone,\nem 1470, ahi estabeleceu uma taverna e ahi se\nconservou durante dois annos. Não lhe sorrindo\na fortuna como taverneiro, foi, em 1473, para\nPortugal, e fixou-se na ilha da Madeira, onde abriu\numa casa de pasto, e onde casou com uma rapariga\nportugueza, filha de um tal Bartholomeu Perestrello,\nmareante, já então fallecido. Na Madeira\nnasceu-lhe o primeiro filho e na Madeira começou\nelle a apprender nautica nos documentos, instrumentos\ne mappas de Perestrello, que a sogra lhe\nforneceu. Mais tarde, ficou sabedor da exacta situação\ndas Antilhas pelos papeis de Affonso Sanches<span id=\"s1\"/><a href=\"#s2\">[1]</a>,\nque as descobriu, que em sua casa de pasto se\nhospedou e que ahi falleceu. Creio que ainda\nexiste na Madeira essa casa que Colombo habitou.\nÉ Bartholomeu de las Casas, o amigo e companheiro\nde Colombo numa das suas viagens, quem,\nna sua <i>Historia das Indias</i>, nos dá conta desse\nepisodio da vida do genovez em Portugal. Referindo-se\naos objectos de Perestrello, que a sogra\ndera a Colombo, diz: «eram instrumentos e escriptos\ne pinturas (cartas e mappas), convenientes\ná navegação, os quaes deu a sogra ao dito Colombo,\nque com a vista delles muito se alegrou.»\nE accrescenta: «<i>com estes se crê haver sido instigada\na sua natural inclinação</i>.»</p>",
+    "<p><span id=\"s2\"/><a href=\"#s1\"><span>[1]</span></a> Affonso Sanches descobriu as Antilhas de 1473\na 1484.</p>",
+    "<p>Quando Colombo chegou a Portugal já ahi\neram conhecidas as cartas hydrographicas planas\ninventadas pelo infante d. Henrique, e foi durante\na sua permanencia no reino que o portuguez\nFernando construiu a primeira bussola completa\ncom a rosa dos ventos e que a junta dos cosmographos\ndo rei aperfeiçou o astrolabio, assim como\nas taboas astronomicas applicadas á navegação.</p>",
+    "<p>Vivendo no meio de uma grande familia de\nnavegadores, sabios, como o testemunhou mais\ntarde o sabio dr. Montaro, de Nuremberg, conhecedor\ndas viagens e descobertas dos portuguezes,\né natural que Colombo, instigado pela mulher\ne pela sogra, fascinado pelos instrumentos e documentos\nque recebeu e por outros que manuseou\ne consultou depois, estimulado pelas audacias\nfelizes dos mareantes lusos, quizesse tentar\nfortuna pelo mar e procurasse obter a pratica da\nnavegação que de todo lhe faltava. Para isso conseguir,\nembarcou em navios portuguezes e com\npilotos portuguezes apprendeu a navegar.</p>",
+    "<p>É ainda Las Casas quem nol-o affirma, quando\ndiz, na sua já citada <i>Historia das Indias</i>: «resolveu\nter por experiencia o que então do mundo\npela de Ethiopia se andava e praticava pelo mar\ne assim navegou algumas vezes aquelle caminho\nem companhia de portuguezes, como pessoa já\nresidente e quasi natural de Portugal.»</p>",
+    "<p>Foi, portanto, em Portugal que Colombo apprendeu\na navegar e foi ainda em Portugal que teve\nconhecimento exacto de terras ao occidente, terras\nque, obcecado pelas theorias de Toscanelli,\nMarco Polo e outros geographos e cosmographos\nantigos, elle suppoz sempre que fossem asiaticas.</p>",
+    "<p>Foi então, depois de adquirida esta instrucção\ntheorica e pratica, ministrada pelos portuguezes,\nque o genovez affagou a idéa de descobrir o caminho\nda India pelo occidente, indo á terra onde\njá havia chegado Affonso Sanches.</p>",
+    "<p>Para conseguir os seus fins, procurou desde\nlogo fazer relações com d. João II, rei de Portugal,\no qual, longe de esconder delle as provas\nque possuia da existencia de terras ao occidente\ne ao sul, lh'as mostrou, como o proprio Colombo\nconfessa, indicando-lhe nos mappas a situação da\nTerra Nova ou de João Vaz e a do Brazil ou Terra\ndos Papagaios.</p>",
+    "<p>Ora, aconteceu, segundo informa Las Casas, que\num dia, «soprando fortes ventos do poente, o mar\ntrouxe ás costas das ilhas do Fayal e da Graciosa\nalguns troncos de pinheiros e ás da ilha das Flores\ndois cadaveres de caras mui largas e de feições differentes\ndas dos christãos.»</p>",
+    "<p>Guiado por estes indicios, e tendo conhecimento,\ncomo ainda informa Las Casas, da viagem do navio\nportuense que em 1447 tinha ido á Groelandia, da\nida de Diogo de Teive em 1452 á latitude da Terra\ndo Lavrador, das viagens de Vicente Dias, de Antonio\nTeive e de Affonso Sanches, de 1473 a 1484,\nda concessão a Fernão Domingues do Arco, em 1484,\ne das viagens de João Vaz Côrte Real e seus filhos,\ncomeçadas em 1472, resolveu Colombo, certo da\nexistencia de terras ao occidente, procurar um principe\nchristão que o ajudasse e protegesse na empresa\ndo descobrimento da India pelo poente.</p>",
+    "<p>Foi então a Castella offerecer os seus serviços\ná corôa hespanhola.</p>",
+    "<p>Diz Las Casas que, guiado pelas informações\nque possuia, «<i>Colombo tinha a certeza que havia\nde descobrir terras e gentes nellas, como si nellas\npessoalmente tivesse estado</i>.»</p>",
+    "<p>E foi isso, provavelmente, o que Colombo,\nmunido de copias dos mappas que viu em Portugal,\ne conhecedor das viagens e das doações\nalli feitas, affirmou aos reis de Castella, assegurando-lhes,\nnão que ia achar ou descobrir, mas\ntomar posse para a Hespanha de terras anteriormente\ndescobertas pelos portuguezes, dessas Antilhas\nque Affonso Sanches descobrira, cuja situação\nos seus mappas e papeis lhe revelaram.</p>",
+    "<p>Tal offerta elle não podia fazel-a ao rei de\nPortugal, porque tinha a certeza de que seria\nrecusada. Que poderia elle offerecer á corôa\nportugueza, que esta já não conhecesse?</p>",
+    "<p>Accresce que, achando-se individado e sendo\nperseguido pelos credores, elle sentia necessidade\nurgente de sahir de Portugal e procurar no estrangeiro\nos meios de solver os seus compromissos.</p>",
+    "<p>Eis ahi as razões pelas quaes deixou Portugal\ne foi á Hespanha, não no nobre intuito de descobrir\nterras e de praticar feitos que lhe dessem\nrenome, mas no de ganhar dinheiro.</p>",
+    "<p>Os que, como Humbolt, affirmam que Colombo\nfoi, <i>por inveja</i>, maltratado em Portugal e,\npor isso, de lá sahiu, fugindo, faltam á verdade.</p>",
+    "<p>Inveja de que? Que feitos, que emprehendimentos,\nque descobertas havia elle feito, quando\ndeixou o reino portuguez, onde tudo foi apprender,\npara que delle alli tivessem inveja?\nInveja poderia elle ter, e certamente tinha, daquelles\nque, arriscando a vida e a fortuna, já\nhaviam dilatado o mundo, quando elle nada tinha\nfeito até então.</p>",
+    "<p>Mas, é elle proprio quem desmente os que affirmam\nque foi a inveja que o fez sahir de Portugal,\nquando, em uma carta ao rei de Castella,\ndiz: «fui aportar a Portugal cujo rei entendia de\ndescobrimentos mais do que nenhum outro.» E,\nem outra carta, accrescenta: «o grande coração\ndos principes de Portugal que ha tanto tempo\nproseguem na empresa de Guiné e tambem na\nde Africa onde gastaram metade da gente do\nreino...»</p>",
+    "<p>Não teria elle feito taes elogios aos reis portuguezes\nse, <i>por inveja</i>, tivesse sido maltratado em\nPortugal. Que a causa principal da sua precipitada\nsahida de Portugal foram as dividas,\ndeprehende-se claramente dos seguintes trechos da\namistosa e protectora carta que d. João II, em\n1488, lhe dirigiu: «E porque por ventura tereis\nalgum receio das nossas justiças <i>por razão de\nalgumas cousas a que sejaes obrigado</i>, nós por esta\ncarta vos asseguramos pela vinda, estada e tornada,\nque não sejaes preso, retido, accusado, citado\nnem demandado por nenhuma cousa ou seja\ncivil ou criminal de qualquer penalidade. E por\nella mesmo mandamos as nossas justiças que a\ncumpram assim.»</p>",
+    "<p>Eis ahi como cáe por terra a invencionice da\ninveja e como fica patente que as dividas foram a\ncausa principal da fuga do genovez.</p>",
+    "<p>Munido dessa generosa carta de D. João II,\nque é um salvo conducto, Colombo volta a Portugal\ne vae então offerecer ao rei os seus serviços\nna empresa dos descobrimentos e o rei os acceita,\nnão para aproveitar-se delles, mas para reter\nColombo junto a si, evitando que, por meio delle,\nCastella se apropriasse de terras que a Portugal\njá pertenciam.</p>",
+    "<p>Mas, o astuto genovez, nem pelo facto de\nficar ao serviço do rei de Portugal, deixa de conservar-se\nao serviço da Hespanha de cujo thesouro\nhavia recebido 14.000 maravedis<span id=\"s3\"/><a href=\"#s4\">[2]</a> em\n1487, mais 3.000 pouco depois e ainda 3.000\nem junho de 1488, isto é, mezes depois de receber\na carta de d. João II que lhe dava o salvo\nconducto para voltar ao reino!!...</p>",
+    "<p><span id=\"s4\"/><a href=\"#s3\"><span>[2]</span></a> O maravedi valia cerca de 25 réis fortes.</p>",
+    "<p>Eis ahi patente a dualidade ambiciosa de Colombo,\nque fica ao serviço de Portugal e ao da\nHespanha, simultaneamente, explorando a ambos\nsem escrupulos!...</p>",
+    "<p>Essa dualidade elle a revelou ainda no proprio\nnome, pois assignava-se <i>Colon</i> na Hespanha e\n<i>Colombo</i> na Italia e em Portugal!!!...</p>",
+    "<p>Ao fim de quatro annos dessa dupla exploração,\nconsegue Colombo assignar um tratado\ncom a corôa de Hespanha, obtendo della as\ntres caravelas de que carecia para ir á India\npelo occidente e <i>achar</i> terras que já tinham\nsido achadas pelos navegantes portuguezes. Por\nesse tratado, elle obteve as seguintes vantagens:\n«o grau de cavalleiro da espada dourada, os\ncargos de almirante mór do mar oceano, de\nvice-rei e governador perpetuo das terras que\ndescobrisse, a decima de todas as rendas, e o\ndireito de poder concorrer com o oitavo das\ndespesas de todas as frotas, recebendo o oitavo\ndos lucros.»</p>",
+    "<p>Que contraste resalta do procedimento deste\naventureiro com o dos navegantes portuguezes\nque, antes delle, haviam ido á America,—como\nos Corte Reaes, Fernão Dulmo e Lavrador—que\narmavam as caravelas á sua custa, que,\nnisso consumiam as suas fortunas e se individavam,\nvindo, ao depois, offerecer ao seu rei e\nao seu paiz as terras achadas, sem pedir favor\nnem retribuição alguma!</p>",
+    "<p>Havia no tratado entre Colombo e os reis de\nCastella uma clausula pela qual fora estipulado\nque 10.000 maravedis seriam dados pela corôa e\nde alviçaras ao marinheiro da frota columbina\nque primeiro avistasse e annunciasse terra ao\ncommandante. Esse marinheiro foi Rodrigo de\nTriana. Mas quando elle, do cesto da gavea,\nenthusiasmado apontou para o horizonte onde\napparecia o relevo da terra desejada e, alegremente,\na annunciou a Colombo, este declarou\nlogo que, na noite anterior, já havia visto uma\n<i>luz</i> e, estabelecendo com essa <i>luz</i> a prioridade,\napossou-se da gratificação que ao seu subordinado\ncompetia!</p>",
+    "<p>Os que pela rama estudaram a vida deste\naventureiro audaz exaltam a sua caridade christã,\nesquecendo: que, na sua primeira viagem ás Antilhas,\nnem padre elle levou na frota para chamar\no gentio ao gremio da egreja; que, ao chegar\nao golfo de Samaná, fez logo correr sangue,\natacando os indigenas nús e quasi desarmados;\nque, não podendo enviar aos reis de Castella as\npromettidas e almejadas riquezas em especiarias,\npedras e metaes preciosos, mandou navios carregados\nde escravos para serem vendidos e com o\npreço obtido pagar-se a despesa da viagem; que,\nde 1493 a 1496, governando a Hespaniola, que é\no Haiti de hoje, exterminou barbaramente a terça\nparte da população; que, quando mandou Pedro\nMargarite reconhecer a ilha de Cuba, deu-lhe\nordem para mutilar os indigenas que lá encontrasse;\nque, finalmente, quando ordenou a Hojeda\n(um dos pretensos descobridores do Brazil) que\nfosse prender o cacique Cahonaboa, deu-lhe instrucções\npara que o fizesse á traição, attrahindo-o\ncom presentes, illudindo-o com fingida amizade e\napoderando-se delle em seguida!!...</p>",
+    "<p>Eis ahi o quilate da caridade christã de Colombo.</p>",
+    "<p>Parece que a cavalheiresca Hespanha, a despeito\nde Colombo a ter enriquecido, sempre suspeitou\ndesse <i>descobridor</i>, que a seu soldo trazia,\npois, logo após a sua segunda viagem á America,\nperseguiu-o tenazmente, submettendo-o a um tribunal\ne, quando elle regressou da terceira, após dois\nmezes de prisão em calabouço, mandou que viesse\na bordo preso a uma grilheta, como se fosse um\nbandido!</p>",
+    "<p>Morto em 1506, ignorando sempre que a terra\nque alcançara para a Hespanha era a America,\npois viveu sempre convicto de que era a Asia,\nnem depois de morto conseguiu descansar, pois\nos seus ossos andaram em viagens continuas de\nValladolid, onde primeiro foi sepultado, para Sevilha,\ndepois para o Haiti, depois para Cuba\ne, finalmente, de Cuba, de novo, para a Hespanha,\nonde actualmente param.</p>",
+    "<p>E sendo genovez, a Italia, que aliás lhe ergueu\numa estatua, não reclamou jamais as suas\natormentadas cinzas, talvez por desconfiar da authenticidade\ndesse pretenso filho cuja nacionalidade\né ainda hoje discutida.<span id=\"s5\"/><a href=\"#s6\">[3]</a></p>",
+    "<p><span id=\"s6\"/><a href=\"#s5\"><span>[3]</span></a> Vide <i>Nota A</i> no fim da conferencia.</p>",
+    "<p>Eis ahi senhores, quem foi Colombo, e como\nfoi que elle deu á Hespanha terras dessa America\nque os portuguezes haviam descoberto.</p>",
+    "<p>Conhecidos os factos que venho de narrar,\nposso dizer agora, sem receio de contestação séria,\nque Colombo não descobriu a America, porque,\n15 annos, pelo menos, antes delle nascer, já a\nAmerica havia sido descoberta pelos navegantes\nlusos do primeiro terço do seculo XV.</p>",
+    "<p>Como nota elucidativa e de importancia historica,\ncumpre-me accrescentar que, quando Colombo\nregressou da sua primeira viagem ás Antilhas\ne communicou a sua descoberta ao rei de\nPortugal, d. João II, logo este monarcha protestou\nenergicamente, dizendo-lhe: «Que aquella conquista\nlhe pertencia e que suas eram as terras\naonde elle chegára.»</p>",
+    "<p>A este protesto do rei portuguez, respondeu\nColombo hypocritamente, «que o não sabia e que\nos reis de Castella apenas lhe haviam ordenado\nque não fosse á Guiné nem á Mina.»</p>",
+    "<p>Ao que retrucou d. João II: «Que tinha a\ncerteza que nisso não haveria mistér de terceiros».</p>",
+    "<p>Este dialogo, extrahido do diario da primeira\nviagem de Colombo, por elle proprio escripto,\nmostra que o usurpador da gloria alheia esquivava-se\ná responsabilidade directa do delicto por\nelle commettido, sciente e conscientemente, e que\natirava essa responsabilidade para os hombros\ndos reis de Castella, como se fossem estes que\ntivessem ido ás Antilhas ou que o tivessem induzido\na ir até lá!...</p>",
+    "<p>Mas, deixemos Colombo e vejamos agora\ncomo foi descoberta esta parte do continente\namericano que se chama o Brazil.</p>",
+    "<p>Desde o começo desta conferencia, vos disse\nque não foi Pedro Alvares Cabral quem descobriu\no Brazil, pois o Brazil já estava designado e marcado\nnos mappas que a corôa portugueza possuia\ndesde 1436, fixando André Bianco, desde 1448,\na sua distancia das ilhas de Cabo Verde em 1500\nmilhas.</p>",
+    "<p>Nesse mappa de 1448, que André Bianco\ntraçou em Londres, <i>depois de haver passado por\nPortugal</i>, estava o Brazil representado ao sul das\nilhas dos Hermanos do archipelago de Cabo\nVerde, ilhas que têm hoje a denominação de\nBrava e do Fogo. Na parte referente ao Brazil\ne correspondente ao Cabo de S. Roque, havia no\nmappa esta legenda: <i>Ixola otincticha xe longa a\nponente 1500 mia</i>, cuja traducção é esta: «Ilha\nauthentica (ou Antilia) 1500 milhas ao poente.»</p>",
+    "<p>Ora, o cabo de S. Roque, como todos sabem,\ndista exactamente 1520 milhas das ilhas de Cabo\nVerde.</p>",
+    "<p>Estes dois documentos bastam para deixar\npatente que, quando, em 1500, Pedro Alvares\nCabral aportou a Porto Seguro da costa brazileira,\nfazia, no minimo, 65 annos que essa parte da\nAmerica tinha sido descoberta.</p>",
+    "<p>Foram ainda navegantes portuguezes que a\ndescobriram e até o testamento de João Ramalho,\nescripto nas notas do tabellião Lourenço\nVaz, na villa de S. Paulo, em 3 de maio de\n1580, segundo o testemunho do frei Gaspar da\nMadre de Deus, que delle teve uma copia, o\nprova, pois, ahi, Ramalho, na presença do dito\ntabellião, do juiz ordinario Pedro Dias e de\nquatro testemunhas, declarou que estava no Brazil\nha 90 annos, isto é, desde 1490, dois annos antes\nda ida de Colombo ás Antilhas e dez annos antes\nda chegada de Cabral a Porto Seguro.</p>",
+    "<p>Prova-o ainda o tratado de Tordesillas, assignado\nem 1494 entre Portugal e a Hespanha, o\nqual, marcando para limites entre os dois reinos\numa linha divisoria, do polo artico ao antarctico,\ndistante 370 leguas das ilhas de Cabo Verde,\nabrangia na parte portugueza o Brazil, cujos limites\nforam traçados por esse meridiano.</p>",
+    "<p>O mappa de Cantino, de 1502, regista essa\nlinha divisoria e inclue, de accordo com o tratado,\nna parte portugueza, não só o Brazil como\na Terra Nova ou de João Vaz e a Groelandia,\nassignalando tudo o que ficava á direita da linha\ndivisoria com a bandeira portugueza e a parte\ná esquerda com a de Castella, com a seguinte\nlegenda:—«Este é o marco dantre Castella e\nPortugal.»</p>",
+    "<p>O açoriano Fructuoso, tratando de João Vaz\nCôrte Real, diz que elle «descobriu algumas partes\ndo Poente e do Brazil», devendo, portanto, esta\nultima descoberta ser anterior a 1500, pois João\nVaz falleceu em 1496.</p>",
+    "<p>Por um manuscripto de frei Diogo das Chagas,\ncitado por Drumond nos seus <i>Annaes da Ilha\nTerceira</i>, sabe-se que, antes de 1496, tambem\no navegante João Coelho veio ao Brazil.</p>",
+    "<p>Em 1514, Estevam Fróes confirma este asserto,\nnuma carta ao rei de Portugal, na qual lhe\ndiz: «alegravamos que vossa alteza possuia esta\nterra ha vinte annos e mais (portanto, desde\nantes de 1494), e que já João Coelho... viera\nter por onde nós outros vinhamos a descobrir\ne que vossa alteza estava em posse destas terras\npor muitos tempos.»</p>",
+    "<p>O proprio Vasco da Gama, na sua primeira\nviagem á India, em 1497, passou proximo do\nBrazil, tendo signaes de terra em 22 de agosto,\nisto é, 19 dias depois que sahiu de Cabo Verde,\ncomo se verifica no Roteiro dessa sua viagem.</p>",
+    "<p>No seu <i>Esmeraldo de situ orbis</i> refere Duarte\nPacheco, o celebre cosmographo, <i>que em 1498 estivera\nno Brazil</i>, provavelmente, como suppõe plausivelmente\no sr. Faustino da Fonseca, no intuito de\nverificar, por ordem da corôa portugueza, os\nlimites determinados pela linha divisoria do tratado\nde Tordesillas.</p>",
+    "<p>Mestre João, physico mór de d. Manoel, e\ncosmographo da frota de Cabral, que na sua\ninteressante carta ao rei, escripta de Porto Seguro,\nregista o Cruzeiro do Sul e marca para o\nBrazil a latitude de 17 graus, diz, entre outras\ncousas interessantes, referindo-se á terra brazileira,\nque a terra onde chegara, <i>já se achava traçada\nno mappa-mundi de Pedro Vaz da Cunha Bisagudo</i>,\naffirmando-o categoricamente na seguinte passagem\nda carta: «quanto, senhor, ao sitio desta terra,\nmande vossa alteza trazer um mappa-mundi, que\ntem Pedro Vaz Bisagudo, e por ahi poderá ver\nvossa alteza o sitio desta terra, ainda que aquelle\nmappa-mundi não certifica si esta terra é habitada\nou não: é mappa-mundi antigo e ahi achará\nvossa alteza escripta tambem a Mina...»</p>",
+    "<p>Portanto, o proprio cosmographo da frota de\nCabral sabia, desde antes da viagem de 1500,\nque havia terra nesse rumo de sudoeste que a\nfrota cabralina seguiu, como o sabia tambem\nDuarte Pacheco, o qual já nessa terra tinha\nestado em 1498.</p>",
+    "<p>Tudo isto vem provar que, se Cabral não\ndescobriu o Brazil, tambem o não descobriram\nos pretensos descobridores Vicente Yanez Pinzon,\nDiogo de Lepe e Alonso Hojeda, aventureiros,\nque só chegaram á costa americana em 1499,\nnão podendo tomar posse da terra brazileira\nporque o tratado de Tordesillas de 1494 não\nconsentia em tal. As proprias instrucções que\no rei de Castella lhes deu em 1499, determinavam\n«que não tocassem nas terras de Portugal».</p>",
+    "<p>Elles estiveram, de facto, em terras do Brazil,\nantes de Cabral, mas a descoberta dessas terras\nnão lhes pertence.</p>",
+    "<p>Não foram, pois, Cabral, nem Pinzon, nem\nLepe, nem Hojeda, os descobridores do Brazil,\npodendo-se, porém, assegurar que essa gloria\ncabe incontestavelmente a navegantes portuguezes\ndo seculo XV, embora seja difficil determinar\nqual foi desses intrepidos argonautas o primeiro\nque pisou o solo brazileiro.</p>",
+    "<p>Á vista das cartas e portulanos de André\nBianco, de 1436 e de 1448, pode-se affirmar\nque essa descoberta foi feita, como já disse,\nem 1435, ou antes.</p>",
+    "<p>Vejamos, agora, como Cabral aportou a esta\nterra e della tomou posse official para a corôa\nde Portugal.</p>",
+    "<p>O fim ostensivo, o fim apparente da expedição\nde Cabral era ir á India. O fim real,\no fim verdadeiro era ir, primeiro, ao Brazil,\ndelle tomar posse official, e, em seguida, fazer\nrumo para o Cabo da Boa Esperança, em demanda\nda India.</p>",
+    "<p>Como já referi, a corôa portugueza, anteriormente\ná viagem de Cabral, havia enviado\nao Brazil Duarte Pacheco, eminente cosmographo,\nque tambem veio na frota cabralina. O\nautor do <i>Esmeraldo de situ orbis</i> aqui estivera,\npois, em 1498, para verificar os limites da linha\ndivisoria do tratado de Tordesillas, que, na parte\nportugueza, abrangia as terras dos Corte Reaes,\na Groelandia e o Brazil, mas deste não havia\ntomado posse official.</p>",
+    "<p>Tornava-se, pois, indispensavel a Portugal\nreconhecer e tomar posse, sem demora, dessa\nterra e, assim, guiando-se pelas informações\nde Duarte Pacheco e do proprio Vasco da\nGama, bem como pelas de outros seus navegantes,\nque haviam aportado á Terra dos Papagaios,\naproveitava a expedição á India para,\nde passagem, tomar posse official do Brazil.\nO Brasil era, portanto, um ponto de escala da\nviagem de Cabral á India, mas um ponto de\nescala forçado e já conhecido, pois sabia tambem\na corôa portugueza, pelos mappas e portulanos\nde Bianco, que essa «Ilha authentica\nou Antilia» ficava a 1500 milhas de distancia\ndas ilhas Brava e do Fogo, do archipelago\nde Cabo Verde.</p>",
+    "<p>Era a frota de Cabral composta de 13 naus,\numa das quaes com mantimentos, e nellas embarcaram\n1.200 homens, entre os quaes o capitão-mór\nPedro Alvares Cabral, que commandava\na nau capitanea, os capitães das outras naus\nSancho de Toar, Simão de Miranda de Azevedo,\nAyres Gomes da Silva, Nicolau Coelho, Bartholomeu\nDias (o descobridor do Cabo da Boa\nEsperança), Diogo Dias, Gaspar de Lemos,\nLuiz Pires, Simão de Pina, Pedro de Atayde\nInferno, Vasco de Atayde e Nuno Leitão da\nCunha.</p>",
+    "<p>Iam tambem na frota: Duarte Pacheco, autor\ndo <i>Esmeraldo de situ orbis</i>, Mestre João, physico\nmór do rei, que ia como cosmographo, o escrivão\nPero Vaz Caminha, diversos frades, entre os quaes\nfrei Henrique de Coimbra, os pilotos Affonso\nLopes, Pedro Escolar e outros que Vasco da\nGama trouxera da India, diversos indios, um\ngrumete negro da Guiné, alguns interpretes e\nvarios degredados.</p>",
+    "<p>Iam os navios de Cabral apparelhados e\nmunidos do necessario para anno e meio de\nviagem, bem providos de artilheria, de munições\nde bocca, de armas brancas, como espadas\ne lanças, e, em cada nau, havia uma botica.\nPara o commercio, levavam as caravelas, velludos,\nsetins, damascos, pannos de lã, coral,\ncobre, vermelhão, mercurio e ambar. Além\ndisso, levavam os padres comsigo um orgão e\nalfaias de prata.</p>",
+    "<p>Era, evidentemente, a maior, a melhor apparelhada\ne a mais garrida frota que partia da\nEuropa.</p>",
+    "<p>Em 15 de fevereiro de 1500 recebeu Cabral\na carta de capitão mór e dos poderes de que\nia revestido. Com essa carta foi-lhe dado o regimento\npelo qual se devia guiar na viagem e,\nnesse regimento, que, na parte relativa ao rumo,\nfôra organizado por Vasco da Gama, estava\ntraçada a rota que devia seguir.</p>",
+    "<p>Nesse documento minucioso, recommendava-se\nao capitão mór que «se afastasse da costa da Africa\npara encurtar a via e que, ao partir da ilha de Santiago\nem Cabo Verde, deviam os navios fazer o seu\ncaminho pelo sul, <i>bordejando pelas bandas do sudoeste</i>...\ne, depois, na volta do mar, até metterem o\nCabo da Boa Esperança, em leste franco.»</p>",
+    "<p>O regimento não fala claramente em aportar á\nTerra dos Papagaios, mas estipula que, ao deixar\nCabo Verde, «fáça a frota caminho pelo sul, bordejando\npelas bandas de sudoeste» e sendo a missão\nsecreta de Cabral tomar posse official dessa terra e\ndevendo elle de ter necessidade de arribar a uma\nterra qualquer, antes da chegada ao Cabo ou á\nIndia, para abastecer a frota de agua e lenha e dar\ndescanso á marinhagem, a terra do Brazil estava\nnaturalmente indicada para tal fim. Accresce que,\nna frota, ia Duarte Pacheco que, tendo já estado no\nBrazil, saberia guiar Cabral com segurança a esse\nponto de escala forçada da gran viagem, de antemão\nindicada pelo Gama.</p>",
+    "<p>A rota traçada nas linhas e entrelinhas do regimento\nera, pois: seguir a frota de Lisboa á ilha de\nSantiago, de Cabo Verde, dahi seguir pelo sul, bordejando\npelo sudoeste, até alcançar a costa da Terra\ndos Papagaios, dahi zarpar para o Cabo, dobral-o e\nseguir para a India.</p>",
+    "<p>Esse rumo inda é o mesmo que hoje seguem\nos navios que vêm de Lisboa ao Brazil. Prompta a\nfrota de Cabral, partiu ella do Tejo aos 9 de março\nde 1500, acompanhando-a o rei d. Manuel até fora\nda barra. Cinco dias depois, a 14 de março, passa\na frota pelas Canarias onde encontra calmaria e\nonde permanece um dia; a 22, chega a Cabo Verde\ne, exactamente um mez depois, a 22 de abril, avista\na terra brazileira, gastando, de Lisboa a Porto Seguro,\n43 dias.<span id=\"s7\"/><a href=\"#s8\">[4]</a></p>",
+    "<p><span id=\"s8\"/><a href=\"#s7\"><span>[4]</span></a> Vide <i>Nota C</i> no fim da Conferencia</p>",
+    "<p>Dos historiadores que consultei, e não poucos\nforam, sobre a viagem de Cabral ao Brazil, attribuem\nuns ao <i>acaso</i> esse feito, dizem outros que a\nfrota fôra impellida para a nossa costa por um\n<i>forte temporal</i>, que a apanhou.</p>",
+    "<p>Nenhum delles porém, explica em que altura a\nfrota foi apanhada pelo temporal nem quanto tempo\neste durou.</p>",
+    "<p>Ora, contra esse <i>forte temporal</i> protestam energicamente\nos dois melhores documentos que possuimos\nda viagem de Cabral: as cartas que Mestre\nJoão, o cosmographo da frota, e Vaz Caminha, o\nescrivão, enviaram ao rei d. Manuel, de Porto Seguro,\npela nau que dahi partiu a 1.º de maio, de\nregresso a Lisboa, para dar conta do feito ao monarcha.</p>",
+    "<p>Nem o cosmographo nem Caminha falam de\ntal temporal, pelo contrario, o que dizem é que,\ndurante a viagem, houve calmaria e que por causa\ndella perdeu a frota um dia em frente ás Canarias.\nTemporal soffreu a frota, mas depois que deixou o\nBrazil e se fez vella para o Cabo, onde falleceu o\nseu descobridor Bartholomeu Dias.</p>",
+    "<p>Não houve, pois, temporal na travessia até ao\nBrazil, nem o acaso interveio na chegada da frota\ncabralina a esta terra. O rumo a seguir tinha-lhe\nsido traçado; além disso, já nessa época tinham\nos portuguezes perfeito conhecimento das correntes\nmaritimas e dos ventos geraes e sabiam aproveital-os\nde accôrdo com as rotas a seguir. O duplo fim de\nCabral, tomando o rumo seguido e aportando ao\nBrazil, éra, como já o disse, abastecer-se de lenha e\nagua, dando descanso á marinhagem e tomar posse\nofficial da Terra dos Papagaios para a corôa portugueza.</p>",
+    "<p>O <i>acaso</i> e o <i>temporal</i> têm, portanto, de ser banidos\ndos livros que se occupam do descobrimento\nda terra de Vera Cruz.</p>",
+    "<p>O primeiro e grande historiador que o Brazil\nteve, ainda hoje o mais sincero e veridico, é Pero\nVaz Caminha, o modesto escrivão, que narrou ao\nrei d. Manoel, numa commovente e encantadora\ncarta, onde a minucia corre parelhas com a simplicidade,\na historia da travessia, da chegada e da\npermanencia de Cabral na terra brazileira.</p>",
+    "<p>Nessa longa missiva, escripta de Porto Seguro e\ndatada de 1.º de maio de 1500, o consciencioso\nhistoriador dá conta ao seu rei e senhor de\ntodas as peripecias da viagem, desde a partida\nde Lisboa até ao Brazil e ainda de tudo o que\nse passou durante os 12 dias em que a frota\nficou ancorada em frente á costa brazileira. Persuadido\nde que o que mais interessaria a D.\nManuel era o conhecimento exacto da terra reconhecida,\nda gente que a habitava, dos seus\ncostumes e indole, das riquezas que possuia e\nda facilidade que poderia offerecer á colonização,\nnão poupou minucias para pôr o rei ao\ncorrente do que vira e do que lhe poderia ser\nproveitoso.</p>",
+    "<p>É assim que elle descreveu com enthusiasmo\ne cores vivas o esplendor da natureza brazileira,\na frescura, abundancia e potabilidade das\nnossas aguas, a brandura do clima, a belleza\ndo nosso céo, onde rutilava o cruzeiro, referindo-se\ncom interesse e insistencia á indole pacifica\ndos nossos indigenas, aos seus habitos e\ncostumes, á belleza das suas formas, á sua completa\ninnocencia, deprehendida da sua completa\nnudez, e á facilidade com que acceitavam a cathechese,\nparecendo-lhe empresa de pequeno esforço\nfazel-os christãos, chamando-os ao gremio\nda egreja. Tratando dos productos naturaes, descreveu\na fauna e a flora que encontrou, accentuando\nque os incolas, haviam dado demonstrações\nevidentes aos da frota de que em terra\nhavia ouro, prata e papagaios.</p>",
+    "<p>Descrevendo o que fizeram os indigenas, que\nacudiram á praia, quando das naus partiram\nas primeiras almadias para o transporte de agua,\ndiz que «os indios logo trouxeram cabaças e\ntomavam alguns barris que nós levavamos, enchiam-os\nde agua e traziam-os aos bateis».</p>",
+    "<p>Este trecho da carta de Caminha prova que\na frota cabralina começou logo por fazer aguada\ne prova tambem que os indigenas vinham offerecer\nagua aos homens brancos, como se já\nestivessem habituados a praticar esse serviço, repetindo\nactos praticados anteriormente; o que\ndemonstra que não era a primeira vez que viam\nhomens brancos e naus.</p>",
+    "<p>A facilidade com que alguns dos naturaes\nse deixaram capturar e levar a bordo da nau\ncapitanea, alli permanecendo e dormindo tranquilamente\ndurante uma noite, como narra\nCaminha, prova ainda que os nossos indigenas\njá estavam familiarizados com os europeus, que\njá os conheciam, que conheciam os seus habitos\ne costumes, que delles não tinham receio.</p>",
+    "<p>E isso é ainda uma prova indirecta de que\nos portuguezes já haviam estado no Brazil antes\nde Cabral aqui chegar. E, de facto, cá estiveram,\nporque já aqui estava João Ramalho,\nque havia chegado 10 annos antes e que tanto\nfacilitou a missão de Martim Affonso, quando\neste aportou á antiga capitania de S. Vicente.</p>",
+    "<p>Ao primeiro monte que avistou deu Cabral\no nome de Monte Paschoal, á terra o nome de\nVera Cruz, porque no céo rutilava o cruzeiro,\ne ao porto, onde definitivamente fundeou, o de\nPorto Seguro. Chegou o domingo de paschoela,\ne, narra Caminha, que o capitão mór deliberou\nouvir missa e sermão em um ilhéo de Porto\nSeguro. Logo alli se armou o altar e frei Henrique\nde Coimbra officiou, cercado de todos os\npadres da frota. Foi essa a primeira missa, de\nque temos noticia exacta e circumstanciada, dita\nno Brazil, que forneceu assumpto para um dos\nmais bellos e suggestivos quadros de Victor\nMeirelles. Terminada a missa, frei Henrique\nsubiu a uma cadeira alta, que lhe serviu de\npulpito e dahi prégou, fazendo a historia do\nEvangelho, descrevendo a travessia e pondo a\nterra reconhecida por Cabral sob a protecção da\nCruz. Á missa e ao sermão assistiram os naturaes\nque ao ilhéo acudiram e que ao depois,\nfolgaram, fraternizando com os tripulantes da\nfrota. Na nau capitanea discutiu-se depois se\nconviria tomar dois indigenas para envial-os ao\nreino, ou se seria preferivel deixar entre elles\nalguns degredados, sendo por grande maioria,\nadoptado de preferencia este ultimo alvitre, pois\nos degredados, ficando alli, apprenderiam a lingua\ndos naturaes e poderiam servir de interpretes,\nquando o rei mandasse nova frota ao Brazil\npara o colonizar; accresce que era do plano de\nCabral, como foi mais tarde do de Martim Affonso,\nnão hostilizar os indigenas, não lhes incutir\ndesconfiança alguma, tratando-os com carinho\ne brandura, sem os violentar jámais, para\nassim não sahir dos preceitos da caridade christã\ne tel-os sempre como alliados. Para os ir habituando\ná vida com os brancos, que deviam\nficar definitivamente com elles, foram logo enviados\ná praia e ahi deixados dois degredados,\nque deviam passar a noite com os naturaes;\nmas estes, sem os molestar, coagiram-nos a voltar\nás naus. Quando os da frota ergueram\nnum ponto elevado da costa, dominando o mar,\na primeira cruz, que ficou em terra brazileira\ne que confirmou o nome de Vera Cruz, que Cabral\nlhe havia dado, os indigenas auxiliaram depois á\nabastecer as naus de lenha e de agua. E quando\na maruja beijou a cruz erguida, os indios tambem\na beijaram, pondo-se de joelhos, gestos que levaram\nCaminha a affirmar «que era gente de\ntal innocencia que, se os intendessemos e elles\na nós, seriam logo christãos, porque, segundo\nparece, não têm nenhuma crença». E accrescenta,\nlogo depois, na sua luminosa carta ao rei: «se\nos degredados, que hão de ficar, aprenderem\nbem a sua fala, não duvido, <i>segundo a santa\ntenção de vossa alteza</i>, fazerem-se christãos e crerem\na nossa santa fé á qual praza Nosso Senhor\nque os traga, porque decerto esta gente\né boa e imprimir-se-á ligeiramente nelles qualquer\ncunho que lhe quizerem dar... e, portanto\nv. alteza, pois tanto deseja accrescentar na santa\nfé catholica, deve entender na sua salvação, e\nprazerá a Deus que com pouco trabalho será\nassim.»</p>",
+    "<p>Prova este trecho de carta do escrivão da\nfrota que elle conhecia a tenção do rei, que\nsabia que o seu intento era chamar os naturaes\ndas terras, por onde passasse a frota, ao\ngremio da egreja e que, ao contrario do que\nfizeram Colombo, Pinzon, Hojeda, Lepe e outros,\nera do seu programma assegurar a posse da terra\nreconhecida, conquistando os naturaes pela brandura\ne carinho, incutindo-lhes a fé christã.</p>",
+    "<p>No dia primeiro de maio de 1500, vespera da\npartida de Cabral para o Cabo, nova missa foi\ndita por frei Henrique de Coimbra, não mais\nno ilhéu em que disséra a primeira, mas junto\ná cruz erguida em terra e á qual foi pregado o\nescudo das armas de Portugal.</p>",
+    "<p>Ainda a essa missa assistiram os indigenas,\nimitando todos os gestos que viram fazer aos\nportuguezes e, depois do sermão, frei Henrique\nlançou ao pescoço de todos os que alli estavam,\npequenos crucifixos de metal, que elles\nbeijaram com satisfação e receberam com visivel\nempenho.</p>",
+    "<p>Em seguida, foram-se os mareantes para as\nnaus, deixando em terra dois degredados e no\ndia immediato, 2 de maio, a frota fez-se de\nvéla para o Cabo da Boa Esperança, tendo regressado\nao reino uma das caravelas, capitaneada\npor Gaspar de Lemos, para levar ao rei a noticia\ndo reconhecimento officialmente feito da terra do\nBrazil e da sua posse para a corôa portugueza.</p>",
+    "<p>A essa terra, que era conhecida pelo nome\nde Terra dos Papagaios e que Cabral denominou\nVera Cruz, poz d. Manoel, em 1502, o\nnome de Santa Cruz, que foi posteriormente\nsubstituido pelo de Brazil, devido ao grande\ncommercio do pau brazil que ella produzia.</p>",
+    "<p>Dando conta, em carta, ao rei da Hespanha\ndo reconhecimento do Brazil feito por Cabral,\ndisse d. Manoel: «o capitão deixou alli dois\ndegredados á mercê de Deus.» Um dos pilotos\nda frota explicou depois que esses degredados\npuzeram-se a chorar e que logo os naturaes os\nanimaram, mostrando ter piedade delles.</p>",
+    "<p>Vaz Caminha, na sua deliciosa carta, revela,\nque, além desses dois degredados, que foram\nabandonados em terra, dois grumetes da frota\npara ella fugiram e nella ficaram por sua livre\nvontade, o que significa que a gente que a\nhabitava era pacifica e hospitaleira.</p>",
+    "<p>Vem talvez dahi a herança dessa proverbial\nhospitalidade brazileira, que tanto surprehende e\nencanta os estrangeiros que visitam o nosso paiz.</p>",
+    "<p>Eis, senhores, como foi descoberto o Brazil e\ncomo Cabral, 65 annos depois do seu descobrimento,\no reconheceu e delle officialmente tomou\nposse para a corôa de Portugal, á qual aliás já\npertencia pelo tratado de Tordesillas.</p>",
+    "<p>Não coube, pois, a Cabral a grande gloria de\ndescobrir o Brazil, mas coube-lhe a não pequena\ngloria de fazer o seu reconhecimento e delle tomar\nposse para o paiz que o descobrira, realizando o\nmemoravel feito sem hostilizar os filhos dessas\nregiões incultas, sem inflingir um ligeiro castigo,\nsem despertar nelles o odio que Colombo e os\nhespanhoes, que depois vieram á conquista da\nAmerica, accenderam entre os indigenas, dizimando-os,\nsubmettendo-os a ferro e fogo, caçando-os\nbarbara e deshumanamente <i>com cães amestrados\nna caça do homem</i>, como quem caça hyenas\ne lobos!</p>",
+    "<p>Essa imperecivel gloria coube a Cabral e basta\nella para que se justifique o preito de admiração\nque lhe rendemos, sem olvidar os serviços inestimaveis\ndos seus maiores na busca e descobrimento\ndesta terra abençoada.</p>",
+    "<p>Bastava a sua caridade christã para com os\nfilhos deste paiz para que lhe devessemos o monumento\nque no Rio de Janeiro se acha erguido\nem frente ao mar glauco e luminoso, perpetuando a\nsua memoria immaculada e a do seu feito incruento.</p>",
+    "<p>Com o reconhecimento do Brazil em 1500,\nfechou Portugal com élo de ouro o ciclo grandioso\ndas suas descobertas no seculo XV com as\nquaes dilatou o mundo e fez avançar a civilização.</p>",
+    "<p>Nesse seculo de estupenda actividade maritima,\nem que os lusos mareantes, guiados e instigados\npela voz prophetica do infante d. Henrique,\navançaram sem pavor pelo mar immenso e tenebroso,\nque devia estar cheio de escolhos, de bruma\nnegra e povoado de monstros assustadores, descobriram\nelles, caminhando para o desconhecido, a\nilha da Madeira, as Formigas, todas as ilhas do\narchipelago dos Açores, todas as de Cabo Verde,\no mar de Sargaços, uma grande parte do Brazil,\numa parte da America Central e da America do\nNorte e, caminhando de ousadia em ousadia, dobraram\no Cabo das Tormentas, descobriram e\natravessaram o estreito de Magalhães, fizeram a\nprimeira viagem em redor do mundo, apoderaram-se\nde uma parte da Asia e de uma parte da\nAfrica, enchendo o mappa com conquistas suas!...</p>",
+    "<p>E tudo isto foi feito do decurso de menos\nde um seculo por um punhado de homens que\npartiram, affrontando a morte, de uma insignificante\nnesga de terra erguida á beira mar, no\noccidente da vasta Europa!...</p>",
+    "<p>Olhae para o mappa que vos apresento e\nnelle vereis, em côr vermelha, traçada a epopéa\ndesses grandiosos feitos.</p>",
+    "<p>Podeis dizer agora commigo, senhores, sem\nhesitação e com ufania:—Gloria aos portuguezes,\nmestres de Colombo, precursores de Colombo,\nincontestaveis e unicos descobridores do\nNovo Mundo!<span id=\"s9\"/><a href=\"#s10\">[5]</a></p>",
+    "<p><span id=\"s10\"/><a href=\"#s9\"><span>[5]</span></a> Vide <i>Nota B</i> no fim da conferencia.</p>",
+    "<p>Portuguezes que me ouvis, meus amigos e\nmeus irmãos; a monarchia tradicional que, por\ntantos seculos, regeu os vossos destinos, começou\na dissolver-se na batalha de Alcacer Kibir,\ne, combalida, ruiu de todo com a quéda e\ncom a fuga do ultimo Bragança, em 5 de outubro\nde 1910.</p>",
+    "<p>Depois de tanta luz offuscante, que o seculo\nXV projectou da occidental praia lusitana,\nveio a sombra e veio o marasmo, que vos não\ndeixou avançar mais.</p>",
+    "<p>Dir-se-ia que, desde 1500 até ha pouco, vivestes\nacorrentados, manietados, sem poder dar\nexpansão ao vosso genio irrequieto e aventuroso,\nsem poder tirar partido das conquistas\nfeitas com tanto sacrificio e perigo.</p>",
+    "<p>Raiou para vós agora a aurora da liberdade\ncom a proclamação da Republica em vossa terra.</p>",
+    "<p>Uma nova era, promissora e fecunda, apresenta-se,\ndurante a qual podeis resgatar os erros\nde quatro seculos e achar as energias precisas\npara conquistar o antigo esplendor.</p>",
+    "<p>Vejo-vos, com pesar, divididos nos campos\nmaninhos da politica esteril, da politica dissolvente\ndos partidos. Que quereis obter com a\nlucta perturbadora neste momento em que a vossa\npatria mais precisa de paz, de dedicações e de tino?\nA reconquista de um regimen que vos amesquinhou,\nque vos empobreceu, que vos fez descer\ndo alto da columna onde já estivestes erguidos,\ndominando o universe? A reconquista de um\nregimen que vos deu o jugo da Hespanha, por\n60 annos, a vergonha da fuga da vossa familia\nreal e da sua côrte para o Brazil, e o\nabandono da vossa patria á invasão estrangeira?\na reconquista de um regimen que vos\ndeu o vergonhoso «ultimatum» de 1890? Sois\nainda hoje os depositarios de dois legados sagrados,\nque vos deixou o creador fecundo da\nEscola de Sagres e o grande épico, que, em\nverso estridente, cantou as vossas glorias e descortinou\nao mundo o vosso saber e as vossas\ngloriosas jornadas.</p>",
+    "<p>Que quereis fazer dessa herança, levando-a\ná labareda das vossas disputas domesticas? Enfraquecer\nmais a patria, desprestigial-a, deixar\nque, considerada ingovernavel, vá parar ás mãos\ndo estrangeiro, ávido e cobiçoso, que já pensa\ncomo repartir entre si o precioso legado do\nprevidente infante? Não, não! Deixae o velho\nregimen sepultado nas trévas do passado, cessae\nas vossas luctas fratricidas, e, unidos todos,\nem blóco, trabalhae pela rehabilitação do vosso\nformoso paiz, pela consolidação das suas actuaes\ninstituições, sendo sempre portuguezes, mais portuguezes\nainda no regimen da democracia e da liberdade,\nsendo sempre os briosos descendentes de\nd. Henrique, que mandou a descobrir esta formosa\nterra que, em vinte annos de Republica, tem\navançado sempre e tem sabido sempre impor-se\nao respeito e á admiração das potencias.</p>",
+    "<p>Tenho dito.</p>",
+    "<h2><span id=\"s11\"/>Notas e Noticias</h2>",
+    "<h2><span id=\"s12\"/>NOTAS</h2>",
+    "<h2>NOTA A</h2>",
+    "<p>A revista hespanhola <i>España Moderna</i>, de Junho de\n1910, consagrou um longo artigo, á nacionalidade de Colombo\ne chegou á conclusão de que elle era hespanhol,\nnatural de Pontevedra e, portanto, gallego. Entre os\nargumentos apresentados para firmar a sua asserção, cita\no facto da caravela <i>Santa Maria</i>, uma das trez da frota\ncom que Colombo foi ás Antilhas, ser appellidada vulgarmente\n<i>La Gallega</i>.</p>",
+    "<p>O historiador hespanhol D. Celso Garcia de la Riega,\nfilho de Pontevedra, sustentou a affirmação da <i>España\nModerna</i> em um longo artigo que, posteriormente, em\nJaneiro de 1911, publicou no <i>Heraldo</i>, de Madrid.</p>",
+    "<p>A Hespanha reclama, pois, para si, a gloria de ter\ndado nascimento a Colombo, que ainda é lá conhecido\npor Colon.</p>",
+    "<p>Todavia, Las Casas, amigo intimo de Colombo, affirma\nque este era genovez e Toscanelli, em uma das suas\ncartas ao proprio Colombo, considera-o portuguez!...</p>",
+    "<p>Eis ahi porque dissemos que a nacionalidade de\nColombo ainda hoje é discutida.</p>",
+    "<h2><span id=\"s13\"/>NOTA B</h2>",
+    "<p>Não se tractou nesta conferencia de Americo Vespucio\nporque, a despeito de affirmarem que elle legou o seu\nnome á America, della ainda foi menos descobridor do\nque Colombo. Quem se lembrou de baptisar com o\nnome de America a terra, que João Vaz Corte Real e\noutros navegantes lusos descobriram, foi o cosmographo\nfrancez Mathias Ringmann que, na sua <i>Cosmographiae\nintroductio in super quatuor Americi navigationes</i>, publicada\nem 1507, em Saint-Dié, na Alsacia franceza, escreveu:<span id=\"s14\"/><a href=\"#s15\">[6]</a></p>",
+    "<p><span id=\"s15\"/><a href=\"#s14\"><span>[6]</span></a> A Cosmographia de Ringmann foi publicada em Saint-Dié a\n25 de Abril de 1507. Ringmann falleceu em Strasburgo em 1511. A\nFrança, querendo perpetuar a leviandade de Ringmann, festejou este\nanno o quarto anniversario da sua morte, sob o pretexto de ter sido\nelle o baptizador do Novo Mundo! Eis ahi como se escreve e como\nse faz a Historia!...</p>",
+    "<p>«No mundo existe mais uma quarta parte que Americo\nVespucio descobriu e que, por essa razão, poderiamos\nchamar America, isto é, Terra de Americo.»</p>",
+    "<p>O alvitre de Ringmann foi aceito e á nova terra descoberta\ndeu-se o nome desse usurpador da gloria alheia,\nque nunca passou de um cosmographo, que veio ás terras\namericanas com Hojeda, muito depois que os Corte\nReaes, Lavrador, Dulmo, Affonso Sanches e outros navegantes\nlusos nellas estiveram e ainda mesmo depois de\nColombo, que já foi um retardatario.</p>",
+    "<p>Accresce que ha quem affirme (é o erudito Snr. H.\nVart) que o nome America, dado ao Novo Mundo, provêm,\nnão do prenome de Vespucio, mas da denominação que\nos indios de Nicaragua davam ás «terras altas» dessa\nregião americana de onde extrahiam o ouro que empregavam\nnos seus utensilios e adornos, terras essas que\nelles chamavam America, expressão equivalente a Eldorado\nou Terra do Ouro, que, primeiro, os companheiros\nde Colombo e, depois, todos os outros navegadores\nforam acceitando e que serviu para designar, não só as\nterras altas de Nicaragua, mas todo o novo continente.</p>",
+    "<p>A ser verdadeira a affirmação de H. Vart, o nome\nAmerica é de origem americana.</p>",
+    "<h2><span id=\"s16\"/>NOTA C</h2>",
+    "<p>A 6 de Maio de 1895, quando eu ainda desconhecia o\nlivro do Snr. Faustino da Fonseca, que só veio a lume\nmuitos annos depois, publiquei no <i>O Paiz</i> da Capital\nFederal o seguinte artigo sobre a commemoração official\nda data do pretenso descobrimento do Brazil, feito por\nPedro Alvares Cabral, em 1500:</p>",
+    "<p>«O dia 3 de Maio é officialmente commemorado como\ndata anniversaria do descobrimento do Brazil. E todavia\né um erro, é um anniversario falso, porque a verdadeira\ndata anniversaria desse descobrimento é 22 de Abril,\npois foi a 22 de Abril de 1500, que Pedro Alvares Cabral,\nem demanda das terras da India, avistou na frente da\nsua frota um morro elevado da terra brazileira para o\nqual mandou aproar fundeando a seis leguas de distancia.</p>",
+    "<p>Celebrava então a igreja catholica as festas da Paschoa\ne d'ahi a razão porque Cabral deu a esse morro o nome\ndo Monte Paschoal.</p>",
+    "<p>Os historiadores dos seculos XVII e XVIII e notadamente\na obra de Fr. Gaspar da Madre de Deus é que,\nno dizer de Pereira da Silva, induziram os estadistas\nfundadores do imperio brazileiro ao erro de estabelecerem\na data de 3 de Maio como a do descobrimento.\nTodavia a carta de Pero Vaz Caminha, publicada pela\nAcademia Real de Sciencias de Lisboa e escripta a el-rei\nD. Manoel em 1.º de maio de 1500, annunciando-lhe a\ndescoberta e os documentos deixados pelo physico-mór\nda armada de Cabral e por um piloto que fazia parte\nda frota, não deixam duvida sobre o dia exacto em que\no almirante viu e mandou aproar para a terra brazileira.</p>",
+    "<p>Basta a circumstancia de ser a carta de Pero Vaz\nCaminha, que ia n'uma das treze náos da frota de Cabral\ncomo futuro escrivão do almoxarifado que o almirante\ndevia fundar nas Indias, datada de 1.º de maio, para\ntornar patente a impossibilidade do descobrimento a 3\ndesse mez. Nessa carta, onde Vaz Caminha dá conta\ndo descobrimento, lê-se que elle foi effectuado a 22 de abril.\nNesse dia, que era uma quarta-feira, Cabral limitou-se a\napproximar-se de terra, fundeando ás 4 horas da tarde,\nem ponto em que havia 19 braças de profundidade. Só\nno dia seguinte, 23 de abril, aproximou-se mais de terra\ncom as precisas cautelas e, ao chegar á desembocadura\nde um rio, mandou que Nicoláo Coelho fosse em uma\nalmadia explorar as plagas que se avistavam da frota.\nPartiu Coelho e vendo homens nús na praia, sem comtudo\ndesembarcar, atirou-lhes alguns objectos que levara\ncomsigo e delles recebeu outros em troca, entabolando\nassim relações amistosas com os naturaes da terra.</p>",
+    "<p>Voltou a bordo e deu conta do succedido ao almirante.\nNessa noite, porém, levantou-se forte vento do\nsueste e Cabral, não se considerando seguro no ponto\nem que estava, tratou de procurar um ancoradouro para\nabrigo dos navios e, continuando a navegação em rumo\nde norte, mas sempre á vista da costa, foi fundear de\nnovo, dez leguas adiante, em uma bella enseada á qual\ndeu o nome de Porto Seguro. Isto passava-se n'uma\nsexta-feira, 24 de abril de 1500. Essa enseada, mais tarde,\npassou a denominar-se bahia Cabralia, sendo transferido\no seu primitivo nome de Porto Seguro para a povoação\nque se fundou nas suas proximidades.</p>",
+    "<p>Na enseada de Porto Seguro appareceu logo uma\npiroga com indigenas e, aos poucos, a costa foi-se enchendo\nde gentios, manifestando intenções pacificas. Só\nno dia 25 o almirante dirigiu-se a terra. No dia 26,\nque era domingo de Paschoela, foi erguido um altar em\nterra e ahi celebrada a primeira missa no Brazil, acontecimento\neste que Victor Meirelles celebrisou e commemorou\nn'um magnifico quadro, o melhor e o mais commovente\nque o seu pincel produziu.</p>",
+    "<p>A essa missa assistiu o gentio que dansou e cantou\napós a cerimonia, fraternisando com os portuguezes.</p>",
+    "<p>Só no dia 1.º de maio é que o almirante resolveu\ndar conta a D. Manoel do seu feito e nesse dia,\ndepois de mandar dizer segunda missa, tomou posse\nofficial da terra e despachou para Lisboa a nao que\ndevia levar ao rei a noticia da nova terra descoberta, a\nque elle deu o nome de Vera Cruz, mais tarde substituido\npor Santa Cruz e ainda depois por Brazil.</p>",
+    "<p>Foi nessa nao, commandada por Gaspar Lemos, que\nseguiu para o reino a carta de Pero Vaz Caminha\nescripta nesse mesmo dia 1.º de maio de 1500.</p>",
+    "<p>Tal é, em resumo, a narração contida nos tres documentos\nda época, aos quaes allude com interesse e perfeito\nconhecimento do assumpto o conselheiro Pereira\nda Silva na segunda serie dos interessantes escriptos\nque denominou <i>A Historia e a Legenda</i>.</p>",
+    "<p>Ora, se isto é assim, se hoje não pode restar mais\nduvida a ninguem, em presença desses documentos do\nseculo XVI, que determinam com perfeita exactidão a\ndata da chegada de Cabral ao Brazil, por que havemos de\nconservar officialmente um anniversario falso, que, se\nao tempo em que foi decretado pelos estadistas fundadores\ndo imperio, se justificava pela ignorancia em que\nviviam desses documentos, não se justifica nem se explica\nmais hoje, que estão publicados e ao alcance de\ntoda a gente?</p>",
+    "<p>É que os estadistas da Republica, que conservaram\no erro, fundam-se na correcção que soffreu o calendario\nJuliano mandado executar pelo papa Gregorio XIII, que,\nem 1582, mandou supprimir 10 dias a esse anno, ordenando\nque o dia 5 de outubro fosse designado pelo\nnumero 15, o immediato 16 e assim por diante, encurtando\nesse anno de dez dias para compensar a differença\npara mais desse mesmo espaço de tempo, que o calendario\nJuliano já accusava no fim do seculo XVI.</p>",
+    "<p>E assim, em virtude dessa corrigenda, o dia 22 de\nabril de 1500 passou a ser, em qualquer dos annos\nposteriores a 1582, correspondente ao dia 3 de maio.</p>",
+    "<p>Mas tal razão será sufficiente para manter na tradição\npopular uma crença falsa? Pensamos que não. Officialmente,\no dia consagrado como data anniversaria do descobrimento\ndo Brazil é o dia 3 de maio. E assim o\npovo, que não sabe das correcções que soffreu o calendario\nJuliano, nem dos motivos que as determinaram,\nfica persuadido que effectivamente foi no dia 3 de maio\nde 1500 que se realizou o descobrimento, quando os\ndocumentos do seculo XVI, que as historias populares\ndo Brazil já registram, não consignam tal data, mas\nsim a de 22 de abril.</p>",
+    "<p>Sou de parecer que, se ao tempo da descoberta\nainda não existia no calendario Juliano a correcção\nordenada por Gregorio XIII, que só se realizou 82 annos\ndepois, se para Pedro Alvares Cabral o dia desse feliz\nsuccesso foi o de 22 de abril, essa é a data que deve ser\nofficialmente consagrada para assim manter-se na tradição\npopular.</p>",
+    "<p>De 1500 a 1582 acontecimentos houve que ficaram\nregistrados na historia da nossa terra e, todavia, ninguem\nse lembrou de applicar aos seus respectivos anniversarios\na correcção ordenada por Gregorio XIII, limitando-se\na corrigenda tão sómente ao successo, isto é, á data\nda chegada de Cabral ao Brazil.</p>",
+    "<p>Ora, uma de duas, ou os estadistas da Republica têm\nde mandar fazer uma revisão completa de todas as datas\nmais ou menos celebres da historia, e principalmente\nda nossa, no periodo comprehendido entre 1500 e 1582,\nou, para serem coherentes, têm de mantel-as taes como\nainda hoje a tradição as conserva; mas, nesse caso, preciso\nse torna que a consagração do feito de Cabral seja\nfeita não mais a 3 de maio, mas sim a 22 de abril.</p>",
+    "<p>Tal é o meu modo de ver, salvo melhor juizo.»</p>",
+    "<p>\n<span>Garcia Redondo</span><br/>\n</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "heading",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    },
+    {
+      "kind": "paragraph",
+      "anchors": []
+    }
+  ],
+  "contents": [
+    {
+      "paragraph": 0,
+      "title": "O DESCOBRIMENTO DO BRAZIL"
+    },
+    {
+      "paragraph": 1,
+      "title": "Prioridade dos portugueses no descobrimento da America"
+    },
+    {
+      "paragraph": 222,
+      "title": "Notas e Noticias"
+    },
+    {
+      "paragraph": 223,
+      "title": "NOTAS"
+    },
+    {
+      "paragraph": 224,
+      "title": "NOTA A"
+    },
+    {
+      "paragraph": 230,
+      "title": "NOTA B"
+    },
+    {
+      "paragraph": 237,
+      "title": "NOTA C"
+    }
+  ],
+  "paragraphCount": 258,
+  "wordCount": 14642,
+  "source": {
+    "name": "Project Gutenberg",
+    "id": "24344",
+    "url": "https://www.gutenberg.org/cache/epub/24344/pg24344-images.html#O_DESCOBRIMENTO_DO_BRAZIL",
+    "edition": "Conferência de 3 de junho de 1911. São Paulo, Casa Vanorden, 1911.",
+    "transcriptionCredits": "Produced by Ricardo F. Diogo, Júlio Reis and the Online Distributed Proofreading Team at www.pgdp.net (This file was produced from images generously made available by The Internet Archive)"
+  },
+  "description": "O Descobrimento do Brazil, de Garcia Redondo. Edição em português com a grafia da fonte preservada.",
+  "shareDescription": "O Descobrimento do Brazil, de Garcia Redondo. Leitura online, PDF e EPUB.",
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "audioTheme": {
+    "accent": "#2c1b13",
+    "background": "#faf1ec",
+    "text": "#3b312c",
+    "muted": "#635148",
+    "border": "#cfbeb6",
+    "track": "#d4b7a9"
+  },
+  "pdfPages": 54,
+  "downloads": {
+    "pdf": {
+      "filename": "o-descobrimento-do-brazil_garcia-redondo.pdf",
+      "bytes": 950038,
+      "sha256": "b93f77aae1f3666cdd6a0408eb42dad8a4f71145f34bc399d30abc6c3ff22cc0"
+    },
+    "epub": {
+      "filename": "o-descobrimento-do-brazil_garcia-redondo.epub",
+      "bytes": 746233,
+      "sha256": "372a0e06c765ab30c5ca20470eec055ac553bd8715fda941e93be031592a4942"
+    }
+  }
+}
