@@ -9607,5 +9607,28 @@
     "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-50-edicoes-20261211/",
     "language": "it",
     "description": "Idilio di Pulcinella, de Matilde Serao. Texto integral, com a grafia da edição de origem preservada."
+  },
+  {
+    "id": "desirees-baby",
+    "title": "Désirée’s Baby",
+    "author": "Kate Chopin",
+    "originalTitle": "Désirée’s Baby",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "Desirees_Baby.pdf",
+        "bytes": 506179,
+        "sha256": "6567606af43691e53d41509516c10b391bf64ab03a899b627ee1877bc741711f"
+      },
+      "epub": {
+        "filename": "Desirees_Baby.epub",
+        "bytes": 369729,
+        "sha256": "eb6ec465cb312b8dfa0018dd241ef635dfc99ea95998ad2f3ff59e032d8307b4"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-desirees-baby-v1/",
+    "description": "Conto de Kate Chopin, publicado em Bayou Folk (1894)."
   }
 ]
