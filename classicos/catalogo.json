@@ -9860,6 +9860,327 @@
     },
     "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-08-20261211/",
     "description": "Malaria, de Giovanni Verga. Novelle rusticane, Turim, F. Casanova Editori e C., 1885."
+  },
+  {
+    "id": "miss-dollar",
+    "title": "Miss Dollar",
+    "author": "Machado de Assis",
+    "originalTitle": "Miss Dollar",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "pdfPages": 37,
+    "downloads": {
+      "epub": {
+        "filename": "miss-dollar.epub",
+        "bytes": 279685,
+        "sha256": "2696292568461a2acb9f7b879fa70a0fea57720c7bdeb2885e541af42faafaf5"
+      },
+      "pdf": {
+        "filename": "miss-dollar.pdf",
+        "bytes": 444989,
+        "sha256": "9cc32fd59182cf0b0f4de99689813f5a7669f3e6d69ad8ed36c2a64299d2849b"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-14-20261211/",
+    "description": "Miss Dollar, de Machado de Assis. Contos fluminenses. Rio de Janeiro, B. L. Garnier, [1870]. Exemplar BBM/USP."
+  },
+  {
+    "id": "luiz-soares",
+    "title": "Luiz Soares",
+    "author": "Machado de Assis",
+    "originalTitle": "Luiz Soares",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "pdfPages": 35,
+    "downloads": {
+      "pdf": {
+        "filename": "luiz-soares.pdf",
+        "bytes": 442283,
+        "sha256": "63d0d2ec9a4121d7314202f0b84680b4201088841a8b92b51a871ffd2d730084"
+      },
+      "epub": {
+        "filename": "luiz-soares.epub",
+        "bytes": 281069,
+        "sha256": "965d7c112c11ea585c35631f42e607a082bd5da587a89da0af4d7701670fb545"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-14-20261211/",
+    "description": "Luiz Soares, de Machado de Assis. Contos fluminenses. Rio de Janeiro, B. L. Garnier, [1870]. Exemplar BBM/USP."
+  },
+  {
+    "id": "a-mulher-de-preto",
+    "title": "A mulher de preto",
+    "author": "Machado de Assis",
+    "originalTitle": "A mulher de preto",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "pdfPages": 49,
+    "downloads": {
+      "epub": {
+        "filename": "a-mulher-de-preto.epub",
+        "bytes": 283393,
+        "sha256": "ff838d875d27f8a56244eaf84dd6fdcac9c6466279b7a61c97269ec6717aec7a"
+      },
+      "pdf": {
+        "filename": "a-mulher-de-preto.pdf",
+        "bytes": 458380,
+        "sha256": "a900cae0eac933e627dcfb7b806b6357cbb830f650d4dabad5824f86a42a09d1"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-14-20261211/",
+    "description": "A mulher de preto, de Machado de Assis. Contos fluminenses. Rio de Janeiro, B. L. Garnier, [1870]. Exemplar BBM/USP."
+  },
+  {
+    "id": "o-segredo-de-augusta",
+    "title": "O segredo de Augusta",
+    "author": "Machado de Assis",
+    "originalTitle": "O segredo de Augusta",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "pdfPages": 46,
+    "downloads": {
+      "epub": {
+        "filename": "o-segredo-de-augusta.epub",
+        "bytes": 276993,
+        "sha256": "f0c6c27682354d8ddf3d23cf337988577145558bc50ace876fb5d90c205722ce"
+      },
+      "pdf": {
+        "filename": "o-segredo-de-augusta.pdf",
+        "bytes": 447290,
+        "sha256": "3d69491403ef6bdc576eda61db3b3a63c9df294e11a8a4c97f375855d2274fae"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-14-20261211/",
+    "description": "O segredo de Augusta, de Machado de Assis. Contos fluminenses. Rio de Janeiro, B. L. Garnier, [1870]. Exemplar BBM/USP."
+  },
+  {
+    "id": "frei-simao",
+    "title": "Frei Simão",
+    "author": "Machado de Assis",
+    "originalTitle": "Frei Simão",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "pdfPages": 14,
+    "downloads": {
+      "pdf": {
+        "filename": "frei-simao.pdf",
+        "bytes": 385069,
+        "sha256": "a527873442c03d2ae6a0d85faad956901cccd2ad6ab8ab5e439bd8eb9bc2da5e"
+      },
+      "epub": {
+        "filename": "frei-simao.epub",
+        "bytes": 246434,
+        "sha256": "eacd477014ebc25fa9b139d65006b6a8808020752a93ca22ecd11766cd71ba87"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-14-20261211/",
+    "description": "Frei Simão, de Machado de Assis. Contos fluminenses. Rio de Janeiro, B. L. Garnier, [1870]. Exemplar BBM/USP."
+  },
+  {
+    "id": "the-garden-party",
+    "title": "The Garden-Party",
+    "author": "Katherine Mansfield",
+    "originalTitle": "The Garden-Party",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 25,
+    "downloads": {
+      "epub": {
+        "filename": "the-garden-party.epub",
+        "bytes": 329826,
+        "sha256": "c9d071a14d7eb31b7cb1e616f7b11ef53146f523155fd2ebb1646e39602efc07"
+      },
+      "pdf": {
+        "filename": "the-garden-party.pdf",
+        "bytes": 480457,
+        "sha256": "f036ba526c986b96a114b9407916455b695a281e49b0cc8c017b60e0643b6e79"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-14-20261211/",
+    "description": "The Garden-Party, de Katherine Mansfield. The Garden Party and Other Stories. London, Constable & Company, 1922, pp. 68–93."
+  },
+  {
+    "id": "miss-brill",
+    "title": "Miss Brill",
+    "author": "Katherine Mansfield",
+    "originalTitle": "Miss Brill",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "miss-brill.pdf",
+        "bytes": 396427,
+        "sha256": "b287f537fe87abc795f17ec097db5364556d4108a94e92fc7088faef911db2f6"
+      },
+      "epub": {
+        "filename": "miss-brill.epub",
+        "bytes": 261933,
+        "sha256": "e3d19ede2e63d5135fd519269b4814831f4edee4bcff8140cdf1e26a8013a3c8"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-14-20261211/",
+    "description": "Miss Brill, de Katherine Mansfield. The Garden Party and Other Stories. London, Constable & Company, 1922, pp. 199–207."
+  },
+  {
+    "id": "la-mort-du-dauphin",
+    "title": "La mort du Dauphin",
+    "author": "Alphonse Daudet",
+    "originalTitle": "La mort du Dauphin",
+    "language": "fr",
+    "collection": "Contos",
+    "pdfPages": 6,
+    "downloads": {
+      "epub": {
+        "filename": "la-mort-du-dauphin.epub",
+        "bytes": 248460,
+        "sha256": "1aff0e6208e0a01e3254d89c6273ba0896bffeee6eb37485321685865fe98997"
+      },
+      "pdf": {
+        "filename": "la-mort-du-dauphin.pdf",
+        "bytes": 339560,
+        "sha256": "3376bdf58b52ed4795015e459d538ad7a82d978f36954d5a8df24caaed580a34"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-14-20261211/",
+    "description": "La mort du Dauphin, de Alphonse Daudet. Lettres de mon moulin. Paris, G. Charpentier et E. Fasquelle, 1895, pp. 160–165."
+  },
+  {
+    "id": "sempre-amigos",
+    "title": "Sempre Amigos",
+    "author": "Fialho de Almeida",
+    "originalTitle": "Sempre Amigos",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "pdfPages": 35,
+    "downloads": {
+      "epub": {
+        "filename": "sempre-amigos.epub",
+        "bytes": 274573,
+        "sha256": "5dfde9bfe056afa51aeeb3c0d9b8290364279a672327cda7a82a2e78f9e2ef3e"
+      },
+      "pdf": {
+        "filename": "sempre-amigos.pdf",
+        "bytes": 436616,
+        "sha256": "a918e05032d507b3d9b6269b7f14b28acef9833154fd043a8c1f6b386ab5b758"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-14-20261211/",
+    "description": "Sempre Amigos, de Fialho de Almeida. Contos. Porto e Braga, Livraria Internacional de Ernesto Chardron, 1881. Páginas 119–155.."
+  },
+  {
+    "id": "quatro-epocas",
+    "title": "Quatro Épocas",
+    "author": "Fialho de Almeida",
+    "originalTitle": "Quatro Épocas",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "pdfPages": 19,
+    "downloads": {
+      "epub": {
+        "filename": "quatro-epocas.epub",
+        "bytes": 333455,
+        "sha256": "bc1c510eff0edd77556408d5df1ccf66cc75591c0909b38cbd2f5c8e924f6a4e"
+      },
+      "pdf": {
+        "filename": "quatro-epocas.pdf",
+        "bytes": 681715,
+        "sha256": "c6bdf53fbb2bbc7e56658f7a959edf9bf50acdb41113c77fc1a3db7e986c14e7"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-14-20261211/",
+    "description": "Quatro Épocas, de Fialho de Almeida. Contos. Porto e Braga, Livraria Internacional de Ernesto Chardron, 1881. Páginas 221–239.."
+  },
+  {
+    "id": "o-ninho-d-aguia",
+    "title": "O Ninho d’Aguia",
+    "author": "Fialho de Almeida",
+    "originalTitle": "O Ninho d’Aguia",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "pdfPages": 16,
+    "downloads": {
+      "pdf": {
+        "filename": "o-ninho-d-aguia.pdf",
+        "bytes": 654304,
+        "sha256": "ec52be3ce00f7517b2734cd0a9cacd48612fc3683b31ae3c3493dc7f6f888f2a"
+      },
+      "epub": {
+        "filename": "o-ninho-d-aguia.epub",
+        "bytes": 309080,
+        "sha256": "fafe675013465fefc96e6693d7153081a78380a928363bf7314ae5b6c5d988e0"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-14-20261211/",
+    "description": "O Ninho d’Aguia, de Fialho de Almeida. Contos. Porto e Braga, Livraria Internacional de Ernesto Chardron, 1881. Páginas 357–372.."
+  },
+  {
+    "id": "a-dor",
+    "title": "A Dor",
+    "author": "Fialho de Almeida",
+    "originalTitle": "A Dor",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "a-dor.pdf",
+        "bytes": 402150,
+        "sha256": "ab1ae6447ff9bdc2d0f44f2b8233f1be02391962d32bedd6d33ea15a77e820e4"
+      },
+      "epub": {
+        "filename": "a-dor.epub",
+        "bytes": 268433,
+        "sha256": "f496a2e309e661ddbe5a6d363f12714f67771f466ef84118092eedfad9eec8bf"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-14-20261211/",
+    "description": "A Dor, de Fialho de Almeida. Contos. Porto e Braga, Livraria Internacional de Ernesto Chardron, 1881. Páginas 373–380.."
+  },
+  {
+    "id": "a-camisa",
+    "title": "A Camisa",
+    "author": "Fialho de Almeida",
+    "originalTitle": "A Camisa",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "a-camisa.pdf",
+        "bytes": 346461,
+        "sha256": "ab7cf063977bd0083b1f0888619d1796bd8b01fa766ce76e6c1fc7aa9741bfca"
+      },
+      "epub": {
+        "filename": "a-camisa.epub",
+        "bytes": 209372,
+        "sha256": "47f1d5d8e8b1f68ddd34f92cbd60342d7fc5d83ccc14b0071f1dd18787c78a5e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-14-20261211/",
+    "description": "A Camisa, de Fialho de Almeida. A Cidade do Vicio. Porto, Ernesto Chardron, 1882. Páginas 135–144.."
+  },
+  {
+    "id": "o-homem-da-rabeca",
+    "title": "O Homem da Rabeca",
+    "author": "Fialho de Almeida",
+    "originalTitle": "O Homem da Rabeca",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "pdfPages": 7,
+    "downloads": {
+      "epub": {
+        "filename": "o-homem-da-rabeca.epub",
+        "bytes": 284115,
+        "sha256": "e2f336dac60b90810a456db14a66ac6461add90f7098e670bcd1de6b64959b5f"
+      },
+      "pdf": {
+        "filename": "o-homem-da-rabeca.pdf",
+        "bytes": 416033,
+        "sha256": "4673b27bb46a20d488d76524debf604983cb9faaeb080216acade3281270696d"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-14-20261211/",
+    "description": "O Homem da Rabeca, de Fialho de Almeida. A Cidade do Vicio. Porto, Ernesto Chardron, 1882. Páginas 93–97.."
   }
-
 ]
