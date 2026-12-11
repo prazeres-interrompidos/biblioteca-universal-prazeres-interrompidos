@@ -9630,5 +9630,51 @@
     },
     "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-desirees-baby-v1/",
     "description": "Conto de Kate Chopin, publicado em Bayou Folk (1894)."
+  },
+  {
+    "id": "l-arlesienne",
+    "title": "L’Arlésienne",
+    "author": "Alphonse Daudet",
+    "originalTitle": "L’Arlésienne",
+    "language": "fr",
+    "collection": "Contos",
+    "pdfPages": 8,
+    "downloads": {
+      "pdf": {
+        "filename": "l-arlesienne.pdf",
+        "bytes": 645388,
+        "sha256": "2fb1c0b28a482fbaf4d6824e19d97eb5328b5b9cdc7057e593653afd0e3cdf20"
+      },
+      "epub": {
+        "filename": "l-arlesienne.epub",
+        "bytes": 308400,
+        "sha256": "08c2bbd2801068ada09312c9cb14b18e86c18c8959847c3c9fc7f891f1d4b250"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-l-arlesienne-v1/",
+    "description": "L’Arlésienne, de Alphonse Daudet. Lettres de mon moulin, 1895."
+  },
+  {
+    "id": "le-cure-de-cucugnan",
+    "title": "Le curé de Cucugnan",
+    "author": "Alphonse Daudet",
+    "originalTitle": "Le curé de Cucugnan",
+    "language": "fr",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "le-cure-de-cucugnan.pdf",
+        "bytes": 619871,
+        "sha256": "0d7d287f5883f9aef20a25ffdee52ded8d6217dd906f1818f49e7bcf50feac36"
+      },
+      "epub": {
+        "filename": "le-cure-de-cucugnan.epub",
+        "bytes": 280608,
+        "sha256": "7fb3508a1089def7ee987c4d712cddd1356e4d93678a1d53239b67a86e8c3ad5"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-le-cure-de-cucugnan-v1/",
+    "description": "Le curé de Cucugnan, de Alphonse Daudet. Lettres de mon moulin, 1895."
   }
 ]
