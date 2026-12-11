@@ -1,0 +1,29 @@
+name: Conferir o ZIP privado em rascunho
+on:
+  push:
+    branches: [ensaio/lotes-releases]
+    paths: ['.github/rascunho-aprovado.json']
+permissions:
+  contents: read
+jobs:
+  conferir:
+    if: github.repository_id == '1408482157'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - name: Ler anexo e validar sem publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cfg=.github/rascunho-aprovado.json
+          id="$(jq -er '.draft_release_id|numbers|select(.>0 and floor==.)' "$cfg")"
+          aid="$(jq -er '.asset_id|numbers|select(.>0 and floor==.)' "$cfg")"
+          sum="$(jq -er '.zip_sha256|select(test("^[0-9a-f]{64}$"))' "$cfg")"
+          api=repos/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos
+          name=Lote_validado_8_contos.zip
+          gh api "$api/releases/$id" | jq -e --argjson id "$id" --argjson aid "$aid" --arg name "$name" '.id==$id and .draft and .tag_name=="entrada-lote-aprovado" and (.assets|length)==1 and .assets[0].id==$aid and .assets[0].name==$name and .assets[0].size<=250000000' >/dev/null
+          gh api -H 'Accept: application/octet-stream' "$api/releases/assets/$aid" > "$RUNNER_TEMP/$name"
+          python scripts/validate_draft_bundle.py "$RUNNER_TEMP/$name" "$sum"
