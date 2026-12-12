@@ -108,4 +108,5 @@ html[data-view="catalog"] .catalog-total,html[data-view="catalog"] .catalog-brea
 
 .page.cover-page img[src$="/cover.jpg"]{object-fit:contain}
 
-.page.cover-page img[src$="/cover.jpg"]{background-color:#f6f3ed}
+.book .page.cover-page{background:#fffdf7;border:0;box-shadow:none;margin:0;padding:0}
+.book .page.cover-page img{background:transparent;border:0;box-shadow:none;margin:0;padding:0}
