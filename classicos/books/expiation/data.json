@@ -1,0 +1,891 @@
+{
+  "id": "expiation",
+  "title": "Expiation",
+  "author": "Edith Wharton",
+  "originalTitle": "Expiation",
+  "language": "en",
+  "collection": "Contos",
+  "pdfPages": 35,
+  "downloads": {
+    "pdf": {
+      "filename": "expiation.pdf",
+      "bytes": 527759,
+      "sha256": "68c7966b714b0130037734374d8d77dedd4698ae1715fcea9635cd710cd44ae2"
+    },
+    "epub": {
+      "filename": "expiation.epub",
+      "bytes": 363885,
+      "sha256": "622ec2173fcabaa75180ffc642881a02b7002f8b2715c9bf099b6f91bb40741b"
+    }
+  },
+  "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+  "description": "Expiation, de Edith Wharton. The Descent of Man and Other Stories.",
+  "library": "Biblioteca Universal",
+  "publisher": "Prazeres Interrompidos",
+  "titlePage": {
+    "title": "Expiation",
+    "author": "Edith Wharton",
+    "genre": "Conto",
+    "dateLabel": "Dezembro de 2026"
+  },
+  "technical": [
+    "Edição digital Prazeres Interrompidos. Texto original em domínio público em Portugal. Edith Wharton. Texto em inglês da transcrição Project Gutenberg n.º 4519, The Descent of Man and Other Stories. Produced by Charles Aldarondo.. Fonte usada: edição digital identificada pelo URL e SHA-256. Sem atribuição a uma tiragem impressa específica. Domínio público nos EUA segundo o registo do e-book. Ilustrações da Biblioteca Universal.",
+    "<p><a href=\"https://www.gutenberg.org/ebooks/4519\">https://www.gutenberg.org/ebooks/4519</a></p>"
+  ],
+  "source": "https://www.gutenberg.org/ebooks/4519",
+  "paragraphs": [
+    "<p>I.</p>",
+    "<p>&quot;I CAN never,&quot; said Mrs. Fetherel, &quot;hear the bell ring without a shudder.&quot;</p>",
+    "<p>Her unruffled aspect--she was the kind of woman whose emotions never communicate themselves to her clothes--and the conventional background of the New York drawing-room, with its pervading implication of an imminent tea-tray and of an atmosphere in which the social functions have become purely reflex, lent to her declaration a relief not lost on her cousin Mrs. Clinch, who, from the other side of the fireplace, agreed with a glance at the clock, that it <i>was</i> the hour for bores.</p>",
+    "<p>&quot;Bores!&quot; cried Mrs. Fetherel impatiently. &quot;If I shuddered at <i>them</i>, I should have a chronic ague!&quot;</p>",
+    "<p>She leaned forward and laid a sparkling finger on her cousin&#x27;s shabby black knee. &quot;I mean the newspaper clippings,&quot; she whispered.</p>",
+    "<p>Mrs. Clinch returned a glance of intelligence. &quot;They&#x27;ve begun already?&quot;</p>",
+    "<p>&quot;Not yet; but they&#x27;re sure to now, at any minute, my publisher tells me.&quot;</p>",
+    "<p>Mrs. Fetherel&#x27;s look of apprehension sat oddly on her small features, which had an air of neat symmetry somehow suggestive of being set in order every morning by the housemaid. Some one (there were rumors that it was her cousin) had once said that Paula Fetherel would have been very pretty if she hadn&#x27;t looked so like a moral axiom in a copy-book hand.</p>",
+    "<p>Mrs. Clinch received her confidence with a smile. &quot;Well,&quot; she said, &quot;I suppose you were prepared for the consequences of authorship?&quot;</p>",
+    "<p>Mrs. Fetherel blushed brightly. &quot;It isn&#x27;t their coming,&quot; she owned--&quot;it&#x27;s their coming <i>now</i>.&quot;</p>",
+    "<p>&quot;Now?&quot;</p>",
+    "<p>&quot;The Bishop&#x27;s in town.&quot;</p>",
+    "<p>Mrs. Clinch leaned back and shaped her lips to a whistle which deflected in a laugh. &quot;Well!&quot; she said.</p>",
+    "<p>&quot;You see!&quot; Mrs. Fetherel triumphed.</p>",
+    "<p>&quot;Well--weren&#x27;t you prepared for the Bishop?&quot;</p>",
+    "<p>&quot;Not now--at least, I hadn&#x27;t thought of his seeing the clippings.&quot;</p>",
+    "<p>&quot;And why should he see them?&quot;</p>",
+    "<p>&quot;Bella--<i>won&#x27;t</i> you understand? It&#x27;s John.&quot;</p>",
+    "<p>&quot;John?&quot;</p>",
+    "<p>&quot;Who has taken the most unexpected tone--one might almost say out of perversity.&quot;</p>",
+    "<p>&quot;Oh, perversity--&quot; Mrs. Clinch murmured, observing her cousin between lids wrinkled by amusement. &quot;What tone has John taken?&quot;</p>",
+    "<p>Mrs. Fetherel threw out her answer with the desperate gesture of a woman who lays bare the traces of a marital fist. &quot;The tone of being proud of my book.&quot;</p>",
+    "<p>The measure of Mrs. Clinch&#x27;s enjoyment overflowed in laughter.</p>",
+    "<p>&quot;Oh, you may laugh,&quot; Mrs. Fetherel insisted, &quot;but it&#x27;s no joke to me. In the first place, John&#x27;s liking the book is so--so--such a false note--it puts me in such a ridiculous position; and then it has set him watching for the reviews--who would ever have suspected John of knowing that books were <i>reviewed?</i> Why, he&#x27;s actually found out about the Clipping Bureau, and whenever the postman rings I hear John rush out of the library to see if there are any yellow envelopes. Of course, when they <i>do</i> come he&#x27;ll bring them into the drawing-room and read them aloud to everybody who happens to be here--and the Bishop is sure to happen to be here!&quot;</p>",
+    "<p>Mrs. Clinch repressed her amusement. &quot;The picture you draw is a lurid one,&quot; she conceded, &quot;but your modesty strikes me as abnormal, especially in an author. The chances are that some of the clippings will be rather pleasant reading. The critics are not all union men.&quot;</p>",
+    "<p>Mrs. Fetherel stared. &quot;Union men?&quot;</p>",
+    "<p>&quot;Well, I mean they don&#x27;t all belong to the well-known Society-for-the-Persecution-of-Rising-Authors. Some of them have even been known to defy its regulations and say a good word for a new writer.&quot;</p>",
+    "<p>&quot;Oh, I dare say,&quot; said Mrs. Fetherel, with the laugh her cousin&#x27;s epigram exacted. &quot;But you don&#x27;t quite see my point. I&#x27;m not at all nervous about the success of my book--my publisher tells me I have no need to be--but I <i>am</i> afraid of its being a succes de scandale.&quot;</p>",
+    "<p>&quot;Mercy!&quot; said Mrs. Clinch, sitting up.</p>",
+    "<p>The butler and footman at this moment appeared with the tea-tray, and when they had withdrawn, Mrs. Fetherel, bending her brightly rippled head above the kettle, continued in a murmur of avowal, &quot;The title, even, is a kind of challenge.&quot;</p>",
+    "<p>&quot;&#x27;Fast and Loose,&#x27;&quot; Mrs. Clinch mused. &quot;Yes, it ought to take.&quot;</p>",
+    "<p>&quot;I didn&#x27;t choose it for that reason!&quot; the author protested. &quot;I should have preferred something quieter--less pronounced; but I was determined not to shirk the responsibility of what I had written. I want people to know beforehand exactly what kind of book they are buying.&quot;</p>",
+    "<p>&quot;Well,&quot; said Mrs. Clinch, &quot;that&#x27;s a degree of conscientiousness that I&#x27;ve never met with before. So few books fulfil the promise of their titles that experienced readers never expect the fare to come up to the menu.&quot;</p>",
+    "<p>&quot;&#x27;Fast and Loose&#x27; will be no disappointment on that score,&quot; her cousin significantly returned. &quot;I&#x27;ve handled the subject without gloves. I&#x27;ve called a spade a spade.&quot;</p>",
+    "<p>&quot;You simply make my mouth water! And to think I haven&#x27;t been able to read it yet because every spare minute of my time has been given to correcting the proofs of &#x27;How the Birds Keep Christmas&#x27;! There&#x27;s an instance of the hardships of an author&#x27;s life!&quot;</p>",
+    "<p>Mrs. Fetherel&#x27;s eye clouded. &quot;Don&#x27;t joke, Bella, please. I suppose to experienced authors there&#x27;s always something absurd in the nervousness of a new writer, but in my case so much is at stake; I&#x27;ve put so much of myself into this book and I&#x27;m so afraid of being misunderstood...of being, as it were, in advance of my time... like poor Flaubert....I <i>know</i> you&#x27;ll think me ridiculous... and if only my own reputation were at stake, I should never give it a thought...but the idea of dragging John&#x27;s name through the mire...&quot;</p>",
+    "<p>Mrs. Clinch, who had risen and gathered her cloak about her, stood surveying from her genial height her cousin&#x27;s agitated countenance.</p>",
+    "<p>&quot;Why did you use John&#x27;s name, then?&quot;</p>",
+    "<p>&quot;That&#x27;s another of my difficulties! I <i>had</i> to. There would have been no merit in publishing such a book under an assumed name; it would have been an act of moral cowardice. &#x27;Fast and Loose&#x27; is not an ordinary novel. A writer who dares to show up the hollowness of social conventions must have the courage of her convictions and be willing to accept the consequences of defying society. Can you imagine Ibsen or Tolstoy writing under a false name?&quot; Mrs. Fetherel lifted a tragic eye to her cousin. &quot;You don&#x27;t know, Bella, how often I&#x27;ve envied you since I began to write. I used to wonder sometimes--you won&#x27;t mind my saying so?--why, with all your cleverness, you hadn&#x27;t taken up some more exciting subject than natural history; but I see now how wise you were. Whatever happens, you will never be denounced by the press!&quot;</p>",
+    "<p>&quot;Is that what you&#x27;re afraid of?&quot; asked Mrs. Clinch, as she grasped the bulging umbrella which rested against her chair. &quot;My dear, if I had ever had the good luck to be denounced by the press, my brougham would be waiting at the door for me at this very moment, and I shouldn&#x27;t have to ruin this umbrella by using it in the rain. Why, you innocent, if I&#x27;d ever felt the slightest aptitude for showing up social conventions, do you suppose I should waste my time writing &#x27;Nests Ajar&#x27; and &#x27;How to Smell the Flowers&#x27;? There&#x27;s a fairly steady demand for pseudo-science and colloquial ornithology, but it&#x27;s nothing, simply nothing, to the ravenous call for attacks on social institutions--especially by those inside the institutions!&quot;</p>",
+    "<p>There was often, to her cousin, a lack of taste in Mrs. Clinch&#x27;s pleasantries, and on this occasion they seemed more than usually irrelevant.</p>",
+    "<p>&quot;&#x27;Fast and Loose&#x27; was not written with the idea of a large sale.&quot;</p>",
+    "<p>Mrs. Clinch was unperturbed. &quot;Perhaps that&#x27;s just as well,&quot; she returned, with a philosophic shrug. &quot;The surprise will be all the pleasanter, I mean. For of course it&#x27;s going to sell tremendously; especially if you can get the press to denounce it.&quot;</p>",
+    "<p>&quot;Bella, how <i>can</i> you? I sometimes think you say such things expressly to tease me; and yet I should think you of all women would understand my purpose in writing such a book. It has always seemed to me that the message I had to deliver was not for myself alone, but for all the other women in the world who have felt the hollowness of our social shams, the ignominy of bowing down to the idols of the market, but have lacked either the courage or the power to proclaim their independence; and I have fancied, Bella dear, that, however severely society might punish me for revealing its weaknesses, I could count on the sympathy of those who, like you&quot;--Mrs. Fetherel&#x27;s voice sank--&quot;have passed through the deep waters.&quot;</p>",
+    "<p>Mrs. Clinch gave herself a kind of canine shake, as though to free her ample shoulders from any drop of the element she was supposed to have traversed.</p>",
+    "<p>&quot;Oh, call them muddy rather than deep,&quot; she returned; &quot;and you&#x27;ll find, my dear, that women who&#x27;ve had any wading to do are rather shy of stirring up mud. It sticks--especially on white clothes.&quot;</p>",
+    "<p>Mrs. Fetherel lifted an undaunted brow. &quot;I&#x27;m not afraid,&quot; she proclaimed; and at the same instant she dropped her tea-spoon with a clatter and shrank back into her seat. &quot;There&#x27;s the bell,&quot; she exclaimed, &quot;and I know it&#x27;s the Bishop!&quot;</p>",
+    "<p>It was in fact the Bishop of Ossining, who, impressively announced by Mrs. Fetherel&#x27;s butler, now made an entry that may best be described as not inadequate to the expectations the announcement raised. The Bishop always entered a room well; but, when unannounced, or preceded by a Low Church butler who gave him his surname, his appearance lacked the impressiveness conferred on it by the due specification of his diocesan dignity. The Bishop was very fond of his niece Mrs. Fetherel, and one of the traits he most valued in her was the possession of a butler who knew how to announce a bishop.</p>",
+    "<p>Mrs. Clinch was also his niece; but, aside from the fact that she possessed no butler at all, she had laid herself open to her uncle&#x27;s criticism by writing insignificant little books which had a way of going into five or ten editions, while the fruits of his own episcopal leisure--&quot;The Wail of Jonah&quot; (twenty cantos in blank verse), and &quot;Through a Glass Brightly; or, How to Raise Funds fora Memorial Window&quot;--inexplicably languished on the back shelves of a publisher noted for his dexterity in pushing &quot;devotional goods.&quot; Even this indiscretion the Bishop might, however, have condoned, had his niece thought fit to turn to him for support and advice at the painful juncture of her history when, in her own words, it became necessary for her to invite Mr. Clinch to look out for another situation. Mr. Clinch&#x27;s misconduct was of the kind especially designed by Providence to test the fortitude of a Christian wife and mother, and the Bishop was absolutely distended with seasonable advice and edification; so that when Bella met his tentative exhortations with the curt remark that she preferred to do her own housecleaning unassisted, her uncle&#x27;s grief at her ingratitude was not untempered with sympathy for Mr. Clinch.</p>",
+    "<p>It is not surprising, therefore, that the Bishop&#x27;s warmest greetings were always reserved for Mrs. Fetherel; and on this occasion Mrs. Clinch thought she detected, in the salutation which fell to her share, a pronounced suggestion that her own presence was superfluous--a hint which she took with her usual imperturbable good humor.</p>",
+    "<p>II</p>",
+    "<p>Left alone with the Bishop, Mrs. Fetherel sought the nearest refuge from conversation by offering him a cup of tea. The Bishop accepted with the preoccupied air of a man to whom, for the moment, tea is but a subordinate incident. Mrs. Fetherel&#x27;s nervousness increased; and knowing that the surest way of distracting attention from one&#x27;s own affairs is to affect an interest in those of one&#x27;s companion, she hastily asked if her uncle had come to town on business.</p>",
+    "<p>&quot;On business--yes--&quot; said the Bishop in an impressive tone. &quot;I had to see my publisher, who has been behaving rather unsatisfactorily in regard to my last book.&quot;</p>",
+    "<p>&quot;Ah--your last book?&quot; faltered Mrs. Fetherel, with a sickening sense of her inability to recall the name or nature of the work in question, and a mental vow never again to be caught in such ignorance of a colleague&#x27;s productions.</p>",
+    "<p>&quot;&#x27;Through a Glass Brightly,&#x27;&quot; the Bishop explained, with an emphasis which revealed his detection of her predicament. &quot;You may remember that I sent you a copy last Christmas?&quot;</p>",
+    "<p>&quot;Of course I do!&quot; Mrs. Fetherel brightened. &quot;It was that delightful story of the poor consumptive girl who had no money, and two little brothers to support--&quot;</p>",
+    "<p>&quot;Sisters--idiot sisters--&quot; the Bishop gloomily corrected.</p>",
+    "<p>&quot;I mean sisters; and who managed to collect money enough to put up a beautiful memorial window to her--her grandfather, whom she had never seen--&quot;</p>",
+    "<p>&quot;But whose sermons had been her chief consolation and support during her long struggle with poverty and disease.&quot; The Bishop gave the satisfied sigh of the workman who reviews his completed task. &quot;A touching subject, surely; and I believe I did it justice; at least, so my friends assured me.&quot;</p>",
+    "<p>&quot;Why, yes--I remember there was a splendid review of it in the &#x27;Reredos&#x27;!&quot; cried Mrs. Fetherel, moved by the incipient instinct of reciprocity.</p>",
+    "<p>&quot;Yes--by my dear friend Mrs. Gollinger, whose husband, the late Dean Gollinger, was under very particular obligations to me. Mrs. Gollinger is a woman of rare literary acumen, and her praise of my book was unqualified; but the public wants more highly seasoned fare, and the approval of a thoughtful churchwoman carries less weight than the sensational comments of an illiterate journalist.&quot; The Bishop lent a meditative eye on his spotless gaiters. &quot;At the risk of horrifying you, my dear,&quot; he added, with a slight laugh, &quot;I will confide to you that my best chance of a popular success would be to have my book denounced by the press.&quot;</p>",
+    "<p>&quot;Denounced?&quot; gasped Mrs. Fetherel. &quot;On what ground?&quot;</p>",
+    "<p>&quot;On the ground of immorality.&quot; The Bishop evaded her startled gaze. &quot;Such a thing is inconceivable to you, of course; but I am only repeating what my publisher tells me. If, for instance, a critic could be induced--I mean, if a critic were to be found, who called in question the morality of my heroine in sacrificing her own health and that of her idiot sisters in order to put up a memorial window to her grandfather, it would probably raise a general controversy in the newspapers, and I might count on a sale of ten or fifteen thousand within the next year. If he described her as morbid or decadent, it might even run to twenty thousand; but that is more than I permit myself to hope. In fact, I should be satisfied with any general charge of immorality.&quot; The Bishop sighed again. &quot;I need hardly tell you that I am actuated by no mere literary ambition. Those whose opinion I most value have assured me that the book is not without merit; but, though it does not become me to dispute their verdict, I can truly say that my vanity as an author is not at stake. I have, however, a special reason for wishing to increase the circulation of &#x27;Through a Glass Brightly&#x27;; it was written for a purpose--a purpose I have greatly at heart--&quot;</p>",
+    "<p>&quot;I know,&quot; cried his niece sympathetically. &quot;The chantry window--?&quot;</p>",
+    "<p>&quot;Is still empty, alas! and I had great hopes that, under Providence, my little book might be the means of filling it. All our wealthy parishioners have given lavishly to the cathedral, and it was for this reason that, in writing &#x27;Through a Glass,&#x27; I addressed my appeal more especially to the less well-endowed, hoping by the example of my heroine to stimulate the collection of small sums throughout the entire diocese, and perhaps beyond it. I am sure,&quot; the Bishop feelingly concluded, &quot;the book would have a wide-spread influence if people could only be induced to read it!&quot;</p>",
+    "<p>His conclusion touched a fresh thread of association in Mrs. Fetherel&#x27;s vibrating nerve-centers. &quot;I never thought of that!&quot; she cried.</p>",
+    "<p>The Bishop looked at her inquiringly.</p>",
+    "<p>&quot;That one&#x27;s books may not be read at all! How dreadful!&quot; she exclaimed.</p>",
+    "<p>He smiled faintly. &quot;I had not forgotten that I was addressing an authoress,&quot; he said. &quot;Indeed, I should not have dared to inflict my troubles on any one not of the craft.&quot;</p>",
+    "<p>Mrs. Fetherel was quivering with the consciousness of her involuntary self-betrayal. &quot;Oh, uncle!&quot; she murmured.</p>",
+    "<p>&quot;In fact,&quot; the Bishop continued, with a gesture which seemed to brush away her scruples, &quot;I came here partly to speak to you about your novel. &#x27;Fast and Loose,&#x27; I think you call it?&quot;</p>",
+    "<p>Mrs. Fetherel blushed assentingly.</p>",
+    "<p>&quot;And is it out yet?&quot; the Bishop continued.</p>",
+    "<p>&quot;It came out about a week ago. But you haven&#x27;t touched your tea, and it must be quite cold. Let me give you another cup...&quot;</p>",
+    "<p>&quot;My reason for asking,&quot; the Bishop went on, with the bland inexorableness with which, in his younger days, he had been known to continue a sermon after the senior warden had looked four times at his watch--&quot;my reason for asking is, that I hoped I might not be too late to induce you to change the title.&quot;</p>",
+    "<p>Mrs. Fetherel set down the cup she had filled. &quot;The title?&quot; she faltered.</p>",
+    "<p>The Bishop raised a reassuring hand. &quot;Don&#x27;t misunderstand me, dear child; don&#x27;t for a moment imagine that I take it to be in anyway indicative of the contents of the book. I know you too well for that. My first idea was that it had probably been forced on you by an unscrupulous publisher--I know too well to what ignoble compromises one may be driven in such cases!...&quot; He paused, as though to give her the opportunity of confirming this conjecture, but she preserved an apprehensive silence, and he went on, as though taking up the second point in his sermon--&quot;Or, again, the name may have taken your fancy without your realizing all that it implies to minds more alive than yours to offensive innuendoes. It is--ahem--excessively suggestive, and I hope I am not too late to warn you of the false impression it is likely to produce on the very readers whose approbation you would most value. My friend Mrs. Gollinger, for instance--&quot;</p>",
+    "<p>Mrs. Fetherel, as the publication of her novel testified, was in theory a woman of independent views; and if in practise she sometimes failed to live up to her standard, it was rather from an irresistible tendency to adapt herself to her environment than from any conscious lack of moral courage. The Bishop&#x27;s exordium had excited in her that sense of opposition which such admonitions are apt to provoke; but as he went on she felt herself gradually enclosed in an atmosphere in which her theories vainly gasped for breath. The Bishop had the immense dialectical advantage of invalidating any conclusions at variance with his own by always assuming that his premises were among the necessary laws of thought. This method, combined with the habit of ignoring any classifications but his own, created an element in which the first condition of existence was the immediate adoption of his standpoint; so that his niece, as she listened, seemed to feel Mrs. Gollinger&#x27;s Mechlin cap spreading its conventual shadow over her rebellious brow and the &quot;Revue de Paris&quot; at her elbow turning into a copy of the &quot;Reredos.&quot; She had meant to assure her uncle that she was quite aware of the significance of the title she had chosen, that it had been deliberately selected as indicating the subject of her novel, and that the book itself had been written indirect defiance of the class of readers for whose susceptibilities she was alarmed. The words were almost on her lips when the irresistible suggestion conveyed by the Bishop&#x27;s tone and language deflected them into the apologetic murmur, &quot;Oh, uncle, you mustn&#x27;t think--I never meant--&quot; How much farther this current of reaction might have carried her, the historian is unable to computer, for at this point the door opened and her husband entered the room.</p>",
+    "<p>&quot;The first review of your book!&quot; he cried, flourishing a yellow envelope. &quot;My dear Bishop, how lucky you&#x27;re here!&quot;</p>",
+    "<p>Though the trials of married life have been classified and catalogued with exhaustive accuracy, there is one form of conjugal misery which has perhaps received inadequate attention; and that is the suffering of the versatile woman whose husband is not equally adapted to all her moods. Every woman feels for the sister who is compelled to wear a bonnet which does not &quot;go&quot; with her gown; but how much sympathy is given to her whose husband refuses to harmonize with the pose of the moment? Scant justice has, for instance, been done to the misunderstood wife whose husband persists in understanding her; to the submissive helpmate whose taskmaster shuns every opportunity of browbeating her; and to the generous and impulsive being whose bills are paid with philosophic calm. Mrs. Fetherel, as wives go, had been fairly exempt from trials of this nature, for her husband, if undistinguished by pronounced brutality or indifference, had at least the negative merit of being her intellectual inferior. Landscape gardeners, who are aware of the usefulness of a valley in emphasizing the height of a hill, can form an idea of the account to which an accomplished woman may turn such deficiencies; and it need scarcely be said that Mrs. Fetherel had made the most of her opportunities. It was agreeably obvious to every one, Fetherel included, that he was not the man to appreciate such a woman; but there are no limits to man&#x27;s perversity, and he did his best to invalidate this advantage by admiring her without pretending to understand her. What she most suffered from was this fatuous approval: the maddening sense that, however she conducted herself, he would always admire her. Had he belonged to the class whose conversational supplies are drawn from the domestic circle, his wife&#x27;s name would never have been off his lips; and to Mrs. Fetherel&#x27;s sensitive perceptions his frequent silences were indicative of the fact that she was his one topic.</p>",
+    "<p>It was, in part, the attempt to escape this persistent approbation that had driven Mrs. Fetherel to authorship. She had fancied that even the most infatuated husband might be counted onto resent, at least negatively, an attack on the sanctity of the hearth; and her anticipations were heightened by a sense of the unpardonableness of her act. Mrs. Fetherel&#x27;s relations with her husband were in fact complicated by an irrepressible tendency to be fond of him; and there was a certain pleasure in the prospect of a situation that justified the most explicit expiation.</p>",
+    "<p>These hopes Fetherel&#x27;s attitude had already defeated. He read the book with enthusiasm, he pressed it on his friends, he sent a copy to his mother; and his very soul now hung on the verdict of the reviewers. It was perhaps this proof of his general ineptitude that made his wife doubly alive to his special defects; so that his inopportune entrance was aggravated by the very sound of his voice and the hopeless aberration of his smile. Nothing, to the observant, is more indicative of a man&#x27;s character and circumstances than his way of entering a room. The Bishop of Ossining, for instance, brought with him not only an atmosphere of episcopal authority, but an implied opinion on the verbal inspiration of the Scriptures, and on the attitude of the church toward divorce; while the appearance of Mrs. Fetherel&#x27;s husband produced an immediate impression of domestic felicity. His mere aspect implied that there was a well-filled nursery upstairs; that this wife, if she did not sew on his buttons, at least superintended the performance of that task; that they both went to church regularly, and that they dined with his mother every Sunday evening punctually at seven o&#x27;clock.</p>",
+    "<p>All this and more was expressed in the affectionate gesture with which he now raised the yellow envelope above Mrs. Fetherel&#x27;s clutch; and knowing the uselessness of begging him not to be silly, she said, with a dry despair, &quot;You&#x27;re boring the Bishop horribly.&quot;</p>",
+    "<p>Fetherel turned a radiant eye on that dignitary. &quot;She bores us all horribly, doesn&#x27;t she, sir?&quot; he exulted.</p>",
+    "<p>&quot;Have you read it?&quot; said his wife, uncontrollably.</p>",
+    "<p>&quot;Read it? Of course not--it&#x27;s just this minute come. I say, Bishop, you&#x27;re not going--?&quot;</p>",
+    "<p>&quot;Not till I&#x27;ve heard this,&quot; said the Bishop, settling himself in his chair with an indulgent smile.</p>",
+    "<p>His niece glanced at him despairingly. &quot;Don&#x27;t let John&#x27;s nonsense detain you,&quot; she entreated.</p>",
+    "<p>&quot;Detain him? That&#x27;s good,&quot; guffawed Fetherel. &quot;It isn&#x27;t as long as one of his sermons--won&#x27;t take me five minutes to read. Here, listen to this, ladies and gentlemen: &#x27;In this age of festering pessimism and decadent depravity, it is no surprise to the nauseated reviewer to open one more volume saturated with the fetid emanations of the sewer--&#x27;&quot;</p>",
+    "<p>Fetherel, who was not in the habit of reading aloud, paused with a gasp, and the Bishop glanced sharply at his niece, who kept her gaze fixed on the tea-cup she had not yet succeeded in transferring to his hand.--&quot;&#x27;Of the sewer,&#x27;&quot; her husband resumed; &quot;&#x27;but his wonder is proportionately great when he lights on a novel as sweetly inoffensive as Paula Fetherel&#x27;s &quot;Fast and Loose.&quot; Mrs. Fetherel is, we believe, a new hand at fiction, and her work reveals frequent traces of inexperience; but these are more than atoned for by her pure, fresh view of life and her altogether unfashionable regard for the reader&#x27;s moral susceptibilities. Let no one be induced by its distinctly misleading title to forego the enjoyment of this pleasant picture of domestic life, which, in spite of a total lack of force in character-drawing and of consecutiveness in incident, may be described as a distinctly pretty story.&#x27;&quot;</p>",
+    "<p>III</p>",
+    "<p>It was several weeks later that Mrs. Clinch once more brought the plebeian aroma of heated tram-cars and muddy street-crossings into the violet-scented atmosphere of her cousin&#x27;s drawing-room.</p>",
+    "<p>&quot;Well,&quot; she said, tossing a damp bundle of proof into the corner of a silk-cushioned bergere, &quot;I&#x27;ve read it at last and I&#x27;m not so awfully shocked!&quot;</p>",
+    "<p>Mrs. Fetherel, who sat near the fire with her head propped on a languid hand, looked up without speaking.</p>",
+    "<p>&quot;Mercy, Paula,&quot; said her visitor, &quot;you&#x27;re ill.&quot;</p>",
+    "<p>Mrs. Fetherel shook her head. &quot;I was never better,&quot; she said, mournfully.</p>",
+    "<p>&quot;Then may I help myself to tea? Thanks.&quot;</p>",
+    "<p>Mrs. Clinch carefully removed her mended glove before taking a buttered tea-cake; then she glanced again at her cousin.</p>",
+    "<p>&quot;It&#x27;s not what I said just now--?&quot; she ventured.</p>",
+    "<p>&quot;Just now?&quot;</p>",
+    "<p>&quot;About &#x27;Fast and Loose&#x27;? I came to talk it over.&quot;</p>",
+    "<p>Mrs. Fetherel sprang to her feet. &quot;I never,&quot; she cried dramatically, &quot;want to hear it mentioned again!&quot;</p>",
+    "<p>&quot;Paula!&quot; exclaimed Mrs. Clinch, setting down her cup.</p>",
+    "<p>Mrs. Fetherel slowly turned on her an eye brimming with the incommunicable; then, dropping into her seat again, she added, with a tragic laugh, &quot;There&#x27;s nothing left to say.&quot;</p>",
+    "<p>&quot;Nothing--?&quot; faltered Mrs. Clinch, longing for another tea-cake, but feeling the inappropriateness of the impulse in an atmosphere so charged with the portentous. &quot;Do you mean that everything <i>has</i> been said?&quot; She looked tentatively at her cousin. &quot;Haven&#x27;t they been nice?&quot;</p>",
+    "<p>&quot;They&#x27;ve been odious--odious--&quot; Mrs. Fetherel burst out, with an ineffectual clutch at her handkerchief. &quot;It&#x27;s been perfectly intolerable!&quot;</p>",
+    "<p>Mrs. Clinch, philosophically resigning herself to the propriety of taking no more tea, crossed over to her cousin and laid a sympathizing hand on that lady&#x27;s agitated shoulder.</p>",
+    "<p>&quot;It <i>is</i> a bore at first,&quot; she conceded; &quot;but you&#x27;ll be surprised to see how soon one gets used to it.&quot;</p>",
+    "<p>&quot;I shall--never--get--used to it--&quot; Mrs. Fetherel brokenly declared.</p>",
+    "<p>&quot;Have they been so very nasty--all of them?&quot;</p>",
+    "<p>&quot;Every one of them!&quot; the novelist sobbed.</p>",
+    "<p>&quot;I&#x27;m so sorry, dear; it <i>does</i> hurt, I know--but hadn&#x27;t you rather expected it?&quot;</p>",
+    "<p>&quot;Expected it?&quot; cried Mrs. Fetherel, sitting up.</p>",
+    "<p>Mrs. Clinch felt her way warily. &quot;I only mean, dear, that I fancied from what you said before the book came out--that you rather expected--that you&#x27;d rather discounted--&quot;</p>",
+    "<p>&quot;Their recommending it to everybody as a perfectly harmless story?&quot;</p>",
+    "<p>&quot;Good gracious! Is <i>that</i> what they&#x27;ve done?&quot;</p>",
+    "<p>Mrs. Fetherel speechlessly nodded.</p>",
+    "<p>&quot;Every one of them?&quot;</p>",
+    "<p>&quot;Every one--&quot;</p>",
+    "<p>&quot;Whew!&quot; said Mrs. Clinch, with an incipient whistle.</p>",
+    "<p>&quot;Why, you&#x27;ve just said it yourself!&quot; her cousin suddenly reproached her.</p>",
+    "<p>&quot;Said what?&quot;</p>",
+    "<p>&quot;That you weren&#x27;t so <i>awfully</i> shocked--&quot;</p>",
+    "<p>&quot;I? Oh, well--you see, you&#x27;d keyed me up to such a pitch that it wasn&#x27;t quite as bad as I expected--&quot;</p>",
+    "<p>Mrs. Fetherel lifted a smile steeled for the worst. &quot;Why not say at once,&quot; she suggested, &quot;that it&#x27;s a distinctly pretty story?&quot;</p>",
+    "<p>&quot;They haven&#x27;t said <i>that?</i>&quot;</p>",
+    "<p>&quot;They&#x27;ve all said it.&quot;</p>",
+    "<p>&quot;My poor Paula!&quot;</p>",
+    "<p>&quot;Even the Bishop--&quot;</p>",
+    "<p>&quot;The Bishop called it a pretty story?&quot;</p>",
+    "<p>&quot;He wrote me--I&#x27;ve his letter somewhere. The title rather scared him--he wanted me to change it; but when he&#x27;d read the book he wrote that it was all right and that he&#x27;d sent several copies to his friends.&quot;</p>",
+    "<p>&quot;The old hypocrite!&quot; cried Mrs. Clinch. &quot;That was nothing but professional jealousy.&quot;</p>",
+    "<p>&quot;Do you think so?&quot; cried her cousin, brightening.</p>",
+    "<p>&quot;Sure of it, my dear. His own books don&#x27;t sell, and he knew the quickest way to kill yours was to distribute it through the diocese with his blessing.&quot;</p>",
+    "<p>&quot;Then you don&#x27;t really think it&#x27;s a pretty story?&quot;</p>",
+    "<p>&quot;Dear me, no! Not nearly as bad as that--&quot;</p>",
+    "<p>&quot;You&#x27;re so good, Bella--but the reviewers?&quot;</p>",
+    "<p>&quot;Oh, the reviewers,&quot; Mrs. Clinch jeered. She gazed meditatively at the cold remains of her tea-cake. &quot;Let me see,&quot; she said, suddenly; &quot;do you happen to remember if the first review came out in an important paper?&quot;</p>",
+    "<p>&quot;Yes--the &#x27;Radiator.&#x27;&quot;</p>",
+    "<p>&quot;That&#x27;s it! I thought so. Then the others simply followed suit: they often do if a big paper sets the pace. Saves a lot of trouble. Now if you could only have got the &#x27;Radiator&#x27; to denounce you--&quot;</p>",
+    "<p>&quot;That&#x27;s what the Bishop said!&quot; cried Mrs. Fetherel.</p>",
+    "<p>&quot;He did?&quot;</p>",
+    "<p>&quot;He said his only chance of selling &#x27;Through a Glass Brightly&#x27; was to have it denounced on the ground of immorality.&quot;</p>",
+    "<p>&quot;H&#x27;m,&quot; said Mrs. Clinch. &quot;I thought he knew a trick or two.&quot; She turned an illuminated eye on her cousin. &quot;You ought to get <i>him</i> to denounce &#x27;Fast and Loose&#x27;!&quot; she cried.</p>",
+    "<p>Mrs. Fetherel looked at her suspiciously. &quot;I suppose every book must stand or fall on its own merits,&quot; she said in an unconvinced tone.</p>",
+    "<p>&quot;Bosh! That view is as extinct as the post-chaise and the packet-ship--it belongs to the time when people read books. Nobody does that now; the reviewer was the first to set the example, and the public were only too thankful to follow it. At first they read the reviews; now they read only the publishers&#x27; extracts from them. Even these are rapidly being replaced by paragraphs borrowed from the vocabulary of commerce. I often have to look twice before I am sure if I am reading a department-store advertisement or the announcement of a new batch of literature. The publishers will soon be having their &#x27;fall and spring openings&#x27; and their &#x27;special importations for Horse-Show Week.&#x27; But the Bishop is right, of course--nothing helps a book like a rousing attack on its morals; and as the publishers can&#x27;t exactly proclaim the impropriety of their own wares, the task has to be left to the press or the pulpit.&quot;</p>",
+    "<p>&quot;The pulpit--?&quot; Mrs. Fetherel mused.</p>",
+    "<p>&quot;Why, yes--look at those two novels in England last year--&quot;</p>",
+    "<p>Mrs. Fetherel shook her head hopelessly. &quot;There is so much more interest in literature in England than here.&quot;</p>",
+    "<p>&quot;Well, we&#x27;ve got to make the supply create the demand. The Bishop could run your novel up into the hundred thousands in no time.&quot;</p>",
+    "<p>&quot;But if he can&#x27;t make his own sell--?&quot;</p>",
+    "<p>&quot;My dear, a man can&#x27;t very well preach against his own writings!&quot;</p>",
+    "<p>Mrs. Clinch rose and picked up her proofs.</p>",
+    "<p>&quot;I&#x27;m awfully sorry for you, Paula dear,&quot; she concluded, &quot;but I can&#x27;t help being thankful that there&#x27;s no demand for pessimism in the field of natural history. Fancy having to write &#x27;The Fall of a Sparrow,&#x27; or &#x27;How the Plants Misbehave!&#x27;&quot;</p>",
+    "<p>IV</p>",
+    "<p>Mrs. Fetherel, driving up to the Grand Central Station one morning about five months later, caught sight of the distinguished novelist, Archer Hynes, hurrying into the waiting-room ahead of her. Hynes, on his side, recognizing her brougham, turned back to greet her as the footman opened the carriage-door.</p>",
+    "<p>&quot;My dear colleague! Is it possible that we are traveling together?&quot;</p>",
+    "<p>Mrs. Fetherel blushed with pleasure. Hynes had given her two columns of praise in the Sunday &quot;Meteor,&quot; and she had not yet learned to disguise her gratitude.</p>",
+    "<p>&quot;I am going to Ossining,&quot; she said, smilingly.</p>",
+    "<p>&quot;So am I. Why, this is almost as good as an elopement.&quot;</p>",
+    "<p>&quot;And it will end where elopements ought to--in church.&quot;</p>",
+    "<p>&quot;In church? You&#x27;re not going to Ossining to go to church?&quot;</p>",
+    "<p>&quot;Why not? There&#x27;s a special ceremony in the cathedral--the chantry window is to be unveiled.&quot;</p>",
+    "<p>&quot;The chantry window? How picturesque! What <i>is</i> a chantry? And why do you want to see it unveiled? Are you after copy--doing something in the Huysmans manner? &#x27;La Cathedrale,&#x27; eh?&quot;</p>",
+    "<p>&quot;Oh, no.&quot; Mrs. Fetherel hesitated. &quot;I&#x27;m going simply to please my uncle,&quot; she said, at last.</p>",
+    "<p>&quot;Your uncle?&quot;</p>",
+    "<p>&quot;The Bishop, you know.&quot; She smiled.</p>",
+    "<p>&quot;The Bishop--the Bishop of Ossining? Why, wasn&#x27;t he the chap who made that ridiculous attack on your book? Is that prehistoric ass your uncle? Upon my soul, I think you&#x27;re mighty forgiving to travel all the way to Ossining for one of his stained-glass sociables!&quot;</p>",
+    "<p>Mrs. Fetherel&#x27;s smile flowed into a gentle laugh. &quot;Oh, I&#x27;ve never allowed that to interfere with our friendship. My uncle felt dreadfully about having to speak publicly against my book--it was a great deal harder for him than for me--but he thought it his duty to do so. He has the very highest sense of duty.&quot;</p>",
+    "<p>&quot;Well,&quot; said Hynes, with a shrug, &quot;I don&#x27;t know that he didn&#x27;t do you a good turn. Look at that!&quot;</p>",
+    "<p>They were standing near the book-stall, and he pointed to a placard surmounting the counter and emblazoned with the conspicuous announcement: &quot;Fast and Loose. New Edition with Author&#x27;s Portrait. Hundred and Fiftieth Thousand.&quot;</p>",
+    "<p>Mrs. Fetherel frowned impatiently. &quot;How absurd! They&#x27;ve no right to use my picture as a poster!&quot;</p>",
+    "<p>&quot;There&#x27;s our train,&quot; said Hynes; and they began to push their way through the crowd surging toward one of the inner doors.</p>",
+    "<p>As they stood wedged between circumferent shoulders, Mrs. Fetherel became conscious of the fixed stare of a pretty girl who whispered eagerly to her companion: &quot;Look Myrtle! That&#x27;s Paula Fetherel right behind us--I knew her in a minute!&quot;</p>",
+    "<p>&quot;Gracious--where?&quot; cried the other girl, giving her head a twist which swept her Gainsborough plumes across Mrs. Fetherel&#x27;s face.</p>",
+    "<p>The first speaker&#x27;s words had carried beyond her companion&#x27;s ear, and a lemon-colored woman in spectacles, who clutched a copy of the &quot;Journal of Psychology&quot; on one drab-cotton-gloved hand, stretched her disengaged hand across the intervening barrier of humanity.</p>",
+    "<p>&quot;Have I the privilege of addressing the distinguished author of &#x27;Fast and Loose&#x27;? If so, let me thank you in the name of the Woman&#x27;s Psychological League of Peoria for your magnificent courage in raising the standard of revolt against--&quot;</p>",
+    "<p>&quot;You can tell us the rest in the car,&quot; said a fat man, pressing his good-humored bulk against the speaker&#x27;s arm.</p>",
+    "<p>Mrs. Fetherel, blushing, embarrassed and happy, slipped into the space produced by this displacement, and a few moments later had taken her seat in the train.</p>",
+    "<p>She was a little late, and the other chairs were already filled by a company of elderly ladies and clergymen who seemed to belong to the same party, and were still busy exchanging greetings and settling themselves in their places.</p>",
+    "<p>One of the ladies, at Mrs. Fetherel&#x27;s approach, uttered an exclamation of pleasure and advanced with outstretched hand. &quot;My dear Mrs. Fetherel! I am so delighted to see you here. May I hope you are going to the unveiling of the chantry window? The dear Bishop so hoped that you would do so! But perhaps I ought to introduce myself. I am Mrs. Gollinger&quot;--she lowered her voice expressively--&quot;one of your uncle&#x27;s oldest friends, one who has stood close to him through all this sad business, and who knows what he suffered when he felt obliged to sacrifice family affection to the call of duty.&quot;</p>",
+    "<p>Mrs. Fetherel, who had smiled and colored slightly at the beginning of this speech, received its close with a deprecating gesture.</p>",
+    "<p>&quot;Oh, pray don&#x27;t mention it,&quot; she murmured. &quot;I quite understood how my uncle was placed--I bore him no ill will for feeling obliged to preach against my book.&quot;</p>",
+    "<p>&quot;He understood that, and was so touched by it! He has often told me that it was the hardest task he was ever called upon to perform--and, do you know, he quite feels that this unexpected gift of the chantry window is in some way a return for his courage in preaching that sermon.&quot;</p>",
+    "<p>Mrs. Fetherel smiled faintly. &quot;Does he feel that?&quot;</p>",
+    "<p>&quot;Yes; he really does. When the funds for the window were so mysteriously placed at his disposal, just as he had begun to despair of raising them, he assured me that he could not help connecting the fact with his denunciation of your book.&quot;</p>",
+    "<p>&quot;Dear uncle!&quot; sighed Mrs. Fetherel. &quot;Did he say that?&quot;</p>",
+    "<p>&quot;And now,&quot; continued Mrs. Gollinger, with cumulative rapture--&quot;now that you are about to show, by appearing at the ceremony to-day, that there has been no break in your friendly relations, the dear Bishop&#x27;s happiness will be complete. He was so longing to have you come to the unveiling!&quot;</p>",
+    "<p>&quot;He might have counted on me,&quot; said Mrs. Fetherel, still smiling.</p>",
+    "<p>&quot;Ah, that is so beautifully forgiving of you!&quot; cried Mrs. Gollinger, enthusiastically. &quot;But then, the Bishop has always assured me that your real nature was very different from that which--if you will pardon my saying so--seems to be revealed by your brilliant but--er--rather subversive book. &#x27;If you only knew my niece, dear Mrs. Gollinger,&#x27; he always said, &#x27;you would see that her novel was written in all innocence of heart;&#x27; and to tell you the truth, when I first read the book I didn&#x27;t think it so very, <i>very</i> shocking. It wasn&#x27;t till the dear Bishop had explained tome--but, dear me, I mustn&#x27;t take up your time in this way when so many others are anxious to have a word with you.&quot;</p>",
+    "<p>Mrs. Fetherel glanced at her in surprise, and Mrs. Gollinger continued, with a playful smile: &quot;You forget that your face is familiar to thousands whom you have never seen. We all recognized you the moment you entered the train, and my friends here are so eager to make your acquaintance--even those&quot;--her smile deepened--&quot;who thought the dear Bishop not <i>quite unjustified</i> in his attack on your remarkable novel.&quot;</p>",
+    "<p>V</p>",
+    "<p>A religious light filled the chantry of Ossining Cathedral, filtering through the linen curtain which veiled the central window, and mingling with the blaze of tapers on the richly adorned altar.</p>",
+    "<p>In this devout atmosphere, agreeably laden with the incense-like aroma of Easter lilies and forced lilacs, Mrs. Fetherel knelt with a sense of luxurious satisfaction. Beside her sat Archer Hynes, who had remembered that there was to be a church scene in his next novel, and that his impressions of the devotional environment needed refreshing. Mrs. Fetherel was very happy. She was conscious that her entrance had sent a thrill through the female devotees who packed the chantry, and she had humor enough to enjoy the thought that, but for the good Bishop&#x27;s denunciation of her book, the heads of his flock would not have been turned so eagerly in her direction. Moreover, as she had entered she had caught sight of a society reporter, and she knew that her presence, and the fact that she was accompanied by Hynes, would be conspicuously proclaimed in the morning papers. All these evidences of the success of her handiwork might have turned a calmer head than Mrs. Fetherel&#x27;s; and though she had now learned to dissemble her gratification, it still filled her inwardly with a delightful glow.</p>",
+    "<p>The Bishop was somewhat late in appearing, and she employed the interval in meditating on the plot of her next novel, which was already partly sketched out, but for which she had been unable to find a satisfactory denouement. By a not uncommon process of ratiocination, Mrs. Fetherel&#x27;s success had convinced her of her vocation. She was sure now that it was her duty to lay bare the secret plague-spots of society, and she was resolved that there should be no doubt as to the purpose of her new book. Experience had shown her that where she had fancied she was calling a spade a spade she had in fact been alluding in guarded terms to the drawing-room shovel. She was determined not to repeat the same mistake, and she flattered herself that her coming novel would not need an episcopal denunciation to insure its sale, however likely it was to receive this crowning evidence of success.</p>",
+    "<p>She had reached this point in her meditations when the choir burst into song and the ceremony of the unveiling began. The Bishop, almost always felicitous in his addresses to the fair sex, was never more so than when he was celebrating the triumph of one of his cherished purposes. There was a peculiar mixture of Christian humility and episcopal exultation in the manner with which he called attention to the Creator&#x27;s promptness in responding to his demand for funds, and he had never been more happily inspired than in eulogizing the mysterious gift of the chantry window.</p>",
+    "<p>Though no hint of the donor&#x27;s identity had been allowed to escape him, it was generally understood that the Bishop knew who had given the window, and the congregation awaited in a flutter of suspense the possible announcement of a name. None came, however, though the Bishop deliciously titillated the curiosity of his flock by circling ever closer about the interesting secret. He would not disguise from them, he said, that the heart which had divined his inmost wish had been a woman&#x27;s--is it not to woman&#x27;s intuitions that more than half the happiness of earth is owing? What man is obliged to learn by the laborious process of experience, woman&#x27;s wondrous instinct tells her at a glance; and so it had been with this cherished scheme, this unhoped-for completion of their beautiful chantry. So much, at least, he was allowed to reveal; and indeed, had he not done so, the window itself would have spoken for him, since the first glance at its touching subject and exquisite design would show it to have originated in a woman&#x27;s heart. This tribute to the sex was received with an audible sigh of contentment, and the Bishop, always stimulated by such evidence of his sway over his hearers, took up his theme with gathering eloquence.</p>",
+    "<p>Yes--a woman&#x27;s heart had planned the gift, a woman&#x27;s hand had executed it, and, might he add, without too far withdrawing the veil in which Christian beneficence ever loved to drape its acts--might he add that, under Providence, a book, a simple book, a mere tale, in fact, had had its share in the good work for which they were assembled to give thanks?</p>",
+    "<p>At this unexpected announcement, a ripple of excitement ran through the assemblage, and more than one head was abruptly turned in the direction of Mrs. Fetherel, who sat listening in an agony of wonder and confusion. It did not escape the observant novelist at her side that she drew down her veil to conceal an uncontrollable blush, and this evidence of dismay caused him to fix an attentive gaze on her, while from her seat across the aisle, Mrs. Gollinger sent a smile of unctuous approval.</p>",
+    "<p>&quot;A book--a simple book--&quot; the Bishop&#x27;s voice went on above this flutter of mingled emotions. &quot;What is a book? Only a few pages and a little ink--and yet one of the mightiest instruments which Providence has devised for shaping the destinies of man . .. one of the most powerful influences for good or evil which the Creator has placed in the hands of his creatures...&quot;</p>",
+    "<p>The air seemed intolerably close to Mrs. Fetherel, and she drew out her scent-bottle, and then thrust it hurriedly away, conscious that she was still the center of an unenviable attention. And all the while the Bishop&#x27;s voice droned on...</p>",
+    "<p>&quot;And of all forms of literature, fiction is doubtless that which has exercised the greatest sway, for good or ill, over the passions and imagination of the masses. Yes, my friends, I am the first to acknowledge it--no sermon, however eloquent, no theological treatise, however learned and convincing, has ever inflamed the heart and imagination like a novel--a simple novel. Incalculable is the power exercised over humanity by the great magicians of the pen--a power ever enlarging its boundaries and increasing its responsibilities as popular education multiplies the number of readers....Yes, it is the novelist&#x27;s hand which can pour balm on countless human sufferings, or inoculate mankind with the festering poison of a corrupt imagination....&quot;</p>",
+    "<p>Mrs. Fetherel had turned white, and her eyes were fixed with a blind stare of anger on the large-sleeved figure in the center of the chancel.</p>",
+    "<p>&quot;And too often, alas, it is the poison and not the balm which the unscrupulous hand of genius proffers to its unsuspecting readers. But, my friends, why should I continue? None know better than an assemblage of Christian women, such as I am now addressing, the beneficent or baleful influences of modern fiction; and so, when I say that this beautiful chantry window of ours owes its existence in part to the romancer&#x27;s pen&quot;--the Bishop paused, and bending forward, seemed to seek a certain face among the countenances eagerly addressed to his--&quot;when I say that this pen, which for personal reasons it does not become me to celebrate unduly--&quot;</p>",
+    "<p>Mrs. Fetherel at this point half rose, pushing back her chair, which scraped loudly over the marble floor; but Hynes involuntarily laid a warning hand on her arm, and she sank down with a confused murmur about the heat.</p>",
+    "<p>&quot;--When I confess that this pen, which for once at least has proved itself so much mightier than the sword, is that which was inspired to trace the simple narrative of &#x27;Through a Glass Brightly&#x27;&quot;--Mrs. Fetherel looked up with a gasp of mingled relief and anger--&quot;when I tell you, my dear friends, that it was your Bishop&#x27;s own work which first roused the mind of one of his flock to the crying need of a chantry window, I think you will admit that I am justified in celebrating the triumphs of the pen, even though it be the modest instrument which your own Bishop wields.&quot;</p>",
+    "<p>The Bishop paused impressively, and a faint gasp of surprise and disappointment was audible throughout the chantry. Something very different from this conclusion had been expected, and even Mrs. Gollinger&#x27;s lips curled with a slightly ironic smile. But Archer Hynes&#x27;s attention was chiefly reserved for Mrs. Fetherel, whose face had changed with astonishing rapidity from surprise to annoyance, from annoyance to relief, and then back again to something very like indignation.</p>",
+    "<p>The address concluded, the actual ceremony of the unveiling was about to take place, and the attention of the congregation soon reverted to the chancel, where the choir had grouped themselves beneath the veiled window, prepared to burst into a chant of praise as the Bishop drew back the hanging. The moment was an impressive one, and every eye was fixed on the curtain. Even Hynes&#x27;s gaze strayed to it for a moment, but soon returned to his neighbor&#x27;s face; and then he perceived that Mrs. Fetherel, alone of all the persons present, was not looking at the window. Her eyes were fixed in an indignant stare on the Bishop; a flush of anger burned becomingly under her veil, and her hands nervously crumpled the beautifully printed program of the ceremony.</p>",
+    "<p>Hynes broke into a smile of comprehension. He glanced at the Bishop, and back at the Bishop&#x27;s niece; then, as the episcopal hand was solemnly raised to draw back the curtain, he bent and whispered in Mrs. Fetherel&#x27;s ear:</p>",
+    "<p>&quot;Why, you gave it yourself! You wonderful woman, of course you gave it yourself!&quot;</p>",
+    "<p>Mrs. Fetherel raised her eyes to his with a start. Her blush deepened and her lips shaped a hasty &quot;No&quot;; but the denial was deflected into the indignant murmur--&quot;It wasn&#x27;t <i>his</i> silly book that did it anyhow!&quot;</p>"
+  ],
+  "paragraphMeta": [
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    },
+    {
+      "kind": "prose"
+    }
+  ],
+  "contents": [],
+  "images": {
+    "cover": "cover.jpg",
+    "back": "back.jpg",
+    "thumbnail": "thumb.jpg"
+  },
+  "releaseTag": "biblioteca-universal-en-lote-404-453"
+}
