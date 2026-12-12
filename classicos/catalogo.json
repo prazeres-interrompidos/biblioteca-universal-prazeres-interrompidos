@@ -10208,5 +10208,488 @@
     "authorAliases": [
       "Charlotte Perkins Gilman"
     ]
+  },
+  {
+    "id": "gracejos-que-matam",
+    "title": "Gracejos que matam",
+    "author": "Camilo Castelo Branco",
+    "originalTitle": "Gracejos que matam",
+    "language": "pt-PT",
+    "collection": "Novelas",
+    "pdfPages": 58,
+    "downloads": {
+      "epub": {
+        "filename": "gracejos-que-matam.epub",
+        "bytes": 278094,
+        "sha256": "f8f518cbc2ff4ef26cdfcfae5340b87e99ee5c6981d9e01518c265267f5582de"
+      },
+      "pdf": {
+        "filename": "gracejos-que-matam.pdf",
+        "bytes": 465518,
+        "sha256": "439dd04608266d05c0a2de71b8876a81af178c4de3f8a58bc18354584608f461"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "Gracejos que matam, de Camilo Castelo Branco. Novellas do Minho I. Lisboa, Parceria Antonio Maria Pereira, 2.ª edição, 1903.."
+  },
+  {
+    "id": "o-cego-de-landim",
+    "title": "O Cego de Landim",
+    "author": "Camilo Castelo Branco",
+    "originalTitle": "O Cego de Landim",
+    "language": "pt-PT",
+    "collection": "Novelas",
+    "pdfPages": 44,
+    "downloads": {
+      "pdf": {
+        "filename": "o-cego-de-landim.pdf",
+        "bytes": 448817,
+        "sha256": "4910585d30d2bf9a25ef601a1def786e4b4abe9182747667402622eaadfc92e1"
+      },
+      "epub": {
+        "filename": "o-cego-de-landim.epub",
+        "bytes": 277957,
+        "sha256": "34fe0cf96bd435da1f70946aed5573c6269dfeb0cc4a6294c94dca683cce4523"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "O Cego de Landim, de Camilo Castelo Branco. Novellas do Minho I. Lisboa, Parceria Antonio Maria Pereira, 2.ª edição, 1903.."
+  },
+  {
+    "id": "o-arrependimento",
+    "title": "O Arrependimento",
+    "author": "Camilo Castelo Branco",
+    "originalTitle": "O Arrependimento",
+    "language": "pt-PT",
+    "collection": "Romances",
+    "pdfPages": 19,
+    "downloads": {
+      "pdf": {
+        "filename": "o-arrependimento.pdf",
+        "bytes": 391039,
+        "sha256": "a8d80588f58ebda407cc99e5de5b351677dd65faf8c2484f2ac729c02ea88e5c"
+      },
+      "epub": {
+        "filename": "o-arrependimento.epub",
+        "bytes": 246460,
+        "sha256": "87af72d68ed5aaceee22761acc9518fd60e668a447d1b789ba4f440f4b9977ba"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "O Arrependimento, de Camilo Castelo Branco. Annos de prosa. Porto, Antonio José da Silva Teixeira, 1863, pp. 203–217.."
+  },
+  {
+    "id": "el-pajaro-verde",
+    "title": "El pájaro verde",
+    "author": "Juan Valera",
+    "originalTitle": "El pájaro verde",
+    "language": "es",
+    "collection": "Contos",
+    "pdfPages": 35,
+    "downloads": {
+      "pdf": {
+        "filename": "el-pajaro-verde.pdf",
+        "bytes": 450239,
+        "sha256": "54f53ba0537192dc4e4604c8c25a1e81ce78c971001c4dfaf66352ff20775e2d"
+      },
+      "epub": {
+        "filename": "el-pajaro-verde.epub",
+        "bytes": 286901,
+        "sha256": "6297d2cef30414c7516d155abb08bcef2c4fd43c78f6fcb1903dc3c93740f1c1"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "El pájaro verde, de Juan Valera. Cuentos y diálogos. Sevilla, Francisco Alvarez y C.ª, 1882.."
+  },
+  {
+    "id": "parsondes",
+    "title": "Parsondes",
+    "author": "Juan Valera",
+    "originalTitle": "Parsondes",
+    "language": "es",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "epub": {
+        "filename": "parsondes.epub",
+        "bytes": 290229,
+        "sha256": "2f9bd3040869710544fc2bcd860376c2e452461c22f25c0b6cd82d08546ff101"
+      },
+      "pdf": {
+        "filename": "parsondes.pdf",
+        "bytes": 426778,
+        "sha256": "a921e4300ecc3c661faf24cfa9e132363d14e68364c10543c26ac288e4b26950"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "Parsondes, de Juan Valera. Cuentos y diálogos. Sevilla, Francisco Alvarez y C.ª, 1882.."
+  },
+  {
+    "id": "el-centauro",
+    "title": "El centauro",
+    "author": "Leopoldo Alas «Clarín»",
+    "originalTitle": "El centauro",
+    "language": "es",
+    "collection": "Contos",
+    "pdfPages": 8,
+    "downloads": {
+      "epub": {
+        "filename": "el-centauro.epub",
+        "bytes": 260472,
+        "sha256": "2ba6756063b3aef3cfdc43c56aef3a7c7fee25d3cafec93f656e8314a9c68438"
+      },
+      "pdf": {
+        "filename": "el-centauro.pdf",
+        "bytes": 597525,
+        "sha256": "b2cad4a43e58ec95b1df532fe92eaab4b65b85eb8c85e5a9e6c6298e2198fbe6"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "El centauro, de Leopoldo Alas «Clarín». El Señor y lo demás son cuentos. Colección Universal, 1919.."
+  },
+  {
+    "id": "cuento-futuro",
+    "title": "Cuento futuro",
+    "author": "Leopoldo Alas «Clarín»",
+    "originalTitle": "Cuento futuro",
+    "language": "es",
+    "collection": "Contos",
+    "pdfPages": 39,
+    "downloads": {
+      "epub": {
+        "filename": "cuento-futuro.epub",
+        "bytes": 263431,
+        "sha256": "7f1d5b5f459f490d50f3b1f264f5fa81a53a0d9d0294de3a394e48335c8ad75d"
+      },
+      "pdf": {
+        "filename": "cuento-futuro.pdf",
+        "bytes": 632716,
+        "sha256": "0c064f29001f66f1436b6f13ac0a13fb0e5842dd3e74fe94b24513fc38d70fb2"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "Cuento futuro, de Leopoldo Alas «Clarín». El Señor y lo demás son cuentos. Colección Universal, 1919.."
+  },
+  {
+    "id": "la-folle",
+    "title": "La Folle",
+    "author": "Guy de Maupassant",
+    "originalTitle": "La Folle",
+    "language": "fr",
+    "collection": "Contos",
+    "pdfPages": 8,
+    "downloads": {
+      "pdf": {
+        "filename": "la-folle.pdf",
+        "bytes": 355755,
+        "sha256": "1e38c5ae949e7ec1701f53a8b10d219e5d3409c6eb5f31752e91af717e33c9df"
+      },
+      "epub": {
+        "filename": "la-folle.epub",
+        "bytes": 263495,
+        "sha256": "7175756775db3ecd1e7ed058fb8f13219ccc10e7f5e11fbd506b70f82e4a8036"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "La Folle, de Guy de Maupassant. Contes de la Bécasse, 16.ª edição. Paris, 1894. Imagens BnF/Gallica.."
+  },
+  {
+    "id": "aux-champs",
+    "title": "Aux Champs",
+    "author": "Guy de Maupassant",
+    "originalTitle": "Aux Champs",
+    "language": "fr",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "aux-champs.pdf",
+        "bytes": 455243,
+        "sha256": "3a46f3b8fc98da20ad6b194f069329a4e5997afd593a3fbc0442b36c06d9d873"
+      },
+      "epub": {
+        "filename": "aux-champs.epub",
+        "bytes": 358777,
+        "sha256": "fb01ed25bb36bf0c5ba435320a140eb8eb2ca938b9c63fb1cbd4bed0ac4de229"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "Aux Champs, de Guy de Maupassant. Contes de la Bécasse, 16.ª edição. Paris, 1894. Imagens BnF/Gallica.."
+  },
+  {
+    "id": "le-horla",
+    "title": "Le Horla",
+    "author": "Guy de Maupassant",
+    "originalTitle": "Le Horla",
+    "language": "fr",
+    "collection": "Contos",
+    "pdfPages": 38,
+    "downloads": {
+      "epub": {
+        "filename": "le-horla.epub",
+        "bytes": 284316,
+        "sha256": "f12095820ede9a903cb02df4e95ee69584a78deb7a0d4779c815ce5b1add8eca"
+      },
+      "pdf": {
+        "filename": "le-horla.pdf",
+        "bytes": 450464,
+        "sha256": "e9958aa389fa50b210e9c95a99631851ec86537a6e87399b02e763c32e0031b8"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "Le Horla, de Guy de Maupassant. Le Horla, 1887. Versão em diário iniciada em «8 mai». Imagens BnF/Gallica.."
+  },
+  {
+    "id": "il-padre",
+    "title": "Il Padre",
+    "author": "Grazia Deledda",
+    "originalTitle": "Il Padre",
+    "language": "it",
+    "collection": "Contos",
+    "pdfPages": 21,
+    "downloads": {
+      "epub": {
+        "filename": "il-padre.epub",
+        "bytes": 309080,
+        "sha256": "b5b89538e1c058c0d05f094e37df85c940c1cfcfe3a94818a819f6eaea922c06"
+      },
+      "pdf": {
+        "filename": "il-padre.pdf",
+        "bytes": 658792,
+        "sha256": "591986e34afcf2427d815e1c5d15ff317c34de8fe383ec645462767c9a583585"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "Il Padre, de Grazia Deledda. Racconti sardi, 1894."
+  },
+  {
+    "id": "di-notte",
+    "title": "Di Notte",
+    "author": "Grazia Deledda",
+    "originalTitle": "Di Notte",
+    "language": "it",
+    "collection": "Contos",
+    "pdfPages": 30,
+    "downloads": {
+      "pdf": {
+        "filename": "di-notte.pdf",
+        "bytes": 434302,
+        "sha256": "54b37f4587d068d1a5e76bb0235363e5c0880f537ecffdfbc6f25dab8fa3ce9f"
+      },
+      "epub": {
+        "filename": "di-notte.epub",
+        "bytes": 278437,
+        "sha256": "acc256959c7b22b2fcd1aec6af8f1c18baa086c0db648798a3700d4c9bc9478f"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "Di Notte, de Grazia Deledda. Racconti sardi, 1894."
+  },
+  {
+    "id": "o-negro-bonifacio",
+    "title": "O negro Bonifacio",
+    "author": "João Simões Lopes Neto",
+    "originalTitle": "O negro Bonifacio",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "epub": {
+        "filename": "o-negro-bonifacio.epub",
+        "bytes": 283230,
+        "sha256": "362cda0f1531d61966ac460d0a058ad63229b2ca229532745f096f444e544820"
+      },
+      "pdf": {
+        "filename": "o-negro-bonifacio.pdf",
+        "bytes": 419531,
+        "sha256": "bacc8b08231d908bfb59c19308fa09506e844f171d9b72a3a0929c1dd04471e4"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "O negro Bonifacio, de João Simões Lopes Neto. Contos Gäuchescos. Pelotas, Echenique & C., 1912, pp. 25–36.."
+  },
+  {
+    "id": "contrabandista",
+    "title": "Contrabandista",
+    "author": "João Simões Lopes Neto",
+    "originalTitle": "Contrabandista",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "contrabandista.pdf",
+        "bytes": 405057,
+        "sha256": "622d62f3da260c7006d453e19149f0652b9762377501755fb76f699070496532"
+      },
+      "epub": {
+        "filename": "contrabandista.epub",
+        "bytes": 268932,
+        "sha256": "b4883bfd8c351e7652e3c9f6f0802da3878787953f8186d2ee74f0f8d34d2db8"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "Contrabandista, de João Simões Lopes Neto. Contos Gäuchescos. Pelotas, Echenique & C., 1912, pp. 155–166.."
+  },
+  {
+    "id": "el-encaje-roto",
+    "title": "El encaje roto",
+    "author": "Emilia Pardo Bazán",
+    "originalTitle": "El encaje roto",
+    "language": "es",
+    "collection": "Contos",
+    "pdfPages": 8,
+    "downloads": {
+      "pdf": {
+        "filename": "el-encaje-roto.pdf",
+        "bytes": 392598,
+        "sha256": "72cf1995ec4421a6de132236cc98ab7e0c3fa5686055d5ba70bbd881e8ed3739"
+      },
+      "epub": {
+        "filename": "el-encaje-roto.epub",
+        "bytes": 259142,
+        "sha256": "3f1527bb32d1c39337a11619f85063081832fd876e8103e8a3eefb7a7b8f788a"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "El encaje roto, de Emilia Pardo Bazán. Cuentos de amor. Obras completas, tomo 16. Madrid, Administración, R. Velasco, s.d.."
+  },
+  {
+    "id": "el-amor-asesinado",
+    "title": "El amor asesinado",
+    "author": "Emilia Pardo Bazán",
+    "originalTitle": "El amor asesinado",
+    "language": "es",
+    "collection": "Contos",
+    "pdfPages": 6,
+    "downloads": {
+      "pdf": {
+        "filename": "el-amor-asesinado.pdf",
+        "bytes": 348425,
+        "sha256": "3a848a42e1caa0c29d3f6033cbd275ea7657d01419777e1ddf6bb147b9d9377a"
+      },
+      "epub": {
+        "filename": "el-amor-asesinado.epub",
+        "bytes": 257715,
+        "sha256": "55407ac1f3e96e24a43e766cf11c64d926739a53170bed18aadb1f2f767c5ccb"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "El amor asesinado, de Emilia Pardo Bazán. Cuentos de amor. Obras completas, tomo 16. Madrid, Administración, R. Velasco, s.d.."
+  },
+  {
+    "id": "primer-amor",
+    "title": "Primer amor",
+    "author": "Emilia Pardo Bazán",
+    "originalTitle": "Primer amor",
+    "language": "es",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "epub": {
+        "filename": "primer-amor.epub",
+        "bytes": 261409,
+        "sha256": "a2a6e098658349441398ad24b41bf17299714038218de535799e7b1c25c148e1"
+      },
+      "pdf": {
+        "filename": "primer-amor.pdf",
+        "bytes": 398577,
+        "sha256": "9c05b33cec7f3d499ca03efb8f7fed3124a74cacfe7d513f43c70338571d714b"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "Primer amor, de Emilia Pardo Bazán. Cuentos de amor. Obras completas, tomo 16. Madrid, Administración, R. Velasco, s.d.."
+  },
+  {
+    "id": "the-other-two",
+    "title": "The Other Two",
+    "author": "Edith Wharton",
+    "originalTitle": "The Other Two",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 31,
+    "downloads": {
+      "pdf": {
+        "filename": "the-other-two.pdf",
+        "bytes": 432423,
+        "sha256": "a2d11fd911472ef5619bd2f5e60f3b0951fd0ae9ae8a791b9edcc47d8cec2be6"
+      },
+      "epub": {
+        "filename": "the-other-two.epub",
+        "bytes": 274075,
+        "sha256": "cd2b167781b05ffe13fa65db35850ef479e1c3536409125e3e272c0524bfcae8"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "The Other Two, de Edith Wharton. The Descent of Man and Other Stories. New York, Charles Scribner’s Sons, 1904, pp. 71–105.."
+  },
+  {
+    "id": "o-espolio-do-senhor-cypriano",
+    "title": "O espolio do Senhor Cypriano",
+    "author": "Júlio Dinis",
+    "originalTitle": "O espolio do Senhor Cypriano",
+    "language": "pt",
+    "collection": "Contos",
+    "pdfPages": 36,
+    "downloads": {
+      "epub": {
+        "filename": "o-espolio-do-senhor-cypriano.epub",
+        "bytes": 246226,
+        "sha256": "a843d768e3e6cfdd125ffd8269a5498d4b0f278101f3010ae37cc28c7a40f8ec"
+      },
+      "pdf": {
+        "filename": "o-espolio-do-senhor-cypriano.pdf",
+        "bytes": 611571,
+        "sha256": "b54a3599f5b50d68d503486e515b257786b705ea2a00fa6630459af83ca33f52"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "O espolio do Senhor Cypriano, de Júlio Dinis. Serões da provincia. Porto, Viúva Moré, 1870, pp. 97–128.."
+  },
+  {
+    "id": "el-clavo",
+    "title": "El clavo",
+    "author": "Pedro Antonio de Alarcón",
+    "originalTitle": "El clavo",
+    "language": "es",
+    "collection": "Narrativas",
+    "pdfPages": 60,
+    "downloads": {
+      "epub": {
+        "filename": "el-clavo.epub",
+        "bytes": 267475,
+        "sha256": "f7629e5f649ba6052ed3cc33c995943d27980ecbca2a0bc33c0c9b030a7d71ee"
+      },
+      "pdf": {
+        "filename": "el-clavo.pdf",
+        "bytes": 453389,
+        "sha256": "c79f984283d5a82369f6b1b7da0566cf187b713d01a0750fba5adb2503e07b33"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "El clavo, de Pedro Antonio de Alarcón. El clavo (causa célebre). Madrid, B. Rodríguez Serra, 1900. Biblioteca Mignon, XIX, pp. 9–110.."
+  },
+  {
+    "id": "the-dream-of-an-hour",
+    "title": "The Dream of an Hour",
+    "author": "Kate Chopin",
+    "originalTitle": "The Dream of an Hour",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 7,
+    "downloads": {
+      "epub": {
+        "filename": "the-dream-of-an-hour.epub",
+        "bytes": 277842,
+        "sha256": "3377898a529a3d27f0d0d30bb84b669cc131fff476b149f6efe182806f3a4b07"
+      },
+      "pdf": {
+        "filename": "the-dream-of-an-hour.pdf",
+        "bytes": 369138,
+        "sha256": "efd310de00e1edc39028797c9d544ba94af11827bb75e5b5279eaf096e9481c0"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
+    "description": "The Dream of an Hour, de Kate Chopin. Vogue, vol. IV, n.º 23, 6 de dezembro de 1894, p. 360.."
   }
 ]
