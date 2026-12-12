@@ -107,3 +107,5 @@ html[data-view="catalog"] .catalog-total,html[data-view="catalog"] .catalog-brea
 @media(max-width:600px){.catalog-toolbar .search-box{flex:none}.catalog-author-filter select{width:auto;max-width:220px;min-width:0}}
 
 .cover-link img{width:100%;height:auto;aspect-ratio:420/594;object-fit:contain}.page.cover-page img[src$="/cover.jpg"]{object-fit:contain}
+
+.cover-link img,.page.cover-page img[src$="/cover.jpg"]{background-color:#f6f3ed}
