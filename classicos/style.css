@@ -106,7 +106,7 @@ html[data-view="catalog"] .catalog-total,html[data-view="catalog"] .catalog-brea
 .catalog-author-filter select{width:min(245px,100%);max-width:245px}
 @media(max-width:600px){.catalog-toolbar .search-box{flex:none}.catalog-author-filter select{width:auto;max-width:220px;min-width:0}}
 
-.page.cover-page img[src$="/cover.jpg"]{object-fit:contain}
+.page.cover-page img{object-fit:contain}
 
 .book .page.cover-page{background:#fffdf7;border:0;box-shadow:none;margin:0;padding:0}
 .book .page.cover-page img{background:transparent;border:0;box-shadow:none;margin:0;padding:0}
