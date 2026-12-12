@@ -1,0 +1,51 @@
+name: Publicar lote 50 aprovado
+on:
+  push:
+    branches: [preparacao/lote-404-453]
+    paths: ['.github/lote-404-453/manifesto.tsv']
+permissions: {}
+concurrency: lote-404-453
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Conferir manifesto e anexos
+        working-directory: .github/lote-404-453
+        run: |
+          python3 - <<'PY'
+          import csv, hashlib, pathlib, re
+          root = pathlib.Path('.')
+          manifest = root / 'manifesto.tsv'
+          assert hashlib.sha256(manifest.read_bytes()).hexdigest() == 'c619b106bdedcb6e85d0c12aa6986ea487e580ee9c2cbaf6213ff32b493b3ed8'
+          rows = list(csv.DictReader(manifest.open(), delimiter='\t'))
+          names = {row['nome'] for row in rows}
+          assert len(rows) == len(names) == 100
+          assert {p.name for p in root.iterdir()} == names | {manifest.name}
+          for row in rows:
+              name = row['nome']
+              assert re.fullmatch(r'[a-z0-9-]+\.(pdf|epub)', name)
+              path = root / name
+              assert path.is_file() and not path.is_symlink()
+              data = path.read_bytes()
+              assert len(data) == int(row['bytes'])
+              assert hashlib.sha256(data).hexdigest() == row['sha256']
+          PY
+      - name: Criar exclusivamente a nova Release
+        working-directory: .github/lote-404-453
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: biblioteca-universal-en-lote-404-453
+        run: |
+          set -euo pipefail
+          for endpoint in "releases/tags/$TAG" "git/ref/tags/$TAG"; do
+            status=$(curl --silent --show-error -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/$endpoint")
+            test "$status" = 404
+          done
+          gh release create "$TAG" --draft --target f262b403acbef305ce7f2bc2f54c802b82bce8d4 --title "Biblioteca Universal · 50 contos em inglês" --notes "Edições em PDF e EPUB." ./*.pdf ./*.epub
+          gh release edit "$TAG" --draft=false
+
