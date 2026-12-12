@@ -1,0 +1,40 @@
+name: Acrescentar capas revistas com novos URLs
+on:
+  push:
+    branches: [preparacao/capas-billard-a-outra-20261212]
+    paths: ['.github/capas-revistas/manifesto.json']
+permissions: {}
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: .github/capas-revistas
+      - name: Verificar e acrescentar anexos de la-partie-de-billard
+        working-directory: .github/capas-revistas
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: biblioteca-universal-50-edicoes-20261211
+        run: |
+          set -euo pipefail
+          echo 'dd3e5180711bac678fd28f7b009a89e846d64ef84864b2d966f6691e8cca0106  24-la-partie-de-billard-capa-revista.pdf' | sha256sum -c -
+          test "$(stat -c %s '24-la-partie-de-billard-capa-revista.pdf')" = '850265'
+          echo '6d3f6d93bc8e6fb2d6967b8191a032e810277ed8b0a810b3255c1234d631906c  24-la-partie-de-billard-capa-revista.epub' | sha256sum -c -
+          test "$(stat -c %s '24-la-partie-de-billard-capa-revista.epub')" = '809302'
+          gh release upload "$TAG" '24-la-partie-de-billard-capa-revista.pdf' '24-la-partie-de-billard-capa-revista.epub' --repo "$GITHUB_REPOSITORY"
+      - name: Verificar e acrescentar anexos de a-outra
+        working-directory: .github/capas-revistas
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: biblioteca-universal-30-edicoes-20261211
+        run: |
+          set -euo pipefail
+          echo '9600332a9bad68e2972cdd452cb1b9166a358f3d13ffbc708d13b09e686dd981  a-outra_d-joao-da-camara-capa-revista.pdf' | sha256sum -c -
+          test "$(stat -c %s 'a-outra_d-joao-da-camara-capa-revista.pdf')" = '1326602'
+          echo '12ae5973b6b9d725091693a6fc9aeecf38724ae446344752d9ab6803cbf7d07e  a-outra_d-joao-da-camara-capa-revista.epub' | sha256sum -c -
+          test "$(stat -c %s 'a-outra_d-joao-da-camara-capa-revista.epub')" = '1264951'
+          gh release upload "$TAG" 'a-outra_d-joao-da-camara-capa-revista.pdf' 'a-outra_d-joao-da-camara-capa-revista.epub' --repo "$GITHUB_REPOSITORY"

@@ -1,0 +1,48 @@
+[
+  {
+    "slug": "la-partie-de-billard",
+    "folder": "billiard-proof",
+    "tag": "biblioteca-universal-50-edicoes-20261211",
+    "files": [
+      {
+        "old": "24-la-partie-de-billard.pdf",
+        "new": "24-la-partie-de-billard-capa-revista.pdf",
+        "sha": "dd3e5180711bac678fd28f7b009a89e846d64ef84864b2d966f6691e8cca0106",
+        "size": 850265,
+        "oldSha": "0aec1937ce2eac32ba46d3c575b64d6a614b60f03836a0c94069de2ee7a1faeb",
+        "oldSize": 459810
+      },
+      {
+        "old": "24-la-partie-de-billard.epub",
+        "new": "24-la-partie-de-billard-capa-revista.epub",
+        "sha": "6d3f6d93bc8e6fb2d6967b8191a032e810277ed8b0a810b3255c1234d631906c",
+        "size": 809302,
+        "oldSha": "6059f8ce4360a6e43086bc78ed7c5a5063aeb2bafb13f2658faea840be2bcbbd",
+        "oldSize": 421511
+      }
+    ]
+  },
+  {
+    "slug": "a-outra",
+    "folder": "a-outra-review",
+    "tag": "biblioteca-universal-30-edicoes-20261211",
+    "files": [
+      {
+        "old": "a-outra_d-joao-da-camara.pdf",
+        "new": "a-outra_d-joao-da-camara-capa-revista.pdf",
+        "sha": "9600332a9bad68e2972cdd452cb1b9166a358f3d13ffbc708d13b09e686dd981",
+        "size": 1326602,
+        "oldSha": "1f7f967a7c1df048093cec30b94c10ddf35a0338d2b1a46fcb4412946444a13a",
+        "oldSize": 847699
+      },
+      {
+        "old": "a-outra_d-joao-da-camara.epub",
+        "new": "a-outra_d-joao-da-camara-capa-revista.epub",
+        "sha": "12ae5973b6b9d725091693a6fc9aeecf38724ae446344752d9ab6803cbf7d07e",
+        "size": 1264951,
+        "oldSha": "d0fde2e4a0040989422de72918cce1979586635e092c5f08434a1f590054e986",
+        "oldSize": 788667
+      }
+    ]
+  }
+]
