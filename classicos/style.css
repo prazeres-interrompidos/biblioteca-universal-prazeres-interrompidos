@@ -106,6 +106,6 @@ html[data-view="catalog"] .catalog-total,html[data-view="catalog"] .catalog-brea
 .catalog-author-filter select{width:min(245px,100%);max-width:245px}
 @media(max-width:600px){.catalog-toolbar .search-box{flex:none}.catalog-author-filter select{width:auto;max-width:220px;min-width:0}}
 
-.cover-link img{width:100%;height:auto;aspect-ratio:420/594;object-fit:contain}.page.cover-page img[src$="/cover.jpg"]{object-fit:contain}
+.page.cover-page img[src$="/cover.jpg"]{object-fit:contain}
 
-.cover-link img,.page.cover-page img[src$="/cover.jpg"]{background-color:#f6f3ed}
+.page.cover-page img[src$="/cover.jpg"]{background-color:#f6f3ed}
