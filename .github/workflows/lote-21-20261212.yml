@@ -1,0 +1,50 @@
+name: Publicar lote 21 aprovado
+on:
+  push:
+    branches: [preparacao/lote-21-20261212]
+    paths: ['.github/lote-21/Manifesto_21.tsv']
+permissions: {}
+concurrency: lote-21-20261212
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Conferir manifesto e anexos
+        working-directory: .github/lote-21
+        run: |
+          python3 - <<'PY'
+          import csv, hashlib, pathlib, re
+          root = pathlib.Path('.')
+          manifest = root / 'Manifesto_21.tsv'
+          assert hashlib.sha256(manifest.read_bytes()).hexdigest() == '3bfeb18df7235b991d3a6faf5f32fc563c2d5d548065ef3fa2bb6b33c2637222'
+          rows = list(csv.DictReader(manifest.open(), delimiter='\t'))
+          names = {row['nome'] for row in rows}
+          assert len(rows) == len(names) == 42
+          assert {p.name for p in root.iterdir()} == names | {manifest.name}
+          for row in rows:
+              name = row['nome']
+              assert re.fullmatch(r'[a-z0-9-]+\.(pdf|epub)', name)
+              path = root / name
+              assert path.is_file() and not path.is_symlink()
+              data = path.read_bytes()
+              assert len(data) == int(row['bytes'])
+              assert hashlib.sha256(data).hexdigest() == row['SHA256']
+          PY
+      - name: Criar exclusivamente a nova Release
+        working-directory: .github/lote-21
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: biblioteca-universal-lote-21-20261212
+        run: |
+          set -euo pipefail
+          for endpoint in "releases/tags/$TAG" "git/ref/tags/$TAG"; do
+            status=$(curl --silent --show-error -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/$endpoint")
+            test "$status" = 404
+          done
+          gh release create "$TAG" --draft --target f50833ed14fe15a562391b75c2a10beed6afd791 --title "Biblioteca Universal · 21 obras" --notes "Edições em PDF e EPUB." ./*.pdf ./*.epub
+          gh release edit "$TAG" --draft=false
