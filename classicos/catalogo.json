@@ -11841,5 +11841,1155 @@
     },
     "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
     "description": "The Mandarin and the Butterfly, de L. Frank Baum. American Fairy Tales. Chicago, George M. Hill Company, 1901."
+  },
+  {
+    "id": "may-flowers",
+    "title": "May Flowers",
+    "author": "Louisa May Alcott",
+    "originalTitle": "May Flowers",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 41,
+    "downloads": {
+      "pdf": {
+        "filename": "may-flowers.pdf",
+        "bytes": 537407,
+        "sha256": "2e69775bb145cdf7cd8ac459846c9c1d1db1aa72b065b33a9f4fbd430ae8d7b0"
+      },
+      "epub": {
+        "filename": "may-flowers.epub",
+        "bytes": 365684,
+        "sha256": "237550c55dbb83304d5865183a2600749e4dbf0a023ef251316c41dfbf75123d"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "May Flowers, de Louisa May Alcott. A Garland for Girls."
+  },
+  {
+    "id": "an-ivy-spray-and-ladies-slippers",
+    "title": "An Ivy Spray and Ladies’ Slippers",
+    "author": "Louisa May Alcott",
+    "originalTitle": "An Ivy Spray and Ladies’ Slippers",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 28,
+    "downloads": {
+      "pdf": {
+        "filename": "an-ivy-spray-and-ladies-slippers.pdf",
+        "bytes": 464245,
+        "sha256": "e2d6fd5829d1f33f28f9fc076165304d2c3c8b597209855bcbb363164cfba537"
+      },
+      "epub": {
+        "filename": "an-ivy-spray-and-ladies-slippers.epub",
+        "bytes": 348311,
+        "sha256": "6459b6d1c8490dba636839e8e3ef5d7e6fadd87fc383acd6e137d1e73c6a03ee"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "An Ivy Spray and Ladies’ Slippers, de Louisa May Alcott. A Garland for Girls."
+  },
+  {
+    "id": "pansies",
+    "title": "Pansies",
+    "author": "Louisa May Alcott",
+    "originalTitle": "Pansies",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 25,
+    "downloads": {
+      "pdf": {
+        "filename": "pansies.pdf",
+        "bytes": 487341,
+        "sha256": "faba1ab2d4e0332864db3c52a7fd4772a4df767a464cb001e0c57ebb463fadb2"
+      },
+      "epub": {
+        "filename": "pansies.epub",
+        "bytes": 334491,
+        "sha256": "5c0755eeb23387a780f83431138e7ac2a23dd092a1674d5e7bf2ec3f6c088624"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Pansies, de Louisa May Alcott. A Garland for Girls."
+  },
+  {
+    "id": "water-lilies",
+    "title": "Water-Lilies",
+    "author": "Louisa May Alcott",
+    "originalTitle": "Water-Lilies",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 37,
+    "downloads": {
+      "pdf": {
+        "filename": "water-lilies.pdf",
+        "bytes": 543466,
+        "sha256": "68ccd4a955cc934c695db3a84b2a998d8adff31593d78d1b6cb8963ddaaadb0e"
+      },
+      "epub": {
+        "filename": "water-lilies.epub",
+        "bytes": 418028,
+        "sha256": "8e4e2ce48f2d0067f907bc891fec8b198105502fb68f1283affdc38065dab69c"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Water-Lilies, de Louisa May Alcott. A Garland for Girls."
+  },
+  {
+    "id": "poppies-and-wheat",
+    "title": "Poppies and Wheat",
+    "author": "Louisa May Alcott",
+    "originalTitle": "Poppies and Wheat",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 41,
+    "downloads": {
+      "pdf": {
+        "filename": "poppies-and-wheat.pdf",
+        "bytes": 590478,
+        "sha256": "0f52378a5ec25c527b76deedef1915c0d4a81af093b5345da3ab9ffac107f05c"
+      },
+      "epub": {
+        "filename": "poppies-and-wheat.epub",
+        "bytes": 419480,
+        "sha256": "c9b9e3685670693403efc2e37f35c6187fc5d2460675a5bbc0820697be1c227f"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Poppies and Wheat, de Louisa May Alcott. A Garland for Girls."
+  },
+  {
+    "id": "little-button-rose",
+    "title": "Little Button-Rose",
+    "author": "Louisa May Alcott",
+    "originalTitle": "Little Button-Rose",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 47,
+    "downloads": {
+      "pdf": {
+        "filename": "little-button-rose.pdf",
+        "bytes": 535965,
+        "sha256": "c5583fb0e0a0c2ed43693c509558e116c6c46595ba8bd4ac4a64d62d4dce719c"
+      },
+      "epub": {
+        "filename": "little-button-rose.epub",
+        "bytes": 358073,
+        "sha256": "83bb96c53f54c7e74c8245bad11ef1e67e26ea67da21ddbe1d5d0c3f6f904181"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Little Button-Rose, de Louisa May Alcott. A Garland for Girls."
+  },
+  {
+    "id": "the-wedding-knell",
+    "title": "The Wedding Knell",
+    "author": "Nathaniel Hawthorne",
+    "originalTitle": "The Wedding Knell",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 13,
+    "downloads": {
+      "pdf": {
+        "filename": "the-wedding-knell.pdf",
+        "bytes": 526599,
+        "sha256": "300a0e7b129877b4dd9759500f49cdfc50764d631f5c82d525504fd5a5bc6bf2"
+      },
+      "epub": {
+        "filename": "the-wedding-knell.epub",
+        "bytes": 427539,
+        "sha256": "a829c5b537157093ca01d081db9c05d0403c196fee211d1581274ff35d8a5197"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Wedding Knell, de Nathaniel Hawthorne. Twice-Told Tales."
+  },
+  {
+    "id": "the-ministers-black-veil",
+    "title": "The Minister’s Black Veil",
+    "author": "Nathaniel Hawthorne",
+    "originalTitle": "The Minister’s Black Veil",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 21,
+    "downloads": {
+      "pdf": {
+        "filename": "the-ministers-black-veil.pdf",
+        "bytes": 522465,
+        "sha256": "083a60f60989d51f48ed20b75857b7ad15ae189563caa8d2aaa165345d9477b0"
+      },
+      "epub": {
+        "filename": "the-ministers-black-veil.epub",
+        "bytes": 414756,
+        "sha256": "fc1ff3c88f27d8c7117aa38d26e69a32c6ebdb0b88ba508d8684afef4a75dcb0"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Minister’s Black Veil, de Nathaniel Hawthorne. Twice-Told Tales."
+  },
+  {
+    "id": "wakefield",
+    "title": "Wakefield",
+    "author": "Nathaniel Hawthorne",
+    "originalTitle": "Wakefield",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 14,
+    "downloads": {
+      "pdf": {
+        "filename": "wakefield.pdf",
+        "bytes": 454176,
+        "sha256": "0a4ae7c1348ca3ec52e12c89185c3282171f46fed9bf92861b71c9ba67cde4ed"
+      },
+      "epub": {
+        "filename": "wakefield.epub",
+        "bytes": 353773,
+        "sha256": "9db29a9a7a36638e073916ea136d3c44ec4b0a89f4bd8f6805f81b844477caef"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Wakefield, de Nathaniel Hawthorne. Twice-Told Tales."
+  },
+  {
+    "id": "david-swan",
+    "title": "David Swan",
+    "author": "Nathaniel Hawthorne",
+    "originalTitle": "David Swan",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "david-swan.pdf",
+        "bytes": 501180,
+        "sha256": "384739edfce2d7dde82affa90404648ca358e61b12990fad60ec54d2a3c551f7"
+      },
+      "epub": {
+        "filename": "david-swan.epub",
+        "bytes": 404851,
+        "sha256": "77c44cdfacb5cdc72ae84514da5d0abfffcc299316c35bf43216e06089c45b66"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "David Swan, de Nathaniel Hawthorne. Twice-Told Tales."
+  },
+  {
+    "id": "dr-heideggers-experiment",
+    "title": "Dr. Heidegger’s Experiment",
+    "author": "Nathaniel Hawthorne",
+    "originalTitle": "Dr. Heidegger’s Experiment",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 16,
+    "downloads": {
+      "pdf": {
+        "filename": "dr-heideggers-experiment.pdf",
+        "bytes": 428309,
+        "sha256": "142e68eff54d2ed8aed8fa9420b6e7967a5f49e05d2a5c4257bee0aad793874d"
+      },
+      "epub": {
+        "filename": "dr-heideggers-experiment.epub",
+        "bytes": 325953,
+        "sha256": "a7eb1d31d462565da0fcb2970c36742bc5338058e68a20cf002cf4ca175924a6"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Dr. Heidegger’s Experiment, de Nathaniel Hawthorne. Twice-Told Tales."
+  },
+  {
+    "id": "the-ambitious-guest",
+    "title": "The Ambitious Guest",
+    "author": "Nathaniel Hawthorne",
+    "originalTitle": "The Ambitious Guest",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 14,
+    "downloads": {
+      "pdf": {
+        "filename": "the-ambitious-guest.pdf",
+        "bytes": 426555,
+        "sha256": "14bc1eaeaad88a2b977756459cb2db0798ff48ef9ca39996e4ab357723ec9c90"
+      },
+      "epub": {
+        "filename": "the-ambitious-guest.epub",
+        "bytes": 326875,
+        "sha256": "ead76ff1bb02f173c6aec978c585d9f07941872403bf4a5072bc77d7cdf13569"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Ambitious Guest, de Nathaniel Hawthorne. Twice-Told Tales."
+  },
+  {
+    "id": "the-descent-of-man",
+    "title": "The Descent of Man",
+    "author": "Edith Wharton",
+    "originalTitle": "The Descent of Man",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 30,
+    "downloads": {
+      "pdf": {
+        "filename": "the-descent-of-man.pdf",
+        "bytes": 515330,
+        "sha256": "ad6d851a81ce5d9b82167209f7ffc10182069fdfc400cf20f02507833b23c99a"
+      },
+      "epub": {
+        "filename": "the-descent-of-man.epub",
+        "bytes": 356940,
+        "sha256": "b7c6f8af2ff34d6864b028213fb424417ba91ac79158aa5911e7baeca3d43a71"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Descent of Man, de Edith Wharton. The Descent of Man and Other Stories."
+  },
+  {
+    "id": "expiation",
+    "title": "Expiation",
+    "author": "Edith Wharton",
+    "originalTitle": "Expiation",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 35,
+    "downloads": {
+      "pdf": {
+        "filename": "expiation.pdf",
+        "bytes": 527759,
+        "sha256": "68c7966b714b0130037734374d8d77dedd4698ae1715fcea9635cd710cd44ae2"
+      },
+      "epub": {
+        "filename": "expiation.epub",
+        "bytes": 363885,
+        "sha256": "622ec2173fcabaa75180ffc642881a02b7002f8b2715c9bf099b6f91bb40741b"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Expiation, de Edith Wharton. The Descent of Man and Other Stories."
+  },
+  {
+    "id": "the-ladys-maids-bell",
+    "title": "The Lady’s Maid’s Bell",
+    "author": "Edith Wharton",
+    "originalTitle": "The Lady’s Maid’s Bell",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 32,
+    "downloads": {
+      "pdf": {
+        "filename": "the-ladys-maids-bell.pdf",
+        "bytes": 471164,
+        "sha256": "cb60ab9339982316614b1a8b4642eddffc99b9268be925394f04a250f60bd60d"
+      },
+      "epub": {
+        "filename": "the-ladys-maids-bell.epub",
+        "bytes": 310569,
+        "sha256": "56c031b960c9035c5a44b496aa876b15c917e091623c4d38d7e77ffcf0019cde"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Lady’s Maid’s Bell, de Edith Wharton. The Descent of Man and Other Stories."
+  },
+  {
+    "id": "the-mission-of-jane",
+    "title": "The Mission of Jane",
+    "author": "Edith Wharton",
+    "originalTitle": "The Mission of Jane",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 29,
+    "downloads": {
+      "pdf": {
+        "filename": "the-mission-of-jane.pdf",
+        "bytes": 408678,
+        "sha256": "80a9aa761e093a89db0aa17f9775d128c747b2d4ee92e6b272204bfab0437a25"
+      },
+      "epub": {
+        "filename": "the-mission-of-jane.epub",
+        "bytes": 252504,
+        "sha256": "b6fe49cd158cc842a652c91a4da0b5243918c3c507a5b22ece3f114fc53aa6ac"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Mission of Jane, de Edith Wharton. The Descent of Man and Other Stories."
+  },
+  {
+    "id": "the-dilettante",
+    "title": "The Dilettante",
+    "author": "Edith Wharton",
+    "originalTitle": "The Dilettante",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 18,
+    "downloads": {
+      "pdf": {
+        "filename": "the-dilettante.pdf",
+        "bytes": 504686,
+        "sha256": "59bd0e597288a696663992d68b535a2c1244a4bb4910f874c3af622fda6d3aa3"
+      },
+      "epub": {
+        "filename": "the-dilettante.epub",
+        "bytes": 361430,
+        "sha256": "c668354f5e3b1d056f02976f7f3ecd6bdb0db654995e720812fd2b926b3f3a96"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Dilettante, de Edith Wharton. The Descent of Man and Other Stories."
+  },
+  {
+    "id": "an-imaginative-woman",
+    "title": "An Imaginative Woman",
+    "author": "Thomas Hardy",
+    "originalTitle": "An Imaginative Woman",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 37,
+    "downloads": {
+      "pdf": {
+        "filename": "an-imaginative-woman.pdf",
+        "bytes": 546128,
+        "sha256": "e490fdea89977942efca81baa2cd127fa0eab4ad544b72e36ec395c7d8a4f6dd"
+      },
+      "epub": {
+        "filename": "an-imaginative-woman.epub",
+        "bytes": 380509,
+        "sha256": "bef60cab36ad7428316e761cd0887db274f3371b1667ce74f034ed42460f5ac9"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "An Imaginative Woman, de Thomas Hardy. Wessex Tales."
+  },
+  {
+    "id": "the-three-strangers",
+    "title": "The Three Strangers",
+    "author": "Thomas Hardy",
+    "originalTitle": "The Three Strangers",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 34,
+    "downloads": {
+      "pdf": {
+        "filename": "the-three-strangers.pdf",
+        "bytes": 440364,
+        "sha256": "bfccd7bca6fa64973e67322d6a2efa5b491d43ea9834877c8f07167067c1a9b5"
+      },
+      "epub": {
+        "filename": "the-three-strangers.epub",
+        "bytes": 279437,
+        "sha256": "16136e03dc02e0405334015afcee6b9860fbaabd8e991104d4ae163d86dd6c32"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Three Strangers, de Thomas Hardy. Wessex Tales."
+  },
+  {
+    "id": "the-withered-arm",
+    "title": "The Withered Arm",
+    "author": "Thomas Hardy",
+    "originalTitle": "The Withered Arm",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 42,
+    "downloads": {
+      "pdf": {
+        "filename": "the-withered-arm.pdf",
+        "bytes": 531738,
+        "sha256": "cdd780529bce31a2dbc06135c23d6028b6a04a1154c6fddf32a1a12cef07b512"
+      },
+      "epub": {
+        "filename": "the-withered-arm.epub",
+        "bytes": 361094,
+        "sha256": "44f5cba1abe88aa2cfbcc5cd0054337106cc48a627743b6b499c85968b90c608"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Withered Arm, de Thomas Hardy. Wessex Tales."
+  },
+  {
+    "id": "interlopers-at-the-knap",
+    "title": "Interlopers at the Knap",
+    "author": "Thomas Hardy",
+    "originalTitle": "Interlopers at the Knap",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 45,
+    "downloads": {
+      "pdf": {
+        "filename": "interlopers-at-the-knap.pdf",
+        "bytes": 512307,
+        "sha256": "74d53cf43fba80e97692ce6f3972fabd25683875bed31a062ed27c8a74ad9b22"
+      },
+      "epub": {
+        "filename": "interlopers-at-the-knap.epub",
+        "bytes": 338806,
+        "sha256": "8e9abb369b9d9ab0aaa721ce2c1a15afa0a0b212891052d3ce1b55dc9a5f9f34"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Interlopers at the Knap, de Thomas Hardy. Wessex Tales."
+  },
+  {
+    "id": "the-hurrying-of-ludovic",
+    "title": "The Hurrying of Ludovic",
+    "author": "L. M. Montgomery",
+    "originalTitle": "The Hurrying of Ludovic",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 15,
+    "downloads": {
+      "pdf": {
+        "filename": "the-hurrying-of-ludovic.pdf",
+        "bytes": 492694,
+        "sha256": "47abcf54f28f73a6ccfbdab9d3acf3b00d9ec05ff0823c4a667a03fe11c20afc"
+      },
+      "epub": {
+        "filename": "the-hurrying-of-ludovic.epub",
+        "bytes": 351300,
+        "sha256": "89404a5b8ecc01c8b9f3afabb56aae7a6bce7234f139c90187de1246aef62b93"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Hurrying of Ludovic, de L. M. Montgomery. Chronicles of Avonlea."
+  },
+  {
+    "id": "old-lady-lloyd",
+    "title": "Old Lady Lloyd",
+    "author": "L. M. Montgomery",
+    "originalTitle": "Old Lady Lloyd",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 48,
+    "downloads": {
+      "pdf": {
+        "filename": "old-lady-lloyd.pdf",
+        "bytes": 544119,
+        "sha256": "d68597a5faf62a98fc0480c8f0452ec64c50947c87b50ac7cb8f225d842011be"
+      },
+      "epub": {
+        "filename": "old-lady-lloyd.epub",
+        "bytes": 365726,
+        "sha256": "8b54a6b45956c840df4063068c6dc89bc4b91312812df77adfb385dc7f3c2077"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Old Lady Lloyd, de L. M. Montgomery. Chronicles of Avonlea."
+  },
+  {
+    "id": "each-in-his-own-tongue",
+    "title": "Each in His Own Tongue",
+    "author": "L. M. Montgomery",
+    "originalTitle": "Each in His Own Tongue",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 32,
+    "downloads": {
+      "pdf": {
+        "filename": "each-in-his-own-tongue.pdf",
+        "bytes": 539549,
+        "sha256": "540683b44bc09b9f96d70ae1b3cd3b89b18e89f69f46082fbf354a98808b2d0e"
+      },
+      "epub": {
+        "filename": "each-in-his-own-tongue.epub",
+        "bytes": 420592,
+        "sha256": "18a2a0d5ed6fb76033ac624286bd6239ca5fdeace9b5a9b699e6768263154686"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Each in His Own Tongue, de L. M. Montgomery. Chronicles of Avonlea."
+  },
+  {
+    "id": "little-joscelyn",
+    "title": "Little Joscelyn",
+    "author": "L. M. Montgomery",
+    "originalTitle": "Little Joscelyn",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 18,
+    "downloads": {
+      "pdf": {
+        "filename": "little-joscelyn.pdf",
+        "bytes": 420586,
+        "sha256": "4a7f8be087395cd89c078c39c13ccc01d52506a465b25053faa6232b8679a9d0"
+      },
+      "epub": {
+        "filename": "little-joscelyn.epub",
+        "bytes": 276687,
+        "sha256": "2491b7d600998259c4815291fdf1d91a1e2032fb2a1471c53c7275063238752c"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Little Joscelyn, de L. M. Montgomery. Chronicles of Avonlea."
+  },
+  {
+    "id": "the-winning-of-lucinda",
+    "title": "The Winning of Lucinda",
+    "author": "L. M. Montgomery",
+    "originalTitle": "The Winning of Lucinda",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 19,
+    "downloads": {
+      "pdf": {
+        "filename": "the-winning-of-lucinda.pdf",
+        "bytes": 410596,
+        "sha256": "3422ad86c777ce5e5638b8a6fc27d6ce912a9c4862568d47918012a5c1eb0f69"
+      },
+      "epub": {
+        "filename": "the-winning-of-lucinda.epub",
+        "bytes": 305301,
+        "sha256": "e457a05e8f3a84d15059a64b5432e111dcc3006148d2828c6bb6e29f5ee8651f"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Winning of Lucinda, de L. M. Montgomery. Chronicles of Avonlea."
+  },
+  {
+    "id": "old-man-shaws-girl",
+    "title": "Old Man Shaw’s Girl",
+    "author": "L. M. Montgomery",
+    "originalTitle": "Old Man Shaw’s Girl",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 18,
+    "downloads": {
+      "pdf": {
+        "filename": "old-man-shaws-girl.pdf",
+        "bytes": 496549,
+        "sha256": "b62a7141b89b4c5a2d1a165f15e631b9d87b7797f090734ec2dbde8b3d12d99b"
+      },
+      "epub": {
+        "filename": "old-man-shaws-girl.epub",
+        "bytes": 392674,
+        "sha256": "b35d292416f8e716676112a1c41759c3d6be824a18468262d01a226df3b01301"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Old Man Shaw’s Girl, de L. M. Montgomery. Chronicles of Avonlea."
+  },
+  {
+    "id": "the-god-of-his-fathers",
+    "title": "The God of His Fathers",
+    "author": "Jack London",
+    "originalTitle": "The God of His Fathers",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 23,
+    "downloads": {
+      "pdf": {
+        "filename": "the-god-of-his-fathers.pdf",
+        "bytes": 507552,
+        "sha256": "3768c88787f7288c6bb9d3058498a7468842864a71f4b3b5fe0ca1ec3a20ffe1"
+      },
+      "epub": {
+        "filename": "the-god-of-his-fathers.epub",
+        "bytes": 358491,
+        "sha256": "65b574d1338973610f229c88a309b0f7012d0ee09c1396f469e98c204a0eb8f6"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The God of His Fathers, de Jack London. The God of His Fathers: Tales of the Klondyke."
+  },
+  {
+    "id": "the-great-interrogation",
+    "title": "The Great Interrogation",
+    "author": "Jack London",
+    "originalTitle": "The Great Interrogation",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 22,
+    "downloads": {
+      "pdf": {
+        "filename": "the-great-interrogation.pdf",
+        "bytes": 478344,
+        "sha256": "4f612d6a4b5f60e2e84605fd0bac834189b66e86bca6b8a5f1c67d1b56420292"
+      },
+      "epub": {
+        "filename": "the-great-interrogation.epub",
+        "bytes": 329896,
+        "sha256": "a729a005e9c2c7f0f93e9ccda5941be08dfb8257241ede5ef6fb0be0587c223e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Great Interrogation, de Jack London. The God of His Fathers: Tales of the Klondyke."
+  },
+  {
+    "id": "the-man-with-the-gash",
+    "title": "The Man with the Gash",
+    "author": "Jack London",
+    "originalTitle": "The Man with the Gash",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 18,
+    "downloads": {
+      "pdf": {
+        "filename": "the-man-with-the-gash.pdf",
+        "bytes": 482154,
+        "sha256": "3c26f22f80e05dcfe730b1fd5d2f778673a2ea4bc8c3f63f8ca6e11f3909f3ed"
+      },
+      "epub": {
+        "filename": "the-man-with-the-gash.epub",
+        "bytes": 337780,
+        "sha256": "994cd07ff6bd002ab397469318c5b6e071a9e83b86b92dfc910c144c0f771503"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Man with the Gash, de Jack London. The God of His Fathers: Tales of the Klondyke."
+  },
+  {
+    "id": "grit-of-women",
+    "title": "Grit of Women",
+    "author": "Jack London",
+    "originalTitle": "Grit of Women",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 20,
+    "downloads": {
+      "pdf": {
+        "filename": "grit-of-women.pdf",
+        "bytes": 416085,
+        "sha256": "a606815921063a72075f73a0f072fdb24ccf8f966e5e918ac6e9580b24016f65"
+      },
+      "epub": {
+        "filename": "grit-of-women.epub",
+        "bytes": 269571,
+        "sha256": "efba7ab23d2ed75d65bf755ad1b8ad9acd6fad633a8749bd24d0b04d10dba93c"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Grit of Women, de Jack London. The God of His Fathers: Tales of the Klondyke."
+  },
+  {
+    "id": "a-daughter-of-the-aurora",
+    "title": "A Daughter of the Aurora",
+    "author": "Jack London",
+    "originalTitle": "A Daughter of the Aurora",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 15,
+    "downloads": {
+      "pdf": {
+        "filename": "a-daughter-of-the-aurora.pdf",
+        "bytes": 417498,
+        "sha256": "f46693fb2fddf2b6ea53c738fbdbe4863d2a3a7d5496489ffffdc2e8830036c6"
+      },
+      "epub": {
+        "filename": "a-daughter-of-the-aurora.epub",
+        "bytes": 316900,
+        "sha256": "bf772229fdd03e899f69e1f4a608271aeaaeeffe78e3f6bc2d8ba8bfe43a4407"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "A Daughter of the Aurora, de Jack London. The God of His Fathers: Tales of the Klondyke."
+  },
+  {
+    "id": "the-bridge-builders",
+    "title": "The Bridge-Builders",
+    "author": "Rudyard Kipling",
+    "originalTitle": "The Bridge-Builders",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 46,
+    "downloads": {
+      "pdf": {
+        "filename": "the-bridge-builders.pdf",
+        "bytes": 532732,
+        "sha256": "8b478ed502a7ec462eb46cf542bb0a283620fa829dd80382f6b91c41a4e4f967"
+      },
+      "epub": {
+        "filename": "the-bridge-builders.epub",
+        "bytes": 356239,
+        "sha256": "5fca6fdb6fab77521416a4a5dcfa84dd0d4ae7913a7417712fe81a9fc141e24c"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Bridge-Builders, de Rudyard Kipling. The Day's Work."
+  },
+  {
+    "id": "a-walking-delegate",
+    "title": "A Walking Delegate",
+    "author": "Rudyard Kipling",
+    "originalTitle": "A Walking Delegate",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 32,
+    "downloads": {
+      "pdf": {
+        "filename": "a-walking-delegate.pdf",
+        "bytes": 573944,
+        "sha256": "2e57735692bac2b3a8dab775f896a2707cd39ce3a0c4f2f3cff4f14ac9a096f5"
+      },
+      "epub": {
+        "filename": "a-walking-delegate.epub",
+        "bytes": 413768,
+        "sha256": "2145d34591ad4a2f79cd880bad0bf2f4c02deb3a6a09062c6efa5704a6692680"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "A Walking Delegate, de Rudyard Kipling. The Day's Work."
+  },
+  {
+    "id": "the-ship-that-found-herself",
+    "title": "The Ship that Found Herself",
+    "author": "Rudyard Kipling",
+    "originalTitle": "The Ship that Found Herself",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 25,
+    "downloads": {
+      "pdf": {
+        "filename": "the-ship-that-found-herself.pdf",
+        "bytes": 479409,
+        "sha256": "af7ae707e8830fe2b86a0884f76012572243cac832419c44f6e78cb67c635f79"
+      },
+      "epub": {
+        "filename": "the-ship-that-found-herself.epub",
+        "bytes": 326296,
+        "sha256": "f7195574a3040763196e4d7acbe8f5116bf6210afd37f01e535c0a21f3dc25aa"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Ship that Found Herself, de Rudyard Kipling. The Day's Work."
+  },
+  {
+    "id": "the-maltese-cat",
+    "title": "The Maltese Cat",
+    "author": "Rudyard Kipling",
+    "originalTitle": "The Maltese Cat",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 29,
+    "downloads": {
+      "pdf": {
+        "filename": "the-maltese-cat.pdf",
+        "bytes": 491184,
+        "sha256": "11aa84a8fddd98a24584eeb9331c8ead7872c4bd8596d0d1ee410c20191b0f6a"
+      },
+      "epub": {
+        "filename": "the-maltese-cat.epub",
+        "bytes": 333949,
+        "sha256": "554ebc33c154078c799d8acf9d83aa63a8a42a07ebb3e5ab9a4d3b72ce268f9b"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Maltese Cat, de Rudyard Kipling. The Day's Work."
+  },
+  {
+    "id": "an-error-in-the-fourth-dimension",
+    "title": "An Error in the Fourth Dimension",
+    "author": "Rudyard Kipling",
+    "originalTitle": "An Error in the Fourth Dimension",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 25,
+    "downloads": {
+      "pdf": {
+        "filename": "an-error-in-the-fourth-dimension.pdf",
+        "bytes": 524191,
+        "sha256": "02ae394972db6af6df77dd952464fb4743c9217bc3cbb0ff27bad46f66c059c1"
+      },
+      "epub": {
+        "filename": "an-error-in-the-fourth-dimension.epub",
+        "bytes": 371829,
+        "sha256": "ae0a92a75fc61312b526656ef8fd4b9e2171e17094dfb60505cae7f3c0da70b5"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "An Error in the Fourth Dimension, de Rudyard Kipling. The Day's Work."
+  },
+  {
+    "id": "my-sunday-at-home",
+    "title": "My Sunday at Home",
+    "author": "Rudyard Kipling",
+    "originalTitle": "My Sunday at Home",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 20,
+    "downloads": {
+      "pdf": {
+        "filename": "my-sunday-at-home.pdf",
+        "bytes": 454146,
+        "sha256": "c1df9f3fea845c95f0db2140ab8cb06227b26af7a5da0958d7fbb537e115ceca"
+      },
+      "epub": {
+        "filename": "my-sunday-at-home.epub",
+        "bytes": 307183,
+        "sha256": "a8643f151eab7b08fe2b6d24b3e8a17985f1baea3c62eccbc9408ad468e5870d"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "My Sunday at Home, de Rudyard Kipling. The Day's Work."
+  },
+  {
+    "id": "tobins-palm",
+    "title": "Tobin’s Palm",
+    "author": "O. Henry",
+    "originalTitle": "Tobin’s Palm",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 13,
+    "downloads": {
+      "pdf": {
+        "filename": "tobins-palm.pdf",
+        "bytes": 419321,
+        "sha256": "a24a27d9789a397f6af92b0664f06f266fe31c27cf96d1450284aa41b5c11e83"
+      },
+      "epub": {
+        "filename": "tobins-palm.epub",
+        "bytes": 280582,
+        "sha256": "6ca6cc9c1afc214cc327a62cfaac67440a328e32426a95c6ccdf7e24bf31254c"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Tobin’s Palm, de O. Henry. The Four Million."
+  },
+  {
+    "id": "between-rounds",
+    "title": "Between Rounds",
+    "author": "O. Henry",
+    "originalTitle": "Between Rounds",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "between-rounds.pdf",
+        "bytes": 491935,
+        "sha256": "ebb34981c43d7d3658e7b0ba94681d9e379e093c039b375c9d625f9caba23da7"
+      },
+      "epub": {
+        "filename": "between-rounds.epub",
+        "bytes": 355511,
+        "sha256": "f810d81f56d96fea0d1de52211928aeff05c10713cbc2c67a7466518d7747512"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Between Rounds, de O. Henry. The Four Million."
+  },
+  {
+    "id": "the-skylight-room",
+    "title": "The Skylight Room",
+    "author": "O. Henry",
+    "originalTitle": "The Skylight Room",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "the-skylight-room.pdf",
+        "bytes": 369621,
+        "sha256": "835ea3868c9e76455bf5bbde9b4fc072e570009e92ccc475c851677650635b1f"
+      },
+      "epub": {
+        "filename": "the-skylight-room.epub",
+        "bytes": 272259,
+        "sha256": "1c5d16fee77eba03705d789501eccf74fff30f3d780335ec159ee2970b0b8952"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Skylight Room, de O. Henry. The Four Million."
+  },
+  {
+    "id": "a-service-of-love",
+    "title": "A Service of Love",
+    "author": "O. Henry",
+    "originalTitle": "A Service of Love",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "a-service-of-love.pdf",
+        "bytes": 430692,
+        "sha256": "d59bdaefe9303507271c9ce6eba5e7f4e629c51a38d757b0489bec8ab7ab2e35"
+      },
+      "epub": {
+        "filename": "a-service-of-love.epub",
+        "bytes": 334685,
+        "sha256": "bf3b4044345787155159ea0a9dc98831ad06d275fc5a31d46a583e0e7491f7b7"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "A Service of Love, de O. Henry. The Four Million."
+  },
+  {
+    "id": "the-coming-out-of-maggie",
+    "title": "The Coming-Out of Maggie",
+    "author": "O. Henry",
+    "originalTitle": "The Coming-Out of Maggie",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "the-coming-out-of-maggie.pdf",
+        "bytes": 408767,
+        "sha256": "d1a440f632012bc21e2287e68f478bc2f0169c026f552cc967671736a9f9fcd0"
+      },
+      "epub": {
+        "filename": "the-coming-out-of-maggie.epub",
+        "bytes": 311080,
+        "sha256": "d2b920faf1da104da7c59ffd272f6df048fff1e30c54a796ba2c41888e662555"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Coming-Out of Maggie, de O. Henry. The Four Million."
+  },
+  {
+    "id": "memoirs-of-a-yellow-dog",
+    "title": "Memoirs of a Yellow Dog",
+    "author": "O. Henry",
+    "originalTitle": "Memoirs of a Yellow Dog",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "memoirs-of-a-yellow-dog.pdf",
+        "bytes": 343020,
+        "sha256": "2f743930e572fc0433bc6654528f7fb137aa2cf0641b0309806cfddb6df5811f"
+      },
+      "epub": {
+        "filename": "memoirs-of-a-yellow-dog.epub",
+        "bytes": 248627,
+        "sha256": "4433234556cc8967531ac8d39056ac77c6f5b98cac3d2a5525a3bf27c6184987"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Memoirs of a Yellow Dog, de O. Henry. The Four Million."
+  },
+  {
+    "id": "springtime-la-carte",
+    "title": "Springtime à la Carte",
+    "author": "O. Henry",
+    "originalTitle": "Springtime à la Carte",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "springtime-la-carte.pdf",
+        "bytes": 445592,
+        "sha256": "6770076e3008ae04ce82542b8d76feeb27e2e77a93b33546405ea3c0cb7b6ee5"
+      },
+      "epub": {
+        "filename": "springtime-la-carte.epub",
+        "bytes": 308878,
+        "sha256": "4b519614b857e8e17cc8dacdbf34f887cb4f2a8136846c2883bf07d39866de88"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Springtime à la Carte, de O. Henry. The Four Million."
+  },
+  {
+    "id": "the-furnished-room",
+    "title": "The Furnished Room",
+    "author": "O. Henry",
+    "originalTitle": "The Furnished Room",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "the-furnished-room.pdf",
+        "bytes": 487179,
+        "sha256": "3a8bdd8670d42174408b1e40dcf98089e37832c9c735472e616f4aeadcd1f71b"
+      },
+      "epub": {
+        "filename": "the-furnished-room.epub",
+        "bytes": 350539,
+        "sha256": "5e01bb189c8f3a9cea293ea94d352313334ef9e933d22a6d1d5ca36c25d2a154"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Furnished Room, de O. Henry. The Four Million."
+  },
+  {
+    "id": "will-o-the-mill",
+    "title": "Will o’ the Mill",
+    "author": "Robert Louis Stevenson",
+    "originalTitle": "Will o’ the Mill",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 36,
+    "downloads": {
+      "pdf": {
+        "filename": "will-o-the-mill.pdf",
+        "bytes": 503327,
+        "sha256": "8e1a9ec6bcff5d096f77d0ee1278cf456ec20e0a98a01d451152e12f9e7082e0"
+      },
+      "epub": {
+        "filename": "will-o-the-mill.epub",
+        "bytes": 338343,
+        "sha256": "6bd7ee51e8821c60406eaef5a59b544d96d75a8e200355374bc0554fb5c496f9"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Will o’ the Mill, de Robert Louis Stevenson. The Merry Men, and Other Tales and Fables."
+  },
+  {
+    "id": "markheim",
+    "title": "Markheim",
+    "author": "Robert Louis Stevenson",
+    "originalTitle": "Markheim",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 25,
+    "downloads": {
+      "pdf": {
+        "filename": "markheim.pdf",
+        "bytes": 373901,
+        "sha256": "1d431548b399737354c7f980a12a788df6e6a538f6f8c1f6ae201d178790b417"
+      },
+      "epub": {
+        "filename": "markheim.epub",
+        "bytes": 261999,
+        "sha256": "7c5b560368c7b3ea29a84c36104feb48032116e114e99559da1c34d510e95dc6"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Markheim, de Robert Louis Stevenson. The Merry Men, and Other Tales and Fables."
+  },
+  {
+    "id": "thrawn-janet",
+    "title": "Thrawn Janet",
+    "author": "Robert Louis Stevenson",
+    "originalTitle": "Thrawn Janet",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 16,
+    "downloads": {
+      "pdf": {
+        "filename": "thrawn-janet.pdf",
+        "bytes": 482921,
+        "sha256": "beb35a8ade7378326c172126a7b7b9ec7b1199f5f2d31d962376e2437488c374"
+      },
+      "epub": {
+        "filename": "thrawn-janet.epub",
+        "bytes": 380919,
+        "sha256": "a9c4b7a0b599e1f219d986501dd1d4a612dfe9fa9bdffe20a034799b7045f279"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "Thrawn Janet, de Robert Louis Stevenson. The Merry Men, and Other Tales and Fables."
+  },
+  {
+    "id": "the-treasure-of-franchard",
+    "title": "The Treasure of Franchard",
+    "author": "Robert Louis Stevenson",
+    "originalTitle": "The Treasure of Franchard",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 79,
+    "downloads": {
+      "pdf": {
+        "filename": "the-treasure-of-franchard.pdf",
+        "bytes": 540149,
+        "sha256": "f0a603c9298b8f885ac25f0387e8601a0e4e1e820f935371f18b2288c844eaf5"
+      },
+      "epub": {
+        "filename": "the-treasure-of-franchard.epub",
+        "bytes": 327168,
+        "sha256": "3d67b9fedf8772d8f969a42e0d268be33b9f5d9d6fe71fe6f16f32851edc3d84"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
+    "description": "The Treasure of Franchard, de Robert Louis Stevenson. The Merry Men, and Other Tales and Fables."
   }
 ]
