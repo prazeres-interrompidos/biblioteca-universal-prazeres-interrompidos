@@ -233,6 +233,41 @@
       const language = languageLabels[editionLanguage(b)];
       return language ? prefix + language : 'Língua não indicada';
     };
+    const batchSize = 50;
+    let results = [];
+    let shown = 0;
+    const more = document.createElement('button');
+    more.type = 'button';
+    more.className = 'button';
+    more.setAttribute('aria-controls', list.id);
+    const progress = document.createElement('p');
+    progress.setAttribute('role', 'status');
+    list.after(progress, more);
+
+    function appendBatch(moveFocus) {
+      const start = shown;
+      const fragment = document.createElement('template');
+      fragment.innerHTML = results.slice(start, start + batchSize).map((b, index) => `<article class="book-card">
+        <a class="cover-link" href="${esc(readerUrl(b))}" aria-label="Ler ${esc(b.title)}, de ${esc(b.author)}"><img src="${asset(`books/${b.id}/thumb.jpg`)}" width="420" height="594" alt="Capa de ${esc(b.title)}" ${start + index >= 4 ? 'loading="lazy"' : 'fetchpriority="high"'}></a>
+        <div><div class="eyebrow">Coleção ${esc(b.collection)}</div><${heading}><a href="${esc(readerUrl(b))}">${esc(b.title)}</a></${heading}><p class="author">${esc(b.author)}</p>
+        ${home ? '' : `<p class="book-description">${catalogDescription(b)}</p>
+        <p class="book-facts"><span>${esc(languageText(b, 'Edição em '))}</span><span>${b.pdfPages} páginas em PDF</span><span>Distribuição gratuita</span></p>`}
+        <div class="actions"><a class="button primary" href="${esc(readerUrl(b))}">${icon('book')}${home ? 'Ler' : 'Ler o livro'}</a>${downloadButtons(b)}<button class="button quiet" data-share-book="${b.id}">${icon('share')}Partilhar</button></div>
+        ${home ? '<p class="book-language">' + esc(languageText(b, 'Em ')) + '</p>' : `<p class="downloads-note">PDF · ${size(b.downloads.pdf.bytes)} &nbsp; / &nbsp; EPUB · ${size(b.downloads.epub.bytes)}</p>${episodeMarkup(b)}`}</div></article>`).join('');
+      $$('[data-share-book]', fragment.content).forEach(button => button.addEventListener('click', () => share(books.find(b => b.id === button.dataset.shareBook))));
+      if (home) $$('.cover-link img', fragment.content).forEach(fitShortCover);
+      enhanceAudioPlayers(fragment.content);
+      const firstLink = fragment.content.querySelector('.cover-link');
+      list.append(fragment.content);
+      shown = Math.min(start + batchSize, results.length);
+      const remaining = results.length - shown;
+      more.hidden = remaining === 0;
+      more.style.display = remaining ? '' : 'none';
+      more.textContent = 'Mostrar mais ' + Math.min(batchSize, remaining);
+      progress.textContent = 'A mostrar ' + shown + ' de ' + results.length + (results.length === 1 ? ' livro encontrado.' : ' livros encontrados.');
+      if (moveFocus && firstLink) firstLink.focus();
+    }
+    more.addEventListener('click', () => appendBatch(true));
     const heading = home ? 'h3' : 'h2';
     const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
     function render() {
@@ -252,18 +287,13 @@
       const found = special ? matching.filter(b => special.books.has(b.id)) : matching;
       if (specials.size) updateSpecials(matching);
       $$('audio',list).forEach(audio => audio.pause());
-      list.innerHTML = found.map((b, index) => `<article class="book-card">
-        <a class="cover-link" href="${esc(readerUrl(b))}" aria-label="Ler ${esc(b.title)}, de ${esc(b.author)}"><img src="${asset(`books/${b.id}/thumb.jpg`)}" width="420" height="594" alt="Capa de ${esc(b.title)}" ${home && index >= 4 ? 'loading="lazy"' : 'fetchpriority="high"'}></a>
-        <div><div class="eyebrow">Coleção ${esc(b.collection)}</div><${heading}><a href="${esc(readerUrl(b))}">${esc(b.title)}</a></${heading}><p class="author">${esc(b.author)}</p>
-        ${home ? '' : `<p class="book-description">${catalogDescription(b)}</p>
-        <p class="book-facts"><span>${esc(languageText(b, 'Edição em '))}</span><span>${b.pdfPages} páginas em PDF</span><span>Distribuição gratuita</span></p>`}
-        <div class="actions"><a class="button primary" href="${esc(readerUrl(b))}">${icon('book')}${home ? 'Ler' : 'Ler o livro'}</a>${downloadButtons(b)}<button class="button quiet" data-share-book="${b.id}">${icon('share')}Partilhar</button></div>
-        ${home ? '<p class="book-language">' + esc(languageText(b, 'Em ')) + '</p>' : `<p class="downloads-note">PDF · ${size(b.downloads.pdf.bytes)} &nbsp; / &nbsp; EPUB · ${size(b.downloads.epub.bytes)}</p>${episodeMarkup(b)}`}</div></article>`).join('') || (language && !query && !collection && !author && !selectedSpecial
+      results = found;
+      shown = 0;
+      list.replaceChildren();
+      appendBatch(false);
+      if (!found.length) list.innerHTML = (language && !query && !collection && !author && !selectedSpecial
         ? `<div class="empty-state">Ainda não há edições em ${esc(languageLabels[language])} no catálogo.</div>`
         : '<div class="empty-state">Não encontrámos livros com estes filtros. Experimente outra seleção ou pesquisa.</div>');
-      $$('[data-share-book]', list).forEach(button => button.addEventListener('click', () => share(books.find(b => b.id === button.dataset.shareBook))));
-      if (home) $$('.cover-link img', list).forEach(fitShortCover);
-      enhanceAudioPlayers(list);
       updateTotals(found,filtered,language,collection);
     }
     $('#search').addEventListener('input', render);
