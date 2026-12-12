@@ -10691,5 +10691,1155 @@
     },
     "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-21-20261212/",
     "description": "The Dream of an Hour, de Kate Chopin. Vogue, vol. IV, n.º 23, 6 de dezembro de 1894, p. 360.."
+  },
+  {
+    "id": "a-scandal-in-bohemia",
+    "title": "A Scandal in Bohemia",
+    "author": "Arthur Conan Doyle",
+    "originalTitle": "A Scandal in Bohemia",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 37,
+    "downloads": {
+      "pdf": {
+        "filename": "a-scandal-in-bohemia.pdf",
+        "bytes": 501608,
+        "sha256": "ef4568f3ac3e2e404a8b793c5c173363fd1f4fcd7ca0d87d0c490fa59b715954"
+      },
+      "epub": {
+        "filename": "a-scandal-in-bohemia.epub",
+        "bytes": 338554,
+        "sha256": "29396a4b985c75b961eaab34cd5ce4a0dfa171a1ba7eefa5463285913b932df7"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "A Scandal in Bohemia, de Arthur Conan Doyle. The Adventures of Sherlock Holmes. Londres, George Newnes, 1892."
+  },
+  {
+    "id": "the-red-headed-league",
+    "title": "The Red-Headed League",
+    "author": "Arthur Conan Doyle",
+    "originalTitle": "The Red-Headed League",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 36,
+    "downloads": {
+      "pdf": {
+        "filename": "the-red-headed-league.pdf",
+        "bytes": 483114,
+        "sha256": "6a9c04dbd22161dd25d3807c207e55d3dd1b390609f411fa74944bf75f8c814b"
+      },
+      "epub": {
+        "filename": "the-red-headed-league.epub",
+        "bytes": 319144,
+        "sha256": "1d999715e4213cd1b119f62c458f0405f62f2bafe60f4bc9e9ebfe7bac74abc0"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Red-Headed League, de Arthur Conan Doyle. The Adventures of Sherlock Holmes. Londres, George Newnes, 1892."
+  },
+  {
+    "id": "a-case-of-identity",
+    "title": "A Case of Identity",
+    "author": "Arthur Conan Doyle",
+    "originalTitle": "A Case of Identity",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 27,
+    "downloads": {
+      "pdf": {
+        "filename": "a-case-of-identity.pdf",
+        "bytes": 507277,
+        "sha256": "fe56e6899de1631ed8d1d1cd934c827581d68b0228f8398059832b402c4ff354"
+      },
+      "epub": {
+        "filename": "a-case-of-identity.epub",
+        "bytes": 352993,
+        "sha256": "61bb7cc4e065bada173a641e624cd6b60c21dd8e4fe236a98a94b667b91fc7c2"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "A Case of Identity, de Arthur Conan Doyle. The Adventures of Sherlock Holmes. Londres, George Newnes, 1892."
+  },
+  {
+    "id": "the-boscombe-valley-mystery",
+    "title": "The Boscombe Valley Mystery",
+    "author": "Arthur Conan Doyle",
+    "originalTitle": "The Boscombe Valley Mystery",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 37,
+    "downloads": {
+      "pdf": {
+        "filename": "the-boscombe-valley-mystery.pdf",
+        "bytes": 626890,
+        "sha256": "08300db9d0da2cc0c021cb4986079b674e4f27de38d658bd39bf121cb8127d42"
+      },
+      "epub": {
+        "filename": "the-boscombe-valley-mystery.epub",
+        "bytes": 462092,
+        "sha256": "818b7b0f1459cb072c46a6eddf498c6107998980bc822e8388baf73012b14e01"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Boscombe Valley Mystery, de Arthur Conan Doyle. The Adventures of Sherlock Holmes. Londres, George Newnes, 1892."
+  },
+  {
+    "id": "the-five-orange-pips",
+    "title": "The Five Orange Pips",
+    "author": "Arthur Conan Doyle",
+    "originalTitle": "The Five Orange Pips",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 30,
+    "downloads": {
+      "pdf": {
+        "filename": "the-five-orange-pips.pdf",
+        "bytes": 540527,
+        "sha256": "f3969af1778b5dc342cfc2dbd4fed3c0ab0fe1c89771dffcf2e354d19baeea5e"
+      },
+      "epub": {
+        "filename": "the-five-orange-pips.epub",
+        "bytes": 384116,
+        "sha256": "b26c78063b5eb956e223c3c58f5f7a4868ab10884199000d25d155867467e879"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Five Orange Pips, de Arthur Conan Doyle. The Adventures of Sherlock Holmes. Londres, George Newnes, 1892."
+  },
+  {
+    "id": "the-man-with-the-twisted-lip",
+    "title": "The Man with the Twisted Lip",
+    "author": "Arthur Conan Doyle",
+    "originalTitle": "The Man with the Twisted Lip",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 37,
+    "downloads": {
+      "pdf": {
+        "filename": "the-man-with-the-twisted-lip.pdf",
+        "bytes": 528474,
+        "sha256": "858943051be89ec81c1eddd1f12e3e6257d3364c8146900b992002f1fbffba6c"
+      },
+      "epub": {
+        "filename": "the-man-with-the-twisted-lip.epub",
+        "bytes": 364857,
+        "sha256": "ccd550044c0d037a758af32e5e36a8cddef20f2aed7b243a86ff3d241e82d37d"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Man with the Twisted Lip, de Arthur Conan Doyle. The Adventures of Sherlock Holmes. Londres, George Newnes, 1892."
+  },
+  {
+    "id": "the-adventure-of-the-blue-carbuncle",
+    "title": "The Adventure of the Blue Carbuncle",
+    "author": "Arthur Conan Doyle",
+    "originalTitle": "The Adventure of the Blue Carbuncle",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 32,
+    "downloads": {
+      "pdf": {
+        "filename": "the-adventure-of-the-blue-carbuncle.pdf",
+        "bytes": 525036,
+        "sha256": "bfd10665ccc0956407fa1fc048ead1b497cb18655b794f40bee365ba13a43465"
+      },
+      "epub": {
+        "filename": "the-adventure-of-the-blue-carbuncle.epub",
+        "bytes": 366177,
+        "sha256": "3990e628781060e5f29a095da79cc6c53b605eb1c6bb98ad497ae93adf908094"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Adventure of the Blue Carbuncle, de Arthur Conan Doyle. The Adventures of Sherlock Holmes. Londres, George Newnes, 1892."
+  },
+  {
+    "id": "the-adventure-of-the-speckled-band",
+    "title": "The Adventure of the Speckled Band",
+    "author": "Arthur Conan Doyle",
+    "originalTitle": "The Adventure of the Speckled Band",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 39,
+    "downloads": {
+      "pdf": {
+        "filename": "the-adventure-of-the-speckled-band.pdf",
+        "bytes": 541454,
+        "sha256": "03f5a8c1d4bd80f7ed8466b6976078752d3545feaf620d86aaa0ceb8a29325c1"
+      },
+      "epub": {
+        "filename": "the-adventure-of-the-speckled-band.epub",
+        "bytes": 415017,
+        "sha256": "e3b8eafbd8290fa8f24495b08f4615859e3aaa7cad52ffe4fece9c053256bd6c"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Adventure of the Speckled Band, de Arthur Conan Doyle. The Adventures of Sherlock Holmes. Londres, George Newnes, 1892."
+  },
+  {
+    "id": "the-adventure-of-the-engineers-thumb",
+    "title": "The Adventure of the Engineer’s Thumb",
+    "author": "Arthur Conan Doyle",
+    "originalTitle": "The Adventure of the Engineer’s Thumb",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 32,
+    "downloads": {
+      "pdf": {
+        "filename": "the-adventure-of-the-engineers-thumb.pdf",
+        "bytes": 544118,
+        "sha256": "537006596301dba50d592d78bb7a18df06084e590803fc6ecebd3b753136cba8"
+      },
+      "epub": {
+        "filename": "the-adventure-of-the-engineers-thumb.epub",
+        "bytes": 384354,
+        "sha256": "5bf3c308dc20da3700e2d9b2a0c58ecc8c2b1f031eea998fd12e574debe034fa"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Adventure of the Engineer’s Thumb, de Arthur Conan Doyle. The Adventures of Sherlock Holmes. Londres, George Newnes, 1892."
+  },
+  {
+    "id": "the-adventure-of-the-noble-bachelor",
+    "title": "The Adventure of the Noble Bachelor",
+    "author": "Arthur Conan Doyle",
+    "originalTitle": "The Adventure of the Noble Bachelor",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 34,
+    "downloads": {
+      "pdf": {
+        "filename": "the-adventure-of-the-noble-bachelor.pdf",
+        "bytes": 596792,
+        "sha256": "a65e7db96e8426ff21c1ca0e0374ac4679a2eb36e75756006444090eb08fad06"
+      },
+      "epub": {
+        "filename": "the-adventure-of-the-noble-bachelor.epub",
+        "bytes": 436013,
+        "sha256": "2b6f58411841d1da3b6954ad81de58b6d88dd9a9ee21b92dfbf33a490c59e181"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Adventure of the Noble Bachelor, de Arthur Conan Doyle. The Adventures of Sherlock Holmes. Londres, George Newnes, 1892."
+  },
+  {
+    "id": "the-adventure-of-the-beryl-coronet",
+    "title": "The Adventure of the Beryl Coronet",
+    "author": "Arthur Conan Doyle",
+    "originalTitle": "The Adventure of the Beryl Coronet",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 37,
+    "downloads": {
+      "pdf": {
+        "filename": "the-adventure-of-the-beryl-coronet.pdf",
+        "bytes": 503201,
+        "sha256": "a0e557237a70e475608803dd9938b2bf5c75cb54721f27164e298869552ac3e6"
+      },
+      "epub": {
+        "filename": "the-adventure-of-the-beryl-coronet.epub",
+        "bytes": 338856,
+        "sha256": "df0fb3d373f15a4c4548aea79236bd6a1dae145fa577a15cb303005101e7f22e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Adventure of the Beryl Coronet, de Arthur Conan Doyle. The Adventures of Sherlock Holmes. Londres, George Newnes, 1892."
+  },
+  {
+    "id": "the-adventure-of-the-copper-beeches",
+    "title": "The Adventure of the Copper Beeches",
+    "author": "Arthur Conan Doyle",
+    "originalTitle": "The Adventure of the Copper Beeches",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 38,
+    "downloads": {
+      "pdf": {
+        "filename": "the-adventure-of-the-copper-beeches.pdf",
+        "bytes": 608425,
+        "sha256": "523c436fd4f732a3db7758f9d40317389e7db90f3231a549a32487dae07ac3bb"
+      },
+      "epub": {
+        "filename": "the-adventure-of-the-copper-beeches.epub",
+        "bytes": 442650,
+        "sha256": "38f6578317d7e260e7252816e23f57d0b2765491619cd3d356ed53983688760e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Adventure of the Copper Beeches, de Arthur Conan Doyle. The Adventures of Sherlock Holmes. Londres, George Newnes, 1892."
+  },
+  {
+    "id": "the-sisters",
+    "title": "The Sisters",
+    "author": "James Joyce",
+    "originalTitle": "The Sisters",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 14,
+    "downloads": {
+      "pdf": {
+        "filename": "the-sisters.pdf",
+        "bytes": 359941,
+        "sha256": "8a2f4f34c2f94df43ef0548cf1b93b16d615e17c67129e1ccfea79dc71478e25"
+      },
+      "epub": {
+        "filename": "the-sisters.epub",
+        "bytes": 220153,
+        "sha256": "77ee608e9fe0bde490bff3edc76f1d6b803aae942ec19f065bdb8ab97d489c23"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Sisters, de James Joyce. Dubliners. Londres, Grant Richards, 1914."
+  },
+  {
+    "id": "an-encounter",
+    "title": "An Encounter",
+    "author": "James Joyce",
+    "originalTitle": "An Encounter",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 13,
+    "downloads": {
+      "pdf": {
+        "filename": "an-encounter.pdf",
+        "bytes": 462031,
+        "sha256": "48b209f87ac36d8f3e0ed0a3ffe04238667dcbdc0544b7b73494baea67790d04"
+      },
+      "epub": {
+        "filename": "an-encounter.epub",
+        "bytes": 322849,
+        "sha256": "ee2cc5803c794e176b4821506ffca367ba169d33e9bd08be59ba9e80c6366521"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "An Encounter, de James Joyce. Dubliners. Londres, Grant Richards, 1914."
+  },
+  {
+    "id": "araby",
+    "title": "Araby",
+    "author": "James Joyce",
+    "originalTitle": "Araby",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "araby.pdf",
+        "bytes": 438611,
+        "sha256": "41bf25507670d1656bab468d0dd93a735c8bd8c01b93b11c3b23c23bb18a95f3"
+      },
+      "epub": {
+        "filename": "araby.epub",
+        "bytes": 302051,
+        "sha256": "5878f6355d4c2e3e4b12141b7d4224509c521c289ade7b3474c0dcd198a2dec1"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "Araby, de James Joyce. Dubliners. Londres, Grant Richards, 1914."
+  },
+  {
+    "id": "eveline",
+    "title": "Eveline",
+    "author": "James Joyce",
+    "originalTitle": "Eveline",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "eveline.pdf",
+        "bytes": 408581,
+        "sha256": "40b068284cffa749216393d72acd346d1761bf6209a4c30d6e622daa23ed4e4c"
+      },
+      "epub": {
+        "filename": "eveline.epub",
+        "bytes": 274294,
+        "sha256": "b35e6927faf723e157e26fc527a7209babbf13c2eab53f52dcbe9cf251b642ed"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "Eveline, de James Joyce. Dubliners. Londres, Grant Richards, 1914."
+  },
+  {
+    "id": "after-the-race",
+    "title": "After the Race",
+    "author": "James Joyce",
+    "originalTitle": "After the Race",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "after-the-race.pdf",
+        "bytes": 440928,
+        "sha256": "b57f9a604bb69150934c38b601e7dc6de9fb3a719e74b6b1aba598cd68ce7c95"
+      },
+      "epub": {
+        "filename": "after-the-race.epub",
+        "bytes": 304912,
+        "sha256": "8e80e6044685282296bcb713528120e4e81205fdd9999947d506cf621103a90e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "After the Race, de James Joyce. Dubliners. Londres, Grant Richards, 1914."
+  },
+  {
+    "id": "two-gallants",
+    "title": "Two Gallants",
+    "author": "James Joyce",
+    "originalTitle": "Two Gallants",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 17,
+    "downloads": {
+      "pdf": {
+        "filename": "two-gallants.pdf",
+        "bytes": 448955,
+        "sha256": "6321527361abc90f689f815274dabb3ae2f2a5886f853a7f989fe08a2feb9955"
+      },
+      "epub": {
+        "filename": "two-gallants.epub",
+        "bytes": 306244,
+        "sha256": "2154265bd2e5e7f24ad073ee13401066c2d7fe72d705cdc22fd0093bfc15f322"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "Two Gallants, de James Joyce. Dubliners. Londres, Grant Richards, 1914."
+  },
+  {
+    "id": "the-boarding-house",
+    "title": "The Boarding House",
+    "author": "James Joyce",
+    "originalTitle": "The Boarding House",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "the-boarding-house.pdf",
+        "bytes": 520135,
+        "sha256": "83fb5da36f922ddae5e0db8c41a875730d61447209eafd7b0e81b29bfd36c326"
+      },
+      "epub": {
+        "filename": "the-boarding-house.epub",
+        "bytes": 382315,
+        "sha256": "8b8e5307e8e8735a10ec7c8b245610b9d374187c846342b6dc9a06d27e53e309"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Boarding House, de James Joyce. Dubliners. Londres, Grant Richards, 1914."
+  },
+  {
+    "id": "a-little-cloud",
+    "title": "A Little Cloud",
+    "author": "James Joyce",
+    "originalTitle": "A Little Cloud",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 21,
+    "downloads": {
+      "pdf": {
+        "filename": "a-little-cloud.pdf",
+        "bytes": 446720,
+        "sha256": "57717f9e846207a0900f3a36b5e7b1cdc482a648904d84f7079f7ebfc9475905"
+      },
+      "epub": {
+        "filename": "a-little-cloud.epub",
+        "bytes": 299637,
+        "sha256": "79b949d8a4b36158ba23d119b803f8178349b866a1cc1d431f4e4eeecf644a93"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "A Little Cloud, de James Joyce. Dubliners. Londres, Grant Richards, 1914."
+  },
+  {
+    "id": "counterparts",
+    "title": "Counterparts",
+    "author": "James Joyce",
+    "originalTitle": "Counterparts",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 17,
+    "downloads": {
+      "pdf": {
+        "filename": "counterparts.pdf",
+        "bytes": 428269,
+        "sha256": "051c1c808f1ead03e5e7e5f51630b8abb083b37c91bf23bd69db063478fc274d"
+      },
+      "epub": {
+        "filename": "counterparts.epub",
+        "bytes": 284716,
+        "sha256": "832972ce485fb1043fcd27584719c243c3f4c2ce64c038de6549f6bc86ddbb18"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "Counterparts, de James Joyce. Dubliners. Londres, Grant Richards, 1914."
+  },
+  {
+    "id": "clay",
+    "title": "Clay",
+    "author": "James Joyce",
+    "originalTitle": "Clay",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "clay.pdf",
+        "bytes": 419700,
+        "sha256": "7ad8407e409fd82622fd8b86a73d13fb383d8c358aef9a73e88f51e79a190983"
+      },
+      "epub": {
+        "filename": "clay.epub",
+        "bytes": 282943,
+        "sha256": "61748186783b8c4f9bcc5433288a7a00e2482fbe9b09777fd1ea9ca0e2a4ade3"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "Clay, de James Joyce. Dubliners. Londres, Grant Richards, 1914."
+  },
+  {
+    "id": "a-painful-case",
+    "title": "A Painful Case",
+    "author": "James Joyce",
+    "originalTitle": "A Painful Case",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 15,
+    "downloads": {
+      "pdf": {
+        "filename": "a-painful-case.pdf",
+        "bytes": 428484,
+        "sha256": "29d98925a00f98b087c9fa3f60146351a60a6b6a96118c6cc73cdce02231e86f"
+      },
+      "epub": {
+        "filename": "a-painful-case.epub",
+        "bytes": 286969,
+        "sha256": "57ca6a284115b12101f6c48709bd5347c4273536960d9bf07f8b3b591796f264"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "A Painful Case, de James Joyce. Dubliners. Londres, Grant Richards, 1914."
+  },
+  {
+    "id": "ivy-day-in-the-committee-room",
+    "title": "Ivy Day in the Committee Room",
+    "author": "James Joyce",
+    "originalTitle": "Ivy Day in the Committee Room",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 26,
+    "downloads": {
+      "pdf": {
+        "filename": "ivy-day-in-the-committee-room.pdf",
+        "bytes": 376180,
+        "sha256": "cea2349c878f07a1a7d5c7aa4402ef39ab1e2103c335c6b101bc1d085cf5ccd4"
+      },
+      "epub": {
+        "filename": "ivy-day-in-the-committee-room.epub",
+        "bytes": 225177,
+        "sha256": "b8ea497f6a4c562a7bfbff1921a5b9bc86e6350c09a254a80099c9d619f969ab"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "Ivy Day in the Committee Room, de James Joyce. Dubliners. Londres, Grant Richards, 1914."
+  },
+  {
+    "id": "a-mother",
+    "title": "A Mother",
+    "author": "James Joyce",
+    "originalTitle": "A Mother",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 19,
+    "downloads": {
+      "pdf": {
+        "filename": "a-mother.pdf",
+        "bytes": 431545,
+        "sha256": "6bcc09f226e9cd0f379f5eebfb74dd0c2fd0c562803b83c2a6c33e5d0eb5380f"
+      },
+      "epub": {
+        "filename": "a-mother.epub",
+        "bytes": 285577,
+        "sha256": "36655a8df23439a778ebca033debd6f95acc9d06f581a9ab8120311bd4fb6707"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "A Mother, de James Joyce. Dubliners. Londres, Grant Richards, 1914."
+  },
+  {
+    "id": "grace",
+    "title": "Grace",
+    "author": "James Joyce",
+    "originalTitle": "Grace",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 36,
+    "downloads": {
+      "pdf": {
+        "filename": "grace.pdf",
+        "bytes": 482386,
+        "sha256": "ba0c780ade4f94689e54485cce7b2db612a92f927dbcc300ce6336d8251f9f62"
+      },
+      "epub": {
+        "filename": "grace.epub",
+        "bytes": 321068,
+        "sha256": "5c88842069464895d58c895052d58efb7c0910b38ccf24fb30ec9d37c2ee803d"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "Grace, de James Joyce. Dubliners. Londres, Grant Richards, 1914."
+  },
+  {
+    "id": "the-dead",
+    "title": "The Dead",
+    "author": "James Joyce",
+    "originalTitle": "The Dead",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 64,
+    "downloads": {
+      "pdf": {
+        "filename": "the-dead.pdf",
+        "bytes": 477087,
+        "sha256": "ad8f878f2a91afee481d1f3e54e2c58f10960beb6bc5aca6046425229692d811"
+      },
+      "epub": {
+        "filename": "the-dead.epub",
+        "bytes": 284430,
+        "sha256": "0c71af935f643516cfd2fe0daa7962e6fe1e00315ba143b7bbde03b817a794df"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Dead, de James Joyce. Dubliners. Londres, Grant Richards, 1914."
+  },
+  {
+    "id": "the-blue-cross",
+    "title": "The Blue Cross",
+    "author": "G. K. Chesterton",
+    "originalTitle": "The Blue Cross",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 29,
+    "downloads": {
+      "pdf": {
+        "filename": "the-blue-cross.pdf",
+        "bytes": 398145,
+        "sha256": "63f6a4ced8d9d56282be97973e72aa018905993692c9067e5e78e46055cb60fd"
+      },
+      "epub": {
+        "filename": "the-blue-cross.epub",
+        "bytes": 282255,
+        "sha256": "dfc4edb0f237435d0838702f04581bf5e52e4aeba68edcfcc50e230814417b3e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Blue Cross, de G. K. Chesterton. The Innocence of Father Brown. Londres, Cassell, 1911."
+  },
+  {
+    "id": "the-secret-garden",
+    "title": "The Secret Garden",
+    "author": "G. K. Chesterton",
+    "originalTitle": "The Secret Garden",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 30,
+    "downloads": {
+      "pdf": {
+        "filename": "the-secret-garden.pdf",
+        "bytes": 523109,
+        "sha256": "5eea37bb1d1b3f1114af43b0c1ebd2d9f00b8be73f37bcc18fd62c57cc3121fa"
+      },
+      "epub": {
+        "filename": "the-secret-garden.epub",
+        "bytes": 365647,
+        "sha256": "d8990c5d6a4b667f7ad98e7d4e0d106f5bd86d38fa6946b054ffad28239ab7d3"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Secret Garden, de G. K. Chesterton. The Innocence of Father Brown. Londres, Cassell, 1911."
+  },
+  {
+    "id": "the-queer-feet",
+    "title": "The Queer Feet",
+    "author": "G. K. Chesterton",
+    "originalTitle": "The Queer Feet",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 28,
+    "downloads": {
+      "pdf": {
+        "filename": "the-queer-feet.pdf",
+        "bytes": 444524,
+        "sha256": "81e55f6bdc21774cd34fd26f7cbcf2324dedba09ee3f0a5cd88fbd8d8c27c7a9"
+      },
+      "epub": {
+        "filename": "the-queer-feet.epub",
+        "bytes": 288939,
+        "sha256": "12eb7ffed882293186f89aea5a212bafa69c3b28db935f5926a907baf066b049"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Queer Feet, de G. K. Chesterton. The Innocence of Father Brown. Londres, Cassell, 1911."
+  },
+  {
+    "id": "the-flying-stars",
+    "title": "The Flying Stars",
+    "author": "G. K. Chesterton",
+    "originalTitle": "The Flying Stars",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 22,
+    "downloads": {
+      "pdf": {
+        "filename": "the-flying-stars.pdf",
+        "bytes": 491894,
+        "sha256": "2346c464790d876da0c4dda648cb079bf8ade593d3a076f97dc690f6766ceb52"
+      },
+      "epub": {
+        "filename": "the-flying-stars.epub",
+        "bytes": 343498,
+        "sha256": "f31ad3c436e1998948cc3e8c6371d6e327dda760fb3c8961cc8739d2938e96f1"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Flying Stars, de G. K. Chesterton. The Innocence of Father Brown. Londres, Cassell, 1911."
+  },
+  {
+    "id": "the-honour-of-israel-gow",
+    "title": "The Honour of Israel Gow",
+    "author": "G. K. Chesterton",
+    "originalTitle": "The Honour of Israel Gow",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 23,
+    "downloads": {
+      "pdf": {
+        "filename": "the-honour-of-israel-gow.pdf",
+        "bytes": 452890,
+        "sha256": "ec91fbae0aa00fc4bb3769094f6af51dc835e8344453b9586e807385190104e6"
+      },
+      "epub": {
+        "filename": "the-honour-of-israel-gow.epub",
+        "bytes": 343796,
+        "sha256": "001a243c50140d7bc026bd2fcf2a568cb8890a0f07eeeab0ce32bc039de2e64d"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Honour of Israel Gow, de G. K. Chesterton. The Innocence of Father Brown. Londres, Cassell, 1911."
+  },
+  {
+    "id": "the-wrong-shape",
+    "title": "The Wrong Shape",
+    "author": "G. K. Chesterton",
+    "originalTitle": "The Wrong Shape",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 29,
+    "downloads": {
+      "pdf": {
+        "filename": "the-wrong-shape.pdf",
+        "bytes": 463410,
+        "sha256": "5727f7acf54189819f90daa783295bb07b55b8efbc321478e5b5d34b1d6c84da"
+      },
+      "epub": {
+        "filename": "the-wrong-shape.epub",
+        "bytes": 348390,
+        "sha256": "24168e2b97e7ce2a5655956278147a514829df33372e2250d9d8b5fdf3847079"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Wrong Shape, de G. K. Chesterton. The Innocence of Father Brown. Londres, Cassell, 1911."
+  },
+  {
+    "id": "the-sins-of-prince-saradine",
+    "title": "The Sins of Prince Saradine",
+    "author": "G. K. Chesterton",
+    "originalTitle": "The Sins of Prince Saradine",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 28,
+    "downloads": {
+      "pdf": {
+        "filename": "the-sins-of-prince-saradine.pdf",
+        "bytes": 486531,
+        "sha256": "6a52fd6105a4d17af9e8034b5eaa581e736ba8b25818152c851c1957280b22e5"
+      },
+      "epub": {
+        "filename": "the-sins-of-prince-saradine.epub",
+        "bytes": 371135,
+        "sha256": "61278c0e5e957e614a4d092ebebd544cd99a90e5a74b5b4426fc91d7ed3b9b71"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Sins of Prince Saradine, de G. K. Chesterton. The Innocence of Father Brown. Londres, Cassell, 1911."
+  },
+  {
+    "id": "the-hammer-of-god",
+    "title": "The Hammer of God",
+    "author": "G. K. Chesterton",
+    "originalTitle": "The Hammer of God",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 26,
+    "downloads": {
+      "pdf": {
+        "filename": "the-hammer-of-god.pdf",
+        "bytes": 482397,
+        "sha256": "6ac2a9ec38dcbfb0f8b56acebf0b9fae9ac0030a749decf8c2824f0fe6e5327a"
+      },
+      "epub": {
+        "filename": "the-hammer-of-god.epub",
+        "bytes": 370013,
+        "sha256": "5bcb75468c2cf9ec0540d3c4298ec0477f4d3bfe0dc547d892ee9842da813fd4"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Hammer of God, de G. K. Chesterton. The Innocence of Father Brown. Londres, Cassell, 1911."
+  },
+  {
+    "id": "the-eye-of-apollo",
+    "title": "The Eye of Apollo",
+    "author": "G. K. Chesterton",
+    "originalTitle": "The Eye of Apollo",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 24,
+    "downloads": {
+      "pdf": {
+        "filename": "the-eye-of-apollo.pdf",
+        "bytes": 423433,
+        "sha256": "a722784c052b69b6f18a7ac1d7ffa8ce982c8540a53aed9040d35d4dc665e007"
+      },
+      "epub": {
+        "filename": "the-eye-of-apollo.epub",
+        "bytes": 312462,
+        "sha256": "1262347295b18ffd0220f0391bcdaf379b8e9cea19f65a08221385443c41ebef"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Eye of Apollo, de G. K. Chesterton. The Innocence of Father Brown. Londres, Cassell, 1911."
+  },
+  {
+    "id": "the-sign-of-the-broken-sword",
+    "title": "The Sign of the Broken Sword",
+    "author": "G. K. Chesterton",
+    "originalTitle": "The Sign of the Broken Sword",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 26,
+    "downloads": {
+      "pdf": {
+        "filename": "the-sign-of-the-broken-sword.pdf",
+        "bytes": 481608,
+        "sha256": "a7f84902bf516ef486d1cdaf8e4f331eaa8858baa986dad7d161c6dc708b650e"
+      },
+      "epub": {
+        "filename": "the-sign-of-the-broken-sword.epub",
+        "bytes": 368492,
+        "sha256": "200a68e1eb135a3499764d4a97c7ed632e0424c9d3ae1f15936c0afb350f1bf8"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Sign of the Broken Sword, de G. K. Chesterton. The Innocence of Father Brown. Londres, Cassell, 1911."
+  },
+  {
+    "id": "the-three-tools-of-death",
+    "title": "The Three Tools of Death",
+    "author": "G. K. Chesterton",
+    "originalTitle": "The Three Tools of Death",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 21,
+    "downloads": {
+      "pdf": {
+        "filename": "the-three-tools-of-death.pdf",
+        "bytes": 389248,
+        "sha256": "5b90764fd145dc9f944c9dfef886bc952dc2877d19d362f8ef251a4299fca6c9"
+      },
+      "epub": {
+        "filename": "the-three-tools-of-death.epub",
+        "bytes": 281798,
+        "sha256": "6b213ddb365ae8b5c1b7e8255ad7fec7ff5595b6050f7830f0bf30c218b213cd"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Three Tools of Death, de G. K. Chesterton. The Innocence of Father Brown. Londres, Cassell, 1911."
+  },
+  {
+    "id": "the-box-of-robbers",
+    "title": "The Box of Robbers",
+    "author": "L. Frank Baum",
+    "originalTitle": "The Box of Robbers",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 16,
+    "downloads": {
+      "pdf": {
+        "filename": "the-box-of-robbers.pdf",
+        "bytes": 394394,
+        "sha256": "3755f9903c59d534350d94e7e3951a8810b1eecc495cb542f98eda1eb85e3a26"
+      },
+      "epub": {
+        "filename": "the-box-of-robbers.epub",
+        "bytes": 294148,
+        "sha256": "19f22ff1c00bc58f1aa00fe9f675eb4731e786fa99662d5706556b9dcdd8efdd"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Box of Robbers, de L. Frank Baum. American Fairy Tales. Chicago, George M. Hill Company, 1901."
+  },
+  {
+    "id": "the-glass-dog",
+    "title": "The Glass Dog",
+    "author": "L. Frank Baum",
+    "originalTitle": "The Glass Dog",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 15,
+    "downloads": {
+      "pdf": {
+        "filename": "the-glass-dog.pdf",
+        "bytes": 423965,
+        "sha256": "7c39d97e677fb14aa97484960f99421c8241a31d5d74bf276c2f321938e75cd3"
+      },
+      "epub": {
+        "filename": "the-glass-dog.epub",
+        "bytes": 324527,
+        "sha256": "d0732cd57671426218d0a3632c79a7df68fd675ebd2356b9222343ad484becc2"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Glass Dog, de L. Frank Baum. American Fairy Tales. Chicago, George M. Hill Company, 1901."
+  },
+  {
+    "id": "the-queen-of-quok",
+    "title": "The Queen of Quok",
+    "author": "L. Frank Baum",
+    "originalTitle": "The Queen of Quok",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 15,
+    "downloads": {
+      "pdf": {
+        "filename": "the-queen-of-quok.pdf",
+        "bytes": 402688,
+        "sha256": "befa1ae7988fc28fa3f6ae6118014158e42c48e91c07b908e479065658eb7478"
+      },
+      "epub": {
+        "filename": "the-queen-of-quok.epub",
+        "bytes": 302071,
+        "sha256": "11b8a6d40880241ead07060e2e9a1559cedd612c6cd5f0f960b13da515fa93dc"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Queen of Quok, de L. Frank Baum. American Fairy Tales. Chicago, George M. Hill Company, 1901."
+  },
+  {
+    "id": "the-girl-who-owned-a-bear",
+    "title": "The Girl Who Owned a Bear",
+    "author": "L. Frank Baum",
+    "originalTitle": "The Girl Who Owned a Bear",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 13,
+    "downloads": {
+      "pdf": {
+        "filename": "the-girl-who-owned-a-bear.pdf",
+        "bytes": 399467,
+        "sha256": "626d832b025dfca80ba298b7eae628305f0d502a65c1d09d312863c17dc4165e"
+      },
+      "epub": {
+        "filename": "the-girl-who-owned-a-bear.epub",
+        "bytes": 301373,
+        "sha256": "abe24a03db4ea8a3ca71ad61c824629d647e8e92e84399e923d50dcf972d4250"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Girl Who Owned a Bear, de L. Frank Baum. American Fairy Tales. Chicago, George M. Hill Company, 1901."
+  },
+  {
+    "id": "the-enchanted-types",
+    "title": "The Enchanted Types",
+    "author": "L. Frank Baum",
+    "originalTitle": "The Enchanted Types",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "the-enchanted-types.pdf",
+        "bytes": 431894,
+        "sha256": "d78c4a27ed2bc921642127d8d1e97f8743e8ba2590669fdfb91096b7f2b30c1b"
+      },
+      "epub": {
+        "filename": "the-enchanted-types.epub",
+        "bytes": 335480,
+        "sha256": "d0282ac18d25be057f449874ebd08fdec902466da33d347bfdc81ab7693bdd88"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Enchanted Types, de L. Frank Baum. American Fairy Tales. Chicago, George M. Hill Company, 1901."
+  },
+  {
+    "id": "the-laughing-hippopotamus",
+    "title": "The Laughing Hippopotamus",
+    "author": "L. Frank Baum",
+    "originalTitle": "The Laughing Hippopotamus",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 16,
+    "downloads": {
+      "pdf": {
+        "filename": "the-laughing-hippopotamus.pdf",
+        "bytes": 473149,
+        "sha256": "fc23f57ab94db84e334b4b825de620db24e823eaa055f92fd469b81728303933"
+      },
+      "epub": {
+        "filename": "the-laughing-hippopotamus.epub",
+        "bytes": 372525,
+        "sha256": "becaff9f7a4c0db75cdc211d0e60165c68611257036a1196ee71096599ed213f"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Laughing Hippopotamus, de L. Frank Baum. American Fairy Tales. Chicago, George M. Hill Company, 1901."
+  },
+  {
+    "id": "the-magic-bon-bons",
+    "title": "The Magic Bon Bons",
+    "author": "L. Frank Baum",
+    "originalTitle": "The Magic Bon Bons",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "the-magic-bon-bons.pdf",
+        "bytes": 385150,
+        "sha256": "8947398855650962a487b255dbe76566463a9dc0effba7b4c357aa65280a4181"
+      },
+      "epub": {
+        "filename": "the-magic-bon-bons.epub",
+        "bytes": 287933,
+        "sha256": "5df72ab2a65fed3a9bc21e2229daf9f717187c310292aec1e91dc9a1afd6771a"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Magic Bon Bons, de L. Frank Baum. American Fairy Tales. Chicago, George M. Hill Company, 1901."
+  },
+  {
+    "id": "the-capture-of-father-time",
+    "title": "The Capture of Father Time",
+    "author": "L. Frank Baum",
+    "originalTitle": "The Capture of Father Time",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 13,
+    "downloads": {
+      "pdf": {
+        "filename": "the-capture-of-father-time.pdf",
+        "bytes": 447717,
+        "sha256": "a22500df42c2e74cbae1fb41a898f3a4e7c166cb7d67341ab63704e10274b612"
+      },
+      "epub": {
+        "filename": "the-capture-of-father-time.epub",
+        "bytes": 349197,
+        "sha256": "e222dc592670484cb8a8e12c8d4b2c6d279681af41be35bd0c1dd0e2e00af36e"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Capture of Father Time, de L. Frank Baum. American Fairy Tales. Chicago, George M. Hill Company, 1901."
+  },
+  {
+    "id": "the-wonderful-pump",
+    "title": "The Wonderful Pump",
+    "author": "L. Frank Baum",
+    "originalTitle": "The Wonderful Pump",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 16,
+    "downloads": {
+      "pdf": {
+        "filename": "the-wonderful-pump.pdf",
+        "bytes": 492376,
+        "sha256": "c16de997d287c33f081b6f9b9d70df59333e8207cabe3509b48870bde5352581"
+      },
+      "epub": {
+        "filename": "the-wonderful-pump.epub",
+        "bytes": 391336,
+        "sha256": "22bbbe566ad449c7a6785f5c0027817e1b77f85e56110e9fc00bec33c8d9d5d6"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Wonderful Pump, de L. Frank Baum. American Fairy Tales. Chicago, George M. Hill Company, 1901."
+  },
+  {
+    "id": "the-dummy-that-lived",
+    "title": "The Dummy That Lived",
+    "author": "L. Frank Baum",
+    "originalTitle": "The Dummy That Lived",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 13,
+    "downloads": {
+      "pdf": {
+        "filename": "the-dummy-that-lived.pdf",
+        "bytes": 389543,
+        "sha256": "55a2e9506129fe742110e25998198763b98f1c2baec8a50156716eabcc66e9de"
+      },
+      "epub": {
+        "filename": "the-dummy-that-lived.epub",
+        "bytes": 291129,
+        "sha256": "7179dcef04f3abcb5a7f8b76204508ef5ca46ffb5dccbc679a261aeaf4534fcb"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Dummy That Lived, de L. Frank Baum. American Fairy Tales. Chicago, George M. Hill Company, 1901."
+  },
+  {
+    "id": "the-king-of-the-polar-bears",
+    "title": "The King of the Polar Bears",
+    "author": "L. Frank Baum",
+    "originalTitle": "The King of the Polar Bears",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "the-king-of-the-polar-bears.pdf",
+        "bytes": 341836,
+        "sha256": "f617c8fecf5b1447307473e9f4d706fff7c5aa4723cf073e6c810a5f4e9c5ddc"
+      },
+      "epub": {
+        "filename": "the-king-of-the-polar-bears.epub",
+        "bytes": 246913,
+        "sha256": "ac19d93469e33e4930412fe6daf0a67dfaee349ddd8265ec71bdcd12ce0d71aa"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The King of the Polar Bears, de L. Frank Baum. American Fairy Tales. Chicago, George M. Hill Company, 1901."
+  },
+  {
+    "id": "the-mandarin-and-the-butterfly",
+    "title": "The Mandarin and the Butterfly",
+    "author": "L. Frank Baum",
+    "originalTitle": "The Mandarin and the Butterfly",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "the-mandarin-and-the-butterfly.pdf",
+        "bytes": 405720,
+        "sha256": "cafa84d7db4102bd1b7c699889e794af0a879b843c1e1e7b1fddb03f1a7bcee1"
+      },
+      "epub": {
+        "filename": "the-mandarin-and-the-butterfly.epub",
+        "bytes": 308688,
+        "sha256": "d83de45e0d55d53b76d6830b85310528d231e1ef292b013333af27baf1e84f86"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-50-20261212/",
+    "description": "The Mandarin and the Butterfly, de L. Frank Baum. American Fairy Tales. Chicago, George M. Hill Company, 1901."
   }
 ]
