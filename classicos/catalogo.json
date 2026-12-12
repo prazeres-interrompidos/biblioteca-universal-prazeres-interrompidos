@@ -8996,14 +8996,14 @@
     "pdfPages": 10,
     "downloads": {
       "pdf": {
-        "filename": "24-la-partie-de-billard.pdf",
-        "bytes": 459810,
-        "sha256": "0aec1937ce2eac32ba46d3c575b64d6a614b60f03836a0c94069de2ee7a1faeb"
+        "filename": "24-la-partie-de-billard-capa-revista.pdf",
+        "bytes": 850265,
+        "sha256": "dd3e5180711bac678fd28f7b009a89e846d64ef84864b2d966f6691e8cca0106"
       },
       "epub": {
-        "filename": "24-la-partie-de-billard.epub",
-        "bytes": 421511,
-        "sha256": "6059f8ce4360a6e43086bc78ed7c5a5063aeb2bafb13f2658faea840be2bcbbd"
+        "filename": "24-la-partie-de-billard-capa-revista.epub",
+        "bytes": 809302,
+        "sha256": "6d3f6d93bc8e6fb2d6967b8191a032e810277ed8b0a810b3255c1234d631906c"
       }
     },
     "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-50-edicoes-20261211/",
