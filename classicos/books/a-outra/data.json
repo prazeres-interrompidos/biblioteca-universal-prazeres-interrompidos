@@ -710,14 +710,14 @@
   "pdfPages": 16,
   "downloads": {
     "pdf": {
-      "filename": "a-outra_d-joao-da-camara.pdf",
-      "bytes": 847699,
-      "sha256": "1f7f967a7c1df048093cec30b94c10ddf35a0338d2b1a46fcb4412946444a13a"
+      "filename": "a-outra_d-joao-da-camara-capa-revista.pdf",
+      "bytes": 1326602,
+      "sha256": "9600332a9bad68e2972cdd452cb1b9166a358f3d13ffbc708d13b09e686dd981"
     },
     "epub": {
-      "filename": "a-outra_d-joao-da-camara.epub",
-      "bytes": 788667,
-      "sha256": "d0fde2e4a0040989422de72918cce1979586635e092c5f08434a1f590054e986"
+      "filename": "a-outra_d-joao-da-camara-capa-revista.epub",
+      "bytes": 1264951,
+      "sha256": "12ae5973b6b9d725091693a6fc9aeecf38724ae446344752d9ab6803cbf7d07e"
     }
   }
 }
