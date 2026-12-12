@@ -1,6 +1,40 @@
 /* Biblioteca Universal · Prazeres Interrompidos */
 (() => {
   'use strict';
+  // Keep the complete cover visible. Extend only the outermost image pixels into the margins.
+  const edgeBackgrounds = new Map();
+  function fitBookCover(image) {
+    if (!(image instanceof HTMLImageElement) || !image.matches('.cover-link img, .cover-page img[src$="/cover.jpg"]') || !image.naturalWidth) return;
+    const key = image.currentSrc || image.src;
+    if (!edgeBackgrounds.has(key)) {
+      const canvas = document.createElement('canvas');
+      canvas.width = 210;
+      canvas.height = 297;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+      const w = image.naturalWidth, h = image.naturalHeight;
+      if (w * canvas.height >= h * canvas.width) {
+        ctx.drawImage(image, 0, 0, w, 1, 0, 0, 210, 149);
+        ctx.drawImage(image, 0, h - 1, w, 1, 0, 149, 210, 148);
+      } else {
+        ctx.drawImage(image, 0, 0, 1, h, 0, 0, 105, 297);
+        ctx.drawImage(image, w - 1, 0, 1, h, 105, 0, 105, 297);
+      }
+      edgeBackgrounds.set(key, 'url(' + canvas.toDataURL('image/png') + ')');
+    }
+    image.style.backgroundImage = edgeBackgrounds.get(key);
+    image.style.backgroundSize = '100% 100%';
+    image.style.backgroundOrigin = 'content-box';
+  }
+  document.addEventListener('load', event => fitBookCover(event.target), true);
+  const coverSelector = '.cover-link img, .cover-page img[src$="/cover.jpg"]';
+  new MutationObserver(records => {
+    for (const record of records) for (const node of record.addedNodes) {
+      if (!(node instanceof Element)) continue;
+      if (node.matches(coverSelector)) fitBookCover(node);
+      else node.querySelectorAll(coverSelector).forEach(fitBookCover);
+    }
+  }).observe(document.documentElement, {childList:true, subtree:true});
   const root = document.documentElement;
   const appBase = new URL(root.dataset.appBase || './', location.href);
   const canonicalBase = 'https://prazeres-interrompidos.github.io/biblioteca-universal-prazeres-interrompidos/classicos/';
