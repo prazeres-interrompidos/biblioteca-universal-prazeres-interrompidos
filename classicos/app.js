@@ -231,7 +231,7 @@
       const filtered = Boolean(query || collection || language || author || selectedSpecial);
       const ordered = filtered ? booksByAuthor : books;
       const matching = ordered.filter(b =>
-        normalize(`${b.title} ${b.originalTitle || ''} ${b.author} ${b.collection}`).includes(query) &&
+        normalize(`${b.title} ${b.originalTitle || ''} ${b.author}${(b.authorAliases || []).map(alias => ' ' + alias).join('')} ${b.collection}`).includes(query) &&
         (!collection || b.collection === collection) &&
         (!language || editionLanguage(b) === language) &&
         (!author || authorNames(b).includes(author))

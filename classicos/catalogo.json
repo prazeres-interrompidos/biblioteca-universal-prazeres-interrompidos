@@ -10182,5 +10182,31 @@
     },
     "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-14-20261211/",
     "description": "O Homem da Rabeca, de Fialho de Almeida. A Cidade do Vicio. Porto, Ernesto Chardron, 1882. Páginas 93–97.."
+  },
+  {
+    "id": "the-yellow-wall-paper",
+    "title": "The Yellow Wall-Paper",
+    "author": "Charlotte Perkins Stetson",
+    "originalTitle": "The Yellow Wall-Paper",
+    "language": "en",
+    "collection": "Contos",
+    "pdfPages": 29,
+    "downloads": {
+      "pdf": {
+        "filename": "the-yellow-wall-paper.pdf",
+        "bytes": 402090,
+        "sha256": "5428d78fb6c80f9e8e196e33061d8cf4315a2a53a7ab09508fe046652361761b"
+      },
+      "epub": {
+        "filename": "the-yellow-wall-paper.epub",
+        "bytes": 248335,
+        "sha256": "e2566317b97926653cd8032c711da3790ba040b7b0aeb2e7c41a534f20f3efe5"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-stetson-45-20261212/",
+    "description": "The Yellow Wall-Paper, de Charlotte Perkins Stetson. The New England Magazine, janeiro de 1892, pp. 647–656.",
+    "authorAliases": [
+      "Charlotte Perkins Gilman"
+    ]
   }
 ]
