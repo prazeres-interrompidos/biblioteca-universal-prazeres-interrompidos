@@ -29,6 +29,18 @@
   const icon = name => `<svg viewBox="0 0 24 24" aria-hidden="true">${icons[name] || ''}</svg>`;
   $$('[data-icon]').forEach(el => {el.innerHTML = icon(el.dataset.icon);});
   const home = root.dataset.view === 'home';
+  function fitShortCover(image) {
+    function apply() {
+      const height = image.naturalHeight;
+      const target = image.naturalWidth * 594 / 420;
+      // Allow one pixel of export rounding. The approved 350 × 466 thumbnail needs 6.22%.
+      if (height > 0 && target - height > 1 && target <= height * 1.0625) {
+        image.style.objectFit = 'fill';
+      }
+    }
+    if (image.complete) apply();
+    else image.addEventListener('load', apply, {once:true});
+  }
   const canonical = book => book ? `${canonicalBase}livros/${book.id}/` : (home ? new URL('../', canonicalBase).href : canonicalBase);
   const readerUrl = book => asset(`livros/${book.id}/${embed ? '?embed=1' : ''}`);
   const downloadUrl = (book, type) => (book.releaseBase || releaseBase) + book.downloads[type].filename;
@@ -250,6 +262,7 @@
         ? `<div class="empty-state">Ainda não há edições em ${esc(languageLabels[language])} no catálogo.</div>`
         : '<div class="empty-state">Não encontrámos livros com estes filtros. Experimente outra seleção ou pesquisa.</div>');
       $$('[data-share-book]', list).forEach(button => button.addEventListener('click', () => share(books.find(b => b.id === button.dataset.shareBook))));
+      if (home) $$('.cover-link img', list).forEach(fitShortCover);
       enhanceAudioPlayers(list);
       updateTotals(found,filtered,language,collection);
     }
@@ -372,7 +385,7 @@
   async function paginate(b, fontSize=16.5) {
     await Promise.all([document.fonts.load(`${fontSize}px "Biblioteca Serif"`),document.fonts.load(`italic ${fontSize}px "Biblioteca Serif"`),document.fonts.ready]);
     const pages = []; pages.contents=[];pages.anchors={};
-    function cover(filename, label) {const p = document.createElement('div');p.className = 'page cover-page';p.dataset.density = 'hard';p.innerHTML = `<img src="${asset(`books/${b.id}/${filename}`)}" alt="${label}">`;pages.push(p);}
+    function cover(filename, label) {const p = document.createElement('div');p.className = 'page cover-page';p.dataset.density = 'hard';p.innerHTML = `<img src="${asset(`books/${b.id}/${filename}`)}" alt="${label}">`;fitShortCover(p.firstElementChild);pages.push(p);}
     cover('cover.jpg',`Capa de ${esc(b.title)}`);
     const title = makePage('title-page'); $('.page-inner', title).innerHTML = `<div class="library-label">Biblioteca Universal</div><div class="series-label">Coleção ${esc(b.collection)}${b.titlePage.specialCollection ? `<br><em lang="pt-PT" style="text-transform:none;letter-spacing:normal">${esc(b.titlePage.specialCollection)}</em>` : ''}</div><div class="book-author">${esc(b.author)}</div><h2 class="book-title">${esc(b.title)}</h2><div class="book-genre">${esc(b.titlePage.genre || 'Conto')}</div><div class="title-imprint">Prazeres Interrompidos<br>${esc(b.titlePage.dateLabel)}</div>`;pages.push(title);
     const technical = makePage('technical-page'); if (b.technical.join('').length>700) technical.classList.add('technical-page-long'); const ti = $('.page-inner',technical); ti.innerHTML = '<h2>Ficha técnica</h2>';b.technical.forEach(html => {const p = document.createElement('p');p.append(safeMarkup(html));ti.append(p);});pages.push(technical);
