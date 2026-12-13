@@ -169,6 +169,19 @@
 .pi-player-voice-guide a{color:#522e3e;text-decoration:underline}
 .pi-player-voice-guide p{margin:6px 0 0!important}
 
-#reader-ui>.pi-voz.pi-voz--top{margin:0 auto 10px}
-#reader-ui>.pi-voz--top .pi-player-settings,#reader-ui>.pi-voz--top .pi-player-jump{bottom:auto;top:calc(100% + 6px)}
-.reading-window #reader-ui>.pi-voz--top{margin-top:env(safe-area-inset-top,0px)}
+/* Keep the compact mobile controls away from the system's bottom overlay. */
+.pi-player-dispositivo-movel #reader-surface{
+  padding-bottom:calc(42px + env(safe-area-inset-bottom,0px));
+}
+.pi-player-dispositivo-movel.reading-window #reader-surface{
+  overflow-y:auto;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;
+  justify-content:flex-start;padding-bottom:calc(68px + env(safe-area-inset-bottom,0px));
+}
+.pi-player-dispositivo-movel.reading-window #reader-ui{flex:0 0 auto;min-height:calc(100svh - 12px)}
+@media (max-width:720px){
+  .pi-player-dispositivo-movel .pi-voz--integrado .pi-player-main{gap:4px;padding:7px 9px 5px}
+  .pi-player-dispositivo-movel .pi-player-caption{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .pi-player-dispositivo-movel .pi-voz--integrado .pi-player-transport #pi-voz-start{width:44px;height:44px}
+  .pi-player-dispositivo-movel .pi-player-times{margin-top:4px}
+  .pi-player-dispositivo-movel .pi-player-lower{padding:2px 6px}
+}
