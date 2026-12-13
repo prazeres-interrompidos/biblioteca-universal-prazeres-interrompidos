@@ -110,3 +110,6 @@ html[data-view="catalog"] .catalog-total,html[data-view="catalog"] .catalog-brea
 
 .book .page.cover-page{background:#fffdf7;border:0;box-shadow:none;margin:0;padding:0}
 .book .page.cover-page img{background:transparent;border:0;box-shadow:none;margin:0;padding:0}
+
+/* On phones, keep the reading area stable when the browser toolbar moves. */
+@media (pointer:coarse),(max-width:669px){.reading-window .reader-wrap,.reading-window .reader-surface{height:100svh}}

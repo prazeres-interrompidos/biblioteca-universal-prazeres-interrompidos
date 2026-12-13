@@ -567,21 +567,30 @@
     if(!first||!last)return null;
     const r=document.createRange();r.setStart(...first);r.setEnd(...last);return r;
   }
+  let lastStored;
+  function readStoredMarks() {
+    if(!window.bibliotecaReader?.pages)return;
+    try{
+      const data=localStorage.getItem(storageKey);
+      if(loaded && data===lastStored)return;
+      const raw=JSON.parse(data||'[]');
+      if(!Array.isArray(raw))return;
+      const model=mapPages();
+      marks=raw.filter(x=>x&&colors.includes(x.c)&&[x.p,x.a,x.b].every(Number.isInteger)&&x.a>=0&&x.a<x.b&&x.b<=model.offsets.get(x.p));
+      if(loaded)undo=null;
+      lastStored=data;loaded=true;
+    } catch { status.textContent='Não consegui recuperar os realces guardados.'; }
+  }
+  function syncStoredMarks(){readStoredMarks();repaint();}
+  window.addEventListener('storage',e=>{if(e.key===storageKey || e.key===null)syncStoredMarks();});
+  window.addEventListener('pageshow',syncStoredMarks);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncStoredMarks();});
   function repaint() {
     if(frame)cancelAnimationFrame(frame);
     frame=requestAnimationFrame(()=>{
       frame=0;
       if(!window.bibliotecaReader?.pages)return;
-      if(!loaded){
-        loaded=true;
-        try {
-          const raw=JSON.parse(localStorage.getItem(storageKey)||'[]');
-          if(Array.isArray(raw)&&raw.length){
-            const model=mapPages();
-            marks=raw.filter(x=>x&&colors.includes(x.c)&&[x.p,x.a,x.b].every(Number.isInteger)&&x.a>=0&&x.a<x.b&&x.b<=model.offsets.get(x.p));
-          }
-        } catch { status.textContent='Não consegui recuperar os realces guardados.'; }
-      }
+      if(!loaded)readStoredMarks();
       const highlights=Object.fromEntries(colors.map(c=>[c,new Highlight()]));
       if(marks.length){
         const model=mapPages(), nodesByPage=new Map(), blocksByNode=new WeakMap();
@@ -620,7 +629,7 @@
   function clearSelection() {choice=null;window.getSelection()?.removeAllRanges();updateButtons();}
   function persist(message, feedback=status) {
     let saved=true;
-    try {localStorage.setItem(storageKey,JSON.stringify(marks));} catch {saved=false;}
+    try {const data=JSON.stringify(marks);localStorage.setItem(storageKey,data);lastStored=data;} catch {saved=false;}
     feedback.textContent=saved?message:'O navegador não conseguiu guardar. As alterações só ficam nesta sessão.';
     if(feedback===status || feedback===quickStatus)clearSelection();
     repaint();

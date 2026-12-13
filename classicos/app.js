@@ -489,14 +489,25 @@
     try {savedPage = Number(localStorage.getItem(`pi-book-${book.id}`)) || 0;} catch {}
     const requested = Number(new URLSearchParams(location.search).get('pagina'));
     const initialPage = requested > 0 ? Math.min(pageCount - 1,Math.floor(requested) - 1) : 0;
+    const surface=$('#reader-surface');
+    const onMobile=()=>matchMedia('(pointer:coarse)').matches || matchMedia('(max-width:669px)').matches;
+    let scaleFrame=0,lastWidth=-1,lastScale=-1;
+    function scheduleScale(){if(!scaleFrame)scaleFrame=requestAnimationFrame(()=>{scaleFrame=0;setScale();});}
     function setScale() {
       const width = viewport.clientWidth;
+      if(width<1)return;
       const desiredPortrait = width < 670;
       const naturalWidth = desiredPortrait ? 420 : 840;
       const expanded=readingWindow || Boolean(document.fullscreenElement);
       let scale = expanded ? width / naturalWidth : Math.min(1.25,width / naturalWidth);
-      if (expanded) scale = Math.min(scale,(window.innerHeight - $('.reader-controls').getBoundingClientRect().height - 50) / 594);
-      stage.style.width = `${naturalWidth}px`;stage.style.transform = `scale(${scale})`;stage.style.left = `${Math.max(0,(width - naturalWidth * scale) / 2)}px`;viewport.style.height = `${594 * scale}px`;
+      if(expanded){
+        const surfaceHeight=surface.clientHeight || window.innerHeight;
+        scale=Math.min(scale,Math.max(1,surfaceHeight-$('.reader-controls').getBoundingClientRect().height-50)/594);
+      }
+      if(width!==lastWidth || scale!==lastScale){
+        lastWidth=width;lastScale=scale;
+        stage.style.width=`${naturalWidth}px`;stage.style.transform=`scale(${scale})`;stage.style.left=`${Math.max(0,(width-naturalWidth*scale)/2)}px`;viewport.style.height=`${594*scale}px`;
+      }
       if (pageFlip && portrait !== desiredPortrait) {
         const index = currentPage; pageFlip.destroy();
         const replacement = document.createElement('div');replacement.id = 'book';replacement.className = 'book';stage.replaceChildren(replacement);
@@ -522,9 +533,9 @@
       try {history.replaceState(null,'',`${location.pathname}${params.size ? '?'+params : ''}`);} catch {}
     }
     setScale(); startFlip(holder,portrait,initialPage); initial=false;
-    new ResizeObserver(setScale).observe(viewport);
-    window.addEventListener('resize',() => requestAnimationFrame(setScale));
-    document.addEventListener('fullscreenchange', () => requestAnimationFrame(setScale));
+    new ResizeObserver(scheduleScale).observe(surface);
+    window.addEventListener('resize',scheduleScale);
+    document.addEventListener('fullscreenchange',scheduleScale);
     const jump = index => {const target=Math.max(0,Math.min(pageCount-1,index));pageFlip.turnToPage(target);updatePage(target);};
     function highlight(target) {
       if (!target) return;
@@ -539,21 +550,42 @@
     $('#page-number').addEventListener('change', () => jump((Number($('#page-number').value) || 1) - 1));
     document.addEventListener('keydown', event => {if ($('dialog[open]') || /INPUT|SELECT|TEXTAREA|AUDIO/.test(event.target.tagName) || event.altKey || event.ctrlKey || event.metaKey) return;if (event.key === 'ArrowRight') {event.preventDefault();pageFlip.flipNext();}if (event.key === 'ArrowLeft') {event.preventDefault();pageFlip.flipPrev();}});
     if (savedPage > 0 && savedPage < pageCount && !requested) {$('#resume-banner').hidden=false;$('#resume-label').textContent = `Continuar a leitura na página ${savedPage + 1}?`;$('#resume-reading').addEventListener('click', () => {jump(savedPage);$('#resume-banner').hidden=true;});$('#dismiss-resume').addEventListener('click', () => {$('#resume-banner').hidden=true;});}
-    $('#fullscreen').addEventListener('click', async () => {
-      if (!readingWindow) {
-        const url=new URL(`livros/${book.id}/`,appBase);url.searchParams.set('ecra','inteiro');url.searchParams.set('pagina',currentPage+1);
+    const fullscreenButton=$('#fullscreen');
+    const normal=document.createElement('button');normal.type='button';normal.className='button small';normal.textContent='Vista normal';
+    $('.reader-tools').append(normal);
+    let normalScroll=0;
+    function updateFullscreenButtons(){
+      normal.hidden=!readingWindow;
+      fullscreenButton.hidden=readingWindow && onMobile();
+    }
+    function changeReadingWindow(next){
+      const params=new URLSearchParams(location.search);
+      if(next){normalScroll=window.scrollY;params.set('ecra','inteiro');}
+      else params.delete('ecra');
+      readingWindow=next;
+      document.body.classList.toggle('reading-window',next);
+      history.replaceState(null,'',`${location.pathname}${params.size?'?'+params:''}`);
+      updateFullscreenButtons();scheduleScale();
+      window.scrollTo({top:next?0:normalScroll,behavior:'instant'});
+      (next?normal:fullscreenButton).focus({preventScroll:true});
+    }
+    normal.addEventListener('click',async ()=>{
+      try{if(document.fullscreenElement)await document.exitFullscreen();}catch{}
+      changeReadingWindow(false);
+    });
+    fullscreenButton.addEventListener('click',async ()=>{
+      if(onMobile()){changeReadingWindow(!readingWindow);return;}
+      if(!readingWindow){
+        const url=new URL(location.href);url.searchParams.set('ecra','inteiro');url.searchParams.set('pagina',currentPage+1);url.searchParams.delete('embed');
         window.open(url.href,'_blank','noopener');return;
       }
-      try {if (document.fullscreenElement) await document.exitFullscreen();else await $('#reader-surface').requestFullscreen({navigationUI:'hide'});}
-      catch {toast('O leitor já ocupa toda a janela.');}
+      try{if(document.fullscreenElement)await document.exitFullscreen();else await surface.requestFullscreen({navigationUI:'hide'});}
+      catch{toast('O leitor já ocupa toda a janela.');}
     });
-    if (readingWindow) {
-      const normal=document.createElement('button');normal.className='button small';normal.textContent='Vista normal';
-      normal.addEventListener('click',async () => {if (document.fullscreenElement) await document.exitFullscreen();readingWindow=false;document.body.classList.remove('reading-window');normal.remove();const params=new URLSearchParams(location.search);params.delete('ecra');history.replaceState(null,'',`${location.pathname}${params.size?'?'+params:''}`);setScale();});
-      $('.reader-tools').append(normal);setScale();
-      // Fullscreen is gated by a gesture in this window; use it automatically
-      // only if the browser preserved activation when opening the reader.
-      if (navigator.userActivation?.isActive && document.fullscreenEnabled) $('#reader-surface').requestFullscreen({navigationUI:'hide'}).catch(() => {});
+    window.addEventListener('resize',updateFullscreenButtons);
+    updateFullscreenButtons();
+    if(readingWindow && !onMobile() && navigator.userActivation?.isActive && document.fullscreenEnabled){
+      surface.requestFullscreen({navigationUI:'hide'}).catch(()=>{});
     }
     const text = $('#text-content');text.replaceChildren();const heading=document.createElement('h2');heading.textContent=book.title;text.append(heading);book.paragraphs.forEach((html,index) => {const fragment=safeMarkup(html);(book.paragraphMeta?.[index]?.anchors || []).forEach(id => {const target=document.createElement('span');target.id=id;fragment.prepend(target);});const block=document.createElement('div');block.dataset.sourceParagraph=index;if (book.paragraphMeta?.[index]?.kind==='verse') block.className='reading-verse'+(book.paragraphMeta[index].preserveWhitespace?' reading-preformatted':'');else {block.className='pi-text-block';block.style.display='contents';}block.append(fragment);text.append(block);});
     text.addEventListener('click',event => {const a=event.target.closest('a[href^="#"]');if (!a) return;const target=text.querySelector(`[id="${a.getAttribute('href').slice(1)}"]`);if (target) {event.preventDefault();target.scrollIntoView({block:'start'});highlight(target);}});
