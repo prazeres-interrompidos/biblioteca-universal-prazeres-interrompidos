@@ -29,16 +29,17 @@
   const icon = name => `<svg viewBox="0 0 24 24" aria-hidden="true">${icons[name] || ''}</svg>`;
   $$('[data-icon]').forEach(el => {el.innerHTML = icon(el.dataset.icon);});
   const home = root.dataset.view === 'home';
-  function fitShortCover(image) {
+  function fitShortCover(image, card=false) {
     function apply() {
       const height = image.naturalHeight;
       const target = image.naturalWidth * 594 / 420;
       // Allow one pixel of export rounding. The approved 350 × 466 thumbnail needs 6.22%.
       if (height > 0 && target - height > 1 && target <= height * 1.0625) {
         image.style.objectFit = 'fill';
+        if(card)image.style.aspectRatio='420 / 594';
       }
     }
-    if (image.complete) apply();
+    if (image.complete && (!card || image.naturalWidth > 0)) apply();
     else image.addEventListener('load', apply, {once:true});
   }
   const canonical = book => book ? `${canonicalBase}livros/${book.id}/` : (home ? new URL('../', canonicalBase).href : canonicalBase);
@@ -255,10 +256,11 @@
         <div class="actions"><a class="button primary" href="${esc(readerUrl(b))}">${icon('book')}${home ? 'Ler' : 'Ler o livro'}</a>${downloadButtons(b)}<button class="button quiet" data-share-book="${b.id}">${icon('share')}Partilhar</button></div>
         ${home ? '<p class="book-language">' + esc(languageText(b, 'Em ')) + '</p>' : `<p class="downloads-note">PDF · ${size(b.downloads.pdf.bytes)} &nbsp; / &nbsp; EPUB · ${size(b.downloads.epub.bytes)}</p>${episodeMarkup(b)}`}</div></article>`).join('');
       $$('[data-share-book]', fragment.content).forEach(button => button.addEventListener('click', () => share(books.find(b => b.id === button.dataset.shareBook))));
-      if (home) $$('.cover-link img', fragment.content).forEach(fitShortCover);
       enhanceAudioPlayers(fragment.content);
       const firstLink = fragment.content.querySelector('.cover-link');
+      const coverImages=$$('.cover-link img', fragment.content);
       list.append(fragment.content);
+      coverImages.forEach(image=>fitShortCover(image, true));
       shown = Math.min(start + batchSize, results.length);
       const remaining = results.length - shown;
       more.hidden = remaining === 0;
