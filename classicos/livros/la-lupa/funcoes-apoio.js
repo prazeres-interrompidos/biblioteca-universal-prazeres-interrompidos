@@ -85,7 +85,9 @@ const glyphs={
   const speedPanel=panel.querySelector('#pi-voz-velocidade');
   const player=prev.parentElement;
   player.className='pi-player-transport';player.setAttribute('aria-label','Reprodução da leitura');
-  player.append(prev,start,nextSentence);
+  const fromHere=make('button','pi-player-from-here');
+  fromHere.type='button';fromHere.textContent='Ouvir daqui';fromHere.setAttribute('aria-pressed','false');
+  player.append(prev,start,nextSentence,fromHere);
   for(const [b,name,label] of [[prev,'back','Recuar cerca de 15 segundos'],[nextSentence,'forward','Avançar cerca de 15 segundos']]){
     b.innerHTML=svg(name);b.setAttribute('aria-label',label);b.title=label;
   }
@@ -226,7 +228,7 @@ const glyphs={
   document.addEventListener('pointerdown',event=>{if(!panel.contains(event.target)){setSettings(false);setTools(false);jumpPanel.hidden=true;}});
   function supportsSpeech(){return synth && typeof window.SpeechSynthesisUtterance==='function';}
   if(!supportsSpeech()){
-    start.disabled=true;prev.disabled=true;nextSentence.disabled=true;speedPanel.hidden=true;
+    start.disabled=true;prev.disabled=true;nextSentence.disabled=true;fromHere.disabled=true;speedPanel.hidden=true;
     status.textContent='Este navegador não disponibiliza leitura em voz alta.';
     return;
   }
@@ -237,6 +239,7 @@ const glyphs={
   const rateOutput=panel.querySelector('#pi-voz-ritmo');
 
   let canResume=false, speechStarted=false, spokenChar=0, spokenWord=null;
+  let entryPoint=null, visibleSpeechPiece=null, pickingStart=false;
   let estimateBook, wordCount=0, prefixByParagraph=new Map(), finishedBook=false;
   const formatMinutes=seconds=>{
     if(seconds<=0)return '0 min';
@@ -257,7 +260,7 @@ const glyphs={
       }
     }
     if(!wordCount)return;
-    const here=piece || (state!=='idle'?pieces[index]:null);
+    const here=piece || (state!=='idle'?(visibleSpeechPiece||pieces[index]):null);
     const anchor=here?{paragraph:here.paragraph,offset:here.absoluteStart+(spokenWord?.piece===here?spokenWord.from:0)}:
       reader.pages?.locations?.[reader.currentPage]?.[0];
     const section=anchor && prefixByParagraph.get(String(anchor.paragraph));
@@ -370,7 +373,7 @@ const glyphs={
     window.clearInterval(watcher);
     if(active) synth.cancel();
     if(canResume && synth.paused) synth.resume?.();
-    active=null;canResume=false;speechStarted=false;spokenChar=0;spokenWord=null;
+    active=null;canResume=false;speechStarted=false;spokenChar=0;spokenWord=null;visibleSpeechPiece=null;
   }
   function pause(message) {
     window.clearTimeout(timer);window.clearInterval(watcher);
@@ -382,7 +385,7 @@ const glyphs={
   function reset(message) {
     invalidate();
     clearMark();
-    pieces=[]; index=0; expectedPage=-1;
+    pieces=[]; index=0; expectedPage=-1;entryPoint=null;if(pickingStart)setPickStart(false);
     show('idle',message);
   }
   const blocks = page => Array.from(page.querySelectorAll('.page-prose [data-source-paragraph]'));
@@ -484,7 +487,8 @@ const glyphs={
     const current=pieces[index];
     if(!current)return;
     const budget=40*rates[rateIndex];
-    const elapsed=wordTotal(current.text.slice(0,spokenChar));
+    const spoken=visibleSpeechPiece||current;
+    const elapsed=Math.max(0,wordTotal(current.text)-wordTotal(spoken.text))+wordTotal(spoken.text.slice(0,spokenChar));
     let traveled=direction>0?-elapsed:elapsed;
     let target=-1, distance=Infinity;
     for(let i=direction>0?index:index-1;pieces[i];i+=direction){
@@ -500,7 +504,7 @@ const glyphs={
     if(target<0)target=sentenceTarget(direction);
     if(target<0)return;
     const voice=selectedVoice();
-    invalidate();
+    invalidate();entryPoint=null;
     index=target;
     updateNavigation();
     if (state==='playing' && voice) {
@@ -582,7 +586,7 @@ const glyphs={
       if(reader?.currentPage!==page)reader.jump(page);
       expectedPage=reader.currentPage;
     }
-    requestAnimationFrame(()=>{if(pieces[index])paint(pieces[index]);});
+    requestAnimationFrame(()=>{if(pieces[index])paint(visibleSpeechPiece||pieces[index]);});
   }).observe(expanded,{attributes:true,attributeFilter:['open']});
   function verifyPosition() {
     const reader=window.bibliotecaReader;
@@ -595,9 +599,95 @@ const glyphs={
   function wordSpans(text) {
     return Array.from(text.matchAll(/[\p{L}\p{M}\p{N}]+/gu),m=>({from:m.index,to:m.index+m[0].length}));
   }
+
+  function setPickStart(value){
+    pickingStart=value;
+    fromHere.setAttribute('aria-pressed',String(value));
+    panel.classList.toggle('pi-pick-start',value);
+    document.body.classList.toggle('pi-pick-audio-word',value);
+    if(value)status.textContent='Toca ou clica na palavra onde queres começar a ouvir.';
+    else if(status.textContent.startsWith('Toca ou clica'))status.textContent='';
+  }
+  fromHere.addEventListener('click',()=>{
+    if(!window.bibliotecaReader?.pages)return;
+    const pick=!pickingStart;
+    if(pick){
+      setSettings(false);setTools(false);
+      if(markPanel && !markPanel.hidden)markPanel.querySelector('#pi-marca-sair')?.click();
+    }
+    setPickStart(pick);
+  });
+  window.addEventListener('keydown',event=>{
+    if(event.key==='Escape' && pickingStart){
+      event.preventDefault();event.stopImmediatePropagation();setPickStart(false);fromHere.focus({preventScroll:true});
+    }
+  },true);
+  function clickedWord(event){
+    const block=event.target.closest?.('#book .page-prose [data-source-paragraph],#text-content [data-source-paragraph]');
+    if(!block || event.target.closest?.('a,button,input,select,textarea'))return null;
+    const point=document.caretPositionFromPoint?.(event.clientX,event.clientY);
+    const fallback=point ? null : document.caretRangeFromPoint?.(event.clientX,event.clientY);
+    let node=point?.offsetNode || fallback?.startContainer;
+    let offset=point?.offset ?? fallback?.startOffset;
+    if(!node || !block.contains(node) || node.nodeType!==3 || !Number.isInteger(offset))return null;
+    const {source,spans}=textMap(block), span=spans.find(s=>s.node===node);
+    if(!span)return null;
+    const caret=span.lo+offset;
+    const word=wordSpans(source).find(w=>w.from<=caret && w.to>caret) || wordSpans(source).find(w=>w.to===caret);
+    if(!word)return null;
+    const paragraph=block.dataset.sourceParagraph, reader=window.bibliotecaReader;
+    if(!reader?.pages)return null;
+    if(!block.closest('#text-content')){
+      const page=block.closest('.story-page');
+      const p=Number(page?.querySelector('.folio')?.textContent)-1;
+      const slot=page?blocks(page).indexOf(block):-1;
+      return Number.isInteger(p)&&p>=0&&slot>=0 ? {page:p,slot,offset:word.from} : null;
+    }
+    let left=word.from;
+    for(let page=0;page<reader.pages.length;page++){
+      if(!reader.pages.locations?.[page]?.some(f=>String(f.paragraph)===paragraph))continue;
+      for(const [slot,fragment] of blocks(reader.pages[page]).entries()){
+        if(fragment.dataset.sourceParagraph!==paragraph)continue;
+        const length=textMap(fragment).source.length;
+        if(left<length)return {page,slot,offset:left};
+        left-=length;
+      }
+    }
+    return null;
+  }
+  function samePiece(a,b){
+    return !!a && !!b && a.page===b.page && a.block===b.block && a.start===b.start && a.end===b.end;
+  }
+  window.addEventListener('click',event=>{
+    if(!pickingStart || event.defaultPrevented || event.button!==0 || hasReadingSelection())return;
+    const target=clickedWord(event);
+    if(!target)return;
+    const reader=window.bibliotecaReader, next=openingParts(target.page);
+    const at=next.findIndex(p=>p.page===target.page&&p.block===target.slot&&p.start<=target.offset&&target.offset<p.end);
+    if(at<0)return;
+    event.preventDefault();event.stopImmediatePropagation();
+    setPickStart(false);loadVoices();
+    const voice=selectedVoice();
+    if(!voice){status.textContent='Não encontrei uma voz para o idioma desta edição neste navegador.';return;}
+    invalidate();finishedBook=false;
+    pieces=next;index=at;pageModel=reader.pages;
+    entryPoint={piece:pieces[at],offset:target.offset};
+    show('playing','Leitura em curso · '+voice.name);
+    play(voice);
+    if(state==='playing')watcher=window.setInterval(verifyPosition,120);
+  },{capture:true,passive:false});
   function play(voice) {
     if (index>=pieces.length) {finishedBook=true;reset('Fim da leitura.');return;}
-    const piece=pieces[index], reader=window.bibliotecaReader;
+    const current=pieces[index], reader=window.bibliotecaReader;
+    let piece=current;
+    if(entryPoint && samePiece(entryPoint.piece,current)){
+      const trim=Math.max(0,entryPoint.offset-current.start);
+      if(trim){
+        const rawText=current.rawText.slice(trim),text=rawText.replace(/\s+/gu,' ').trim();
+        if(text)piece={...current,rawText,text,start:current.start+trim,absoluteStart:current.absoluteStart+trim};
+      }
+    }else entryPoint=null;
+    visibleSpeechPiece=piece;
     updateNavigation();
     if(reader.pages!==pageModel) {reset('O tamanho da letra mudou. Inicia a leitura para continuar nesta página.');return;}
     if(!expanded?.open && !hasReadingSelection() && reader.currentPage!==piece.page) reader.jump(piece.page);
@@ -636,6 +726,7 @@ const glyphs={
   }
   start.disabled=false;
   start.addEventListener('click',() => {
+    if(pickingStart)setPickStart(false);
     if (state==='playing') {pause();return;}
     if (state==='paused' && verifyPosition() && active && canResume) {
       if(synth.paused && synth.speaking){
@@ -678,7 +769,7 @@ const glyphs={
     if (document.hidden && state==='playing') {pause('Leitura em pausa. Toca em «Retomar leitura» para continuar.');}
   });
   window.addEventListener('resize',()=>requestAnimationFrame(()=>{
-    if (state!=='idle' && pieces[index] && verifyPosition()) paint(pieces[index]);
+    if (state!=='idle' && pieces[index] && verifyPosition()) paint(visibleSpeechPiece||pieces[index]);
   }));
   synth.addEventListener?.('voiceschanged',() => {if(state!=='playing')loadVoices();});
   loadVoices();
