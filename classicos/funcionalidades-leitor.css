@@ -68,3 +68,17 @@
 #pi-copia-painel p {color:#62554e;margin:.5rem 0;font-size:14px}
 #pi-copia-painel .button {min-height:44px}
 #pi-copia-estado:empty {display:none}
+
+/* Shared controls work both in the paginated reader and inside its text dialog. */
+.pi-text-tools {display:flex;flex-wrap:wrap;gap:.45rem;padding:.65rem 1rem;border-bottom:1px solid #d8dcd1}
+.pi-text-tools .button,#pi-realce-rapido {min-height:44px}
+.pi-text-tools [aria-pressed=true] {border-color:#532b35;background:#f0e2e5}
+.pi-text-dock:not(:empty) {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:.5rem;padding:0 1rem}
+.pi-text-dock .pi-voz,.pi-text-dock #pi-sublinhar {position:static;width:auto;max-height:none;box-shadow:none;margin-top:.5rem}
+#book .page-prose,#book .page-prose * {user-select:text;-webkit-user-select:text}
+#pi-realce-rapido[hidden] {display:none!important}
+.pi-realce-rapido-origem:not(:has(button:not([hidden]))) {display:none}
+.pi-text-tools,.pi-text-dock {position:sticky;background:var(--paper);z-index:2}
+.pi-text-tools {top:var(--pi-text-head,60px);z-index:3}
+.pi-text-dock {top:calc(var(--pi-text-head,60px) + var(--pi-text-tools-size,60px));max-height:43dvh;overflow:auto}
+.text-reader article .pi-text-block:not(:nth-child(2)) > p:first-of-type {text-indent:1.3em}

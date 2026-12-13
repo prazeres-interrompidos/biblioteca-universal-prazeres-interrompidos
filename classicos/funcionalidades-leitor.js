@@ -14,7 +14,36 @@
 
 (() => {
   'use strict';
-  const panel = document.querySelector('#pi-voz');
+  const expanded=document.querySelector('#text-dialog'), article=expanded?.querySelector('#text-content');
+  const voicePanel=document.querySelector('#pi-voz'), markPanel=document.querySelector('#pi-sublinhar');
+  let voiceViewButton, markViewButton;
+  if(expanded && article && voicePanel && markPanel){
+    const toolbar=document.createElement('div');toolbar.className='pi-text-tools';
+    const dock=document.createElement('div');dock.className='pi-text-dock';
+    article.before(toolbar,dock);
+    const head=expanded.querySelector('.dialog-head');
+    if(head && window.ResizeObserver){
+      const size=new ResizeObserver(()=>{
+        expanded.style.setProperty('--pi-text-head',head.offsetHeight+'px');
+        expanded.style.setProperty('--pi-text-tools-size',toolbar.offsetHeight+'px');
+      });
+      size.observe(head);size.observe(toolbar);
+    }
+    function control(id,label,attribute,target) {
+      const button=document.createElement('button');button.type='button';button.id=id;button.className='button small';button.textContent=label;
+      button.setAttribute('aria-controls',target);button.setAttribute(attribute,'false');toolbar.append(button);return button;
+    }
+    voiceViewButton=control('pi-text-voz','Ler em voz alta','aria-expanded','pi-voz');
+    markViewButton=control('pi-text-realces','Realces','aria-pressed','pi-sublinhar');
+    for(const [panel,home] of [ [voicePanel,document.createComment('voz')], [markPanel,document.createComment('realces')] ]) {
+      panel.before(home);
+      new MutationObserver(()=>{
+        if(expanded.open) dock.append(panel);
+        else if(panel.parentNode===dock) home.after(panel);
+      }).observe(expanded,{attributes:true,attributeFilter:['open']});
+    }
+  }
+  const panel = voicePanel;
   if (!panel) return;
   const synth = window.speechSynthesis;
   const prev = panel.querySelector('#pi-voz-anterior');
@@ -28,17 +57,19 @@
   const close = panel.querySelector('#pi-voz-fechar');
   let voices = [], state = 'idle', pieces = [], index = 0, active, generation = 0;
   function showPanel() {
+    if(!markPanel?.hidden)markPanel.querySelector('#pi-marca-sair')?.click();
     panel.hidden = false;
-    toggle.setAttribute('aria-expanded','true');
+    for(const b of [toggle,voiceViewButton])b?.setAttribute('aria-expanded','true');
     (select.disabled ? (start.hidden ? close : start) : select).focus({preventScroll:true});
   }
   function hidePanel() {
     panel.hidden = true;
-    toggle.setAttribute('aria-expanded','false');
-    toggle.focus({preventScroll:true});
+    for(const b of [toggle,voiceViewButton])b?.setAttribute('aria-expanded','false');
+    (expanded?.open && voiceViewButton ? voiceViewButton : toggle).focus({preventScroll:true});
     if (state==='playing' && pieces[index]) paint(pieces[index]);
   }
   toggle.addEventListener('click', () => {if(panel.hidden) showPanel();else hidePanel();});
+  voiceViewButton?.addEventListener('click',()=>toggle.click());
   close.addEventListener('click',hidePanel);
   panel.addEventListener('keydown',event=>{
     if(event.key==='Escape'){event.preventDefault();event.stopPropagation();hidePanel();}
@@ -53,12 +84,35 @@
   const rates=[0.75,0.9,1,1.1,1.25,1.5,1.75,2], rateKey='biblioteca-universal:velocidade-da-voz:v1';
   const slower=panel.querySelector('#pi-voz-mais-lento'), faster=panel.querySelector('#pi-voz-mais-rapido');
   const rateOutput=panel.querySelector('#pi-voz-ritmo');
+  const estimate=document.createElement('p');
+  estimate.id='pi-voz-estimativa';estimate.hidden=true;estimate.setAttribute('aria-live','polite');
+  panel.querySelector('#pi-voz-velocidade').after(estimate);
+  let estimateBook, wordCount=0;
+  function paintEstimate(){
+    const book=window.bibliotecaReader?.book;
+    if(!book || !article)return;
+    if(estimateBook!==book){
+      estimateBook=book;
+      // Count the same edition text queued for speech (not the covers, title or ficha).
+      wordCount=Array.from(article.querySelectorAll('[data-source-paragraph]')).reduce((n,block)=>
+        n+(textMap(block).source.match(/[\p{L}\p{N}]+(?:['’‑-][\p{L}\p{N}]+)*/gu)?.length || 0),0);
+    }
+    if(!wordCount)return;
+    const min=Math.round(wordCount/(160*rates[rateIndex]));
+    const duration=min<1?'menos de 1 min':min<60?min+' min':Math.floor(min/60)+' h'+(min%60?' '+min%60+' min':'');
+    estimate.textContent='Tempo estimado em voz alta: '+duration+'.';
+    estimate.hidden=false;
+  }
+  if(article)new MutationObserver(()=>paintEstimate()).observe(article,{childList:true});
+
   const rateFormat=new Intl.NumberFormat('pt-PT',{maximumFractionDigits:2});
   let rateIndex=rates.indexOf(1);
   try {const saved=Number(localStorage.getItem(rateKey));if(rates.includes(saved))rateIndex=rates.indexOf(saved);}catch{}
   const formatRate=()=>rateFormat.format(rates[rateIndex])+' ×';
+  toggle.addEventListener('click',paintEstimate);
   function paintRate() {
     rateOutput.textContent=formatRate();
+    paintEstimate();
     slower.setAttribute('aria-disabled',String(rateIndex===0));
     faster.setAttribute('aria-disabled',String(rateIndex===rates.length-1));
   }
@@ -204,7 +258,7 @@
               if(space>pos) cut=space+1;
             }
             const raw=source.slice(pos,cut), text=raw.replace(/\s+/gu,' ').trim();
-            if(text) chunks.push({sentenceId,page,block,text,start:pos-from+raw.search(/\S/u),end:pos-from+raw.trimEnd().length});
+            if(text) chunks.push({sentenceId,page,block,text,start:pos-from+raw.search(/\S/u),end:pos-from+raw.trimEnd().length,paragraph:id,absoluteStart:pos+raw.search(/\S/u),absoluteEnd:pos+raw.trimEnd().length});
             pos=cut;
           }
         }
@@ -269,19 +323,30 @@
     }
     const folios=foliosByPage.get(piece.page)||[];
     const page=(folios.find(folio=>folio.getBoundingClientRect().height>0) || folios[0])?.closest('.story-page');
-    const block=page && blocks(page)[piece.block];
+    const inText=Boolean(expanded?.open);
+    const block=inText?article.querySelector(`[data-source-paragraph="${piece.paragraph}"]`):page && blocks(page)[piece.block];
     if (!block) return;
+    const from=inText?piece.absoluteStart:piece.start,to=inText?piece.absoluteEnd:piece.end;
     const {spans}=textMap(block);
-    const first=spans.find(x=>x.hi>piece.start),last=spans.find(x=>x.hi>=piece.end);
+    const first=spans.find(x=>x.hi>from),last=spans.find(x=>x.hi>=to);
     if(!first || !last) return;
     const range=document.createRange();
-    range.setStart(first.node,Math.max(0,piece.start-first.lo));
-    range.setEnd(last.node,piece.end-last.lo);
-    if(window.CSS?.highlights && typeof window.Highlight==='function') CSS.highlights.set('pi-voz-frase',new Highlight(range));
+    range.setStart(first.node,Math.max(0,from-first.lo));
+    range.setEnd(last.node,Math.max(0,to-last.lo));
+    if(window.CSS?.highlights && typeof window.Highlight==='function'){
+      const spoken=new Highlight(range);spoken.priority=1;CSS.highlights.set('pi-voz-frase',spoken);
+    }
     else block.classList.add('pi-voz__frase-alternativa');
     const seq=generation;
     requestAnimationFrame(()=>requestAnimationFrame(()=>{
-      if (seq!==generation || state==='idle' || !block.isConnected) return;
+      if (seq!==generation || state==='idle' || !block.isConnected || hasReadingSelection()) return;
+      if(inText){
+        const rect=range.getBoundingClientRect(), box=expanded.getBoundingClientRect();
+        const obscuring=expanded.querySelector('.pi-text-dock').getBoundingClientRect();
+        const top=Math.max(box.top,obscuring.bottom)+8;
+        if(rect.top<top || rect.bottom>box.bottom-24) expanded.scrollBy({top:rect.top-top-26,behavior:'instant'});
+        return;
+      }
       const rect=range.getBoundingClientRect(), viewport=window.visualViewport;
       const top=viewport?.offsetTop || 0, fullBottom=top+(viewport?.height || window.innerHeight);
       const overlay=panel.getBoundingClientRect();
@@ -294,6 +359,20 @@
       }
     }));
   }
+  const hasReadingSelection=()=>{
+    const s=window.getSelection();
+    const el=s?.anchorNode?.parentElement;
+    return Boolean(s && !s.isCollapsed && el?.closest('#book .page-prose,#text-content'));
+  };
+  if(expanded)new MutationObserver(()=>{
+    if(state==='idle' || !pieces[index])return;
+    if(!expanded.open){
+      const reader=window.bibliotecaReader,page=pieces[index].page;
+      if(reader?.currentPage!==page)reader.jump(page);
+      expectedPage=reader.currentPage;
+    }
+    requestAnimationFrame(()=>{if(pieces[index])paint(pieces[index]);});
+  }).observe(expanded,{attributes:true,attributeFilter:['open']});
   function verifyPosition() {
     const reader=window.bibliotecaReader;
     if (reader?.pages!==pageModel || reader?.currentPage!==expectedPage) {
@@ -307,7 +386,7 @@
     const piece=pieces[index], reader=window.bibliotecaReader;
     updateNavigation();
     if(reader.pages!==pageModel) {reset('O tamanho da letra mudou. Inicia a leitura para continuar nesta página.');return;}
-    if(reader.currentPage!==piece.page) reader.jump(piece.page);
+    if(!expanded?.open && !hasReadingSelection() && reader.currentPage!==piece.page) reader.jump(piece.page);
     expectedPage=reader.currentPage;
     const seq=++generation;
     const u=new SpeechSynthesisUtterance(piece.text);
@@ -377,6 +456,20 @@
   const copyFilename=bookId==='a-cartomante'?'A-Cartomante-realces.json':bookId+'-realces.json';
   const storageKey='biblioteca-universal:sublinhados:'+bookId+':v1';
   const stage=document.querySelector('#book-stage');
+  const expanded=document.querySelector('#text-dialog'), article=expanded?.querySelector('#text-content');
+  const expandedToggle=document.querySelector('#pi-text-realces');
+  const quickMark=document.createElement('button');
+  quickMark.id='pi-realce-rapido';quickMark.type='button';quickMark.className='button small';
+  quickMark.textContent='Realçar seleção';quickMark.hidden=true;
+  const quickStatus=document.createElement('span');quickStatus.className='sr-only';quickStatus.setAttribute('role','status');
+  const quickHome=document.createElement('span');quickHome.className='pi-realce-rapido-origem';
+  toggle.after(quickHome);quickHome.append(quickMark,quickStatus);
+  const expandedToolbar=expanded?.querySelector('.pi-text-tools');
+  if(expandedToolbar)new MutationObserver(()=>{
+    (expanded.open?expandedToolbar:quickHome).append(quickMark,quickStatus);
+    choice=null;updateButtons();
+  }).observe(expanded,{attributes:true,attributeFilter:['open']});
+
   const status=panel.querySelector('[role=status]');
   const saveButton=panel.querySelector('#pi-marca-guardar'), removeButton=panel.querySelector('#pi-marca-remover'), undoButton=panel.querySelector('#pi-marca-desfazer');
   const touch=panel.querySelector('#pi-marca-toques');
@@ -393,18 +486,26 @@
   const colors=['amarelo','verde','azul','rosa'];
   const help='Seleciona o texto e escolhe uma cor. Para virar a página, usa as setas.';
   let active=false, loaded=false, choice=null, marks=[], undo=null, frame=0, modelRef, layout, byTouch=false, touchAnchor=null;
-  const disabled=new Map();
+  const colorKey='biblioteca-universal:cor-realce:v1';
+  try {
+    const color=localStorage.getItem(colorKey);
+    if(colors.includes(color)) panel.querySelector(`input[value="${color}"]`).checked=true;
+  }catch{}
+  panel.querySelector('.pi-marca-cores').addEventListener('change',()=>{
+    try{localStorage.setItem(colorKey,panel.querySelector('input:checked').value);}catch{}
+  });
+  expandedToggle?.addEventListener('click',()=>toggle.click());
   toggle.hidden=false;
   if (!window.CSS?.highlights || typeof window.Highlight!=='function') {
     toggle.addEventListener('click',()=>{
       panel.hidden=!panel.hidden;
-      toggle.setAttribute('aria-pressed',String(!panel.hidden));
+      for(const b of [toggle,expandedToggle])b?.setAttribute('aria-pressed',String(!panel.hidden));
       status.textContent='Este navegador não disponibiliza realces neste leitor.';
       panel.querySelector('.pi-marca-acoes').hidden=true;
       touch.style.display='none';
       panel.querySelector('.pi-marca-cores').hidden=true;
     });
-    panel.querySelector('#pi-marca-sair').addEventListener('click',()=> {panel.hidden=true;toggle.setAttribute('aria-pressed','false');toggle.focus();});
+    panel.querySelector('#pi-marca-sair').addEventListener('click',()=> {panel.hidden=true;for(const b of [toggle,expandedToggle])b?.setAttribute('aria-pressed','false');(expanded?.open?expandedToggle:toggle)?.focus();});
     return;
   }
   function mapPages() {
@@ -429,16 +530,22 @@
   }
   function getPoint(node,offset) {
     const el=node.nodeType===Node.ELEMENT_NODE?node:node.parentElement;
-    const block=el?.closest('#book .page-prose [data-source-paragraph]');
-    const frag=block&&fragmentFor(block);
+    const block=el?.closest('#book .page-prose [data-source-paragraph],#text-content [data-source-paragraph]');
+    const inText=Boolean(block?.closest('#text-content'));
+    if(!block || inText!==Boolean(expanded?.open))return null;
+    const frag=inText?{p:Number(block.dataset.sourceParagraph),from:0}:fragmentFor(block);
     if(!frag) return null;
     const r=document.createRange();r.setStart(block,0);r.setEnd(node,offset);
     return {p:frag.p,pos:frag.from+r.toString().length};
   }
   function readSelection() {
-    if(!active)return;
     const selection=window.getSelection();
-    if(touchAnchor || !selection || selection.isCollapsed || !selection.rangeCount)return;
+    if(touchAnchor)return;
+    if(!selection || selection.isCollapsed || !selection.rangeCount){
+      // A focused quick action must retain the user's most recent selection.
+      if(document.activeElement!==quickMark && !panel.contains(document.activeElement)){choice=null;updateButtons();}
+      return;
+    }
     const range=selection.getRangeAt(0);
     const a=getPoint(range.startContainer,range.startOffset), b=getPoint(range.endContainer,range.endOffset);
     if(!a || !b || a.p>b.p || (a.p===b.p && a.pos>=b.pos) || !selection.toString().trim()) {choice=null;updateButtons();return;}
@@ -483,6 +590,11 @@
           const nodes=nodesByPage.get(page)||[];
           nodes.push(leaf.closest('.story-page'));nodesByPage.set(page,nodes);
         }
+        const textBlocks=new Map(Array.from(article?.querySelectorAll('[data-source-paragraph]')||[],b=>[Number(b.dataset.sourceParagraph),b]));
+        for(const m of marks){
+          const block=textBlocks.get(m.p);
+          if(block){const range=rangeOf(block,m.a,m.b);if(range)highlights[m.c].add(range);}
+        }
         for(const m of marks)for(const f of model.byParagraph.get(m.p)||[]){
           if(m.b<=f.from||m.a>=f.to)continue;
           for(const node of nodesByPage.get(f.pageno)||[]){
@@ -500,6 +612,7 @@
     });
   }
   function updateButtons() {
+    quickMark.hidden=active || !choice;
     saveButton.setAttribute('aria-disabled',String(!choice));
     removeButton.setAttribute('aria-disabled',String(!choice || !marks.some(m=>choice.some(s=>s.p===m.p&&s.a<m.b&&s.b>m.a))));
     undoButton.setAttribute('aria-disabled',String(!undo));
@@ -509,11 +622,11 @@
     let saved=true;
     try {localStorage.setItem(storageKey,JSON.stringify(marks));} catch {saved=false;}
     feedback.textContent=saved?message:'O navegador não conseguiu guardar. As alterações só ficam nesta sessão.';
-    if(feedback===status)clearSelection();
+    if(feedback===status || feedback===quickStatus)clearSelection();
     repaint();
   }
-  function change(add) {
-    readSelection();
+  function change(add,quick=false) {
+    if(!quick)readSelection();
     if(!choice || (!add&&removeButton.getAttribute('aria-disabled')==='true'))return;
     undo=marks;
     const color=panel.querySelector('input:checked')?.value;
@@ -534,7 +647,7 @@
       else compact.push({...m});
     });
     marks=compact;
-    persist(add?'Realce guardado neste navegador.':'Realce removido da seleção.');
+    persist(add?'Realce guardado neste navegador.':'Realce removido da seleção.',quick?quickStatus:status);
   }
   function editionId() {
     if (editionKey) return editionKey;
@@ -639,26 +752,22 @@
   document.querySelector('#pi-voz-toggle')?.addEventListener('click',()=>closeBackup(false));
   function open() {
     closeBackup(false);
-    active=true;panel.hidden=false;toggle.setAttribute('aria-pressed','true');stage.closest('.reader-surface').classList.add('pi-marca-ativa');
-    if(document.querySelector('#pi-voz-pausa-direta')?.getAttribute('aria-label')==='Pausar leitura')document.querySelector('#pi-voz-pausa-direta').click();
-    if(document.querySelector('#pi-voz-toggle')?.getAttribute('aria-expanded')==='true')document.querySelector('#pi-voz-fechar').click();
-    for(const target of document.querySelectorAll('#page-number,#contents,#resume-reading,#reader-font-smaller,#reader-font-larger,#text-mode,#fullscreen,#pi-voz-toggle')){
-      disabled.set(target,target.disabled);target.disabled=true;
-    }
-    status.textContent=help;paintButton(true);
+    if(document.querySelector('#pi-voz-toggle')?.getAttribute('aria-expanded')==='true')document.querySelector('#pi-voz-fechar')?.click();
+    active=true;panel.hidden=false;for(const b of [toggle,expandedToggle])b?.setAttribute('aria-pressed','true');
+    status.textContent=help;updateButtons();
+    panel.querySelector('#pi-marca-sair').focus({preventScroll:true});
   }
   function close(restoreFocus=true) {
     byTouch=false;touchAnchor=null;touch.setAttribute('aria-pressed','false');
-    active=false;panel.hidden=true;toggle.setAttribute('aria-pressed','false');stage.closest('.reader-surface').classList.remove('pi-marca-ativa');
-    for(const [target,was] of disabled)target.disabled=was;
-    disabled.clear();clearSelection();if(restoreFocus)toggle.focus({preventScroll:true});
+    active=false;panel.hidden=true;for(const b of [toggle,expandedToggle])b?.setAttribute('aria-pressed','false');
+    updateButtons();if(restoreFocus)(expanded?.open?expandedToggle:toggle)?.focus({preventScroll:true});
   }
   function touchWord(event) {
     const modern=document.caretPositionFromPoint?.(event.clientX,event.clientY);
     const legacy=modern?null:document.caretRangeFromPoint?.(event.clientX,event.clientY);
     const node=modern?.offsetNode || legacy?.startContainer;
     const pos=modern?.offset ?? legacy?.startOffset;
-    if (node?.nodeType!==Node.TEXT_NODE || !node.parentElement.closest('#book .page-prose [data-source-paragraph]'))return null;
+    if (node?.nodeType!==Node.TEXT_NODE || !node.parentElement.closest('#book .page-prose [data-source-paragraph],#text-content [data-source-paragraph]'))return null;
     const found=Array.from(node.data.matchAll(/\S+/gu)).find(word=>word.index<=pos&&pos<=word.index+word[0].length);
     if(!found)return null;
     const r=document.createRange(); r.setStart(node,found.index);r.setEnd(node,found.index+found[0].length);return r;
@@ -682,10 +791,6 @@
     readSelection();
     status.textContent=choice?'Escolhe a cor e toca em «Realçar seleção».':help;
   }
-  function paintButton(open) {
-    clearSelection();
-    if(open)panel.querySelector('#pi-marca-sair').focus({preventScroll:true});
-  }
   toggle.addEventListener('click',()=>active?close():open());
   touch.addEventListener('click',()=>{
     byTouch=!byTouch;touchAnchor=null;clearSelection();touch.setAttribute('aria-pressed',String(byTouch));
@@ -699,17 +804,20 @@
     if(file)importMarks(file).catch(()=>{backupStatus.textContent='Não consegui importar a cópia. Nada foi alterado.';});
   });
   saveButton.addEventListener('click',()=>change(true));
+  quickMark.addEventListener('pointerdown',event=>event.preventDefault());
+  quickMark.addEventListener('click',()=>change(true,true));
   removeButton.addEventListener('click',()=>change(false));
   undoButton.addEventListener('click',()=>{if(undo){marks=undo;undo=null;persist('Última alteração desfeita.');}});
   document.addEventListener('selectionchange',readSelection);
   // Suppress PageFlip’s gesture handlers without cancelling native text selection.
   for(const name of ['pointerdown','pointermove','pointerup','mousedown','mousemove','mouseup','touchstart','touchmove','touchend','click','dblclick','dragstart']){
     window.addEventListener(name,event=>{
-      if(!active||!stage.contains(event.target))return;
-      if((name==='pointerdown'||name==='touchstart')&&!window.getSelection()?.toString()){choice=null;updateButtons();}
-      if(name==='click'&&byTouch){event.preventDefault();selectByTouch(event);}
-      if(name==='click'&&event.target.closest('a'))event.preventDefault();
-      event.stopPropagation();
+      const prose=event.target.closest?.('#book .page-prose,#text-content [data-source-paragraph]');
+      if(!prose)return;
+      if(name==='click'&&active&&byTouch){event.preventDefault();selectByTouch(event);}
+      // Let links engage their normal click handlers, but keep PageFlip from
+      // consuming the gestures used to select text in the printed view.
+      if(prose.closest('#book') && (name!=='click' || !event.target.closest('a')) || active&&byTouch) event.stopPropagation();
     },{capture:true,passive:false});
   }
   panel.addEventListener('mousedown',event=>{if(event.target.closest('button:not(#pi-marca-sair)'))event.preventDefault();});
@@ -722,7 +830,7 @@
     if(event.key==='Escape'){event.preventDefault();event.stopPropagation();close();}
     if((event.shiftKey || stage.contains(event.target) || panel.contains(event.target)) && /^Arrow/.test(event.key))event.stopPropagation();
   },true);
-  new MutationObserver(()=>{if(active){touchAnchor=null;clearSelection();if(byTouch)status.textContent='Toca na primeira palavra da passagem.';}repaint();}).observe(document.querySelector('#page-announcement'),{childList:true});
+  new MutationObserver(()=>{if(!expanded?.open){touchAnchor=null;clearSelection();if(byTouch)status.textContent='Toca na primeira palavra da passagem.';}repaint();}).observe(document.querySelector('#page-announcement'),{childList:true});
   new MutationObserver(()=>repaint()).observe(stage,{childList:true,subtree:true});
   repaint();
 })();
