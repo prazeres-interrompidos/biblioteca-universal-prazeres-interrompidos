@@ -82,3 +82,9 @@
 .pi-text-tools {top:var(--pi-text-head,60px);z-index:3}
 .pi-text-dock {top:calc(var(--pi-text-head,60px) + var(--pi-text-tools-size,60px));max-height:43dvh;overflow:auto}
 .text-reader article .pi-text-block:not(:nth-child(2)) > p:first-of-type {text-indent:1.3em}
+
+/* Controles de reprodução antes das opções de voz, nas duas vistas. */
+.pi-voz__player {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.35rem;margin:.5rem 0}
+.pi-voz__player .button {width:100%;margin:0;white-space:nowrap;min-width:0}
+#pi-voz-start {font-size:1.15rem}
+#pi-voz-escolher,#pi-voz-stop {margin:0 .2rem .4rem 0}

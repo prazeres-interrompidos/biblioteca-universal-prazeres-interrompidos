@@ -56,20 +56,39 @@
   const quickPause = document.querySelector('#pi-voz-pausa-direta');
   const close = panel.querySelector('#pi-voz-fechar');
   let voices = [], state = 'idle', pieces = [], index = 0, active, generation = 0;
+  const options=panel.querySelector('#pi-voz-opcoes');
+  const chooseVoice=document.createElement('button');
+  chooseVoice.type='button';chooseVoice.id='pi-voz-escolher';chooseVoice.className='button small';
+  chooseVoice.textContent='Escolher voz';chooseVoice.setAttribute('aria-controls',options.id);
+  chooseVoice.setAttribute('aria-expanded','false');
+  options.hidden=true;options.before(chooseVoice);
+  chooseVoice.addEventListener('click',()=>{
+    options.hidden=!options.hidden;
+    chooseVoice.setAttribute('aria-expanded',String(!options.hidden));
+    if(!options.hidden)select.focus({preventScroll:true});
+  });
+  const player=prev.parentElement;
+  player.classList.add('pi-voz__player');
+  player.setAttribute('aria-label','Controlos da leitura em voz alta');
+  player.prepend(prev,start,nextSentence);
+  player.after(stop);
+  chooseVoice.before(player);
+  prev.textContent='−15 s'; prev.setAttribute('aria-label','Recuar cerca de 15 segundos');
+  nextSentence.textContent='+15 s'; nextSentence.setAttribute('aria-label','Avançar cerca de 15 segundos');
   function showPanel() {
-    if(!markPanel?.hidden)markPanel.querySelector('#pi-marca-sair')?.click();
     panel.hidden = false;
     for(const b of [toggle,voiceViewButton])b?.setAttribute('aria-expanded','true');
-    (select.disabled ? (start.hidden ? close : start) : select).focus({preventScroll:true});
   }
   function hidePanel() {
     panel.hidden = true;
+    options.hidden=true;chooseVoice.setAttribute('aria-expanded','false');
     for(const b of [toggle,voiceViewButton])b?.setAttribute('aria-expanded','false');
     (expanded?.open && voiceViewButton ? voiceViewButton : toggle).focus({preventScroll:true});
     if (state==='playing' && pieces[index]) paint(pieces[index]);
   }
-  toggle.addEventListener('click', () => {if(panel.hidden) showPanel();else hidePanel();});
-  voiceViewButton?.addEventListener('click',()=>toggle.click());
+  function usePlayer(){showPanel();start.click();}
+  toggle.addEventListener('click',usePlayer);
+  voiceViewButton?.addEventListener('click',usePlayer);
   close.addEventListener('click',hidePanel);
   panel.addEventListener('keydown',event=>{
     if(event.key==='Escape'){event.preventDefault();event.stopPropagation();hidePanel();}
@@ -79,7 +98,6 @@
     status.textContent = 'Este navegador não disponibiliza leitura em voz alta.';
     return;
   }
-  let spokenWord=null;
   let timer = 0, expectedPage = -1, pageModel, watcher = 0;
   const voicePreferences=new Map();
   const rates=[0.75,0.9,1,1.1,1.25,1.5,1.75,2], rateKey='biblioteca-universal:velocidade-da-voz:v1';
@@ -152,6 +170,8 @@
     const preference={key:voiceKey(voice),name:voice.name,lang:voice.lang};
     voicePreferences.set(family,preference);
     try {localStorage.setItem(preferenceKey(family),JSON.stringify(preference));}catch{}
+    if(state==='paused' && canResume)invalidate();
+    if(state==='playing')status.textContent='Voz: '+voice.name+' a partir da próxima frase.';
   });
   function loadVoices() {
     const locale = editionLocale(), family = baseLanguage(locale);
@@ -164,17 +184,25 @@
     const remembered=prior && (voices.find(v=>voiceKey(v)===prior.key&&normalizeLang(v.lang)===normalizeLang(prior.lang)) ||
       voices.find(v=>v.name===prior.name && normalizeLang(v.lang)===normalizeLang(prior.lang)));
     if(remembered)select.value=voiceKey(remembered);
-    select.disabled = !voices.length || state === 'playing';
+    select.disabled = !voices.length;
   }
+  function syncPlayButtons(){
+    const label=({idle:'Iniciar leitura em voz alta',playing:'Pausar leitura',paused:'Retomar leitura'})[state];
+    const icon=state==='playing'?'⏸':'▶';
+    start.textContent=icon;start.setAttribute('aria-label',label);
+    for(const b of [toggle,voiceViewButton]){
+      if(!b)continue;
+      b.textContent=icon+(state==='idle'?' Ler em voz alta':state==='playing'?' Pausar':' Retomar');
+      b.setAttribute('aria-label',label);
+    }
+    quickPause.hidden=true;
+  }
+  syncPlayButtons();
   function show(next, message) {
     state = next;
-    start.textContent = ({idle:'Iniciar leitura',playing:'Pausar leitura',paused:'Retomar leitura'})[next];
+    syncPlayButtons();
     stop.hidden = next === 'idle';
-    if(next==='idle' && document.activeElement===quickPause) toggle.focus({preventScroll:true});
-    quickPause.hidden = next === 'idle';
-    quickPause.textContent = next === 'paused' ? 'Retomar' : 'Pausar';
-    quickPause.setAttribute('aria-label',next === 'paused' ? 'Retomar leitura' : 'Pausar leitura');
-    select.disabled = !voices.length || next === 'playing';
+    select.disabled = !voices.length;
     if (next==='idle' && panel.hidden && message && message!=='Fim da leitura.' && message!=='Leitura parada.' && !message.startsWith('Posição alterada')) showPanel();
     status.textContent = message;
     updateNavigation();
@@ -183,16 +211,21 @@
     window.CSS?.highlights?.delete('pi-voz-frase');
     document.querySelector('.pi-voz__frase-alternativa')?.classList.remove('pi-voz__frase-alternativa');
   }
+  let canResume=false, speechStarted=false, spokenChar=0, spokenWord=null;
   function invalidate() {
     generation++;
     window.clearTimeout(timer);
     window.clearInterval(watcher);
-    if (active) synth.cancel();
-    active = null;spokenWord=null;
+    if(active) synth.cancel();
+    if(canResume && synth.paused) synth.resume?.();
+    active=null;canResume=false;speechStarted=false;spokenChar=0;spokenWord=null;
   }
   function pause(message) {
-    invalidate();
-    show('paused',message || 'Leitura em pausa. Ao retomar, a frase atual volta a ser lida.');
+    window.clearTimeout(timer);window.clearInterval(watcher);
+    if(active && speechStarted && typeof synth.pause==='function' && typeof synth.resume==='function'){
+      try{synth.pause();canResume=true;}catch{invalidate();}
+    }else invalidate();
+    show('paused',message || 'Leitura em pausa.');
   }
   function reset(message) {
     invalidate();
@@ -290,16 +323,35 @@
     nextSentence.setAttribute('aria-disabled',String(sentenceTarget(1)<0 && !(state!=='idle'&&coreHigh<storyLast)));
   }
   const selectedVoice = () => voices.find(v => voiceKey(v)===select.value) || voices[0];
+  function wordTotal(text){
+    return text.match(/[\p{L}\p{N}]+(?:['’‑-][\p{L}\p{N}]+)*/gu)?.length || 0;
+  }
   function seek(direction) {
     if(state==='idle' || !verifyPosition()) return;
     refreshWindow(direction);
-    const target=sentenceTarget(direction);
-    if(target<0) return;
+    const current=pieces[index];
+    if(!current)return;
+    const budget=40*rates[rateIndex];
+    const elapsed=wordTotal(current.text.slice(0,spokenChar));
+    let traveled=direction>0?-elapsed:elapsed;
+    let target=-1, distance=Infinity;
+    for(let i=direction>0?index:index-1;pieces[i];i+=direction){
+      const entry=pieces[i];
+      if(direction<0)traveled+=wordTotal(entry.text);
+      if(entry.sentenceId!==current.sentenceId && pieces[i-1]?.sentenceId!==entry.sentenceId){
+        const d=Math.abs(budget-traveled);
+        if(d>distance && traveled>budget)break;
+        if(d<=distance){target=i;distance=d;}
+      }
+      if(direction>0)traveled+=wordTotal(entry.text);
+    }
+    if(target<0)target=sentenceTarget(direction);
+    if(target<0)return;
     const voice=selectedVoice();
+    invalidate();
     index=target;
     updateNavigation();
     if (state==='playing' && voice) {
-      invalidate();
       play(voice);
       if(state==='playing') watcher=window.setInterval(verifyPosition,120);
     } else {
@@ -307,7 +359,7 @@
       if(reader.currentPage!==piece.page) reader.jump(piece.page);
       expectedPage=reader.currentPage;
       paint(piece);
-      status.textContent='Nova frase selecionada. Toca em «Retomar leitura» para a ouvir.';
+      status.textContent='Posição alterada. A leitura continua em pausa.';
     }
   }
   let paintedRoot, foliosByPage=new Map(), paintRevision=0;
@@ -395,12 +447,12 @@
     if(!expanded?.open && !hasReadingSelection() && reader.currentPage!==piece.page) reader.jump(piece.page);
     expectedPage=reader.currentPage;
     const seq=++generation;
-    spokenWord=null;
+    speechStarted=false;spokenChar=0;spokenWord=null;
     const spokenSpans=wordSpans(piece.text), sourceSpans=wordSpans(piece.rawText);
     const u=new SpeechSynthesisUtterance(piece.text);
     u.voice=voice;u.lang=voice.lang;u.rate=rates[rateIndex];
     active=u;
-    u.onstart=() => {if (seq===generation) {clearTimeout(timer); paint(piece);}};
+    u.onstart=() => {if (seq===generation) {speechStarted=true;clearTimeout(timer); paint(piece);}};
     u.onboundary=event=>{
       if(seq!==generation || state!=='playing' || event.name!=='word' ||
         !Number.isInteger(event.charIndex) || event.charIndex<0) return;
@@ -409,13 +461,14 @@
       if(i<0 || !sourceSpans[i] || (spokenWord?.piece===piece && spokenWord.i>=i))return;
       // The spoken string collapses spaces and line breaks. Paint the matching token in the untouched source.
       if(at<spokenSpans[i].from && !/^\s*$/u.test(piece.text.slice(at,spokenSpans[i].from)))return;
+      spokenChar=at;
       spokenWord={piece,i,...sourceSpans[i]};
       paint(piece);
     };
     u.onend=() => {
       if(seq!==generation || state!=='playing' || !verifyPosition())return;
       clearTimeout(timer);active=null; refreshWindow(1); index++;
-      play(voice);
+      play(selectedVoice() || voice);
     };
     u.onerror=() => {
       if(seq===generation) reset('A voz não conseguiu ler. Experimenta outra voz ou abre a página diretamente no navegador.');
@@ -423,12 +476,20 @@
     timer=setTimeout(() => {
       if(seq===generation)reset('A voz não arrancou. Abre o leitor diretamente no navegador ou experimenta outra voz.');
     },8500);
-    try {synth.speak(u);} catch {reset('Não foi possível iniciar a voz neste navegador.');}
+    try {if(synth.paused)synth.resume?.();synth.speak(u);} catch {reset('Não foi possível iniciar a voz neste navegador.');}
   }
   start.disabled=false;
   start.addEventListener('click',() => {
     if (state==='playing') {pause();return;}
-    if (state==='paused') verifyPosition();
+    if (state==='paused' && verifyPosition() && active && canResume) {
+      if(synth.paused && synth.speaking){
+        try{
+          show('playing',`Leitura em curso · ${active.voice?.name || 'voz selecionada'}`);
+          synth.resume();canResume=false;watcher=window.setInterval(verifyPosition,120);return;
+        }catch{}
+      }
+      invalidate();state='paused';
+    }
     const locale = editionLocale();
     const language = supported.get(baseLanguage(locale));
     if (!language) {
