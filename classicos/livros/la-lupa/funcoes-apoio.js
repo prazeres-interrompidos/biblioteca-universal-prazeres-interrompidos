@@ -794,7 +794,9 @@ const glyphs={
   const quickHome=document.createElement('span');quickHome.className='pi-realce-rapido-origem';
   const playerLower=document.querySelector('.pi-player-lower');
   if(playerLower)playerLower.before(quickHome);else toggle.after(quickHome);
-  quickHome.append(quickMark,quickStatus);
+  const quickActions=document.createElement('span');quickActions.className='pi-realce-acoes-player';quickActions.setAttribute('role','group');quickActions.setAttribute('aria-label','Ações dos realces');
+  quickActions.append(quickMark);
+  quickHome.append(quickActions,quickStatus);
   if(expanded)new MutationObserver(()=>{
     choice=null;updateButtons();
   }).observe(expanded,{attributes:true,attributeFilter:['open']});
@@ -837,6 +839,11 @@ const glyphs={
     panel.querySelector('#pi-marca-sair').addEventListener('click',()=> {panel.hidden=true;for(const b of [toggle,expandedToggle])b?.setAttribute('aria-pressed','false');(expanded?.open?expandedToggle:toggle)?.focus();});
     return;
   }
+  // Keep the colour chooser separate; selection actions live alongside the player.
+  saveButton.hidden=true;
+  removeButton.hidden=true;undoButton.hidden=true;touch.hidden=true;
+  quickActions.append(removeButton,touch,undoButton);
+  status.classList.add('pi-realce-estado-player');status.hidden=true;quickHome.append(status);
   function mapPages() {
     const reader=window.bibliotecaReader;
     if(!reader?.pages) return null;
@@ -872,7 +879,7 @@ const glyphs={
     if(touchAnchor)return;
     if(!selection || selection.isCollapsed || !selection.rangeCount){
       // A focused quick action must retain the user's most recent selection.
-      if(document.activeElement!==quickMark && !panel.contains(document.activeElement)){choice=null;updateButtons();}
+      if(!quickHome.contains(document.activeElement) && !panel.contains(document.activeElement)){choice=null;updateButtons();}
       return;
     }
     const range=selection.getRangeAt(0);
@@ -950,10 +957,14 @@ const glyphs={
     });
   }
   function updateButtons() {
-    quickMark.hidden=active || !choice;
+    quickMark.hidden=!choice;
+    removeButton.hidden=!choice;
     saveButton.setAttribute('aria-disabled',String(!choice));
     removeButton.setAttribute('aria-disabled',String(!choice || !marks.some(m=>choice.some(s=>s.p===m.p&&s.a<m.b&&s.b>m.a))));
+    touch.hidden=!active;
+    undoButton.hidden=!active || !undo;
     undoButton.setAttribute('aria-disabled',String(!undo));
+    status.hidden=!active;
   }
   function clearSelection() {choice=null;window.getSelection()?.removeAllRanges();updateButtons();}
   function persist(message, feedback=status) {
@@ -1098,7 +1109,13 @@ const glyphs={
   function close(restoreFocus=true) {
     byTouch=false;touchAnchor=null;touch.setAttribute('aria-pressed','false');
     active=false;panel.hidden=true;for(const b of [toggle,expandedToggle])b?.setAttribute('aria-pressed','false');
-    updateButtons();if(restoreFocus)(expanded?.open?expandedToggle:toggle)?.focus({preventScroll:true});
+    updateButtons();
+    if(restoreFocus){
+      const inPlayer=document.querySelector('#pi-player-actions button[aria-label="Realces"]');
+      const toolsButton=document.querySelector('.pi-player-tools');
+      const focus=inPlayer?.getClientRects().length?inPlayer:toolsButton?.getClientRects().length?toolsButton:(expanded?.open?expandedToggle:toggle);
+      focus?.focus({preventScroll:true});
+    }
   }
   function touchWord(event) {
     const modern=document.caretPositionFromPoint?.(event.clientX,event.clientY);
@@ -1144,7 +1161,8 @@ const glyphs={
   saveButton.addEventListener('click',()=>change(true));
   quickMark.addEventListener('pointerdown',event=>event.preventDefault());
   quickMark.addEventListener('click',()=>change(true,true));
-  removeButton.addEventListener('click',()=>change(false));
+  removeButton.addEventListener('pointerdown',event=>event.preventDefault());
+  removeButton.addEventListener('click',()=>change(false,true));
   undoButton.addEventListener('click',()=>{if(undo){marks=undo;undo=null;persist('Última alteração desfeita.');}});
   document.addEventListener('selectionchange',readSelection);
   // Suppress PageFlip’s gesture handlers without cancelling native text selection.

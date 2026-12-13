@@ -194,3 +194,10 @@
   .pi-voz--integrado .pi-player-transport{gap:6px}
   .pi-voz--integrado .pi-player-from-here{font-size:11px;padding-inline:5px}
 }
+
+.pi-realce-acoes-player {display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.pi-realce-acoes-player [hidden],.pi-realce-estado-player[hidden]{display:none!important}
+.pi-voz--integrado .pi-realce-acoes-player .button:not([hidden]){display:inline-flex;align-items:center;margin:0 0 7px;padding:4px 8px;min-height:32px;border-radius:8px;background:#fff3dc;color:#462534}
+.pi-voz--integrado .pi-realce-acoes-player .button[aria-disabled=true]{opacity:.64;cursor:default}
+.pi-voz--integrado .pi-realce-acoes-player #pi-marca-toques[aria-pressed=true]{background:#e8c99c}
+.pi-voz--integrado .pi-realce-estado-player{margin:0 0 7px;font-size:12px}
