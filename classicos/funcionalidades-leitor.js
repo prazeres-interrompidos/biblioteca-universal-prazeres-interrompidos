@@ -7,7 +7,7 @@
   const end=document.querySelector('#reader-font-status');
   if(!tool||!end)return;
   tool.insertAdjacentHTML('beforebegin',"<button class=\"button small\" type=\"button\" id=\"pi-voz-toggle\" aria-controls=\"pi-voz\" aria-expanded=\"false\">Ler em voz alta</button><button class=\"button small\" type=\"button\" id=\"pi-voz-pausa-direta\" aria-label=\"Pausar leitura\" hidden>Pausar</button><button class=\"button small\" type=\"button\" id=\"pi-sublinhar-toggle\" aria-pressed=\"false\" aria-controls=\"pi-sublinhar\" hidden>Realçar</button><button class=\"button small\" type=\"button\" id=\"pi-copia-toggle\" aria-expanded=\"false\" aria-controls=\"pi-copia-painel\" hidden>Cópia dos realces</button>");
-  end.insertAdjacentHTML('beforebegin',"<section id=\"pi-voz\" class=\"pi-voz\"  aria-label=\"Leitura em voz alta\" hidden>\n  <div class=\"pi-voz__cabecalho\" id=\"pi-voz-cabecalho\">\n    <strong>Leitura em voz alta</strong><button class=\"button small\" type=\"button\" id=\"pi-voz-fechar\" aria-label=\"Fechar janela de leitura\">Fechar</button>\n  </div>\n  <div class=\"pi-voz__opcoes\" id=\"pi-voz-opcoes\">\n    <label for=\"pi-voz-voice\">Voz</label>\n    <select id=\"pi-voz-voice\" aria-describedby=\"pi-voz-estado\" disabled><option>Sem vozes disponíveis</option></select>\n  </div>\n  <div class=\"pi-voz__velocidade\" id=\"pi-voz-velocidade\" role=\"group\" aria-labelledby=\"pi-voz-velocidade-titulo\" hidden>\n    <span id=\"pi-voz-velocidade-titulo\">Velocidade</span>\n    <button class=\"button small\" type=\"button\" id=\"pi-voz-mais-lento\" aria-label=\"Diminuir velocidade\">−</button>\n    <output id=\"pi-voz-ritmo\" aria-label=\"Velocidade atual\">1 ×</output>\n    <button class=\"button small\" type=\"button\" id=\"pi-voz-mais-rapido\" aria-label=\"Aumentar velocidade\">+</button>\n  </div>\n  <div class=\"pi-voz__controles\">\n    <button class=\"button small\" type=\"button\" id=\"pi-voz-start\" aria-describedby=\"pi-voz-estado\" disabled>Iniciar leitura</button>\n    <button class=\"button small\" type=\"button\" id=\"pi-voz-stop\" hidden>Parar</button>\n  </div>\n  <div class=\"pi-voz__controles pi-voz__frases\" role=\"group\" aria-label=\"Navegar por frase\">\n    <button class=\"button small\" type=\"button\" id=\"pi-voz-anterior\" aria-disabled=\"true\">Frase anterior</button>\n    <button class=\"button small\" type=\"button\" id=\"pi-voz-seguinte\" aria-disabled=\"true\">Frase seguinte</button>\n  </div>\n  <p id=\"pi-voz-estado\" role=\"status\">Usa uma voz na língua do livro, disponível no dispositivo.</p>\n</section>\n<section id=\"pi-sublinhar\" aria-label=\"Realçar texto\" hidden>\n  <div class=\"pi-marca-cabecalho\"><strong>Realçar</strong><button class=\"button small\" type=\"button\" id=\"pi-marca-sair\">Sair do modo</button></div>\n  <fieldset class=\"pi-marca-cores\"><legend>Cor do realce</legend>\n    <label title=\"Amarelo\"><input name=\"pi-marca-cor\" type=\"radio\" value=\"amarelo\" checked><span class=\"marca-amarelo\"><span class=\"sr-only\">Amarelo</span></span></label>\n    <label title=\"Verde\"><input name=\"pi-marca-cor\" type=\"radio\" value=\"verde\"><span class=\"marca-verde\"><span class=\"sr-only\">Verde</span></span></label>\n    <label title=\"Azul\"><input name=\"pi-marca-cor\" type=\"radio\" value=\"azul\"><span class=\"marca-azul\"><span class=\"sr-only\">Azul</span></span></label>\n    <label title=\"Rosa\"><input name=\"pi-marca-cor\" type=\"radio\" value=\"rosa\"><span class=\"marca-rosa\"><span class=\"sr-only\">Rosa</span></span></label>\n  </fieldset>\n  <button class=\"button small\" type=\"button\" id=\"pi-marca-toques\" aria-pressed=\"false\">Selecionar com dois toques</button>\n  <div class=\"pi-marca-acoes\">\n    <button class=\"button small\" type=\"button\" id=\"pi-marca-guardar\" aria-disabled=\"true\">Realçar seleção</button>\n    <button class=\"button small\" type=\"button\" id=\"pi-marca-remover\" aria-disabled=\"true\">Remover</button>\n    <button class=\"button small\" type=\"button\" id=\"pi-marca-desfazer\" aria-disabled=\"true\">Desfazer</button>\n  </div>\n  <p id=\"pi-marca-estado\" role=\"status\">Seleciona o texto e escolhe uma cor. Para virar a página, usa as setas.</p>\n</section>\n<section id=\"pi-copia-painel\" aria-label=\"Cópia dos realces\" hidden>\n  <div class=\"pi-marca-cabecalho\"><strong>Cópia dos realces</strong><button class=\"button small\" type=\"button\" id=\"pi-copia-fechar\" aria-label=\"Fechar cópia dos realces\">Fechar</button></div>\n  <p>Os teus realces ficam guardados automaticamente neste navegador. Exporta uma cópia para os poderes recuperar mais tarde ou noutro dispositivo. Para os recuperar, abre esta mesma edição e importa o ficheiro.</p>\n  <div class=\"pi-marca-acoes\">\n    <button class=\"button small\" type=\"button\" id=\"pi-marca-copiar-texto\">Copiar só os realces</button>\n    <button class=\"button small\" type=\"button\" id=\"pi-marca-exportar\">Exportar realces</button>\n    <button class=\"button small\" type=\"button\" id=\"pi-marca-importar\">Importar realces</button>\n    <input id=\"pi-marca-ficheiro\" type=\"file\" accept=\".json,application/json\" hidden>\n  </div>\n  <p id=\"pi-copia-estado\" role=\"status\"></p>\n  <textarea id=\"pi-marca-texto-copia\" aria-label=\"Passagens realçadas\" rows=\"6\" readonly hidden></textarea>\n</section>");
+  end.insertAdjacentHTML('beforebegin',"<section id=\"pi-voz\" class=\"pi-voz\"  aria-label=\"Leitura em voz alta\" hidden>\n  <div class=\"pi-voz__cabecalho\" id=\"pi-voz-cabecalho\">\n    <strong>Leitura em voz alta</strong><button class=\"button small\" type=\"button\" id=\"pi-voz-fechar\" aria-label=\"Fechar janela de leitura\">Fechar</button>\n  </div>\n  <div class=\"pi-voz__opcoes\" id=\"pi-voz-opcoes\">\n    <label for=\"pi-voz-voice\">Voz</label>\n    <select id=\"pi-voz-voice\" aria-describedby=\"pi-voz-estado\" disabled><option>Sem vozes disponíveis</option></select>\n  </div>\n  <div class=\"pi-voz__velocidade\" id=\"pi-voz-velocidade\" role=\"group\" aria-labelledby=\"pi-voz-velocidade-titulo\" hidden>\n    <span id=\"pi-voz-velocidade-titulo\">Velocidade</span>\n    <button class=\"button small\" type=\"button\" id=\"pi-voz-mais-lento\" aria-label=\"Diminuir velocidade\">−</button>\n    <output id=\"pi-voz-ritmo\" aria-label=\"Velocidade atual\">1 ×</output>\n    <button class=\"button small\" type=\"button\" id=\"pi-voz-mais-rapido\" aria-label=\"Aumentar velocidade\">+</button>\n  </div>\n  <div class=\"pi-voz__controles\">\n    <button class=\"button small\" type=\"button\" id=\"pi-voz-start\" aria-describedby=\"pi-voz-estado\" disabled>Iniciar leitura</button>\n    <button class=\"button small\" type=\"button\" id=\"pi-voz-stop\" hidden>Parar</button>\n  </div>\n  <div class=\"pi-voz__controles pi-voz__frases\" role=\"group\" aria-label=\"Navegar por frase\">\n    <button class=\"button small\" type=\"button\" id=\"pi-voz-anterior\" aria-disabled=\"true\">Frase anterior</button>\n    <button class=\"button small\" type=\"button\" id=\"pi-voz-seguinte\" aria-disabled=\"true\">Frase seguinte</button>\n  </div>\n  <p id=\"pi-voz-estado\" role=\"status\">Usa uma voz na língua do livro, disponível no dispositivo.</p>\n</section>\n<section id=\"pi-sublinhar\" aria-label=\"Realçar texto\" hidden>\n  <div class=\"pi-marca-cabecalho\"><strong>Realçar</strong><button class=\"button small\" type=\"button\" id=\"pi-marca-sair\">Sair do modo</button></div>\n  <fieldset class=\"pi-marca-cores\"><legend>Cor do realce</legend>\n    <label title=\"Amarelo\"><input name=\"pi-marca-cor\" type=\"radio\" value=\"amarelo\" checked><span class=\"marca-amarelo\"><span class=\"sr-only\">Amarelo</span></span></label>\n    <label title=\"Verde\"><input name=\"pi-marca-cor\" type=\"radio\" value=\"verde\"><span class=\"marca-verde\"><span class=\"sr-only\">Verde</span></span></label>\n    <label title=\"Azul\"><input name=\"pi-marca-cor\" type=\"radio\" value=\"azul\"><span class=\"marca-azul\"><span class=\"sr-only\">Azul</span></span></label>\n    <label title=\"Rosa\"><input name=\"pi-marca-cor\" type=\"radio\" value=\"rosa\"><span class=\"marca-rosa\"><span class=\"sr-only\">Rosa</span></span></label>\n  </fieldset>\n  <button class=\"button small\" type=\"button\" id=\"pi-marca-toques\" aria-pressed=\"false\">Selecionar com dois toques</button>\n  <div class=\"pi-marca-acoes\">\n    <button class=\"button small\" type=\"button\" id=\"pi-marca-guardar\" aria-disabled=\"true\">Realçar seleção</button>\n    <button class=\"button small\" type=\"button\" id=\"pi-marca-remover\" aria-disabled=\"true\">Remover</button>\n    <button class=\"button small\" type=\"button\" id=\"pi-marca-desfazer\" aria-disabled=\"true\">Desfazer</button>\n  </div>\n  <p id=\"pi-marca-estado\" role=\"status\">Seleciona o texto e escolhe uma cor. Para virar a página, usa as setas.</p>\n</section>\n<section id=\"pi-copia-painel\" aria-label=\"Cópia dos realces\" hidden>\n  <div class=\"pi-marca-cabecalho\"><strong>Cópia dos realces</strong><button class=\"button small\" type=\"button\" id=\"pi-copia-fechar\" aria-label=\"Fechar cópia dos realces\">Fechar</button></div>\n  <p>Os teus realces ficam guardados automaticamente neste navegador. Exporta uma cópia para os poderes recuperar mais tarde ou noutro dispositivo. Para os recuperar, abre esta mesma edição e importa o ficheiro.</p>\n  <div class=\"pi-marca-acoes\">\n    <button class=\"button small\" type=\"button\" id=\"pi-marca-copiar-texto\">Copiar só os realces (.docx)</button>\n    <button class=\"button small\" type=\"button\" id=\"pi-marca-exportar\">Exportar realces</button>\n    <button class=\"button small\" type=\"button\" id=\"pi-marca-importar\">Importar realces</button>\n    <input id=\"pi-marca-ficheiro\" type=\"file\" accept=\".json,application/json\" hidden>\n  </div>\n  <p id=\"pi-copia-estado\" role=\"status\"></p>\n  <textarea id=\"pi-marca-texto-copia\" aria-label=\"Passagens realçadas\" rows=\"6\" readonly hidden></textarea>\n</section>");
   const voice=document.querySelector('#pi-voz');
   if(voice&&script?.dataset?.editionLocale)voice.dataset.language=script.dataset.editionLocale;
 })();
@@ -1039,25 +1039,52 @@ const glyphs={
       return result.trim();
     }).filter(Boolean).join('\n\n');
   }
-  async function copyHighlightText() {
+  function highlightsWordDocument(passages) {
+    const encoder=new TextEncoder();
+    const xml=(value)=>(value.toWellFormed?.() ?? value).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\uFFFE\uFFFF]/g,'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    const paragraphs=passages.split('\n\n').map(p=>'<w:p><w:pPr><w:spacing w:after="180"/></w:pPr><w:r>'+p.split('\n').map(s=>'<w:t xml:space="preserve">'+xml(s)+'</w:t>').join('<w:br/>')+'</w:r></w:p>').join('');
+    const files=[
+      ['[Content_Types].xml','<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>'],
+      ['_rels/.rels','<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>'],
+      ['word/document.xml','<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>'+paragraphs+'<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1440" w:right="1440" w:bottom="1440" w:left="1440"/></w:sectPr></w:body></w:document>']
+    ];
+    const locals=[],central=[];let offset=0,centralSize=0;
+    for(const [name,value] of files){
+      const filename=encoder.encode(name),data=encoder.encode('<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'+value);
+      let crc=0xffffffff;
+      for(const byte of data){crc^=byte;for(let i=0;i<8;i++)crc=(crc>>>1)^((crc&1)?0xedb88320:0);}
+      crc=(crc^0xffffffff)>>>0;
+      const local=new Uint8Array(30+filename.length), l=new DataView(local.buffer);
+      l.setUint32(0,0x04034b50,true);l.setUint16(4,20,true);l.setUint16(12,33,true);l.setUint32(14,crc,true);l.setUint32(18,data.length,true);l.setUint32(22,data.length,true);l.setUint16(26,filename.length,true);local.set(filename,30);
+      const entry=new Uint8Array(46+filename.length), e=new DataView(entry.buffer);
+      e.setUint32(0,0x02014b50,true);e.setUint16(4,20,true);e.setUint16(6,20,true);e.setUint16(14,33,true);e.setUint32(16,crc,true);e.setUint32(20,data.length,true);e.setUint32(24,data.length,true);e.setUint16(28,filename.length,true);e.setUint32(42,offset,true);entry.set(filename,46);
+      locals.push(local,data);central.push(entry);offset+=local.length+data.length;centralSize+=entry.length;
+    }
+    const end=new Uint8Array(22), d=new DataView(end.buffer);
+    d.setUint32(0,0x06054b50,true);d.setUint16(8,files.length,true);d.setUint16(10,files.length,true);d.setUint32(12,centralSize,true);d.setUint32(16,offset,true);
+    return new Blob([...locals,...central,end],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+  }
+  function exportHighlightWord() {
     readStoredMarks();
     copyTextArea.hidden=true;copyTextArea.value='';
     if(!loaded){backupStatus.textContent='O livro ainda está a abrir. Tenta novamente daqui a instantes.';return;}
     const source=new Map(Array.from(article?.querySelectorAll('[data-source-paragraph]')||[],block=>[Number(block.dataset.sourceParagraph),block]));
     if(!source.size){backupStatus.textContent='O texto do livro ainda está a abrir.';return;}
     const passages=extractPassages(source,marks);
-    if(!passages){backupStatus.textContent='Ainda não há passagens realçadas para copiar.';return;}
-    copyTextButton.disabled=true;
-    try {
-      await navigator.clipboard.writeText(passages);
-      if(!backupBox.hidden)backupStatus.textContent='Passagens realçadas copiadas.';
+    if(!passages){backupStatus.textContent='Ainda não há passagens realçadas para exportar.';return;}
+    const filename=copyFilename.replace(/\.json$/i,'')+'.docx';
+    let objectURL='';
+    try{
+      objectURL=URL.createObjectURL(highlightsWordDocument(passages));
+      const link=document.createElement('a');
+      link.href=objectURL;link.download=filename;
+      document.body.append(link);link.click();link.remove();
+      backupStatus.textContent='Transferência pedida. Procura «'+filename+'» nos ficheiros descarregados.';
     }catch{
-      if(!backupBox.hidden){
-        copyTextArea.value=passages;copyTextArea.hidden=false;
-        copyTextArea.focus();copyTextArea.select();
-        backupStatus.textContent='A cópia automática não está disponível. Copia o texto selecionado.';
-      }
-    }finally{copyTextButton.disabled=false;}
+      copyTextArea.value=passages;copyTextArea.hidden=false;
+      copyTextArea.focus();copyTextArea.select();
+      backupStatus.textContent='Não consegui descarregar o ficheiro Word. Podes copiar as passagens selecionadas.';
+    }finally{if(objectURL) window.setTimeout(()=>URL.revokeObjectURL(objectURL),10000);}
   }
   function exportMarks() {
     const edition=editionId();
@@ -1205,7 +1232,7 @@ const glyphs={
     status.textContent=byTouch?'Toca na primeira palavra da passagem.':help;
   });
   panel.querySelector('#pi-marca-sair').addEventListener('click',close);
-  copyTextButton.addEventListener('click',copyHighlightText);
+  copyTextButton.addEventListener('click',exportHighlightWord);
   exportButton.addEventListener('click',exportMarks);
   importButton.addEventListener('click',()=>fileInput.click());
   fileInput.addEventListener('change',()=>{
