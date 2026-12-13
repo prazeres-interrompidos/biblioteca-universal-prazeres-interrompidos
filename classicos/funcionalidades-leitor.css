@@ -168,3 +168,7 @@
 .pi-player-voice-guide dd{margin:2px 0 7px}
 .pi-player-voice-guide a{color:#522e3e;text-decoration:underline}
 .pi-player-voice-guide p{margin:6px 0 0!important}
+
+#reader-ui>.pi-voz.pi-voz--top{margin:0 auto 10px}
+#reader-ui>.pi-voz--top .pi-player-settings,#reader-ui>.pi-voz--top .pi-player-jump{bottom:auto;top:calc(100% + 6px)}
+.reading-window #reader-ui>.pi-voz--top{margin-top:env(safe-area-inset-top,0px)}

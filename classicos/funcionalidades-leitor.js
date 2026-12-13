@@ -16,6 +16,9 @@
   'use strict';
   const expanded=document.querySelector('#text-dialog'), article=expanded?.querySelector('#text-content');
   const voicePanel=document.querySelector('#pi-voz'), markPanel=document.querySelector('#pi-sublinhar');
+  const mobileDevice=Boolean(navigator.userAgentData?.mobile) ||
+    /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ||
+    (/MacIntel|Macintosh/i.test(navigator.platform || navigator.userAgent) && navigator.maxTouchPoints>1);
   let voiceViewButton, markViewButton;
   if(expanded && article && voicePanel && markPanel){
     const toolbar=document.createElement('div');toolbar.className='pi-text-tools';
@@ -37,10 +40,15 @@
     markViewButton=control('pi-text-realces','Realces','aria-pressed','pi-sublinhar');
     for(const [panel,home] of [ [voicePanel,document.createComment('voz')], [markPanel,document.createComment('realces')] ]) {
       panel.before(home);
-      new MutationObserver(()=>{
-        if(expanded.open) dock.append(panel);
-        else if(panel.parentNode===dock) home.after(panel);
-      }).observe(expanded,{attributes:true,attributeFilter:['open']});
+      const aboveBook=panel===voicePanel && mobileDevice ? document.querySelector('#reader-ui .book-frame') : null;
+      if(aboveBook)panel.classList.add('pi-voz--top');
+      function placePanel(){
+        if(expanded.open){if(panel.parentNode!==dock)dock.append(panel);}
+        else if(aboveBook){if(aboveBook.previousElementSibling!==panel)aboveBook.before(panel);}
+        else if(panel.parentNode===dock)home.after(panel);
+      }
+      placePanel();
+      new MutationObserver(placePanel).observe(expanded,{attributes:true,attributeFilter:['open']});
     }
   }
   const panel = voicePanel;
@@ -104,9 +112,6 @@ const glyphs={
   const settingsTitle=make('strong','pi-player-settings-title');settingsTitle.textContent='Definições da leitura';
 
   settings.append(settingsTitle,options);
-  const mobileDevice=Boolean(navigator.userAgentData?.mobile) ||
-    /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ||
-    (/MacIntel|Macintosh/i.test(navigator.platform || navigator.userAgent) && navigator.maxTouchPoints>1);
   if(!mobileDevice){
     const voiceGuide=make('details','pi-player-voice-guide');
     voiceGuide.innerHTML='<summary>Onde encontrar mais vozes no Chrome</summary>'+
@@ -555,9 +560,12 @@ const glyphs={
         return;
       }
       const rect=range.getBoundingClientRect(), viewport=window.visualViewport;
-      const top=viewport?.offsetTop || 0, fullBottom=top+(viewport?.height || window.innerHeight);
+      const viewportTop=viewport?.offsetTop || 0, fullBottom=viewportTop+(viewport?.height || window.innerHeight);
       const overlay=panel.getBoundingClientRect();
-      const bottom=rect.left<overlay.right && rect.right>overlay.left ? Math.min(fullBottom,overlay.top) : fullBottom;
+      const spansWidth=rect.left<overlay.right && rect.right>overlay.left;
+      const isAbove=panel.classList.contains('pi-voz--top');
+      const top=isAbove && spansWidth && overlay.top<fullBottom-34 ? Math.max(viewportTop,overlay.bottom) : viewportTop;
+      const bottom=!isAbove && spansWidth ? Math.min(fullBottom,overlay.top) : fullBottom;
       if (rect.height && (rect.top<top+12 || rect.bottom>bottom-12)) {
         const book=document.querySelector('#book-viewport').getBoundingClientRect();
         // Keep the entire open book in view when the screen can fit it.
