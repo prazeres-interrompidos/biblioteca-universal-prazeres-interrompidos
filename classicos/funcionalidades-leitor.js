@@ -79,6 +79,7 @@
     status.textContent = 'Este navegador não disponibiliza leitura em voz alta.';
     return;
   }
+  let spokenWord=null;
   let timer = 0, expectedPage = -1, pageModel, watcher = 0;
   const voicePreferences=new Map();
   const rates=[0.75,0.9,1,1.1,1.25,1.5,1.75,2], rateKey='biblioteca-universal:velocidade-da-voz:v1';
@@ -187,7 +188,7 @@
     window.clearTimeout(timer);
     window.clearInterval(watcher);
     if (active) synth.cancel();
-    active = null;
+    active = null;spokenWord=null;
   }
   function pause(message) {
     invalidate();
@@ -258,7 +259,7 @@
               if(space>pos) cut=space+1;
             }
             const raw=source.slice(pos,cut), text=raw.replace(/\s+/gu,' ').trim();
-            if(text) chunks.push({sentenceId,page,block,text,start:pos-from+raw.search(/\S/u),end:pos-from+raw.trimEnd().length,paragraph:id,absoluteStart:pos+raw.search(/\S/u),absoluteEnd:pos+raw.trimEnd().length});
+            if(text) chunks.push({sentenceId,page,block,text,rawText:raw.trim(),start:pos-from+raw.search(/\S/u),end:pos-from+raw.trimEnd().length,paragraph:id,absoluteStart:pos+raw.search(/\S/u),absoluteEnd:pos+raw.trimEnd().length});
             pos=cut;
           }
         }
@@ -309,8 +310,9 @@
       status.textContent='Nova frase selecionada. Toca em «Retomar leitura» para a ouvir.';
     }
   }
-  let paintedRoot, foliosByPage=new Map();
+  let paintedRoot, foliosByPage=new Map(), paintRevision=0;
   function paint(piece) {
+    const revision=++paintRevision;
     clearMark();
     const root=document.querySelector('#book');
     if(root!==paintedRoot || !foliosByPage.get(piece.page)?.some(leaf=>leaf.isConnected)){
@@ -326,20 +328,21 @@
     const inText=Boolean(expanded?.open);
     const block=inText?article.querySelector(`[data-source-paragraph="${piece.paragraph}"]`):page && blocks(page)[piece.block];
     if (!block) return;
-    const from=inText?piece.absoluteStart:piece.start,to=inText?piece.absoluteEnd:piece.end;
+    const origin=inText?piece.absoluteStart:piece.start;
+    const word=spokenWord?.piece===piece ? spokenWord : null;
+    const from=word ? origin+word.from : origin,to=word ? origin+word.to : (inText?piece.absoluteEnd:piece.end);
     const {spans}=textMap(block);
     const first=spans.find(x=>x.hi>from),last=spans.find(x=>x.hi>=to);
     if(!first || !last) return;
     const range=document.createRange();
     range.setStart(first.node,Math.max(0,from-first.lo));
     range.setEnd(last.node,Math.max(0,to-last.lo));
-    if(window.CSS?.highlights && typeof window.Highlight==='function'){
+    if(word && window.CSS?.highlights && typeof window.Highlight==='function'){
       const spoken=new Highlight(range);spoken.priority=1;CSS.highlights.set('pi-voz-frase',spoken);
     }
-    else block.classList.add('pi-voz__frase-alternativa');
     const seq=generation;
     requestAnimationFrame(()=>requestAnimationFrame(()=>{
-      if (seq!==generation || state==='idle' || !block.isConnected || hasReadingSelection()) return;
+      if (seq!==generation || revision!==paintRevision || state==='idle' || !block.isConnected || hasReadingSelection()) return;
       if(inText){
         const rect=range.getBoundingClientRect(), box=expanded.getBoundingClientRect();
         const obscuring=expanded.querySelector('.pi-text-dock').getBoundingClientRect();
@@ -381,6 +384,9 @@
     }
     return true;
   }
+  function wordSpans(text) {
+    return Array.from(text.matchAll(/[\p{L}\p{M}\p{N}]+/gu),m=>({from:m.index,to:m.index+m[0].length}));
+  }
   function play(voice) {
     if (index>=pieces.length) {reset('Fim da leitura.');return;}
     const piece=pieces[index], reader=window.bibliotecaReader;
@@ -389,10 +395,23 @@
     if(!expanded?.open && !hasReadingSelection() && reader.currentPage!==piece.page) reader.jump(piece.page);
     expectedPage=reader.currentPage;
     const seq=++generation;
+    spokenWord=null;
+    const spokenSpans=wordSpans(piece.text), sourceSpans=wordSpans(piece.rawText);
     const u=new SpeechSynthesisUtterance(piece.text);
     u.voice=voice;u.lang=voice.lang;u.rate=rates[rateIndex];
     active=u;
     u.onstart=() => {if (seq===generation) {clearTimeout(timer); paint(piece);}};
+    u.onboundary=event=>{
+      if(seq!==generation || state!=='playing' || event.name!=='word' ||
+        !Number.isInteger(event.charIndex) || event.charIndex<0) return;
+      const at=event.charIndex;
+      const i=spokenSpans.findIndex(span=>span.to>at);
+      if(i<0 || !sourceSpans[i] || (spokenWord?.piece===piece && spokenWord.i>=i))return;
+      // The spoken string collapses spaces and line breaks. Paint the matching token in the untouched source.
+      if(at<spokenSpans[i].from && !/^\s*$/u.test(piece.text.slice(at,spokenSpans[i].from)))return;
+      spokenWord={piece,i,...sourceSpans[i]};
+      paint(piece);
+    };
     u.onend=() => {
       if(seq!==generation || state!=='playing' || !verifyPosition())return;
       clearTimeout(timer);active=null; refreshWindow(1); index++;
