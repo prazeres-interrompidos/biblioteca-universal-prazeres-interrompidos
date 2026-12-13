@@ -159,3 +159,12 @@
   .pi-voz--integrado .pi-player-tools{display:inline-flex;align-items:center;gap:5px;min-height:40px;border:1px solid #916b7b}
 }
 @media (max-width:330px){.pi-player-transport{gap:7px}.pi-player-actions.pi-tools-open{grid-template-columns:1fr}.pi-player-pages{gap:0}}
+
+.pi-player-settings{overflow:auto;max-height:min(65dvh,460px)}
+.pi-player-voice-guide{margin:8px 0 11px;padding:7px 8px;border:1px solid #e6d9d4;border-radius:7px;font-size:13px;line-height:1.45}
+.pi-player-voice-guide summary{cursor:pointer;font-weight:600;color:#522e3e}
+.pi-player-voice-guide dl{margin:8px 0}
+.pi-player-voice-guide dt{font-weight:600;margin-top:8px}
+.pi-player-voice-guide dd{margin:2px 0 7px}
+.pi-player-voice-guide a{color:#522e3e;text-decoration:underline}
+.pi-player-voice-guide p{margin:6px 0 0!important}

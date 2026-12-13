@@ -102,7 +102,14 @@ const glyphs={
   mainRow.append(caption,player,hud,chooseVoice);
   const settings=make('div','pi-player-settings');settings.id='pi-player-settings';settings.hidden=true;
   const settingsTitle=make('strong','pi-player-settings-title');settingsTitle.textContent='Definições da leitura';
-  settings.append(settingsTitle,options,speedPanel);
+
+  const voiceGuide=make('details','pi-player-voice-guide');
+  voiceGuide.innerHTML='<summary>Onde encontrar mais vozes</summary>'+
+    '<dl><dt>Computador · Chrome</dt><dd>Menu do Chrome (⋮) → Mais ferramentas → Modo de leitura → Definições → Seleção de voz → Idiomas. Ativa o idioma pretendido. <a href="https://support.google.com/chrome/answer/14218344?hl=PT" target="_blank" rel="noopener noreferrer">Ajuda do Chrome</a></dd>'+
+    '<dt>iPhone e iPad · iOS</dt><dd>Definições → Acessibilidade → Ler e falar (ou Conteúdo enunciado) → Vozes. Escolhe o idioma e toca no símbolo de descarga da voz, se disponível. <a href="https://support.apple.com/pt-pt/111798" target="_blank" rel="noopener noreferrer">Ajuda da Apple</a></dd>'+
+    '<dt>Android</dt><dd>Nas Definições, procura «Síntese de voz» ou «Conversão de texto em voz». Abre as opções do motor de voz e escolhe «Instalar dados de voz» e o idioma. <a href="https://support.google.com/accessibility/android/answer/6006983?hl=pt" target="_blank" rel="noopener noreferrer">Ajuda do Android</a></dd></dl>'+
+    '<p>Depois de instalar, volta à lista de vozes do leitor. Se a nova voz não aparecer logo, atualiza a página. Só aparecem as vozes que o navegador disponibiliza para o idioma do livro.</p>';
+  settings.append(settingsTitle,options,voiceGuide,speedPanel);
   options.hidden=false;speedPanel.hidden=false;
   const setLabel=document.createElement('span');setLabel.textContent='Tamanho da letra';
   const fontRow=make('div','pi-player-setting-row');fontRow.append(setLabel);
