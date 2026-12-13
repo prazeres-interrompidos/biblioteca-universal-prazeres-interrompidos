@@ -502,7 +502,9 @@
       let scale = expanded ? width / naturalWidth : Math.min(1.25,width / naturalWidth);
       if(expanded){
         const surfaceHeight=surface.clientHeight || window.innerHeight;
-        scale=Math.min(scale,Math.max(1,surfaceHeight-$('.reader-controls').getBoundingClientRect().height-50)/594);
+        const controls=$('#pi-voz.pi-voz--integrado');
+        const panelHeight=controls && surface.contains(controls) ? controls.getBoundingClientRect().height+18 : $('.reader-controls').getBoundingClientRect().height;
+        scale=Math.min(scale,Math.max(1,surfaceHeight-panelHeight-38)/594);
       }
       if(width!==lastWidth || scale!==lastScale){
         lastWidth=width;lastScale=scale;
@@ -533,7 +535,8 @@
       try {history.replaceState(null,'',`${location.pathname}${params.size ? '?'+params : ''}`);} catch {}
     }
     setScale(); startFlip(holder,portrait,initialPage); initial=false;
-    new ResizeObserver(scheduleScale).observe(surface);
+    const readerSize=new ResizeObserver(scheduleScale);readerSize.observe(surface);
+    const audioBar=$('#pi-voz');if(audioBar)readerSize.observe(audioBar);
     window.addEventListener('resize',scheduleScale);
     document.addEventListener('fullscreenchange',scheduleScale);
     const jump = index => {const target=Math.max(0,Math.min(pageCount-1,index));pageFlip.turnToPage(target);updatePage(target);};

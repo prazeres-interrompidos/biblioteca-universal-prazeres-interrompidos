@@ -56,46 +56,165 @@
   const quickPause = document.querySelector('#pi-voz-pausa-direta');
   const close = panel.querySelector('#pi-voz-fechar');
   let voices = [], state = 'idle', pieces = [], index = 0, active, generation = 0;
+
+  
+const glyphs={
+ play:'<path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/>',
+ pause:'<path d="M9 5v14m6-14v14" stroke-width="4"/>',
+ back:'<path d="m8 2-4 4 4 4M4 6a9 9 0 1 1-1 10"/><text x="12" y="16" stroke="none" fill="currentColor" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="8">15</text>',
+ forward:'<path d="m16 2 4 4-4 4m4-4a9 9 0 1 0 1 10"/><text x="12" y="16" stroke="none" fill="currentColor" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="8">15</text>',
+ gear:'<path d="M12 2.8h2.4l.7 2.6.9.4 2.3-1.3 1.7 1.7-1.3 2.3.4.9 2.6.7v2.4l-2.6.7-.4.9 1.3 2.3-1.7 1.7-2.3-1.3-.9.4-.7 2.6H12l-.7-2.6-.9-.4-2.3 1.3-1.7-1.7 1.3-2.3-.4-.9-2.6-.7v-2.4l2.6-.7.4-.9L6.4 6.2l1.7-1.7 2.3 1.3.9-.4z" transform="translate(-1 1)"/><circle cx="12" cy="12" r="3"/>',
+ contents:'<path d="M8 5h12M8 12h12M8 19h12M4 5h.01M4 12h.01M4 19h.01"/>',mark:'<path d="m4 15 10-10 5 5L9 20H4zM13 6l5 5M3 22h18"/>',
+ text:'<path d="M5 5h14M5 12h14M5 19h9"/>',expand:'<path d="M8 4H4v4m12-4h4v4m-4 12h4v-4M4 16v4h4"/>',
+ tools:'<path d="M4 7h16M4 17h16"/><circle cx="8" cy="7" r="2" fill="#522e3e"/><circle cx="15" cy="17" r="2" fill="#522e3e"/>',left:'<path d="m15 5-7 7 7 7"/>',right:'<path d="m9 5 7 7-7 7"/>'
+};
+  const svg=name=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+glyphs[name]+'</svg>';
+  const make=(tag,cls)=>Object.assign(document.createElement(tag),{className:cls});
+  const makeButton=(name,label,cls='pi-player-button',visible=false)=>{
+    const b=make('button',cls);b.type='button';b.innerHTML=svg(name)+(visible?' '+label:'');
+    b.setAttribute('aria-label',label);b.title=label;return b;
+  };
+  panel.classList.add('pi-voz--integrado');
+  document.body.classList.add('pi-player-integrado');
+  panel.hidden=false;
   const options=panel.querySelector('#pi-voz-opcoes');
-  const chooseVoice=document.createElement('button');
-  chooseVoice.type='button';chooseVoice.id='pi-voz-escolher';chooseVoice.className='button small';
-  chooseVoice.textContent='Escolher voz';chooseVoice.setAttribute('aria-controls',options.id);
-  chooseVoice.setAttribute('aria-expanded','false');
-  options.hidden=true;options.before(chooseVoice);
-  chooseVoice.addEventListener('click',()=>{
-    options.hidden=!options.hidden;
-    chooseVoice.setAttribute('aria-expanded',String(!options.hidden));
-    if(!options.hidden)select.focus({preventScroll:true});
-  });
+  const speedPanel=panel.querySelector('#pi-voz-velocidade');
   const player=prev.parentElement;
-  player.classList.add('pi-voz__player');
-  player.setAttribute('aria-label','Controlos da leitura em voz alta');
-  player.prepend(prev,start,nextSentence);
-  player.after(stop);
-  chooseVoice.before(player);
-  prev.textContent='−15 s'; prev.setAttribute('aria-label','Recuar cerca de 15 segundos');
-  nextSentence.textContent='+15 s'; nextSentence.setAttribute('aria-label','Avançar cerca de 15 segundos');
-  function showPanel() {
-    panel.hidden = false;
-    for(const b of [toggle,voiceViewButton])b?.setAttribute('aria-expanded','true');
+  player.className='pi-player-transport';player.setAttribute('aria-label','Reprodução da leitura');
+  player.append(prev,start,nextSentence);
+  for(const [b,name,label] of [[prev,'back','Recuar cerca de 15 segundos'],[nextSentence,'forward','Avançar cerca de 15 segundos']]){
+    b.innerHTML=svg(name);b.setAttribute('aria-label',label);b.title=label;
   }
-  function hidePanel() {
-    panel.hidden = true;
-    options.hidden=true;chooseVoice.setAttribute('aria-expanded','false');
-    for(const b of [toggle,voiceViewButton])b?.setAttribute('aria-expanded','false');
-    (expanded?.open && voiceViewButton ? voiceViewButton : toggle).focus({preventScroll:true});
-    if (state==='playing' && pieces[index]) paint(pieces[index]);
+  const mainRow=make('div','pi-player-main');
+  const caption=make('div','pi-player-caption');
+  const cap=make('strong','');cap.textContent='Leitura em voz alta';
+  const capBook=make('span','');capBook.textContent=document.querySelector('#reader-title')?.textContent || '';
+  caption.append(cap,capBook);
+  const hud=make('div','pi-player-timing');
+  const progress=make('progress','pi-player-progress');progress.max=100;progress.value=0;
+  progress.setAttribute('aria-label','Progresso estimado da leitura');
+  const timeRow=make('div','pi-player-times');
+  const estimate=make('strong','');estimate.id='pi-voz-estimativa';estimate.textContent='Total —';
+  const remaining=make('span','');remaining.id='pi-voz-restante';remaining.textContent='Faltam —';
+  timeRow.append(estimate,remaining);hud.append(progress,timeRow);
+  const chooseVoice=makeButton('gear','Definições da leitura','pi-player-button pi-player-gear');
+  chooseVoice.id='pi-voz-escolher';chooseVoice.setAttribute('aria-controls','pi-player-settings');chooseVoice.setAttribute('aria-expanded','false');
+  mainRow.append(caption,player,hud,chooseVoice);
+  const settings=make('div','pi-player-settings');settings.id='pi-player-settings';settings.hidden=true;
+  const settingsTitle=make('strong','pi-player-settings-title');settingsTitle.textContent='Definições da leitura';
+  settings.append(settingsTitle,options,speedPanel);
+  options.hidden=false;speedPanel.hidden=false;
+  const setLabel=document.createElement('span');setLabel.textContent='Tamanho da letra';
+  const fontRow=make('div','pi-player-setting-row');fontRow.append(setLabel);
+  for(const [name,sign,normal,zoom] of [['Diminuir tamanho da letra','−','#reader-font-smaller','#font-smaller'],['Aumentar tamanho da letra','+','#reader-font-larger','#font-larger']]){
+    const b=make('button','pi-player-setting-button');b.type='button';b.textContent=sign;b.setAttribute('aria-label',name);
+    b.addEventListener('click',()=>document.querySelector(expanded?.open?zoom:normal)?.click());fontRow.append(b);
   }
+  settings.append(fontRow);
+  const language=document.querySelector('#idioma');
+  if(language){
+    const row=make('label','pi-player-setting-row');row.append('Língua de leitura');
+    const mirror=language.cloneNode(true);mirror.removeAttribute('id');mirror.value=language.value;
+    mirror.addEventListener('focus',()=>{mirror.value=language.value;});
+    mirror.addEventListener('change',()=>{language.value=mirror.value;language.dispatchEvent(new Event('change',{bubbles:true}));});
+    row.append(mirror);settings.append(row);
+  }
+  const copy=document.querySelector('#pi-copia-toggle');
+  const copyProxy=make('button','pi-player-secondary');copyProxy.type='button';copyProxy.textContent='Cópia dos realces';
+  copyProxy.hidden=copy?.hidden ?? true;
+  if(copy)new MutationObserver(()=>{copyProxy.hidden=copy.hidden;}).observe(copy,{attributes:true,attributeFilter:['hidden']});
+  copyProxy.addEventListener('click',()=>{setSettings(false);if(expanded?.open)expanded.close();copy?.click();});
+  settings.append(copyProxy,stop);
+  const lower=make('div','pi-player-lower');
+  const pagesBar=make('div','pi-player-pages');
+  const pageGo=make('button','pi-player-page-label');pageGo.type='button';pageGo.textContent='Pág. —';pageGo.setAttribute('aria-label','Ir para a página');
+  const actions=make('div','pi-player-actions');actions.id='pi-player-actions';
+  const addPager=(icon,label,source)=>{
+    const b=makeButton(icon,label,'pi-player-page-arrow');
+    b.addEventListener('click',()=>{if(expanded?.open)expanded.close();document.querySelector(source)?.click();});
+    return b;
+  };
+  const pagePrev=addPager('left','Página anterior','#previous-page');
+  const pageNext=addPager('right','Página seguinte','#next-page');
+  pagesBar.append(pagePrev,pageGo,pageNext);
+  const jumpPanel=make('form','pi-player-jump');jumpPanel.hidden=true;jumpPanel.setAttribute('aria-label','Ir para a página');
+  const jumpLabel=make('label','');jumpLabel.textContent='Página';
+  const jumpInput=make('input','');jumpInput.type='number';jumpInput.min='1';jumpInput.inputMode='numeric';jumpInput.required=true;
+  jumpLabel.append(jumpInput);const jumpButton=make('button','pi-player-setting-button');jumpButton.type='submit';jumpButton.textContent='Ir';
+  jumpPanel.append(jumpLabel,jumpButton);
+  pageGo.addEventListener('click',()=>{
+    jumpPanel.hidden=!jumpPanel.hidden;
+    if(!jumpPanel.hidden){setSettings(false);jumpInput.value=String((window.bibliotecaReader?.currentPage??0)+1);jumpInput.select();}
+  });
+  jumpPanel.addEventListener('submit',e=>{
+    e.preventDefault();const page=Number(jumpInput.value),reader=window.bibliotecaReader;
+    if(!reader||!Number.isInteger(page)||page<1||page>reader.pageCount)return;
+    if(expanded?.open)expanded.close();reader.jump(page-1);jumpPanel.hidden=true;pageGo.focus({preventScroll:true});
+  });
+  const tools=makeButton('tools','Ferramentas','pi-player-button pi-player-tools',true);
+  tools.setAttribute('aria-controls',actions.id);tools.setAttribute('aria-expanded','false');
+  function setTools(open){tools.setAttribute('aria-expanded',String(open));actions.classList.toggle('pi-tools-open',open);}
+  function setSettings(open){chooseVoice.setAttribute('aria-expanded',String(open));settings.hidden=!open;}
+  tools.addEventListener('click',()=>{const open=tools.getAttribute('aria-expanded')!=='true';setSettings(false);setTools(open);});
+  chooseVoice.addEventListener('click',()=>{const open=settings.hidden;setTools(false);jumpPanel.hidden=true;setSettings(open);});
+  const shortcuts=[
+    ['contents','Índice','#contents'],['mark','Realces','#pi-sublinhar-toggle'],['text','Texto ampliado','#text-mode'],['expand','Ecrã inteiro','#fullscreen']
+  ];
+  for(const [kind,label,target] of shortcuts){
+    const legacy=document.querySelector(target), action=makeButton(kind,label,'pi-player-shortcut',true);
+    if(!legacy)continue;
+    action.addEventListener('click',()=>{
+      setTools(false);setSettings(false);
+      if(kind==='text' && expanded?.open){expanded.close();return;}
+      if(kind==='expand' || kind==='contents'){if(expanded?.open)expanded.close();}
+      if(kind==='expand' && legacy.hidden){Array.from(document.querySelectorAll('.reader-tools button')).find(b=>b.textContent.trim()==='Vista normal')?.click();return;}
+      legacy.click();
+    });
+    if(kind==='mark'){
+      action.hidden=legacy.hidden;
+      new MutationObserver(()=>{
+        action.hidden=legacy.hidden;action.setAttribute('aria-pressed',legacy.getAttribute('aria-pressed')||'false');
+      }).observe(legacy,{attributes:true,attributeFilter:['hidden','aria-pressed']});
+    }
+    if(kind==='text' && expanded)new MutationObserver(()=>{
+      const text=expanded.open?'Fechar texto ampliado':label;
+      action.innerHTML=svg(kind)+' '+text;action.setAttribute('aria-label',text);action.title=text;
+    }).observe(expanded,{attributes:true,attributeFilter:['open']});
+    actions.append(action);
+  }
+  lower.append(pagesBar,actions,tools);
+  panel.replaceChildren(mainRow,lower,settings,jumpPanel,status);
+  status.classList.add('pi-player-status');
+  new MutationObserver(()=>{
+    status.classList.toggle('pi-player-aviso',/^(Este navegador|Não encontrei|Não foi possível|A voz não|O leitor ainda|Estás na contracapa|A leitura em voz alta ainda)/.test(status.textContent));
+  }).observe(status,{childList:true});
+  function refreshPager(){
+    const book=window.bibliotecaReader;
+    if(!book)return;
+    pageGo.textContent='Pág. '+(book.currentPage+1)+' de '+book.pageCount;
+    jumpInput.max=String(book.pageCount);pagePrev.disabled=book.currentPage===0;pageNext.disabled=book.currentPage>=book.pageCount-1;
+  }
+  const announce=document.querySelector('#page-announcement');
+  if(announce)new MutationObserver(()=>requestAnimationFrame(()=>{
+    refreshPager();
+    if(state==='idle' && typeof window.bibliotecaReader!=='undefined' && supportsSpeech()){finishedBook=false;paintEstimate();}
+  })).observe(announce,{childList:true});
+  if(expanded)new MutationObserver(()=>{setTools(false);setSettings(false);jumpPanel.hidden=true;}).observe(expanded,{attributes:true,attributeFilter:['open']});
+  function showPanel(){panel.hidden=false;}
   function usePlayer(){showPanel();start.click();}
   toggle.addEventListener('click',usePlayer);
   voiceViewButton?.addEventListener('click',usePlayer);
-  close.addEventListener('click',hidePanel);
   panel.addEventListener('keydown',event=>{
-    if(event.key==='Escape'){event.preventDefault();event.stopPropagation();hidePanel();}
+    if(event.key!=='Escape')return;
+    if(!settings.hidden){event.preventDefault();event.stopPropagation();setSettings(false);chooseVoice.focus();}
+    else if(!jumpPanel.hidden){event.preventDefault();event.stopPropagation();jumpPanel.hidden=true;pageGo.focus();}
+    else if(tools.getAttribute('aria-expanded')==='true'){event.preventDefault();event.stopPropagation();setTools(false);tools.focus();}
   });
-  if (!synth || typeof window.SpeechSynthesisUtterance !== 'function') {
-    start.hidden = true;
-    status.textContent = 'Este navegador não disponibiliza leitura em voz alta.';
+  document.addEventListener('pointerdown',event=>{if(!panel.contains(event.target)){setSettings(false);setTools(false);jumpPanel.hidden=true;}});
+  function supportsSpeech(){return synth && typeof window.SpeechSynthesisUtterance==='function';}
+  if(!supportsSpeech()){
+    start.disabled=true;prev.disabled=true;nextSentence.disabled=true;speedPanel.hidden=true;
+    status.textContent='Este navegador não disponibiliza leitura em voz alta.';
     return;
   }
   let timer = 0, expectedPage = -1, pageModel, watcher = 0;
@@ -103,27 +222,48 @@
   const rates=[0.75,0.9,1,1.1,1.25,1.5,1.75,2], rateKey='biblioteca-universal:velocidade-da-voz:v1';
   const slower=panel.querySelector('#pi-voz-mais-lento'), faster=panel.querySelector('#pi-voz-mais-rapido');
   const rateOutput=panel.querySelector('#pi-voz-ritmo');
-  const estimate=document.createElement('p');
-  estimate.id='pi-voz-estimativa';estimate.hidden=true;estimate.setAttribute('aria-live','polite');
-  panel.querySelector('#pi-voz-velocidade').after(estimate);
-  let estimateBook, wordCount=0;
-  function paintEstimate(){
-    const book=window.bibliotecaReader?.book;
+
+  let canResume=false, speechStarted=false, spokenChar=0, spokenWord=null;
+  let estimateBook, wordCount=0, prefixByParagraph=new Map(), finishedBook=false;
+  const formatMinutes=seconds=>{
+    if(seconds<=0)return '0 min';
+    if(seconds<60)return '<1 min';
+    const min=Math.round(seconds/60);
+    return min<60?'~'+min+' min':'~'+Math.floor(min/60)+' h'+(min%60?' '+min%60+' min':'');
+  };
+  function paintEstimate(piece=null){
+    const reader=window.bibliotecaReader, book=reader?.book;
     if(!book || !article)return;
     if(estimateBook!==book){
-      estimateBook=book;
-      // Count the same edition text queued for speech (not the covers, title or ficha).
-      wordCount=Array.from(article.querySelectorAll('[data-source-paragraph]')).reduce((n,block)=>
-        n+(textMap(block).source.match(/[\p{L}\p{N}]+(?:['’‑-][\p{L}\p{N}]+)*/gu)?.length || 0),0);
+      estimateBook=book;wordCount=0;prefixByParagraph=new Map();
+      for(const block of article.querySelectorAll('[data-source-paragraph]')){
+        const raw=textMap(block).source;
+        const starts=Array.from(raw.matchAll(/[\p{L}\p{M}\p{N}]+(?:['’‑-][\p{L}\p{M}\p{N}]+)*/gu),m=>m.index);
+        prefixByParagraph.set(String(block.dataset.sourceParagraph),{prior:wordCount,starts});
+        wordCount+=starts.length;
+      }
     }
     if(!wordCount)return;
-    const min=Math.round(wordCount/(160*rates[rateIndex]));
-    const duration=min<1?'menos de 1 min':min<60?min+' min':Math.floor(min/60)+' h'+(min%60?' '+min%60+' min':'');
-    estimate.textContent='Tempo estimado em voz alta: '+duration+'.';
-    estimate.hidden=false;
+    const here=piece || (state!=='idle'?pieces[index]:null);
+    const anchor=here?{paragraph:here.paragraph,offset:here.absoluteStart+(spokenWord?.piece===here?spokenWord.from:0)}:
+      reader.pages?.locations?.[reader.currentPage]?.[0];
+    const section=anchor && prefixByParagraph.get(String(anchor.paragraph));
+    let chapterWords=0;
+    if(section){
+      const offset=here?anchor.offset:0;
+      let lo=0,hi=section.starts.length;
+      while(lo<hi){const mid=(lo+hi)>>1;if(section.starts[mid]<offset)lo=mid+1;else hi=mid;}
+      chapterWords=section.prior+lo;
+    }
+    if(finishedBook || !section && reader.currentPage>=reader.pageCount-1)chapterWords=wordCount;
+    const secondsPerWord=60/(160*rates[rateIndex]), total='Total '+formatMinutes(wordCount*secondsPerWord);
+    const left='Faltam '+formatMinutes(Math.max(0,wordCount-chapterWords)*secondsPerWord);
+    if(estimate.textContent!==total)estimate.textContent=total;
+    if(remaining.textContent!==left)remaining.textContent=left;
+    progress.value=100*chapterWords/wordCount;
+    progress.setAttribute('aria-valuetext',Math.round(progress.value)+'% lido');
   }
   if(article)new MutationObserver(()=>paintEstimate()).observe(article,{childList:true});
-
   const rateFormat=new Intl.NumberFormat('pt-PT',{maximumFractionDigits:2});
   let rateIndex=rates.indexOf(1);
   try {const saved=Number(localStorage.getItem(rateKey));if(rates.includes(saved))rateIndex=rates.indexOf(saved);}catch{}
@@ -189,7 +329,7 @@
   function syncPlayButtons(){
     const label=({idle:'Iniciar leitura em voz alta',playing:'Pausar leitura',paused:'Retomar leitura'})[state];
     const icon=state==='playing'?'⏸':'▶';
-    start.textContent=icon;start.setAttribute('aria-label',label);
+    start.innerHTML=svg(state==='playing'?'pause':'play');start.setAttribute('aria-label',label);start.title=label;
     for(const b of [toggle,voiceViewButton]){
       if(!b)continue;
       b.textContent=icon+(state==='idle'?' Ler em voz alta':state==='playing'?' Pausar':' Retomar');
@@ -205,13 +345,12 @@
     select.disabled = !voices.length;
     if (next==='idle' && panel.hidden && message && message!=='Fim da leitura.' && message!=='Leitura parada.' && !message.startsWith('Posição alterada')) showPanel();
     status.textContent = message;
-    updateNavigation();
+    updateNavigation();paintEstimate();
   }
   function clearMark() {
     window.CSS?.highlights?.delete('pi-voz-frase');
     document.querySelector('.pi-voz__frase-alternativa')?.classList.remove('pi-voz__frase-alternativa');
   }
-  let canResume=false, speechStarted=false, spokenChar=0, spokenWord=null;
   function invalidate() {
     generation++;
     window.clearTimeout(timer);
@@ -364,6 +503,7 @@
   }
   let paintedRoot, foliosByPage=new Map(), paintRevision=0;
   function paint(piece) {
+    paintEstimate(piece);
     const revision=++paintRevision;
     clearMark();
     const root=document.querySelector('#book');
@@ -440,7 +580,7 @@
     return Array.from(text.matchAll(/[\p{L}\p{M}\p{N}]+/gu),m=>({from:m.index,to:m.index+m[0].length}));
   }
   function play(voice) {
-    if (index>=pieces.length) {reset('Fim da leitura.');return;}
+    if (index>=pieces.length) {finishedBook=true;reset('Fim da leitura.');return;}
     const piece=pieces[index], reader=window.bibliotecaReader;
     updateNavigation();
     if(reader.pages!==pageModel) {reset('O tamanho da letra mudou. Inicia a leitura para continuar nesta página.');return;}
@@ -502,6 +642,7 @@
     const voice = selectedVoice();
     if (!voice) {status.textContent=`Não encontrei uma voz em ${language} neste navegador. Ativa uma voz nessa língua nas definições do dispositivo e volta a tentar.`;return;}
     if (state==='idle') {
+      finishedBook=false;
       pieces=openingParts(window.bibliotecaReader?.currentPage ?? 0); index=pieces.findIndex(piece=>piece.page>=window.bibliotecaReader?.currentPage); pageModel=window.bibliotecaReader?.pages;
       if (index<0) {
         status.textContent=window.bibliotecaReader ? 'Estás na contracapa. Volta a uma página do texto para retomar a leitura.' : 'O leitor ainda está a abrir. Experimenta daqui a um instante.';
@@ -543,10 +684,10 @@
   quickMark.textContent='Realçar seleção';quickMark.hidden=true;
   const quickStatus=document.createElement('span');quickStatus.className='sr-only';quickStatus.setAttribute('role','status');
   const quickHome=document.createElement('span');quickHome.className='pi-realce-rapido-origem';
-  toggle.after(quickHome);quickHome.append(quickMark,quickStatus);
-  const expandedToolbar=expanded?.querySelector('.pi-text-tools');
-  if(expandedToolbar)new MutationObserver(()=>{
-    (expanded.open?expandedToolbar:quickHome).append(quickMark,quickStatus);
+  const playerLower=document.querySelector('.pi-player-lower');
+  if(playerLower)playerLower.before(quickHome);else toggle.after(quickHome);
+  quickHome.append(quickMark,quickStatus);
+  if(expanded)new MutationObserver(()=>{
     choice=null;updateButtons();
   }).observe(expanded,{attributes:true,attributeFilter:['open']});
 
