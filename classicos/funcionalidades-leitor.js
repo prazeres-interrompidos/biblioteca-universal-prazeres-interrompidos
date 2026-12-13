@@ -931,18 +931,24 @@ const glyphs={
       const highlights=Object.fromEntries(colors.map(c=>[c,new Highlight()]));
       if(marks.length){
         const model=mapPages(), nodesByPage=new Map(), blocksByNode=new WeakMap();
+        const reader=window.bibliotecaReader;
+        const narrow=(document.querySelector('#book-viewport')?.clientWidth || window.innerWidth)<670;
+        const enlarged=Boolean(expanded?.open);
+        // Keep mobile highlights out of hidden or off-screen PageFlip layers.
+        const onePage=narrow && !enlarged;
         for(const leaf of document.querySelectorAll('#book .story-page .folio')){
           const page=Number(leaf.textContent)-1;
+          if(narrow && (enlarged || page!==reader.currentPage))continue;
           const nodes=nodesByPage.get(page)||[];
           nodes.push(leaf.closest('.story-page'));nodesByPage.set(page,nodes);
         }
-        const textBlocks=new Map(Array.from(article?.querySelectorAll('[data-source-paragraph]')||[],b=>[Number(b.dataset.sourceParagraph),b]));
+        const textBlocks=new Map(Array.from((!onePage && article?.querySelectorAll('[data-source-paragraph]'))||[],b=>[Number(b.dataset.sourceParagraph),b]));
         for(const m of marks){
           const block=textBlocks.get(m.p);
           if(block){const range=rangeOf(block,m.a,m.b);if(range)highlights[m.c].add(range);}
         }
         for(const m of marks)for(const f of model.byParagraph.get(m.p)||[]){
-          if(m.b<=f.from||m.a>=f.to)continue;
+          if(!nodesByPage.has(f.pageno)||m.b<=f.from||m.a>=f.to)continue;
           for(const node of nodesByPage.get(f.pageno)||[]){
             let blocks=blocksByNode.get(node);
             if(!blocks){blocks=node.querySelectorAll('.page-prose [data-source-paragraph]');blocksByNode.set(node,blocks);}
@@ -1234,5 +1240,6 @@ const glyphs={
   },true);
   new MutationObserver(()=>{if(!expanded?.open){touchAnchor=null;clearSelection();if(byTouch)status.textContent='Toca na primeira palavra da passagem.';}repaint();}).observe(document.querySelector('#page-announcement'),{childList:true});
   new MutationObserver(()=>repaint()).observe(stage,{childList:true,subtree:true});
+  if(expanded)new MutationObserver(()=>repaint()).observe(expanded,{attributes:true,attributeFilter:['open']});
   repaint();
 })();
