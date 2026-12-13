@@ -928,6 +928,14 @@ const glyphs={
       frame=0;
       if(!window.bibliotecaReader?.pages)return;
       if(!loaded)readStoredMarks();
+      const reader=window.bibliotecaReader;
+      const mobile=matchMedia('(pointer:coarse)').matches || matchMedia('(max-width:669px)').matches;
+      const showingCover=reader.pages[reader.currentPage]?.classList.contains('cover-page');
+      if(mobile && showingCover && !expanded?.open){
+        for(const c of colors)CSS.highlights.delete('pi-marca-'+c);
+        updateButtons();
+        return;
+      }
       const highlights=Object.fromEntries(colors.map(c=>[c,new Highlight()]));
       if(marks.length){
         const model=mapPages(), nodesByPage=new Map(), blocksByNode=new WeakMap();
@@ -1234,5 +1242,6 @@ const glyphs={
   },true);
   new MutationObserver(()=>{if(!expanded?.open){touchAnchor=null;clearSelection();if(byTouch)status.textContent='Toca na primeira palavra da passagem.';}repaint();}).observe(document.querySelector('#page-announcement'),{childList:true});
   new MutationObserver(()=>repaint()).observe(stage,{childList:true,subtree:true});
+  if(expanded)new MutationObserver(repaint).observe(expanded,{attributes:true,attributeFilter:['open']});
   repaint();
 })();

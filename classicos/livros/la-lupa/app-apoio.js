@@ -517,6 +517,37 @@
     const surface=$('#reader-surface');
     const onMobile=()=>matchMedia('(pointer:coarse)').matches || matchMedia('(max-width:669px)').matches;
     let scaleFrame=0,lastWidth=-1,lastScale=-1;
+    // Keep the settled mobile cover outside PageFlip's transformed layers.
+    const stillCoverStyle=document.createElement('style');
+    stillCoverStyle.textContent=`
+      .pi-still-cover{position:absolute;z-index:3;top:0;height:100%;display:block;object-fit:contain;pointer-events:none;background:#fffdf7}
+      .pi-still-cover[hidden]{display:none}
+      .book-stage.pi-stage-cover-isolated{opacity:0}
+    `;
+    document.head.append(stillCoverStyle);
+    const stillCover=document.createElement('img');
+    stillCover.alt='';
+    stillCover.setAttribute('aria-hidden','true');
+    stillCover.className='pi-still-cover';
+    stillCover.hidden=true;
+    viewport.append(stillCover);
+    function syncStillCover(nextState){
+      const original=pages[0]?.querySelector('img');
+      if(original && stillCover.getAttribute('src')!==original.getAttribute('src')){
+        stillCover.src=original.src;
+        fitShortCover(stillCover);
+      }
+      const state=typeof nextState==='string'?nextState:pageFlip?.getState();
+      const visible=Boolean(onMobile() && portrait && currentPage===0 && state==='read' &&
+        original && stillCover.complete && stillCover.naturalWidth>0);
+      stillCover.style.left=stage.style.left;
+      stillCover.style.width=(420*lastScale)+'px';
+      stillCover.hidden=!visible;
+      stage.classList.toggle('pi-stage-cover-isolated',visible);
+    }
+    stillCover.addEventListener('load',syncStillCover);
+    stillCover.addEventListener('error',syncStillCover);
+
     function scheduleScale(){if(!scaleFrame)scaleFrame=requestAnimationFrame(()=>{scaleFrame=0;setScale();});}
     function setScale() {
       const width = viewport.clientWidth;
@@ -541,11 +572,13 @@
         replacement.append(...pages.map(p => p.cloneNode(true))); startFlip(replacement,desiredPortrait,index);
       }
       portrait = desiredPortrait;
+      syncStillCover();
     }
     function startFlip(el,isPortrait,startPage) {
       portrait=isPortrait;
       pageFlip = new St.PageFlip(el,{width:420,height:594,size:'fixed',showCover:true,usePortrait:true,startPage,drawShadow:true,maxShadowOpacity:.2,flippingTime:matchMedia('(prefers-reduced-motion: reduce)').matches ? 1 : 550,autoSize:false,mobileScrollSupport:false,useMouseEvents:true,clickEventForward:true,showPageCorners:true,disableFlipByClick:false});
       pageFlip.on('flip',event => updatePage(event.data));
+      pageFlip.on('changeState',({data})=>syncStillCover(data));
       pageFlip.loadFromHTML($$('.page',el));
       updatePage(startPage);
     }
@@ -555,6 +588,7 @@
       ['#previous-page','#previous-page-side'].forEach(id => {if ($(id)) $(id).disabled = currentPage === 0;});
       ['#next-page','#next-page-side'].forEach(id => {if ($(id)) $(id).disabled = currentPage >= pageCount - 1;});
       $('#page-announcement').textContent = `Página ${currentPage + 1} de ${pageCount}`;
+      syncStillCover();
       if (!initial) {try {localStorage.setItem(`pi-book-${book.id}${traduzido?"-pt":""}`,String(currentPage));} catch {}}
       const params = new URLSearchParams(location.search);params.delete('ancora'); if (currentPage > 0) params.set('pagina',currentPage + 1);else params.delete('pagina');
       try {history.replaceState(null,'',`${location.pathname}${params.size ? '?'+params : ''}`);} catch {}
@@ -593,7 +627,7 @@
       readingWindow=next;
       document.body.classList.toggle('reading-window',next);
       history.replaceState(null,'',`${location.pathname}${params.size?'?'+params:''}`);
-      updateFullscreenButtons();scheduleScale();
+      updateFullscreenButtons();syncStillCover();scheduleScale();
       window.scrollTo({top:next?0:normalScroll,behavior:'instant'});
       (next?normal:fullscreenButton).focus({preventScroll:true});
     }
