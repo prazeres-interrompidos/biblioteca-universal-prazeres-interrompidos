@@ -201,3 +201,11 @@
 .pi-voz--integrado .pi-realce-acoes-player .button[aria-disabled=true]{opacity:.64;cursor:default}
 .pi-voz--integrado .pi-realce-acoes-player #pi-marca-toques[aria-pressed=true]{background:#e8c99c}
 .pi-voz--integrado .pi-realce-estado-player{margin:0 0 7px;font-size:12px}
+
+/* Keep native language options readable against the player palette. */
+.pi-voz--integrado .pi-player-language-bar select,
+.pi-voz--integrado .pi-player-language-bar select option {
+  color-scheme: dark;
+  color: var(--pi-cream, #fff8eb);
+  background-color: var(--pi-wine, #522e3e);
+}
