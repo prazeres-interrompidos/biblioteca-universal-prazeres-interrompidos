@@ -474,6 +474,48 @@
     cover('back.jpg','Contracapa ilustrada');
     return pages;
   }
+
+  // Only inventoried, active titles. A validated edition's own #idioma always wins.
+  const pendingTranslation = new Set(["don-quijote","traite-sur-la-tolerance","histoire-des-treize","genie-du-christianisme","the-hammer-of-god","the-mission-of-jane","markheim","pansies","the-sign-of-the-broken-sword","the-wrong-shape","a-case-of-identity","a-descent-into-the-maelstrom","the-purloined-letter","the-ring-of-thoth","the-maltese-cat","the-descent-of-man","the-five-orange-pips","the-other-two","the-sins-of-prince-saradine","the-blue-cross","grace","the-secret-garden","an-ivy-spray-and-ladies-slippers","the-queer-feet","a-walking-delegate","the-adventure-of-the-blue-carbuncle","the-adventure-of-the-noble-bachelor","expiation","the-adventure-of-the-engineers-thumb","the-three-strangers","a-shropshire-lad","a-scandal-in-bohemia","each-in-his-own-tongue","the-ladys-maids-bell","the-poems-of-sappho","the-red-headed-league","the-man-with-the-twisted-lip","o-estranho-caso-de-benjamin-button","an-imaginative-woman","the-boscombe-valley-mystery","the-adventure-of-the-beryl-coronet","the-adventure-of-the-speckled-band","water-lilies","the-adventure-of-the-copper-beeches","tao-teh-king","will-o-the-mill","the-withered-arm","sobre-a-brevidade-da-vida","poppies-and-wheat","interlopers-at-the-knap","the-bridge-builders","may-flowers","little-button-rose","prometheus-bound","the-gold-bug","old-lady-lloyd","the-dead","canto-de-mim-mesmo","how-the-two-ivans-quarrelled","monday-or-tuesday","sobre-a-amizade","white-nights","a-letter-concerning-toleration","the-importance-of-being-earnest","the-treasure-of-franchard","o-tesouro","romeu-e-julieta","alice-no-pais-das-maravilhas","the-virgin-and-the-gipsy","symposium","the-kreutzer-sonata","elogio-da-loucura","arte-de-amar","a-estepe","o-duelo","notes-from-the-underground","o-grande-gatsby","o-homem-invisivel","poor-folk","consequencias-economicas-da-paz","a-ilha-do-tesouro","niels-lyhne","o-agente-secreto","my-own-story","robin-dos-bosques","rei-artur-e-os-seus-cavaleiros","the-fifteen-decisive-battles-of-the-world","little-women","ulysses","viagens-de-marco-polo"]);
+  function mountPendingLanguage(book) {
+    if (!pendingTranslation.has(book.id) || !/^(?:en|es|fr|it)(?:-|$)/.test(book.language) || $('#idioma')) return;
+    const bar=$('.pi-player-lower');
+    if (!bar || !bar.querySelector('.pi-player-tools')) return;
+    const label=document.createElement('label');
+    label.lang='pt-PT';label.className='pi-player-language-bar';
+    const name=document.createElement('span');name.textContent='Língua';
+    const select=document.createElement('select');select.id='pi-idioma-pendente';
+    select.setAttribute('aria-label','Língua de leitura');
+    select.append(new Option('Original','original'),new Option('Português','pt'));
+    label.append(name,select);bar.classList.add('pi-player-lower-language');
+    bar.insertBefore(label,bar.querySelector('.pi-player-tools'));
+    const modal=document.createElement('dialog');modal.lang='pt-PT';modal.className='pi-em-breve';
+    modal.setAttribute('aria-labelledby','pi-em-breve-title');
+    const heading=document.createElement('h2');heading.id='pi-em-breve-title';heading.textContent='Em breve…';
+    const info=document.createElement('p');info.textContent='A leitura em português ainda não está disponível para este livro.';
+    const close=document.createElement('button');close.type='button';close.className='button small';close.textContent='Voltar ao livro';
+    close.addEventListener('click',()=>modal.close());
+    modal.addEventListener('close',()=>select.focus({preventScroll:true}));
+    modal.append(heading,info,close);
+    ($('#reader-surface') || document.body).append(modal);
+    select.addEventListener('change',()=>{
+      if(select.value!=='pt')return;
+      select.value='original';
+      if(!modal.open)modal.showModal();
+      close.focus({preventScroll:true});
+    });
+    const css=document.createElement('style');css.textContent=`
+     .pi-player-language-bar{display:inline-flex;align-items:center;gap:6px;color:inherit;font-size:.83rem;white-space:nowrap;flex-shrink:0}
+     .pi-player-language-bar select{font:inherit;font-weight:600;min-height:32px;max-width:118px;padding:4px 5px;color:#fff8ee;background:#694456;border:1px solid #a48a95;border-radius:7px;cursor:pointer}
+     .pi-player-language-bar select:focus-visible{outline:2px solid #ffe1a0;outline-offset:2px}
+     @media(max-width:720px){.pi-player-language-bar>span{display:none}.pi-player-language-bar select{min-height:34px}}
+     @media(max-width:425px){.pi-player-lower-language .pi-player-tools{font-size:0;gap:0}.pi-voz--integrado .pi-player-lower-language .pi-player-pages button{padding-inline:3px}.pi-player-lower-language .pi-player-language-bar select{max-width:95px;font-size:.78rem}}
+    
+      .pi-em-breve{border:1px solid #d6c6c5;border-radius:12px;background:#fffdf7;color:#352730;padding:1.1rem;width:min(330px,calc(100% - 32px));margin:auto;box-shadow:0 6px 18px #30132436}
+      .pi-em-breve h2{margin:0 0 .4rem}.pi-em-breve p{margin:0 0 .8rem}.pi-em-breve::backdrop{background:#261a2480}
+    `;document.head.append(css);
+  }
+
   async function reader() {
     const edition = $('#idioma');
     const entrada = new URLSearchParams(location.search);
@@ -713,6 +755,7 @@
     $('#contents').addEventListener('click', () => openDialog($('#contents-dialog')));
     // Non-sensitive diagnostics for editorial checks; no visitor data is transmitted.
     window.bibliotecaReader = {book, get pages(){return pages;}, get currentPage(){return currentPage;}, jump, get pageCount(){return pageCount;}};
+    if(!edition)mountPendingLanguage(book);
   }
   const run = root.dataset.view === 'reader' ? reader : catalog;
   run().catch(error => {
