@@ -387,7 +387,7 @@
   }
   function paragraph(tokens, continued, first, meta={}) {
     const p = document.createElement(meta.kind === 'heading' ? 'h2' : 'p'); if (continued) p.classList.add('continued'); if (first) p.classList.add('start-paragraph');
-    if (meta.sourceParagraph !== undefined) {p.dataset.sourceParagraph=meta.sourceParagraph;p.dataset.tokenOffset=meta.tokenOffset || 0;}
+    if (meta.sourceParagraph !== undefined) {p.dataset.sourceParagraph=meta.sourceParagraph;p.dataset.tokenOffset=meta.tokenOffset || 0;p.dataset.legendasOffset=meta.legendasOffset || 0;}
     if (meta.kind === 'heading') p.classList.add('reading-heading');
     if (meta.kind === 'footnote') p.classList.add('reading-footnote');
     if (meta.kind === 'verse') p.classList.add('reading-verse');
@@ -437,8 +437,9 @@
       if (index && index % 80 === 0) await new Promise(resolve => requestAnimationFrame(resolve));
       if (meta.kind === 'heading' && prose.childElementCount && bodyLimit - prose.getBoundingClientRect().bottom < 100) newPage();
       const tokens = tokensFrom(html); let from = 0;
+      const offsets=[0];for(const token of tokens)offsets.push(offsets.at(-1)+(token.br?0:token.text.length));
       while (from < tokens.length) {
-        meta.tokenOffset=from;
+        meta.tokenOffset=from;meta.legendasOffset=offsets[from];
         // Bound the fit search before constructing long verse blocks. Rendering
         // the whole remainder on every page made repagination unnecessarily slow.
         const remaining=tokens.length-from;
@@ -689,6 +690,16 @@
     $('#contents').addEventListener('click', () => openDialog($('#contents-dialog')));
     // Non-sensitive diagnostics for editorial checks; no visitor data is transmitted.
     window.bibliotecaReader = {book, get pages(){return pages;}, get currentPage(){return currentPage;}, jump, get pageCount(){return pageCount;}};
+    if(!traduzido){
+      const legends=document.createElement('script');legends.src=asset('legendas.js?v=20261214a');
+      legends.onload=()=>window.piMontarLegendas?.(book,async()=>{
+        if(!Array.isArray(window.traducao))await new Promise((ok,fail)=>{
+          const source=document.createElement('script');source.src='./portugues.js';source.onload=ok;source.onerror=fail;document.head.append(source);
+        });
+        return window.traducao;
+      },true);
+      document.head.append(legends);
+    }
   }
   const run = root.dataset.view === 'reader' ? reader : catalog;
   run().catch(error => {
