@@ -333,7 +333,7 @@
   }
   function updateShare() {
     const b = sharedBook;
-    const url = b ? canonical(b) + ($('#share-position').checked ? `?pagina=${currentPage + 1}` : '')
+    const url = b ? canonical(b) + ($('#share-position').checked ? `?pagina=${currentPage + 1}${root.dataset.piTranslation==='pt'?'&lingua=pt':''}` : '')
       : new URL(`../partilha/${libraryVariant}/`, canonicalBase).href;
     const links = {
       WhatsApp:`https://wa.me/?text=${encodeURIComponent(url)}`,
@@ -475,22 +475,69 @@
     return pages;
   }
   async function reader() {
+    const edition = $('#idioma');
+    const entrada = new URLSearchParams(location.search);
+    const traduzido = Boolean(edition && entrada.get('lingua')==='pt');
+    if (traduzido) root.dataset.piTranslation='pt';
     book = await getJSON(`books/${root.dataset.book}/data.json`);
+    if (traduzido) {
+      try {
+        const pt = await getJSON(`books/${root.dataset.book}/portugues.json?v=${edition.dataset.version}`);
+        if (!Array.isArray(pt) || pt.length!==book.paragraphs.length || !pt.every(x=>typeof x==='string' && x.trim())) throw Error('Tradução indisponível');
+        book = {...book, language:'pt-PT', paragraphs:pt};
+      } catch {
+        // Never load original content with the Portuguese highlight key.
+        const url=new URL(location.href);
+        url.searchParams.delete('lingua');url.searchParams.delete('ancora');url.searchParams.set('traducao','indisponivel');
+        location.replace(url.href);
+        return;
+      }
+    }
+    if (edition) {
+      edition.value=traduzido?'pt':'original';
+      if (entrada.get('traducao')==='indisponivel') {
+        toast('A tradução não carregou. Foi aberto o original.');
+        const url=new URL(location.href);url.searchParams.delete('traducao');
+        history.replaceState(null,'',url.href);
+      }
+    }
+    const progressKey=`pi-book-${book.id}${traduzido?'-pt':''}`;
     enhanceAudioPlayers();
     $('#reader-title').textContent = book.title; $('#reader-author').textContent = book.author;
     $('#reader-downloads').innerHTML = downloadButtons(book);
     $('#share-book').addEventListener('click', () => share(book));
     $$('[data-catalog-link]').forEach(a => {a.href = asset(embed ? '?embed=1' : './');});
-    $$('[data-open-book]').forEach(a => {a.href = canonical(book);});
+    $$('[data-open-book]').forEach(a => {a.href = canonical(book)+(traduzido?'?lingua=pt':'');});
     let readerFontSize=16.5, changingFont=false;
     try {const saved=Number(localStorage.getItem(`pi-book-font-${book.id}`));if (saved>=13.5 && saved<=24) readerFontSize=saved;} catch {}
+    if (traduzido) $('#text-content').lang='pt-PT';
     let pages = await paginate(book,readerFontSize);pageCount = pages.length;
     const holder = $('#book'); holder.replaceChildren(...pages); $('#reader-loading').hidden = true; $('#reader-ui').hidden = false;
     const viewport = $('#book-viewport'), stage = $('#book-stage');
     let portrait = false, savedPage = 0, initial = true;
-    try {savedPage = Number(localStorage.getItem(`pi-book-${book.id}`)) || 0;} catch {}
+    try {savedPage = Number(localStorage.getItem(progressKey)) || 0;} catch {}
     const requested = Number(new URLSearchParams(location.search).get('pagina'));
-    const initialPage = requested > 0 ? Math.min(pageCount - 1,Math.floor(requested) - 1) : 0;
+    let initialPage = requested > 0 ? Math.min(pageCount - 1,Math.floor(requested) - 1) : 0;
+    if (edition) {
+      const anchor=entrada.get('ancora');
+      if(anchor==='fim')initialPage=pageCount-1;
+      else if(anchor!==null && /^\d+$/.test(anchor)){
+        const index=pages.locations.findIndex(blocks=>blocks.some(b=>b.paragraph===Number(anchor)));
+        if(index!==-1)initialPage=index;
+      }
+      edition.addEventListener('change',()=>{
+        const url=new URL(location.href);
+        const selected=getSelection()?.anchorNode?.parentElement?.closest('[data-source-paragraph]');
+        const onPage=pages.locations[currentPage]||[];
+        const p=Number(selected?.dataset.sourceParagraph);
+        const at=selected && (selected.closest('#text-content') || onPage.some(x=>x.paragraph===p)) ? p : onPage[0]?.paragraph;
+        url.searchParams.delete('ancora');url.searchParams.set('pagina',currentPage+1);
+        if(currentPage===pageCount-1)url.searchParams.set('ancora','fim');
+        else if(Number.isInteger(at))url.searchParams.set('ancora',String(at));
+        if(edition.value==='pt')url.searchParams.set('lingua','pt');else url.searchParams.delete('lingua');
+        window.speechSynthesis?.cancel();location.assign(url.href);
+      });
+    }
     const surface=$('#reader-surface');
     const onMobile=()=>matchMedia('(pointer:coarse)').matches || matchMedia('(max-width:669px)').matches;
     let scaleFrame=0,lastWidth=-1,lastScale=-1;
@@ -566,8 +613,8 @@
       ['#next-page','#next-page-side'].forEach(id => {if ($(id)) $(id).disabled = currentPage >= pageCount - 1;});
       $('#page-announcement').textContent = `Página ${currentPage + 1} de ${pageCount}`;
       syncStillCover();
-      if (!initial) {try {localStorage.setItem(`pi-book-${book.id}`,String(currentPage));} catch {}}
-      const params = new URLSearchParams(location.search); if (currentPage > 0) params.set('pagina',currentPage + 1);else params.delete('pagina');
+      if (!initial) {try {localStorage.setItem(progressKey,String(currentPage));} catch {}}
+      const params = new URLSearchParams(location.search); if(edition)params.delete('ancora'); if (currentPage > 0) params.set('pagina',currentPage + 1);else params.delete('pagina');
       try {history.replaceState(null,'',`${location.pathname}${params.size ? '?'+params : ''}`);} catch {}
     }
     setScale(); startFlip(holder,portrait,initialPage); initial=false;

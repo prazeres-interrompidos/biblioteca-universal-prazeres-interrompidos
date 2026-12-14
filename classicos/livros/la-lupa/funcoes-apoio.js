@@ -127,7 +127,8 @@ const glyphs={
   }
   settings.append(fontRow);
   const language=document.querySelector('#idioma');
-  if(language){
+  const useLanguageBar=Boolean(language);
+  if(language&&!useLanguageBar){
     const row=make('label','pi-player-setting-row');row.append('Língua de leitura');
     const mirror=language.cloneNode(true);mirror.removeAttribute('id');mirror.value=language.value;
     mirror.addEventListener('focus',()=>{mirror.value=language.value;});
@@ -198,6 +199,26 @@ const glyphs={
     actions.append(action);
   }
   lower.append(pagesBar,actions,tools);
+  if(useLanguageBar){
+    const langBar=make('label','pi-player-language-bar');
+    langBar.lang='pt-PT';
+    const prompt=make('span','');prompt.textContent='Língua';
+    language.setAttribute('aria-label','Língua de leitura');
+    language.value=new URLSearchParams(location.search).get('lingua')==='pt'?'pt':language.options[0].value;
+    language.options[0].textContent='Original';
+    langBar.append(prompt,language);
+    lower.classList.add('pi-player-lower-language');
+    lower.insertBefore(langBar,tools);
+    const style=document.createElement('style');
+    style.textContent=`
+     .pi-player-language-bar{display:inline-flex;align-items:center;gap:6px;color:inherit;font-size:.83rem;white-space:nowrap;flex-shrink:0}
+     .pi-player-language-bar select{font:inherit;font-weight:600;min-height:32px;max-width:118px;padding:4px 5px;color:#fff8ee;background:#694456;border:1px solid #a48a95;border-radius:7px;cursor:pointer}
+     .pi-player-language-bar select:focus-visible{outline:2px solid #ffe1a0;outline-offset:2px}
+     @media(max-width:720px){.pi-player-language-bar>span{display:none}.pi-player-language-bar select{min-height:34px}}
+     @media(max-width:425px){.pi-player-lower-language .pi-player-tools{font-size:0;gap:0}.pi-voz--integrado .pi-player-lower-language .pi-player-pages button{padding-inline:3px}.pi-player-lower-language .pi-player-language-bar select{max-width:95px;font-size:.78rem}}
+    `;
+    document.head.append(style);
+  }
   panel.replaceChildren(mainRow,lower,settings,jumpPanel,status);
   status.classList.add('pi-player-status');
   new MutationObserver(()=>{
