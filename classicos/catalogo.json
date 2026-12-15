@@ -14241,5 +14241,1155 @@
     },
     "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
     "pdfPages": 9
+  },
+  {
+    "id": "un-normand",
+    "title": "Un Normand",
+    "author": "Guy de Maupassant",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "un-normand.pdf",
+        "bytes": 842567,
+        "sha256": "38d107581f59171ee0ac3a759c72e754079a82b7813e40bd6fc0d67c50358f85"
+      },
+      "epub": {
+        "filename": "un-normand.epub",
+        "bytes": 704725,
+        "sha256": "3390ef6450051c44c8220e8a85b86979ee94e367f97d431ad26b6d54ce62c078"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/un-normand/",
+    "language": "fr",
+    "description": "Un Normand · Guy de Maupassant",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "ce-cochon-de-morin",
+    "title": "Ce cochon de Morin",
+    "author": "Guy de Maupassant",
+    "collection": "Contos",
+    "pdfPages": 16,
+    "downloads": {
+      "pdf": {
+        "filename": "ce-cochon-de-morin.pdf",
+        "bytes": 755243,
+        "sha256": "a03a08d15d966f2f4cff7ab90d56887aa0434822c16a504122507edd29cc7725"
+      },
+      "epub": {
+        "filename": "ce-cochon-de-morin.epub",
+        "bytes": 609044,
+        "sha256": "34b478f89c985412e6297951acbe4d139a1641ec6fc338dfeec98decf9e542f4"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/ce-cochon-de-morin/",
+    "language": "fr",
+    "description": "Ce cochon de Morin · Guy de Maupassant",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "pierrot",
+    "title": "Pierrot",
+    "author": "Guy de Maupassant",
+    "collection": "Contos",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "pierrot.pdf",
+        "bytes": 937204,
+        "sha256": "3738a3f9e744dfd8fc715504184d2ca9a0da6b632a619846db615f4b2101d203"
+      },
+      "epub": {
+        "filename": "pierrot.epub",
+        "bytes": 801175,
+        "sha256": "f18b4ffadb335348b3594c38700a4f17df610a18c10c6c4c9c64511b22ede2eb"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/pierrot/",
+    "language": "fr",
+    "description": "Pierrot · Guy de Maupassant",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "menuet",
+    "title": "Menuet",
+    "author": "Guy de Maupassant",
+    "collection": "Contos",
+    "pdfPages": 8,
+    "downloads": {
+      "pdf": {
+        "filename": "menuet.pdf",
+        "bytes": 849863,
+        "sha256": "a9e61b38aa3c79c413acec836c5420db89fa74d17407991c534b3fbacefbcb96"
+      },
+      "epub": {
+        "filename": "menuet.epub",
+        "bytes": 755494,
+        "sha256": "7f2eef728d395ff66b501df0dbd6ff15ff2d85bd9226b2d52500e8e5129d6018"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/menuet/",
+    "language": "fr",
+    "description": "Menuet · Guy de Maupassant",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "la-peur",
+    "title": "La peur",
+    "author": "Guy de Maupassant",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "la-peur.pdf",
+        "bytes": 625681,
+        "sha256": "7633bec09ad2f25a27d07a491a181da22e0e4e4b758acfa68a2f215aeb3d9387"
+      },
+      "epub": {
+        "filename": "la-peur.epub",
+        "bytes": 528062,
+        "sha256": "fdc437b07e35cc771a1537455ef417be4280a7988226935a4719d8e59b0f9d96"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/la-peur/",
+    "language": "fr",
+    "description": "La peur · Guy de Maupassant",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "farce-normande",
+    "title": "Farce normande",
+    "author": "Guy de Maupassant",
+    "collection": "Contos",
+    "pdfPages": 8,
+    "downloads": {
+      "pdf": {
+        "filename": "farce-normande.pdf",
+        "bytes": 870518,
+        "sha256": "1fb6dd6cc0526c6cd04dba1a2d4f70a337602c2f53507746661b3d48e5d599ab"
+      },
+      "epub": {
+        "filename": "farce-normande.epub",
+        "bytes": 775707,
+        "sha256": "8f42f12ede9e71d9fa8190090f1f531713d40a0297c3695e9ee697714986aa6d"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/farce-normande/",
+    "language": "fr",
+    "description": "Farce normande · Guy de Maupassant",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "les-sabots",
+    "title": "Les sabots",
+    "author": "Guy de Maupassant",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "les-sabots.pdf",
+        "bytes": 702042,
+        "sha256": "7b80a78fc669c7cda2272ce01ff45236c55e6b92d3634e89f79ef10355e1a3e4"
+      },
+      "epub": {
+        "filename": "les-sabots.epub",
+        "bytes": 605957,
+        "sha256": "f989911021ff5c98c25bc859640e72bdf462e0e773a757c2320d71dd5d97d563"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/les-sabots/",
+    "language": "fr",
+    "description": "Les sabots · Guy de Maupassant",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "la-rempailleuse",
+    "title": "La rempailleuse",
+    "author": "Guy de Maupassant",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "la-rempailleuse.pdf",
+        "bytes": 791511,
+        "sha256": "9e3aa14806a34fd34c7249b2748710a3cb30c9cf75bd8c632a65d9bdf56e0168"
+      },
+      "epub": {
+        "filename": "la-rempailleuse.epub",
+        "bytes": 693731,
+        "sha256": "e821204790c0326a18f04c063eef61a15b15c89d846123c433e69dafd660e014"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/la-rempailleuse/",
+    "language": "fr",
+    "description": "La rempailleuse · Guy de Maupassant",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "en-mer",
+    "title": "En mer",
+    "author": "Guy de Maupassant",
+    "collection": "Contos",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "en-mer.pdf",
+        "bytes": 736562,
+        "sha256": "7278283bda62e48047a63943da76b93d0a302dda526c31ad590b8c2af1a052ba"
+      },
+      "epub": {
+        "filename": "en-mer.epub",
+        "bytes": 640860,
+        "sha256": "560d81c66a4c7b74506ebc9b88bdb9a83c6c569eb5b748d4d5e9e27426ab3344"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/en-mer/",
+    "language": "fr",
+    "description": "En mer · Guy de Maupassant",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "la-vision-du-juge-de-colmar",
+    "title": "La vision du juge de Colmar",
+    "author": "Alphonse Daudet",
+    "collection": "Contos",
+    "pdfPages": 7,
+    "downloads": {
+      "pdf": {
+        "filename": "la-vision-du-juge-de-colmar.pdf",
+        "bytes": 601775,
+        "sha256": "e4a58aeb7b9db172ba47351fb193aeb730a45ae2b963d24685a37ce064e39886"
+      },
+      "epub": {
+        "filename": "la-vision-du-juge-de-colmar.epub",
+        "bytes": 508067,
+        "sha256": "e4d8587bff6a9ac11dc6c4b820360f88b52db8c686b8a5557e9248d6ecf1b286"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/la-vision-du-juge-de-colmar/",
+    "language": "fr",
+    "description": "La vision du juge de Colmar · Alphonse Daudet",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "l-enfant-espion",
+    "title": "L'enfant espion",
+    "author": "Alphonse Daudet",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "l-enfant-espion.pdf",
+        "bytes": 851750,
+        "sha256": "bd770a6efafdee1468e18e969c4eb64159b53f9fa541d777177794bab6027caa"
+      },
+      "epub": {
+        "filename": "l-enfant-espion.epub",
+        "bytes": 713260,
+        "sha256": "1d9ef9d43d32a8a85e228b44d85938a511c4852556a570f0758823b34be262ac"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/l-enfant-espion/",
+    "language": "fr",
+    "description": "L'enfant espion · Alphonse Daudet",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "les-meres",
+    "title": "Les mères",
+    "author": "Alphonse Daudet",
+    "collection": "Contos",
+    "pdfPages": 8,
+    "downloads": {
+      "pdf": {
+        "filename": "les-meres.pdf",
+        "bytes": 711519,
+        "sha256": "d22ac7d81659c0d62a71bb92eee21532ea1283842c738a8535883bbdfe7d8512"
+      },
+      "epub": {
+        "filename": "les-meres.epub",
+        "bytes": 616534,
+        "sha256": "d19b668d6fbd577d338b16fe7dbc13fcaec1dada5d51c6fa9bca5f1f7ab2f6f6"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/les-meres/",
+    "language": "fr",
+    "description": "Les mères · Alphonse Daudet",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "le-siege-de-berlin",
+    "title": "Le siège de Berlin",
+    "author": "Alphonse Daudet",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "le-siege-de-berlin.pdf",
+        "bytes": 844262,
+        "sha256": "730a85d4fc229ceeaa23bdc4ff4d85e0f651ae3d6aac74e89f45e1f7c3e54c57"
+      },
+      "epub": {
+        "filename": "le-siege-de-berlin.epub",
+        "bytes": 746206,
+        "sha256": "44bee87393b9e5a34c978308a43069ec4c8c86a32eb396c655817677eca6e7cb"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/le-siege-de-berlin/",
+    "language": "fr",
+    "description": "Le siège de Berlin · Alphonse Daudet",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "le-mauvais-zouave",
+    "title": "Le mauvais zouave",
+    "author": "Alphonse Daudet",
+    "collection": "Contos",
+    "pdfPages": 8,
+    "downloads": {
+      "pdf": {
+        "filename": "le-mauvais-zouave.pdf",
+        "bytes": 777082,
+        "sha256": "d679e93f6c92d2d065167520f7ca1b337dcefa1b5fa8d4b8c231514ef786e4e6"
+      },
+      "epub": {
+        "filename": "le-mauvais-zouave.epub",
+        "bytes": 642547,
+        "sha256": "538ec56a240f3114bb28a391230d10942fa135e582ed9c100498d32866449eec"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/le-mauvais-zouave/",
+    "language": "fr",
+    "description": "Le mauvais zouave · Alphonse Daudet",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "la-pendule-de-bougival",
+    "title": "La pendule de Bougival",
+    "author": "Alphonse Daudet",
+    "collection": "Contos",
+    "pdfPages": 8,
+    "downloads": {
+      "pdf": {
+        "filename": "la-pendule-de-bougival.pdf",
+        "bytes": 746556,
+        "sha256": "1f6aae7ad938d0168838875b3d144d08e65898394831dd041c14bb826df92894"
+      },
+      "epub": {
+        "filename": "la-pendule-de-bougival.epub",
+        "bytes": 611085,
+        "sha256": "d0476ce94a1c13e9bff1dcb98fa2fcb4e026ee219f94e389b64311765c837ae0"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/la-pendule-de-bougival/",
+    "language": "fr",
+    "description": "La pendule de Bougival · Alphonse Daudet",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "la-defense-de-tarascon",
+    "title": "La défense de Tarascon",
+    "author": "Alphonse Daudet",
+    "collection": "Contos",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "la-defense-de-tarascon.pdf",
+        "bytes": 1091134,
+        "sha256": "b39325286a94760070d388a782688d757c8e655728efa8beb960fbbd05df7e76"
+      },
+      "epub": {
+        "filename": "la-defense-de-tarascon.epub",
+        "bytes": 953442,
+        "sha256": "9008ee46a7c04c40422dddeaebebdc83248cabf3b49a15bc23453153ba6a101a"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/la-defense-de-tarascon/",
+    "language": "fr",
+    "description": "La défense de Tarascon · Alphonse Daudet",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "le-prussien-de-belisaire",
+    "title": "Le Prussien de Bélisaire",
+    "author": "Alphonse Daudet",
+    "collection": "Contos",
+    "pdfPages": 8,
+    "downloads": {
+      "pdf": {
+        "filename": "le-prussien-de-belisaire.pdf",
+        "bytes": 753289,
+        "sha256": "28503297ca7a27f98124c01da2b20d32304847e04a23e4f6dafd18dad23eb737"
+      },
+      "epub": {
+        "filename": "le-prussien-de-belisaire.epub",
+        "bytes": 658584,
+        "sha256": "3d6cbd88cb0b6d7df52d206ea64dd64c9fe19adfc2dc951735777fb9f1887b3f"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/le-prussien-de-belisaire/",
+    "language": "fr",
+    "description": "Le Prussien de Bélisaire · Alphonse Daudet",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "la-ronca",
+    "title": "La Ronca",
+    "author": "Leopoldo Alas",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "la-ronca.pdf",
+        "bytes": 821384,
+        "sha256": "c9c72c81bcb709d2424d998b31217c12e664c66a6846ae687640b44960dfb16c"
+      },
+      "epub": {
+        "filename": "la-ronca.epub",
+        "bytes": 679472,
+        "sha256": "2284b8ed45342f68c396008ddc040adcc20218a2ae954dbe6f7e48c0bb982329"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/la-ronca/",
+    "language": "es",
+    "description": "La Ronca · Leopoldo Alas",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "benedictino",
+    "title": "Benedictino",
+    "author": "Leopoldo Alas",
+    "collection": "Contos",
+    "pdfPages": 15,
+    "downloads": {
+      "pdf": {
+        "filename": "benedictino.pdf",
+        "bytes": 957725,
+        "sha256": "1e931761e7e4d80f004c58e36155dcb297b639648c090489704047064b805597"
+      },
+      "epub": {
+        "filename": "benedictino.epub",
+        "bytes": 810894,
+        "sha256": "65ece899b23afef2865b264398657590d78144e87473969bcda75909ca5ee2c0"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/benedictino/",
+    "language": "es",
+    "description": "Benedictino · Leopoldo Alas",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "la-rosa-de-oro",
+    "title": "La rosa de oro",
+    "author": "Leopoldo Alas",
+    "collection": "Contos",
+    "pdfPages": 13,
+    "downloads": {
+      "pdf": {
+        "filename": "la-rosa-de-oro.pdf",
+        "bytes": 705381,
+        "sha256": "5c12025d2e1f08cead9df65d8221367a8a2b745ce38d593b988eb2cc6d331e1d"
+      },
+      "epub": {
+        "filename": "la-rosa-de-oro.epub",
+        "bytes": 561127,
+        "sha256": "5952b2420cacae6c986d1acff67460125ad7da6c1ac73b7e900c0758634bc1d3"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/la-rosa-de-oro/",
+    "language": "es",
+    "description": "La rosa de oro · Leopoldo Alas",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "la-perla-rosa",
+    "title": "La perla rosa",
+    "author": "Emilia Pardo Bazán",
+    "collection": "Contos",
+    "pdfPages": 8,
+    "downloads": {
+      "pdf": {
+        "filename": "la-perla-rosa.pdf",
+        "bytes": 788813,
+        "sha256": "b2202a70648cbf305d8ea6b80e68938efe16999b11aa8163a401375627098959"
+      },
+      "epub": {
+        "filename": "la-perla-rosa.epub",
+        "bytes": 654178,
+        "sha256": "ed8a80b0eab7995283789aff8d853a6b2fbe4697a5ee88aa58ad6a45b9459f10"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/la-perla-rosa/",
+    "language": "es",
+    "description": "La perla rosa · Emilia Pardo Bazán",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "el-domino-verde",
+    "title": "El dominó verde",
+    "author": "Emilia Pardo Bazán",
+    "collection": "Contos",
+    "pdfPages": 8,
+    "downloads": {
+      "pdf": {
+        "filename": "el-domino-verde.pdf",
+        "bytes": 764249,
+        "sha256": "314bc8251ad84b958b03ca4584b93a74ecf5887885c5eab9add1a0f9f4188526"
+      },
+      "epub": {
+        "filename": "el-domino-verde.epub",
+        "bytes": 629072,
+        "sha256": "59dcf4c838c1ea13132e3d9c2992589ff990e8971986475179d57a44cbc298d9"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/el-domino-verde/",
+    "language": "es",
+    "description": "El dominó verde · Emilia Pardo Bazán",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "la-caja-de-oro",
+    "title": "La caja de oro",
+    "author": "Emilia Pardo Bazán",
+    "collection": "Contos",
+    "pdfPages": 6,
+    "downloads": {
+      "pdf": {
+        "filename": "la-caja-de-oro.pdf",
+        "bytes": 734324,
+        "sha256": "0d97501bc74d7e2999c23c3beeb2be911a540e16c2c409c817057f7b22ae3508"
+      },
+      "epub": {
+        "filename": "la-caja-de-oro.epub",
+        "bytes": 641978,
+        "sha256": "63578fbc6ce49224d9fe4a1c5d9f3bade0439b0bb0d71a58ded32e7cce8ed0d7"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/la-caja-de-oro/",
+    "language": "es",
+    "description": "La caja de oro · Emilia Pardo Bazán",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "la-sirena",
+    "title": "La sirena",
+    "author": "Emilia Pardo Bazán",
+    "collection": "Contos",
+    "pdfPages": 7,
+    "downloads": {
+      "pdf": {
+        "filename": "la-sirena.pdf",
+        "bytes": 843276,
+        "sha256": "e0085c89ec21551955699266abed57c181f5cca170dbd3bcc197de9dc3b4a5ea"
+      },
+      "epub": {
+        "filename": "la-sirena.epub",
+        "bytes": 749527,
+        "sha256": "ba9c81b607e930ba22ac7d56a22ce96977a1c2eeeff71b35f5a8c4d65d0c276c"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/la-sirena/",
+    "language": "es",
+    "description": "La sirena · Emilia Pardo Bazán",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "el-viajero",
+    "title": "El viajero",
+    "author": "Emilia Pardo Bazán",
+    "collection": "Contos",
+    "pdfPages": 6,
+    "downloads": {
+      "pdf": {
+        "filename": "el-viajero.pdf",
+        "bytes": 638641,
+        "sha256": "dfdb8de3b6d7bf1b14c44f7f3789e0d3b48be744ebad9c2fe79dbdb25ee84504"
+      },
+      "epub": {
+        "filename": "el-viajero.epub",
+        "bytes": 506057,
+        "sha256": "8a23eb17bfa6b61621ff00bee8c2c85919c5c0c609f68a315ef9b2805d362be5"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/el-viajero/",
+    "language": "es",
+    "description": "El viajero · Emilia Pardo Bazán",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "el-corazon-perdido",
+    "title": "El corazón perdido",
+    "author": "Emilia Pardo Bazán",
+    "collection": "Contos",
+    "pdfPages": 5,
+    "downloads": {
+      "pdf": {
+        "filename": "el-corazon-perdido.pdf",
+        "bytes": 774841,
+        "sha256": "bcede90909f19fd5d1574d5bfe30c89d5f2a550cbb52abed9f286a14fb403f2b"
+      },
+      "epub": {
+        "filename": "el-corazon-perdido.epub",
+        "bytes": 684453,
+        "sha256": "61ebe146396bcb404ceba45b54484bd78b697afea128620c94ba840ffe5925bc"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/el-corazon-perdido/",
+    "language": "es",
+    "description": "El corazón perdido · Emilia Pardo Bazán",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "mi-suicidio",
+    "title": "Mi suicidio",
+    "author": "Emilia Pardo Bazán",
+    "collection": "Contos",
+    "pdfPages": 6,
+    "downloads": {
+      "pdf": {
+        "filename": "mi-suicidio.pdf",
+        "bytes": 759538,
+        "sha256": "d2414b200a5e928c8ef23b2abbd358ffc0798f0228eb58baa62e417c7fe2aa8e"
+      },
+      "epub": {
+        "filename": "mi-suicidio.epub",
+        "bytes": 626636,
+        "sha256": "73b82eb6073dd6c85e7bc019de512568de3cf8ee2de6ef7321594a453fceb239"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/mi-suicidio/",
+    "language": "es",
+    "description": "Mi suicidio · Emilia Pardo Bazán",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "la-ultima-ilusion-de-don-juan",
+    "title": "La última ilusión de Don Juan",
+    "author": "Emilia Pardo Bazán",
+    "collection": "Contos",
+    "pdfPages": 6,
+    "downloads": {
+      "pdf": {
+        "filename": "la-ultima-ilusion-de-don-juan.pdf",
+        "bytes": 741856,
+        "sha256": "e1a1492a40607ab575d43f7ce096e67ec6a13c34c7d57758c96821af6e025e43"
+      },
+      "epub": {
+        "filename": "la-ultima-ilusion-de-don-juan.epub",
+        "bytes": 609062,
+        "sha256": "cbbf7eb70a4de9db74ae08c4c30dd512a7becfa702790f28a4426954bb8038f1"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/la-ultima-ilusion-de-don-juan/",
+    "language": "es",
+    "description": "La última ilusión de Don Juan · Emilia Pardo Bazán",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "desquite",
+    "title": "Desquite",
+    "author": "Emilia Pardo Bazán",
+    "collection": "Contos",
+    "pdfPages": 7,
+    "downloads": {
+      "pdf": {
+        "filename": "desquite.pdf",
+        "bytes": 821252,
+        "sha256": "01206f291af03b9d40635fdd337593ea1f3d98a954cef8e5f8d043763c20eeee"
+      },
+      "epub": {
+        "filename": "desquite.epub",
+        "bytes": 687596,
+        "sha256": "254dac43d94521f68f30f0128d1f4f5a61cf739e6e4fc4e3929a9fbaad32df79"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/desquite/",
+    "language": "es",
+    "description": "Desquite · Emilia Pardo Bazán",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "el-senor",
+    "title": "El Señor",
+    "author": "Leopoldo Alas",
+    "collection": "Contos",
+    "pdfPages": 21,
+    "downloads": {
+      "pdf": {
+        "filename": "el-senor.pdf",
+        "bytes": 767094,
+        "sha256": "829b9b9b83bebaf5f1f397b6a1be437444f27c53c100dec5124ea53c72483869"
+      },
+      "epub": {
+        "filename": "el-senor.epub",
+        "bytes": 609430,
+        "sha256": "b69fbc8b7dbed45848f8b2c26c2d85ebd66aaa69aed4eeacf994c80fd08b0517"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/el-senor/",
+    "language": "es",
+    "description": "El Señor · Leopoldo Alas",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "rivales",
+    "title": "Rivales",
+    "author": "Leopoldo Alas",
+    "collection": "Contos",
+    "pdfPages": 15,
+    "downloads": {
+      "pdf": {
+        "filename": "rivales.pdf",
+        "bytes": 700199,
+        "sha256": "2c6a68e36cacc5614c0dd38b391fa4d14cc2270f6e32cc403b03747d85ecee51"
+      },
+      "epub": {
+        "filename": "rivales.epub",
+        "bytes": 552028,
+        "sha256": "366f4a23a443431a37f4631d91e632f093aa2bdb381d31080462784310a5f9a6"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/rivales/",
+    "language": "es",
+    "description": "Rivales · Leopoldo Alas",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "protesto",
+    "title": "Protesto",
+    "author": "Leopoldo Alas",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "protesto.pdf",
+        "bytes": 803923,
+        "sha256": "3e7bee7ce3b89ff3868a0ca7c16cb0e9f9e1a4ea2dd7df6fdbe6a4f92c4d5715"
+      },
+      "epub": {
+        "filename": "protesto.epub",
+        "bytes": 663832,
+        "sha256": "0fae6223def536136c0ac0f18fd0ff11b82346f0d2e151e48d7639add1287ef6"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/protesto/",
+    "language": "es",
+    "description": "Protesto · Leopoldo Alas",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "la-yernocracia",
+    "title": "La yernocracia",
+    "author": "Leopoldo Alas",
+    "collection": "Contos",
+    "pdfPages": 8,
+    "downloads": {
+      "pdf": {
+        "filename": "la-yernocracia.pdf",
+        "bytes": 694035,
+        "sha256": "466eb5fde48a176ec05c34e59964e2853281f847e4e9932671905f1f434e3d34"
+      },
+      "epub": {
+        "filename": "la-yernocracia.epub",
+        "bytes": 557998,
+        "sha256": "ed351d4083ef949b971ec7621bc341c8b546290e233d174f95639294dd332397"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/la-yernocracia/",
+    "language": "es",
+    "description": "La yernocracia · Leopoldo Alas",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "un-viejo-verde",
+    "title": "Un viejo verde",
+    "author": "Leopoldo Alas",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "un-viejo-verde.pdf",
+        "bytes": 612755,
+        "sha256": "3609abfa9abeb91512e63cf6076631c6f0722dc85609f9e2f381472d9b50550c"
+      },
+      "epub": {
+        "filename": "un-viejo-verde.epub",
+        "bytes": 473419,
+        "sha256": "eb0b390ef61b374f7f07b6046e8cdbd2559308eef75f8e438d14fedc89cd4307"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/un-viejo-verde/",
+    "language": "es",
+    "description": "Un viejo verde · Leopoldo Alas",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "il-barone-di-fontane-asciutte",
+    "title": "Il Barone di Fontane Asciutte",
+    "author": "Luigi Capuana",
+    "collection": "Contos",
+    "pdfPages": 37,
+    "downloads": {
+      "pdf": {
+        "filename": "il-barone-di-fontane-asciutte.pdf",
+        "bytes": 838810,
+        "sha256": "a0ae32cd5a57ce2b730cc2f73ac7e10d0113ccab4180410c35fbd563099b0ab2"
+      },
+      "epub": {
+        "filename": "il-barone-di-fontane-asciutte.epub",
+        "bytes": 661016,
+        "sha256": "624f3894f2a10bde1156b97e3c3454dd00b21894c0a38a7bac0b5c529e9ee90b"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/il-barone-di-fontane-asciutte/",
+    "language": "it",
+    "description": "Il Barone di Fontane Asciutte · Luigi Capuana",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "un-tipo",
+    "title": "Un Tipo",
+    "author": "Luigi Capuana",
+    "collection": "Contos",
+    "pdfPages": 8,
+    "downloads": {
+      "pdf": {
+        "filename": "un-tipo.pdf",
+        "bytes": 721920,
+        "sha256": "1607433e1c73c6dabce1ae172a8104fabf90d707ad256e7b31f5652dbd4e59bf"
+      },
+      "epub": {
+        "filename": "un-tipo.epub",
+        "bytes": 586583,
+        "sha256": "ec95531987879f7cb0d4c250090a2611387742661f531cb973881306ffc2bc77"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/un-tipo/",
+    "language": "it",
+    "description": "Un Tipo · Luigi Capuana",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "un-eccentrico",
+    "title": "Un Eccentrico",
+    "author": "Luigi Capuana",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "un-eccentrico.pdf",
+        "bytes": 908336,
+        "sha256": "984e372cd6e013f731ed37406f4443fd97667314ad7a4b7f9af33f40ea717367"
+      },
+      "epub": {
+        "filename": "un-eccentrico.epub",
+        "bytes": 769182,
+        "sha256": "6a201ef36f9acfa0d3573043d6f9d599f872ed5fde02959020af51110d80e2f8"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/un-eccentrico/",
+    "language": "it",
+    "description": "Un Eccentrico · Luigi Capuana",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "il-fascio-del-cavaliere",
+    "title": "Il Fascio del Cavaliere",
+    "author": "Luigi Capuana",
+    "collection": "Contos",
+    "pdfPages": 17,
+    "downloads": {
+      "pdf": {
+        "filename": "il-fascio-del-cavaliere.pdf",
+        "bytes": 782043,
+        "sha256": "74c6c160cdf7a94ea724775a57be518ab683738cfed902a692b50d211131ade3"
+      },
+      "epub": {
+        "filename": "il-fascio-del-cavaliere.epub",
+        "bytes": 632917,
+        "sha256": "64e501b5622cc4c0ec4922df5b13f2565872ec8e32336dfc31c9598b695d59fa"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/il-fascio-del-cavaliere/",
+    "language": "it",
+    "description": "Il Fascio del Cavaliere · Luigi Capuana",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "le-verginelle",
+    "title": "Le verginelle",
+    "author": "Luigi Capuana",
+    "collection": "Contos",
+    "pdfPages": 15,
+    "downloads": {
+      "pdf": {
+        "filename": "le-verginelle.pdf",
+        "bytes": 739384,
+        "sha256": "91aa10e3cc00cb707bfabfabaae3571a622bfbf52d53b9bf76a4d4efff2b1b13"
+      },
+      "epub": {
+        "filename": "le-verginelle.epub",
+        "bytes": 596259,
+        "sha256": "65808db7b9aa03122caa121ef88807f4aba35b0988894c664ea244798515be2e"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/le-verginelle/",
+    "language": "it",
+    "description": "Le verginelle · Luigi Capuana",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "donna-straula",
+    "title": "Donna Stràula",
+    "author": "Luigi Capuana",
+    "collection": "Contos",
+    "pdfPages": 16,
+    "downloads": {
+      "pdf": {
+        "filename": "donna-straula.pdf",
+        "bytes": 745461,
+        "sha256": "6912d8e39c208fa2f8833fc754018e5a69e3e1f7ae4b297cf7224e816032de6e"
+      },
+      "epub": {
+        "filename": "donna-straula.epub",
+        "bytes": 599765,
+        "sha256": "687c8fa67915d464505f8da55f23862fa15703a3bfafe31c2e8415d332bcf1c3"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/donna-straula/",
+    "language": "it",
+    "description": "Donna Stràula · Luigi Capuana",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "zi-gamella",
+    "title": "Zi' Gamella",
+    "author": "Luigi Capuana",
+    "collection": "Contos",
+    "pdfPages": 15,
+    "downloads": {
+      "pdf": {
+        "filename": "zi-gamella.pdf",
+        "bytes": 778924,
+        "sha256": "7c15786f3b479152945a35186eaab447f66cc116c9d5022a251a71829a936fe8"
+      },
+      "epub": {
+        "filename": "zi-gamella.epub",
+        "bytes": 635100,
+        "sha256": "ee9cbfa7e66e941ed6712258427788449552b5e564a3998e300a394642c6452c"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/zi-gamella/",
+    "language": "it",
+    "description": "Zi' Gamella · Luigi Capuana",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "la-casa-nuova",
+    "title": "La casa nuova",
+    "author": "Luigi Capuana",
+    "collection": "Contos",
+    "pdfPages": 31,
+    "downloads": {
+      "pdf": {
+        "filename": "la-casa-nuova.pdf",
+        "bytes": 925650,
+        "sha256": "ff3afe257f4df0cb55169cdf6f231f2408609f87c4ca5a434eb9d8bc2dcc8cab"
+      },
+      "epub": {
+        "filename": "la-casa-nuova.epub",
+        "bytes": 757047,
+        "sha256": "0182d3f59543ea3c4fadfb53e651ea23b8bc05980b59ad42179d53a4781791f8"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/la-casa-nuova/",
+    "language": "it",
+    "description": "La casa nuova · Luigi Capuana",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "un-cavallo-nella-luna",
+    "title": "Un cavallo nella luna",
+    "author": "Luigi Pirandello",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "un-cavallo-nella-luna.pdf",
+        "bytes": 839610,
+        "sha256": "98d7da2811af3bd60ff775e8c64bff4ea9a46b91f7be3cd5d4bebc3e416991ac"
+      },
+      "epub": {
+        "filename": "un-cavallo-nella-luna.epub",
+        "bytes": 742733,
+        "sha256": "f583419f7f44ee273e817cb38efffe791388b3d2d1fab7ce9482cdf4c558e914"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/un-cavallo-nella-luna/",
+    "language": "it",
+    "description": "Un cavallo nella luna · Luigi Pirandello",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "donna-mimma",
+    "title": "Donna Mimma",
+    "author": "Luigi Pirandello",
+    "collection": "Contos",
+    "pdfPages": 28,
+    "downloads": {
+      "pdf": {
+        "filename": "donna-mimma.pdf",
+        "bytes": 1266034,
+        "sha256": "6f1c5475f1695c10a99833c7ea112f59d007ca6f336370b7fb362b6ce3e111ee"
+      },
+      "epub": {
+        "filename": "donna-mimma.epub",
+        "bytes": 792796,
+        "sha256": "9a3c7216e92113ebb232e9533f54eaff36a743f3d2bd301da98b1dffcb6d5881"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/donna-mimma/",
+    "language": "it",
+    "description": "Donna Mimma · Luigi Pirandello",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "la-vendetta-del-cane",
+    "title": "La vendetta del cane",
+    "author": "Luigi Pirandello",
+    "collection": "Contos",
+    "pdfPages": 13,
+    "downloads": {
+      "pdf": {
+        "filename": "la-vendetta-del-cane.pdf",
+        "bytes": 1331199,
+        "sha256": "b9d0f5d7e1a4336b306f95cdc62e93053bdc599e9bbe9f6fa4a4e2d4aa79d3fa"
+      },
+      "epub": {
+        "filename": "la-vendetta-del-cane.epub",
+        "bytes": 921518,
+        "sha256": "ebd8d590536732046dc3f67bac542199b23b044cfebe4d50f1117404fd506b83"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/la-vendetta-del-cane/",
+    "language": "it",
+    "description": "La vendetta del cane · Luigi Pirandello",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "perdizione",
+    "title": "Perdizione",
+    "author": "Matilde Serao",
+    "collection": "Contos",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "perdizione.pdf",
+        "bytes": 937624,
+        "sha256": "cde7f843661d12180b94bb065891a3783f87ce6c7d2a1f76683651b900eb78bb"
+      },
+      "epub": {
+        "filename": "perdizione.epub",
+        "bytes": 803168,
+        "sha256": "8a88f37f16ad028e4f55e4d30ac6377d73b6e8be8a1aae9815e3037a5c0b80bb"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/perdizione/",
+    "language": "it",
+    "description": "Perdizione · Matilde Serao",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "gli-spostati",
+    "title": "Gli spostati",
+    "author": "Matilde Serao",
+    "collection": "Contos",
+    "pdfPages": 7,
+    "downloads": {
+      "pdf": {
+        "filename": "gli-spostati.pdf",
+        "bytes": 856962,
+        "sha256": "cccb97936b85031492b16e35ca0f3ad44f749d80f8efb87ae3ec51786e7eaf8b"
+      },
+      "epub": {
+        "filename": "gli-spostati.epub",
+        "bytes": 722571,
+        "sha256": "a5ba900af95408de9bdec0451813862cbae59689dcf484ec2dfc347482579f6f"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/gli-spostati/",
+    "language": "it",
+    "description": "Gli spostati · Matilde Serao",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "salvazione",
+    "title": "Salvazione",
+    "author": "Matilde Serao",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "salvazione.pdf",
+        "bytes": 755915,
+        "sha256": "c8d2af6d7cdde58e8d70b4f37fda40d770955e57b16e49244fb6e8526e94706d"
+      },
+      "epub": {
+        "filename": "salvazione.epub",
+        "bytes": 620069,
+        "sha256": "e1a0656953ba70628c4e951db35711cf2890141d93bd896c45b4fe14fa82312a"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/salvazione/",
+    "language": "it",
+    "description": "Salvazione · Matilde Serao",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "giuochi",
+    "title": "Giuochi",
+    "author": "Matilde Serao",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "giuochi.pdf",
+        "bytes": 862454,
+        "sha256": "3147c3266f35db337eb73c7150267af9c5bd640e185ecd5aa16155f1608aadac"
+      },
+      "epub": {
+        "filename": "giuochi.epub",
+        "bytes": 724291,
+        "sha256": "c1166b014652d3c317504df38680bd643e94cc681250e915fa8cb416b9772fe5"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/giuochi/",
+    "language": "it",
+    "description": "Giuochi · Matilde Serao",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "nebulose",
+    "title": "Nebulose",
+    "author": "Matilde Serao",
+    "collection": "Contos",
+    "pdfPages": 6,
+    "downloads": {
+      "pdf": {
+        "filename": "nebulose.pdf",
+        "bytes": 761794,
+        "sha256": "ce51a194841d2193bb7e905b6c010dad48cdfce121291ddab0614b00ecabf11a"
+      },
+      "epub": {
+        "filename": "nebulose.epub",
+        "bytes": 629671,
+        "sha256": "84d94904a4ab800a23d450190a2a63758f78015f90a5a37d9c4732947572581f"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/nebulose/",
+    "language": "it",
+    "description": "Nebulose · Matilde Serao",
+    "hosting": "cloudflare"
   }
 ]

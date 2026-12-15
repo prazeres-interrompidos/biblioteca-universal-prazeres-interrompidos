@@ -42,8 +42,10 @@
     if (image.complete && (!card || image.naturalWidth > 0)) apply();
     else image.addEventListener('load', apply, {once:true});
   }
-  const canonical = book => book ? `${canonicalBase}livros/${book.id}/` : (home ? new URL('../', canonicalBase).href : canonicalBase);
-  const readerUrl = book => asset(`livros/${book.id}/${embed ? '?embed=1' : ''}`);
+  const externalAsset = (book, path) => book?.hosting === 'cloudflare' ? new URL(path, 'https://biblioteca-universal-prazeres-interrompidos.pages.dev/classicos/').href : null;
+  const bookAsset = (book, file) => externalAsset(book, `books/${book.id}/${file}`) || asset(`books/${book.id}/${file}`);
+  const canonical = book => book ? (externalAsset(book, `livros/${book.id}/`) || `${canonicalBase}livros/${book.id}/`) : (home ? new URL('../', canonicalBase).href : canonicalBase);
+  const readerUrl = book => { const path = `livros/${book.id}/${embed ? '?embed=1' : ''}`; return externalAsset(book, path) || asset(path); };
   const downloadUrl = (book, type) => (book.releaseBase || releaseBase) + book.downloads[type].filename;
   const size = n => `${(n / 1e6).toFixed(2).replace('.', ',')} MB`;
   let book = null, pageFlip = null, currentPage = 0, pageCount = 0;
@@ -249,7 +251,7 @@
       const start = shown;
       const fragment = document.createElement('template');
       fragment.innerHTML = results.slice(start, start + batchSize).map((b, index) => `<article class="book-card">
-        <a class="cover-link" href="${esc(readerUrl(b))}" aria-label="Ler ${esc(b.title)}, de ${esc(b.author)}"><img src="${asset(`books/${b.id}/thumb.jpg`)}" width="420" height="594" alt="Capa de ${esc(b.title)}" ${start + index >= 4 ? 'loading="lazy"' : 'fetchpriority="high"'}></a>
+        <a class="cover-link" href="${esc(readerUrl(b))}" aria-label="Ler ${esc(b.title)}, de ${esc(b.author)}"><img src="${esc(bookAsset(b,'thumb.jpg'))}" width="420" height="594" alt="Capa de ${esc(b.title)}" ${start + index >= 4 ? 'loading="lazy"' : 'fetchpriority="high"'}></a>
         <div><div class="eyebrow">Coleção ${esc(b.collection)}</div><${heading}><a href="${esc(readerUrl(b))}">${esc(b.title)}</a></${heading}><p class="author">${esc(b.author)}</p>
         ${home ? '' : `<p class="book-description">${catalogDescription(b)}</p>
         <p class="book-facts"><span>${esc(languageText(b, 'Edição em '))}</span><span>${b.pdfPages} páginas em PDF</span><span>Distribuição gratuita</span></p>`}
@@ -317,7 +319,7 @@
     sharedBook = b;
     if (!b) libraryVariant = chooseLibraryVariant();
     $('#share-title').textContent = b ? 'Partilhar este livro' : 'Partilhar Os Nossos Livros';
-    $('#share-preview-image').src = asset(b ? `books/${b.id}/cover.jpg` : `assets/partilha-biblioteca-${libraryVariant}.jpg`);
+    $('#share-preview-image').src = b ? bookAsset(b,'cover.jpg') : asset(`assets/partilha-biblioteca-${libraryVariant}.jpg`);
     $('#share-preview-image').removeAttribute('width');$('#share-preview-image').removeAttribute('height');
     $('#share-preview-image').parentElement.classList.toggle('share-book-preview',Boolean(b));
     $('#share-preview-title').parentElement.hidden=Boolean(b);
