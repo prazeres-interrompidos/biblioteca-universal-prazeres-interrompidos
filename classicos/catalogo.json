@@ -15391,5 +15391,741 @@
     "language": "it",
     "description": "Nebulose · Matilde Serao",
     "hosting": "cloudflare"
+  },
+  {
+    "id": "jane-eyre",
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "collection": "Romances",
+    "pdfPages": 401,
+    "downloads": {
+      "pdf": {
+        "filename": "jane-eyre.pdf",
+        "bytes": 2740949,
+        "sha256": "e7ba8ba95033ee693a92db00b1de51d290d4a2907a4426d30169128afc72e89a"
+      },
+      "epub": {
+        "filename": "jane-eyre.epub",
+        "bytes": 1013820,
+        "sha256": "b038c6edc5535bb2b797a6bd278b44f3eb8ed374d6791d1f392fbb4a84731cc0"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/jane-eyre/",
+    "language": "en",
+    "description": "Jane Eyre · Charlotte Brontë",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "the-war-of-the-worlds",
+    "title": "The War of the Worlds",
+    "author": "H. G. Wells",
+    "collection": "Romances",
+    "pdfPages": 131,
+    "downloads": {
+      "pdf": {
+        "filename": "the-war-of-the-worlds.pdf",
+        "bytes": 1244476,
+        "sha256": "3abb1d65bebd576816d951a15b3ede3cd5e1f129bb8e9fdca6e583e6c1faf40f"
+      },
+      "epub": {
+        "filename": "the-war-of-the-worlds.epub",
+        "bytes": 644277,
+        "sha256": "cb2928bfb0f19b9f8fee5a5f4042ff8405f42d276da672fad65606199fa42908"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-war-of-the-worlds/",
+    "language": "en",
+    "description": "The War of the Worlds · H. G. Wells",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "great-expectations",
+    "title": "Great Expectations",
+    "author": "Charles Dickens",
+    "collection": "Romances",
+    "pdfPages": 402,
+    "downloads": {
+      "pdf": {
+        "filename": "great-expectations.pdf",
+        "bytes": 2733836,
+        "sha256": "4e25e2568e8cdfb9a22231c609c92570767dc4eca94ce59c94b644c6fcf8eb33"
+      },
+      "epub": {
+        "filename": "great-expectations.epub",
+        "bytes": 1052762,
+        "sha256": "ea7b1805578ab40a4bba7d2dcf4d19c307ea8d0f5e7fad2db59ee615898fc385"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/great-expectations/",
+    "language": "en",
+    "description": "Great Expectations · Charles Dickens",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "the-picture-of-dorian-gray",
+    "title": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "collection": "Romances",
+    "pdfPages": 167,
+    "downloads": {
+      "pdf": {
+        "filename": "the-picture-of-dorian-gray.pdf",
+        "bytes": 1442121,
+        "sha256": "9b2f4a605ce453655a484fad143c418b3bfbc0dd3af9018576e0e7fa7169b9a5"
+      },
+      "epub": {
+        "filename": "the-picture-of-dorian-gray.epub",
+        "bytes": 682048,
+        "sha256": "625148567e136a6238ea32037e6136daee631c488fe59a3ce1344f835396e164"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-picture-of-dorian-gray/",
+    "language": "en",
+    "description": "The Picture of Dorian Gray · Oscar Wilde",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "the-awakening",
+    "title": "The Awakening",
+    "author": "Kate Chopin",
+    "collection": "Romances",
+    "pdfPages": 126,
+    "downloads": {
+      "pdf": {
+        "filename": "the-awakening.pdf",
+        "bytes": 1165506,
+        "sha256": "ab0eab32e463a5d0bff7a3db0e59106506408c204c36a2bf310d34fedd6e9111"
+      },
+      "epub": {
+        "filename": "the-awakening.epub",
+        "bytes": 653959,
+        "sha256": "2569e74dc79a58c8468cf1e7d0dbd77e042600c9a4c4fdb8200e04680ede1587"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-awakening/",
+    "language": "en",
+    "description": "The Awakening · Kate Chopin",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "wuthering-heights",
+    "title": "Wuthering Heights",
+    "author": "Emily Brontë",
+    "collection": "Romances",
+    "pdfPages": 240,
+    "downloads": {
+      "pdf": {
+        "filename": "wuthering-heights.pdf",
+        "bytes": 1920148,
+        "sha256": "c14ff352ba3998011eac0472003e1c207be3c9596f215418a463e0c6338caea7"
+      },
+      "epub": {
+        "filename": "wuthering-heights.epub",
+        "bytes": 811332,
+        "sha256": "1890dda96656ea8381234ada6b97620eb4ae4dcef18cb4b8da7fc273fd58ce7e"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/wuthering-heights/",
+    "language": "en",
+    "description": "Wuthering Heights · Emily Brontë",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "the-enchanted-april",
+    "title": "The Enchanted April",
+    "author": "Elizabeth von Arnim",
+    "collection": "Romances",
+    "pdfPages": 171,
+    "downloads": {
+      "pdf": {
+        "filename": "the-enchanted-april.pdf",
+        "bytes": 1601685,
+        "sha256": "a06f48b626a1476ed4f90f123727a4f523a10fba452fcf8ff9bfc1faf2939a9d"
+      },
+      "epub": {
+        "filename": "the-enchanted-april.epub",
+        "bytes": 831304,
+        "sha256": "8672b48f9da48491f596eb101e6e93a2e098cd583842be711cf6e1451f31748b"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-enchanted-april/",
+    "language": "en",
+    "description": "The Enchanted April · Elizabeth von Arnim",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "the-adventures-of-tom-sawyer",
+    "title": "The Adventures of Tom Sawyer",
+    "author": "Mark Twain",
+    "collection": "Romances",
+    "pdfPages": 177,
+    "downloads": {
+      "pdf": {
+        "filename": "the-adventures-of-tom-sawyer.pdf",
+        "bytes": 1459842,
+        "sha256": "cb5d254787f21f32c55a670f0eb394f2d79f1b8c9d24f773413fe44a62e40cdb"
+      },
+      "epub": {
+        "filename": "the-adventures-of-tom-sawyer.epub",
+        "bytes": 776888,
+        "sha256": "d81bea373e3648d20381d0d79f77f032e653fa7c3894d66111476b5cc3e02739"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-adventures-of-tom-sawyer/",
+    "language": "en",
+    "description": "The Adventures of Tom Sawyer · Mark Twain",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "the-blue-castle",
+    "title": "The Blue Castle",
+    "author": "L. M. Montgomery",
+    "collection": "Romances",
+    "pdfPages": 172,
+    "downloads": {
+      "pdf": {
+        "filename": "the-blue-castle.pdf",
+        "bytes": 1467077,
+        "sha256": "b423b62934a459e06a20d13dc1a6e8b51c694b73d3bc7c2d96e4d37edecaca73"
+      },
+      "epub": {
+        "filename": "the-blue-castle.epub",
+        "bytes": 763387,
+        "sha256": "0a914d979653590b1530157f998d03bd003306b3521ef3d7b7d7ba82ebf80f2a"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-blue-castle/",
+    "language": "en",
+    "description": "The Blue Castle · L. M. Montgomery",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "the-tenant-of-wildfell-hall",
+    "title": "The Tenant of Wildfell Hall",
+    "author": "Anne Brontë",
+    "collection": "Romances",
+    "pdfPages": 356,
+    "downloads": {
+      "pdf": {
+        "filename": "the-tenant-of-wildfell-hall.pdf",
+        "bytes": 2565507,
+        "sha256": "badec39cc6a5eb47481535d358bc0658b178c72ba833ebe010b3a9228a4a8d51"
+      },
+      "epub": {
+        "filename": "the-tenant-of-wildfell-hall.epub",
+        "bytes": 1019870,
+        "sha256": "75c736fa09ebd1779f47dd258c342391fd470e2eaf3de82dba64f1f7048361cd"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-tenant-of-wildfell-hall/",
+    "language": "en",
+    "description": "The Tenant of Wildfell Hall · Anne Brontë",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "l-ducation-sentimentale",
+    "title": "L’Éducation sentimentale",
+    "author": "Gustave Flaubert",
+    "collection": "Romances",
+    "pdfPages": 375,
+    "downloads": {
+      "pdf": {
+        "filename": "l-ducation-sentimentale.pdf",
+        "bytes": 2518253,
+        "sha256": "0205051d95c1cdfb7086e956fee928e9df20c21cb6a760000f0840c537c7cdcd"
+      },
+      "epub": {
+        "filename": "l-ducation-sentimentale.epub",
+        "bytes": 1034873,
+        "sha256": "46a9d527b6cef778ca99b7c8fc002479860a806eed828002a9ae8d60503e2262"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/l-ducation-sentimentale/",
+    "language": "fr",
+    "description": "L’Éducation sentimentale · Gustave Flaubert",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "adventures-of-huckleberry-finn",
+    "title": "Adventures of Huckleberry Finn",
+    "author": "Mark Twain",
+    "collection": "Romances",
+    "pdfPages": 237,
+    "downloads": {
+      "pdf": {
+        "filename": "adventures-of-huckleberry-finn.pdf",
+        "bytes": 1710954,
+        "sha256": "08422c5d640a5286426b728ece53a22e452a34fbc3108bde72b99520c1fe710d"
+      },
+      "epub": {
+        "filename": "adventures-of-huckleberry-finn.epub",
+        "bytes": 725065,
+        "sha256": "3c2d1e545703113af3cb91e7e1cf78259e0027e54a2fc1947970e512a3ff8f7d"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/adventures-of-huckleberry-finn/",
+    "language": "en",
+    "description": "Adventures of Huckleberry Finn · Mark Twain",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "history-of-tom-jones-a-foundling",
+    "title": "History of Tom Jones, a Foundling",
+    "author": "Henry Fielding",
+    "collection": "Romances",
+    "pdfPages": 733,
+    "downloads": {
+      "pdf": {
+        "filename": "history-of-tom-jones-a-foundling.pdf",
+        "bytes": 4696111,
+        "sha256": "16e9f97a6a1dd7427135adbf03a80250be16a07af53ced9c2914c6707084f938"
+      },
+      "epub": {
+        "filename": "history-of-tom-jones-a-foundling.epub",
+        "bytes": 1473114,
+        "sha256": "ab2e4985f738886212c14163906f291112b832522dd1fbc773db3bd11eb267c1"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/history-of-tom-jones-a-foundling/",
+    "language": "en",
+    "description": "History of Tom Jones, a Foundling · Henry Fielding",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "the-moonstone",
+    "title": "The Moonstone",
+    "author": "Wilkie Collins",
+    "collection": "Romances",
+    "pdfPages": 408,
+    "downloads": {
+      "pdf": {
+        "filename": "the-moonstone.pdf",
+        "bytes": 2725529,
+        "sha256": "43a2463730037073df411110a3b120889aeae79253e8a885a77d95e67a185c48"
+      },
+      "epub": {
+        "filename": "the-moonstone.epub",
+        "bytes": 878128,
+        "sha256": "18b790f960ea5ab4d612113ad64bd9c1366500b77bd8e97902e3a127eeab6a5c"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-moonstone/",
+    "language": "en",
+    "description": "The Moonstone · Wilkie Collins",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "tess-of-the-d-urbervilles",
+    "title": "Tess of the d’Urbervilles",
+    "author": "Thomas Hardy",
+    "collection": "Romances",
+    "pdfPages": 351,
+    "downloads": {
+      "pdf": {
+        "filename": "tess-of-the-d-urbervilles.pdf",
+        "bytes": 2527838,
+        "sha256": "bb6bf305c9328c8dd5b3b310cf6a08f449648620c62d4b306e09c530b726aed7"
+      },
+      "epub": {
+        "filename": "tess-of-the-d-urbervilles.epub",
+        "bytes": 1104511,
+        "sha256": "90301f66f1603bcac5d4f1daf8df5adcef04941835f0946622f67b3b6398dc29"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/tess-of-the-d-urbervilles/",
+    "language": "en",
+    "description": "Tess of the d’Urbervilles · Thomas Hardy",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "le-comte-de-monte-cristo",
+    "title": "Le Comte de Monte-Cristo",
+    "author": "Alexandre Dumas (colab. Auguste Maquet, 1888)",
+    "collection": "Romances",
+    "pdfPages": 1284,
+    "downloads": {
+      "pdf": {
+        "filename": "le-comte-de-monte-cristo.pdf",
+        "bytes": 6470994,
+        "sha256": "c52e506a1f4d4c9a85c4fe4ce714c713dd232d07523ff5647829d4076818a8db"
+      },
+      "epub": {
+        "filename": "le-comte-de-monte-cristo.epub",
+        "bytes": 1918023,
+        "sha256": "192bf52654dc5a106b9b662a7c7c9cbe2aff6b1605eee7d281290133de148580"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/le-comte-de-monte-cristo/",
+    "language": "fr",
+    "description": "Le Comte de Monte-Cristo · Alexandre Dumas (colab. Auguste Maquet, 1888)",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "les-mis-rables",
+    "title": "Les Misérables",
+    "author": "Victor Hugo",
+    "collection": "Romances",
+    "pdfPages": 1216,
+    "downloads": {
+      "pdf": {
+        "filename": "les-mis-rables.pdf",
+        "bytes": 7170186,
+        "sha256": "2898837c2db0269bdffcbbed046f1095285fac6a151d08d3a768e83edf195816"
+      },
+      "epub": {
+        "filename": "les-mis-rables.epub",
+        "bytes": 2041258,
+        "sha256": "b3934ca57cb77e3b07551789d64056925e7c7c6217318de6421cb6d14e6607d0"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/les-mis-rables/",
+    "language": "fr",
+    "description": "Les Misérables · Victor Hugo",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "dracula",
+    "title": "Dracula",
+    "author": "Bram Stoker",
+    "collection": "Romances",
+    "pdfPages": 286,
+    "downloads": {
+      "pdf": {
+        "filename": "dracula.pdf",
+        "bytes": 2256075,
+        "sha256": "9532f24a1481781bee3d412bcc23afe3e9c1806223eedff606c8c540dc922bd5"
+      },
+      "epub": {
+        "filename": "dracula.epub",
+        "bytes": 800394,
+        "sha256": "3c567679c9b09758c6d862c25312289a85cb5cba410722ca7cab6404f4744863"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/dracula/",
+    "language": "en",
+    "description": "Dracula · Bram Stoker",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "middlemarch",
+    "title": "Middlemarch",
+    "author": "George Eliot",
+    "collection": "Romances",
+    "pdfPages": 657,
+    "downloads": {
+      "pdf": {
+        "filename": "middlemarch.pdf",
+        "bytes": 4246798,
+        "sha256": "4af74728e86f4acab1ea3c75885ee4bca36ca78fe7e92696f7ffab42083a0ede"
+      },
+      "epub": {
+        "filename": "middlemarch.epub",
+        "bytes": 1274167,
+        "sha256": "03eecba2e9e3383ab61f7263b317a99ed240b4a71b8f8020ffdff5dc7e8e5c7a"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/middlemarch/",
+    "language": "en",
+    "description": "Middlemarch · George Eliot",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "le-p-re-goriot",
+    "title": "Le Père Goriot",
+    "author": "Honoré de Balzac",
+    "collection": "Romances",
+    "pdfPages": 184,
+    "downloads": {
+      "pdf": {
+        "filename": "le-p-re-goriot.pdf",
+        "bytes": 1819760,
+        "sha256": "ea5201dd011e4d3043c7561cbad44b4029cd06db498dff9ffe89b883f1a09c93"
+      },
+      "epub": {
+        "filename": "le-p-re-goriot.epub",
+        "bytes": 879686,
+        "sha256": "16be1b63fa01c02a798723055cf909743b75ff6ce73623b115e5d966899848d8"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/le-p-re-goriot/",
+    "language": "fr",
+    "description": "Le Père Goriot · Honoré de Balzac",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "a-tale-of-two-cities",
+    "title": "A Tale of Two Cities",
+    "author": "Charles Dickens",
+    "collection": "Romances",
+    "pdfPages": 321,
+    "downloads": {
+      "pdf": {
+        "filename": "a-tale-of-two-cities.pdf",
+        "bytes": 2192620,
+        "sha256": "59312054d5f3d95f47887af9a8515cf5f90ce7196e33073230455bc962e0a5b0"
+      },
+      "epub": {
+        "filename": "a-tale-of-two-cities.epub",
+        "bytes": 908297,
+        "sha256": "9166aa2859cd9ceaad2137e2d30783a9d5a4af96cfb050f024453529a2c7e014"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-tale-of-two-cities/",
+    "language": "en",
+    "description": "A Tale of Two Cities · Charles Dickens",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "le-rouge-et-le-noir",
+    "title": "Le Rouge et le Noir",
+    "author": "Stendhal",
+    "collection": "Romances",
+    "pdfPages": 410,
+    "downloads": {
+      "pdf": {
+        "filename": "le-rouge-et-le-noir.pdf",
+        "bytes": 2849992,
+        "sha256": "76589ee14db101314026fedbbbd2a1b4fb478947cab0f96250bbac6db11bb080"
+      },
+      "epub": {
+        "filename": "le-rouge-et-le-noir.epub",
+        "bytes": 1146665,
+        "sha256": "8b0f7589f14e1259ef6ad9545ee9383759d00e22f063d6cebabd58580deea453"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/le-rouge-et-le-noir/",
+    "language": "fr",
+    "description": "Le Rouge et le Noir · Stendhal",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "the-scarlet-letter",
+    "title": "The Scarlet Letter",
+    "author": "Nathaniel Hawthorne",
+    "collection": "Romances",
+    "pdfPages": 162,
+    "downloads": {
+      "pdf": {
+        "filename": "the-scarlet-letter.pdf",
+        "bytes": 1603705,
+        "sha256": "049489b0c2b81239cfc498ad0ce6f5ce529628ac89c95cf40fc33cb32ffdb36c"
+      },
+      "epub": {
+        "filename": "the-scarlet-letter.epub",
+        "bytes": 785647,
+        "sha256": "1e38e518d4dee667cf8d6ee57804ed4743038dd221aac5a50bccdf34d6e8e6b0"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-scarlet-letter/",
+    "language": "en",
+    "description": "The Scarlet Letter · Nathaniel Hawthorne",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "moby-dick",
+    "title": "Moby-Dick",
+    "author": "Herman Melville",
+    "collection": "Romances",
+    "pdfPages": 457,
+    "downloads": {
+      "pdf": {
+        "filename": "moby-dick.pdf",
+        "bytes": 3141028,
+        "sha256": "dd7e43dbbc2a946fba2d7a7487a524e9dfeb4da80744cdd4221bbf21e98afb5b"
+      },
+      "epub": {
+        "filename": "moby-dick.epub",
+        "bytes": 1121911,
+        "sha256": "3a46a337627895ca5557ea7d1a6833076edd27eb23bbf59a6c394106c6dacb0e"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/moby-dick/",
+    "language": "en",
+    "description": "Moby-Dick · Herman Melville",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "madame-bovary",
+    "title": "Madame Bovary",
+    "author": "Gustave Flaubert",
+    "collection": "Romances",
+    "pdfPages": 281,
+    "downloads": {
+      "pdf": {
+        "filename": "madame-bovary.pdf",
+        "bytes": 2034406,
+        "sha256": "8294a2bab411995ec7f2b02594ce729aff03430a478d0b068bcf1de084cb1f6d"
+      },
+      "epub": {
+        "filename": "madame-bovary.epub",
+        "bytes": 890288,
+        "sha256": "3b462bd0716c2231554ea728fb3ee28a6de80276729d29e0f75c4f3e4296f907"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/madame-bovary/",
+    "language": "fr",
+    "description": "Madame Bovary · Gustave Flaubert",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "pride-and-prejudice",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "collection": "Romances",
+    "pdfPages": 280,
+    "downloads": {
+      "pdf": {
+        "filename": "pride-and-prejudice.pdf",
+        "bytes": 2046295,
+        "sha256": "ad156b94887e775c54471135ac5e4b5fea05f5b89fa9c3322d8b053067e9d020"
+      },
+      "epub": {
+        "filename": "pride-and-prejudice.epub",
+        "bytes": 873121,
+        "sha256": "7cb4e36cdc9bbec80021900f5578f94bc389d9806bfb119544c0ca58df1a986d"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/pride-and-prejudice/",
+    "language": "en",
+    "description": "Pride and Prejudice · Jane Austen",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "les-trois-mousquetaires",
+    "title": "Les Trois Mousquetaires",
+    "author": "Alexandre Dumas (colab. Auguste Maquet, 1888)",
+    "collection": "Romances",
+    "pdfPages": 623,
+    "downloads": {
+      "pdf": {
+        "filename": "les-trois-mousquetaires.pdf",
+        "bytes": 3524620,
+        "sha256": "170d5bd251993c363c9130bd4e73a8a005a116dfc502a9fc9ed4d5bbdb9f7d9a"
+      },
+      "epub": {
+        "filename": "les-trois-mousquetaires.epub",
+        "bytes": 1344958,
+        "sha256": "2aed912747d35b009439910740c7b6d91b83f58f270b82b41b5d61d0ec408bab"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/les-trois-mousquetaires/",
+    "language": "fr",
+    "description": "Les Trois Mousquetaires · Alexandre Dumas (colab. Auguste Maquet, 1888)",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "frankenstein",
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "collection": "Romances",
+    "pdfPages": 150,
+    "downloads": {
+      "pdf": {
+        "filename": "frankenstein.pdf",
+        "bytes": 1494354,
+        "sha256": "be0dae568f8ecd4bbb8bf98cc96de1f8e4c502e7278180c7d1ecb610fa0f5452"
+      },
+      "epub": {
+        "filename": "frankenstein.epub",
+        "bytes": 764197,
+        "sha256": "25541bda5e4fbf39970a8011dc9105d4d21732e0a7ef3d2ddfa5c5d69016a9f4"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/frankenstein/",
+    "language": "en",
+    "description": "Frankenstein · Mary Shelley",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "la-chartreuse-de-parme",
+    "title": "La Chartreuse de Parme",
+    "author": "Stendhal",
+    "collection": "Romances",
+    "pdfPages": 355,
+    "downloads": {
+      "pdf": {
+        "filename": "la-chartreuse-de-parme.pdf",
+        "bytes": 2810117,
+        "sha256": "0626b3ea0b57fe49427b9d5f01d84b68f08869d1e72f56145c6d4eaa42eb137f"
+      },
+      "epub": {
+        "filename": "la-chartreuse-de-parme.epub",
+        "bytes": 1062321,
+        "sha256": "168e26665b369650bb63c01df7eb1ea181a5828083fe842eb229ed2c3c3595a1"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/la-chartreuse-de-parme/",
+    "language": "fr",
+    "description": "La Chartreuse de Parme · Stendhal",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "the-age-of-innocence",
+    "title": "The Age of Innocence",
+    "author": "Edith Wharton",
+    "collection": "Romances",
+    "pdfPages": 230,
+    "downloads": {
+      "pdf": {
+        "filename": "the-age-of-innocence.pdf",
+        "bytes": 1886445,
+        "sha256": "9dd2ec08b7fbe125182bc9bf21b8c62c1d23a86c056de4d2c5565d32ed264621"
+      },
+      "epub": {
+        "filename": "the-age-of-innocence.epub",
+        "bytes": 870737,
+        "sha256": "2f10bde91a69882c2223ebba9c006cdae1d8a4a142854bdfc31285156a80a855"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-age-of-innocence/",
+    "language": "en",
+    "description": "The Age of Innocence · Edith Wharton",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "the-house-of-mirth",
+    "title": "The House of Mirth",
+    "author": "Edith Wharton",
+    "collection": "Romances",
+    "pdfPages": 257,
+    "downloads": {
+      "pdf": {
+        "filename": "the-house-of-mirth.pdf",
+        "bytes": 2081078,
+        "sha256": "992e0b17d764e83dde311eb02962fc24be5747a49de76ceb32d6c6ebe01dff8d"
+      },
+      "epub": {
+        "filename": "the-house-of-mirth.epub",
+        "bytes": 833593,
+        "sha256": "97ba1639daaf77cdd8b033c1c8a2492f32688a7467e293fac706591eb18e934e"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-house-of-mirth/",
+    "language": "en",
+    "description": "The House of Mirth · Edith Wharton",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "notre-dame-de-paris",
+    "title": "Notre-Dame de Paris",
+    "author": "Victor Hugo",
+    "collection": "Romances",
+    "pdfPages": 384,
+    "downloads": {
+      "pdf": {
+        "filename": "notre-dame-de-paris.pdf",
+        "bytes": 2806033,
+        "sha256": "4133033030187aa90869ad55c817d2efb9deb2b2a2c818e475d7211607010668"
+      },
+      "epub": {
+        "filename": "notre-dame-de-paris.epub",
+        "bytes": 1051420,
+        "sha256": "48d432ccf33db55ceea782189612cb3a1145d0e790653bd827cc357763888d31"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/notre-dame-de-paris/",
+    "language": "fr",
+    "description": "Notre-Dame de Paris · Victor Hugo",
+    "hosting": "cloudflare"
   }
 ]
