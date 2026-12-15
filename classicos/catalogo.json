@@ -12991,5 +12991,1255 @@
     },
     "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-en-lote-404-453/",
     "description": "The Treasure of Franchard, de Robert Louis Stevenson. The Merry Men, and Other Tales and Fables."
+  },
+  {
+    "id": "a-guerra",
+    "title": "A guerra",
+    "author": "Alberto Braga",
+    "originalTitle": "A guerra",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "A guerra, de Alberto Braga.",
+    "downloads": {
+      "pdf": {
+        "filename": "a-guerra.pdf",
+        "bytes": 924907,
+        "sha256": "640c708a0e9e393e73de5cd13e29e5a5bdd71c9ccf7fa8261c79a8297e297c34",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-guerra.pdf"
+      },
+      "epub": {
+        "filename": "a-guerra.epub",
+        "bytes": 789744,
+        "sha256": "131fa71dfa865d2ddb451387effdef791e732fc5eecab02f9fa9645e2076fae4",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-guerra.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 9
+  },
+  {
+    "id": "a-volta-das-andorinhas",
+    "title": "A volta das andorinhas",
+    "author": "Alberto Braga",
+    "originalTitle": "A volta das andorinhas",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "A volta das andorinhas, de Alberto Braga.",
+    "downloads": {
+      "pdf": {
+        "filename": "a-volta-das-andorinhas.pdf",
+        "bytes": 849480,
+        "sha256": "0be0f9462141e7a896e853c90723aff32ab77e30f8c259235b85cb20919ff543",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-volta-das-andorinhas.pdf"
+      },
+      "epub": {
+        "filename": "a-volta-das-andorinhas.epub",
+        "bytes": 714271,
+        "sha256": "1ab353dfbc44b12ce6a58884aac5bc3faf93cdc8fba9c752e57dead9b90f51f8",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-volta-das-andorinhas.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 9
+  },
+  {
+    "id": "a-sesta-do-avo",
+    "title": "A sésta do avô",
+    "author": "Alberto Braga",
+    "originalTitle": "A sésta do avô",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "A sésta do avô, de Alberto Braga.",
+    "downloads": {
+      "pdf": {
+        "filename": "a-sesta-do-avo.pdf",
+        "bytes": 813508,
+        "sha256": "f25d53876fe20bf4af47c4ed3eb7f4eb8e066006d6a50e427ff6a55149e43597",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-sesta-do-avo.pdf"
+      },
+      "epub": {
+        "filename": "a-sesta-do-avo.epub",
+        "bytes": 680594,
+        "sha256": "df8ad7c792067cd882fb7f7b4f058827a28962e1e5767be52cfe42886befda45",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-sesta-do-avo.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 7
+  },
+  {
+    "id": "o-gallo-preto",
+    "title": "O gallo preto",
+    "author": "Alberto Braga",
+    "originalTitle": "O gallo preto",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "O gallo preto, de Alberto Braga.",
+    "downloads": {
+      "pdf": {
+        "filename": "o-gallo-preto.pdf",
+        "bytes": 917860,
+        "sha256": "c56e2f8834715dc906fe4152e58fee5e10e63ca523addfa57d054f4116d73383",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-gallo-preto.pdf"
+      },
+      "epub": {
+        "filename": "o-gallo-preto.epub",
+        "bytes": 780651,
+        "sha256": "66a53de5d5e4d3352d4a99cce129315fd84ad4024e91d2268dd9c67171a340ef",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-gallo-preto.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 11
+  },
+  {
+    "id": "a-senhora-angelica",
+    "title": "A senhora Angelica",
+    "author": "Ana de Castro Osório",
+    "originalTitle": "A senhora Angelica",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "A senhora Angelica, de Ana de Castro Osório.",
+    "downloads": {
+      "pdf": {
+        "filename": "a-senhora-angelica.pdf",
+        "bytes": 740998,
+        "sha256": "82755552de2549ce9265a34dab34da169c6104e7b26936a0b1568bcd64b6810c",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-senhora-angelica.pdf"
+      },
+      "epub": {
+        "filename": "a-senhora-angelica.epub",
+        "bytes": 605576,
+        "sha256": "8400f9fe7e1b92b196ce47e9e666e4f528b2104e3445a30952d14bd3aaad6226",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-senhora-angelica.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 8
+  },
+  {
+    "id": "cumulo",
+    "title": "Cúmulo",
+    "author": "Ana de Castro Osório",
+    "originalTitle": "Cúmulo",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "Cúmulo, de Ana de Castro Osório.",
+    "downloads": {
+      "pdf": {
+        "filename": "cumulo.pdf",
+        "bytes": 782418,
+        "sha256": "157802a14af19addb4801f0bd15ce8c0db2256c4da72cc5be5a57a2726ac4a68",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/cumulo.pdf"
+      },
+      "epub": {
+        "filename": "cumulo.epub",
+        "bytes": 691656,
+        "sha256": "8434822b7111d5ee88bbc7a331cbe270e609841c9f56785d354cd4483e100592",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/cumulo.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 5
+  },
+  {
+    "id": "entardecer",
+    "title": "Entardecer",
+    "author": "Ana de Castro Osório",
+    "originalTitle": "Entardecer",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "Entardecer, de Ana de Castro Osório.",
+    "downloads": {
+      "pdf": {
+        "filename": "entardecer.pdf",
+        "bytes": 829914,
+        "sha256": "53e229a735b0aafa7d5360ac32d406d133d0e0fe72024307c9372a17fa1dff03",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/entardecer.pdf"
+      },
+      "epub": {
+        "filename": "entardecer.epub",
+        "bytes": 699529,
+        "sha256": "ea6eccd0f05ef3c0674d163307faf32cd30e6ecc8373adc75c4edb3c454b27e6",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/entardecer.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 5
+  },
+  {
+    "id": "o-paquete",
+    "title": "O paquete",
+    "author": "D. João da Câmara",
+    "originalTitle": "O paquete",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "O paquete, de D. João da Câmara.",
+    "downloads": {
+      "pdf": {
+        "filename": "o-paquete.pdf",
+        "bytes": 897400,
+        "sha256": "a67b1172668de2a956e9b66661df4173d0af8a039f5f652e8d892840a85ab084",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-paquete.pdf"
+      },
+      "epub": {
+        "filename": "o-paquete.epub",
+        "bytes": 759951,
+        "sha256": "e495e2cc4379481f9c028dcfda0763f5eead3a42c4771a79f80074f10abb48a8",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-paquete.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 11
+  },
+  {
+    "id": "o-primeiro-sorriso",
+    "title": "O primeiro sorriso",
+    "author": "D. João da Câmara",
+    "originalTitle": "O primeiro sorriso",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "O primeiro sorriso, de D. João da Câmara.",
+    "downloads": {
+      "pdf": {
+        "filename": "o-primeiro-sorriso.pdf",
+        "bytes": 642507,
+        "sha256": "d66ce5768c809e83a220aabf834c246b7622d4ab3204eac28f61f8d9bf64826a",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-primeiro-sorriso.pdf"
+      },
+      "epub": {
+        "filename": "o-primeiro-sorriso.epub",
+        "bytes": 505893,
+        "sha256": "10d39ab11339ee064898360d40661d2d6dabba07cff2498957e241a3c918dc99",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-primeiro-sorriso.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 10
+  },
+  {
+    "id": "a-burrinha-branca",
+    "title": "A burrinha branca",
+    "author": "D. João da Câmara",
+    "originalTitle": "A burrinha branca",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "A burrinha branca, de D. João da Câmara.",
+    "downloads": {
+      "pdf": {
+        "filename": "a-burrinha-branca.pdf",
+        "bytes": 776749,
+        "sha256": "4a591b023643500dafaa628c58bb3c5c113749b384095260c95e08dc740d9158",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-burrinha-branca.pdf"
+      },
+      "epub": {
+        "filename": "a-burrinha-branca.epub",
+        "bytes": 641071,
+        "sha256": "6f0d88301ea886bf34927967b247745382997c3bc1d309c73d500583ccde923c",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-burrinha-branca.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 9
+  },
+  {
+    "id": "o-precoce",
+    "title": "O precoce",
+    "author": "António Patrício",
+    "originalTitle": "O precoce",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "O precoce, de António Patrício.",
+    "downloads": {
+      "pdf": {
+        "filename": "o-precoce.pdf",
+        "bytes": 604445,
+        "sha256": "09e2e66d62e9b7dd04ea3585e0d563cb8ce2d8daa39eb4a24a108a626f17666e",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-precoce.pdf"
+      },
+      "epub": {
+        "filename": "o-precoce.epub",
+        "bytes": 456193,
+        "sha256": "74caff0a2474903b279d7ed0e84b2d83d993da7a516a79f9f1b14b912c4df1b9",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-precoce.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 16
+  },
+  {
+    "id": "o-homem-das-fontes",
+    "title": "O homem das fontes",
+    "author": "António Patrício",
+    "originalTitle": "O homem das fontes",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "O homem das fontes, de António Patrício.",
+    "downloads": {
+      "pdf": {
+        "filename": "o-homem-das-fontes.pdf",
+        "bytes": 796754,
+        "sha256": "1b7087b386ae953d1ebb6233f02543ecdcfcaa4494d2f98c5165319d7438831b",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-homem-das-fontes.pdf"
+      },
+      "epub": {
+        "filename": "o-homem-das-fontes.epub",
+        "bytes": 639517,
+        "sha256": "897a73b1ecbc53eca16d1379f182be5a18139f2a49f3c5f7c33c0dd126d6be89",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-homem-das-fontes.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 21
+  },
+  {
+    "id": "suze",
+    "title": "Suze",
+    "author": "António Patrício",
+    "originalTitle": "Suze",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "Suze, de António Patrício.",
+    "downloads": {
+      "pdf": {
+        "filename": "suze.pdf",
+        "bytes": 631172,
+        "sha256": "51c841204255f50803acdf6da7a25a9331b593779535303ee0ad54703956efdb",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/suze.pdf"
+      },
+      "epub": {
+        "filename": "suze.epub",
+        "bytes": 478698,
+        "sha256": "02158e32fce059b1c0647d5cb5ac664c1268911f6198383e5b65a5d70f3265a4",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/suze.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 20
+  },
+  {
+    "id": "dois-caturras",
+    "title": "Dois caturras",
+    "author": "Bento Moreno",
+    "originalTitle": "Dois caturras",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "Dois caturras, de Bento Moreno.",
+    "downloads": {
+      "pdf": {
+        "filename": "dois-caturras.pdf",
+        "bytes": 820806,
+        "sha256": "d4295a6f55116f059e4caa64e781139f46b662c70c038cbe1847535974860478",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/dois-caturras.pdf"
+      },
+      "epub": {
+        "filename": "dois-caturras.epub",
+        "bytes": 678163,
+        "sha256": "f2a7713a9cd0883b9f61926bf7f34dc1c5e3a0d8112906cc7ddf00d620dc2bfe",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/dois-caturras.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 14
+  },
+  {
+    "id": "a-postura-dos-ovos",
+    "title": "A postura dos ovos",
+    "author": "Bento Moreno",
+    "originalTitle": "A postura dos ovos",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "A postura dos ovos, de Bento Moreno.",
+    "downloads": {
+      "pdf": {
+        "filename": "a-postura-dos-ovos.pdf",
+        "bytes": 657628,
+        "sha256": "4bd6a8c3e4d8e1480d52df1bbbbff7e3760e0f32d91cc05b8fcff35237ff9fca",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-postura-dos-ovos.pdf"
+      },
+      "epub": {
+        "filename": "a-postura-dos-ovos.epub",
+        "bytes": 520401,
+        "sha256": "ae8d21db31747abd79dc3c64e40ff66b65419843b6c48e219937ce065cfdf2d6",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-postura-dos-ovos.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 9
+  },
+  {
+    "id": "a-truta-grande",
+    "title": "A truta grande",
+    "author": "Bento Moreno",
+    "originalTitle": "A truta grande",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "A truta grande, de Bento Moreno.",
+    "downloads": {
+      "pdf": {
+        "filename": "a-truta-grande.pdf",
+        "bytes": 844244,
+        "sha256": "ef57556c913504e6dab314c2cabf175df8174873cbb8326f158116e20c0d1291",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-truta-grande.pdf"
+      },
+      "epub": {
+        "filename": "a-truta-grande.epub",
+        "bytes": 693506,
+        "sha256": "ed29ee8de41ac085bbc70f886400a3853fc3dd8cdb3d4806c27f8f9983dadd06",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-truta-grande.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 19
+  },
+  {
+    "id": "o-fructo-prohibido",
+    "title": "O fructo prohibido",
+    "author": "Rodrigo Paganino",
+    "originalTitle": "O fructo prohibido",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "O fructo prohibido, de Rodrigo Paganino.",
+    "downloads": {
+      "pdf": {
+        "filename": "o-fructo-prohibido.pdf",
+        "bytes": 672582,
+        "sha256": "9fa67beb2e255fbad89b14e5d59f5244bcb1ad6867837cb857d021ac20b02db5",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-fructo-prohibido.pdf"
+      },
+      "epub": {
+        "filename": "o-fructo-prohibido.epub",
+        "bytes": 511409,
+        "sha256": "affc84ce229c64b1902f0b0f2f2987a3c908fa225b79217dc37bca7c6ea1aece",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-fructo-prohibido.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 27
+  },
+  {
+    "id": "como-se-ganha-uma-demanda",
+    "title": "Como se ganha uma demanda",
+    "author": "Rodrigo Paganino",
+    "originalTitle": "Como se ganha uma demanda",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "Como se ganha uma demanda, de Rodrigo Paganino.",
+    "downloads": {
+      "pdf": {
+        "filename": "como-se-ganha-uma-demanda.pdf",
+        "bytes": 821216,
+        "sha256": "e88c481c6e18761d1f6dadbd8beac8e90df92f809a8dfd4938af42bd1ecc70b8",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/como-se-ganha-uma-demanda.pdf"
+      },
+      "epub": {
+        "filename": "como-se-ganha-uma-demanda.epub",
+        "bytes": 663981,
+        "sha256": "bf6143524202c76de689a5e3e11003919974dfa8d9d27ddaba97c7e44fa90c7f",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/como-se-ganha-uma-demanda.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 24
+  },
+  {
+    "id": "o-thomaz-dos-passarinhos",
+    "title": "O Thomaz dos passarinhos",
+    "author": "Rodrigo Paganino",
+    "originalTitle": "O Thomaz dos passarinhos",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "O Thomaz dos passarinhos, de Rodrigo Paganino.",
+    "downloads": {
+      "pdf": {
+        "filename": "o-thomaz-dos-passarinhos.pdf",
+        "bytes": 947738,
+        "sha256": "db7c5af7291ff38330d845872024b750e223d2e5125e732e4e4757aadee1414e",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-thomaz-dos-passarinhos.pdf"
+      },
+      "epub": {
+        "filename": "o-thomaz-dos-passarinhos.epub",
+        "bytes": 825067,
+        "sha256": "f6afa5911d452a48cfb17f7dee4ac7578b9da112240b48f10b9f8d639394b516",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-thomaz-dos-passarinhos.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 30
+  },
+  {
+    "id": "o-casamento-do-veterano",
+    "title": "O casamento do veterano",
+    "author": "Maximiliano de Azevedo",
+    "originalTitle": "O casamento do veterano",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "O casamento do veterano, de Maximiliano de Azevedo.",
+    "downloads": {
+      "pdf": {
+        "filename": "o-casamento-do-veterano.pdf",
+        "bytes": 825919,
+        "sha256": "4c2d9cb62424c268f0ebf4cf402f6ec5f7e2e2ddb035261f042624aad8badafe",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-casamento-do-veterano.pdf"
+      },
+      "epub": {
+        "filename": "o-casamento-do-veterano.epub",
+        "bytes": 628933,
+        "sha256": "d1b150c84ae991495c977906f639331db942537cd003ac76cf30ce185f5e4d08",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-casamento-do-veterano.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 50
+  },
+  {
+    "id": "a-lampreia",
+    "title": "A lampreia",
+    "author": "Maximiliano de Azevedo",
+    "originalTitle": "A lampreia",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "A lampreia, de Maximiliano de Azevedo.",
+    "downloads": {
+      "pdf": {
+        "filename": "a-lampreia.pdf",
+        "bytes": 895185,
+        "sha256": "9dbb0802e2b60d4e79687857a332874821b724ac725e7751d2badc5bd1e87838",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-lampreia.pdf"
+      },
+      "epub": {
+        "filename": "a-lampreia.epub",
+        "bytes": 761174,
+        "sha256": "1e421f7718ef148bede4c50fe256b5dbb2f0cc5112110ff19a7d0c628708797f",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-lampreia.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 8
+  },
+  {
+    "id": "o-aprendiz-de-barbeiro",
+    "title": "O aprendiz de barbeiro",
+    "author": "Maximiliano de Azevedo",
+    "originalTitle": "O aprendiz de barbeiro",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "O aprendiz de barbeiro, de Maximiliano de Azevedo.",
+    "downloads": {
+      "pdf": {
+        "filename": "o-aprendiz-de-barbeiro.pdf",
+        "bytes": 697934,
+        "sha256": "704daea85e047491f610420fa13c4983375525d18f6ad1f90f93ac50d15ad449",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-aprendiz-de-barbeiro.pdf"
+      },
+      "epub": {
+        "filename": "o-aprendiz-de-barbeiro.epub",
+        "bytes": 560964,
+        "sha256": "af1fc3542b420140d94d9378ae7f862ee57bf0a93acbaeafbf277862a53b6a2a",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-aprendiz-de-barbeiro.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 10
+  },
+  {
+    "id": "o-jantar-do-general",
+    "title": "O jantar do general",
+    "author": "Maximiliano de Azevedo",
+    "originalTitle": "O jantar do general",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "O jantar do general, de Maximiliano de Azevedo.",
+    "downloads": {
+      "pdf": {
+        "filename": "o-jantar-do-general.pdf",
+        "bytes": 613345,
+        "sha256": "a90f5b25a0750dc5e628ea46f10bcd3b0e77388218566e249c4e6ff409030a9e",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-jantar-do-general.pdf"
+      },
+      "epub": {
+        "filename": "o-jantar-do-general.epub",
+        "bytes": 476649,
+        "sha256": "f0c113bcccc956b8149aa178d97b1f30dedafb2db88d5c80ba61e85f99c9efae",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-jantar-do-general.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 10
+  },
+  {
+    "id": "a-licenca-do-domingo",
+    "title": "A licença do domingo",
+    "author": "Maximiliano de Azevedo",
+    "originalTitle": "A licença do domingo",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "A licença do domingo, de Maximiliano de Azevedo.",
+    "downloads": {
+      "pdf": {
+        "filename": "a-licenca-do-domingo.pdf",
+        "bytes": 792860,
+        "sha256": "9c8a824a7b073f0a428947ceaec0480002eaf237f822e8f9883a993ac725d060",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-licenca-do-domingo.pdf"
+      },
+      "epub": {
+        "filename": "a-licenca-do-domingo.epub",
+        "bytes": 651352,
+        "sha256": "3a20b5d8a4da8a0acefc480018651f219ae812048908bf921899153bb9dd418e",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-licenca-do-domingo.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 13
+  },
+  {
+    "id": "na-vindima",
+    "title": "Na vindima",
+    "author": "Maximiliano de Azevedo",
+    "originalTitle": "Na vindima",
+    "language": "pt-PT",
+    "collection": "Contos",
+    "description": "Na vindima, de Maximiliano de Azevedo.",
+    "downloads": {
+      "pdf": {
+        "filename": "na-vindima.pdf",
+        "bytes": 853031,
+        "sha256": "081885178a3fc957696021374735681ab6424a334bd3c4386c0421b75f457a9e",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/na-vindima.pdf"
+      },
+      "epub": {
+        "filename": "na-vindima.epub",
+        "bytes": 723708,
+        "sha256": "f19b591f8b7b79b45b0f724365bd3e33ff12e5005bcf5f835efe2e1e7a2ea84f",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/na-vindima.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 4
+  },
+  {
+    "id": "maria-cora",
+    "title": "Maria Cora",
+    "author": "Machado de Assis",
+    "originalTitle": "Maria Cora",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "Maria Cora, de Machado de Assis.",
+    "downloads": {
+      "pdf": {
+        "filename": "maria-cora.pdf",
+        "bytes": 624696,
+        "sha256": "3eda9ad68809d81661d82ddad5db6613535139485835d78b46c81e427934c6a2",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/maria-cora.pdf"
+      },
+      "epub": {
+        "filename": "maria-cora.epub",
+        "bytes": 506101,
+        "sha256": "ba30e82d2b47dce6c51b311052ba4c36490da37c22bc147d0f8dd7569f00647b",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/maria-cora.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 23
+  },
+  {
+    "id": "um-capitao-de-voluntarios",
+    "title": "Um capitão de voluntarios",
+    "author": "Machado de Assis",
+    "originalTitle": "Um capitão de voluntarios",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "Um capitão de voluntarios, de Machado de Assis.",
+    "downloads": {
+      "pdf": {
+        "filename": "um-capitao-de-voluntarios.pdf",
+        "bytes": 676082,
+        "sha256": "d01979c8c62e98119d5bb5da3c79f6d1c23633c49a84e9d478b1c2ac10833716",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/um-capitao-de-voluntarios.pdf"
+      },
+      "epub": {
+        "filename": "um-capitao-de-voluntarios.epub",
+        "bytes": 527420,
+        "sha256": "bce87dea31864ead3b2d70779844cf2f20646019bbc432b1ae535967ef4132fe",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/um-capitao-de-voluntarios.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 17
+  },
+  {
+    "id": "evolucao",
+    "title": "Evolução",
+    "author": "Machado de Assis",
+    "originalTitle": "Evolução",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "Evolução, de Machado de Assis.",
+    "downloads": {
+      "pdf": {
+        "filename": "evolucao.pdf",
+        "bytes": 659958,
+        "sha256": "0bbebfca0e5121e0b4a810a549c69ad93de8dd48b7708a0136389dc5a180e157",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/evolucao.pdf"
+      },
+      "epub": {
+        "filename": "evolucao.epub",
+        "bytes": 522803,
+        "sha256": "161b79d53a2695de29ddbce2d6591a25427411091114f771723d1ea7f9405495",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/evolucao.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 9
+  },
+  {
+    "id": "pylades-e-orestes",
+    "title": "Pylades e Orestes",
+    "author": "Machado de Assis",
+    "originalTitle": "Pylades e Orestes",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "Pylades e Orestes, de Machado de Assis.",
+    "downloads": {
+      "pdf": {
+        "filename": "pylades-e-orestes.pdf",
+        "bytes": 700720,
+        "sha256": "5210f2befe5e5eb495194dc29352d13b1228aa3ba3008abbb2f729ab7973ff14",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/pylades-e-orestes.pdf"
+      },
+      "epub": {
+        "filename": "pylades-e-orestes.epub",
+        "bytes": 557327,
+        "sha256": "f4d86673392b88cb796149cb61539ac53bb307a90eadfa15576098a3f69069c9",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/pylades-e-orestes.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 14
+  },
+  {
+    "id": "o-annel-de-polycrates",
+    "title": "O annel de Polycrates",
+    "author": "Machado de Assis",
+    "originalTitle": "O annel de Polycrates",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "O annel de Polycrates, de Machado de Assis.",
+    "downloads": {
+      "pdf": {
+        "filename": "o-annel-de-polycrates.pdf",
+        "bytes": 716371,
+        "sha256": "eab27f09361baeb0eea28c5608a7548367d8c22878a8651c0699f810f62bc0b6",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-annel-de-polycrates.pdf"
+      },
+      "epub": {
+        "filename": "o-annel-de-polycrates.epub",
+        "bytes": 570311,
+        "sha256": "33c293623c2c08ad47c15973d1227db3bd5e89b520628b02bf1a1b49a423db8a",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-annel-de-polycrates.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 17
+  },
+  {
+    "id": "a-serenissima-republica",
+    "title": "A serenissima republica",
+    "author": "Machado de Assis",
+    "originalTitle": "A serenissima republica",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "A serenissima republica, de Machado de Assis.",
+    "downloads": {
+      "pdf": {
+        "filename": "a-serenissima-republica.pdf",
+        "bytes": 665674,
+        "sha256": "14dcf2623ac42d1e8ab191063b15132cc19af8c589289339939a15d8cc051619",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-serenissima-republica.pdf"
+      },
+      "epub": {
+        "filename": "a-serenissima-republica.epub",
+        "bytes": 524872,
+        "sha256": "02a5fe61423291261123671519d73bd8dc22051d8aca0182d96b061ce77c07c4",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-serenissima-republica.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 11
+  },
+  {
+    "id": "represalias",
+    "title": "Represalias",
+    "author": "João Marques de Carvalho",
+    "originalTitle": "Represalias",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "Represalias, de João Marques de Carvalho.",
+    "downloads": {
+      "pdf": {
+        "filename": "represalias.pdf",
+        "bytes": 849401,
+        "sha256": "42d1a11ba8826f4b59bbdc0b9284bbe3e0ef087f686133b832d4850cdd12252f",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/represalias.pdf"
+      },
+      "epub": {
+        "filename": "represalias.epub",
+        "bytes": 749257,
+        "sha256": "7f1b1bde72576ac2b1bf5f2ae2dc96f4bf94569be6a3146e0673ad15d4462b77",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/represalias.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 12
+  },
+  {
+    "id": "um-exgottado",
+    "title": "Um exgottado",
+    "author": "João Marques de Carvalho",
+    "originalTitle": "Um exgottado",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "Um exgottado, de João Marques de Carvalho.",
+    "downloads": {
+      "pdf": {
+        "filename": "um-exgottado.pdf",
+        "bytes": 741014,
+        "sha256": "901e1d006e888538eab9140b46d8329e0c9d5da7897dd3e7f6dd4ed8bb795680",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/um-exgottado.pdf"
+      },
+      "epub": {
+        "filename": "um-exgottado.epub",
+        "bytes": 647429,
+        "sha256": "9bde9be35ae0ef647b07399c39b35f06ab491cd01f3e2724f76917fca3c25598",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/um-exgottado.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 7
+  },
+  {
+    "id": "conto-do-natal",
+    "title": "Conto do Natal",
+    "author": "João Marques de Carvalho",
+    "originalTitle": "Conto do Natal",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "Conto do Natal, de João Marques de Carvalho.",
+    "downloads": {
+      "pdf": {
+        "filename": "conto-do-natal.pdf",
+        "bytes": 760919,
+        "sha256": "de648af5d0a0211a40b4542ded57f205eb28ebfdf6cb2f1f345d03730215cf16",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/conto-do-natal.pdf"
+      },
+      "epub": {
+        "filename": "conto-do-natal.epub",
+        "bytes": 670295,
+        "sha256": "0a24e2c0b7fcbf34b1eb24a1230e1a5c1708091b2d8f03c146206a6c8217e085",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/conto-do-natal.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 5
+  },
+  {
+    "id": "um-como-tantos",
+    "title": "Um como tantos",
+    "author": "João Marques de Carvalho",
+    "originalTitle": "Um como tantos",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "Um como tantos, de João Marques de Carvalho.",
+    "downloads": {
+      "pdf": {
+        "filename": "um-como-tantos.pdf",
+        "bytes": 726709,
+        "sha256": "7e32dd48e0d6479573066eb661bb86f0110afb9c36808d1b7a8ff5439d829e34",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/um-como-tantos.pdf"
+      },
+      "epub": {
+        "filename": "um-como-tantos.epub",
+        "bytes": 631129,
+        "sha256": "e8da5eba31013f19923a8176b67af81425221234b034dd972b186028135e4587",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/um-como-tantos.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 8
+  },
+  {
+    "id": "o-banho-da-tapuia",
+    "title": "O banho da tapuia",
+    "author": "João Marques de Carvalho",
+    "originalTitle": "O banho da tapuia",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "O banho da tapuia, de João Marques de Carvalho.",
+    "downloads": {
+      "pdf": {
+        "filename": "o-banho-da-tapuia.pdf",
+        "bytes": 751878,
+        "sha256": "706f0d24ece2128154c0848e92ae5f82b517fb01c7a164fe1184b1dfc456efb3",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-banho-da-tapuia.pdf"
+      },
+      "epub": {
+        "filename": "o-banho-da-tapuia.epub",
+        "bytes": 619249,
+        "sha256": "8fd74b1bd06a7347d4bcfd8006dfc4e7e70199ef01f522a77c7c206a85b2d017",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-banho-da-tapuia.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 6
+  },
+  {
+    "id": "um-caso-da-cabanada",
+    "title": "Um caso da Cabanada",
+    "author": "João Marques de Carvalho",
+    "originalTitle": "Um caso da Cabanada",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "Um caso da Cabanada, de João Marques de Carvalho.",
+    "downloads": {
+      "pdf": {
+        "filename": "um-caso-da-cabanada.pdf",
+        "bytes": 786543,
+        "sha256": "4f3f6ebe326537850c4ff606d82574b752a593771398867a9fa2c67dafc264ec",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/um-caso-da-cabanada.pdf"
+      },
+      "epub": {
+        "filename": "um-caso-da-cabanada.epub",
+        "bytes": 691652,
+        "sha256": "5a927b1e33e34420230d94c85407bc03fa2a6972005cfd5db26916b0f0c2eda3",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/um-caso-da-cabanada.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 8
+  },
+  {
+    "id": "desillusao",
+    "title": "Desillusão",
+    "author": "João Marques de Carvalho",
+    "originalTitle": "Desillusão",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "Desillusão, de João Marques de Carvalho.",
+    "downloads": {
+      "pdf": {
+        "filename": "desillusao.pdf",
+        "bytes": 702875,
+        "sha256": "36e4e2148324ecc1363f8183f8daa4c9102aff4cf99244ab62871083c8969fa9",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/desillusao.pdf"
+      },
+      "epub": {
+        "filename": "desillusao.epub",
+        "bytes": 567787,
+        "sha256": "f93ae4d7bcd00485529a936076e8de18bacdd049a0ed96b5a86ffb6b174753ed",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/desillusao.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 8
+  },
+  {
+    "id": "noite-de-finados",
+    "title": "Noite de finados",
+    "author": "João Marques de Carvalho",
+    "originalTitle": "Noite de finados",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "Noite de finados, de João Marques de Carvalho.",
+    "downloads": {
+      "pdf": {
+        "filename": "noite-de-finados.pdf",
+        "bytes": 674733,
+        "sha256": "3e9cfc3067557d1188ef8b670a8168d6efa11221f260332f26050cf0e01b9032",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/noite-de-finados.pdf"
+      },
+      "epub": {
+        "filename": "noite-de-finados.epub",
+        "bytes": 542917,
+        "sha256": "9759b5d1df59feaf5af7d4da3f7f868e990c9c9c692b8b5a876b9f7de5bdbf47",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/noite-de-finados.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 6
+  },
+  {
+    "id": "o-preco-das-pazes",
+    "title": "O preço das pazes",
+    "author": "João Marques de Carvalho",
+    "originalTitle": "O preço das pazes",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "O preço das pazes, de João Marques de Carvalho.",
+    "downloads": {
+      "pdf": {
+        "filename": "o-preco-das-pazes.pdf",
+        "bytes": 656127,
+        "sha256": "57ee6327bb1f1d6bc45f22521849aaf8f37e07014a9ba5dfc8afc5062c7874a0",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-preco-das-pazes.pdf"
+      },
+      "epub": {
+        "filename": "o-preco-das-pazes.epub",
+        "bytes": 516869,
+        "sha256": "828571a74fe2c997842fa1b8b5fff443a377de4f18e1ae9409e5d583013cce35",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-preco-das-pazes.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 11
+  },
+  {
+    "id": "historia-incongruente",
+    "title": "Historia incongruente",
+    "author": "João Marques de Carvalho",
+    "originalTitle": "Historia incongruente",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "Historia incongruente, de João Marques de Carvalho.",
+    "downloads": {
+      "pdf": {
+        "filename": "historia-incongruente.pdf",
+        "bytes": 725697,
+        "sha256": "2a548967f7f366e98ad652ee020098280f10dfd2e1e9ace1799de96b111bccd3",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/historia-incongruente.pdf"
+      },
+      "epub": {
+        "filename": "historia-incongruente.epub",
+        "bytes": 589945,
+        "sha256": "27914dab41e4905f388ee432c2a9a20b54c83b25aad1855e9830de8310409825",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/historia-incongruente.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 9
+  },
+  {
+    "id": "no-baile-do-commendador",
+    "title": "No baile do commendador",
+    "author": "João Marques de Carvalho",
+    "originalTitle": "No baile do commendador",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "No baile do commendador, de João Marques de Carvalho.",
+    "downloads": {
+      "pdf": {
+        "filename": "no-baile-do-commendador.pdf",
+        "bytes": 787685,
+        "sha256": "18062f488cdc852eb1c1eb9bdda7e9c19972052c74988f6a3e7b13b2d867db3c",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/no-baile-do-commendador.pdf"
+      },
+      "epub": {
+        "filename": "no-baile-do-commendador.epub",
+        "bytes": 652510,
+        "sha256": "ebbda77aa0112a77d5a505e6c4e7dba152beb1a03d583a90c08a9a4a0cc43d01",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/no-baile-do-commendador.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 9
+  },
+  {
+    "id": "nedda",
+    "title": "Nedda",
+    "author": "Almachio Diniz",
+    "originalTitle": "Nedda",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "Nedda, de Almachio Diniz.",
+    "downloads": {
+      "pdf": {
+        "filename": "nedda.pdf",
+        "bytes": 757113,
+        "sha256": "9b02bc2aee4992c6b115c9f2057f4ca8885498e6c19d473bee0b1ccd7bc40abb",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/nedda.pdf"
+      },
+      "epub": {
+        "filename": "nedda.epub",
+        "bytes": 620371,
+        "sha256": "eab79b571be122ec3163ee6e63a05bc38e7906095fc7b9d7b0c7a23d31b6c7d1",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/nedda.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 10
+  },
+  {
+    "id": "o-poeta-moribundo",
+    "title": "O poeta moribundo",
+    "author": "Almachio Diniz",
+    "originalTitle": "O poeta moribundo",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "O poeta moribundo, de Almachio Diniz.",
+    "downloads": {
+      "pdf": {
+        "filename": "o-poeta-moribundo.pdf",
+        "bytes": 687528,
+        "sha256": "2b48fde771dfb02e323f315d834a058913074ac71694a5afbf4742c431baac41",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-poeta-moribundo.pdf"
+      },
+      "epub": {
+        "filename": "o-poeta-moribundo.epub",
+        "bytes": 553021,
+        "sha256": "8042ac2198ddb0eb98a3ab50b0320d146ce327c635f289a98e22708fd716f3e8",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-poeta-moribundo.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 8
+  },
+  {
+    "id": "o-velho-medico",
+    "title": "O velho medico",
+    "author": "Almachio Diniz",
+    "originalTitle": "O velho medico",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "O velho medico, de Almachio Diniz.",
+    "downloads": {
+      "pdf": {
+        "filename": "o-velho-medico.pdf",
+        "bytes": 788782,
+        "sha256": "44b58ab83111eb8b0f079e8860b1d7993fab4ac58c44e824e683802b7ba9cd4b",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-velho-medico.pdf"
+      },
+      "epub": {
+        "filename": "o-velho-medico.epub",
+        "bytes": 654466,
+        "sha256": "62b2434c64736cab0777b327dcf09fe97a7739948dd74e1c32835175b5ed8ad5",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-velho-medico.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 8
+  },
+  {
+    "id": "os-dois-espelhos",
+    "title": "Os dois espelhos",
+    "author": "Almachio Diniz",
+    "originalTitle": "Os dois espelhos",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "Os dois espelhos, de Almachio Diniz.",
+    "downloads": {
+      "pdf": {
+        "filename": "os-dois-espelhos.pdf",
+        "bytes": 620279,
+        "sha256": "c81b8415b273fba94d97ccd9c040200277b460aa0473e4737109943ef833e60a",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/os-dois-espelhos.pdf"
+      },
+      "epub": {
+        "filename": "os-dois-espelhos.epub",
+        "bytes": 525832,
+        "sha256": "6338a2a0103b2116a4994cc3533da3b67f8542fd1bf039e563cc060c5781cc09",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/os-dois-espelhos.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 9
+  },
+  {
+    "id": "o-primeiro-filho",
+    "title": "O primeiro filho",
+    "author": "Almachio Diniz",
+    "originalTitle": "O primeiro filho",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "O primeiro filho, de Almachio Diniz.",
+    "downloads": {
+      "pdf": {
+        "filename": "o-primeiro-filho.pdf",
+        "bytes": 569162,
+        "sha256": "682f791b691d2c169f8b2108fbd2d0456378878888c5d81e337ee9a787ee296e",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-primeiro-filho.pdf"
+      },
+      "epub": {
+        "filename": "o-primeiro-filho.epub",
+        "bytes": 476039,
+        "sha256": "d5a5fd2b75686c24983d8b1c934dfc4a37ff76ec2d52159115ca2af067c3f144",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/o-primeiro-filho.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 8
+  },
+  {
+    "id": "a-hungara",
+    "title": "A hungara",
+    "author": "Almachio Diniz",
+    "originalTitle": "A hungara",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "A hungara, de Almachio Diniz.",
+    "downloads": {
+      "pdf": {
+        "filename": "a-hungara.pdf",
+        "bytes": 645404,
+        "sha256": "8579e7f6945a4f7ab162845e124f1848a600e74ef1e44c6936aef72815925976",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-hungara.pdf"
+      },
+      "epub": {
+        "filename": "a-hungara.epub",
+        "bytes": 509434,
+        "sha256": "81d386a56d8de1d050ef84a842fe9ea8f7f1eb0d7da969766912b10503cffb23",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-hungara.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 10
+  },
+  {
+    "id": "a-consuleza",
+    "title": "A consulêza",
+    "author": "Almachio Diniz",
+    "originalTitle": "A consulêza",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "A consulêza, de Almachio Diniz.",
+    "downloads": {
+      "pdf": {
+        "filename": "a-consuleza.pdf",
+        "bytes": 627783,
+        "sha256": "7b652b69700a525b706e7f8c2c70cf16fd26bc127dc67374d6ab439998683a74",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-consuleza.pdf"
+      },
+      "epub": {
+        "filename": "a-consuleza.epub",
+        "bytes": 491275,
+        "sha256": "740916e41461ccd00199ca391c9b1f7075bb2c162f040898afc206797ee0825d",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/a-consuleza.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 10
+  },
+  {
+    "id": "ao-despir-um-pierrot",
+    "title": "Ao despir um Pierrot",
+    "author": "Almachio Diniz",
+    "originalTitle": "Ao despir um Pierrot",
+    "language": "pt-BR",
+    "collection": "Contos",
+    "description": "Ao despir um Pierrot, de Almachio Diniz.",
+    "downloads": {
+      "pdf": {
+        "filename": "ao-despir-um-pierrot.pdf",
+        "bytes": 688320,
+        "sha256": "fa085fd9e28c961ade6554c2f1f3503e885a95b7d2448d67abb39b06a4e74a26",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/ao-despir-um-pierrot.pdf"
+      },
+      "epub": {
+        "filename": "ao-despir-um-pierrot.epub",
+        "bytes": 552816,
+        "sha256": "1cb37b3c63d934e91c6302ed4aeb2a5640e50ed25189c7b84cee277397f6e551",
+        "url": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/ao-despir-um-pierrot.epub"
+      }
+    },
+    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-lote-454-503/",
+    "pdfPages": 9
   }
 ]
