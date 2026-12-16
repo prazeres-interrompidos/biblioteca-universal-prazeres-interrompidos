@@ -16886,5 +16886,120 @@
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/hunger/",
     "description": "Hunger · Knut Hamsun",
     "hosting": "cloudflare"
+  },
+  {
+    "id": "hamlet-william-shakespeare",
+    "title": "Hamlet",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 177,
+    "downloads": {
+      "pdf": {
+        "filename": "hamlet-william-shakespeare.pdf",
+        "bytes": 1027348,
+        "sha256": "fe4ec46e687a0b9ebaf5a0f9b3e994aa64bc2a64c8b13f94990d6dfcf48ad4d4"
+      },
+      "epub": {
+        "filename": "hamlet-william-shakespeare.epub",
+        "bytes": 814635,
+        "sha256": "d04bb32ca0f1d804a319868a5d2b53855bea4ea0b2ef8ede948e0b12c381c420"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/hamlet-william-shakespeare/",
+    "hosting": "cloudflare",
+    "description": "Hamlet, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "macbeth",
+    "title": "Macbeth",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 110,
+    "downloads": {
+      "pdf": {
+        "filename": "macbeth.pdf",
+        "bytes": 830105,
+        "sha256": "b55f16fcf6fc1a5ca4e6100d6b5d8b312ffc7e0f9bbd59c1d2e888770bda1c88"
+      },
+      "epub": {
+        "filename": "macbeth.epub",
+        "bytes": 680521,
+        "sha256": "d28b4d2f9752e27b7fed23c693503059cbec1712865e3a31f23b9dc73ff93b1c"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/macbeth/",
+    "hosting": "cloudflare",
+    "description": "Macbeth, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "othello",
+    "title": "Othello",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 163,
+    "downloads": {
+      "pdf": {
+        "filename": "othello.pdf",
+        "bytes": 912613,
+        "sha256": "e9591208c90913bbdf4bcf7bc0d56f416eaaab02703ca59501ae7e256c79f6bc"
+      },
+      "epub": {
+        "filename": "othello.epub",
+        "bytes": 715022,
+        "sha256": "5dc604ea3dd48e6b01f1fd0818c73d06fb8bae12cd6ea7b46f80c8f9d78b04fa"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/othello/",
+    "hosting": "cloudflare",
+    "description": "Othello, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "a-midsummer-nights-dream",
+    "title": "A Midsummer Night’s Dream",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 95,
+    "downloads": {
+      "pdf": {
+        "filename": "a-midsummer-nights-dream.pdf",
+        "bytes": 1086603,
+        "sha256": "1a1f0db62a347ecec652bd18a971a6be3af67a255af3f92aa3ac845c15e32e14"
+      },
+      "epub": {
+        "filename": "a-midsummer-nights-dream.epub",
+        "bytes": 950500,
+        "sha256": "fd5bc5e0cc1dcf5e566dba8c3e83745327c6f578bc4ce368f8cb9e22170de92a"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-midsummer-nights-dream/",
+    "hosting": "cloudflare",
+    "description": "A Midsummer Night’s Dream, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "the-tempest",
+    "title": "The Tempest",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 104,
+    "downloads": {
+      "pdf": {
+        "filename": "the-tempest.pdf",
+        "bytes": 956181,
+        "sha256": "7acf20291c0984b58e58d658d7408db81b8d42b9fd814986e8e3e06bc5348409"
+      },
+      "epub": {
+        "filename": "the-tempest.epub",
+        "bytes": 812282,
+        "sha256": "89ef8a05e13113b199d51a239e6b1c7b189f9d20b6d6cefe7cf634228b43a190"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-tempest/",
+    "hosting": "cloudflare",
+    "description": "The Tempest, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
   }
 ]
