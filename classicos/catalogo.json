@@ -17196,13 +17196,13 @@
     "downloads": {
       "pdf": {
         "filename": "antony-and-cleopatra.pdf",
-        "bytes": 976324,
-        "sha256": "df429b6f341fa3c1067e5c1edb91f4346ca7669b81743ab3050e858e3810c574"
+        "bytes": 1399799,
+        "sha256": "4251bb399a656ff51e8ba438ec8c8e3d550673420553f7c719a5196f1cd750d1"
       },
       "epub": {
         "filename": "antony-and-cleopatra.epub",
-        "bytes": 767553,
-        "sha256": "3a6ea7d832119a1e3b5f8f608f3de55583d484297517e2810b7fcd542a47d80c"
+        "bytes": 873437,
+        "sha256": "b632323ba17684d8efa42d803cf1fd258fae74605b4b180edc581061775dc0f4"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/antony-and-cleopatra/",
