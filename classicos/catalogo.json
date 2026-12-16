@@ -17369,5 +17369,120 @@
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/king-henry-iv-part-2/",
     "hosting": "cloudflare",
     "description": "King Henry IV, Part 2, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "king-henry-vi-part-1",
+    "title": "King Henry VI, Part 1",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 126,
+    "downloads": {
+      "pdf": {
+        "filename": "king-henry-vi-part-1.pdf",
+        "bytes": 1117843,
+        "sha256": "e52717a55171350e6210cac6ede0db5dce9e7651eca594f0cdbd67f3c4f80f31"
+      },
+      "epub": {
+        "filename": "king-henry-vi-part-1.epub",
+        "bytes": 947924,
+        "sha256": "59c83d75909a0bfb26ac9724dd8dcb7df84a5f00f02c65c9da69416d41773293"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/king-henry-vi-part-1/",
+    "hosting": "cloudflare",
+    "description": "King Henry VI, Part 1, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "king-henry-vi-part-2",
+    "title": "King Henry VI, Part 2",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 138,
+    "downloads": {
+      "pdf": {
+        "filename": "king-henry-vi-part-2.pdf",
+        "bytes": 1228192,
+        "sha256": "69488e53244c9b3405aade354b619b5c3a67fc47b8a9b2b8a5d40d7c40bbd547"
+      },
+      "epub": {
+        "filename": "king-henry-vi-part-2.epub",
+        "bytes": 1043941,
+        "sha256": "fe2a68a85f930d7608d904e4568519faec0de904fe5daceef07427e9eacd5a6a"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/king-henry-vi-part-2/",
+    "hosting": "cloudflare",
+    "description": "King Henry VI, Part 2, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "king-henry-vi-part-3",
+    "title": "King Henry VI, Part 3",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 137,
+    "downloads": {
+      "pdf": {
+        "filename": "king-henry-vi-part-3.pdf",
+        "bytes": 1022490,
+        "sha256": "6559956c61abe053f5374a13fbdfccbbf9e8140d213840e647119a0fd7caac8f"
+      },
+      "epub": {
+        "filename": "king-henry-vi-part-3.epub",
+        "bytes": 840856,
+        "sha256": "d1829eb248c918dbf77610eaf9198f243466d0edd446066a6ee3b3bd8afc5527"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/king-henry-vi-part-3/",
+    "hosting": "cloudflare",
+    "description": "King Henry VI, Part 3, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "king-henry-viii",
+    "title": "King Henry VIII",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 139,
+    "downloads": {
+      "pdf": {
+        "filename": "king-henry-viii.pdf",
+        "bytes": 1022777,
+        "sha256": "0a302eb02344aeb1fb7c1847023d17bc1f3db625d32a66ec27777d6836ebbe49"
+      },
+      "epub": {
+        "filename": "king-henry-viii.epub",
+        "bytes": 841607,
+        "sha256": "f3dbc36ee7bc4d5e7e2da405b39bb36600c9d58d2d64fe335d4ea82cbffdb704"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/king-henry-viii/",
+    "hosting": "cloudflare",
+    "description": "King Henry VIII, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "king-john",
+    "title": "King John",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 114,
+    "downloads": {
+      "pdf": {
+        "filename": "king-john.pdf",
+        "bytes": 1043098,
+        "sha256": "e292ac8cf74934068e33a5e5a514b23e2a5673bf408fb174423dd1c4c905ee39"
+      },
+      "epub": {
+        "filename": "king-john.epub",
+        "bytes": 887041,
+        "sha256": "437bc476307ca72c3ad7c562dc9850861e8d81d9783d86804fa225939bced2b9"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/king-john/",
+    "hosting": "cloudflare",
+    "description": "King John, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
   }
 ]
