@@ -17231,5 +17231,74 @@
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-winters-tale/",
     "hosting": "cloudflare",
     "description": "The Winter’s Tale, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "king-henry-v",
+    "title": "King Henry V",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 133,
+    "downloads": {
+      "pdf": {
+        "filename": "king-henry-v.pdf",
+        "bytes": 919853,
+        "sha256": "15c86dba4c3451481bc4255ced29f487a9ff4b8ac3a9fee6d0e808f1d6e4b837"
+      },
+      "epub": {
+        "filename": "king-henry-v.epub",
+        "bytes": 741437,
+        "sha256": "98f945f832c6b4a0af16a5a266250756fb467935214bfbb2ee748d26889dc46b"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/king-henry-v/",
+    "hosting": "cloudflare",
+    "description": "King Henry V, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "the-comedy-of-errors",
+    "title": "The Comedy of Errors",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 86,
+    "downloads": {
+      "pdf": {
+        "filename": "the-comedy-of-errors.pdf",
+        "bytes": 977401,
+        "sha256": "5e467e93f36335f8f6199a30218f150ee84ca7226bd3e18584b9225b55399f0d"
+      },
+      "epub": {
+        "filename": "the-comedy-of-errors.epub",
+        "bytes": 849405,
+        "sha256": "309f921f60e735708c45e863c584e63c2cbd936ed7f46c930a7350a851c8b612"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-comedy-of-errors/",
+    "hosting": "cloudflare",
+    "description": "The Comedy of Errors, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "measure-for-measure",
+    "title": "Measure for Measure",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 129,
+    "downloads": {
+      "pdf": {
+        "filename": "measure-for-measure.pdf",
+        "bytes": 814392,
+        "sha256": "916dc80a345c9d40f6ab6da8c8cadebc0197686f07b3683e94f02b079d6d16ea"
+      },
+      "epub": {
+        "filename": "measure-for-measure.epub",
+        "bytes": 645765,
+        "sha256": "d2e90ab33bacc0893e9f1ac1ecd3f6d122c221c7c15738301c76a060023c8e6a"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/measure-for-measure/",
+    "hosting": "cloudflare",
+    "description": "Measure for Measure, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
   }
 ]
