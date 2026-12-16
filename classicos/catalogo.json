@@ -16897,13 +16897,13 @@
     "downloads": {
       "pdf": {
         "filename": "hamlet-william-shakespeare.pdf",
-        "bytes": 1027348,
-        "sha256": "fe4ec46e687a0b9ebaf5a0f9b3e994aa64bc2a64c8b13f94990d6dfcf48ad4d4"
+        "bytes": 1032522,
+        "sha256": "19f2a76636cfdbd22b7aa30d84642783fb1e2f70eb4d9d98e5f806fdddf9baf9"
       },
       "epub": {
         "filename": "hamlet-william-shakespeare.epub",
-        "bytes": 814635,
-        "sha256": "d04bb32ca0f1d804a319868a5d2b53855bea4ea0b2ef8ede948e0b12c381c420"
+        "bytes": 817175,
+        "sha256": "e4bec40f58e77bf323a157c59be1d9452a6cd74028694c7ec8486124fece2b36"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/hamlet-william-shakespeare/",
@@ -16920,13 +16920,13 @@
     "downloads": {
       "pdf": {
         "filename": "macbeth.pdf",
-        "bytes": 830105,
-        "sha256": "b55f16fcf6fc1a5ca4e6100d6b5d8b312ffc7e0f9bbd59c1d2e888770bda1c88"
+        "bytes": 834921,
+        "sha256": "073ba6393638b4a8386ead7d3fbaf460f29a820540b8dfdb4e94e1ba919d1315"
       },
       "epub": {
         "filename": "macbeth.epub",
-        "bytes": 680521,
-        "sha256": "d28b4d2f9752e27b7fed23c693503059cbec1712865e3a31f23b9dc73ff93b1c"
+        "bytes": 682708,
+        "sha256": "0ac9be0be7f6b2d2abb66b1c2744b021a2f9756d966a98f1b9c15cfada5a8df2"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/macbeth/",
@@ -16943,13 +16943,13 @@
     "downloads": {
       "pdf": {
         "filename": "othello.pdf",
-        "bytes": 912613,
-        "sha256": "e9591208c90913bbdf4bcf7bc0d56f416eaaab02703ca59501ae7e256c79f6bc"
+        "bytes": 917724,
+        "sha256": "2e5ced2a2b1fa688916149a8dc86a2b622978d1050c7335ef5a0dddfe2cb9f39"
       },
       "epub": {
         "filename": "othello.epub",
-        "bytes": 715022,
-        "sha256": "5dc604ea3dd48e6b01f1fd0818c73d06fb8bae12cd6ea7b46f80c8f9d78b04fa"
+        "bytes": 717513,
+        "sha256": "e55fe89b7586df379157257f23dc2ef4cfae39827a72a8d4e83d51704fea2689"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/othello/",
@@ -16966,13 +16966,13 @@
     "downloads": {
       "pdf": {
         "filename": "a-midsummer-nights-dream.pdf",
-        "bytes": 1086603,
-        "sha256": "1a1f0db62a347ecec652bd18a971a6be3af67a255af3f92aa3ac845c15e32e14"
+        "bytes": 1091857,
+        "sha256": "aed31b1861f9d4382ad0abe0c3f2dda5da0cbf5d6ebb570306fa1158d589928c"
       },
       "epub": {
         "filename": "a-midsummer-nights-dream.epub",
-        "bytes": 950500,
-        "sha256": "fd5bc5e0cc1dcf5e566dba8c3e83745327c6f578bc4ce368f8cb9e22170de92a"
+        "bytes": 953125,
+        "sha256": "961ddffff164f3070f51cbd7fa4ec4ee09f861a5b568aa4f109767507453e733"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-midsummer-nights-dream/",
@@ -16989,13 +16989,13 @@
     "downloads": {
       "pdf": {
         "filename": "the-tempest.pdf",
-        "bytes": 956181,
-        "sha256": "7acf20291c0984b58e58d658d7408db81b8d42b9fd814986e8e3e06bc5348409"
+        "bytes": 961444,
+        "sha256": "537be431a63034b6e23f7a1267e6445c621e9d26a05e0faee42199220560dd22"
       },
       "epub": {
         "filename": "the-tempest.epub",
-        "bytes": 812282,
-        "sha256": "89ef8a05e13113b199d51a239e6b1c7b189f9d20b6d6cefe7cf634228b43a190"
+        "bytes": 814926,
+        "sha256": "bdc52f291e4f01ba2d4127f7112cf45f8597619b6f777c56638dcadb49883484"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-tempest/",
@@ -17012,13 +17012,13 @@
     "downloads": {
       "pdf": {
         "filename": "king-lear.pdf",
-        "bytes": 950564,
-        "sha256": "92d82621d45288624babf061a3756331c34cccfda7b7c9fea2a5d26837b42fa1"
+        "bytes": 955320,
+        "sha256": "32f10f6bb2dc3728916d36f242c929b35f6b5a3cc501138cb669d9085e1aef96"
       },
       "epub": {
         "filename": "king-lear.epub",
-        "bytes": 754947,
-        "sha256": "3c98dd237c3e5860815a880e5279bc3755987828f6261d33174cb8b7831d8a9c"
+        "bytes": 757122,
+        "sha256": "7a9cea96a2a248667c98a66ebe762827d167c05a580a439aac7a1e4d0702fad2"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/king-lear/",
@@ -17035,13 +17035,13 @@
     "downloads": {
       "pdf": {
         "filename": "julius-caesar.pdf",
-        "bytes": 965607,
-        "sha256": "4343cf3d3e40adfd85098bbb7e79dfde4aced4ed546e689f01034ce29b8788a9"
+        "bytes": 971159,
+        "sha256": "6f92c2125337a8bdc4a0a10a8145f795f555b9ad56e7962a6a5155dede7b37e3"
       },
       "epub": {
         "filename": "julius-caesar.epub",
-        "bytes": 804117,
-        "sha256": "cb2979d2891a91a991c5ddf169645c3d181acfaceddf28cb4e6f20d9fc1625dc"
+        "bytes": 807037,
+        "sha256": "d4fe6aff94061032fcd8d2ca73e78b4cc162d1ca8b9148f684a6b7bc4cbea900"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/julius-caesar/",
@@ -17058,13 +17058,13 @@
     "downloads": {
       "pdf": {
         "filename": "twelfth-night.pdf",
-        "bytes": 1030070,
-        "sha256": "2484e7c4518ba416cd9754151aa94efeddce8e9fcaee7a4ebfae382810311326"
+        "bytes": 1035317,
+        "sha256": "235df12960e5592526bdd70266dfda97bdcb35a70747512e4c2e9e7345154d6b"
       },
       "epub": {
         "filename": "twelfth-night.epub",
-        "bytes": 872062,
-        "sha256": "9a6cff2d3852627589467c94f0691cd11024501377031f5b44436d81e6cb8bea"
+        "bytes": 874695,
+        "sha256": "e96c902ecee9846c0ceae5f8c03e30ed937420a39f56e56f9f40ee06a03b6a22"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/twelfth-night/",
@@ -17081,13 +17081,13 @@
     "downloads": {
       "pdf": {
         "filename": "much-ado-about-nothing.pdf",
-        "bytes": 995557,
-        "sha256": "ed3df233c7e421444d6a68b14e955645f28a8337c3b6a2d6cc7436904e7713b9"
+        "bytes": 1000634,
+        "sha256": "9635a5b7255f00ee1304d75413f57b744ad63ab94cb66bc44e1d168ebd58eb33"
       },
       "epub": {
         "filename": "much-ado-about-nothing.epub",
-        "bytes": 834814,
-        "sha256": "015b3103831e895358e41bb4ee96c6ee5b4a5f2ed3530420779ac1231447240c"
+        "bytes": 837259,
+        "sha256": "6be91c51c91bdfc8289cf8f2ea8ff3a881077985614e850e8eec073abf751b4f"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/much-ado-about-nothing/",
@@ -17104,13 +17104,13 @@
     "downloads": {
       "pdf": {
         "filename": "the-merchant-of-venice.pdf",
-        "bytes": 905404,
-        "sha256": "d5e9150ea02908089093fd7bf887fd046e8cda2d6e2f010efbb571ff4d7e800c"
+        "bytes": 910247,
+        "sha256": "347d59b2bb06f3b26c3f82f10a5374ade591277a0e8dc766942192fc545c9f27"
       },
       "epub": {
         "filename": "the-merchant-of-venice.epub",
-        "bytes": 747359,
-        "sha256": "09bbef38f8cba330144a598ae346ddbd878601584c2bca89e07507f66bfd2a6f"
+        "bytes": 749554,
+        "sha256": "91200f133010ed81f4445207f12ed7732eca512854e090eb92f9c19054c0cc95"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-merchant-of-venice/",
@@ -17127,13 +17127,13 @@
     "downloads": {
       "pdf": {
         "filename": "as-you-like-it.pdf",
-        "bytes": 1072201,
-        "sha256": "8d9c675e81062dd6eb58a6d886b175ce28dba54917027b5ccb7f9d405c0ca914"
+        "bytes": 1077041,
+        "sha256": "c14efae55caca01f9ea645aef4d004fda125e3e7796053bc298a252a47ca64e1"
       },
       "epub": {
         "filename": "as-you-like-it.epub",
-        "bytes": 912259,
-        "sha256": "2330a41f50718611c2e5f864a755a38591d704d271bb2523fb05fe6548fef30c"
+        "bytes": 914459,
+        "sha256": "920551f86d7770590c0850cc29cf0d3db991d5a3ea82968c1aecd3a89ffab43a"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/as-you-like-it/",
@@ -17150,13 +17150,13 @@
     "downloads": {
       "pdf": {
         "filename": "the-taming-of-the-shrew.pdf",
-        "bytes": 1097111,
-        "sha256": "577b7939c2c7cb8df31709d96f43f157a1b855813e7f17caefa984bcdbd1aea5"
+        "bytes": 1102404,
+        "sha256": "af4a29755a0f05918930cb3ad3c234dd4d1a6e017d50b573467e0e1f66d76231"
       },
       "epub": {
         "filename": "the-taming-of-the-shrew.epub",
-        "bytes": 928427,
-        "sha256": "87d77a2ccad842501a2db2ddb4df0c642ffabcb4a10f02390a27f14d14bd67c8"
+        "bytes": 931109,
+        "sha256": "4b3caaef5a79192b3daa216c3fd57cc4081ababd54b5df635580d696636447be"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-taming-of-the-shrew/",
@@ -17173,13 +17173,13 @@
     "downloads": {
       "pdf": {
         "filename": "richard-iii.pdf",
-        "bytes": 815936,
-        "sha256": "b69b5a5aaa60684e45a0eae65ad5bc59ab690351c97c5b2009f5a9b1636e8b9d"
+        "bytes": 820558,
+        "sha256": "7360fece60c2e9b3262135bbcfba0a1b99e9af1f5321711b32923d51e14d1278"
       },
       "epub": {
         "filename": "richard-iii.epub",
-        "bytes": 607424,
-        "sha256": "2493e24afba3c8cf9dc6d7b89e65f56e3dcef8eb060b230e483f0f4666b47c7a"
+        "bytes": 609444,
+        "sha256": "fe0abdb3fc0cb4629c324116cbddee59056b279ddca20a7290af49266e9c64bd"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/richard-iii/",
@@ -17196,13 +17196,13 @@
     "downloads": {
       "pdf": {
         "filename": "antony-and-cleopatra.pdf",
-        "bytes": 971145,
-        "sha256": "446e05fc38a6491d4b36138e63a5b4e6e839a1399f1d14a4931bc048f3874c83"
+        "bytes": 976324,
+        "sha256": "df429b6f341fa3c1067e5c1edb91f4346ca7669b81743ab3050e858e3810c574"
       },
       "epub": {
         "filename": "antony-and-cleopatra.epub",
-        "bytes": 764996,
-        "sha256": "e90db102620a6724bc1922100f4f474ae1ac4f1ee72ca5ab8dcbeb8c2ee9aafd"
+        "bytes": 767553,
+        "sha256": "3a6ea7d832119a1e3b5f8f608f3de55583d484297517e2810b7fcd542a47d80c"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/antony-and-cleopatra/",
@@ -17219,13 +17219,13 @@
     "downloads": {
       "pdf": {
         "filename": "the-winters-tale.pdf",
-        "bytes": 1086594,
-        "sha256": "e2a02eb80fcae44f73bb8db17e2169575db0a32105250e38c241eb8376c16e6a"
+        "bytes": 1092589,
+        "sha256": "6d0c59825d10daacb78d422615d75ca58bfb7cbc55ba4d11011698b0b7203873"
       },
       "epub": {
         "filename": "the-winters-tale.epub",
-        "bytes": 908662,
-        "sha256": "e3af335d1cdc84f20e19fc1c60f2236ec5646fc4b606092f569bfa635a0b0346"
+        "bytes": 912034,
+        "sha256": "e4095d8584f97e9b83d63b81e3914e83d935f4d075e2c5028c23e72bb71af645"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-winters-tale/",
