@@ -478,10 +478,10 @@
     return pages;
   }
 
-  // Only inventoried, active titles. A validated edition's own #idioma always wins.
-  const pendingTranslation = new Set(["don-quijote","traite-sur-la-tolerance","histoire-des-treize","genie-du-christianisme","the-hammer-of-god","the-mission-of-jane","markheim","pansies","the-sign-of-the-broken-sword","the-wrong-shape","a-case-of-identity","a-descent-into-the-maelstrom","the-purloined-letter","the-ring-of-thoth","the-maltese-cat","the-descent-of-man","the-five-orange-pips","the-other-two","the-sins-of-prince-saradine","the-blue-cross","grace","the-secret-garden","an-ivy-spray-and-ladies-slippers","the-queer-feet","a-walking-delegate","the-adventure-of-the-blue-carbuncle","the-adventure-of-the-noble-bachelor","expiation","the-adventure-of-the-engineers-thumb","the-three-strangers","a-shropshire-lad","a-scandal-in-bohemia","each-in-his-own-tongue","the-ladys-maids-bell","the-poems-of-sappho","the-red-headed-league","the-man-with-the-twisted-lip","o-estranho-caso-de-benjamin-button","an-imaginative-woman","the-boscombe-valley-mystery","the-adventure-of-the-beryl-coronet","the-adventure-of-the-speckled-band","water-lilies","the-adventure-of-the-copper-beeches","tao-teh-king","will-o-the-mill","the-withered-arm","sobre-a-brevidade-da-vida","poppies-and-wheat","interlopers-at-the-knap","the-bridge-builders","may-flowers","little-button-rose","prometheus-bound","the-gold-bug","old-lady-lloyd","the-dead","canto-de-mim-mesmo","how-the-two-ivans-quarrelled","monday-or-tuesday","sobre-a-amizade","white-nights","a-letter-concerning-toleration","the-importance-of-being-earnest","the-treasure-of-franchard","o-tesouro","romeu-e-julieta","alice-no-pais-das-maravilhas","the-virgin-and-the-gipsy","symposium","the-kreutzer-sonata","elogio-da-loucura","arte-de-amar","a-estepe","o-duelo","notes-from-the-underground","o-grande-gatsby","o-homem-invisivel","poor-folk","consequencias-economicas-da-paz","a-ilha-do-tesouro","niels-lyhne","o-agente-secreto","my-own-story","robin-dos-bosques","rei-artur-e-os-seus-cavaleiros","the-fifteen-decisive-battles-of-the-world","little-women","ulysses","viagens-de-marco-polo"]);
+  // Show the existing availability message for all non-Portuguese books without a translation.
   function mountPendingLanguage(book) {
-    if (!pendingTranslation.has(book.id) || !/^(?:en|es|fr|it)(?:-|$)/.test(book.language) || $('#idioma')) return;
+    const language = String(book.language || '').trim().toLowerCase();
+    if (!language || /^pt(?:[-_]|$)/.test(language) || $('#idioma') || $('#pi-idioma-pendente')) return;
     const bar=$('.pi-player-lower');
     if (!bar || !bar.querySelector('.pi-player-tools')) return;
     const label=document.createElement('label');
