@@ -17001,5 +17001,235 @@
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-tempest/",
     "hosting": "cloudflare",
     "description": "The Tempest, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "king-lear",
+    "title": "King Lear",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 157,
+    "downloads": {
+      "pdf": {
+        "filename": "king-lear.pdf",
+        "bytes": 950564,
+        "sha256": "92d82621d45288624babf061a3756331c34cccfda7b7c9fea2a5d26837b42fa1"
+      },
+      "epub": {
+        "filename": "king-lear.epub",
+        "bytes": 754947,
+        "sha256": "3c98dd237c3e5860815a880e5279bc3755987828f6261d33174cb8b7831d8a9c"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/king-lear/",
+    "hosting": "cloudflare",
+    "description": "King Lear, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "julius-caesar",
+    "title": "Julius Caesar",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 124,
+    "downloads": {
+      "pdf": {
+        "filename": "julius-caesar.pdf",
+        "bytes": 965607,
+        "sha256": "4343cf3d3e40adfd85098bbb7e79dfde4aced4ed546e689f01034ce29b8788a9"
+      },
+      "epub": {
+        "filename": "julius-caesar.epub",
+        "bytes": 804117,
+        "sha256": "cb2979d2891a91a991c5ddf169645c3d181acfaceddf28cb4e6f20d9fc1625dc"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/julius-caesar/",
+    "hosting": "cloudflare",
+    "description": "Julius Caesar, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "twelfth-night",
+    "title": "Twelfth Night",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 117,
+    "downloads": {
+      "pdf": {
+        "filename": "twelfth-night.pdf",
+        "bytes": 1030070,
+        "sha256": "2484e7c4518ba416cd9754151aa94efeddce8e9fcaee7a4ebfae382810311326"
+      },
+      "epub": {
+        "filename": "twelfth-night.epub",
+        "bytes": 872062,
+        "sha256": "9a6cff2d3852627589467c94f0691cd11024501377031f5b44436d81e6cb8bea"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/twelfth-night/",
+    "hosting": "cloudflare",
+    "description": "Twelfth Night, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "much-ado-about-nothing",
+    "title": "Much Ado About Nothing",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 117,
+    "downloads": {
+      "pdf": {
+        "filename": "much-ado-about-nothing.pdf",
+        "bytes": 995557,
+        "sha256": "ed3df233c7e421444d6a68b14e955645f28a8337c3b6a2d6cc7436904e7713b9"
+      },
+      "epub": {
+        "filename": "much-ado-about-nothing.epub",
+        "bytes": 834814,
+        "sha256": "015b3103831e895358e41bb4ee96c6ee5b4a5f2ed3530420779ac1231447240c"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/much-ado-about-nothing/",
+    "hosting": "cloudflare",
+    "description": "Much Ado About Nothing, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "the-merchant-of-venice",
+    "title": "The Merchant of Venice",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 115,
+    "downloads": {
+      "pdf": {
+        "filename": "the-merchant-of-venice.pdf",
+        "bytes": 905404,
+        "sha256": "d5e9150ea02908089093fd7bf887fd046e8cda2d6e2f010efbb571ff4d7e800c"
+      },
+      "epub": {
+        "filename": "the-merchant-of-venice.epub",
+        "bytes": 747359,
+        "sha256": "09bbef38f8cba330144a598ae346ddbd878601584c2bca89e07507f66bfd2a6f"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-merchant-of-venice/",
+    "hosting": "cloudflare",
+    "description": "The Merchant of Venice, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "as-you-like-it",
+    "title": "As You Like It",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 118,
+    "downloads": {
+      "pdf": {
+        "filename": "as-you-like-it.pdf",
+        "bytes": 1072201,
+        "sha256": "8d9c675e81062dd6eb58a6d886b175ce28dba54917027b5ccb7f9d405c0ca914"
+      },
+      "epub": {
+        "filename": "as-you-like-it.epub",
+        "bytes": 912259,
+        "sha256": "2330a41f50718611c2e5f864a755a38591d704d271bb2523fb05fe6548fef30c"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/as-you-like-it/",
+    "hosting": "cloudflare",
+    "description": "As You Like It, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "the-taming-of-the-shrew",
+    "title": "The Taming of the Shrew",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 127,
+    "downloads": {
+      "pdf": {
+        "filename": "the-taming-of-the-shrew.pdf",
+        "bytes": 1097111,
+        "sha256": "577b7939c2c7cb8df31709d96f43f157a1b855813e7f17caefa984bcdbd1aea5"
+      },
+      "epub": {
+        "filename": "the-taming-of-the-shrew.epub",
+        "bytes": 928427,
+        "sha256": "87d77a2ccad842501a2db2ddb4df0c642ffabcb4a10f02390a27f14d14bd67c8"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-taming-of-the-shrew/",
+    "hosting": "cloudflare",
+    "description": "The Taming of the Shrew, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "richard-iii",
+    "title": "Richard III",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 169,
+    "downloads": {
+      "pdf": {
+        "filename": "richard-iii.pdf",
+        "bytes": 815936,
+        "sha256": "b69b5a5aaa60684e45a0eae65ad5bc59ab690351c97c5b2009f5a9b1636e8b9d"
+      },
+      "epub": {
+        "filename": "richard-iii.epub",
+        "bytes": 607424,
+        "sha256": "2493e24afba3c8cf9dc6d7b89e65f56e3dcef8eb060b230e483f0f4666b47c7a"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/richard-iii/",
+    "hosting": "cloudflare",
+    "description": "Richard III, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "antony-and-cleopatra",
+    "title": "Antony and Cleopatra",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 172,
+    "downloads": {
+      "pdf": {
+        "filename": "antony-and-cleopatra.pdf",
+        "bytes": 971145,
+        "sha256": "446e05fc38a6491d4b36138e63a5b4e6e839a1399f1d14a4931bc048f3874c83"
+      },
+      "epub": {
+        "filename": "antony-and-cleopatra.epub",
+        "bytes": 764996,
+        "sha256": "e90db102620a6724bc1922100f4f474ae1ac4f1ee72ca5ab8dcbeb8c2ee9aafd"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/antony-and-cleopatra/",
+    "hosting": "cloudflare",
+    "description": "Antony and Cleopatra, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "the-winters-tale",
+    "title": "The Winter’s Tale",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 135,
+    "downloads": {
+      "pdf": {
+        "filename": "the-winters-tale.pdf",
+        "bytes": 1086594,
+        "sha256": "e2a02eb80fcae44f73bb8db17e2169575db0a32105250e38c241eb8376c16e6a"
+      },
+      "epub": {
+        "filename": "the-winters-tale.epub",
+        "bytes": 908662,
+        "sha256": "e3af335d1cdc84f20e19fc1c60f2236ec5646fc4b606092f569bfa635a0b0346"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-winters-tale/",
+    "hosting": "cloudflare",
+    "description": "The Winter’s Tale, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
   }
 ]
