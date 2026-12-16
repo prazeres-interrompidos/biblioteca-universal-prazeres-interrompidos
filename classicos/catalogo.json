@@ -16127,5 +16127,764 @@
     "language": "fr",
     "description": "Notre-Dame de Paris · Victor Hugo",
     "hosting": "cloudflare"
+  },
+  {
+    "id": "eugenie-grandet",
+    "title": "Eugénie Grandet",
+    "author": "Honoré de Balzac",
+    "language": "fr",
+    "collection": "Romances",
+    "pdfPages": 248,
+    "downloads": {
+      "pdf": {
+        "filename": "eugenie-grandet.pdf",
+        "bytes": 2611415,
+        "sha256": "5a8e842a5ee5685e1df4282e27830213a1cc6a6c0a02b2c79abf147d1cd4c91d"
+      },
+      "epub": {
+        "filename": "eugenie-grandet.epub",
+        "bytes": 1074258,
+        "sha256": "a97d0bb28c5824a7cbcaf8410810dc6dae06ce899dd4b4d1b9b1ea03c4ad3daf"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/eugenie-grandet/",
+    "description": "Eugénie Grandet · Honoré de Balzac",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "germinal",
+    "title": "Germinal",
+    "author": "Émile Zola",
+    "language": "fr",
+    "collection": "Romances",
+    "pdfPages": 730,
+    "downloads": {
+      "pdf": {
+        "filename": "germinal.pdf",
+        "bytes": 4457742,
+        "sha256": "c8c5eab1fded759d96ba8c58dcada93a3a4ea584a793223c37b85d5cf21359c0"
+      },
+      "epub": {
+        "filename": "germinal.epub",
+        "bytes": 1055380,
+        "sha256": "6d62fe1405c57f85b6a9a107d8243688e96b7aebcb01badca2d05aadbfad36c1"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/germinal/",
+    "description": "Germinal · Émile Zola",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "lassommoir",
+    "title": "L’Assommoir",
+    "author": "Émile Zola",
+    "language": "fr",
+    "collection": "Romances",
+    "pdfPages": 578,
+    "downloads": {
+      "pdf": {
+        "filename": "lassommoir.pdf",
+        "bytes": 4467864,
+        "sha256": "f31c967add7187d19c02810f04fcd76ed4a8b32ea3cee3b6bb2d6a4ec93467b5"
+      },
+      "epub": {
+        "filename": "lassommoir.epub",
+        "bytes": 1241306,
+        "sha256": "83cc9d0f68368c671d1ae934bcc578365a238fbfafebd259cb69ed72a6241c90"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/lassommoir/",
+    "description": "L’Assommoir · Émile Zola",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "nana",
+    "title": "Nana",
+    "author": "Émile Zola",
+    "language": "fr",
+    "collection": "Romances",
+    "pdfPages": 560,
+    "downloads": {
+      "pdf": {
+        "filename": "nana.pdf",
+        "bytes": 3992240,
+        "sha256": "6f85a75c5542c3d24c39b37ba33b6e2318b007a7b14221be91fa26e085df8fa7"
+      },
+      "epub": {
+        "filename": "nana.epub",
+        "bytes": 1052187,
+        "sha256": "e15cc67dba33740f28a9ebd85611b548d1e93b505987eb611725f21d942cf74f"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/nana/",
+    "description": "Nana · Émile Zola",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "au-bonheur-des-dames",
+    "title": "Au Bonheur des Dames",
+    "author": "Émile Zola",
+    "language": "fr",
+    "collection": "Romances",
+    "pdfPages": 585,
+    "downloads": {
+      "pdf": {
+        "filename": "au-bonheur-des-dames.pdf",
+        "bytes": 4448697,
+        "sha256": "400bd2f1a906130df23cb00102a03b9d643da64af45a286198354f517a6b794a"
+      },
+      "epub": {
+        "filename": "au-bonheur-des-dames.epub",
+        "bytes": 1382336,
+        "sha256": "c1afdb5c6e79935b36a59373ea45423acdaf0030b0bd58b784149511a903dda0"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/au-bonheur-des-dames/",
+    "description": "Au Bonheur des Dames · Émile Zola",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "bel-ami",
+    "title": "Bel-Ami",
+    "author": "Guy de Maupassant",
+    "language": "fr",
+    "collection": "Romances",
+    "pdfPages": 383,
+    "downloads": {
+      "pdf": {
+        "filename": "bel-ami.pdf",
+        "bytes": 3261796,
+        "sha256": "7eac5c191059f94dfb7936c9b243695e0ea3f6fb495b9293874f9091582727de"
+      },
+      "epub": {
+        "filename": "bel-ami.epub",
+        "bytes": 973117,
+        "sha256": "8c21463ca49c6dbe6e8b414844c98069ffe2ddb88f579bc431c2193ec396cbb7"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/bel-ami/",
+    "description": "Bel-Ami · Guy de Maupassant",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "une-vie",
+    "title": "Une vie",
+    "author": "Guy de Maupassant",
+    "language": "fr",
+    "collection": "Romances",
+    "pdfPages": 331,
+    "downloads": {
+      "pdf": {
+        "filename": "une-vie.pdf",
+        "bytes": 2463450,
+        "sha256": "aee358b3e2b42822b35ce53dddf313cde07d9f0670d762f086e4eac343d1dcb6"
+      },
+      "epub": {
+        "filename": "une-vie.epub",
+        "bytes": 765828,
+        "sha256": "6ee502bfd24cefc7d59d1e2e7718d9890a43bab884589988261195e171966c48"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/une-vie/",
+    "description": "Une vie · Guy de Maupassant",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "pierre-et-jean",
+    "title": "Pierre et Jean",
+    "author": "Guy de Maupassant",
+    "language": "fr",
+    "collection": "Romances",
+    "pdfPages": 238,
+    "downloads": {
+      "pdf": {
+        "filename": "pierre-et-jean.pdf",
+        "bytes": 2057351,
+        "sha256": "fda9121da4806792b21eb771770175d192f73d3469e30c4605aedb2cff531fb1"
+      },
+      "epub": {
+        "filename": "pierre-et-jean.epub",
+        "bytes": 793165,
+        "sha256": "bab41b1c1af627832f5e022eda1de9275036e5179dae2a0defb2e8d94ad91522"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/pierre-et-jean/",
+    "description": "Pierre et Jean · Guy de Maupassant",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "lazarillo-de-tormes",
+    "title": "Lazarillo de Tormes",
+    "author": "Anónimo",
+    "language": "es",
+    "collection": "Romances",
+    "pdfPages": 79,
+    "downloads": {
+      "pdf": {
+        "filename": "lazarillo-de-tormes.pdf",
+        "bytes": 1633308,
+        "sha256": "756073d57dcb1e975386861eb8eafac62089e5e34e88914edb2a3c00bfaf4561"
+      },
+      "epub": {
+        "filename": "lazarillo-de-tormes.epub",
+        "bytes": 873672,
+        "sha256": "616a55144083d4e625e60edff5de7e1e69ef628c701dadf71c614b19376507f6"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/lazarillo-de-tormes/",
+    "description": "Lazarillo de Tormes · Anónimo",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "historia-de-la-vida-del-buscon",
+    "title": "Historia de la vida del Buscón",
+    "author": "Francisco de Quevedo",
+    "language": "es",
+    "collection": "Romances",
+    "pdfPages": 163,
+    "downloads": {
+      "pdf": {
+        "filename": "historia-de-la-vida-del-buscon.pdf",
+        "bytes": 2203980,
+        "sha256": "93bce84abd9404608c72ab1b473bb22924adab62ebf98b1c2fcebf481da28273"
+      },
+      "epub": {
+        "filename": "historia-de-la-vida-del-buscon.epub",
+        "bytes": 1087658,
+        "sha256": "7c7b5a3f12741840afd4f68a0b16645ca2516cc1a7ea4840cea5b14726c15e80"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/historia-de-la-vida-del-buscon/",
+    "description": "Historia de la vida del Buscón · Francisco de Quevedo",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "la-regenta",
+    "title": "La Regenta",
+    "author": "Leopoldo Alas «Clarín»",
+    "language": "es",
+    "collection": "Romances",
+    "pdfPages": 944,
+    "downloads": {
+      "pdf": {
+        "filename": "la-regenta.pdf",
+        "bytes": 7345823,
+        "sha256": "83a0228ed8e2f481f2b314a35b2dde824adf7fe29cc6641393d089c34544d8f5"
+      },
+      "epub": {
+        "filename": "la-regenta.epub",
+        "bytes": 1540102,
+        "sha256": "87331607e1e43269a979c6f0025e11bb82059fb6d6e68161f273a62d7a54feba"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/la-regenta/",
+    "description": "La Regenta · Leopoldo Alas «Clarín»",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "la-madre-naturaleza",
+    "title": "La madre naturaleza",
+    "author": "Emilia Pardo Bazán",
+    "language": "es",
+    "collection": "Romances",
+    "pdfPages": 275,
+    "downloads": {
+      "pdf": {
+        "filename": "la-madre-naturaleza.pdf",
+        "bytes": 3219984,
+        "sha256": "1ec0228d5b9e7cfee50664c09607a8a434510da4a99185cb462636e89dd37bd0"
+      },
+      "epub": {
+        "filename": "la-madre-naturaleza.epub",
+        "bytes": 1229798,
+        "sha256": "4756827d3de75cd1f538b3aee32bff31cd38a91ca29426722d7ac3e8830059ed"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/la-madre-naturaleza/",
+    "description": "La madre naturaleza · Emilia Pardo Bazán",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "fortunata-y-jacinta",
+    "title": "Fortunata y Jacinta",
+    "author": "Benito Pérez Galdós",
+    "language": "es",
+    "collection": "Romances",
+    "pdfPages": 1167,
+    "downloads": {
+      "pdf": {
+        "filename": "fortunata-y-jacinta.pdf",
+        "bytes": 9014233,
+        "sha256": "df32c3b5526ec70b07e0ea436aa3f7d89770e22e5881e12e1345c2a4c42491d9"
+      },
+      "epub": {
+        "filename": "fortunata-y-jacinta.epub",
+        "bytes": 1683897,
+        "sha256": "1c4a38ddc4727cbbfd32ca4692ae4397db3d052a7203cd3016cb0a690e900473"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/fortunata-y-jacinta/",
+    "description": "Fortunata y Jacinta · Benito Pérez Galdós",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "misericordia",
+    "title": "Misericordia",
+    "author": "Benito Pérez Galdós",
+    "language": "es",
+    "collection": "Romances",
+    "pdfPages": 314,
+    "downloads": {
+      "pdf": {
+        "filename": "misericordia.pdf",
+        "bytes": 2982225,
+        "sha256": "27b080502c3ac4b84dced39c7daa03c76e9aeb8193b33a2f27c53e6703ce6841"
+      },
+      "epub": {
+        "filename": "misericordia.epub",
+        "bytes": 1137110,
+        "sha256": "5bf0f4733f17e87a8f5a77cba60362610e020c8aeb058eb7bed94b47cd2e6f66"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/misericordia/",
+    "description": "Misericordia · Benito Pérez Galdós",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "la-barraca",
+    "title": "La barraca",
+    "author": "Vicente Blasco Ibáñez",
+    "language": "es",
+    "collection": "Romances",
+    "pdfPages": 180,
+    "downloads": {
+      "pdf": {
+        "filename": "la-barraca.pdf",
+        "bytes": 2577046,
+        "sha256": "bb5049604e361d4d6fd9cddb29a03ab55f20fed56c4ae00290cf49b246c4ddc1"
+      },
+      "epub": {
+        "filename": "la-barraca.epub",
+        "bytes": 1192600,
+        "sha256": "9e6fd6eca00a2bc2f8fadac7ea82595070ac7dec8dfb5dfd40f204dc072938f6"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/la-barraca/",
+    "description": "La barraca · Vicente Blasco Ibáñez",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "i-malavoglia",
+    "title": "I Malavoglia",
+    "author": "Giovanni Verga",
+    "language": "it",
+    "collection": "Romances",
+    "pdfPages": 265,
+    "downloads": {
+      "pdf": {
+        "filename": "i-malavoglia.pdf",
+        "bytes": 3277240,
+        "sha256": "cc7f78f6ae8c29f6f4a46cfb9c464512883a80cea0f1307bfc89ba809f56a435"
+      },
+      "epub": {
+        "filename": "i-malavoglia.epub",
+        "bytes": 1342531,
+        "sha256": "e64f8abd93ac799d883b7e67bdab17c2fa954ce0bf5cbc088a5f2a3ba0561493"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/i-malavoglia/",
+    "description": "I Malavoglia · Giovanni Verga",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "mastro-don-gesualdo",
+    "title": "Mastro-don Gesualdo",
+    "author": "Giovanni Verga",
+    "language": "it",
+    "collection": "Romances",
+    "pdfPages": 364,
+    "downloads": {
+      "pdf": {
+        "filename": "mastro-don-gesualdo.pdf",
+        "bytes": 3580300,
+        "sha256": "cc362d62138cd73832ee17d9ac06f23e9b9500ccabe3b0d1bfe7e23bfcf08877"
+      },
+      "epub": {
+        "filename": "mastro-don-gesualdo.epub",
+        "bytes": 1032283,
+        "sha256": "447287cfb505220f045dd36e30e064234a6f4bf48fdec2cf9dc39f7eb0502162"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/mastro-don-gesualdo/",
+    "description": "Mastro-don Gesualdo · Giovanni Verga",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "storia-di-una-capinera",
+    "title": "Storia di una capinera",
+    "author": "Giovanni Verga",
+    "language": "it",
+    "collection": "Romances",
+    "pdfPages": 102,
+    "downloads": {
+      "pdf": {
+        "filename": "storia-di-una-capinera.pdf",
+        "bytes": 1913975,
+        "sha256": "131797ba78c240bf9252f42c3dbafce07bcf081ba8ad4e4c748b9e2fa469651b"
+      },
+      "epub": {
+        "filename": "storia-di-una-capinera.epub",
+        "bytes": 943901,
+        "sha256": "2690c082ef2fa6b59cd89ac5b374760c845ead9f16d0ba92eb6bcaca1c9e938e"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/storia-di-una-capinera/",
+    "description": "Storia di una capinera · Giovanni Verga",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "i-vicere",
+    "title": "I Viceré",
+    "author": "Federico De Roberto",
+    "language": "it",
+    "collection": "Romances",
+    "pdfPages": 642,
+    "downloads": {
+      "pdf": {
+        "filename": "i-vicere.pdf",
+        "bytes": 5583724,
+        "sha256": "90f4fb9c8aa080ae3c263580110648930be3e320f2a15380fa169cb425ad807e"
+      },
+      "epub": {
+        "filename": "i-vicere.epub",
+        "bytes": 1503479,
+        "sha256": "284d1f7d445da137aeba30bde1ff3967d2652d01fd933b0b9ba3264065948d45"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/i-vicere/",
+    "description": "I Viceré · Federico De Roberto",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "piccolo-mondo-antico",
+    "title": "Piccolo mondo antico",
+    "author": "Antonio Fogazzaro",
+    "language": "it",
+    "collection": "Romances",
+    "pdfPages": 348,
+    "downloads": {
+      "pdf": {
+        "filename": "piccolo-mondo-antico.pdf",
+        "bytes": 3498361,
+        "sha256": "6027e23dbe727c9d754ae7957849a9418f0212942a28fb27b4b1e05bdb3b7c06"
+      },
+      "epub": {
+        "filename": "piccolo-mondo-antico.epub",
+        "bytes": 1143229,
+        "sha256": "cbb2a047559316b805fef71fdfa634b2ce277c4e4db6eab2a41b500c26565531"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/piccolo-mondo-antico/",
+    "description": "Piccolo mondo antico · Antonio Fogazzaro",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "malombra",
+    "title": "Malombra",
+    "author": "Antonio Fogazzaro",
+    "language": "it",
+    "collection": "Romances",
+    "pdfPages": 482,
+    "downloads": {
+      "pdf": {
+        "filename": "malombra.pdf",
+        "bytes": 4037950,
+        "sha256": "2f18de43d6b0998346ac4222c685ff9be3ec056eb6aafcbfee25fc281aadc942"
+      },
+      "epub": {
+        "filename": "malombra.epub",
+        "bytes": 1142689,
+        "sha256": "4abdc33272f09f59a51593f2ea0e6acb72105a8a6947095e1d6837e7247a3d95"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/malombra/",
+    "description": "Malombra · Antonio Fogazzaro",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "senilita",
+    "title": "Senilità",
+    "author": "Italo Svevo",
+    "language": "it",
+    "collection": "Romances",
+    "pdfPages": 207,
+    "downloads": {
+      "pdf": {
+        "filename": "senilita.pdf",
+        "bytes": 2470486,
+        "sha256": "5b9dd7107c72b75e0afa228784131a506a472048f945164ddac189c6477d5a84"
+      },
+      "epub": {
+        "filename": "senilita.epub",
+        "bytes": 875678,
+        "sha256": "8b5e60fb06282522bf480713a005a8edb36ab4f776896414008347b4cab8e583"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/senilita/",
+    "description": "Senilità · Italo Svevo",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "crime-and-punishment",
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoyevsky",
+    "language": "en",
+    "collection": "Romances",
+    "pdfPages": 611,
+    "downloads": {
+      "pdf": {
+        "filename": "crime-and-punishment.pdf",
+        "bytes": 5187706,
+        "sha256": "3ce9ec6fe309ec1516214dc828d70916a741cdf2ec164074e04807fdcbcb3530"
+      },
+      "epub": {
+        "filename": "crime-and-punishment.epub",
+        "bytes": 1209332,
+        "sha256": "1706fef0bbc72544f957659d5a912f222fcfb051d3d20f5aca8331ab19c60c96"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/crime-and-punishment/",
+    "description": "Crime and Punishment · Fyodor Dostoyevsky",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "the-brothers-karamazov",
+    "title": "The Brothers Karamazov",
+    "author": "Fyodor Dostoyevsky",
+    "language": "en",
+    "collection": "Romances",
+    "pdfPages": 1016,
+    "downloads": {
+      "pdf": {
+        "filename": "the-brothers-karamazov.pdf",
+        "bytes": 8310456,
+        "sha256": "40a840f85b07a060699f4ab01f14c9ee05e66eaa72182b507469f938cb989e51"
+      },
+      "epub": {
+        "filename": "the-brothers-karamazov.epub",
+        "bytes": 1585892,
+        "sha256": "cd69daf5e2732dd1128b1ca0a2704c714ebba0663c6093e4a0325a53076800ad"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-brothers-karamazov/",
+    "description": "The Brothers Karamazov · Fyodor Dostoyevsky",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "anna-karenina",
+    "title": "Anna Karenina",
+    "author": "Leo Tolstoy",
+    "language": "en",
+    "collection": "Romances",
+    "pdfPages": 1089,
+    "downloads": {
+      "pdf": {
+        "filename": "anna-karenina.pdf",
+        "bytes": 7914994,
+        "sha256": "0cea958fa30dde664ddf81833f82cf2a74662b6fa34536fe9c33cff112de200e"
+      },
+      "epub": {
+        "filename": "anna-karenina.epub",
+        "bytes": 1381234,
+        "sha256": "1cb47e6a74f03ba6faec42407d1420baffd7114036712761d2e97efc451f5e84"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/anna-karenina/",
+    "description": "Anna Karenina · Leo Tolstoy",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "war-and-peace",
+    "title": "War and Peace",
+    "author": "Leo Tolstoy",
+    "language": "en",
+    "collection": "Romances",
+    "pdfPages": 1759,
+    "downloads": {
+      "pdf": {
+        "filename": "war-and-peace.pdf",
+        "bytes": 12308683,
+        "sha256": "97c3a5dbce69023cca042601da52871464b8056f7ed95c8f845ad8b9f9fdabee"
+      },
+      "epub": {
+        "filename": "war-and-peace.epub",
+        "bytes": 1998046,
+        "sha256": "9f6b27323b51a79ecf4c1946eb00ff396a8596fdc077191f9adebf5d81ecf3ba"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/war-and-peace/",
+    "description": "War and Peace · Leo Tolstoy",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "resurrection",
+    "title": "Resurrection",
+    "author": "Leo Tolstoy",
+    "language": "en",
+    "collection": "Romances",
+    "pdfPages": 564,
+    "downloads": {
+      "pdf": {
+        "filename": "resurrection.pdf",
+        "bytes": 4835236,
+        "sha256": "3792d8b61c81177c6a24789e8af07c216518d167f0d9424e5f62db7e5385b2e0"
+      },
+      "epub": {
+        "filename": "resurrection.epub",
+        "bytes": 1295261,
+        "sha256": "f210cf19cf73737907ea4b0db5dafd7dd1e422b0d98f57acb795c5174c453c3a"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/resurrection/",
+    "description": "Resurrection · Leo Tolstoy",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "fathers-and-sons",
+    "title": "Fathers and Sons",
+    "author": "Ivan Turgenev",
+    "language": "en",
+    "collection": "Romances",
+    "pdfPages": 323,
+    "downloads": {
+      "pdf": {
+        "filename": "fathers-and-sons.pdf",
+        "bytes": 2977360,
+        "sha256": "0b2e721b9caece5e6ec48d94fd7bcd50c7c119a0787469f4b1eb7b26f34d08c8"
+      },
+      "epub": {
+        "filename": "fathers-and-sons.epub",
+        "bytes": 1197186,
+        "sha256": "34441e760dcdff9a3838e26fba2da7cd8a8780cac356ebc78d37353f5eb903f3"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/fathers-and-sons/",
+    "description": "Fathers and Sons · Ivan Turgenev",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "the-emperor-of-portugallia",
+    "title": "The Emperor of Portugallia",
+    "author": "Selma Lagerlöf",
+    "language": "en",
+    "collection": "Romances",
+    "pdfPages": 236,
+    "downloads": {
+      "pdf": {
+        "filename": "the-emperor-of-portugallia.pdf",
+        "bytes": 2270341,
+        "sha256": "de029411e19358e68764e51658d05257027a535b570cbe94581b8feb5beb3793"
+      },
+      "epub": {
+        "filename": "the-emperor-of-portugallia.epub",
+        "bytes": 814663,
+        "sha256": "d8c7b6e51f6fb59d1721f94bdbc8a153d0507480e22b83cef2b8b5b35c0ed17b"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-emperor-of-portugallia/",
+    "description": "The Emperor of Portugallia · Selma Lagerlöf",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "the-sorrows-of-young-werther",
+    "title": "The Sorrows of Young Werther",
+    "author": "Johann Wolfgang von Goethe",
+    "language": "en",
+    "collection": "Romances",
+    "pdfPages": 152,
+    "downloads": {
+      "pdf": {
+        "filename": "the-sorrows-of-young-werther.pdf",
+        "bytes": 2189574,
+        "sha256": "1077779a4d356baaa16d9d9b9b760a854757f7e242274a4b51d3b7c1b5f7c315"
+      },
+      "epub": {
+        "filename": "the-sorrows-of-young-werther.epub",
+        "bytes": 1117235,
+        "sha256": "b608d38f8b88f884ff3438bdb37acb70088d36ee5a7b006bd3562ec438f17403"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-sorrows-of-young-werther/",
+    "description": "The Sorrows of Young Werther · Johann Wolfgang von Goethe",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "quo-vadis",
+    "title": "Quo Vadis",
+    "author": "Henryk Sienkiewicz",
+    "language": "en",
+    "collection": "Romances",
+    "pdfPages": 632,
+    "downloads": {
+      "pdf": {
+        "filename": "quo-vadis.pdf",
+        "bytes": 5439479,
+        "sha256": "bf217246aa66adeb7a419b0225afa102d4b62b4477f51d19ba081f27d5d25b17"
+      },
+      "epub": {
+        "filename": "quo-vadis.epub",
+        "bytes": 1369878,
+        "sha256": "2777d9b0446af46128b788061ec3f8a69def7c17b436abae508edace67cd7374"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/quo-vadis/",
+    "description": "Quo Vadis · Henryk Sienkiewicz",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "with-fire-and-sword",
+    "title": "With Fire and Sword",
+    "author": "Henryk Sienkiewicz",
+    "language": "en",
+    "collection": "Romances",
+    "pdfPages": 961,
+    "downloads": {
+      "pdf": {
+        "filename": "with-fire-and-sword.pdf",
+        "bytes": 7405464,
+        "sha256": "8656975e6bb74e3ad6699b07bd0a95b1d3a3ca5d4e5a23f9e6ea04292edfd78d"
+      },
+      "epub": {
+        "filename": "with-fire-and-sword.epub",
+        "bytes": 1614345,
+        "sha256": "42be4d5b1c1cb373e0b524cf6b26a03fd256e7308eaca89b085edbb49cb8fac6"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/with-fire-and-sword/",
+    "description": "With Fire and Sword · Henryk Sienkiewicz",
+    "hosting": "cloudflare"
+  },
+  {
+    "id": "hunger",
+    "title": "Hunger",
+    "author": "Knut Hamsun",
+    "language": "en",
+    "collection": "Romances",
+    "pdfPages": 194,
+    "downloads": {
+      "pdf": {
+        "filename": "hunger.pdf",
+        "bytes": 2571931,
+        "sha256": "3a0c55a703cc54ff2b1f62ae78799e7de601913f1bed3c92a4b2dcdf957ad176"
+      },
+      "epub": {
+        "filename": "hunger.epub",
+        "bytes": 822336,
+        "sha256": "06d0e529da70aa833d73a1c6d55eb44dd25b3a486f320c4b50f684804dbe1a56"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/hunger/",
+    "description": "Hunger · Knut Hamsun",
+    "hosting": "cloudflare"
   }
 ]
