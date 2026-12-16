@@ -17300,5 +17300,74 @@
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/measure-for-measure/",
     "hosting": "cloudflare",
     "description": "Measure for Measure, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "king-richard-ii",
+    "title": "King Richard II",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 120,
+    "downloads": {
+      "pdf": {
+        "filename": "king-richard-ii.pdf",
+        "bytes": 975749,
+        "sha256": "1010ff22a2eb53be34f48530c103da03757d25c04f973478e3ace0e9acbee3f2"
+      },
+      "epub": {
+        "filename": "king-richard-ii.epub",
+        "bytes": 813220,
+        "sha256": "6a8b650f38dbc5d564ce10a4cfdafe76869eb743ee6682f7b9e5f51b7ecd7d16"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/king-richard-ii/",
+    "hosting": "cloudflare",
+    "description": "King Richard II, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "king-henry-iv-part-1",
+    "title": "King Henry IV, Part 1",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 129,
+    "downloads": {
+      "pdf": {
+        "filename": "king-henry-iv-part-1.pdf",
+        "bytes": 922719,
+        "sha256": "c0a9ca58359c1747f2673c927b90b0250177001dbee08550846bc8338e6e2bda"
+      },
+      "epub": {
+        "filename": "king-henry-iv-part-1.epub",
+        "bytes": 749989,
+        "sha256": "aa604a69b9a938f08a4eb34fde74fae46fdbb529c738c0b2324916b554a22ae0"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/king-henry-iv-part-1/",
+    "hosting": "cloudflare",
+    "description": "King Henry IV, Part 1, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "king-henry-iv-part-2",
+    "title": "King Henry IV, Part 2",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 138,
+    "downloads": {
+      "pdf": {
+        "filename": "king-henry-iv-part-2.pdf",
+        "bytes": 935142,
+        "sha256": "5e0bccc67c14dfb0df80a3cd6d84d6a2d3d07220e8b1887f36a066332bd530ff"
+      },
+      "epub": {
+        "filename": "king-henry-iv-part-2.epub",
+        "bytes": 753579,
+        "sha256": "6cd690170d6ad75538ff766c6c4924ced1ce18a431fd7be7c16278a36b638a3f"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/king-henry-iv-part-2/",
+    "hosting": "cloudflare",
+    "description": "King Henry IV, Part 2, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
   }
 ]
