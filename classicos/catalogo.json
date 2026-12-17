@@ -17737,5 +17737,28 @@
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/troilus-and-cressida/",
     "hosting": "cloudflare",
     "description": "Troilus and Cressida, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "the-sonnets-william-shakespeare",
+    "title": "The Sonnets",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Poesia",
+    "pdfPages": 162,
+    "downloads": {
+      "pdf": {
+        "filename": "the-sonnets-william-shakespeare.pdf",
+        "bytes": 1170845,
+        "sha256": "3a8f5b4bd165c57ef5f5f965618f42b017c68f86d6978e5656c0302c4c5c53e9"
+      },
+      "epub": {
+        "filename": "the-sonnets-william-shakespeare.epub",
+        "bytes": 814038,
+        "sha256": "aecac695aa55a439088ee1408c17d68db6536a5153876cba40682527217324a2"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-sonnets-william-shakespeare/",
+    "description": "The Sonnets, de William Shakespeare. Edição dos 154 sonetos em inglês, com a grafia da fonte e um índice por soneto."
   }
 ]
