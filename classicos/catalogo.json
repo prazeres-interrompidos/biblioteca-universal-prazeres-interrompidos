@@ -17484,5 +17484,97 @@
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/king-john/",
     "hosting": "cloudflare",
     "description": "King John, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "alls-well-that-ends-well",
+    "title": "All’s Well That Ends Well",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 130,
+    "downloads": {
+      "pdf": {
+        "filename": "alls-well-that-ends-well.pdf",
+        "bytes": 808864,
+        "sha256": "a7598d0a81abbc0c05d2e67edd635f80053daeda51355de90c040cb187794214"
+      },
+      "epub": {
+        "filename": "alls-well-that-ends-well.epub",
+        "bytes": 635510,
+        "sha256": "ab978dec3507d9fd3fe0522698cffa2781c84dc034ec48a533acb9ec530253ec"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/alls-well-that-ends-well/",
+    "hosting": "cloudflare",
+    "description": "All’s Well That Ends Well, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "loves-labours-lost",
+    "title": "Love’s Labour’s Lost",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 128,
+    "downloads": {
+      "pdf": {
+        "filename": "loves-labours-lost.pdf",
+        "bytes": 1067695,
+        "sha256": "f12aae1b9420b43c7e052efc8865d28f553dd4d3a9c656039cae64db309a7927"
+      },
+      "epub": {
+        "filename": "loves-labours-lost.epub",
+        "bytes": 900783,
+        "sha256": "9383a703f3483078be58ac5c0fa577a0c2ce37273d5136e9ebcaa7985abd2717"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/loves-labours-lost/",
+    "hosting": "cloudflare",
+    "description": "Love’s Labour’s Lost, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "the-merry-wives-of-windsor",
+    "title": "The Merry Wives of Windsor",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 121,
+    "downloads": {
+      "pdf": {
+        "filename": "the-merry-wives-of-windsor.pdf",
+        "bytes": 915040,
+        "sha256": "87ded44570874e281b85453ac8e27407bed84a08a56989edabff60ad6369ae1a"
+      },
+      "epub": {
+        "filename": "the-merry-wives-of-windsor.epub",
+        "bytes": 746561,
+        "sha256": "9edcf1203daa3dd3d0bfbe1412e07493464a953cff99a960a882f5a43e4e40b0"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-merry-wives-of-windsor/",
+    "hosting": "cloudflare",
+    "description": "The Merry Wives of Windsor, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "the-two-gentlemen-of-verona",
+    "title": "The Two Gentlemen of Verona",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 111,
+    "downloads": {
+      "pdf": {
+        "filename": "the-two-gentlemen-of-verona.pdf",
+        "bytes": 897513,
+        "sha256": "f0d6d62c83d011c4ca72d02acb4eb3747c17180c4c8011f74db2d4750e48738b"
+      },
+      "epub": {
+        "filename": "the-two-gentlemen-of-verona.epub",
+        "bytes": 747507,
+        "sha256": "ac27a9a1410b2bc5936c740277f9ff3e5f810255e96121b275ef081687140718"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-two-gentlemen-of-verona/",
+    "hosting": "cloudflare",
+    "description": "The Two Gentlemen of Verona, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
   }
 ]
