@@ -16483,13 +16483,13 @@
     "downloads": {
       "pdf": {
         "filename": "i-malavoglia.pdf",
-        "bytes": 3277240,
-        "sha256": "cc7f78f6ae8c29f6f4a46cfb9c464512883a80cea0f1307bfc89ba809f56a435"
+        "bytes": 2512170,
+        "sha256": "0034eef0203422a3f10868a9cecdfe4cd51238c3d7a97b0acbb97486679e02b9"
       },
       "epub": {
         "filename": "i-malavoglia.epub",
-        "bytes": 1342531,
-        "sha256": "e64f8abd93ac799d883b7e67bdab17c2fa954ce0bf5cbc088a5f2a3ba0561493"
+        "bytes": 1342474,
+        "sha256": "83cdc253e7bdc05eea10461abee893e9726eb8543e41e360336d97ad4375f228"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/i-malavoglia/",
@@ -16506,13 +16506,13 @@
     "downloads": {
       "pdf": {
         "filename": "mastro-don-gesualdo.pdf",
-        "bytes": 3580300,
-        "sha256": "cc362d62138cd73832ee17d9ac06f23e9b9500ccabe3b0d1bfe7e23bfcf08877"
+        "bytes": 2684550,
+        "sha256": "c2f7757f65bbb5d66e5c3ebf921724fb945eac9385ae7f77a24030a13763bc19"
       },
       "epub": {
         "filename": "mastro-don-gesualdo.epub",
-        "bytes": 1032283,
-        "sha256": "447287cfb505220f045dd36e30e064234a6f4bf48fdec2cf9dc39f7eb0502162"
+        "bytes": 1032217,
+        "sha256": "ab093bd49a1c042f58635a9de4ea8a68abfa76338b641849b2af934055256efa"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/mastro-don-gesualdo/",
@@ -16529,13 +16529,13 @@
     "downloads": {
       "pdf": {
         "filename": "storia-di-una-capinera.pdf",
-        "bytes": 1913975,
-        "sha256": "131797ba78c240bf9252f42c3dbafce07bcf081ba8ad4e4c748b9e2fa469651b"
+        "bytes": 1832862,
+        "sha256": "e1c098bb5c54c7ff571d277e538b6c6a02b2c72be5d19bcd5eeee5bb5ede283e"
       },
       "epub": {
         "filename": "storia-di-una-capinera.epub",
-        "bytes": 943901,
-        "sha256": "2690c082ef2fa6b59cd89ac5b374760c845ead9f16d0ba92eb6bcaca1c9e938e"
+        "bytes": 943833,
+        "sha256": "065e830444b84b7938b878be0649b61176d8bc4e2649d15b8a954ed37f7dee53"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/storia-di-una-capinera/",
@@ -16552,13 +16552,13 @@
     "downloads": {
       "pdf": {
         "filename": "i-vicere.pdf",
-        "bytes": 5583724,
-        "sha256": "90f4fb9c8aa080ae3c263580110648930be3e320f2a15380fa169cb425ad807e"
+        "bytes": 4279426,
+        "sha256": "fe6ee9d0b8cec00319c09220a76d1f0fb06b35c19e1280cc650eb2eb8bb5ead7"
       },
       "epub": {
         "filename": "i-vicere.epub",
-        "bytes": 1503479,
-        "sha256": "284d1f7d445da137aeba30bde1ff3967d2652d01fd933b0b9ba3264065948d45"
+        "bytes": 1503416,
+        "sha256": "61edd8c500832282feca14bf13a75357696cbc1a5c5b9fa3d898c6781e49eec9"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/i-vicere/",
@@ -16575,13 +16575,13 @@
     "downloads": {
       "pdf": {
         "filename": "piccolo-mondo-antico.pdf",
-        "bytes": 3498361,
-        "sha256": "6027e23dbe727c9d754ae7957849a9418f0212942a28fb27b4b1e05bdb3b7c06"
+        "bytes": 2614096,
+        "sha256": "ecd8c95708a6d83ac840d438340e1485aa769e9151c64714e62ce81796b3f724"
       },
       "epub": {
         "filename": "piccolo-mondo-antico.epub",
-        "bytes": 1143229,
-        "sha256": "cbb2a047559316b805fef71fdfa634b2ce277c4e4db6eab2a41b500c26565531"
+        "bytes": 1143168,
+        "sha256": "81ab18d5a83a760487e14ed48bc778070d12a47b9781e827204aa34698d8fc6c"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/piccolo-mondo-antico/",
@@ -16598,13 +16598,13 @@
     "downloads": {
       "pdf": {
         "filename": "malombra.pdf",
-        "bytes": 4037950,
-        "sha256": "2f18de43d6b0998346ac4222c685ff9be3ec056eb6aafcbfee25fc281aadc942"
+        "bytes": 2936356,
+        "sha256": "ad2c1ac52afb0ec805609002644aef22c4172bd3b87bfd2d930672be868ad677"
       },
       "epub": {
         "filename": "malombra.epub",
-        "bytes": 1142689,
-        "sha256": "4abdc33272f09f59a51593f2ea0e6acb72105a8a6947095e1d6837e7247a3d95"
+        "bytes": 1142625,
+        "sha256": "d5764e176dc5d527cacff31f9f84cd395c4b742810dc35dc861b86828a6a0467"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/malombra/",
@@ -16621,13 +16621,13 @@
     "downloads": {
       "pdf": {
         "filename": "senilita.pdf",
-        "bytes": 2470486,
-        "sha256": "5b9dd7107c72b75e0afa228784131a506a472048f945164ddac189c6477d5a84"
+        "bytes": 2389303,
+        "sha256": "63ef3445512ab3750947775707c274b46ed83c0489b31b35b675ec8a8274654e"
       },
       "epub": {
         "filename": "senilita.epub",
-        "bytes": 875678,
-        "sha256": "8b5e60fb06282522bf480713a005a8edb36ab4f776896414008347b4cab8e583"
+        "bytes": 875614,
+        "sha256": "28c81155baf55a23c384b6cef010f853fc456924eb44aef93f15aa8e12863ee9"
       }
     },
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/senilita/",
