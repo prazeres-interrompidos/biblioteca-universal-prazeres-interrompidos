@@ -17852,5 +17852,51 @@
     "hosting": "cloudflare",
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-lovers-complaint/",
     "description": "Poema publicado em 1609, em inglês, atribuído a William Shakespeare. A autoria é discutida."
+  },
+  {
+    "id": "um-apologo",
+    "title": "Um apologo",
+    "author": "Machado de Assis",
+    "collection": "Contos",
+    "pdfPages": 7,
+    "downloads": {
+      "pdf": {
+        "filename": "um-apologo.pdf",
+        "bytes": 1140073,
+        "sha256": "4af2894d4ce01f68827e80f8ce474e4e9b8794478696286f182b48be9498419b"
+      },
+      "epub": {
+        "filename": "um-apologo.epub",
+        "bytes": 786994,
+        "sha256": "393097ceb263bf437040484fa57f425179ecf42618af9cc52380d512a7d18de5"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/um-apologo/",
+    "language": "pt",
+    "description": "Conto de Machado de Assis sobre uma agulha e um novelo de linha."
+  },
+  {
+    "id": "o-homem-que-sabia-javanez",
+    "title": "O homem que sabia Javanez",
+    "author": "Lima Barreto",
+    "collection": "Contos",
+    "pdfPages": 17,
+    "downloads": {
+      "pdf": {
+        "filename": "o-homem-que-sabia-javanez.pdf",
+        "bytes": 1233580,
+        "sha256": "dbd649ac02dcc288aa302fbc2fcd16fbb547a2ed5eb5fddb38362797cca949b7"
+      },
+      "epub": {
+        "filename": "o-homem-que-sabia-javanez.epub",
+        "bytes": 854618,
+        "sha256": "4ed5e0e0840f0f5ffbdaa8fe877a4b98e0279a83ca038d1f97f0af7fade5a254"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-homem-que-sabia-javanez/",
+    "language": "pt",
+    "description": "Conto de Lima Barreto sobre Castello, que se faz passar por professor de javanês."
   }
 ]
