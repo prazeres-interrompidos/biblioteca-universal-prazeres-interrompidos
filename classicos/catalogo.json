@@ -17898,5 +17898,1155 @@
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-homem-que-sabia-javanez/",
     "language": "pt",
     "description": "Conto de Lima Barreto sobre Castello, que se faz passar por professor de javanês."
+  },
+  {
+    "id": "os-mortos",
+    "title": "Os mortos",
+    "author": "Eça de Queiroz",
+    "collection": "Narrativas",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "os-mortos.pdf",
+        "bytes": 511321,
+        "sha256": "c5c54f5fa7c46542f7e5574d927dc86a6330ee8f6fc8403cd0269f56455106e0"
+      },
+      "epub": {
+        "filename": "os-mortos.epub",
+        "bytes": 298100,
+        "sha256": "021cd3a32a15336bef849247123146ed6442a0b05ed58f4370d9de453de9db82"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/os-mortos/",
+    "language": "pt",
+    "description": "Prosa literária de Eça de Queiroz. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-lume",
+    "title": "O lume",
+    "author": "Eça de Queiroz",
+    "collection": "Narrativas",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "o-lume.pdf",
+        "bytes": 521446,
+        "sha256": "4684a0a3bb6037e11804542fe56a92704baf516c72e2c8bd6a92bc0f41a0e952"
+      },
+      "epub": {
+        "filename": "o-lume.epub",
+        "bytes": 289451,
+        "sha256": "dac9acebe3ede662d21c9f61077b1a5af32660c6414618f392a8b65173052b33"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-lume/",
+    "language": "pt",
+    "description": "Prosa literária de Eça de Queiroz. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-peninsula",
+    "title": "A Peninsula",
+    "author": "Eça de Queiroz",
+    "collection": "Narrativas",
+    "pdfPages": 13,
+    "downloads": {
+      "pdf": {
+        "filename": "a-peninsula.pdf",
+        "bytes": 494765,
+        "sha256": "164dda9e02f651fc4a4b3e62c3cc5759ba4ed770e089832b0b096c499824153b"
+      },
+      "epub": {
+        "filename": "a-peninsula.epub",
+        "bytes": 266688,
+        "sha256": "36be12c230f245d2a2935888028476991deecd7d9363b90ee1fc86f0051436f8"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-peninsula/",
+    "language": "pt",
+    "description": "Prosa literária de Eça de Queiroz. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-ladainha-da-dor",
+    "title": "A ladainha da dôr",
+    "author": "Eça de Queiroz",
+    "collection": "Narrativas",
+    "pdfPages": 19,
+    "downloads": {
+      "pdf": {
+        "filename": "a-ladainha-da-dor.pdf",
+        "bytes": 493226,
+        "sha256": "94b8848c35453c3f420275c37ff7a0376f003d00165f6000474346dd072e76a3"
+      },
+      "epub": {
+        "filename": "a-ladainha-da-dor.epub",
+        "bytes": 260338,
+        "sha256": "0b36d23308683b58af898622eb56e69c61f7c19a7d32a74fa9399cab545a9a56"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-ladainha-da-dor/",
+    "language": "pt",
+    "description": "Prosa literária de Eça de Queiroz. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-regicida",
+    "title": "O Regicida",
+    "author": "Camilo Castelo Branco",
+    "collection": "Romances",
+    "pdfPages": 228,
+    "downloads": {
+      "pdf": {
+        "filename": "o-regicida.pdf",
+        "bytes": 909956,
+        "sha256": "8c2c5762541aa68a10b17b4764b895b010dfb20f7d30893d0e90e9e15162ea77"
+      },
+      "epub": {
+        "filename": "o-regicida.epub",
+        "bytes": 466622,
+        "sha256": "4b983ad3ff370e5d7fcf78dcc6de2a3153d34f143e17be501522e96d284ca357"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-regicida/",
+    "language": "pt",
+    "description": "Romance histórico de Camilo Castelo Branco. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-gratidao",
+    "title": "A Gratidão",
+    "author": "Camilo Castelo Branco",
+    "collection": "Romances",
+    "pdfPages": 71,
+    "downloads": {
+      "pdf": {
+        "filename": "a-gratidao.pdf",
+        "bytes": 720594,
+        "sha256": "a2da131d66f552544322dbdfcab53656fedadf0dd21ed25db3b2f6b391d90fbb"
+      },
+      "epub": {
+        "filename": "a-gratidao.epub",
+        "bytes": 414861,
+        "sha256": "6652c3e7c45a3d1938b85d8a13abb57ed6201fb56d4b4f2ec0888107956009c2"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-gratidao/",
+    "language": "pt",
+    "description": "Romance de Camilo Castelo Branco. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-commendador",
+    "title": "O Commendador",
+    "author": "Camilo Castelo Branco",
+    "collection": "Novelas",
+    "pdfPages": 53,
+    "downloads": {
+      "pdf": {
+        "filename": "o-commendador.pdf",
+        "bytes": 659403,
+        "sha256": "ff470bac3896ad44458c16d0dc645e7bbafcf9bbea52c93c815d8e305b0c67b8"
+      },
+      "epub": {
+        "filename": "o-commendador.epub",
+        "bytes": 371759,
+        "sha256": "98c7d66b6dee0997c31ea0162b604355bc15247947521e27454bb57cfb0a0235"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-commendador/",
+    "language": "pt",
+    "description": "Novela de Camilo Castelo Branco. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-morgada-de-romariz",
+    "title": "A Morgada de Romariz",
+    "author": "Camilo Castelo Branco",
+    "collection": "Novelas",
+    "pdfPages": 65,
+    "downloads": {
+      "pdf": {
+        "filename": "a-morgada-de-romariz.pdf",
+        "bytes": 610093,
+        "sha256": "6b9b246bbc26b7dc3621c7e2e47b6625cae62d95fce77ebeade73383b50ed735"
+      },
+      "epub": {
+        "filename": "a-morgada-de-romariz.epub",
+        "bytes": 333708,
+        "sha256": "6885360f3cfc0fd973e491f04778d0469a8739b5349cebc3ff35eefa23dda609"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-morgada-de-romariz/",
+    "language": "pt",
+    "description": "Novela de Camilo Castelo Branco. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "agulha-em-palheiro",
+    "title": "Agulha em Palheiro",
+    "author": "Camilo Castelo Branco",
+    "collection": "Romances",
+    "pdfPages": 198,
+    "downloads": {
+      "pdf": {
+        "filename": "agulha-em-palheiro.pdf",
+        "bytes": 890283,
+        "sha256": "af2ae3a3ebb2dbdc49589b2f98804617244f19f245b1d56ecbdfcaaf9452aac8"
+      },
+      "epub": {
+        "filename": "agulha-em-palheiro.epub",
+        "bytes": 465604,
+        "sha256": "1f2f14f79e861ad20dc640e8cc96af0fe72c228455620b28705569c74ba0f799"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/agulha-em-palheiro/",
+    "language": "pt",
+    "description": "Romance de Camilo Castelo Branco. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-bem-e-o-mal",
+    "title": "O Bem e o Mal",
+    "author": "Camilo Castelo Branco",
+    "collection": "Romances",
+    "pdfPages": 252,
+    "downloads": {
+      "pdf": {
+        "filename": "o-bem-e-o-mal.pdf",
+        "bytes": 999538,
+        "sha256": "41afe5c20a98ee874fc4bdce0d4fa6fa44ecac203428ebdb612c2a7a5d77cccb"
+      },
+      "epub": {
+        "filename": "o-bem-e-o-mal.epub",
+        "bytes": 518202,
+        "sha256": "56560493f36ce5903d346e6237480c50e18f40e47cfe53110a622e4c2150d1a3"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-bem-e-o-mal/",
+    "language": "pt",
+    "description": "Romance de Camilo Castelo Branco. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-esqueleto",
+    "title": "O Esqueleto",
+    "author": "Camilo Castelo Branco",
+    "collection": "Romances",
+    "pdfPages": 274,
+    "downloads": {
+      "pdf": {
+        "filename": "o-esqueleto.pdf",
+        "bytes": 917029,
+        "sha256": "84231656638a29e89bad24d25374b1c9b9c83e6564c2192572a09b800d088599"
+      },
+      "epub": {
+        "filename": "o-esqueleto.epub",
+        "bytes": 445086,
+        "sha256": "58bbcb8a5c8bb14f26b7847ec9f885f3838a1a8f0b692b82d7513f77506609b3"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-esqueleto/",
+    "language": "pt",
+    "description": "Romance de Camilo Castelo Branco. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-alcaide-de-santarem",
+    "title": "O Alcaide de Santarem",
+    "author": "Alexandre Herculano",
+    "collection": "Narrativas",
+    "pdfPages": 39,
+    "downloads": {
+      "pdf": {
+        "filename": "o-alcaide-de-santarem.pdf",
+        "bytes": 613933,
+        "sha256": "c7e3996f4d70f92b1a8ca8df0a34c6519173f956e8496204cd08f9ccac9ba3f7"
+      },
+      "epub": {
+        "filename": "o-alcaide-de-santarem.epub",
+        "bytes": 361712,
+        "sha256": "0c021cdb6aaf06250002671e3cb06e07cdf7e5a1bcd1e0f753d9222b3df79335"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-alcaide-de-santarem/",
+    "language": "pt",
+    "description": "Narrativa histórica de Alexandre Herculano. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "arrhas-por-foro-dhespanha",
+    "title": "Arrhas por Foro d’Hespanha",
+    "author": "Alexandre Herculano",
+    "collection": "Narrativas",
+    "pdfPages": 126,
+    "downloads": {
+      "pdf": {
+        "filename": "arrhas-por-foro-dhespanha.pdf",
+        "bytes": 640475,
+        "sha256": "8aee24c39b23c3b115fc60e3b1e7fbf7e8f069247b36b278e11e4ab502645ee9"
+      },
+      "epub": {
+        "filename": "arrhas-por-foro-dhespanha.epub",
+        "bytes": 314689,
+        "sha256": "91090a6c91c722795875ec09181ffcb56463a58238393e5ef55e81ee39bbe8fb"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/arrhas-por-foro-dhespanha/",
+    "language": "pt",
+    "description": "Narrativa histórica de Alexandre Herculano. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-castello-de-faria",
+    "title": "O Castello de Faria",
+    "author": "Alexandre Herculano",
+    "collection": "Narrativas",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "o-castello-de-faria.pdf",
+        "bytes": 619259,
+        "sha256": "0c9c667b094f15e49f9b4911f183c72c7a413285404ac75011d928de59ec3db5"
+      },
+      "epub": {
+        "filename": "o-castello-de-faria.epub",
+        "bytes": 383357,
+        "sha256": "f5a7126ce42dae6419053f7a3f92c9efed7a3b3190e6947824b920ed659bfc8d"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-castello-de-faria/",
+    "language": "pt",
+    "description": "Narrativa histórica de Alexandre Herculano. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "os-novilhos",
+    "title": "Os novilhos",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "pdfPages": 13,
+    "downloads": {
+      "pdf": {
+        "filename": "os-novilhos.pdf",
+        "bytes": 613806,
+        "sha256": "b47c10f464e22f3807fb93c0bbab21053ba5aef7253e20abed9c087e4f64f5b6"
+      },
+      "epub": {
+        "filename": "os-novilhos.epub",
+        "bytes": 363106,
+        "sha256": "1151f480ebbc1d2fe3fe6951ad325c6b8eb692b2403bd09adc2d250a49b8c507"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/os-novilhos/",
+    "language": "pt",
+    "description": "Conto de Fialho de Almeida. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "noite-no-rio",
+    "title": "Noite no rio",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "noite-no-rio.pdf",
+        "bytes": 504448,
+        "sha256": "4c6a6c8ad384f05b87bbf1786a79ab3e330d91c4f655be49d23fb1e3e582d6bc"
+      },
+      "epub": {
+        "filename": "noite-no-rio.epub",
+        "bytes": 275720,
+        "sha256": "623b0ebec84f7c76832257e5cdfd71742bbccef77dc16d231291c4af68b643e9"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/noite-no-rio/",
+    "language": "pt",
+    "description": "Conto de Fialho de Almeida. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-expulsao-dos-jesuitas",
+    "title": "A expulsão dos jesuitas",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "pdfPages": 19,
+    "downloads": {
+      "pdf": {
+        "filename": "a-expulsao-dos-jesuitas.pdf",
+        "bytes": 648655,
+        "sha256": "8db7c93d9358b5b19c30110df665e77fa94077f70cfdf9c9cd32cf0b661a7275"
+      },
+      "epub": {
+        "filename": "a-expulsao-dos-jesuitas.epub",
+        "bytes": 385530,
+        "sha256": "745d76439fe95bc80b3830348b7c1e17a83a9a5fa7325bded1750d514d9d73f5"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-expulsao-dos-jesuitas/",
+    "language": "pt",
+    "description": "Conto de Fialho de Almeida. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-flor-secca",
+    "title": "A flor secca",
+    "author": "Manuel Pinheiro Chagas",
+    "collection": "Romances",
+    "pdfPages": 199,
+    "downloads": {
+      "pdf": {
+        "filename": "a-flor-secca.pdf",
+        "bytes": 852352,
+        "sha256": "1a8c9cbda9471f82f269b96871b6db2ab589dc974a9a1a1afc5299c9ab9be9fa"
+      },
+      "epub": {
+        "filename": "a-flor-secca.epub",
+        "bytes": 432990,
+        "sha256": "be99102371a8a4a65c6a534256a6aea81ca90626c60dd3cfbcf14d9e6013592d"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-flor-secca/",
+    "language": "pt",
+    "description": "Romance de Manuel Pinheiro Chagas. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "saudades-historia-de-menina-e-moca",
+    "title": "Saudades: história de menina e moça",
+    "author": "Bernardim Ribeiro",
+    "collection": "Narrativas",
+    "pdfPages": 110,
+    "downloads": {
+      "pdf": {
+        "filename": "saudades-historia-de-menina-e-moca.pdf",
+        "bytes": 763691,
+        "sha256": "d29fbaef02fb6e30b70ff07f87c1d8b1b31e5c736a7cf6449120e36a4d2fc22f"
+      },
+      "epub": {
+        "filename": "saudades-historia-de-menina-e-moca.epub",
+        "bytes": 439043,
+        "sha256": "cd9ecaafc9deccee66373311d385144af36d8f75dca3f2362d2419eb22773e99"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/saudades-historia-de-menina-e-moca/",
+    "language": "pt",
+    "description": "Narrativa de Bernardim Ribeiro. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "quatro-novelas",
+    "title": "Quatro Novelas",
+    "author": "Ana de Castro Osório",
+    "collection": "Novelas",
+    "pdfPages": 203,
+    "downloads": {
+      "pdf": {
+        "filename": "quatro-novelas.pdf",
+        "bytes": 893319,
+        "sha256": "2dd1abeb8be73f16777755f08fe5593f6c94c27a83a597a1a268d9058621be51"
+      },
+      "epub": {
+        "filename": "quatro-novelas.epub",
+        "bytes": 439120,
+        "sha256": "fd709a47c95dbef447bb353e2c452980beed7c92ff89b5c11523caabaed947cd"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/quatro-novelas/",
+    "language": "pt",
+    "description": "Novelas de Ana de Castro Osório. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "nova-sapho",
+    "title": "Nova Sapho",
+    "author": "Visconde de Villa-Moura",
+    "collection": "Romances",
+    "pdfPages": 228,
+    "downloads": {
+      "pdf": {
+        "filename": "nova-sapho.pdf",
+        "bytes": 984260,
+        "sha256": "2c1130362ee22a4c1ccf0fe97db0b29b5a89ad8a3325b62fb829e543ffde9e3f"
+      },
+      "epub": {
+        "filename": "nova-sapho.epub",
+        "bytes": 520462,
+        "sha256": "2f394be6f10c1696a578b434929c558546df82ff804fe42218a2593829a80abb"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/nova-sapho/",
+    "language": "pt",
+    "description": "Romance de Visconde de Villa-Moura. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "aquelle-unico-exemplo",
+    "title": "Aquelle unico exemplo",
+    "author": "Luís de Camões",
+    "collection": "Poesia",
+    "pdfPages": 7,
+    "downloads": {
+      "pdf": {
+        "filename": "aquelle-unico-exemplo.pdf",
+        "bytes": 574831,
+        "sha256": "9cc7ef75e67adf82b484f1f59d0fbffdbc8c005214bfdf91c12ab3d23683c1f6"
+      },
+      "epub": {
+        "filename": "aquelle-unico-exemplo.epub",
+        "bytes": 351413,
+        "sha256": "ecf0435310444288e9e04983f5a2235f8649b2a3a521a79b2e32d33cc96c5744"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/aquelle-unico-exemplo/",
+    "language": "pt",
+    "description": "Ode de Luís de Camões. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "sol-de-inverno",
+    "title": "Sol de Inverno",
+    "author": "António Feijó",
+    "collection": "Poesia",
+    "pdfPages": 80,
+    "downloads": {
+      "pdf": {
+        "filename": "sol-de-inverno.pdf",
+        "bytes": 648329,
+        "sha256": "8cdd9c4a32ffc2d481f32901d44d7dfa31935811aa0a785aebc7a97aafef5901"
+      },
+      "epub": {
+        "filename": "sol-de-inverno.epub",
+        "bytes": 390375,
+        "sha256": "724d728ffbbfd3eeb315dfc20bb26a82ab92cee4edd620d220ec8d96de593049"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/sol-de-inverno/",
+    "language": "pt",
+    "description": "Poesia de António Feijó. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "duas-paginas-dos-quatorze-annos",
+    "title": "Duas Paginas Dos Quatorze Annos",
+    "author": "Guerra Junqueiro",
+    "collection": "Poesia",
+    "pdfPages": 16,
+    "downloads": {
+      "pdf": {
+        "filename": "duas-paginas-dos-quatorze-annos.pdf",
+        "bytes": 532280,
+        "sha256": "30fda19aaa98db1f8535a169cc73299b9351bb99dd00905cf390c8da6927f1d5"
+      },
+      "epub": {
+        "filename": "duas-paginas-dos-quatorze-annos.epub",
+        "bytes": 301697,
+        "sha256": "04eee34a3a1484f25898c8df19811b684fe6a55d362071aa65196e8737804603"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/duas-paginas-dos-quatorze-annos/",
+    "language": "pt",
+    "description": "Poesia de Guerra Junqueiro. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-morte-do-athleta",
+    "title": "A morte do athleta",
+    "author": "Gomes Leal",
+    "collection": "Poesia",
+    "pdfPages": 14,
+    "downloads": {
+      "pdf": {
+        "filename": "a-morte-do-athleta.pdf",
+        "bytes": 485195,
+        "sha256": "faf2699d086b9f8a13d3893b6c73f63d567f31e6006f4cfb90fc99c6c0924eaa"
+      },
+      "epub": {
+        "filename": "a-morte-do-athleta.epub",
+        "bytes": 276207,
+        "sha256": "a715284b096781c4dae3c001ff78c0420c0c0f2711c78ff99a8e8efe7f5accaf"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-morte-do-athleta/",
+    "language": "pt",
+    "description": "Poesia de Gomes Leal. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-renegado-a-antonio-rodrigues-sampaio",
+    "title": "O Renegado a António Rodrigues Sampaio",
+    "author": "Gomes Leal",
+    "collection": "Poesia",
+    "pdfPages": 60,
+    "downloads": {
+      "pdf": {
+        "filename": "o-renegado-a-antonio-rodrigues-sampaio.pdf",
+        "bytes": 577401,
+        "sha256": "3e7cc411c218337583379d7eb28b5fe543f888d12751b9684ad4146a76b149d0"
+      },
+      "epub": {
+        "filename": "o-renegado-a-antonio-rodrigues-sampaio.epub",
+        "bytes": 315661,
+        "sha256": "637541b5dcf4e4f9e0920242477124ddffc585e115c040405f8499f755c016e6"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-renegado-a-antonio-rodrigues-sampaio/",
+    "language": "pt",
+    "description": "Poesia satírica de Gomes Leal. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-pavorosa-illusao",
+    "title": "A Pavorosa Illusão",
+    "author": "Bocage",
+    "collection": "Poesia",
+    "pdfPages": 16,
+    "downloads": {
+      "pdf": {
+        "filename": "a-pavorosa-illusao.pdf",
+        "bytes": 472945,
+        "sha256": "14d342aecf035bcfa5b2afdeb8e4f45d816992f14b635ac292f381ee877608ea"
+      },
+      "epub": {
+        "filename": "a-pavorosa-illusao.epub",
+        "bytes": 266624,
+        "sha256": "5d1f47d70aa3d3747991b15c99cbecedce761b65ad2e4bb828488e3396d5ec9e"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-pavorosa-illusao/",
+    "language": "pt",
+    "description": "Poesia de Bocage. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "ponto-final",
+    "title": "Ponto final",
+    "author": "Augusto Gil",
+    "collection": "Poesia",
+    "pdfPages": 6,
+    "downloads": {
+      "pdf": {
+        "filename": "ponto-final.pdf",
+        "bytes": 445979,
+        "sha256": "cb336ace9abb5c3dba67377ad6aaa71753797bbec13feb265967b703d6ac441a"
+      },
+      "epub": {
+        "filename": "ponto-final.epub",
+        "bytes": 249945,
+        "sha256": "6ac7739584b5697f731e5b9cd210823f95d00ca245fa971a05cd19c44385cab3"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/ponto-final/",
+    "language": "pt",
+    "description": "Soneto de Augusto Gil. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "fanatismo",
+    "title": "Fanatismo",
+    "author": "Florbela Espanca",
+    "collection": "Poesia",
+    "pdfPages": 5,
+    "downloads": {
+      "pdf": {
+        "filename": "fanatismo.pdf",
+        "bytes": 430512,
+        "sha256": "60857c5a7b5ea685efbcd3479843e365ae03dd7e6b2292a7fd41a5c70581c379"
+      },
+      "epub": {
+        "filename": "fanatismo.epub",
+        "bytes": 237016,
+        "sha256": "a4ca3676cb4910df5e9ebd942e4c84f658379c600c6e38d5c568b0f4a51198b9"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/fanatismo/",
+    "language": "pt",
+    "description": "Soneto de Florbela Espanca. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-ventura",
+    "title": "Á ventura",
+    "author": "Teixeira de Pascoaes",
+    "collection": "Poesia",
+    "pdfPages": 8,
+    "downloads": {
+      "pdf": {
+        "filename": "a-ventura.pdf",
+        "bytes": 469990,
+        "sha256": "5911cde69c0bb9642c654f84696152e17d9a1db0d83b3d8e7f4c57621dfb4fa5"
+      },
+      "epub": {
+        "filename": "a-ventura.epub",
+        "bytes": 251811,
+        "sha256": "624772547315b3230502bc24914258b66816276ffb70118d1d893b0b89237855"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-ventura/",
+    "language": "pt",
+    "description": "Poesia de Teixeira de Pascoaes. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "este-inferno-de-amar",
+    "title": "Este inferno de amar",
+    "author": "Almeida Garrett",
+    "collection": "Poesia",
+    "pdfPages": 5,
+    "downloads": {
+      "pdf": {
+        "filename": "este-inferno-de-amar.pdf",
+        "bytes": 509450,
+        "sha256": "9d79f94f24a39eacc6b09042368771d1558e786032e50957b5b0cdff5dcd6308"
+      },
+      "epub": {
+        "filename": "este-inferno-de-amar.epub",
+        "bytes": 300512,
+        "sha256": "a1db95846cbb56c550a52bd6f536c9a3f5bb4c13c1c5432af88a5d002674723f"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/este-inferno-de-amar/",
+    "language": "pt",
+    "description": "Poema de Almeida Garrett. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "pathologia-do-casamento",
+    "title": "Pathologia do casamento",
+    "author": "Camilo Castelo Branco",
+    "collection": "Teatro",
+    "pdfPages": 78,
+    "downloads": {
+      "pdf": {
+        "filename": "pathologia-do-casamento.pdf",
+        "bytes": 629571,
+        "sha256": "dbe38b3ab88cde98f2ea6d294ceb0646726d2087d28eba838d9d44c3aebde6ea"
+      },
+      "epub": {
+        "filename": "pathologia-do-casamento.epub",
+        "bytes": 341239,
+        "sha256": "c1b08d9ee1cd44f35c88005ac2ca0a792b496194bee9e0fe6c895978e9aeb986"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/pathologia-do-casamento/",
+    "language": "pt",
+    "description": "Drama de Camilo Castelo Branco. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "filodemo",
+    "title": "Filodemo",
+    "author": "Luís de Camões",
+    "collection": "Teatro",
+    "pdfPages": 122,
+    "downloads": {
+      "pdf": {
+        "filename": "filodemo.pdf",
+        "bytes": 692192,
+        "sha256": "639664c1cf97eee8ff318d770a89b039c5368c8222cb478429df1a1ae58fae61"
+      },
+      "epub": {
+        "filename": "filodemo.epub",
+        "bytes": 376501,
+        "sha256": "5502625f31c7d0b78c3e91f6772664b333d258b975b0118f74b371807e41eeaf"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/filodemo/",
+    "language": "pt",
+    "description": "Comédia de Luís de Camões. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "auto-da-alma",
+    "title": "Auto da Alma",
+    "author": "Gil Vicente",
+    "collection": "Teatro",
+    "pdfPages": 39,
+    "downloads": {
+      "pdf": {
+        "filename": "auto-da-alma.pdf",
+        "bytes": 555050,
+        "sha256": "965803f1747654b521a64ee0f9fb161e3a16c14e36e3c3598a9827c9f03cd30d"
+      },
+      "epub": {
+        "filename": "auto-da-alma.epub",
+        "bytes": 306604,
+        "sha256": "28eae53510cc0542d82fc0540980a4293bf6ff74099eea08c2098623e88ba97e"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/auto-da-alma/",
+    "language": "pt",
+    "description": "Auto de Gil Vicente. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "farsa-dos-almocreves",
+    "title": "Farsa dos Almocreves",
+    "author": "Gil Vicente",
+    "collection": "Teatro",
+    "pdfPages": 35,
+    "downloads": {
+      "pdf": {
+        "filename": "farsa-dos-almocreves.pdf",
+        "bytes": 684654,
+        "sha256": "b9a86d9d1c14c4489e8b02f1566e89d2e89f82a3b778ebfb0e84182f682f2a05"
+      },
+      "epub": {
+        "filename": "farsa-dos-almocreves.epub",
+        "bytes": 410903,
+        "sha256": "0c12a2976bc3cb7f06769ca7832980294d7740ee6e166e467295f63a5eead199"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/farsa-dos-almocreves/",
+    "language": "pt",
+    "description": "Farsa de Gil Vicente. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-virtude-laureada",
+    "title": "A virtude laureada",
+    "author": "Bocage",
+    "collection": "Teatro",
+    "pdfPages": 26,
+    "downloads": {
+      "pdf": {
+        "filename": "a-virtude-laureada.pdf",
+        "bytes": 552151,
+        "sha256": "baed065a4bdf8c7f6779a3045238e6786c4a3a6be8c91760e90b1c0982db2f97"
+      },
+      "epub": {
+        "filename": "a-virtude-laureada.epub",
+        "bytes": 309560,
+        "sha256": "51a46f2480b31fa8eb4c47dc538205cb27b49d430e67c9635ee67fd7899dadb5"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-virtude-laureada/",
+    "language": "pt",
+    "description": "Drama de Bocage. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "nova-castro",
+    "title": "Nova Castro",
+    "author": "João Baptista Gomes Júnior",
+    "collection": "Teatro",
+    "pdfPages": 73,
+    "downloads": {
+      "pdf": {
+        "filename": "nova-castro.pdf",
+        "bytes": 631647,
+        "sha256": "ee192ad17f36bd813784a8ab3ff9974cd6322def73e5be231683eba913043973"
+      },
+      "epub": {
+        "filename": "nova-castro.epub",
+        "bytes": 334284,
+        "sha256": "cf65821cf4025981a7ea62c73f959fb8873eadcdae416009c2f39f5bcede420b"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/nova-castro/",
+    "language": "pt",
+    "description": "Tragédia de João Baptista Gomes Júnior. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "macbeth-ensaio-de-eca",
+    "title": "Macbeth (ensaio de Eça)",
+    "author": "Eça de Queiroz",
+    "collection": "Ensaios",
+    "pdfPages": 14,
+    "downloads": {
+      "pdf": {
+        "filename": "macbeth-ensaio-de-eca.pdf",
+        "bytes": 488817,
+        "sha256": "cce7a9a4e20670a7cb79a496fc4b899399282f2cc5d01df91a94945b289a1757"
+      },
+      "epub": {
+        "filename": "macbeth-ensaio-de-eca.epub",
+        "bytes": 260643,
+        "sha256": "58eb39e555ff5e990426502bcd80d099537bff31a073f75075620ef44824ec76"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/macbeth-ensaio-de-eca/",
+    "language": "pt",
+    "description": "Ensaio de Eça sobre Macbeth, Shakespeare e a música de Verdi."
+  },
+  {
+    "id": "scenas-do-seculo-xviii-em-portugal",
+    "title": "Scenas do século XVIII em Portugal",
+    "author": "Maria Amália Vaz de Carvalho",
+    "collection": "História",
+    "pdfPages": 174,
+    "downloads": {
+      "pdf": {
+        "filename": "scenas-do-seculo-xviii-em-portugal.pdf",
+        "bytes": 815063,
+        "sha256": "01948d60a9802061f7bafdc7e34c0312ba296e7c1157957a232096d4c740b624"
+      },
+      "epub": {
+        "filename": "scenas-do-seculo-xviii-em-portugal.epub",
+        "bytes": 389412,
+        "sha256": "96e952ad828ca3661b7e23277e0f842c96212ee3e4321d59456abcdc1664236f"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/scenas-do-seculo-xviii-em-portugal/",
+    "language": "pt",
+    "description": "História de Maria Amália Vaz de Carvalho. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "alguns-homens-do-meu-tempo",
+    "title": "Alguns homens do meu tempo",
+    "author": "Maria Amália Vaz de Carvalho",
+    "collection": "Ensaios",
+    "pdfPages": 238,
+    "downloads": {
+      "pdf": {
+        "filename": "alguns-homens-do-meu-tempo.pdf",
+        "bytes": 896286,
+        "sha256": "d818365cc9a2efbe6ddf5a54a7dfa3bdfb72a2805ce33276a4458ab70e35b82a"
+      },
+      "epub": {
+        "filename": "alguns-homens-do-meu-tempo.epub",
+        "bytes": 479807,
+        "sha256": "43b70c2b3ff3f3db07b3a0bd52f5deeb2e29e88956b220dd29779258b4960e8e"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/alguns-homens-do-meu-tempo/",
+    "language": "pt",
+    "description": "Retratos literários de Maria Amália Vaz de Carvalho. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-philosophia-da-natureza-dos-naturalistas",
+    "title": "A philosophia da natureza dos naturalistas",
+    "author": "Antero de Quental",
+    "collection": "Ensaios",
+    "pdfPages": 40,
+    "downloads": {
+      "pdf": {
+        "filename": "a-philosophia-da-natureza-dos-naturalistas.pdf",
+        "bytes": 611636,
+        "sha256": "c3255bc8890f8adbeb286aeca63bebd65cb7ec9d6c66e46f3fdaa84047774ce2"
+      },
+      "epub": {
+        "filename": "a-philosophia-da-natureza-dos-naturalistas.epub",
+        "bytes": 349326,
+        "sha256": "325e128ecd10c3a6183bdb579688d6e3281f138085c290c96af6dc8e764ec918"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-philosophia-da-natureza-dos-naturalistas/",
+    "language": "pt",
+    "description": "Ensaio de Antero de Quental. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "entre-o-caffe-e-o-cognac",
+    "title": "Entre o caffé e o cognac",
+    "author": "Alberto Pimentel",
+    "collection": "Crónicas",
+    "pdfPages": 201,
+    "downloads": {
+      "pdf": {
+        "filename": "entre-o-caffe-e-o-cognac.pdf",
+        "bytes": 843941,
+        "sha256": "a01e07b3e06fe84e75a9401d47253ca3328ac21116eaba786836964252ac3323"
+      },
+      "epub": {
+        "filename": "entre-o-caffe-e-o-cognac.epub",
+        "bytes": 436262,
+        "sha256": "5731aff7783921032437e6e5d83a9c58d0f43b884a8a31e09f64d9d25ba1e833"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/entre-o-caffe-e-o-cognac/",
+    "language": "pt",
+    "description": "Crónicas de Alberto Pimentel. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-cancioneiro-portuguez-da-vaticana",
+    "title": "O cancioneiro portuguez da Vaticana",
+    "author": "Teófilo Braga",
+    "collection": "Ensaios",
+    "pdfPages": 52,
+    "downloads": {
+      "pdf": {
+        "filename": "o-cancioneiro-portuguez-da-vaticana.pdf",
+        "bytes": 573734,
+        "sha256": "d7a5b252352623b825ffd47182a04e5362e2eda669a81d044da0cd9c012f2d72"
+      },
+      "epub": {
+        "filename": "o-cancioneiro-portuguez-da-vaticana.epub",
+        "bytes": 296963,
+        "sha256": "5f874ed3bb706592c16139fd7ed9f6b918a52c60bb5b257bf6160b7f1ea65307"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-cancioneiro-portuguez-da-vaticana/",
+    "language": "pt",
+    "description": "Estudo de Teófilo Braga. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "chronica-de-el-rei-d-pedro-i",
+    "title": "Chronica de el-rei D. Pedro I",
+    "author": "Fernão Lopes",
+    "collection": "História",
+    "pdfPages": 133,
+    "downloads": {
+      "pdf": {
+        "filename": "chronica-de-el-rei-d-pedro-i.pdf",
+        "bytes": 707237,
+        "sha256": "b309708e5fcb595de9f7ff068628515d9b2d3ecf5a92209babd1516edde08ebf"
+      },
+      "epub": {
+        "filename": "chronica-de-el-rei-d-pedro-i.epub",
+        "bytes": 370508,
+        "sha256": "5ca8ba011c309aecb4fc32e3ff5eec9e2d1b900f2a983766c8fd9f2d700f9be9"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/chronica-de-el-rei-d-pedro-i/",
+    "language": "pt",
+    "description": "Crónica histórica de Fernão Lopes. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "chronica-de-el-rei-d-affonso-henriques",
+    "title": "Chronica de el-rei D. Affonso Henriques",
+    "author": "Duarte Galvão",
+    "collection": "História",
+    "pdfPages": 136,
+    "downloads": {
+      "pdf": {
+        "filename": "chronica-de-el-rei-d-affonso-henriques.pdf",
+        "bytes": 876369,
+        "sha256": "afab06a3b23220f705069e18cb601dd03f81bc4dea3ce40a663ff4417d879189"
+      },
+      "epub": {
+        "filename": "chronica-de-el-rei-d-affonso-henriques.epub",
+        "bytes": 511371,
+        "sha256": "c77a44c18a0b5c4c14f484ed317a8fcf6475ebf459590c173035b36b6efce839"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/chronica-de-el-rei-d-affonso-henriques/",
+    "language": "pt",
+    "description": "Crónica histórica de Duarte Galvão. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "portugal-perante-a-revolucao-de-hespanha",
+    "title": "Portugal perante a revolução de Hespanha",
+    "author": "Antero de Quental",
+    "collection": "Ensaios",
+    "pdfPages": 44,
+    "downloads": {
+      "pdf": {
+        "filename": "portugal-perante-a-revolucao-de-hespanha.pdf",
+        "bytes": 554681,
+        "sha256": "5dcf935341ba0ee4e1efd90168acde924f84ff6cf9674ecde49132f0b5c16a3f"
+      },
+      "epub": {
+        "filename": "portugal-perante-a-revolucao-de-hespanha.epub",
+        "bytes": 295859,
+        "sha256": "194aa2b2a3275f2ea317a06f56176480875f5c54cb8897466a995544127fbe50"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/portugal-perante-a-revolucao-de-hespanha/",
+    "language": "pt",
+    "description": "Ensaio político de Antero de Quental. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "consideracoes-sobre-a-philosophia-da-historia-litteraria-portugueza",
+    "title": "Considerações sobre a Philosophia da Historia Litteraria Portugueza",
+    "author": "Antero de Quental",
+    "collection": "Ensaios",
+    "pdfPages": 38,
+    "downloads": {
+      "pdf": {
+        "filename": "consideracoes-sobre-a-philosophia-da-historia-litteraria-portugueza.pdf",
+        "bytes": 616009,
+        "sha256": "c016b855bf04296f69bec16e7d2805732b32a90539dd4fa6b4fe9f1e83570b8a"
+      },
+      "epub": {
+        "filename": "consideracoes-sobre-a-philosophia-da-historia-litteraria-portugueza.epub",
+        "bytes": 341976,
+        "sha256": "f4f3faacb668a8831b59b12277803705da550eafa8d8dfcfd4dda2b1d890f0b7"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/consideracoes-sobre-a-philosophia-da-historia-litteraria-portugueza/",
+    "language": "pt",
+    "description": "História literária de Antero de Quental. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "historia-da-litteratura-portugueza-introduccao-e-theoria",
+    "title": "Historia da litteratura portugueza: Introducção e theoria",
+    "author": "Teófilo Braga",
+    "collection": "Ensaios",
+    "pdfPages": 391,
+    "downloads": {
+      "pdf": {
+        "filename": "historia-da-litteratura-portugueza-introduccao-e-theoria.pdf",
+        "bytes": 1379897,
+        "sha256": "7d2396b0bb7b3dc4bb18bf7f0cb5580a5c9d942875ace74867138c452eeddfa9"
+      },
+      "epub": {
+        "filename": "historia-da-litteratura-portugueza-introduccao-e-theoria.epub",
+        "bytes": 645262,
+        "sha256": "defe74f4ba791356779dce34164ee33e499cdff7675c703d61ff41a21aca3a8b"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/historia-da-litteratura-portugueza-introduccao-e-theoria/",
+    "language": "pt",
+    "description": "História literária de Teófilo Braga. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "julio-diniz-esboco-biographico",
+    "title": "Julio Diniz: Esboço Biographico",
+    "author": "Alberto Pimentel",
+    "collection": "História",
+    "pdfPages": 55,
+    "downloads": {
+      "pdf": {
+        "filename": "julio-diniz-esboco-biographico.pdf",
+        "bytes": 674711,
+        "sha256": "4053fa961208b500d199211726afa213294e3a95da6013c7c06a0016542739aa"
+      },
+      "epub": {
+        "filename": "julio-diniz-esboco-biographico.epub",
+        "bytes": 384813,
+        "sha256": "0ea00268e81545e9582a5ae0403604ef0ee58e3a13d87bf41006fb31d5066912"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/julio-diniz-esboco-biographico/",
+    "language": "pt",
+    "description": "Esboço biográfico de Júlio Dinis, escrito por Alberto Pimentel."
+  },
+  {
+    "id": "ultimatum-alvaro-de-campos",
+    "title": "Ultimatum",
+    "author": "Fernando Pessoa (Álvaro de Campos)",
+    "collection": "Ensaios",
+    "pdfPages": 28,
+    "downloads": {
+      "pdf": {
+        "filename": "ultimatum-alvaro-de-campos.pdf",
+        "bytes": 517462,
+        "sha256": "a7a565c25742ef0611d05c3db39af0a8f88579ecf604c1523106fef6776fcf25"
+      },
+      "epub": {
+        "filename": "ultimatum-alvaro-de-campos.epub",
+        "bytes": 276589,
+        "sha256": "0ae12eabe952a25534a8602fc6ceba6a531863840e98475eb73440c504b9679d"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/ultimatum-alvaro-de-campos/",
+    "language": "pt",
+    "description": "Manifesto de 1917 assinado por Álvaro de Campos, heterónimo de Fernando Pessoa."
   }
 ]
