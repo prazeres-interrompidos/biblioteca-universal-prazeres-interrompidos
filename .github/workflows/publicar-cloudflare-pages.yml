@@ -1,0 +1,170 @@
+name: Publicar manualmente na Cloudflare
+
+# Sem disparos em commits ou pedidos de integração. Usar só com o lote aprovado.
+'on':
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "Testar ligação não altera o site"
+        type: choice
+        options:
+          - testar-ligacao
+          - validar-pacote
+          - publicar
+        default: testar-ligacao
+        required: true
+      release_tag:
+        description: "Etiqueta da Release (cloudflare-pages-AAAAMMDD-NN)"
+        type: string
+        required: false
+      sha256:
+        description: "SHA-256 do ZIP aprovado"
+        type: string
+        required: false
+      ficheiros:
+        description: "Número de ficheiros do site completo"
+        type: string
+        required: false
+      versao_anterior:
+        description: "ID da versão em produção no momento da aprovação"
+        type: string
+        required: false
+      confirmacao:
+        description: "Para publicar, escreve PUBLICAR LOTE APROVADO"
+        type: string
+        required: false
+
+permissions: {}
+concurrency:
+  group: biblioteca-universal-cloudflare-pages
+  cancel-in-progress: false
+
+env:
+  CF_PROJECT: biblioteca-universal-prazeres-interrompidos
+  CLOUDFLARE_ACCOUNT_ID: 668e0c58a5872edfbc7ee72317ce4159
+
+jobs:
+  manual:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Validar o pacote estático sem credenciais
+        if: inputs.modo != 'testar-ligacao'
+        env:
+          MODE: ${{ inputs.modo }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
+          APPROVED_SHA: ${{ inputs.sha256 }}
+          EXPECTED_FILES: ${{ inputs.ficheiros }}
+          PREVIOUS: ${{ inputs.versao_anterior }}
+          CONFIRMATION: ${{ inputs.confirmacao }}
+        run: |
+          set -euo pipefail
+          [[ "$MODE" == validar-pacote || "$MODE" == publicar ]]
+          if [[ "$MODE" == publicar && "$CONFIRMATION" != 'PUBLICAR LOTE APROVADO' ]]; then
+            echo 'Falta a confirmação explícita da publicação.' >&2
+            exit 1
+          fi
+          [[ "$RELEASE_TAG" =~ ^cloudflare-pages-[0-9]{8}-[0-9]{2}$ ]] || { echo 'Etiqueta inválida.' >&2; exit 1; }
+          [[ "$APPROVED_SHA" =~ ^[0-9a-f]{64}$ ]] || { echo 'SHA-256 inválido.' >&2; exit 1; }
+          [[ "$EXPECTED_FILES" =~ ^[1-9][0-9]{3,4}$ ]] && ((EXPECTED_FILES >= 1053 && EXPECTED_FILES <= 20000)) || { echo 'Número de ficheiros inválido.' >&2; exit 1; }
+          [[ "$PREVIOUS" =~ ^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$ ]] || { echo 'ID da versão inválido.' >&2; exit 1; }
+          archive="$RUNNER_TEMP/cloudflare-pages.zip"
+          curl --silent --show-error --fail --location --proto '=https' --proto-redir '=https' --retry 2 --max-time 240 --max-filesize 1073741824 --output "$archive" "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/$RELEASE_TAG/cloudflare-pages.zip"
+          printf '%s  %s\n' "$APPROVED_SHA" "$archive" | sha256sum --check
+          python3 - "$archive" "$RUNNER_TEMP/pages-checked" "$EXPECTED_FILES" <<'PY'
+          import re, shutil, stat, sys, zipfile
+          from pathlib import Path
+          from unicodedata import normalize
+
+          archive, output, expected = sys.argv[1:]
+          base = Path(output)
+          allowed = {".html",".css",".js",".mjs",".json",".webmanifest",".xml",".txt",".svg",".png",".jpg",".jpeg",".webp",".gif",".avif",".ico",".pdf",".epub",".woff",".woff2",".ttf",".otf",".mp3",".ogg"}
+          forbidden = {"_worker.js", "_redirects", "_headers", "_routes.json", "functions"}
+          seen = set()
+          files = []
+          with zipfile.ZipFile(archive) as z:
+              for item in z.infolist():
+                  name = item.orig_filename.removesuffix("/")
+                  parts = name.split("/")
+                  canonical = normalize("NFC",name).casefold()
+                  kind = stat.S_IFMT(item.external_attr >> 16)
+                  if item.orig_filename != item.filename or "\\" in name or re.search(r"[\x00-\x1f\x7f:]",name):
+                      raise SystemExit("Caminho inválido no ZIP.")
+                  if any(not p or p.startswith(".") or p.casefold() in forbidden for p in parts) or canonical in seen:
+                      raise SystemExit("Caminho inseguro, duplicado ou reservado no ZIP.")
+                  seen.add(canonical)
+                  if item.is_dir():
+                      if kind not in (0, stat.S_IFDIR):
+                          raise SystemExit("Diretório inválido no ZIP.")
+                      continue
+                  if kind not in (0, stat.S_IFREG) or item.flag_bits & 1 or item.file_size > 25 * 1024**2 or Path(name).suffix.lower() not in allowed:
+                      raise SystemExit("Ficheiro inválido ou acima de 25 MiB.")
+                  files.append(item)
+              if len(files) != int(expected) or sum(f.file_size for f in files) > 5 * 1024**3:
+                  raise SystemExit("Tamanho ou número de ficheiros diferente do aprovado.")
+              names = {f.filename for f in files}
+              required = {"classicos/livros/anna-karenina/index.html", "classicos/livros/antony-and-cleopatra/index.html"}
+              if not required <= names or not any(n.startswith("downloads/") and n.endswith(".epub") for n in names) or not any(n.startswith("downloads/") and n.endswith(".pdf") for n in names):
+                  raise SystemExit("O ZIP não contém os leitores e downloads esperados do site completo.")
+              base.mkdir()
+              for item in files:
+                  path = base / item.filename
+                  path.parent.mkdir(parents=True, exist_ok=True)
+                  with z.open(item) as source, path.open("xb") as target:
+                      shutil.copyfileobj(source, target, 1024**2)
+          print("Pacote estático verificado.")
+          PY
+
+      - name: Preparar Wrangler sem expor credenciais
+        if: inputs.modo == 'publicar'
+        run: |
+          set -euo pipefail
+          mkdir "$RUNNER_TEMP/cf-client"
+          cd "$RUNNER_TEMP/cf-client"
+          npm install --ignore-scripts --no-audit --no-fund --save-exact wrangler@4.175.0
+
+      - name: Confirmar ligação e versão atual
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          MODE: ${{ inputs.modo }}
+          PREVIOUS: ${{ inputs.versao_anterior }}
+        run: |
+          set -euo pipefail
+          test -n "$CLOUDFLARE_API_TOKEN"
+          result="$RUNNER_TEMP/cf-project.json"
+          curl --silent --show-error --fail --max-time 30 --header "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects/$CF_PROJECT" --output "$result"
+          jq -e --arg project "$CF_PROJECT" '.success == true and .result.name == $project and .result.production_branch == "main"' "$result" >/dev/null
+          if [[ "$MODE" != 'testar-ligacao' ]]; then
+            jq -e --arg previous "$PREVIOUS" '.result.canonical_deployment.id == $previous' "$result" >/dev/null || { echo 'A produção mudou desde a aprovação. Publicação cancelada.' >&2; exit 1; }
+          fi
+          if [[ "$MODE" != 'publicar' ]]; then
+            echo 'Verificação concluída. Nada foi publicado.'
+          fi
+
+      - name: Publicar apenas após pedido manual explícito
+        if: inputs.modo == 'publicar' && inputs.confirmacao == 'PUBLICAR LOTE APROVADO'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/cf-client"
+          ./node_modules/.bin/wrangler pages deploy "$RUNNER_TEMP/pages-checked" --project-name="$CF_PROJECT" --branch=main
+
+      - name: Verificar a nova publicação
+        if: inputs.modo == 'publicar'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          PREVIOUS: ${{ inputs.versao_anterior }}
+        run: |
+          set -euo pipefail
+          for i in {1..18}; do
+            if curl --silent --show-error --fail --max-time 20 --header "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects/$CF_PROJECT" |
+              jq -e --arg previous "$PREVIOUS" '.success == true and .result.canonical_deployment.id != $previous and .result.canonical_deployment.id != null and .result.canonical_deployment.environment == "production" and .result.canonical_deployment.latest_stage.status == "success"' >/dev/null; then
+              echo 'Nova publicação confirmada na Cloudflare.'
+              exit 0
+            fi
+            sleep 10
+          done
+          echo 'A Cloudflare não confirmou a nova versão dentro do prazo. Verifica o painel antes de repetir.' >&2
+          exit 1
