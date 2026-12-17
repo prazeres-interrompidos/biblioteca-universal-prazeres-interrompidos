@@ -17760,5 +17760,28 @@
     "hosting": "cloudflare",
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-sonnets-william-shakespeare/",
     "description": "The Sonnets, de William Shakespeare. Edição dos 154 sonetos em inglês, com a grafia da fonte e um índice por soneto."
+  },
+  {
+    "id": "venus-and-adonis",
+    "title": "Venus and Adonis",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Poesia",
+    "pdfPages": 56,
+    "downloads": {
+      "pdf": {
+        "filename": "venus-and-adonis.pdf",
+        "bytes": 890854,
+        "sha256": "6d2d62ecfdd24f745b59fbae603ae07b8bd7ab72d23dc59eb917ef47e31a1542"
+      },
+      "epub": {
+        "filename": "venus-and-adonis.epub",
+        "bytes": 636145,
+        "sha256": "01291ed85136d852fd5ab854b08b5cbba6fc10361b77ea8bb66b7f3a9cfd5939"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/venus-and-adonis/",
+    "description": "Venus and Adonis, de William Shakespeare. Poema narrativo de 1593, em inglês, com dedicatória original e 1 194 versos."
   }
 ]
