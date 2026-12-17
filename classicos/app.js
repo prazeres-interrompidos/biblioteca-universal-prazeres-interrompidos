@@ -140,6 +140,7 @@
     // Keep the displayed bibliographic credit; index each credited coauthor separately.
     const jointCredits = new Map([
       ['Eça de Queiroz e Ramalho Ortigão', ['Eça de Queiroz', 'Ramalho Ortigão']],
+      ['William Shakespeare e John Fletcher', ['William Shakespeare', 'John Fletcher']],
     ]);
     const authorNames = b => jointCredits.get(b.author) || [b.author];
     const uniqueAuthors = entries => new Set(entries.flatMap(authorNames).filter(Boolean));

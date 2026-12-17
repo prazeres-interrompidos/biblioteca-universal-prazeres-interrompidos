@@ -17576,5 +17576,166 @@
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-two-gentlemen-of-verona/",
     "hosting": "cloudflare",
     "description": "The Two Gentlemen of Verona, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "coriolanus",
+    "title": "Coriolanus",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 166,
+    "downloads": {
+      "pdf": {
+        "filename": "coriolanus.pdf",
+        "bytes": 917467,
+        "sha256": "23e898474a92fd4712af8cd7d8ddfeb15ec5621f1b5b747bfbb25d9d6b0c9256"
+      },
+      "epub": {
+        "filename": "coriolanus.epub",
+        "bytes": 712910,
+        "sha256": "afd38cb58d90f96e46348bb39a4b934af091073bf43c613ef1a901292b21fb03"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/coriolanus/",
+    "hosting": "cloudflare",
+    "description": "Coriolanus, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "cymbeline",
+    "title": "Cymbeline",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 155,
+    "downloads": {
+      "pdf": {
+        "filename": "cymbeline.pdf",
+        "bytes": 999213,
+        "sha256": "1f5d394987d6ffdc205e7644027029291d3cba31d0cdfbe9ccdf925ba39c010f"
+      },
+      "epub": {
+        "filename": "cymbeline.epub",
+        "bytes": 802609,
+        "sha256": "8970d28186e26b63cba7d4026b9dcddde1654db78a454731e195c5f0e65e4d76"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/cymbeline/",
+    "hosting": "cloudflare",
+    "description": "Cymbeline, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "pericles-prince-of-tyre",
+    "title": "Pericles, Prince of Tyre",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 109,
+    "downloads": {
+      "pdf": {
+        "filename": "pericles-prince-of-tyre.pdf",
+        "bytes": 861162,
+        "sha256": "15dab956bb450e14df3ff59812df95992a332d037442fb71936be927548f9f71"
+      },
+      "epub": {
+        "filename": "pericles-prince-of-tyre.epub",
+        "bytes": 708710,
+        "sha256": "b37771cf6a13ee200680c4be7f65f1cb31bb3bfb93150c9805d7bb1a2bf3463c"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/pericles-prince-of-tyre/",
+    "hosting": "cloudflare",
+    "description": "Pericles, Prince of Tyre, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "the-two-noble-kinsmen",
+    "title": "The Two Noble Kinsmen",
+    "author": "William Shakespeare e John Fletcher",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 145,
+    "downloads": {
+      "pdf": {
+        "filename": "the-two-noble-kinsmen.pdf",
+        "bytes": 894354,
+        "sha256": "f226988e86b850b5d653fa37fe8716404ca194838c14aceebdc240a08814a290"
+      },
+      "epub": {
+        "filename": "the-two-noble-kinsmen.epub",
+        "bytes": 706829,
+        "sha256": "594348182db8b8ea229b41b0ece8129ede6c1eebd88a6c6b51103907b41b93db"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-two-noble-kinsmen/",
+    "hosting": "cloudflare",
+    "description": "The Two Noble Kinsmen, de William Shakespeare e John Fletcher. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "timon-of-athens",
+    "title": "Timon of Athens",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 116,
+    "downloads": {
+      "pdf": {
+        "filename": "timon-of-athens.pdf",
+        "bytes": 868443,
+        "sha256": "62750c37ebe0459571602dd043b9cde8e163067115183d155eecafff3d6c4a76"
+      },
+      "epub": {
+        "filename": "timon-of-athens.epub",
+        "bytes": 712378,
+        "sha256": "800d7272ddd5d6e28c6b09008f573accef45d63e4a6c999ff78bcd57ecedeb35"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/timon-of-athens/",
+    "hosting": "cloudflare",
+    "description": "Timon of Athens, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "titus-andronicus",
+    "title": "Titus Andronicus",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 112,
+    "downloads": {
+      "pdf": {
+        "filename": "titus-andronicus.pdf",
+        "bytes": 723029,
+        "sha256": "b4af27c3189f9a276609bff6de4c65b66eaebbc369c86359634b96c19a2766af"
+      },
+      "epub": {
+        "filename": "titus-andronicus.epub",
+        "bytes": 565859,
+        "sha256": "a4a17b209bf087f3fa403988a444e4b6e623b4ab2065242871d9d1a058d4b07f"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/titus-andronicus/",
+    "hosting": "cloudflare",
+    "description": "Titus Andronicus, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
+  },
+  {
+    "id": "troilus-and-cressida",
+    "title": "Troilus and Cressida",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Teatro",
+    "pdfPages": 159,
+    "downloads": {
+      "pdf": {
+        "filename": "troilus-and-cressida.pdf",
+        "bytes": 831742,
+        "sha256": "d8360e147f406c48d444af669933f15d7109d63cd8bcfbb660cd54841923c4a9"
+      },
+      "epub": {
+        "filename": "troilus-and-cressida.epub",
+        "bytes": 635787,
+        "sha256": "6bc3d2939d523ede3eaff7a2f49f3dfdb8fe47892e0d288fcbbe3df92455a2ae"
+      }
+    },
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/troilus-and-cressida/",
+    "hosting": "cloudflare",
+    "description": "Troilus and Cressida, de William Shakespeare. Texto integral em inglês, com a grafia da fonte preservada."
   }
 ]
