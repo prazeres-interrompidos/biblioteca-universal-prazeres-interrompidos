@@ -17783,5 +17783,74 @@
     "hosting": "cloudflare",
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/venus-and-adonis/",
     "description": "Venus and Adonis, de William Shakespeare. Poema narrativo de 1593, em inglês, com dedicatória original e 1 194 versos."
+  },
+  {
+    "id": "the-rape-of-lucrece",
+    "title": "The Rape of Lucrece",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Poesia",
+    "pdfPages": 97,
+    "downloads": {
+      "pdf": {
+        "filename": "the-rape-of-lucrece.pdf",
+        "bytes": 954155,
+        "sha256": "c985b09e2a410e64d2bc66b6130a96794a8076335fb17404edfe2282526ca8f2"
+      },
+      "epub": {
+        "filename": "the-rape-of-lucrece.epub",
+        "bytes": 656505,
+        "sha256": "1c5e464f43ce57a3819bbddc7f38af721300e5d0956b550c4aa4f3c88d271f2c"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-rape-of-lucrece/",
+    "description": "Poema narrativo de 1594, em inglês, com a dedicatória e o argumento da fonte."
+  },
+  {
+    "id": "the-phoenix-and-the-turtle",
+    "title": "The Phoenix and the Turtle",
+    "author": "William Shakespeare",
+    "language": "en",
+    "collection": "Poesia",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "the-phoenix-and-the-turtle.pdf",
+        "bytes": 610766,
+        "sha256": "a7afafdc17c676804d06ada343e7f0f800fd2e8db684250757f8127fc40d0ab4"
+      },
+      "epub": {
+        "filename": "the-phoenix-and-the-turtle.epub",
+        "bytes": 446696,
+        "sha256": "2a2928a6874f986d22442763895d0bbfb829c51bd016abfe6f306e57f3326b90"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-phoenix-and-the-turtle/",
+    "description": "Poema alegórico de 1601, em inglês, com o lamento final «Threnos»."
+  },
+  {
+    "id": "a-lovers-complaint",
+    "title": "A Lover’s Complaint",
+    "author": "Atribuído a William Shakespeare",
+    "language": "en",
+    "collection": "Poesia",
+    "pdfPages": 21,
+    "downloads": {
+      "pdf": {
+        "filename": "a-lovers-complaint.pdf",
+        "bytes": 828474,
+        "sha256": "b72efee7cab11b3526ac564fed0550d35df9f6d0f5c1ebf49930fcde287c4384"
+      },
+      "epub": {
+        "filename": "a-lovers-complaint.epub",
+        "bytes": 611930,
+        "sha256": "0bd2d510504d571494366b3fc2f8a9384ff845f1e51189d978b99e0f9f0db056"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-lovers-complaint/",
+    "description": "Poema publicado em 1609, em inglês, atribuído a William Shakespeare. A autoria é discutida."
   }
 ]
