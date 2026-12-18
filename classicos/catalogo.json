@@ -21320,4 +21320,419 @@
     "language": "pt",
     "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos. Incluem-se os dois livros de Folhas Cahidas, com Este inferno de amar, e a versão portuguesa da canção finlandesa. Não se reproduzem os textos paralelos da canção nem o comentário em francês da edição-fonte. As Fábulas e os Sonetos anteriores não pertencem a este núcleo."
   }
+,
+  {
+    "id": "obras-poeticas-de-gregorio-de-mattos-guerra",
+    "title": "Obras poeticas de Gregorio de Mattos Guerra · Tomo I",
+    "author": "Gregório de Matos (atribuído)",
+    "collection": "Poesia",
+    "pdfPages": 298,
+    "downloads": {
+      "pdf": {
+        "filename": "obras-poeticas-de-gregorio-de-mattos-guerra.pdf",
+        "bytes": 1218117,
+        "sha256": "a3385194aed2671141d0d26998fe6a2141a445159b44fc4629e55916c0b2f75a"
+      },
+      "epub": {
+        "filename": "obras-poeticas-de-gregorio-de-mattos-guerra.epub",
+        "bytes": 701679,
+        "sha256": "5dafd3b1599ca9b393791c2a1072a4402774e0f1adf1c0b211a59974b27f7324"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/obras-poeticas-de-gregorio-de-mattos-guerra/",
+    "language": "pt",
+    "description": "Obras poeticas de Gregorio de Mattos Guerra, de Gregório de Matos (atribuído). Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "memorias-de-um-pobre-diabo",
+    "title": "Memorias de um pobre diabo",
+    "author": "Bruno Seabra",
+    "collection": "Romance",
+    "pdfPages": 68,
+    "downloads": {
+      "pdf": {
+        "filename": "memorias-de-um-pobre-diabo.pdf",
+        "bytes": 700528,
+        "sha256": "1ac9a9a38147e7ddc84fee0f7b4b94506fa980c105f4c09ca3f824236a8f5f74"
+      },
+      "epub": {
+        "filename": "memorias-de-um-pobre-diabo.epub",
+        "bytes": 552084,
+        "sha256": "50fc9015ba724ffa3924dfda7118b614d628b884f164e6f738134df320c39845"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/memorias-de-um-pobre-diabo/",
+    "language": "pt",
+    "description": "Memorias de um pobre diabo, de Bruno Seabra. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "entre-as-nympheas",
+    "title": "Entre as Nymphéas",
+    "author": "João Marques de Carvalho",
+    "collection": "Prosa literária",
+    "pdfPages": 67,
+    "downloads": {
+      "pdf": {
+        "filename": "entre-as-nympheas.pdf",
+        "bytes": 874614,
+        "sha256": "8f7e15480fa41120ef60f9eed0b974a86745bb2adcdbcbd69e9a3aadb5b1d573"
+      },
+      "epub": {
+        "filename": "entre-as-nympheas.epub",
+        "bytes": 719842,
+        "sha256": "ca383d62df80896d350850f4acae5ded0f593d3d64d12986c334ccf6c5ca9eb3"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/entre-as-nympheas/",
+    "language": "pt",
+    "description": "Entre as Nymphéas, de João Marques de Carvalho. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "christovam-colombo-e-o-descobrimento-da-america",
+    "title": "Christovam Colombo e o descobrimento da America",
+    "author": "J. M. Pereira da Silva",
+    "collection": "História",
+    "pdfPages": 115,
+    "downloads": {
+      "pdf": {
+        "filename": "christovam-colombo-e-o-descobrimento-da-america.pdf",
+        "bytes": 809792,
+        "sha256": "4e165af78cb2f348f746e04a02dd4d7cab2d66c4010ff9a7258bef66adbdf769"
+      },
+      "epub": {
+        "filename": "christovam-colombo-e-o-descobrimento-da-america.epub",
+        "bytes": 597113,
+        "sha256": "b7fa5c95c6cb1b79bec99df14c403c5e22ea22557ee96d1962a334041e7f0edf"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/christovam-colombo-e-o-descobrimento-da-america/",
+    "language": "pt",
+    "description": "Christovam Colombo e o descobrimento da America, de J. M. Pereira da Silva. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "apontamentos-sobre-a-via-de-communicacao-do-rio-madeira",
+    "title": "Apontamentos sobre a via de communicação do rio Madeira",
+    "author": "Antônio Pereira Rebouças Filho",
+    "collection": "História",
+    "pdfPages": 83,
+    "downloads": {
+      "pdf": {
+        "filename": "apontamentos-sobre-a-via-de-communicacao-do-rio-madeira.pdf",
+        "bytes": 996093,
+        "sha256": "8cf4836fc37e72531501c53bb2e6219410400255b5872182632150730773ab5e"
+      },
+      "epub": {
+        "filename": "apontamentos-sobre-a-via-de-communicacao-do-rio-madeira.epub",
+        "bytes": 816627,
+        "sha256": "a8d0efb56d97c1f227615289c56601c049f1d630f22c097715cc056622f807f5"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/apontamentos-sobre-a-via-de-communicacao-do-rio-madeira/",
+    "language": "pt",
+    "description": "Apontamentos sobre a via de communicação do rio Madeira, de Antônio Pereira Rebouças Filho. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "memoria-sobre-a-plantacao-dos-algodoes",
+    "title": "Memoria sobre a plantação dos algodões",
+    "author": "José de Sá Betencourt",
+    "collection": "História",
+    "pdfPages": 27,
+    "downloads": {
+      "pdf": {
+        "filename": "memoria-sobre-a-plantacao-dos-algodoes.pdf",
+        "bytes": 824801,
+        "sha256": "02653ee860000663ecdac235763705999779c138e4ef2cb1e6ebb43d59c38d32"
+      },
+      "epub": {
+        "filename": "memoria-sobre-a-plantacao-dos-algodoes.epub",
+        "bytes": 709297,
+        "sha256": "c2304b70c8e4a03f34fa210ab40b2499b5f8efb27ec1ff473d4e8e1e9239c75b"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/memoria-sobre-a-plantacao-dos-algodoes/",
+    "language": "pt",
+    "description": "Memoria sobre a plantação dos algodões, de José de Sá Betencourt. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "complicacoes-psychologicas",
+    "title": "Complicações psychologicas",
+    "author": "João Marques de Carvalho",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "complicacoes-psychologicas.pdf",
+        "bytes": 668485,
+        "sha256": "8a385878484ef3a762d44f1877cacf19dbbcc6a09c8b51310b8cb1bbf324f183"
+      },
+      "epub": {
+        "filename": "complicacoes-psychologicas.epub",
+        "bytes": 572240,
+        "sha256": "96ecf08b2d8dfd7652551ba1d6784af15d8b668b3c13b560871cb20dd40f2924"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/complicacoes-psychologicas/",
+    "language": "pt",
+    "description": "Complicações psychologicas, de João Marques de Carvalho. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "alegria-gauleza",
+    "title": "Alegria gauleza",
+    "author": "João Marques de Carvalho",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "alegria-gauleza.pdf",
+        "bytes": 933617,
+        "sha256": "8abcd8bda8a4fba097e5946daf5611351f342decd8b1cc0e7fd6c88bf13013c0"
+      },
+      "epub": {
+        "filename": "alegria-gauleza.epub",
+        "bytes": 837457,
+        "sha256": "5117f9e0b77e0fa201c6e237ba1398fa30e4939a12bd760bedd4d4fd347837f3"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/alegria-gauleza/",
+    "language": "pt",
+    "description": "Alegria gauleza, de João Marques de Carvalho. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "ao-despertar",
+    "title": "Ao despertar",
+    "author": "João Marques de Carvalho",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "ao-despertar.pdf",
+        "bytes": 641363,
+        "sha256": "bf0cb2c38a7c32965859794b2d9944c5fe73a7f4a87a5aeaeff0873502d06d1f"
+      },
+      "epub": {
+        "filename": "ao-despertar.epub",
+        "bytes": 545354,
+        "sha256": "f08da1c8635d58474a323b49dab50c81b06db00918f1f8926dfa1ff45edf1d70"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/ao-despertar/",
+    "language": "pt",
+    "description": "Ao despertar, de João Marques de Carvalho. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-liccao-de-paleographo",
+    "title": "A licção de «Paleographo»",
+    "author": "João Marques de Carvalho",
+    "collection": "Contos",
+    "pdfPages": 8,
+    "downloads": {
+      "pdf": {
+        "filename": "a-liccao-de-paleographo.pdf",
+        "bytes": 701782,
+        "sha256": "3844ee86e6ad3863d223e77224da6860d2f0e94de3250f3179b0ae69cdbfa025"
+      },
+      "epub": {
+        "filename": "a-liccao-de-paleographo.epub",
+        "bytes": 608820,
+        "sha256": "78e27d664acfa9746b0c6bd52634fee461381083550cfb138d30d89d5664283f"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-liccao-de-paleographo/",
+    "language": "pt",
+    "description": "A licção de «Paleographo», de João Marques de Carvalho. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "ao-soprar-a-vela",
+    "title": "Ao soprar á véla",
+    "author": "João Marques de Carvalho",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "ao-soprar-a-vela.pdf",
+        "bytes": 631941,
+        "sha256": "66228d1911088c4ca73065a5cbb8e768ac142110a0a7fd4ea21c4bb377aa5404"
+      },
+      "epub": {
+        "filename": "ao-soprar-a-vela.epub",
+        "bytes": 536438,
+        "sha256": "b2a8044fb98be7b7c9bed4dd980dcbc8b9d2e83ae58f7d19ea88b3630f762333"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/ao-soprar-a-vela/",
+    "language": "pt",
+    "description": "Ao soprar á véla, de João Marques de Carvalho. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "voluptuosas",
+    "title": "Voluptuosas",
+    "author": "Almachio Diniz",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "voluptuosas.pdf",
+        "bytes": 731888,
+        "sha256": "febdc75ad831cdeac82926ea617d5cf69e7bfc2cc0c7cedf50a4d3921c18ef17"
+      },
+      "epub": {
+        "filename": "voluptuosas.epub",
+        "bytes": 636751,
+        "sha256": "bee8bb800f78273ef7dc8fa963065b35a85488b292465162ff9afe4841b6d92b"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/voluptuosas/",
+    "language": "pt",
+    "description": "Voluptuosas, de Almachio Diniz. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-vista-da-denuncia",
+    "title": "Á vista da denuncia",
+    "author": "Almachio Diniz",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "a-vista-da-denuncia.pdf",
+        "bytes": 687257,
+        "sha256": "826e288570c17aa5e1ecf45e0f6f3a27a4a835ea73cdd54d63e640badef436e9"
+      },
+      "epub": {
+        "filename": "a-vista-da-denuncia.epub",
+        "bytes": 591732,
+        "sha256": "3fb32b34e6574ee327fd07afcfc3d781eedfec6a862ae0e3477ac56bee7bf444"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-vista-da-denuncia/",
+    "language": "pt",
+    "description": "Á vista da denuncia, de Almachio Diniz. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "irado-ate-a-cura",
+    "title": "Irado até à cura...",
+    "author": "Almachio Diniz",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "irado-ate-a-cura.pdf",
+        "bytes": 553550,
+        "sha256": "cf08e420d4223d110169b30f3cab47bfb74717513a7be9c4a19af62c7ee93255"
+      },
+      "epub": {
+        "filename": "irado-ate-a-cura.epub",
+        "bytes": 457864,
+        "sha256": "350236a730a69496419015e4707da6d5ecbf1641d04eb35fed02b5b6205aca29"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/irado-ate-a-cura/",
+    "language": "pt",
+    "description": "Irado até à cura..., de Almachio Diniz. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "depois-do-cometa",
+    "title": "Depois do cometa",
+    "author": "Almachio Diniz",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "depois-do-cometa.pdf",
+        "bytes": 639520,
+        "sha256": "f0dec215da44817ec10688e10e589a62a2bf4b3da1e340e15d74327a7028e2fa"
+      },
+      "epub": {
+        "filename": "depois-do-cometa.epub",
+        "bytes": 544253,
+        "sha256": "08812a4bd78e879e603601235e1a58deb976fb3a2a15fe10844b70cfc86db6fe"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/depois-do-cometa/",
+    "language": "pt",
+    "description": "Depois do cometa, de Almachio Diniz. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "amores-no-claustro",
+    "title": "Amores no claustro",
+    "author": "Almachio Diniz",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "amores-no-claustro.pdf",
+        "bytes": 686303,
+        "sha256": "5fa72b651f6d0386fcc21ad5bff8ee1859ca78aa0c6baaee58f203506c5cb9de"
+      },
+      "epub": {
+        "filename": "amores-no-claustro.epub",
+        "bytes": 590795,
+        "sha256": "4556228aaed7a9e2fdde007ff3e7d4339d198b821f68fe10bc5bbbc4b0321b1f"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/amores-no-claustro/",
+    "language": "pt",
+    "description": "Amores no claustro, de Almachio Diniz. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "de-como-o-avarento-morreu",
+    "title": "De como o avarento morreu...",
+    "author": "Almachio Diniz",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "de-como-o-avarento-morreu.pdf",
+        "bytes": 578981,
+        "sha256": "2e96a0ce5ba260f58e20388cbac9c8fcc8afb6f9d3b6aae9171c8a64202d235d"
+      },
+      "epub": {
+        "filename": "de-como-o-avarento-morreu.epub",
+        "bytes": 482164,
+        "sha256": "a5dd487702b3612d27615ed0376563f2e75c2197f1c91e7865408a6d59a4593f"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/de-como-o-avarento-morreu/",
+    "language": "pt",
+    "description": "De como o avarento morreu..., de Almachio Diniz. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-taverna-de-mme-berthon",
+    "title": "A taverna de Mme Berthon",
+    "author": "Almachio Diniz",
+    "collection": "Contos",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "a-taverna-de-mme-berthon.pdf",
+        "bytes": 575055,
+        "sha256": "38e24aef705a9d15b19c7691df6d41334d67e0b08491eb9660bf71f087308091"
+      },
+      "epub": {
+        "filename": "a-taverna-de-mme-berthon.epub",
+        "bytes": 479185,
+        "sha256": "e57c61d88ee7cdf9188a6b3633f2e12694b1f943ea283c90571619eaca02fe6f"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-taverna-de-mme-berthon/",
+    "language": "pt",
+    "description": "A taverna de Mme Berthon, de Almachio Diniz. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  }
 ]
