@@ -21345,7 +21345,7 @@
     "id": "memorias-de-um-pobre-diabo",
     "title": "Memorias de um pobre diabo",
     "author": "Bruno Seabra",
-    "collection": "Romance",
+    "collection": "Romances",
     "pdfPages": 68,
     "downloads": {
       "pdf": {
@@ -23983,6 +23983,1685 @@
     },
     "hosting": "cloudflare",
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/all-gods-chillun-got-wings-and-welded/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "persuasion",
+    "title": "Persuasion",
+    "author": "Jane Austen",
+    "collection": "Romances",
+    "pdfPages": 284,
+    "downloads": {
+      "pdf": {
+        "filename": "persuasion.pdf",
+        "bytes": 1086309,
+        "sha256": "b124a7d86abce336b8762b833452f11333f4e5d203d2cfbbbf6567ebb6dc5b03"
+      },
+      "epub": {
+        "filename": "persuasion.epub",
+        "bytes": 688311,
+        "sha256": "868d59ada3af9ec4459b4097a4fad8b2d07dfac7c3265c6df55f72ca95c7da8e"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/persuasion/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "bleak-house",
+    "title": "Bleak House",
+    "author": "Charles Dickens",
+    "collection": "Romances",
+    "pdfPages": 1261,
+    "downloads": {
+      "pdf": {
+        "filename": "bleak-house.pdf",
+        "bytes": 2648891,
+        "sha256": "ff5f38e0385f7c8677ed84dd3446fea28b0a79decd2ee42a0b42fe0b7becc2b7"
+      },
+      "epub": {
+        "filename": "bleak-house.epub",
+        "bytes": 1253790,
+        "sha256": "f43ace100b48a1e0fe81c72325baa9c37a83488065e4018196a5e5645554cef9"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/bleak-house/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "north-and-south",
+    "title": "North and South",
+    "author": "Elizabeth Gaskell",
+    "collection": "Romances",
+    "pdfPages": 630,
+    "downloads": {
+      "pdf": {
+        "filename": "north-and-south.pdf",
+        "bytes": 1572755,
+        "sha256": "e50a71c49d7f18f72e06c41500aa8c31afc5b18c4cba9f3ecafe122b6de4e079"
+      },
+      "epub": {
+        "filename": "north-and-south.epub",
+        "bytes": 825089,
+        "sha256": "5762133d2a9a31881c2857d0288d0b44a2497221e7bd290e3bd4faa24ed3bae1"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/north-and-south/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-red-badge-of-courage",
+    "title": "The Red Badge of Courage",
+    "author": "Stephen Crane",
+    "collection": "Romances",
+    "pdfPages": 173,
+    "downloads": {
+      "pdf": {
+        "filename": "the-red-badge-of-courage.pdf",
+        "bytes": 833719,
+        "sha256": "fa96b63c923e22ad077462f1a4fbf897d54ddbe8528f180f247646c3c50dc1fd"
+      },
+      "epub": {
+        "filename": "the-red-badge-of-courage.epub",
+        "bytes": 568581,
+        "sha256": "4c4ea57e65df657d6686221510434f46a57f089b38f9bfc791ebced8c11569a0"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-red-badge-of-courage/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-pioneers",
+    "title": "O Pioneers!",
+    "author": "Willa Cather",
+    "collection": "Romances",
+    "pdfPages": 192,
+    "downloads": {
+      "pdf": {
+        "filename": "o-pioneers.pdf",
+        "bytes": 961813,
+        "sha256": "225f7c5a3f731527726bdf244f12bba08b9a7ac2ee790002e82a40eb956ac3b9"
+      },
+      "epub": {
+        "filename": "o-pioneers.epub",
+        "bytes": 674777,
+        "sha256": "66b9d61728e0ad1c84d9e376b4544cd987f690bf77bf3b96a16fdd5e4e52d8c8"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-pioneers/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "mansfield-park",
+    "title": "Mansfield Park",
+    "author": "Jane Austen",
+    "collection": "Romances",
+    "pdfPages": 533,
+    "downloads": {
+      "pdf": {
+        "filename": "mansfield-park.pdf",
+        "bytes": 1480973,
+        "sha256": "2e6f64c8a1d65f4297b201484c4e4fca8a21b858612da0efd5f88ea9ebd03148"
+      },
+      "epub": {
+        "filename": "mansfield-park.epub",
+        "bytes": 806935,
+        "sha256": "d5e876c508684cafbcda42fbd88d4e93e218608fdd92fdce0d41eb0b501c3f7f"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/mansfield-park/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "little-dorrit",
+    "title": "Little Dorrit",
+    "author": "Charles Dickens",
+    "collection": "Romances",
+    "pdfPages": 1207,
+    "downloads": {
+      "pdf": {
+        "filename": "little-dorrit.pdf",
+        "bytes": 2533739,
+        "sha256": "948c763b825b9cdc3125f56ccad33b3fbdc8b347735bee381f48c12c029305b0"
+      },
+      "epub": {
+        "filename": "little-dorrit.epub",
+        "bytes": 1198880,
+        "sha256": "9cf9208bf442d4436d94e266cda5e7d649a8dc6229b6113036ddef26ca88251b"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/little-dorrit/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "white-fang",
+    "title": "White Fang",
+    "author": "Jack London",
+    "collection": "Romances",
+    "pdfPages": 250,
+    "downloads": {
+      "pdf": {
+        "filename": "white-fang.pdf",
+        "bytes": 1038894,
+        "sha256": "4be88ca944f3336b6adf9458dab488bf8f55ce51516c89c7b7eb92ffc031ca4b"
+      },
+      "epub": {
+        "filename": "white-fang.epub",
+        "bytes": 692147,
+        "sha256": "32ae1611b4f36cba21004104c2c41bf3340ee1b5339890a532545ee64a0deabd"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/white-fang/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "robinson-crusoe",
+    "title": "Robinson Crusoe",
+    "author": "Daniel Defoe",
+    "collection": "Romances",
+    "pdfPages": 355,
+    "downloads": {
+      "pdf": {
+        "filename": "robinson-crusoe.pdf",
+        "bytes": 1322687,
+        "sha256": "183ba3c765019ea9d763cb8bf5294d2d76d43f69e2cce6dcfe9c956aad50951f"
+      },
+      "epub": {
+        "filename": "robinson-crusoe.epub",
+        "bytes": 851033,
+        "sha256": "4996cf1088cbe49a146b0aa70abfc610e30fd1eff41a072285ac9434ae49b936"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/robinson-crusoe/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-country-of-the-pointed-firs",
+    "title": "The Country of the Pointed Firs",
+    "author": "Sarah Orne Jewett",
+    "collection": "Novelas",
+    "pdfPages": 139,
+    "downloads": {
+      "pdf": {
+        "filename": "the-country-of-the-pointed-firs.pdf",
+        "bytes": 962978,
+        "sha256": "4ff1e6a23946eee034d9cd5d5e8a44215c4c28c9d024d8960167c145d28f137f"
+      },
+      "epub": {
+        "filename": "the-country-of-the-pointed-firs.epub",
+        "bytes": 725397,
+        "sha256": "df39f4ed9488b84dbbbcaf0b4aef14f71a553d7cf68b2493e280290580e9facd"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-country-of-the-pointed-firs/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "northanger-abbey",
+    "title": "Northanger Abbey",
+    "author": "Jane Austen",
+    "collection": "Romances",
+    "pdfPages": 268,
+    "downloads": {
+      "pdf": {
+        "filename": "northanger-abbey.pdf",
+        "bytes": 1000224,
+        "sha256": "c6df731c5bb260faf35f27d7fbe25a6e582d92b2bdf24071d7745885d1ca3f75"
+      },
+      "epub": {
+        "filename": "northanger-abbey.epub",
+        "bytes": 623173,
+        "sha256": "428d7f59342efee09197f3940f5cc890789f837f9c8dbb16278ffbc222eea98f"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/northanger-abbey/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "emma",
+    "title": "Emma",
+    "author": "Jane Austen",
+    "collection": "Romances",
+    "pdfPages": 551,
+    "downloads": {
+      "pdf": {
+        "filename": "emma.pdf",
+        "bytes": 1681573,
+        "sha256": "a353e57debf3d6c438e3e9ed6dbf3c045bfc43dd14d42fb82ddd698daf139a37"
+      },
+      "epub": {
+        "filename": "emma.epub",
+        "bytes": 996197,
+        "sha256": "e0b22a59d8ad113e6baa5be095694f93151fe2b791cdd8a7a870649fcfd33c55"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/emma/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "our-mutual-friend",
+    "title": "Our Mutual Friend",
+    "author": "Charles Dickens",
+    "collection": "Romances",
+    "pdfPages": 1226,
+    "downloads": {
+      "pdf": {
+        "filename": "our-mutual-friend.pdf",
+        "bytes": 2638575,
+        "sha256": "56f53ba624f40a35b223ae388ac6b22caef8a59f17c932aac7cce146f8a5d496"
+      },
+      "epub": {
+        "filename": "our-mutual-friend.epub",
+        "bytes": 1318447,
+        "sha256": "e04f3751775c1732e2fbb784e8392c8cf95e0335026c655050bd04b3b21b6a81"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/our-mutual-friend/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "dombey-and-son",
+    "title": "Dombey and Son",
+    "author": "Charles Dickens",
+    "collection": "Romances",
+    "pdfPages": 1291,
+    "downloads": {
+      "pdf": {
+        "filename": "dombey-and-son.pdf",
+        "bytes": 2773280,
+        "sha256": "9c2f4f0e792ce68b9c04790660dc1302976a43db4cfeb8ca86516d2084f83fcd"
+      },
+      "epub": {
+        "filename": "dombey-and-son.epub",
+        "bytes": 1346326,
+        "sha256": "b8b33f873015ad9fa7e1304c6782c2b29448538a7fe5c6dbd2be3484b1ce5749"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/dombey-and-son/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-pickwick-papers",
+    "title": "The Pickwick Papers",
+    "author": "Charles Dickens",
+    "collection": "Romances",
+    "pdfPages": 1177,
+    "downloads": {
+      "pdf": {
+        "filename": "the-pickwick-papers.pdf",
+        "bytes": 2701645,
+        "sha256": "cb5df0573a2cb0cfe89de2006c542f8ce0ddcb9ccb71e422efad4e8f0e18be92"
+      },
+      "epub": {
+        "filename": "the-pickwick-papers.epub",
+        "bytes": 1429371,
+        "sha256": "91f59b20a40b42900b9deff1a514332863b1c87c6f2ced4a09300f99abe77c9c"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-pickwick-papers/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "nicholas-nickleby",
+    "title": "Nicholas Nickleby",
+    "author": "Charles Dickens",
+    "collection": "Romances",
+    "pdfPages": 1209,
+    "downloads": {
+      "pdf": {
+        "filename": "nicholas-nickleby.pdf",
+        "bytes": 2657314,
+        "sha256": "ea173dd0286141c375d0613b808b10e8fbb8083e319266c0b302441109c39940"
+      },
+      "epub": {
+        "filename": "nicholas-nickleby.epub",
+        "bytes": 1308625,
+        "sha256": "a623410256819eaa06202d019279873b4c8295f4e929e2f46b2110b549c3ec0b"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/nicholas-nickleby/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "adam-bede",
+    "title": "Adam Bede",
+    "author": "George Eliot",
+    "collection": "Romances",
+    "pdfPages": 697,
+    "downloads": {
+      "pdf": {
+        "filename": "adam-bede.pdf",
+        "bytes": 2077172,
+        "sha256": "3c857f74ac4b7ad7f9714ca98cb2505ce5e2cfd666fb076edc21d56c9b95ab64"
+      },
+      "epub": {
+        "filename": "adam-bede.epub",
+        "bytes": 1045625,
+        "sha256": "05f72ae8b093be2929c9f0dcb31bf57fef78d9f5fa08c070fa170aa09e241ee1"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/adam-bede/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "silas-marner",
+    "title": "Silas Marner",
+    "author": "George Eliot",
+    "collection": "Romances",
+    "pdfPages": 239,
+    "downloads": {
+      "pdf": {
+        "filename": "silas-marner.pdf",
+        "bytes": 1040519,
+        "sha256": "657e66ce41a7ec95ccc36f59f0b0cd1c5db144ad83e66559f9d47c54881839c3"
+      },
+      "epub": {
+        "filename": "silas-marner.epub",
+        "bytes": 697879,
+        "sha256": "c02467628da7e9a842a9a37c81270f951632f3ad4ed054a5161a8a890ecd57fa"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/silas-marner/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "ruth",
+    "title": "Ruth",
+    "author": "Elizabeth Gaskell",
+    "collection": "Romances",
+    "pdfPages": 552,
+    "downloads": {
+      "pdf": {
+        "filename": "ruth.pdf",
+        "bytes": 1526733,
+        "sha256": "e49493e8ea7fae642e648dfcc7829b04413dfe6ed2d86b1b4c2ea99381d8d121"
+      },
+      "epub": {
+        "filename": "ruth.epub",
+        "bytes": 855737,
+        "sha256": "c9f7411b7275eef79f9b5a33f2e300626cc6f53f7f54d19c693d34b733a06c4d"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/ruth/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "moll-flanders",
+    "title": "Moll Flanders",
+    "author": "Daniel Defoe",
+    "collection": "Romances",
+    "pdfPages": 415,
+    "downloads": {
+      "pdf": {
+        "filename": "moll-flanders.pdf",
+        "bytes": 1435727,
+        "sha256": "bac6d98948d44f2041cc983ff0f74b596d4a181e26a9d1f22c0a3c0e3157fae0"
+      },
+      "epub": {
+        "filename": "moll-flanders.epub",
+        "bytes": 901549,
+        "sha256": "6b5f1c92d3ecb48228e62c5005aebcef3d0dd7be235ff11dcb64c0715a21ee04"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/moll-flanders/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-journal-of-the-plague-year",
+    "title": "A Journal of the Plague Year",
+    "author": "Daniel Defoe",
+    "collection": "Romances",
+    "pdfPages": 304,
+    "downloads": {
+      "pdf": {
+        "filename": "a-journal-of-the-plague-year.pdf",
+        "bytes": 1236489,
+        "sha256": "00d61d129a55abb565615325fd3489d054e9dba56179a21712d39c0659a58e2e"
+      },
+      "epub": {
+        "filename": "a-journal-of-the-plague-year.epub",
+        "bytes": 826470,
+        "sha256": "b6d4bf71cff8b3d37ce83a914e35356653f51c2aa73b6bac88c2ca8b013fa603"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-journal-of-the-plague-year/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "vanity-fair",
+    "title": "Vanity Fair",
+    "author": "William Makepeace Thackeray",
+    "collection": "Romances",
+    "pdfPages": 1026,
+    "downloads": {
+      "pdf": {
+        "filename": "vanity-fair.pdf",
+        "bytes": 2318796,
+        "sha256": "921f00b0d0be47a6d0f0b94d6dfe87376932e679d0e04ba0fbe5c9246a913715"
+      },
+      "epub": {
+        "filename": "vanity-fair.epub",
+        "bytes": 1125846,
+        "sha256": "859a0c97a381a32ad29410a74167e4959cbc8737140dd6597004ecb6813dee91"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/vanity-fair/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "barry-lyndon",
+    "title": "Barry Lyndon",
+    "author": "William Makepeace Thackeray",
+    "collection": "Romances",
+    "pdfPages": 407,
+    "downloads": {
+      "pdf": {
+        "filename": "barry-lyndon.pdf",
+        "bytes": 1256144,
+        "sha256": "d50d49de108ac637e8cd4d4ba258ceb25ba403dfff190b2b3e895072cd4511ea"
+      },
+      "epub": {
+        "filename": "barry-lyndon.epub",
+        "bytes": 727506,
+        "sha256": "fc180f185f60fc8fa3442db9ffbc7c1341026bb5aaa9677b16b9d4a112bda816"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/barry-lyndon/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-mayor-of-casterbridge",
+    "title": "The Mayor of Casterbridge",
+    "author": "Thomas Hardy",
+    "collection": "Romances",
+    "pdfPages": 429,
+    "downloads": {
+      "pdf": {
+        "filename": "the-mayor-of-casterbridge.pdf",
+        "bytes": 1564642,
+        "sha256": "f6dcb37db4c92eebd88c7769930a2ff62dd486bcc525f9159f76da13093ab003"
+      },
+      "epub": {
+        "filename": "the-mayor-of-casterbridge.epub",
+        "bytes": 1029822,
+        "sha256": "7234028d1f82a0d737573b3af3b7d76b9ff48df18d2089a69351dab001c1da9b"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-mayor-of-casterbridge/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "jude-the-obscure",
+    "title": "Jude the Obscure",
+    "author": "Thomas Hardy",
+    "collection": "Romances",
+    "pdfPages": 544,
+    "downloads": {
+      "pdf": {
+        "filename": "jude-the-obscure.pdf",
+        "bytes": 1752696,
+        "sha256": "47de66eb72c28a48f438b232c570f1a2f44df8210b6066a9cd0d2cbe43ae412e"
+      },
+      "epub": {
+        "filename": "jude-the-obscure.epub",
+        "bytes": 901600,
+        "sha256": "8b539f9f633c4f298830eeabdaf9f8dd423380baaf7e87d04572582f9e48dc3d"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/jude-the-obscure/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "black-beauty",
+    "title": "Black Beauty",
+    "author": "Anna Sewell",
+    "collection": "Romances",
+    "pdfPages": 197,
+    "downloads": {
+      "pdf": {
+        "filename": "black-beauty.pdf",
+        "bytes": 1099231,
+        "sha256": "fefab769307bf674b7b1809837ed36d7e054ea85e26dce3e83f0b8d279d1e7a5"
+      },
+      "epub": {
+        "filename": "black-beauty.epub",
+        "bytes": 811019,
+        "sha256": "25017dbd3236507621300f4d5d92d5db9a6f539a88cf5a043d06914ab9005406"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/black-beauty/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-warden",
+    "title": "The Warden",
+    "author": "Anthony Trollope",
+    "collection": "Romances",
+    "pdfPages": 248,
+    "downloads": {
+      "pdf": {
+        "filename": "the-warden.pdf",
+        "bytes": 1144118,
+        "sha256": "4c8addecbc868d15cb4422652ab0aff4772c2d486f8c21663fd88d4ce049d79a"
+      },
+      "epub": {
+        "filename": "the-warden.epub",
+        "bytes": 796082,
+        "sha256": "c2fe3d5fb0bbe266d2e33ac82177f2bf1139addb1a880b359b1715800e0886ee"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-warden/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "barchester-towers",
+    "title": "Barchester Towers",
+    "author": "Anthony Trollope",
+    "collection": "Romances",
+    "pdfPages": 679,
+    "downloads": {
+      "pdf": {
+        "filename": "barchester-towers.pdf",
+        "bytes": 1926420,
+        "sha256": "5c09eeb91cdba2762461c9c926aa194510bedd7466499c8cd640f1a98757d0eb"
+      },
+      "epub": {
+        "filename": "barchester-towers.epub",
+        "bytes": 1126950,
+        "sha256": "2c1069b174d6b2e486a80a27080238cbbb11b3f265adddb08ea751911880f2be"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/barchester-towers/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "heart-of-darkness",
+    "title": "Heart of Darkness",
+    "author": "Joseph Conrad",
+    "collection": "Novelas",
+    "pdfPages": 121,
+    "downloads": {
+      "pdf": {
+        "filename": "heart-of-darkness.pdf",
+        "bytes": 803344,
+        "sha256": "ea16abce97d0690d43f3f43fc1677cd8bd02b4b0c532641296df39168bf4557f"
+      },
+      "epub": {
+        "filename": "heart-of-darkness.epub",
+        "bytes": 584184,
+        "sha256": "427ea7e9f1900f96304b2db6af6db12703f8d09569dbe37bf93ff8c07826415f"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/heart-of-darkness/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-woman-in-white",
+    "title": "The Woman in White",
+    "author": "Wilkie Collins",
+    "collection": "Romances",
+    "pdfPages": 852,
+    "downloads": {
+      "pdf": {
+        "filename": "the-woman-in-white.pdf",
+        "bytes": 2037199,
+        "sha256": "d00ada2f04845bf18830ef51de0c6ebb2287b14451fd879c16b125b7376e7843"
+      },
+      "epub": {
+        "filename": "the-woman-in-white.epub",
+        "bytes": 1037233,
+        "sha256": "cc143abaa3b184968a584fc5703f5b5f8fb00f6ba3da76b4791562575f0252c2"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-woman-in-white/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-lost-world",
+    "title": "The Lost World",
+    "author": "Arthur Conan Doyle",
+    "collection": "Romances",
+    "pdfPages": 265,
+    "downloads": {
+      "pdf": {
+        "filename": "the-lost-world.pdf",
+        "bytes": 1246902,
+        "sha256": "fe52dd9de37d7abe2276c7cc373a19b380653e745e8ef34182032cef451fd94f"
+      },
+      "epub": {
+        "filename": "the-lost-world.epub",
+        "bytes": 878998,
+        "sha256": "cb62e7c57bd561b02101388ee471f78f77f4581da050e39cc40f029436a1168f"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-lost-world/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-study-in-scarlet",
+    "title": "A Study in Scarlet",
+    "author": "Arthur Conan Doyle",
+    "collection": "Romances",
+    "pdfPages": 157,
+    "downloads": {
+      "pdf": {
+        "filename": "a-study-in-scarlet.pdf",
+        "bytes": 821050,
+        "sha256": "cdfa2381ca1c15adc8cdb42ac279341c7f3bb04d9de5d26aa9ba7fc3598dcf74"
+      },
+      "epub": {
+        "filename": "a-study-in-scarlet.epub",
+        "bytes": 571168,
+        "sha256": "87cdbccf64c3ff302e89c23d39747a422c4e1e4a5a9cc096ba9080104c79c202"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-study-in-scarlet/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-little-princess",
+    "title": "A Little Princess",
+    "author": "Frances Hodgson Burnett",
+    "collection": "Romances",
+    "pdfPages": 249,
+    "downloads": {
+      "pdf": {
+        "filename": "a-little-princess.pdf",
+        "bytes": 1082030,
+        "sha256": "37067521ebd3711de644b4e1f8d14de5e20f1bed0e8b5b3c06a3a10879bf2b3b"
+      },
+      "epub": {
+        "filename": "a-little-princess.epub",
+        "bytes": 739752,
+        "sha256": "cf9fa1bfb07d31c095f11be68915bb51876663adbb834bfeffe0a1c119b73679"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-little-princess/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "kidnapped",
+    "title": "Kidnapped",
+    "author": "Robert Louis Stevenson",
+    "collection": "Romances",
+    "pdfPages": 271,
+    "downloads": {
+      "pdf": {
+        "filename": "kidnapped.pdf",
+        "bytes": 1084687,
+        "sha256": "01a196d1695c1787b3bb6579c97ff68f8d17ecdf1d85b97831628a78607efd28"
+      },
+      "epub": {
+        "filename": "kidnapped.epub",
+        "bytes": 720092,
+        "sha256": "66b41312abcaf47bd8ba88815b7cdecf928e384509917e6ade9310c9c264599c"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/kidnapped/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-master-of-ballantrae",
+    "title": "The Master of Ballantrae",
+    "author": "Robert Louis Stevenson",
+    "collection": "Romances",
+    "pdfPages": 290,
+    "downloads": {
+      "pdf": {
+        "filename": "the-master-of-ballantrae.pdf",
+        "bytes": 1172085,
+        "sha256": "b56f0e97a9cc625a9608c9f37a6b1269127286840c5864b83641e6b5a7a4b6ac"
+      },
+      "epub": {
+        "filename": "the-master-of-ballantrae.epub",
+        "bytes": 777856,
+        "sha256": "f2537a85f350bba6a1de333ae52081eac95729299c3e88cfebe6830e2bff1737"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-master-of-ballantrae/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-island-of-doctor-moreau",
+    "title": "The Island of Doctor Moreau",
+    "author": "H. G. Wells",
+    "collection": "Romances",
+    "pdfPages": 157,
+    "downloads": {
+      "pdf": {
+        "filename": "the-island-of-doctor-moreau.pdf",
+        "bytes": 959697,
+        "sha256": "bf18db8c08d3e1fd0a3fa597154d88f536dff3ce605ddad7a334c82625ba91d2"
+      },
+      "epub": {
+        "filename": "the-island-of-doctor-moreau.epub",
+        "bytes": 710390,
+        "sha256": "ca709041cb937c8fbb13e33adb2a490c2dce43e2b3e32a055659b50293754bc4"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-island-of-doctor-moreau/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-time-machine",
+    "title": "The Time Machine",
+    "author": "H. G. Wells",
+    "collection": "Novelas",
+    "pdfPages": 110,
+    "downloads": {
+      "pdf": {
+        "filename": "the-time-machine.pdf",
+        "bytes": 830848,
+        "sha256": "81ce0e6b091d0392c9d4ca66d446236e908b37c888019a3a1a9358b359b14ec3"
+      },
+      "epub": {
+        "filename": "the-time-machine.epub",
+        "bytes": 627284,
+        "sha256": "e6a1af7e9d22638e5c5900f9bf4d77c18178deaf755ed684a898361b258c347d"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-time-machine/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-voyage-out",
+    "title": "The Voyage Out",
+    "author": "Virginia Woolf",
+    "collection": "Romances",
+    "pdfPages": 492,
+    "downloads": {
+      "pdf": {
+        "filename": "the-voyage-out.pdf",
+        "bytes": 1654839,
+        "sha256": "b66c234be9c0afd582a5f4c389877891ecb31e6ccd6fd2168897344ca3e4c5c5"
+      },
+      "epub": {
+        "filename": "the-voyage-out.epub",
+        "bytes": 846637,
+        "sha256": "321742b3219ac3ab471faad6e8dd8646a2262dc8b01f2e452a45ffccf0b9867d"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-voyage-out/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "news-from-nowhere",
+    "title": "News from Nowhere",
+    "author": "William Morris",
+    "collection": "Romances",
+    "pdfPages": 263,
+    "downloads": {
+      "pdf": {
+        "filename": "news-from-nowhere.pdf",
+        "bytes": 1353149,
+        "sha256": "439249ea65ba6222a7a7c2a82851602c704d61db2dadd0d8e443227ecf602669"
+      },
+      "epub": {
+        "filename": "news-from-nowhere.epub",
+        "bytes": 988773,
+        "sha256": "448bace24e438c7d5fc8d5408a575ebf633f165e0d25e82f33bd60e9ca201a89"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/news-from-nowhere/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "evelina",
+    "title": "Evelina",
+    "author": "Fanny Burney",
+    "collection": "Romances",
+    "pdfPages": 581,
+    "downloads": {
+      "pdf": {
+        "filename": "evelina.pdf",
+        "bytes": 1575119,
+        "sha256": "d52643aafc7c3fc4603166516d5e93728d0b260ea9fa531846cb34d90cc7f63a"
+      },
+      "epub": {
+        "filename": "evelina.epub",
+        "bytes": 868851,
+        "sha256": "d73a34336815f10f03f8e8274e8af0cdc3df0315280088072732241db3d05a8c"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/evelina/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "phantastes",
+    "title": "Phantastes",
+    "author": "George MacDonald",
+    "collection": "Romances",
+    "pdfPages": 231,
+    "downloads": {
+      "pdf": {
+        "filename": "phantastes.pdf",
+        "bytes": 1155123,
+        "sha256": "afaa31233ff4d360b24e43302308c1d9f855b769eaac1e6fd2e6ab0c406f3c9d"
+      },
+      "epub": {
+        "filename": "phantastes.epub",
+        "bytes": 829377,
+        "sha256": "f6b75af52a4c7288ad397097a31eb5557f428d2cf0d15cde6bed2dc61dfc1ddf"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/phantastes/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "maggie-a-girl-of-the-streets",
+    "title": "Maggie: A Girl of the Streets",
+    "author": "Stephen Crane",
+    "collection": "Novelas",
+    "pdfPages": 95,
+    "downloads": {
+      "pdf": {
+        "filename": "maggie-a-girl-of-the-streets.pdf",
+        "bytes": 777031,
+        "sha256": "5d99a25789f4c684df8a9b3ce6075e6b84e0686da59f37bff681a0ede10c936a"
+      },
+      "epub": {
+        "filename": "maggie-a-girl-of-the-streets.epub",
+        "bytes": 595016,
+        "sha256": "cc4fd18b782e1adad32c3d41cf6b0779bc4c3d0e8b0099b47c54997a14d472af"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/maggie-a-girl-of-the-streets/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-song-of-the-lark",
+    "title": "The Song of the Lark",
+    "author": "Willa Cather",
+    "collection": "Romances",
+    "pdfPages": 517,
+    "downloads": {
+      "pdf": {
+        "filename": "the-song-of-the-lark.pdf",
+        "bytes": 1579194,
+        "sha256": "02fb44bda9790dbfc77909dede5d0f251ad23d98ca03886da5aa1234af548412"
+      },
+      "epub": {
+        "filename": "the-song-of-the-lark.epub",
+        "bytes": 946769,
+        "sha256": "05699d175066ccf162790a41bdf038e1c466ce7bf99b56894cd01dad096b8889"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-song-of-the-lark/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-house-of-the-seven-gables",
+    "title": "The House of the Seven Gables",
+    "author": "Nathaniel Hawthorne",
+    "collection": "Romances",
+    "pdfPages": 355,
+    "downloads": {
+      "pdf": {
+        "filename": "the-house-of-the-seven-gables.pdf",
+        "bytes": 1530390,
+        "sha256": "331dc00896580757ad52b91b2a49f00b51a368e6e58ee53bafde16e54438a3d8"
+      },
+      "epub": {
+        "filename": "the-house-of-the-seven-gables.epub",
+        "bytes": 1050664,
+        "sha256": "9bba71c855b988ec385c3b19c574c4a0d5b28d1b3161432201cbe1dfb2aa6e13"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-house-of-the-seven-gables/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-call-of-the-wild",
+    "title": "The Call of the Wild",
+    "author": "Jack London",
+    "collection": "Romances",
+    "pdfPages": 108,
+    "downloads": {
+      "pdf": {
+        "filename": "the-call-of-the-wild.pdf",
+        "bytes": 994248,
+        "sha256": "cad8c139422daaf271fe4060c29a66101a1a754baf6019e3873f3a5bb79b5c89"
+      },
+      "epub": {
+        "filename": "the-call-of-the-wild.epub",
+        "bytes": 794259,
+        "sha256": "cc95830302bf55064c7d3e8447d5fb73e992e094e0880cc1c0a56133e0446dea"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-call-of-the-wild/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "martin-eden",
+    "title": "Martin Eden",
+    "author": "Jack London",
+    "collection": "Romances",
+    "pdfPages": 484,
+    "downloads": {
+      "pdf": {
+        "filename": "martin-eden.pdf",
+        "bytes": 1395812,
+        "sha256": "65293ae4e12596336ceef16a2c0501b50bdacc3d4fe030534ef2efb26bac1411"
+      },
+      "epub": {
+        "filename": "martin-eden.epub",
+        "bytes": 806605,
+        "sha256": "cd6012d4b1eff338e220cc7e76bd15e7ab4f16ca4a746c62b8537c3e31e5e5de"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/martin-eden/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-iron-heel",
+    "title": "The Iron Heel",
+    "author": "Jack London",
+    "collection": "Romances",
+    "pdfPages": 315,
+    "downloads": {
+      "pdf": {
+        "filename": "the-iron-heel.pdf",
+        "bytes": 1076622,
+        "sha256": "146e9fad51ecbe835d9c4ef466e5bbc17e18104e44b35bc0cc4c2139bd6e9be7"
+      },
+      "epub": {
+        "filename": "the-iron-heel.epub",
+        "bytes": 664142,
+        "sha256": "87dc8d53a7372cc4f36a3a87829f641d3a2e3310178eb1bdda69af102b8ee1ed"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-iron-heel/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-connecticut-yankee-in-king-arthur-s-court",
+    "title": "A Connecticut Yankee in King Arthur's Court",
+    "author": "Mark Twain",
+    "collection": "Romances",
+    "pdfPages": 405,
+    "downloads": {
+      "pdf": {
+        "filename": "a-connecticut-yankee-in-king-arthur-s-court.pdf",
+        "bytes": 1171604,
+        "sha256": "684a0e3288ec3da6b031c0c267ca89c7358e56f3748d62c0234742864bda673b"
+      },
+      "epub": {
+        "filename": "a-connecticut-yankee-in-king-arthur-s-court.epub",
+        "bytes": 672937,
+        "sha256": "215cf368cdf06a5ee0d67fd2e0f5e9fc1d0bdc6cafe436a651646e992f472ef3"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-connecticut-yankee-in-king-arthur-s-court/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "life-on-the-mississippi",
+    "title": "Life on the Mississippi",
+    "author": "Mark Twain",
+    "collection": "Memórias",
+    "pdfPages": 502,
+    "downloads": {
+      "pdf": {
+        "filename": "life-on-the-mississippi.pdf",
+        "bytes": 1562616,
+        "sha256": "ef501fefd60160ac56f792ff8adf5995df19dee5d8909125b0f29b659840f935"
+      },
+      "epub": {
+        "filename": "life-on-the-mississippi.epub",
+        "bytes": 958699,
+        "sha256": "5e40576f7bdf6a3c3afcf55de9062044036f9cf2e29a25423893ba083329628a"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/life-on-the-mississippi/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "summer",
+    "title": "Summer",
+    "author": "Edith Wharton",
+    "collection": "Romances",
+    "pdfPages": 201,
+    "downloads": {
+      "pdf": {
+        "filename": "summer.pdf",
+        "bytes": 1055716,
+        "sha256": "442a7ee69526eb0b69934c87429afcf6d721336f52bb7b639eb2c160ccbca077"
+      },
+      "epub": {
+        "filename": "summer.epub",
+        "bytes": 755429,
+        "sha256": "0d0273cda715d408a98422d9d694a42c71627d47d9c554e52087cb4297f4c400"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/summer/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-custom-of-the-country",
+    "title": "The Custom of the Country",
+    "author": "Edith Wharton",
+    "collection": "Romances",
+    "pdfPages": 503,
+    "downloads": {
+      "pdf": {
+        "filename": "the-custom-of-the-country.pdf",
+        "bytes": 1512245,
+        "sha256": "381f9cafa0338c702ca71509bdd7e975a77eb82a094faa5329ab1b49e176d011"
+      },
+      "epub": {
+        "filename": "the-custom-of-the-country.epub",
+        "bytes": 888114,
+        "sha256": "af0c547ca8947a5e0c8f089d4d11f6c580bded4543c4caa71e3b1d6e0ee57444"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-custom-of-the-country/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-reef",
+    "title": "The Reef",
+    "author": "Edith Wharton",
+    "collection": "Romances",
+    "pdfPages": 352,
+    "downloads": {
+      "pdf": {
+        "filename": "the-reef.pdf",
+        "bytes": 1316619,
+        "sha256": "73f31cdbb0fc946989943dfd0dc80982fba7ecd39c537876049eedd74428f6d6"
+      },
+      "epub": {
+        "filename": "the-reef.epub",
+        "bytes": 859328,
+        "sha256": "eecf5a2cf7fef01601d6ae8d19235ad3415b694ef18926733029f3cb89611181"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-reef/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "daisy-miller",
+    "title": "Daisy Miller",
+    "author": "Henry James",
+    "collection": "Novelas",
+    "pdfPages": 85,
+    "downloads": {
+      "pdf": {
+        "filename": "daisy-miller.pdf",
+        "bytes": 925471,
+        "sha256": "f22a22f5528d46f6cf33b71727a0c05ad3f5b96c0d58bb0a96280f26556e0111"
+      },
+      "epub": {
+        "filename": "daisy-miller.epub",
+        "bytes": 750679,
+        "sha256": "096787cc78538d5cd81ce319a3165b59d17299cf04687249f4dce2dabf001e4e"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/daisy-miller/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-aspern-papers",
+    "title": "The Aspern Papers",
+    "author": "Henry James",
+    "collection": "Novelas",
+    "pdfPages": 133,
+    "downloads": {
+      "pdf": {
+        "filename": "the-aspern-papers.pdf",
+        "bytes": 827035,
+        "sha256": "496eeba5162ab91c1178fd312016eea4436f6c723b965e4d02225b4d58378cb5"
+      },
+      "epub": {
+        "filename": "the-aspern-papers.epub",
+        "bytes": 598611,
+        "sha256": "18bf2288ee449d69f5db644e2ddf50511428a91ac91cf56834dd4c3b646d0edb"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-aspern-papers/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-ambassadors",
+    "title": "The Ambassadors",
+    "author": "Henry James",
+    "collection": "Romances",
+    "pdfPages": 566,
+    "downloads": {
+      "pdf": {
+        "filename": "the-ambassadors.pdf",
+        "bytes": 1658346,
+        "sha256": "343e49a7145d437570c172fa32fb95e80ead4824a060e4fd987d0cc16383a4fc"
+      },
+      "epub": {
+        "filename": "the-ambassadors.epub",
+        "bytes": 967323,
+        "sha256": "8594663373ba9bf27216c778872236634a6708e096532c470950b198fb2ded3d"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-ambassadors/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "washington-square",
+    "title": "Washington Square",
+    "author": "Henry James",
+    "collection": "Romances",
+    "pdfPages": 241,
+    "downloads": {
+      "pdf": {
+        "filename": "washington-square.pdf",
+        "bytes": 946498,
+        "sha256": "90ec9f6dd2c44f274d8a56a853523c0df1e831a04cc921c81aca4f66e9d61f26"
+      },
+      "epub": {
+        "filename": "washington-square.epub",
+        "bytes": 608851,
+        "sha256": "1b41e23e90efad349853f23d32d2fe827264bee08291eec9bfe3da44b6653f0a"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/washington-square/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-golden-bowl",
+    "title": "The Golden Bowl",
+    "author": "Henry James",
+    "collection": "Romances",
+    "pdfPages": 694,
+    "downloads": {
+      "pdf": {
+        "filename": "the-golden-bowl.pdf",
+        "bytes": 1794742,
+        "sha256": "bf29772373d91ed8342f708caf52c21e378e1d8b25f170e1ee719dd5f6cf5431"
+      },
+      "epub": {
+        "filename": "the-golden-bowl.epub",
+        "bytes": 951307,
+        "sha256": "b8465bde10c52b6140a481bb5a809da69fcc4a4314c0fe7fb251dd22ef68c980"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-golden-bowl/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "uncle-tom-s-cabin",
+    "title": "Uncle Tom's Cabin",
+    "author": "Harriet Beecher Stowe",
+    "collection": "Romances",
+    "pdfPages": 671,
+    "downloads": {
+      "pdf": {
+        "filename": "uncle-tom-s-cabin.pdf",
+        "bytes": 1844059,
+        "sha256": "0958ba50a587c81d822e3fe828bf50f6a51a8039c7ad0c2829468444af55b5f8"
+      },
+      "epub": {
+        "filename": "uncle-tom-s-cabin.epub",
+        "bytes": 1073111,
+        "sha256": "f46bb9b19019e59fbe2ca0b9eef5796574d6988686d6ad0d541850385f2a64dc"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/uncle-tom-s-cabin/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "dred-a-tale-of-the-great-dismal-swamp",
+    "title": "Dred: A Tale of the Great Dismal Swamp",
+    "author": "Harriet Beecher Stowe",
+    "collection": "Romances",
+    "pdfPages": 812,
+    "downloads": {
+      "pdf": {
+        "filename": "dred-a-tale-of-the-great-dismal-swamp.pdf",
+        "bytes": 2197549,
+        "sha256": "3d4bc881724c8f753e89ca3e353eb0e709e6110c6ce875f4ec4da0098f6737aa"
+      },
+      "epub": {
+        "filename": "dred-a-tale-of-the-great-dismal-swamp.epub",
+        "bytes": 1259847,
+        "sha256": "669f7840431f7e4f8530564259ffa33f7facd792ef52050c8c1c86d4789d61cd"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/dred-a-tale-of-the-great-dismal-swamp/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "herland",
+    "title": "Herland",
+    "author": "Charlotte Perkins Gilman",
+    "collection": "Romances",
+    "pdfPages": 205,
+    "downloads": {
+      "pdf": {
+        "filename": "herland.pdf",
+        "bytes": 1298539,
+        "sha256": "4b0b54c7a467f45b023efd195818d268f5515d905bfb882cf5a4400535789189"
+      },
+      "epub": {
+        "filename": "herland.epub",
+        "bytes": 1002460,
+        "sha256": "cea4df48f6974f164abf12f03d7eedcb2b9f009483bf0e5a2d8da2363fbd2c58"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/herland/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "at-fault",
+    "title": "At Fault",
+    "author": "Kate Chopin",
+    "collection": "Romances",
+    "pdfPages": 218,
+    "downloads": {
+      "pdf": {
+        "filename": "at-fault.pdf",
+        "bytes": 1186507,
+        "sha256": "88acf17801ea0a81ce079ea3aab274254ecc2c6821c0617e2770e7cc237f4d32"
+      },
+      "epub": {
+        "filename": "at-fault.epub",
+        "bytes": 875409,
+        "sha256": "9a419baaf4eb61109ec357e53cd9438352cb105e86d53d44d51f13a4f9809ff0"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/at-fault/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "main-street",
+    "title": "Main Street",
+    "author": "Sinclair Lewis",
+    "collection": "Romances",
+    "pdfPages": 631,
+    "downloads": {
+      "pdf": {
+        "filename": "main-street.pdf",
+        "bytes": 1773474,
+        "sha256": "608adb74332743756cef40fc34e90cbba5e3708d4d715df3e4c2a5610e456fcc"
+      },
+      "epub": {
+        "filename": "main-street.epub",
+        "bytes": 1034614,
+        "sha256": "e1bb66a7fa4fc46eec43930665613cb63554c3d06a9911cc6127f543074b1002"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/main-street/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "looking-backward-2000-to-1887",
+    "title": "Looking Backward, 2000 to 1887",
+    "author": "Edward Bellamy",
+    "collection": "Romances",
+    "pdfPages": 265,
+    "downloads": {
+      "pdf": {
+        "filename": "looking-backward-2000-to-1887.pdf",
+        "bytes": 1177358,
+        "sha256": "a4539aca84251eee42ff8a2e4d0688e2c31d306105f594702d7b43260b4e1eb7"
+      },
+      "epub": {
+        "filename": "looking-backward-2000-to-1887.epub",
+        "bytes": 806008,
+        "sha256": "25765b598af0a04debd9527192544fb169da93aa1f34e8b045cdd5fc386009ab"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/looking-backward-2000-to-1887/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-conjure-woman",
+    "title": "The Conjure Woman",
+    "author": "Charles W. Chesnutt",
+    "collection": "Contos",
+    "pdfPages": 121,
+    "downloads": {
+      "pdf": {
+        "filename": "the-conjure-woman.pdf",
+        "bytes": 1016371,
+        "sha256": "bb556041b2cc639f12f32551606ad881e461f78c90fd29a1e1a56ae272fe54b8"
+      },
+      "epub": {
+        "filename": "the-conjure-woman.epub",
+        "bytes": 802881,
+        "sha256": "ce1b220e6181c7cafed941d600ebc835527658e86063ba6043a5d89451976bba"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-conjure-woman/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "love-songs",
+    "title": "Love Songs",
+    "author": "Sara Teasdale",
+    "collection": "Poesia",
+    "pdfPages": 40,
+    "downloads": {
+      "pdf": {
+        "filename": "love-songs.pdf",
+        "bytes": 589416,
+        "sha256": "d8892938a9b7709d20edc6dcc307e89d8f2911f358e1d8fb4501132928e2ca6b"
+      },
+      "epub": {
+        "filename": "love-songs.epub",
+        "bytes": 471484,
+        "sha256": "1db5bd0162b78ff03211755b51d2f3d47026bddbc95cae0bbad0b428bf8edd57"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/love-songs/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-autobiography-of-an-ex-colored-man",
+    "title": "The Autobiography of an Ex-Colored Man",
+    "author": "James Weldon Johnson",
+    "collection": "Romances",
+    "pdfPages": 162,
+    "downloads": {
+      "pdf": {
+        "filename": "the-autobiography-of-an-ex-colored-man.pdf",
+        "bytes": 838611,
+        "sha256": "d0b59b06b881e3f108831332df80221ac839f692980e3b615754f312a1f40236"
+      },
+      "epub": {
+        "filename": "the-autobiography-of-an-ex-colored-man.epub",
+        "bytes": 574574,
+        "sha256": "fb459b01e37acf10035bda1a5db29da4d8c2f3e00c9df6e463dc1e7652903415"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-autobiography-of-an-ex-colored-man/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-last-of-the-mohicans",
+    "title": "The Last of the Mohicans",
+    "author": "James Fenimore Cooper",
+    "collection": "Romances",
+    "pdfPages": 524,
+    "downloads": {
+      "pdf": {
+        "filename": "the-last-of-the-mohicans.pdf",
+        "bytes": 1745629,
+        "sha256": "8826ff9633c2121b228e1e0a110e248f755f0526f11438fb225a159e28c2dffb"
+      },
+      "epub": {
+        "filename": "the-last-of-the-mohicans.epub",
+        "bytes": 1086339,
+        "sha256": "07523c951f78c9a91ce4b37e3219e6e62b134ebed51aec74220d2247910539e4"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-last-of-the-mohicans/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "ramona",
+    "title": "Ramona",
+    "author": "Helen Hunt Jackson",
+    "collection": "Romances",
+    "pdfPages": 517,
+    "downloads": {
+      "pdf": {
+        "filename": "ramona.pdf",
+        "bytes": 1702244,
+        "sha256": "0ac9dc4395f552030a1c757e432760eab56260fe9e433c6252d2f6c35d942a50"
+      },
+      "epub": {
+        "filename": "ramona.epub",
+        "bytes": 1067877,
+        "sha256": "859168cf98f6bf3a645081071c5a4985cb6dfc076802a84069bafb9f8052f5b1"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/ramona/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "bartleby-the-scrivener",
+    "title": "Bartleby, the Scrivener",
+    "author": "Herman Melville",
+    "collection": "Novelas",
+    "pdfPages": 54,
+    "downloads": {
+      "pdf": {
+        "filename": "bartleby-the-scrivener.pdf",
+        "bytes": 688701,
+        "sha256": "4e3c76c1f30017ba7e716efb65fc523e239e078736adf97710986fc92c5d06fe"
+      },
+      "epub": {
+        "filename": "bartleby-the-scrivener.epub",
+        "bytes": 544645,
+        "sha256": "16871ff9cdbdea2b7fd195097e0c7aaaff4cc08eb3fd2200ad98c9fb42753490"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/bartleby-the-scrivener/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "typee",
+    "title": "Typee",
+    "author": "Herman Melville",
+    "collection": "Romances",
+    "pdfPages": 346,
+    "downloads": {
+      "pdf": {
+        "filename": "typee.pdf",
+        "bytes": 1393391,
+        "sha256": "b38d2952a2dd8be462b098a26efe84f6fd5d6d412526c6586ec06bfaecb31321"
+      },
+      "epub": {
+        "filename": "typee.epub",
+        "bytes": 926122,
+        "sha256": "30432e885ae9d698fed40b9e475502fe3a9ebfb156c53a93d21c7c85d048f587"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/typee/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-confidence-man-his-masquerade",
+    "title": "The Confidence-Man: His Masquerade",
+    "author": "Herman Melville",
+    "collection": "Romances",
+    "pdfPages": 354,
+    "downloads": {
+      "pdf": {
+        "filename": "the-confidence-man-his-masquerade.pdf",
+        "bytes": 1292269,
+        "sha256": "61ee6dff6f799d740b4919169d4f379f552e941837196c456e1381c00d0885bc"
+      },
+      "epub": {
+        "filename": "the-confidence-man-his-masquerade.epub",
+        "bytes": 851224,
+        "sha256": "9979ddbd96c0fcccdc426adf9220868da362612f7b0fe1e52892a46a6336d588"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-confidence-man-his-masquerade/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-rise-of-silas-lapham",
+    "title": "The Rise of Silas Lapham",
+    "author": "William Dean Howells",
+    "collection": "Romances",
+    "pdfPages": 462,
+    "downloads": {
+      "pdf": {
+        "filename": "the-rise-of-silas-lapham.pdf",
+        "bytes": 1442608,
+        "sha256": "57de85c74dd7d125b33ddc1955e557f8e5c7ed6cc05f892191d0fa874706a298"
+      },
+      "epub": {
+        "filename": "the-rise-of-silas-lapham.epub",
+        "bytes": 871977,
+        "sha256": "d93747cb41e77edde553297664af1cf71b98f2e39d6118292e8c9d3a392d14df"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-rise-of-silas-lapham/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "up-from-slavery-an-autobiography",
+    "title": "Up from Slavery: An Autobiography",
+    "author": "Booker T. Washington",
+    "collection": "Memórias",
+    "pdfPages": 239,
+    "downloads": {
+      "pdf": {
+        "filename": "up-from-slavery-an-autobiography.pdf",
+        "bytes": 1167694,
+        "sha256": "84c3c7448ccdc43600c0497f7008f3a8749cd2712d9a2f4caf8ddc77cc144f58"
+      },
+      "epub": {
+        "filename": "up-from-slavery-an-autobiography.epub",
+        "bytes": 822701,
+        "sha256": "0a565ae8fedc390bd6f2c51f594153aa90817aefb3c23bb8ff36c934c803cf2d"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/up-from-slavery-an-autobiography/",
     "language": "en",
     "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
   }
