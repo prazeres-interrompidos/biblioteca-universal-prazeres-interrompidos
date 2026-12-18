@@ -21734,5 +21734,1109 @@
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-taverna-de-mme-berthon/",
     "language": "pt",
     "description": "A taverna de Mme Berthon, de Almachio Diniz. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-death-of-ivan-ilyitch-and-other-stories",
+    "title": "The death of Ivan Ilyitch, and other stories",
+    "author": "Leo Tolstoy",
+    "collection": "Contos",
+    "pdfPages": 428,
+    "downloads": {
+      "pdf": {
+        "filename": "the-death-of-ivan-ilyitch-and-other-stories.pdf",
+        "bytes": 1343868,
+        "sha256": "4ded2d87e6a70a5478604652f624be4cd26db39cf0123ad85ceea974d51336f2"
+      },
+      "epub": {
+        "filename": "the-death-of-ivan-ilyitch-and-other-stories.epub",
+        "bytes": 806338,
+        "sha256": "cd8c1477e3b788cc90617be0c6fc09467edc9d0a6abd26d6f6e9bb4ce01f957f"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-death-of-ivan-ilyitch-and-other-stories/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "rudin-a-novel",
+    "title": "Rudin: A Novel",
+    "author": "Ivan Turgenev",
+    "collection": "Romances",
+    "pdfPages": 196,
+    "downloads": {
+      "pdf": {
+        "filename": "rudin-a-novel.pdf",
+        "bytes": 1014016,
+        "sha256": "2a34153d42d9bb3d1c5025b8bc381a900d632523a3093845817499c7bc595783"
+      },
+      "epub": {
+        "filename": "rudin-a-novel.epub",
+        "bytes": 722711,
+        "sha256": "cec8c4217e10bf5321f8469e1044b2f79575b1e72929ec419a01c749c1e1dc62"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/rudin-a-novel/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-house-of-gentlefolk",
+    "title": "A House of Gentlefolk",
+    "author": "Ivan Turgenev",
+    "collection": "Romances",
+    "pdfPages": 225,
+    "downloads": {
+      "pdf": {
+        "filename": "a-house-of-gentlefolk.pdf",
+        "bytes": 1175245,
+        "sha256": "b1ee71e23e112e411b9e5c6e1d7dcaa17820cf6d75811e6da766dbf677a1f495"
+      },
+      "epub": {
+        "filename": "a-house-of-gentlefolk.epub",
+        "bytes": 847851,
+        "sha256": "682570bf3b5c576a3941a7eea53f886805f7b6fdbb5ccd82ba0be0e4aa73ef74"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-house-of-gentlefolk/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "on-the-eve-a-novel",
+    "title": "On the Eve: A Novel",
+    "author": "Ivan Turgenev",
+    "collection": "Romances",
+    "pdfPages": 221,
+    "downloads": {
+      "pdf": {
+        "filename": "on-the-eve-a-novel.pdf",
+        "bytes": 1179215,
+        "sha256": "0ac21dac493c8b18910c2b5def5a168f4087668239ceb5ff8a74925ce3496511"
+      },
+      "epub": {
+        "filename": "on-the-eve-a-novel.epub",
+        "bytes": 860842,
+        "sha256": "059f6fed4a8220bd3b44590b740a43f9d7de06b123b8916108d0dac35b00a401"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/on-the-eve-a-novel/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "smoke",
+    "title": "Smoke",
+    "author": "Ivan Turgenev",
+    "collection": "Romances",
+    "pdfPages": 241,
+    "downloads": {
+      "pdf": {
+        "filename": "smoke.pdf",
+        "bytes": 1265227,
+        "sha256": "a1e4b004b154921882ed6b14bd2e3d7f80cd5ca8a7fa205f976f3cb317c8029d"
+      },
+      "epub": {
+        "filename": "smoke.epub",
+        "bytes": 922747,
+        "sha256": "c816cdecfd82b166c82bfe9ad0e19c835ea331a3f2ddc43bdde620399c5d25dc"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/smoke/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-sportsman-s-sketches",
+    "title": "A Sportsman's Sketches",
+    "author": "Ivan Turgenev",
+    "collection": "Contos",
+    "pdfPages": 491,
+    "downloads": {
+      "pdf": {
+        "filename": "a-sportsman-s-sketches.pdf",
+        "bytes": 1547192,
+        "sha256": "905d2e3290d48725f6c880ade81839350ffc2f67b87facfd8e74f980b2e9024e"
+      },
+      "epub": {
+        "filename": "a-sportsman-s-sketches.epub",
+        "bytes": 943293,
+        "sha256": "77b311b534cefdfd54b9a0fc629d35db2b4467f996b906e11516461128e2cdd9"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-sportsman-s-sketches/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-torrents-of-spring",
+    "title": "The Torrents of Spring",
+    "author": "Ivan Turgenev",
+    "collection": "Romances",
+    "pdfPages": 313,
+    "downloads": {
+      "pdf": {
+        "filename": "the-torrents-of-spring.pdf",
+        "bytes": 1270008,
+        "sha256": "8013b1d118c239c650fc02caa31e50d1f6f6c0b6ce6d2be91816d83d6a2f759a"
+      },
+      "epub": {
+        "filename": "the-torrents-of-spring.epub",
+        "bytes": 854126,
+        "sha256": "9bf310c60ec5634446f1f30500293e841b6ae1a8c82bc12e6a4e6ec85e92efad"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-torrents-of-spring/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-darling-and-other-stories",
+    "title": "The Darling and Other Stories",
+    "author": "Anton Chekhov",
+    "collection": "Contos",
+    "pdfPages": 258,
+    "downloads": {
+      "pdf": {
+        "filename": "the-darling-and-other-stories.pdf",
+        "bytes": 1292155,
+        "sha256": "847c7e3b3db47f3fe88f2e636a592b2335d273bb2b347cbe7b40031b89567540"
+      },
+      "epub": {
+        "filename": "the-darling-and-other-stories.epub",
+        "bytes": 930915,
+        "sha256": "8115bfd980611e2d503c095e16c144f29ab3a1fc91a9a600feaa2e887addbada"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-darling-and-other-stories/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-duel-and-other-stories",
+    "title": "The Duel and Other Stories",
+    "author": "Anton Chekhov",
+    "collection": "Contos",
+    "pdfPages": 271,
+    "downloads": {
+      "pdf": {
+        "filename": "the-duel-and-other-stories.pdf",
+        "bytes": 1124202,
+        "sha256": "8ffddc74958691e8c686897ba2cf135502953a26bb0424ab1e4991b9572b7cef"
+      },
+      "epub": {
+        "filename": "the-duel-and-other-stories.epub",
+        "bytes": 753202,
+        "sha256": "5265ebbe9e43dccd601a7d2f6090945d3f1799960d97c60158ae1ee812069848"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-duel-and-other-stories/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-lady-with-the-dog-and-other-stories",
+    "title": "The Lady with the Dog and Other Stories",
+    "author": "Anton Chekhov",
+    "collection": "Contos",
+    "pdfPages": 259,
+    "downloads": {
+      "pdf": {
+        "filename": "the-lady-with-the-dog-and-other-stories.pdf",
+        "bytes": 1087905,
+        "sha256": "6ec87c4854108693a20d8f2c4b423b5a60f8d8051b3554564b8ffe02e57e1afd"
+      },
+      "epub": {
+        "filename": "the-lady-with-the-dog-and-other-stories.epub",
+        "bytes": 726255,
+        "sha256": "8ac3403cacabea5687fbbf951523345337e144d583d48cecb2ad3b214ec5b641"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-lady-with-the-dog-and-other-stories/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-bishop-and-other-stories",
+    "title": "The Bishop and Other Stories",
+    "author": "Anton Chekhov",
+    "collection": "Contos",
+    "pdfPages": 276,
+    "downloads": {
+      "pdf": {
+        "filename": "the-bishop-and-other-stories.pdf",
+        "bytes": 1059990,
+        "sha256": "fde2329528c246b2d96f18015204c4192856872dbb522866b8113c84f41284de"
+      },
+      "epub": {
+        "filename": "the-bishop-and-other-stories.epub",
+        "bytes": 681811,
+        "sha256": "e8a67b4378d6879eded486ef7ca65df24b8fc1dd63dd5a153e927e08765ff953"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-bishop-and-other-stories/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "plays-by-anton-chekhov-second-series",
+    "title": "Plays by Anton Chekhov, Second Series",
+    "author": "Anton Chekhov",
+    "collection": "Teatro",
+    "pdfPages": 286,
+    "downloads": {
+      "pdf": {
+        "filename": "plays-by-anton-chekhov-second-series.pdf",
+        "bytes": 1248701,
+        "sha256": "9b94793b51e5cfad15f9e9afcf97b5aca90e38695e5ee740fbaff0413156e7bd"
+      },
+      "epub": {
+        "filename": "plays-by-anton-chekhov-second-series.epub",
+        "bytes": 869227,
+        "sha256": "f601609bd8f6f8a30672eba8b3b86091bb6a899c0a1034217de08f7c23a97255"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/plays-by-anton-chekhov-second-series/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-devil",
+    "title": "The Devil",
+    "author": "Leo Tolstoy",
+    "collection": "Novelas",
+    "pdfPages": 75,
+    "downloads": {
+      "pdf": {
+        "filename": "the-devil.pdf",
+        "bytes": 1376638,
+        "sha256": "913fc704a6d3f4fdc757b57391eb17eaa01290dc062d52b753107be3a85d9b6d"
+      },
+      "epub": {
+        "filename": "the-devil.epub",
+        "bytes": 1210650,
+        "sha256": "6f089b4e0e10bb8988b01ede8b73e00824113428ff2a49ff5061c0f2dfb86f6e"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-devil/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-power-of-darkness",
+    "title": "The Power of Darkness",
+    "author": "Leo Tolstoy",
+    "collection": "Teatro",
+    "pdfPages": 120,
+    "downloads": {
+      "pdf": {
+        "filename": "the-power-of-darkness.pdf",
+        "bytes": 931415,
+        "sha256": "45a3810a684f043d93b0f9b4721a98ba68ad5f1dd63bc2b47aba9a0d6b34879c"
+      },
+      "epub": {
+        "filename": "the-power-of-darkness.epub",
+        "bytes": 724068,
+        "sha256": "f06379a36489b2658569057a906ebcdaca98c57516a0b59182537129dff17b45"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-power-of-darkness/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-inspector-general",
+    "title": "The Inspector-General",
+    "author": "Nikolai Gogol",
+    "collection": "Teatro",
+    "pdfPages": 126,
+    "downloads": {
+      "pdf": {
+        "filename": "the-inspector-general.pdf",
+        "bytes": 784197,
+        "sha256": "f9d6e5ca464cfee55a23255e55428882fdbecd8c8df5108c070fb8bd66adc2c7"
+      },
+      "epub": {
+        "filename": "the-inspector-general.epub",
+        "bytes": 568022,
+        "sha256": "721cf79251d13f2252ab1158f6c907ca7149d365d016db3b2464bfa5e7923606"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-inspector-general/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-mantle-and-other-stories",
+    "title": "The Mantle, and Other Stories",
+    "author": "Nikolai Gogol",
+    "collection": "Contos",
+    "pdfPages": 191,
+    "downloads": {
+      "pdf": {
+        "filename": "the-mantle-and-other-stories.pdf",
+        "bytes": 957288,
+        "sha256": "c0fcbe0598a020ae67bfaca30a0c04abe5882bd723e0ed76a5ba9afadffc7027"
+      },
+      "epub": {
+        "filename": "the-mantle-and-other-stories.epub",
+        "bytes": 665740,
+        "sha256": "197347d48177afb157cf22fe041a2312b3fd351579eae9fc33af2c6f07c869e9"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-mantle-and-other-stories/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "uncle-s-dream-and-the-permanent-husband",
+    "title": "Uncle's Dream; and The Permanent Husband",
+    "author": "Fyodor Dostoyevsky",
+    "collection": "Novelas",
+    "pdfPages": 371,
+    "downloads": {
+      "pdf": {
+        "filename": "uncle-s-dream-and-the-permanent-husband.pdf",
+        "bytes": 1282425,
+        "sha256": "cc7eb4708973df91eb0bb9a66910e5107b2f11eddafa1a5504cb2f67de3b7731"
+      },
+      "epub": {
+        "filename": "uncle-s-dream-and-the-permanent-husband.epub",
+        "bytes": 803396,
+        "sha256": "3980420321f6e477e21941f3da0d3d8d0cf88c2f10a89e4205635fe28656302c"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/uncle-s-dream-and-the-permanent-husband/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-queen-of-spades",
+    "title": "The Queen of Spades",
+    "author": "Alexander Pushkin",
+    "collection": "Novelas",
+    "pdfPages": 40,
+    "downloads": {
+      "pdf": {
+        "filename": "the-queen-of-spades.pdf",
+        "bytes": 648898,
+        "sha256": "7690c2f475e795862815c46d67f0ccbfa2212bcf0403b15c4802e59c7f16f8e8"
+      },
+      "epub": {
+        "filename": "the-queen-of-spades.epub",
+        "bytes": 517425,
+        "sha256": "7b250b40765f35d20aa1f1848d8e31ea9205b8dddb3827ad82fe32c1cd32698f"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-queen-of-spades/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-seven-who-were-hanged",
+    "title": "The Seven Who Were Hanged",
+    "author": "Leonid Andreyev",
+    "collection": "Novelas",
+    "pdfPages": 119,
+    "downloads": {
+      "pdf": {
+        "filename": "the-seven-who-were-hanged.pdf",
+        "bytes": 751668,
+        "sha256": "cebeac99c04a3fddf478d6e153544cb84e6c1a60afd4eac445e664c39e2509c8"
+      },
+      "epub": {
+        "filename": "the-seven-who-were-hanged.epub",
+        "bytes": 541176,
+        "sha256": "9a41b24090aa5a52c12635f6210702a84c76416aa38bc6e13341556ddc77ff60"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-seven-who-were-hanged/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "savva-and-the-life-of-man-two-plays-by-leonid-andreyev",
+    "title": "Savva and the Life of Man: Two plays by Leonid Andreyev",
+    "author": "Leonid Andreyev",
+    "collection": "Teatro",
+    "pdfPages": 281,
+    "downloads": {
+      "pdf": {
+        "filename": "savva-and-the-life-of-man-two-plays-by-leonid-andreyev.pdf",
+        "bytes": 965761,
+        "sha256": "336a547a8977a5614d15a7582645d12a6c45da33b2875d77cf74975e57b1ac81"
+      },
+      "epub": {
+        "filename": "savva-and-the-life-of-man-two-plays-by-leonid-andreyev.epub",
+        "bytes": 630710,
+        "sha256": "2c24b597941d3c06edde99b1eb96108ebc97842ad8965ee584604cfe7e9213c1"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/savva-and-the-life-of-man-two-plays-by-leonid-andreyev/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "wilhelm-meisters-apprenticeship",
+    "title": "Wilhelm Meister’s Apprenticeship",
+    "author": "Johann Wolfgang von Goethe",
+    "collection": "Romances",
+    "pdfPages": 731,
+    "downloads": {
+      "pdf": {
+        "filename": "wilhelm-meisters-apprenticeship.pdf",
+        "bytes": 2188400,
+        "sha256": "72b88f99562d721a381e21f381c6cfdcc170a51327eea426fce8b9861dfc8c26"
+      },
+      "epub": {
+        "filename": "wilhelm-meisters-apprenticeship.epub",
+        "bytes": 1089098,
+        "sha256": "f9671cf26178dd640e3b387292c255488e0c1d5288208687b6026649e4aeefd8"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/wilhelm-meisters-apprenticeship/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-nibelungenlied",
+    "title": "The Nibelungenlied",
+    "author": "Anónimo",
+    "collection": "Poesia",
+    "pdfPages": 568,
+    "downloads": {
+      "pdf": {
+        "filename": "the-nibelungenlied.pdf",
+        "bytes": 1664202,
+        "sha256": "a4d95a9d62d982bd159e87a2e810db930da414e3182544f7590901d50b73e543"
+      },
+      "epub": {
+        "filename": "the-nibelungenlied.epub",
+        "bytes": 843536,
+        "sha256": "46282b9ef8f515e9e673a95df7f85a3e972bd6edc4ec50e325780d98c0bf4eaf"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-nibelungenlied/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-devils-elixir",
+    "title": "The Devil’s Elixir",
+    "author": "E. T. A. Hoffmann",
+    "collection": "Romances",
+    "pdfPages": 463,
+    "downloads": {
+      "pdf": {
+        "filename": "the-devils-elixir.pdf",
+        "bytes": 1491656,
+        "sha256": "c59a1771d1b66fad4bdb77fbbf4535a389d1bd498f4f93c7d3b7a8efbc1272e1"
+      },
+      "epub": {
+        "filename": "the-devils-elixir.epub",
+        "bytes": 889635,
+        "sha256": "f07d3987b452fb0f98312d252c95322324b52ef451a0741105616bf270e4b48f"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-devils-elixir/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-serapion-brethren",
+    "title": "The Serapion Brethren",
+    "author": "E. T. A. Hoffmann",
+    "collection": "Contos",
+    "pdfPages": 1375,
+    "downloads": {
+      "pdf": {
+        "filename": "the-serapion-brethren.pdf",
+        "bytes": 3120966,
+        "sha256": "9f59e8e404871ce6961026c8b3c7d8a714d90e676846bc586eefe8fd2162d420"
+      },
+      "epub": {
+        "filename": "the-serapion-brethren.epub",
+        "bytes": 1528626,
+        "sha256": "95c42300a0242933064fc7a8edba4db1e0e555d6e2d097036092aa2fdbcf1ddd"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-serapion-brethren/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "wilhelm-tell",
+    "title": "Wilhelm Tell",
+    "author": "Friedrich Schiller",
+    "collection": "Teatro",
+    "pdfPages": 186,
+    "downloads": {
+      "pdf": {
+        "filename": "wilhelm-tell.pdf",
+        "bytes": 873332,
+        "sha256": "3059c602800665d8ba1b42330e280131e505b43efba64e30036ae5e8e5fe4189"
+      },
+      "epub": {
+        "filename": "wilhelm-tell.epub",
+        "bytes": 625708,
+        "sha256": "66c10d19416692aedfaacc83b70702ecfca1f0ede48f2193f46e3d7e7505f1bc"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/wilhelm-tell/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "mary-stuart-a-tragedy",
+    "title": "Mary Stuart: A Tragedy",
+    "author": "Friedrich Schiller",
+    "collection": "Teatro",
+    "pdfPages": 205,
+    "downloads": {
+      "pdf": {
+        "filename": "mary-stuart-a-tragedy.pdf",
+        "bytes": 1042971,
+        "sha256": "ec3360cc240cf12cd44ca35948fa07c8ac87575c13da938e13ce12e5a3f0b3e4"
+      },
+      "epub": {
+        "filename": "mary-stuart-a-tragedy.epub",
+        "bytes": 778687,
+        "sha256": "747470a1111c2f6ae379121c6292155dc60a6e635e714fc580c1b6dfb975432a"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/mary-stuart-a-tragedy/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "nathan-the-wise-a-dramatic-poem-in-five-acts",
+    "title": "Nathan the Wise: A Dramatic Poem in Five Acts",
+    "author": "Gotthold Ephraim Lessing",
+    "collection": "Teatro",
+    "pdfPages": 225,
+    "downloads": {
+      "pdf": {
+        "filename": "nathan-the-wise-a-dramatic-poem-in-five-acts.pdf",
+        "bytes": 1014914,
+        "sha256": "42aa4c6b4d6a3dd415c4a346efd9334afc3ef914ab857c63f431fd490ebfc6a9"
+      },
+      "epub": {
+        "filename": "nathan-the-wise-a-dramatic-poem-in-five-acts.epub",
+        "bytes": 750598,
+        "sha256": "00cdfbc87a80d332aa1ace1f414d12baafe922ad3d53d76b4d81c195a67ec511"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/nathan-the-wise-a-dramatic-poem-in-five-acts/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "flower-fruit-and-thorn-pieces",
+    "title": "Flower, Fruit, and Thorn Pieces",
+    "author": "Jean Paul",
+    "collection": "Romances",
+    "pdfPages": 713,
+    "downloads": {
+      "pdf": {
+        "filename": "flower-fruit-and-thorn-pieces.pdf",
+        "bytes": 1910029,
+        "sha256": "c8f01b69c2adcbd6ef93601a269d6655c8fca02da19d463ccd988ac154612624"
+      },
+      "epub": {
+        "filename": "flower-fruit-and-thorn-pieces.epub",
+        "bytes": 1049163,
+        "sha256": "af18256cbcf62c2972e24c11dc88571e4fcb2e11b259e5732ff668b9fbcb9600"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/flower-fruit-and-thorn-pieces/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-poems-of-heine-complete",
+    "title": "The Poems of Heine; Complete",
+    "author": "Heinrich Heine",
+    "collection": "Poesia",
+    "pdfPages": 784,
+    "downloads": {
+      "pdf": {
+        "filename": "the-poems-of-heine-complete.pdf",
+        "bytes": 1703084,
+        "sha256": "12bb562dbfffba9fd735a35a49144b4ff5af1a85d02524f07bf80c7ecaf5be8f"
+      },
+      "epub": {
+        "filename": "the-poems-of-heine-complete.epub",
+        "bytes": 994932,
+        "sha256": "c3efbd38ccba5ff00ed90bb3d2571d4b248fa35fdc94c985f5dd34caf85a9481"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-poems-of-heine-complete/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "seldwyla-folks-three-singular-tales",
+    "title": "Seldwyla Folks: Three Singular Tales",
+    "author": "Gottfried Keller",
+    "collection": "Contos",
+    "pdfPages": 275,
+    "downloads": {
+      "pdf": {
+        "filename": "seldwyla-folks-three-singular-tales.pdf",
+        "bytes": 1221131,
+        "sha256": "d1d3001d269f02b9030da4e3e67cc991770c79797545a9db46408bbf4ce5a4cf"
+      },
+      "epub": {
+        "filename": "seldwyla-folks-three-singular-tales.epub",
+        "bytes": 833896,
+        "sha256": "6cb5a270c4d0af4817538e787764ce5f42f6a7dfa028fed43550d933f5c0dd97"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/seldwyla-folks-three-singular-tales/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-road-to-the-open",
+    "title": "The Road to the Open",
+    "author": "Arthur Schnitzler",
+    "collection": "Romances",
+    "pdfPages": 481,
+    "downloads": {
+      "pdf": {
+        "filename": "the-road-to-the-open.pdf",
+        "bytes": 1404405,
+        "sha256": "ac878a037cb44ae83d8b04dfcf76e52bea0922e3ac5e6325aa27d8cd87c33411"
+      },
+      "epub": {
+        "filename": "the-road-to-the-open.epub",
+        "bytes": 799811,
+        "sha256": "55e7d625b8d8e482d1734d770e2bea17c0a36a0eddf026e148c185d103d53dfc"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-road-to-the-open/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-lonely-way-intermezzo-countess-mizzie",
+    "title": "The Lonely Way — Intermezzo — Countess Mizzie",
+    "author": "Arthur Schnitzler",
+    "collection": "Teatro",
+    "pdfPages": 410,
+    "downloads": {
+      "pdf": {
+        "filename": "the-lonely-way-intermezzo-countess-mizzie.pdf",
+        "bytes": 1254180,
+        "sha256": "912cbf4366ee56a7caf97629a4bdc60fc26e2d53a405ceb84d0c8bc82e0287b8"
+      },
+      "epub": {
+        "filename": "the-lonely-way-intermezzo-countess-mizzie.epub",
+        "bytes": 799890,
+        "sha256": "2170aaf135b75f1ef727ef0bf5fbe84f4f729c938165fecb54ff50ac41b99436"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-lonely-way-intermezzo-countess-mizzie/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "atlantis",
+    "title": "Atlantis",
+    "author": "Gerhart Hauptmann",
+    "collection": "Romances",
+    "pdfPages": 435,
+    "downloads": {
+      "pdf": {
+        "filename": "atlantis.pdf",
+        "bytes": 1291940,
+        "sha256": "26b9a4be6634ac398601cc0abec147187cde7819fe63818ed9525adb3fe4cb5a"
+      },
+      "epub": {
+        "filename": "atlantis.epub",
+        "bytes": 741359,
+        "sha256": "054e53ececb6b9907416d339c072496c339453e4d6d58589b67f024216d2b899"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/atlantis/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "when-thoughts-will-soar-a-romance-of-the-immediate-future",
+    "title": "When Thoughts Will Soar: A Romance of the Immediate Future",
+    "author": "Bertha von Suttner",
+    "collection": "Romances",
+    "pdfPages": 418,
+    "downloads": {
+      "pdf": {
+        "filename": "when-thoughts-will-soar-a-romance-of-the-immediate-future.pdf",
+        "bytes": 1478871,
+        "sha256": "692ad1901d5c0cdacea49d33e5090cbfe2f907239a462e3229049eb32dae1802"
+      },
+      "epub": {
+        "filename": "when-thoughts-will-soar-a-romance-of-the-immediate-future.epub",
+        "bytes": 950375,
+        "sha256": "7f0cd62208e741bb29383eb5ca396bc210ca5004de817e1ee63a16c080a724e8"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/when-thoughts-will-soar-a-romance-of-the-immediate-future/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-worlds-illusion",
+    "title": "The World’s Illusion",
+    "author": "Jakob Wassermann",
+    "collection": "Romances",
+    "pdfPages": 936,
+    "downloads": {
+      "pdf": {
+        "filename": "the-worlds-illusion.pdf",
+        "bytes": 2501715,
+        "sha256": "75a4a9cf41993c4257f57b9bee150499f442ae5fa35818881dd4157c3358fd5f"
+      },
+      "epub": {
+        "filename": "the-worlds-illusion.epub",
+        "bytes": 1434092,
+        "sha256": "2b70cda355a9d0f62a5c4aac32a2bbaaef1de6b6a303e6e40a0dd4d438f7ad34"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-worlds-illusion/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-song-of-songs",
+    "title": "The Song of Songs",
+    "author": "Hermann Sudermann",
+    "collection": "Romances",
+    "pdfPages": 684,
+    "downloads": {
+      "pdf": {
+        "filename": "the-song-of-songs.pdf",
+        "bytes": 1714377,
+        "sha256": "cbf616a3b06931f0d4e9e27640b4f91ba99e727d1af5e09425c9c746a889a806"
+      },
+      "epub": {
+        "filename": "the-song-of-songs.epub",
+        "bytes": 906445,
+        "sha256": "82146122f3cc649edf8a5898a1a654669819214cb82408b0c97b77f93fe72ae0"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-song-of-songs/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "growth-of-the-soil",
+    "title": "Growth of the Soil",
+    "author": "Knut Hamsun",
+    "collection": "Romances",
+    "pdfPages": 509,
+    "downloads": {
+      "pdf": {
+        "filename": "growth-of-the-soil.pdf",
+        "bytes": 1554894,
+        "sha256": "782d7e8311633fe006449f5abd1f79cdd78c9e1df413969dd14233ec3c33f614"
+      },
+      "epub": {
+        "filename": "growth-of-the-soil.epub",
+        "bytes": 939028,
+        "sha256": "7c970702d89b0c9873bedc30de42addbbfdd6daa4ed06541fd75c7256c273094"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/growth-of-the-soil/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-outcast",
+    "title": "The Outcast",
+    "author": "Selma Lagerlöf",
+    "collection": "Romances",
+    "pdfPages": 279,
+    "downloads": {
+      "pdf": {
+        "filename": "the-outcast.pdf",
+        "bytes": 1150949,
+        "sha256": "98f43ac463a06e7a4f29516c51e78e94eb2470577ff045fa910124f164f95b8b"
+      },
+      "epub": {
+        "filename": "the-outcast.epub",
+        "bytes": 775350,
+        "sha256": "a0e85edfb220fcacd659a91491878214083b9a3c363b15d0294e84c77cfb96b4"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-outcast/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-inferno",
+    "title": "The Inferno",
+    "author": "August Strindberg",
+    "collection": "Romances",
+    "pdfPages": 161,
+    "downloads": {
+      "pdf": {
+        "filename": "the-inferno.pdf",
+        "bytes": 1075544,
+        "sha256": "952667e2a1bade3115dd38ee4b400304453b03846206f312f566bd7d466f9eac"
+      },
+      "epub": {
+        "filename": "the-inferno.epub",
+        "bytes": 611459,
+        "sha256": "87357089626b7290a49ef1dbeb7d0426a195a74dff24cfa6bc7bd5b18ce3e723"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-inferno/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-pharaoh-and-the-priest-an-historical-novel-of-ancient-egypt",
+    "title": "The Pharaoh and the Priest: An Historical Novel of Ancient Egypt",
+    "author": "Bolesław Prus",
+    "collection": "Romances",
+    "pdfPages": 989,
+    "downloads": {
+      "pdf": {
+        "filename": "the-pharaoh-and-the-priest-an-historical-novel-of-ancient-egypt.pdf",
+        "bytes": 2469551,
+        "sha256": "9c1d7dfd69dc0db367be03e2ee4c5650c07e7f0b53905c035ae294a6a1dfd65c"
+      },
+      "epub": {
+        "filename": "the-pharaoh-and-the-priest-an-historical-novel-of-ancient-egypt.epub",
+        "bytes": 1365470,
+        "sha256": "646a0f86a792393e018d9baea997c4dc206c8c6fd4fb1bb050a96885b220989e"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-pharaoh-and-the-priest-an-historical-novel-of-ancient-egypt/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-deluge-an-historical-novel-of-poland-sweden-and-russia",
+    "title": "The Deluge: An Historical Novel of Poland, Sweden, and Russia",
+    "author": "Henryk Sienkiewicz",
+    "collection": "Romances",
+    "pdfPages": 1845,
+    "downloads": {
+      "pdf": {
+        "filename": "the-deluge-an-historical-novel-of-poland-sweden-and-russia.pdf",
+        "bytes": 3673615,
+        "sha256": "1f9afa04472382a1a7b0f6cf2468d9b509e37d021d8493982fc3b96ce5c6ffe1"
+      },
+      "epub": {
+        "filename": "the-deluge-an-historical-novel-of-poland-sweden-and-russia.epub",
+        "bytes": 1658212,
+        "sha256": "39a55dc5939044dbe64fd83781db200e83bf1e484956277d78debe1c99284997"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-deluge-an-historical-novel-of-poland-sweden-and-russia/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "pan-michael-an-historical-novel-of-poland-the-ukraine-and-turkey",
+    "title": "Pan Michael: An Historical Novel of Poland, the Ukraine, and Turkey",
+    "author": "Henryk Sienkiewicz",
+    "collection": "Romances",
+    "pdfPages": 732,
+    "downloads": {
+      "pdf": {
+        "filename": "pan-michael-an-historical-novel-of-poland-the-ukraine-and-turkey.pdf",
+        "bytes": 1803996,
+        "sha256": "564003ab9095e367b223cebc9d055905ad92404ff50ac7ee316d417b129919a9"
+      },
+      "epub": {
+        "filename": "pan-michael-an-historical-novel-of-poland-the-ukraine-and-turkey.epub",
+        "bytes": 935428,
+        "sha256": "24b186624afd0a43042d0cf4c2b0d6654fd9ff81192eed6dcdd77eea958d2e1e"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/pan-michael-an-historical-novel-of-poland-the-ukraine-and-turkey/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "peer-gynt",
+    "title": "Peer Gynt",
+    "author": "Henrik Ibsen",
+    "collection": "Teatro",
+    "pdfPages": 331,
+    "downloads": {
+      "pdf": {
+        "filename": "peer-gynt.pdf",
+        "bytes": 1006110,
+        "sha256": "470e25167bd4f7c488422f1575766554eae195201b5cb418ea81f33d5d28480e"
+      },
+      "epub": {
+        "filename": "peer-gynt.epub",
+        "bytes": 649223,
+        "sha256": "51922917266d75c3195d81ef39d0d25af1df8fad7d2eaf45eb9c9ba22916cd82"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/peer-gynt/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-dolls-house",
+    "title": "A Doll’s House",
+    "author": "Henrik Ibsen",
+    "collection": "Teatro",
+    "pdfPages": 172,
+    "downloads": {
+      "pdf": {
+        "filename": "a-dolls-house.pdf",
+        "bytes": 1106125,
+        "sha256": "8b108c7cfc187a40c955de86380671c6440c96f120cc5b1a657a7a1018687a46"
+      },
+      "epub": {
+        "filename": "a-dolls-house.epub",
+        "bytes": 877580,
+        "sha256": "47ca46be2cd707bd0152f6603e8eaf3b1c017bcdc2c36bf77fc3fbd8277c8a91"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-dolls-house/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "hedda-gabler",
+    "title": "Hedda Gabler",
+    "author": "Henrik Ibsen",
+    "collection": "Teatro",
+    "pdfPages": 208,
+    "downloads": {
+      "pdf": {
+        "filename": "hedda-gabler.pdf",
+        "bytes": 899027,
+        "sha256": "cc7da8168efb045bb35eb1a8c90e36c5b388424500549311e0f2c81ebb6310bf"
+      },
+      "epub": {
+        "filename": "hedda-gabler.epub",
+        "bytes": 638942,
+        "sha256": "7d9d103f85f3b3ad52f7c223feeb204f3c764df68d2580dd7614e7407e62be91"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/hedda-gabler/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "the-home-and-the-world",
+    "title": "The Home and the World",
+    "author": "Rabindranath Tagore",
+    "collection": "Romances",
+    "pdfPages": 249,
+    "downloads": {
+      "pdf": {
+        "filename": "the-home-and-the-world.pdf",
+        "bytes": 1044676,
+        "sha256": "15cb303ec150b6b9384ef83c89424209a04f5514b730a5198ff862ff6bc99d3b"
+      },
+      "epub": {
+        "filename": "the-home-and-the-world.epub",
+        "bytes": 701801,
+        "sha256": "fa5633ad028e2d2da7694f50fb8949799f86d619e021c5a29160214938f6f0dd"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/the-home-and-the-world/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "kalevala-the-epic-poem-of-finland",
+    "title": "Kalevala: The Epic Poem of Finland",
+    "author": "Elias Lönnrot",
+    "collection": "Poesia",
+    "pdfPages": 759,
+    "downloads": {
+      "pdf": {
+        "filename": "kalevala-the-epic-poem-of-finland.pdf",
+        "bytes": 1800381,
+        "sha256": "71036b79e42d492297f5661b0a9d9dabb2b1b415790f07fe7c03b4642ae767be"
+      },
+      "epub": {
+        "filename": "kalevala-the-epic-poem-of-finland.epub",
+        "bytes": 1081302,
+        "sha256": "a8f2cff88d82f60883e4cc79c024d4b00c9509e1eb27131910732e116ff4bcdb"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/kalevala-the-epic-poem-of-finland/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "shakuntala",
+    "title": "Shakuntala",
+    "author": "Kālidāsa",
+    "collection": "Teatro",
+    "pdfPages": 129,
+    "downloads": {
+      "pdf": {
+        "filename": "shakuntala.pdf",
+        "bytes": 1387906,
+        "sha256": "4214a12a71f5a79c84c8194b105ed3b79c059f20137d8378e6623d79c13fb609"
+      },
+      "epub": {
+        "filename": "shakuntala.epub",
+        "bytes": 1179572,
+        "sha256": "70a57b177a135b73378d4147538001befc9cb9ff86e0a54815ca80ee9982ce1b"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/shakuntala/",
+    "language": "en",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
   }
 ]
