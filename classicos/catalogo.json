@@ -21227,4 +21227,97 @@
     "language": "pt",
     "description": "Conto de Maximiliano de Azevedo. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
   }
+,
+  {
+    "id": "livro-de-soror-saudade",
+    "title": "Livro de Soror Saudade",
+    "author": "Florbela Espanca",
+    "collection": "Poesia",
+    "pdfPages": 25,
+    "downloads": {
+      "pdf": {
+        "filename": "livro-de-soror-saudade.pdf",
+        "bytes": 749888,
+        "sha256": "2ae740cfcbe8cb3710bf78bd3202ef9039caaba1fdaa0225a16d21065ff4e5ef"
+      },
+      "epub": {
+        "filename": "livro-de-soror-saudade.epub",
+        "bytes": 602912,
+        "sha256": "12e84dede97243cae1e2b310d9921257357be3f791b5b910844c3550c396d96b"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/livro-de-soror-saudade/",
+    "language": "pt",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos. Reúne os 36 sonetos da edição da autora de 1923, incluindo Fanatismo e Caravelas. Conserva a epígrafe de Maurice Maeterlinck no original francês. A epígrafe de Américo Durão não é reproduzida por ainda estar protegida em Portugal."
+  },
+  {
+    "id": "musa-cerula",
+    "title": "Musa Cerula",
+    "author": "Augusto Gil",
+    "collection": "Poesia",
+    "pdfPages": 36,
+    "downloads": {
+      "pdf": {
+        "filename": "musa-cerula.pdf",
+        "bytes": 704099,
+        "sha256": "955ac3d8aacb17868570f0909821905ddb8c45992f19b73ebe04c9dee2c71677"
+      },
+      "epub": {
+        "filename": "musa-cerula.epub",
+        "bytes": 554281,
+        "sha256": "37d08b41fde81448c76da85d763a87478cf65d6eb5ad60d64b1345ae6079544c"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/musa-cerula/",
+    "language": "pt",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos. Inclui o soneto Ponto final e a sua tradução histórica em castelhano, El punto final, de José de Siles, identificada separadamente."
+  },
+  {
+    "id": "reliquias-de-casa-velha",
+    "title": "Reliquias de Casa Velha",
+    "author": "Machado de Assis",
+    "collection": "Prosa literária",
+    "pdfPages": 223,
+    "downloads": {
+      "pdf": {
+        "filename": "reliquias-de-casa-velha.pdf",
+        "bytes": 1062425,
+        "sha256": "2f0c3ee575e305077a4f1251a3e6ea1196dfb3788a100929f91a86cb0d020809"
+      },
+      "epub": {
+        "filename": "reliquias-de-casa-velha.epub",
+        "bytes": 722703,
+        "sha256": "9117a810b41c2b6e4ea1741ab999839f3661121e750085a41a04e1af97b84ed5"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/reliquias-de-casa-velha/",
+    "language": "pt",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos. Inclui A Carolina, a advertência do autor e os demais textos do índice histórico. O índice segue a posição da transcrição do Project Gutenberg, que assinala correções de gralhas tipográficas. O anúncio comercial e a nota técnica da transcrição não integram a edição."
+  },
+  {
+    "id": "folhas-cahidas",
+    "title": "Folhas Cahidas",
+    "author": "Almeida Garrett",
+    "collection": "Poesia",
+    "pdfPages": 76,
+    "downloads": {
+      "pdf": {
+        "filename": "folhas-cahidas.pdf",
+        "bytes": 1071182,
+        "sha256": "5ed3a76c15edc35d957abc7e4d5a0df1516b546f46fd4205afe1a2c7ba3cc315"
+      },
+      "epub": {
+        "filename": "folhas-cahidas.epub",
+        "bytes": 681966,
+        "sha256": "1008987ed7a76917798f060a53194ad1493e9a9f8bf0433a178fb47f6a38b743"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/folhas-cahidas/",
+    "language": "pt",
+    "description": "Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos. Incluem-se os dois livros de Folhas Cahidas, com Este inferno de amar, e a versão portuguesa da canção finlandesa. Não se reproduzem os textos paralelos da canção nem o comentário em francês da edição-fonte. As Fábulas e os Sonetos anteriores não pertencem a este núcleo."
+  }
 ]
