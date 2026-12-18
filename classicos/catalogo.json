@@ -20199,4 +20199,1155 @@
     "language": "pt",
     "description": "Poesia de Bocage. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
   }
+,
+  {
+    "id": "memorias-volume-i",
+    "title": "Memorias — volume I",
+    "author": "Raul Brandão",
+    "collection": "Memórias",
+    "pdfPages": 232,
+    "downloads": {
+      "pdf": {
+        "filename": "memorias-volume-i.pdf",
+        "bytes": 1152853,
+        "sha256": "cb199c56d2b85743d529a1e218465bd5e9678718b8105c43f0a85490eb7afb0b"
+      },
+      "epub": {
+        "filename": "memorias-volume-i.epub",
+        "bytes": 715911,
+        "sha256": "4670587a5d34630efa66509ff5029dd2f4f68475fa5ddb6629a115875de6a959"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/memorias-volume-i/",
+    "language": "pt",
+    "description": "Memórias de Raul Brandão. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "lagrimas-abencoadas",
+    "title": "Lagrimas Abençoadas",
+    "author": "Camilo Castelo Branco",
+    "collection": "Romances",
+    "pdfPages": 191,
+    "downloads": {
+      "pdf": {
+        "filename": "lagrimas-abencoadas.pdf",
+        "bytes": 917756,
+        "sha256": "e54781f3d27bbffed2a34e1816d9be16fb53f7745a3f297a3e447a4fab233365"
+      },
+      "epub": {
+        "filename": "lagrimas-abencoadas.epub",
+        "bytes": 544384,
+        "sha256": "250d35b96eab726220dcb88dfed5ed5de2a198d85308bff9ba68f491f85eb738"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/lagrimas-abencoadas/",
+    "language": "pt",
+    "description": "Romance de Camilo Castelo Branco. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "estrellas-propicias",
+    "title": "Estrellas Propícias",
+    "author": "Camilo Castelo Branco",
+    "collection": "Romances",
+    "pdfPages": 179,
+    "downloads": {
+      "pdf": {
+        "filename": "estrellas-propicias.pdf",
+        "bytes": 995669,
+        "sha256": "8b54e71e1da0e936fde909ea801147598bd924dceefa353b3176d4a3a923c9a1"
+      },
+      "epub": {
+        "filename": "estrellas-propicias.epub",
+        "bytes": 636508,
+        "sha256": "a0705094c6cd8243bf3b2a00c5907a926d05dad89a47175d42dfacff5922b319"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/estrellas-propicias/",
+    "language": "pt",
+    "description": "Romance de Camilo Castelo Branco. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "folhas-cahidas-apanhadas-na-lama",
+    "title": "Folhas cahidas, apanhadas na lama",
+    "author": "Camilo Castelo Branco",
+    "collection": "Poesia",
+    "pdfPages": 53,
+    "downloads": {
+      "pdf": {
+        "filename": "folhas-cahidas-apanhadas-na-lama.pdf",
+        "bytes": 659696,
+        "sha256": "126d97a6c8471c8d5143dcaeb50e03e860cbe198f68f8c1b22d8e5b4abfc268c"
+      },
+      "epub": {
+        "filename": "folhas-cahidas-apanhadas-na-lama.epub",
+        "bytes": 459005,
+        "sha256": "38bb4f38c38c52784b9f3e50e7480ff82b8caec35d74537817cedb91b4f536f7"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/folhas-cahidas-apanhadas-na-lama/",
+    "language": "pt",
+    "description": "Poesia de Camilo Castelo Branco. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-vinho-do-porto",
+    "title": "O vinho do Porto",
+    "author": "Camilo Castelo Branco",
+    "collection": "Ensaios",
+    "pdfPages": 47,
+    "downloads": {
+      "pdf": {
+        "filename": "o-vinho-do-porto.pdf",
+        "bytes": 705625,
+        "sha256": "fbabb6c8bdf126fb4a78be741e5b649101554dba9ab9a39d9cb173990571c004"
+      },
+      "epub": {
+        "filename": "o-vinho-do-porto.epub",
+        "bytes": 480424,
+        "sha256": "955eea868b3b58c3234cea130923fd3dc3cfb05e9c20993f98ed9d23906fb9e0"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-vinho-do-porto/",
+    "language": "pt",
+    "description": "Ensaio de Camilo Castelo Branco. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "d-antonio-alves-martins-bispo-de-vizeu",
+    "title": "D. Antonio Alves Martins, bispo de Vizeu",
+    "author": "Camilo Castelo Branco",
+    "collection": "Biografias",
+    "pdfPages": 28,
+    "downloads": {
+      "pdf": {
+        "filename": "d-antonio-alves-martins-bispo-de-vizeu.pdf",
+        "bytes": 842805,
+        "sha256": "b2b69220562f7118a4d5ca6e9198b4f10843cc26713fb7f7998214728fa7af0c"
+      },
+      "epub": {
+        "filename": "d-antonio-alves-martins-bispo-de-vizeu.epub",
+        "bytes": 683098,
+        "sha256": "82dd45aacd1b466470b1d7d1fc1602499b10b1ebb29cc404d7c5373c6c2ace88"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/d-antonio-alves-martins-bispo-de-vizeu/",
+    "language": "pt",
+    "description": "Biografia de Camilo Castelo Branco. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "duas-epochas-e-dous-monumentos-ou-a-granja-real-de-mafra",
+    "title": "Duas epochas e dous monumentos ou A Granja Real de Mafra",
+    "author": "Alexandre Herculano",
+    "collection": "Ensaios",
+    "pdfPages": 17,
+    "downloads": {
+      "pdf": {
+        "filename": "duas-epochas-e-dous-monumentos-ou-a-granja-real-de-mafra.pdf",
+        "bytes": 841777,
+        "sha256": "5d138f1ff598ae6b8c60684fc76ddb1bf121631325d3b8a61be7ef7e96c6b0dd"
+      },
+      "epub": {
+        "filename": "duas-epochas-e-dous-monumentos-ou-a-granja-real-de-mafra.epub",
+        "bytes": 699234,
+        "sha256": "95ccddc8865b229604ac7d85611b0709afabe4615c56e29df9814203fe4f0b8d"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/duas-epochas-e-dous-monumentos-ou-a-granja-real-de-mafra/",
+    "language": "pt",
+    "description": "Ensaio de Alexandre Herculano. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-paiz-e-a-nacao",
+    "title": "O paiz e a nação",
+    "author": "Alexandre Herculano",
+    "collection": "Ensaios",
+    "pdfPages": 50,
+    "downloads": {
+      "pdf": {
+        "filename": "o-paiz-e-a-nacao.pdf",
+        "bytes": 629127,
+        "sha256": "42bd21b27d4e50ba3b83287efafea127d6f1aee6ed725723647f2f5a36c2a109"
+      },
+      "epub": {
+        "filename": "o-paiz-e-a-nacao.epub",
+        "bytes": 436461,
+        "sha256": "73978a63008ab0ce6dbc2514215adc444208c62bf0ed5eba1eea7dcfb00b7009"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-paiz-e-a-nacao/",
+    "language": "pt",
+    "description": "Ensaio de Alexandre Herculano. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "da-pena-de-morte",
+    "title": "Da pena de morte",
+    "author": "Alexandre Herculano",
+    "collection": "Ensaios",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "da-pena-de-morte.pdf",
+        "bytes": 562365,
+        "sha256": "afa16f31ac7cb6aff0d07e3ae5c6abee658285d729483172cb86b4a97b15a4a3"
+      },
+      "epub": {
+        "filename": "da-pena-de-morte.epub",
+        "bytes": 467694,
+        "sha256": "aadc805d40d049f766a4e5dc96771cdaefe2bc2ce82b133297d2ebf7ac30f65f"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/da-pena-de-morte/",
+    "language": "pt",
+    "description": "Ensaio de Alexandre Herculano. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-imprensa",
+    "title": "A imprensa",
+    "author": "Alexandre Herculano",
+    "collection": "Ensaios",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "a-imprensa.pdf",
+        "bytes": 637403,
+        "sha256": "f3965fae92e507e6a83e55e5b25ad825f58b3859d153565ddbb0a4cb32bb145e"
+      },
+      "epub": {
+        "filename": "a-imprensa.epub",
+        "bytes": 500866,
+        "sha256": "b1af5b01db7f17c4713f7a89dcd03dda701ab772d5ec5d1102b3d70c89e5ccf3"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-imprensa/",
+    "language": "pt",
+    "description": "Ensaio de Alexandre Herculano. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "instruccao-publica",
+    "title": "Instrucção publica",
+    "author": "Alexandre Herculano",
+    "collection": "Ensaios",
+    "pdfPages": 41,
+    "downloads": {
+      "pdf": {
+        "filename": "instruccao-publica.pdf",
+        "bytes": 751749,
+        "sha256": "4d6ad339ae48b880c78e5d8f8743315c308d0b076581132f2ff72deadc14d879"
+      },
+      "epub": {
+        "filename": "instruccao-publica.epub",
+        "bytes": 572200,
+        "sha256": "7656f52f090fc69fb741081b18aa1c34feca7edf61fc66fb062bccfd825ea318"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/instruccao-publica/",
+    "language": "pt",
+    "description": "Ensaio de Alexandre Herculano. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "uma-sentenca-sobre-bens-reguengos",
+    "title": "Uma sentença sobre bens reguengos",
+    "author": "Alexandre Herculano",
+    "collection": "Ensaios",
+    "pdfPages": 22,
+    "downloads": {
+      "pdf": {
+        "filename": "uma-sentenca-sobre-bens-reguengos.pdf",
+        "bytes": 667475,
+        "sha256": "207f48405ea8962906423940a5e666b4d616b34560997659de972947ffe30f19"
+      },
+      "epub": {
+        "filename": "uma-sentenca-sobre-bens-reguengos.epub",
+        "bytes": 514942,
+        "sha256": "8a663233f31a6324bbd1a032d79289726f1253c629e29aa32dadfae1b6a9a083"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/uma-sentenca-sobre-bens-reguengos/",
+    "language": "pt",
+    "description": "Ensaio de Alexandre Herculano. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-eschola-polytechnica-e-o-monumento",
+    "title": "A eschola polytechnica e o monumento",
+    "author": "Alexandre Herculano",
+    "collection": "Ensaios",
+    "pdfPages": 67,
+    "downloads": {
+      "pdf": {
+        "filename": "a-eschola-polytechnica-e-o-monumento.pdf",
+        "bytes": 781540,
+        "sha256": "d514bd8debf3d76c72923b373646a881193a167c221cd6d13d8ce3931d33c99d"
+      },
+      "epub": {
+        "filename": "a-eschola-polytechnica-e-o-monumento.epub",
+        "bytes": 561576,
+        "sha256": "9ef58dc1cc9ddd17c1cc965ee7824d238919bab58220882405f7a852fa30cb03"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-eschola-polytechnica-e-o-monumento/",
+    "language": "pt",
+    "description": "Ensaio de Alexandre Herculano. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "breves-reflexoes-sobre-alguns-pontos-de-economia-agricola",
+    "title": "Breves reflexões sobre alguns pontos de economia agricola",
+    "author": "Alexandre Herculano",
+    "collection": "Ensaios",
+    "pdfPages": 18,
+    "downloads": {
+      "pdf": {
+        "filename": "breves-reflexoes-sobre-alguns-pontos-de-economia-agricola.pdf",
+        "bytes": 745295,
+        "sha256": "43b42ac6f51dc1ac0fdb366aeb15be05f87807d176de8e6edc4d9fd8442cfb0e"
+      },
+      "epub": {
+        "filename": "breves-reflexoes-sobre-alguns-pontos-de-economia-agricola.epub",
+        "bytes": 600213,
+        "sha256": "eb7cb0d9b23fb0d56ff6f5657c7504caef1970756044a66652c22d95826de2c5"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/breves-reflexoes-sobre-alguns-pontos-de-economia-agricola/",
+    "language": "pt",
+    "description": "Ensaio de Alexandre Herculano. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "abandono-do-pombal",
+    "title": "Abandono do pombal",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "pdfPages": 15,
+    "downloads": {
+      "pdf": {
+        "filename": "abandono-do-pombal.pdf",
+        "bytes": 603449,
+        "sha256": "75aab62c99b69320589f1d7b98af4fef3bfd3b4975ef4fef8c641a7a443e8930"
+      },
+      "epub": {
+        "filename": "abandono-do-pombal.epub",
+        "bytes": 462876,
+        "sha256": "09fa4946f1f5cbf089c09855e0cbff5269f0f11aae6325ecb5c51b12d9532fbc"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/abandono-do-pombal/",
+    "language": "pt",
+    "description": "Conto de Fialho de Almeida. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-roubo",
+    "title": "O roubo",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "pdfPages": 31,
+    "downloads": {
+      "pdf": {
+        "filename": "o-roubo.pdf",
+        "bytes": 671784,
+        "sha256": "973d6ab4db7e85e7182295b382289a4de6dbaf79c983563bc8f3945fdd98cb0d"
+      },
+      "epub": {
+        "filename": "o-roubo.epub",
+        "bytes": 508405,
+        "sha256": "b74a7481f3091f363bde3a8f1f016d3b0e1dbcd91b69137e13b4a1f441fe9aa8"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-roubo/",
+    "language": "pt",
+    "description": "Conto de Fialho de Almeida. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "mater-dolorosa",
+    "title": "Mater dolorosa",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "mater-dolorosa.pdf",
+        "bytes": 692421,
+        "sha256": "b6f2a6f09f797daaf4d90390fe0029f18b45b46b8e230cc9922db38452d9e508"
+      },
+      "epub": {
+        "filename": "mater-dolorosa.epub",
+        "bytes": 555064,
+        "sha256": "dd1b5100c2ea97d0d33ef524fca561943e9d573802f2ad83bbf9d8849ca59327"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/mater-dolorosa/",
+    "language": "pt",
+    "description": "Conto de Fialho de Almeida. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-morgado",
+    "title": "O morgado",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "pdfPages": 38,
+    "downloads": {
+      "pdf": {
+        "filename": "o-morgado.pdf",
+        "bytes": 741318,
+        "sha256": "cb159a3593c39ecd6f51d60de64e0a7c446109efe926b3008a440580c64186b9"
+      },
+      "epub": {
+        "filename": "o-morgado.epub",
+        "bytes": 571063,
+        "sha256": "d0c5c499e90c36637e414731b33e4a0e6372f16841e7b153d9ec5a9308bc25c2"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-morgado/",
+    "language": "pt",
+    "description": "Conto de Fialho de Almeida. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "madona-do-campo-santo",
+    "title": "Madona do campo santo",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "pdfPages": 75,
+    "downloads": {
+      "pdf": {
+        "filename": "madona-do-campo-santo.pdf",
+        "bytes": 909611,
+        "sha256": "397d48d378604a639462a126248ae1a11326d2f4e8a6dff9a1a909b2282b5746"
+      },
+      "epub": {
+        "filename": "madona-do-campo-santo.epub",
+        "bytes": 683710,
+        "sha256": "c2e3b654dc107daa6575d42ba1de94ee32da0243a968f6c1ba5800838c31e9ee"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/madona-do-campo-santo/",
+    "language": "pt",
+    "description": "Conto de Fialho de Almeida. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-indigestao",
+    "title": "A indigestão",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "pdfPages": 37,
+    "downloads": {
+      "pdf": {
+        "filename": "a-indigestao.pdf",
+        "bytes": 648253,
+        "sha256": "87b4801eda520c5bb066f782b8534a6f8701541e6769fc5e86f2bd6509db9a93"
+      },
+      "epub": {
+        "filename": "a-indigestao.epub",
+        "bytes": 476693,
+        "sha256": "855aa406815e65dc17a8e9e9752b622f2f6e534f5a7a648504bcbb91395d6f28"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-indigestao/",
+    "language": "pt",
+    "description": "Conto de Fialho de Almeida. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "jantar-no-moinho",
+    "title": "Jantar no moinho",
+    "author": "Fialho de Almeida",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "jantar-no-moinho.pdf",
+        "bytes": 749062,
+        "sha256": "ceae1d78b7b2a88fb0c4f61ccae8534a4a973bce1c67bf8546500cb64a3c112c"
+      },
+      "epub": {
+        "filename": "jantar-no-moinho.epub",
+        "bytes": 612002,
+        "sha256": "e7c3a0be3d81b59519a8ee410be9df847facfd457a8b47b248c1e12b8fdd2c44"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/jantar-no-moinho/",
+    "language": "pt",
+    "description": "Conto de Fialho de Almeida. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "vinhos-e-aguas-ardentes",
+    "title": "Vinhos e aguas-ardentes",
+    "author": "Alberto Braga",
+    "collection": "Contos",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "vinhos-e-aguas-ardentes.pdf",
+        "bytes": 690548,
+        "sha256": "15d707da1abf6a70c9dfb243899e728ff988959d5af8b67def82e6adcc106bc8"
+      },
+      "epub": {
+        "filename": "vinhos-e-aguas-ardentes.epub",
+        "bytes": 558756,
+        "sha256": "1713c136535eebc80ca5c2dd0f2718971571f6f70eb260bfb5bee3da11550796"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/vinhos-e-aguas-ardentes/",
+    "language": "pt",
+    "description": "Conto de Alberto Braga. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "as-arrecadas-da-caseira",
+    "title": "As arrecadas da caseira",
+    "author": "Alberto Braga",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "as-arrecadas-da-caseira.pdf",
+        "bytes": 918497,
+        "sha256": "7eed177a66419d6ce13987bab0568f911d0cbc57c30a7167a3e44f5965ff89c4"
+      },
+      "epub": {
+        "filename": "as-arrecadas-da-caseira.epub",
+        "bytes": 785294,
+        "sha256": "fb20f4dd7d35a42d3087bec03defe70339d1702968841d4e65592ef161ff43f3"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/as-arrecadas-da-caseira/",
+    "language": "pt",
+    "description": "Conto de Alberto Braga. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-anacreonte-de-candemil",
+    "title": "O Anacreonte de Candemil",
+    "author": "Alberto Braga",
+    "collection": "Contos",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "o-anacreonte-de-candemil.pdf",
+        "bytes": 753240,
+        "sha256": "dd1d866ea64107d96aa3794fdf5145841e3adbf8e38ec3ac16104320c63f1cfb"
+      },
+      "epub": {
+        "filename": "o-anacreonte-de-candemil.epub",
+        "bytes": 621512,
+        "sha256": "44fa06aa7bf7a5d957efec5be5f81ba6a3eddbb15cbdb9bf745de2a982d99415"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-anacreonte-de-candemil/",
+    "language": "pt",
+    "description": "Conto de Alberto Braga. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-abandono-do-moinho",
+    "title": "O abandono do moinho",
+    "author": "Alberto Braga",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "o-abandono-do-moinho.pdf",
+        "bytes": 683898,
+        "sha256": "09fb396ca170ebd5fbc524dfb9f88ff8694eae6dcac736de9e6006bfa637aa89"
+      },
+      "epub": {
+        "filename": "o-abandono-do-moinho.epub",
+        "bytes": 551176,
+        "sha256": "6f768e54b774bda65c5165a105ded8d0765327b16bf9e8abd35234b3b263dfd9"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-abandono-do-moinho/",
+    "language": "pt",
+    "description": "Conto de Alberto Braga. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-sonho-da-novica",
+    "title": "O sonho da noviça",
+    "author": "Alberto Braga",
+    "collection": "Contos",
+    "pdfPages": 8,
+    "downloads": {
+      "pdf": {
+        "filename": "o-sonho-da-novica.pdf",
+        "bytes": 681558,
+        "sha256": "b4097e05b8de05a8130c3aaaebb0246654780925c4ee93be1364b7986425e469"
+      },
+      "epub": {
+        "filename": "o-sonho-da-novica.epub",
+        "bytes": 550864,
+        "sha256": "8baed65c4f4a302d1445b3b3b2ce7853362c59bffb51b1d514e067aecf7f9061"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-sonho-da-novica/",
+    "language": "pt",
+    "description": "Conto de Alberto Braga. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "as-maes",
+    "title": "As mães",
+    "author": "D. João da Câmara",
+    "collection": "Contos",
+    "pdfPages": 10,
+    "downloads": {
+      "pdf": {
+        "filename": "as-maes.pdf",
+        "bytes": 675412,
+        "sha256": "2a44ef28d98ddb24738b17316b71c8e2fbd09f81a944b3100f3d8b00e2be2fd4"
+      },
+      "epub": {
+        "filename": "as-maes.epub",
+        "bytes": 542505,
+        "sha256": "94999876b25b2cb5f2935353d7d0657c866db6e039979c6b797e4d94617f1db2"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/as-maes/",
+    "language": "pt",
+    "description": "Conto de D. João da Câmara. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "perdido",
+    "title": "Perdido",
+    "author": "D. João da Câmara",
+    "collection": "Contos",
+    "pdfPages": 11,
+    "downloads": {
+      "pdf": {
+        "filename": "perdido.pdf",
+        "bytes": 713842,
+        "sha256": "813afe1ddc82fd6d912f3c739ed7d88b567b84604ddfe6175ad32c796a17ad44"
+      },
+      "epub": {
+        "filename": "perdido.epub",
+        "bytes": 617828,
+        "sha256": "030117cd7fc5cf009265c8daa04fdd1af383e011bcbc7c037eeb5b3efd584e9a"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/perdido/",
+    "language": "pt",
+    "description": "Conto de D. João da Câmara. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "ad-astra",
+    "title": "Ad astra",
+    "author": "D. João da Câmara",
+    "collection": "Contos",
+    "pdfPages": 14,
+    "downloads": {
+      "pdf": {
+        "filename": "ad-astra.pdf",
+        "bytes": 669206,
+        "sha256": "d7fc00dcb4819813fd01c51bbc5d2259c50daf710736d088d6d95a5de4129425"
+      },
+      "epub": {
+        "filename": "ad-astra.epub",
+        "bytes": 532037,
+        "sha256": "eb243210c66a6e7314db04007a5d3f49cc4b9c8f0a58e1aac24d5bc888ea3eb2"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/ad-astra/",
+    "language": "pt",
+    "description": "Conto de D. João da Câmara. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-ventura",
+    "title": "O Ventura",
+    "author": "D. João da Câmara",
+    "collection": "Contos",
+    "pdfPages": 13,
+    "downloads": {
+      "pdf": {
+        "filename": "o-ventura.pdf",
+        "bytes": 720156,
+        "sha256": "bb93ad8c09e771cf43369e0b88d37e253fbb0235f376fa860bc7bc2c9b0c8b5e"
+      },
+      "epub": {
+        "filename": "o-ventura.epub",
+        "bytes": 583516,
+        "sha256": "bda8060b287990fe46651ee6aaf453b5f895437b78a29e82dfbd93e6c61e4d1f"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-ventura/",
+    "language": "pt",
+    "description": "Conto de D. João da Câmara. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-mimoso",
+    "title": "O mimoso",
+    "author": "D. João da Câmara",
+    "collection": "Contos",
+    "pdfPages": 12,
+    "downloads": {
+      "pdf": {
+        "filename": "o-mimoso.pdf",
+        "bytes": 816560,
+        "sha256": "5ddc715ab42526f5b812cd1d3d20869f948498dfc701e89f4d9e613d19e46a72"
+      },
+      "epub": {
+        "filename": "o-mimoso.epub",
+        "bytes": 681877,
+        "sha256": "1134d277f44eebedb5e59617ad9a097883fba77d7a595fc335a665d9de9cd372"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-mimoso/",
+    "language": "pt",
+    "description": "Conto de D. João da Câmara. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-alliciador",
+    "title": "O alliciador",
+    "author": "João de Andrade Corvo",
+    "collection": "Teatro",
+    "pdfPages": 125,
+    "downloads": {
+      "pdf": {
+        "filename": "o-alliciador.pdf",
+        "bytes": 844272,
+        "sha256": "f5b694902988ecc4d6997f67f601a176e6b2c677faff236560b09cacbae82c84"
+      },
+      "epub": {
+        "filename": "o-alliciador.epub",
+        "bytes": 580417,
+        "sha256": "aa9340e788dec8713ac47405bda5c56f2613d4ae5b586670b5a8ad99bf822b6b"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-alliciador/",
+    "language": "pt",
+    "description": "Teatro de João de Andrade Corvo. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-astrologo",
+    "title": "O astrologo",
+    "author": "João de Andrade Corvo",
+    "collection": "Teatro",
+    "pdfPages": 129,
+    "downloads": {
+      "pdf": {
+        "filename": "o-astrologo.pdf",
+        "bytes": 795345,
+        "sha256": "5e8e2a40494c6a101d22a4a88ed14b9c2a524ca20d82599e3b012071b7355ab0"
+      },
+      "epub": {
+        "filename": "o-astrologo.epub",
+        "bytes": 523939,
+        "sha256": "1b5da9cf6e12460767d857cce1615ca0f91a4901aeaddabc37c80bedf6b918fd"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-astrologo/",
+    "language": "pt",
+    "description": "Teatro de João de Andrade Corvo. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "astucias-de-namorada",
+    "title": "Astucias de namorada",
+    "author": "Manuel Pinheiro Chagas",
+    "collection": "Narrativas",
+    "pdfPages": 41,
+    "downloads": {
+      "pdf": {
+        "filename": "astucias-de-namorada.pdf",
+        "bytes": 706378,
+        "sha256": "fdc6805970136c130a0045bf9caaeb64170cc2ef6dc74cd96bd318d824a0bb2f"
+      },
+      "epub": {
+        "filename": "astucias-de-namorada.epub",
+        "bytes": 530969,
+        "sha256": "062e3cad41078838b2a0fc8e561767f4647be707e78a6b5a72e73af891685ed6"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/astucias-de-namorada/",
+    "language": "pt",
+    "description": "Novela de Manuel Pinheiro Chagas. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "um-melodrama-em-santo-thyrso",
+    "title": "Um melodrama em Santo Thyrso",
+    "author": "Manuel Pinheiro Chagas",
+    "collection": "Narrativas",
+    "pdfPages": 33,
+    "downloads": {
+      "pdf": {
+        "filename": "um-melodrama-em-santo-thyrso.pdf",
+        "bytes": 628200,
+        "sha256": "ccf34e0a2473278675ed7cd71301bcb091b7e0b157241ce2c921a326f62b1643"
+      },
+      "epub": {
+        "filename": "um-melodrama-em-santo-thyrso.epub",
+        "bytes": 465850,
+        "sha256": "3c189056b5b0aa844b3ebf9f1d92db4be617c609073880ec064599ccd33b56cb"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/um-melodrama-em-santo-thyrso/",
+    "language": "pt",
+    "description": "Novela de Manuel Pinheiro Chagas. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "soldados-da-revolucao",
+    "title": "Soldados da Revolução",
+    "author": "Antero de Quental",
+    "collection": "Correspondência",
+    "pdfPages": 6,
+    "downloads": {
+      "pdf": {
+        "filename": "soldados-da-revolucao.pdf",
+        "bytes": 630326,
+        "sha256": "291fa7e1730ea99bd785264796b015fc5e9f4abe2c05b68a61d328dc9ec6e783"
+      },
+      "epub": {
+        "filename": "soldados-da-revolucao.epub",
+        "bytes": 501117,
+        "sha256": "a88189f0103391e61dbf3ccd7b0fbd07efcd826bad6181f493910483b6166997"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/soldados-da-revolucao/",
+    "language": "pt",
+    "description": "Correspondência de Antero de Quental. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "oliveira-martins",
+    "title": "Oliveira Martins",
+    "author": "Antero de Quental",
+    "collection": "Ensaios",
+    "pdfPages": 45,
+    "downloads": {
+      "pdf": {
+        "filename": "oliveira-martins.pdf",
+        "bytes": 640396,
+        "sha256": "0695a9c4fb8075e1cfbdf0946954006c87d0d0af95a84e8786e174b207303b57"
+      },
+      "epub": {
+        "filename": "oliveira-martins.epub",
+        "bytes": 454435,
+        "sha256": "fdadd98ecf27570981966c9aba526047aac91880217377f89f5e9731ad413c94"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/oliveira-martins/",
+    "language": "pt",
+    "description": "Ensaio de Antero de Quental. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "elegia-a-morte-de-d-jose-thomaz-de-menezes",
+    "title": "Elegia à morte de D. José Thomaz de Menezes",
+    "author": "Bocage",
+    "collection": "Poesia",
+    "pdfPages": 6,
+    "downloads": {
+      "pdf": {
+        "filename": "elegia-a-morte-de-d-jose-thomaz-de-menezes.pdf",
+        "bytes": 439020,
+        "sha256": "82bf630b179cff024d37dea46462da2bcee85901e4150fc7eb2baf65ea6f6b55"
+      },
+      "epub": {
+        "filename": "elegia-a-morte-de-d-jose-thomaz-de-menezes.epub",
+        "bytes": 349855,
+        "sha256": "7485d0caf7bef0f073ace5582672429d3ed220aa27fdc28bb9038f801f578a82"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/elegia-a-morte-de-d-jose-thomaz-de-menezes/",
+    "language": "pt",
+    "description": "Poesia de Bocage. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "improvisos-de-bocage",
+    "title": "Improvisos de Bocage",
+    "author": "Bocage",
+    "collection": "Poesia",
+    "pdfPages": 19,
+    "downloads": {
+      "pdf": {
+        "filename": "improvisos-de-bocage.pdf",
+        "bytes": 508335,
+        "sha256": "6e2984824c46819f171e39a1913adcd5ae6baebd6ee4ad2c89dccb59f21a0ca2"
+      },
+      "epub": {
+        "filename": "improvisos-de-bocage.epub",
+        "bytes": 369360,
+        "sha256": "af5d796dbadd73b16e222e6fdf99974ffe2b38dba0fe8443d6ffe5bb196c1f29"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/improvisos-de-bocage/",
+    "language": "pt",
+    "description": "Poesia de Bocage. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-morte-de-d-ignez-de-castro",
+    "title": "A morte de D. Ignez de Castro",
+    "author": "Bocage",
+    "collection": "Poesia",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "a-morte-de-d-ignez-de-castro.pdf",
+        "bytes": 735111,
+        "sha256": "a708e45661f6e856aebb562fcf1cfd319b23e25a7fe454e1fd3ed67ffbceadde"
+      },
+      "epub": {
+        "filename": "a-morte-de-d-ignez-de-castro.epub",
+        "bytes": 643933,
+        "sha256": "68a3d738d1a8c5df3dea1b7eb413a01164eb19b71b040966509ac290c10a2380"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-morte-de-d-ignez-de-castro/",
+    "language": "pt",
+    "description": "Poesia de Bocage. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "o-bispo",
+    "title": "O Bispo",
+    "author": "Guilherme Braga",
+    "collection": "Poesia",
+    "pdfPages": 19,
+    "downloads": {
+      "pdf": {
+        "filename": "o-bispo.pdf",
+        "bytes": 653964,
+        "sha256": "b91e36848aec5a94675efab89ab574f760064feeda5e59fcabdb0a7d9f87bb73"
+      },
+      "epub": {
+        "filename": "o-bispo.epub",
+        "bytes": 515411,
+        "sha256": "352b77383e46194e21ae37aa92990946b5898c912b04ece34ac7035abbf1d71d"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/o-bispo/",
+    "language": "pt",
+    "description": "Poesia de Guilherme Braga. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "marilia-de-dirceo-primeira-parte",
+    "title": "Marilia de Dirceo — primeira parte",
+    "author": "Tomás António Gonzaga",
+    "collection": "Poesia",
+    "pdfPages": 66,
+    "downloads": {
+      "pdf": {
+        "filename": "marilia-de-dirceo-primeira-parte.pdf",
+        "bytes": 1002331,
+        "sha256": "ed5595ff3324da0bd21e74d0671190b16c88e23ae00dd35f4a357b255af6426c"
+      },
+      "epub": {
+        "filename": "marilia-de-dirceo-primeira-parte.epub",
+        "bytes": 831505,
+        "sha256": "c6861c3d470eefd51a0cf2d3170b63ee00d18445d8cca0611798f7dd157ee992"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/marilia-de-dirceo-primeira-parte/",
+    "language": "pt",
+    "description": "Poesia de Tomás António Gonzaga. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "corte-na-aldeia-e-noites-de-inverno",
+    "title": "Côrte na aldeia e noites de inverno",
+    "author": "Francisco Rodrigues Lobo",
+    "collection": "Prosa literária",
+    "pdfPages": 297,
+    "downloads": {
+      "pdf": {
+        "filename": "corte-na-aldeia-e-noites-de-inverno.pdf",
+        "bytes": 1185734,
+        "sha256": "e83c8dddbf1258b688ecba7655e43431f3b9252338bd1a0b0bc9337f1cd5a50c"
+      },
+      "epub": {
+        "filename": "corte-na-aldeia-e-noites-de-inverno.epub",
+        "bytes": 630459,
+        "sha256": "50ffc6b59e01553c7bf1e99ec4735fc3923c90fc5b5868febd4a10715b96299a"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/corte-na-aldeia-e-noites-de-inverno/",
+    "language": "pt",
+    "description": "Diálogos de Francisco Rodrigues Lobo. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "camoes-e-a-fisionomia-espiritual-da-patria",
+    "title": "Camões e a fisionomia espiritual da Pátria",
+    "author": "Leonardo Coimbra",
+    "collection": "Ensaios",
+    "pdfPages": 20,
+    "downloads": {
+      "pdf": {
+        "filename": "camoes-e-a-fisionomia-espiritual-da-patria.pdf",
+        "bytes": 577263,
+        "sha256": "e4446bf9b558aeb62bc401647b6a68b4f305c446914bce841e581b3597aec190"
+      },
+      "epub": {
+        "filename": "camoes-e-a-fisionomia-espiritual-da-patria.epub",
+        "bytes": 431643,
+        "sha256": "1c88a5fc7e5827c5739849ee345e0de5f804bdcfc297bbc7ffaffd5561ab4f20"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/camoes-e-a-fisionomia-espiritual-da-patria/",
+    "language": "pt",
+    "description": "Ensaio de Leonardo Coimbra. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "as-theocracias-litterarias",
+    "title": "As theocracias litterarias",
+    "author": "Teófilo Braga",
+    "collection": "Ensaios",
+    "pdfPages": 13,
+    "downloads": {
+      "pdf": {
+        "filename": "as-theocracias-litterarias.pdf",
+        "bytes": 555130,
+        "sha256": "bbaaff547aca19b55abfe78cc316d023ce6f8f11408c657c64adcdf37bc39943"
+      },
+      "epub": {
+        "filename": "as-theocracias-litterarias.epub",
+        "bytes": 416547,
+        "sha256": "2a0a826f9b47fd878b8a8732dab998b05ab70d327b47524dd00682ea02441ed6"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/as-theocracias-litterarias/",
+    "language": "pt",
+    "description": "Ensaio de Teófilo Braga. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "oliveira-martins-estudo-de-psychologia",
+    "title": "Oliveira Martins: Estudo de Psychologia",
+    "author": "Moniz Barreto",
+    "collection": "Ensaios",
+    "pdfPages": 67,
+    "downloads": {
+      "pdf": {
+        "filename": "oliveira-martins-estudo-de-psychologia.pdf",
+        "bytes": 905612,
+        "sha256": "520f816e50f567484e762f1390baa349610efb3ed9e4a9fb3e62ffec5f99b043"
+      },
+      "epub": {
+        "filename": "oliveira-martins-estudo-de-psychologia.epub",
+        "bytes": 689992,
+        "sha256": "883e05a0ad06c53f5dfd7fed64ad894bbdffc97ecf2c3ec17afccecc401cc2c6"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/oliveira-martins-estudo-de-psychologia/",
+    "language": "pt",
+    "description": "Ensaio de Moniz Barreto. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "uma-visita-ao-primeiro-romancista-portuguez-em-s-miguel-de-seide",
+    "title": "Uma visita ao primeiro romancista portuguez em S. Miguel de Seide",
+    "author": "Alberto Pimentel",
+    "collection": "Biografias",
+    "pdfPages": 30,
+    "downloads": {
+      "pdf": {
+        "filename": "uma-visita-ao-primeiro-romancista-portuguez-em-s-miguel-de-seide.pdf",
+        "bytes": 744667,
+        "sha256": "ea772816da34d1e25d450b300ada1fef2df7deb8bbfea964508aac35475deb80"
+      },
+      "epub": {
+        "filename": "uma-visita-ao-primeiro-romancista-portuguez-em-s-miguel-de-seide.epub",
+        "bytes": 587818,
+        "sha256": "eb0ea5419af221b225fe814ab276591549747a339ffe75eaac974ad9c76b6706"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/uma-visita-ao-primeiro-romancista-portuguez-em-s-miguel-de-seide/",
+    "language": "pt",
+    "description": "Biografia de Alberto Pimentel. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "a-guerrilha-de-frei-simao",
+    "title": "A guerrilha de Frei Simão",
+    "author": "Alberto Pimentel",
+    "collection": "Romances",
+    "pdfPages": 308,
+    "downloads": {
+      "pdf": {
+        "filename": "a-guerrilha-de-frei-simao.pdf",
+        "bytes": 1391093,
+        "sha256": "1abd8cd7817afccd982a31c192a824d5225694480cbd357737786ba768f6c57c"
+      },
+      "epub": {
+        "filename": "a-guerrilha-de-frei-simao.epub",
+        "bytes": 664719,
+        "sha256": "0c0f14779c5b7abc72a2257e28703fa4e9ab8a87c335013b05127c934949965f"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-guerrilha-de-frei-simao/",
+    "language": "pt",
+    "description": "Romance de Alberto Pimentel. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "chronicas-de-viagem",
+    "title": "Chronicas de Viagem",
+    "author": "Alberto Pimentel",
+    "collection": "Viagens",
+    "pdfPages": 92,
+    "downloads": {
+      "pdf": {
+        "filename": "chronicas-de-viagem.pdf",
+        "bytes": 800883,
+        "sha256": "ad24028cf7decb4608d3cbe128e3100d15bfd8f74ca79ab5691f2c1bd8fead67"
+      },
+      "epub": {
+        "filename": "chronicas-de-viagem.epub",
+        "bytes": 564649,
+        "sha256": "3f9aa475f84dc8f386542ed76205df215da54284f51a482403d87b1fc0807829"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/chronicas-de-viagem/",
+    "language": "pt",
+    "description": "Viagens de Alberto Pimentel. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  },
+  {
+    "id": "os-filhos-do-frade",
+    "title": "Os Filhos do Frade",
+    "author": "Maximiliano de Azevedo",
+    "collection": "Contos",
+    "pdfPages": 9,
+    "downloads": {
+      "pdf": {
+        "filename": "os-filhos-do-frade.pdf",
+        "bytes": 715349,
+        "sha256": "d5499864c8310962dccaf73a8c1878d6c174393d8bc41ee007ed46eeaf014c36"
+      },
+      "epub": {
+        "filename": "os-filhos-do-frade.epub",
+        "bytes": 583539,
+        "sha256": "938afb456ffbded794d6ad7887700205e962b0cf19cfd9c86d066fecfb091a0c"
+      }
+    },
+    "hosting": "cloudflare",
+    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/os-filhos-do-frade/",
+    "language": "pt",
+    "description": "Conto de Maximiliano de Azevedo. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
+  }
 ]
