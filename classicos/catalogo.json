@@ -7033,37 +7033,6 @@
     }
   },
   {
-    "id": "caravelas",
-    "title": "Caravelas",
-    "originalTitle": "Caravelas",
-    "author": "Florbela Espanca",
-    "collection": "Poesia",
-    "pdfPages": 6,
-    "downloads": {
-      "pdf": {
-        "filename": "caravelas_florbela-espanca.pdf",
-        "bytes": 577973,
-        "sha256": "e170f91a9c4de78cba81b19aeba2f1ab758d07b877a8ba51a206625a4b47f2c0"
-      },
-      "epub": {
-        "filename": "caravelas_florbela-espanca.epub",
-        "bytes": 547590,
-        "sha256": "349e7c0a6a21a910f183255782d63fba09a906145be3fa4613e7b6d4991641a5"
-      }
-    },
-    "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/classicos-caravelas-20261211/",
-    "language": "pt-PT",
-    "description": "Caravelas, de Florbela Espanca. Edição em português com a grafia da fonte preservada.",
-    "audioTheme": {
-      "accent": "#805534",
-      "background": "#faf2ec",
-      "text": "#3b322c",
-      "muted": "#635448",
-      "border": "#cfc1b6",
-      "track": "#d4bca9"
-    }
-  },
-  {
     "id": "os-pobres",
     "title": "Os Pobres",
     "originalTitle": "Os Pobres",
@@ -18521,29 +18490,6 @@
     "description": "Poesia de Bocage. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
   },
   {
-    "id": "ponto-final",
-    "title": "Ponto final",
-    "author": "Augusto Gil",
-    "collection": "Poesia",
-    "pdfPages": 6,
-    "downloads": {
-      "pdf": {
-        "filename": "ponto-final.pdf",
-        "bytes": 445979,
-        "sha256": "cb336ace9abb5c3dba67377ad6aaa71753797bbec13feb265967b703d6ac441a"
-      },
-      "epub": {
-        "filename": "ponto-final.epub",
-        "bytes": 249945,
-        "sha256": "6ac7739584b5697f731e5b9cd210823f95d00ca245fa971a05cd19c44385cab3"
-      }
-    },
-    "hosting": "cloudflare",
-    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/ponto-final/",
-    "language": "pt",
-    "description": "Soneto de Augusto Gil. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
-  },
-  {
     "id": "a-ventura",
     "title": "Á ventura",
     "author": "Teixeira de Pascoaes",
@@ -18565,29 +18511,6 @@
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-ventura/",
     "language": "pt",
     "description": "Poesia de Teixeira de Pascoaes. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
-  },
-  {
-    "id": "este-inferno-de-amar",
-    "title": "Este inferno de amar",
-    "author": "Almeida Garrett",
-    "collection": "Poesia",
-    "pdfPages": 5,
-    "downloads": {
-      "pdf": {
-        "filename": "este-inferno-de-amar.pdf",
-        "bytes": 509450,
-        "sha256": "9d79f94f24a39eacc6b09042368771d1558e786032e50957b5b0cdff5dcd6308"
-      },
-      "epub": {
-        "filename": "este-inferno-de-amar.epub",
-        "bytes": 300512,
-        "sha256": "a1db95846cbb56c550a52bd6f536c9a3f5bb4c13c1c5432af88a5d002674723f"
-      }
-    },
-    "hosting": "cloudflare",
-    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/este-inferno-de-amar/",
-    "language": "pt",
-    "description": "Poema de Almeida Garrett. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
   },
   {
     "id": "pathologia-do-casamento",
@@ -19600,29 +19523,6 @@
     "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/sombras/",
     "language": "pt",
     "description": "Conto de Ana de Castro Osório. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
-  },
-  {
-    "id": "a-carolina",
-    "title": "A Carolina",
-    "author": "Machado de Assis",
-    "collection": "Narrativas",
-    "pdfPages": 5,
-    "downloads": {
-      "pdf": {
-        "filename": "a-carolina.pdf",
-        "bytes": 311590,
-        "sha256": "238191ac53f3687e2f87b3d9105619a2a50fb9bd346564a43478d91ca9d67667"
-      },
-      "epub": {
-        "filename": "a-carolina.epub",
-        "bytes": 276046,
-        "sha256": "67443b653b79d180d3c566e293e46785c0b7e0effc83c028295e2beba4610469"
-      }
-    },
-    "hosting": "cloudflare",
-    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/a-carolina/",
-    "language": "pt",
-    "description": "Soneto de Machado de Assis. Edição digital gratuita da Biblioteca Universal de Prazeres Interrompidos."
   },
   {
     "id": "goncalves-dias",
