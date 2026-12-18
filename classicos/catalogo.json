@@ -18544,29 +18544,6 @@
     "description": "Soneto de Augusto Gil. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
   },
   {
-    "id": "fanatismo",
-    "title": "Fanatismo",
-    "author": "Florbela Espanca",
-    "collection": "Poesia",
-    "pdfPages": 5,
-    "downloads": {
-      "pdf": {
-        "filename": "fanatismo.pdf",
-        "bytes": 430512,
-        "sha256": "60857c5a7b5ea685efbcd3479843e365ae03dd7e6b2292a7fd41a5c70581c379"
-      },
-      "epub": {
-        "filename": "fanatismo.epub",
-        "bytes": 237016,
-        "sha256": "a4ca3676cb4910df5e9ebd942e4c84f658379c600c6e38d5c568b0f4a51198b9"
-      }
-    },
-    "hosting": "cloudflare",
-    "releaseBase": "https://biblioteca-universal-prazeres-interrompidos.pages.dev/downloads/fanatismo/",
-    "language": "pt",
-    "description": "Soneto de Florbela Espanca. Edição digital da Biblioteca Universal de Prazeres Interrompidos."
-  },
-  {
     "id": "a-ventura",
     "title": "Á ventura",
     "author": "Teixeira de Pascoaes",
