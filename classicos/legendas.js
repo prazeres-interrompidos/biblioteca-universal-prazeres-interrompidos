@@ -92,10 +92,67 @@ window.piMontarLegendas = function(book, carregar, piloting) {
         : [[lines[0][0],lines[lines.length-1][1],translated.map(l=>l[2]).join('\n'),true]];
     }));
   }
+  const poetry=book.collection==='Poesia';
+  const hardBreak=/<br\b/i;
+  function poemBlock(i){
+    const kind=book.paragraphMeta?.[i]?.kind;
+    return poetry&&!whitman&&(kind==='verse'||(!kind||kind==='paragraph')&&hardBreak.test(book.paragraphs[i]));
+  }
+  function poemStructure(html) {
+    const t=document.createElement('template');t.innerHTML=html;
+    const lines=[];
+    let offset=0, start=0, line='';
+    function finish(){
+      const value=line.trim();
+      lines.push(value?[start+line.search(/\S/),start+line.trimEnd().length,value]:null);
+      line='';start=offset;
+    }
+    const walk=document.createTreeWalker(t.content,NodeFilter.SHOW_ELEMENT|NodeFilter.SHOW_TEXT);
+    let node;
+    while(node=walk.nextNode()){
+      if(node.nodeType===3){line+=node.data;offset+=node.length;}
+      else if(node.tagName==='BR')finish();
+    }
+    finish();
+    const parts=[];
+    let stanza=[];
+    function flush(){if(stanza.length)parts.push({lines:stanza});stanza=[];}
+    for(let i=0;i<lines.length;i++){
+      const row=lines[i];
+      if(!row){flush();continue;}
+      // Use isolated numerals as anchors, not as evidence of verse alignment.
+      if(!lines[i-1]&&!lines[i+1]&&/^(?:\d{1,4}|[IVXLCDM]{1,10})[.)]?$/.test(row[2])){
+        flush();parts.push({anchor:row[2]});
+      }else stanza.push(row);
+    }
+    flush();
+    return parts;
+  }
+  function alignPoem(source,translation) {
+    const a=poemStructure(source),b=poemStructure(translation);
+    if(!a.length||a.length!==b.length||a.some((part,i)=>part.anchor!==b[i].anchor))return [];
+    return a.flatMap((part,i)=>{
+      if(!part.lines)return [];
+      const lines=part.lines, translated=b[i].lines;
+      if(lines.length!==translated.length){
+        // The stanza is delimited and has a corresponding peer; its lines do not.
+        return [[lines[0][0],lines[lines.length-1][1],translated.map(l=>l[2]).join('\n'),true]];
+      }
+      if(lines.length===1&&!hardBreak.test(source)&&!hardBreak.test(translation)){
+        // A verse metadata block may contain a single verse or flattened verse.
+        // Show only its whole corresponding block; do not infer line breaks.
+        return [[lines[0][0],lines[0][1],translated[0][2],true]];
+      }
+      return lines.map(([start,end],n)=>[start,end,translated[n][2],false]);
+    });
+  }
   function align(i){
     if(memo.has(i))return memo.get(i);
     if(whitman && /<br\b/i.test(book.paragraphs[i])){
       const rows=alignWhitman(book.paragraphs[i],ready[i]);memo.set(i,rows);return rows;
+    }
+    if(poemBlock(i)){
+      const rows=alignPoem(book.paragraphs[i],ready[i]);memo.set(i,rows);return rows;
     }
     const source=plain(book.paragraphs[i]), translation=plain(ready[i],true);
     const a=segments(source,native),b=segments(translation,pt);
@@ -169,7 +226,14 @@ window.piMontarLegendas = function(book, carregar, piloting) {
       finally{loading=false;btn.removeAttribute('aria-busy');}
     }
     enabled=true;btn.setAttribute('aria-pressed','true');
-    const notice=document.querySelector('#pi-voz-estado');if(notice)notice.textContent=matchMedia('(pointer:coarse)').matches?'Legendas ligadas. Toca numa frase.':'Legendas ligadas. Passa o cursor por uma frase.';
+    const notice=document.querySelector('#pi-voz-estado');
+    if(notice){
+      const touch=matchMedia('(pointer:coarse)').matches;
+      const poem=poetry&&book.paragraphs.some((_,i)=>poemBlock(i));
+      notice.textContent=poem
+        ? (touch?'Legendas ligadas. Toca num verso ou numa frase.':'Legendas ligadas. Passa o cursor por um verso ou uma frase.')
+        : (touch?'Legendas ligadas. Toca numa frase.':'Legendas ligadas. Passa o cursor por uma frase.');
+    }
   });
   close.addEventListener('click',cancel);
   function hoverAt(e){
