@@ -56,8 +56,47 @@ window.piMontarLegendas = function(book, carregar, piloting) {
   const exact={
     0:[[1,2]],1:[[1,1],[1,2],[1,2]],2:[[1,2]],3:[[1,2],[1,1],[1,1]],4:[[1,1],[1,1],[1,1]],6:[[1,2],[1,1]],8:[[4,5]],9:[[1,1],[1,1],[1,1],[1,1],[1,1]],10:[[3,1]],11:[[1,2]],12:[[3,2],[2,2]],14:[[5,5]],21:[[1,1],[3,2]],22:[[1,1],[2,2]],23:[[4,3]],24:[[8,9]],25:[[1,1],[1,1],[1,1],[1,2]],26:[[2,1]],27:[[1,2]],28:[[1,1],[3,2]]
   };
+  // Whitman is stored as three large paragraphs containing explicit verse breaks.
+  // Never count a BR as a source character: reader offsets use textContent.
+  const whitman=book.id==='canto-de-mim-mesmo';
+  function verseSections(html) {
+    const t=document.createElement('template');t.innerHTML=html;
+    const sections=[];
+    let section={heading:null,stanzas:[]}, stanza=[], offset=0, start=0, line='';
+    const endStanza=()=>{if(stanza.length)section.stanzas.push(stanza);stanza=[];};
+    const endSection=()=>{endStanza();if(section.heading||section.stanzas.length)sections.push(section);};
+    function endLine(){
+      const value=line.trim();
+      if(/^\d{1,2}$/.test(value)){
+        endSection();section={heading:value,stanzas:[]};
+      }else if(!value)endStanza();
+      else stanza.push([start+line.search(/\S/),start+line.trimEnd().length,value]);
+      line='';start=offset;
+    }
+    const walker=document.createTreeWalker(t.content,NodeFilter.SHOW_ELEMENT|NodeFilter.SHOW_TEXT);
+    let node;
+    while(node=walker.nextNode()){
+      if(node.nodeType===3){line+=node.data;offset+=node.length;}
+      else if(node.tagName==='BR')endLine();
+    }
+    endLine();endSection();
+    return sections;
+  }
+  function alignWhitman(source,translation) {
+    const a=verseSections(source),b=verseSections(translation);
+    if(!a.length||a.length!==b.length||a.some((s,j)=>s.heading!==b[j].heading||s.stanzas.length!==b[j].stanzas.length))return [];
+    return a.flatMap((s,j)=>s.stanzas.flatMap((lines,k)=>{
+      const translated=b[j].stanzas[k];
+      return lines.length===translated.length
+        ? lines.map(([start,end],n)=>[start,end,translated[n][2],false])
+        : [[lines[0][0],lines[lines.length-1][1],translated.map(l=>l[2]).join('\n'),true]];
+    }));
+  }
   function align(i){
     if(memo.has(i))return memo.get(i);
+    if(whitman && /<br\b/i.test(book.paragraphs[i])){
+      const rows=alignWhitman(book.paragraphs[i],ready[i]);memo.set(i,rows);return rows;
+    }
     const source=plain(book.paragraphs[i]), translation=plain(ready[i],true);
     const a=segments(source,native),b=segments(translation,pt);
     const kind=book.paragraphMeta?.[i]?.kind;
