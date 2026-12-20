@@ -209,3 +209,36 @@
   color: var(--pi-cream, #fff8eb);
   background-color: var(--pi-wine, #522e3e);
 }
+
+/* Pesquisa no livro: extensão comum aos leitores, também no texto ampliado. */
+.pi-pesquisa-controlos{display:flex;align-items:center;gap:8px;grid-column:4;grid-row:1}
+.pi-pesquisa-toggle{display:grid;place-items:center;min-height:44px;width:40px;height:44px;border:1px solid #416b5e;border-radius:10px;padding:0;background:#285549;color:#fff;cursor:pointer}
+.pi-voz--integrado button.pi-pesquisa-toggle{color:#fff}
+.pi-pesquisa-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.pi-pesquisa-toggle:hover,.pi-pesquisa-toggle[aria-expanded=true]{background:#36715f}
+.pi-pesquisa-painel[hidden],.pi-pesquisa-painel [hidden]{display:none!important}
+.pi-pesquisa-painel{position:fixed;z-index:2147483640;display:flex;flex-direction:column;overflow:auto;overscroll-behavior:contain;gap:8px;padding:13px;border:1px solid #c8d0c4;border-radius:13px;background:#fcfbf7;color:#23372e;box-shadow:0 12px 32px #1c302c35;font:15px/1.35 system-ui;text-align:left;box-sizing:border-box}
+.pi-pesquisa-painel *{box-sizing:border-box}
+.pi-pesquisa-cabecalho{display:flex;align-items:center;justify-content:space-between}
+.pi-pesquisa-cabecalho h2{margin:0;color:#203a31;font:650 18px system-ui}
+.pi-pesquisa-painel button{cursor:pointer}
+.pi-pesquisa-fechar{display:grid;place-items:center;min-width:36px;min-height:34px;padding:0;border:0;border-radius:7px;background:transparent;color:#496459;font:23px system-ui}
+.pi-pesquisa-campo{flex:none;width:100%;margin:0;padding:8px 10px;border:1.5px solid #427266;border-radius:8px;background:#fff;color:#243b31;font:500 16px system-ui;min-height:40px}
+.pi-pesquisa-estado{font-size:12px;color:#496459;margin:0}
+.pi-pesquisa-resultados{overflow:auto;overscroll-behavior:contain;flex:0 1 auto;min-height:0}
+.pi-pesquisa-resultado{display:block;width:100%;min-height:44px;padding:8px;margin:0;text-align:left;border:0;border-top:1px solid #e1e4dc;background:transparent;color:#394941;font:13px/1.36 system-ui;overflow-wrap:anywhere}
+.pi-pesquisa-resultado strong{display:block;margin:0 0 3px;color:#295847;font-size:12px}
+.pi-pesquisa-resultado mark{background:#f4df9b;color:#222}
+.pi-pesquisa-resultado:hover,.pi-pesquisa-fechar:hover,.pi-pesquisa-mais:hover{background:#e8eee5}
+.pi-pesquisa-painel :focus-visible{outline:2px solid #285549;outline-offset:-2px}
+.pi-pesquisa-mais{flex:none;min-height:35px;border:1px solid #c8d0c4;border-radius:7px;background:#fcfbf7;color:#23483d;font:600 13px system-ui}
+::highlight(pi-pesquisa-passagem){background:#81d8dc;color:#122b2d;text-decoration:underline}
+.pi-pesquisa-passagem-alternativa{outline:2px solid #3c888f;outline-offset:2px}
+@media (max-width:720px){
+  .pi-pesquisa-controlos{grid-column:2;grid-row:2;gap:4px}
+  .pi-voz--integrado .pi-pesquisa-controlos .pi-player-gear,.pi-pesquisa-toggle{width:36px}
+}
+@media (max-width:340px){
+  .pi-voz--integrado .pi-pesquisa-controlos .pi-player-gear,.pi-pesquisa-toggle{width:32px}
+}
+

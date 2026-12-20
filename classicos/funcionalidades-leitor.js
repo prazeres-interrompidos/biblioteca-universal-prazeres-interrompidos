@@ -1293,3 +1293,305 @@ const glyphs={
   if(expanded)new MutationObserver(repaint).observe(expanded,{attributes:true,attributeFilter:['open']});
   repaint();
 })();
+
+;(() => {
+  'use strict';
+  const player = document.querySelector('#pi-voz .pi-player-main');
+  const gear = document.querySelector('#pi-voz-escolher');
+  const surface = document.querySelector('#reader-surface');
+  const expanded = document.querySelector('#text-dialog');
+  const article = document.querySelector('#text-content');
+  if (!player || !gear || !surface || !article || document.querySelector('#pi-pesquisa-toggle')) return;
+
+  const el = (tag, cls, text) => {
+    const node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text) node.textContent = text;
+    return node;
+  };
+  const button = el('button', 'pi-pesquisa-toggle');
+  button.id = 'pi-pesquisa-toggle';
+  button.type = 'button';
+  button.title = 'Pesquisar no livro';
+  button.setAttribute('aria-label', button.title);
+  button.setAttribute('aria-controls', 'pi-pesquisa-painel');
+  button.setAttribute('aria-expanded', 'false');
+  button.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>';
+  const toolbar = el('div', 'pi-pesquisa-controlos');
+  gear.before(toolbar);
+  toolbar.append(button, gear);
+
+  const panel = el('section', 'pi-pesquisa-painel');
+  panel.id = 'pi-pesquisa-painel';
+  panel.hidden = true;
+  panel.setAttribute('aria-labelledby', 'pi-pesquisa-titulo');
+  const header = el('div', 'pi-pesquisa-cabecalho');
+  const title = el('h2', '', 'Pesquisar no livro');
+  title.id = 'pi-pesquisa-titulo';
+  const closeButton = el('button', 'pi-pesquisa-fechar', '×');
+  closeButton.type = 'button';
+  closeButton.setAttribute('aria-label', 'Fechar pesquisa');
+  header.append(title, closeButton);
+  const input = el('input', 'pi-pesquisa-campo');
+  input.type = 'search';
+  input.placeholder = 'Pesquisar no livro';
+  input.setAttribute('aria-labelledby', title.id);
+  input.autocomplete = 'off';
+  input.spellcheck = false;
+  const status = el('p', 'pi-pesquisa-estado');
+  status.setAttribute('role', 'status');
+  const results = el('div', 'pi-pesquisa-resultados');
+  results.setAttribute('aria-label', 'Resultados da pesquisa');
+  const more = el('button', 'pi-pesquisa-mais', 'Mostrar mais resultados');
+  more.type = 'button';
+  more.hidden = true;
+  panel.append(header, input, status, results, more);
+  document.body.append(panel);
+
+  // Index the same rendered edition that pagination and Texto ampliado use.
+  // Keep the text (incl. line breaks), a reversible normalization map, and
+  // a separate map rebuilt only when the reader replaces its page array.
+  const source = new Map();
+  let edition = null, pageArray = null, locations = new Map();
+  let matches = [], shown = 0, generation = 0, delay, markTimer, fallback = [];
+  const key = 'pi-pesquisa-passagem', batch = 35;
+  const plainMap = node => {
+    const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT);
+    let text = '', point;
+    const runs = [];
+    while ((point = walker.nextNode())) {
+      if (point.nodeName === 'BR') text += '\n';
+      else if (point.nodeType === Node.TEXT_NODE && point.length) {
+        runs.push({ node: point, start: text.length, end: text.length + point.length });
+        text += point.data;
+      }
+    }
+    return { text, runs };
+  };
+  function fold(text, map = false) {
+    let value = '';
+    const starts = [], ends = [];
+    // Associate trailing combining marks with the preceding character, so a
+    // searched match also highlights the accent when the source uses NFD.
+    for (const found of text.matchAll(/\s+|[^\s\p{M}]\p{M}*|\p{M}+/gu)) {
+      const part = /^\s/u.test(found[0]) ? ' ' :
+        found[0].normalize('NFD').toLowerCase().replace(/\p{M}/gu, '');
+      value += part;
+      if (map) for (let i = 0; i < part.length; i++) {
+        starts.push(found.index);
+        ends.push(found.index + found[0].length);
+      }
+    }
+    return { value, starts, ends };
+  }
+  function editionSource(reader) {
+    if (edition !== reader.book) {
+      edition = reader.book;
+      source.clear();
+      pageArray = null;
+      for (const block of article.querySelectorAll(':scope > [data-source-paragraph]')) {
+        const index = Number(block.dataset.sourceParagraph);
+        source.set(index, { block, text: plainMap(block).text });
+      }
+    }
+  }
+  function pagination(reader) {
+    if (pageArray === reader.pages) return;
+    pageArray = reader.pages;
+    locations = new Map();
+    for (let page = 0; page < pageArray.length; page++) {
+      for (const block of pageArray[page].querySelectorAll('.page-prose [data-source-paragraph]')) {
+        const index = Number(block.dataset.sourceParagraph);
+        const fragments = locations.get(index) || [];
+        const start = fragments.length ? fragments[fragments.length - 1].end : 0;
+        const end = start + plainMap(block).text.length;
+        fragments.push({ page, block, start, end });
+        locations.set(index, fragments);
+      }
+    }
+  }
+  const getLocation = hit => locations.get(hit.index)?.find(x => hit.start < x.end);
+  function rangeFor(block, start, end) {
+    const { runs } = plainMap(block);
+    const first = runs.find(x => x.end > start);
+    const last = runs.find(x => x.end >= end) || runs[runs.length - 1];
+    if (!first || !last || last.end <= start || first.start >= end) return null;
+    const range = document.createRange();
+    range.setStart(first.node, Math.max(0, start - first.start));
+    range.setEnd(last.node, Math.min(last.node.length, end - last.start));
+    return range.collapsed ? null : range;
+  }
+  function clearMark() {
+    clearTimeout(markTimer);
+    window.CSS?.highlights?.delete(key);
+    fallback.forEach(node => node.classList.remove('pi-pesquisa-passagem-alternativa'));
+    fallback = [];
+  }
+  function pick(hit) {
+    const reader = window.bibliotecaReader;
+    if (!reader) return;
+    const openedInText = expanded?.open;
+    pagination(reader);
+    const place = getLocation(hit);
+    close(false);
+    clearMark();
+    if (place && !openedInText) reader.jump(place.page);
+    const targets = openedInText ? [{ block: source.get(hit.index)?.block, start: 0, end: Infinity }] :
+      (locations.get(hit.index) || []).filter(x => x.end > hit.start && x.start < hit.end);
+    button.focus({ preventScroll: true });
+    requestAnimationFrame(() => {
+      const ranges = [];
+      for (const x of targets) {
+        if (!x.block?.isConnected) continue;
+        const range = rangeFor(x.block, Math.max(0, hit.start - x.start), Math.min(hit.end, x.end) - x.start);
+        if (!range) continue;
+        ranges.push(range);
+        if (!(window.CSS?.highlights && window.Highlight)) {
+          const node = range.startContainer.parentElement;
+          node.classList.add('pi-pesquisa-passagem-alternativa');
+          fallback.push(node);
+        }
+      }
+      if (ranges.length && window.CSS?.highlights && window.Highlight) {
+        const highlight = new Highlight(...ranges);
+        highlight.priority = 2;
+        CSS.highlights.set(key, highlight);
+      }
+      if (openedInText && ranges.length) {
+        const rect = ranges[0].getBoundingClientRect();
+        const bounds = expanded.getBoundingClientRect();
+        expanded.scrollBy({top: rect.top - bounds.top - expanded.clientHeight * .42, behavior: 'instant'});
+      } else if (place && !document.fullscreenElement) {
+        const book = document.querySelector('#book-viewport');
+        const rect = book?.getBoundingClientRect();
+        if (rect && (rect.top < 0 || rect.top > innerHeight / 2)) book.scrollIntoView({ block: 'start', behavior: 'instant' });
+      }
+      markTimer = setTimeout(clearMark, 6500);
+    });
+  }
+  function addResults() {
+    const reader = window.bibliotecaReader;
+    if (!reader) return;
+    pagination(reader);
+    const group = document.createDocumentFragment();
+    const previous = shown;
+    for (const hit of matches.slice(shown, shown + batch)) {
+      const text = source.get(hit.index).text;
+      const left = Math.max(0, hit.start - 42);
+      const right = Math.min(text.length, hit.end + 55);
+      const row = el('button', 'pi-pesquisa-resultado');
+      row.type = 'button';
+      const page = getLocation(hit)?.page;
+      row.append(el('strong', '', page == null ? 'No texto' : 'Pág. ' + (page + 1)),
+        (left ? '…' : '') + text.slice(left, hit.start),
+        el('mark', '', text.slice(hit.start, hit.end)),
+        text.slice(hit.end, right) + (right < text.length ? '…' : ''));
+      row.addEventListener('click', () => pick(hit));
+      group.append(row);
+    }
+    results.append(group);
+    shown = Math.min(matches.length, shown + batch);
+    more.hidden = shown >= matches.length;
+    return results.children[previous];
+  }
+  more.addEventListener('click', () => addResults()?.focus());
+  async function search(version) {
+    const query = fold(input.value).value.trim();
+    const reader = window.bibliotecaReader;
+    if (!query) {status.textContent = 'Escreve um termo ou uma frase.';return;}
+    if (!reader) {status.textContent = 'A preparar o livro…';delay = setTimeout(() => search(version), 180);return;}
+    editionSource(reader);
+    const found = [];
+    let i = 0;
+    for (const [index, entry] of source) {
+      if (i++ % 120 === 0) {
+        await new Promise(resolve => setTimeout(resolve, 0));
+        if (version !== generation || panel.hidden) return;
+      }
+      const value = entry.value ?? (entry.value = fold(entry.text).value);
+      let at = value.indexOf(query);
+      if (at < 0) continue;
+      const folded = fold(entry.text, true);
+      for (; at >= 0; at = value.indexOf(query, at + 1)) {
+        found.push({ index, start: folded.starts[at], end: folded.ends[at + query.length - 1] });
+      }
+    }
+    if (version !== generation || panel.hidden) return;
+    matches = found;
+    status.textContent = found.length ? (found.length === 1 ? '1 resultado' : found.length + ' resultados') : 'Não foram encontrados resultados.';
+    addResults();
+    position();
+  }
+  function schedule() {
+    clearTimeout(delay);
+    const version = ++generation;
+    matches = [];
+    shown = 0;
+    results.replaceChildren();
+    more.hidden = true;
+    results.scrollTop = 0;
+    status.textContent = input.value.trim() ? 'A pesquisar…' : 'Escreve um termo ou uma frase.';
+    delay = setTimeout(() => search(version), 130);
+  }
+  function position() {
+    if (panel.hidden) return;
+    const viewport = window.visualViewport;
+    const vx = viewport?.offsetLeft || 0, vy = viewport?.offsetTop || 0;
+    const width = viewport?.width || innerWidth, height = viewport?.height || innerHeight;
+    const anchor = button.getBoundingClientRect();
+    const span = Math.max(140, height - 20);
+    const above = anchor.top - vy - 16;
+    const below = vy + height - anchor.bottom - 16;
+    const belowFits = above < 185 && below >= 185;
+    const available = belowFits ? below : above;
+    panel.style.width = Math.min(374, width - 20) + 'px';
+    panel.style.maxHeight = Math.min(430, available >= 185 ? available : span) + 'px';
+    panel.style.left = Math.max(vx + 10, Math.min(anchor.right - panel.offsetWidth + 6, vx + width - panel.offsetWidth - 10)) + 'px';
+    panel.style.top = Math.max(vy + 10, Math.min(belowFits ? anchor.bottom + 8 : anchor.top - panel.offsetHeight - 8,
+      vy + height - panel.offsetHeight - 10)) + 'px';
+  }
+  function open() {
+    if (gear.getAttribute('aria-expanded') === 'true') gear.click();
+    (expanded?.open ? expanded : document.fullscreenElement || document.body).append(panel);
+    panel.hidden = false;
+    button.setAttribute('aria-expanded', 'true');
+    position();
+    input.focus({ preventScroll: true });
+    schedule();
+  }
+  function close(focus = true) {
+    if (panel.hidden) return;
+    clearTimeout(delay);
+    ++generation;
+    panel.hidden = true;
+    button.setAttribute('aria-expanded', 'false');
+    if (focus) button.focus({ preventScroll: true });
+  }
+  button.addEventListener('click', () => panel.hidden ? open() : close());
+  closeButton.addEventListener('click', () => close());
+  input.addEventListener('input', event => { if (!event.isComposing) schedule(); });
+  input.addEventListener('compositionend', schedule);
+  document.addEventListener('keydown', event => {
+    if (!panel.hidden && event.key === 'Escape' && !event.isComposing) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      close();
+    }
+  }, true);
+  document.addEventListener('pointerdown', event => {
+    if (!panel.hidden && !panel.contains(event.target) && !button.contains(event.target)) close(false);
+  }, true);
+  expanded?.addEventListener('close', () => close(false));
+  document.addEventListener('fullscreenchange', () => close(false));
+  document.addEventListener('scroll', position, { passive: true, capture: true });
+  window.addEventListener('resize', position);
+  window.visualViewport?.addEventListener('resize', position);
+  window.visualViewport?.addEventListener('scroll', position);
+  new ResizeObserver(position).observe(panel);
+  const announcement = document.querySelector('#page-announcement');
+  if (announcement) new MutationObserver(() => {
+    const reader = window.bibliotecaReader;
+    if (!panel.hidden && reader && pageArray && pageArray !== reader.pages) schedule();
+  }).observe(announcement, { childList: true });
+})();
+
