@@ -1604,3 +1604,414 @@ const glyphs={
   }).observe(announcement, { childList: true });
 })();
 
+
+;(() => {
+  'use strict';
+  const surface = document.querySelector('#reader-surface');
+  const expanded = document.querySelector('#text-dialog');
+  if (!surface || document.querySelector('#pi-dicionario-definir')) return;
+
+  const editions = {
+    pt: { language: 'portugues', level: 1, parts: /^(substantivo|adjetivo|advérbio|verbo|pronome|preposição|conjunção|interjeição|artigo|numeral|locução|particípio|forma (do|de) )/u },
+    en: { language: 'english', level: 2, parts: /^(noun|proper noun|adjective|adverb|verb|pronoun|preposition|conjunction|interjection|article|determiner|numeral|particle|participle|contraction|prefix|suffix|phrase|proverb|letter|symbol)\b/u },
+    fr: { language: 'francais', level: 2, parts: /^(nom|pronom|adjectif|adverbe|verbe|préposition|conjonction|interjection|article|déterminant|numéral|particule|participe|locution|forme|préfixe|suffixe|lettre)/u },
+    es: { language: 'espanol', level: 2, parts: /^(sustantivo|nombre propio|adjetivo|adverbio|verbo|pronombre|preposición|conjunción|interjección|artículo|determinante|numeral|partícula|participio|locución|forma|prefijo|sufijo|letra)/u },
+    it: { language: 'italiano', level: 2, parts: /^(sostantivo|nome proprio|aggettivo|avverbio|verbo|pronome|preposizione|congiunzione|interiezione|articolo|numerale|particella|participio|locuzione|forma|prefisso|suffisso|lettera)/u }
+  };
+  const WORD = /\p{L}[\p{L}\p{M}]*(?:['’\u02BC\u2010\u2011-]\p{L}[\p{L}\p{M}]*)*/gu;
+  const maxWord = 64, maxResponse = 1_500_000, requestMs = 6500;
+  const cache = new Map(), maxCache = 100;
+  const prose = '#book .page-prose [data-source-paragraph],#text-content > [data-source-paragraph]';
+  let candidate, current, controller, revision = 0, selectionFrame, positionFrame, returnFocus = false;
+
+  function el(tag, name, text) {
+    const node = document.createElement(tag);
+    if (name) node.className = name;
+    if (text) node.textContent = text;
+    return node;
+  }
+  const define = el('button', 'pi-dicionario-definir', 'Definir');
+  define.type = 'button';
+  define.id = 'pi-dicionario-definir';
+  define.title = 'Consulta no Wikcionário';
+  define.setAttribute('aria-description','Consulta no Wikcionário');
+  define.hidden = true;
+  define.setAttribute('aria-controls','pi-dicionario-painel');
+  define.setAttribute('aria-expanded','false');
+  const box = el('section','pi-dicionario-painel');
+  box.id = 'pi-dicionario-painel';
+  box.hidden = true;
+  box.lang = 'pt-PT';
+  box.setAttribute('aria-labelledby','pi-dicionario-titulo');
+  const top = el('div','pi-dicionario-cabecalho');
+  const heading = el('h2','','Dicionário');
+  heading.id = 'pi-dicionario-titulo';
+  const closeButton = el('button','pi-dicionario-fechar','×');
+  closeButton.type = 'button';
+  closeButton.setAttribute('aria-label','Fechar definição');
+  top.append(heading,closeButton);
+  const status = el('p','pi-dicionario-estado');
+  status.setAttribute('role','status');
+  const contents = el('div','pi-dicionario-conteudo');
+  box.append(top,status,contents);
+  surface.append(define,box);
+
+  const localLang = () => {
+    const code = String(window.bibliotecaReader?.book?.language || '').toLowerCase().split(/[-_]/u)[0];
+    return editions[code] ? code : '';
+  };
+  const blockFor = node => (node?.nodeType === 1 ? node : node?.parentElement)?.closest(prose);
+  function rangeOffset(block,node,offset) {
+    const before = document.createRange();
+    before.selectNodeContents(block);
+    before.setEnd(node,offset);
+    return before.toString().length;
+  }
+  function selectedWord() {
+    const selection = window.getSelection(), lang = localLang();
+    if (!lang || !selection || selection.rangeCount !== 1 || selection.isCollapsed) return null;
+    const r = selection.getRangeAt(0);
+    const block = blockFor(r.startContainer);
+    if (!block || block !== blockFor(r.endContainer) || !block.isConnected ||
+        Boolean(expanded?.open) !== Boolean(block.closest('#text-content'))) return null;
+    const selected = r.toString();
+    if (selected.length > maxWord + 8 || !selected.trim()) return null;
+
+    // Include BRs as boundaries (Range.toString() doesn't include them). Build
+    // positions with text-node endpoint ranges; do not modify reading nodes.
+    const tree = document.createTreeWalker(block,NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT);
+    let at = 0, full = '', start, end, node;
+    if (r.startContainer.nodeType !== Node.TEXT_NODE || r.endContainer.nodeType !== Node.TEXT_NODE) {
+      // Element-index selections occur with some keyboard gestures.
+      start = rangeOffset(block,r.startContainer,r.startOffset);
+      end = rangeOffset(block,r.endContainer,r.endOffset);
+      const startPoint=r.cloneRange(), endPoint=r.cloneRange();
+      startPoint.collapse(true);endPoint.collapse(false);
+      for (const br of block.querySelectorAll('br')) {
+        const after=document.createRange();
+        after.setStartAfter(br);after.collapse(true);
+        if (after.compareBoundaryPoints(Range.START_TO_START,startPoint)<=0) start++;
+        if (after.compareBoundaryPoints(Range.START_TO_START,endPoint)<=0) end++;
+      }
+    }
+    while ((node=tree.nextNode())) {
+      if (node.nodeName==='BR') {full+='\n';at++;continue;}
+      if (node.nodeType!==Node.TEXT_NODE) continue;
+      if (node===r.startContainer) start=at+r.startOffset;
+      if (node===r.endContainer) end=at+r.endOffset;
+      full+=node.data;
+      at+=node.length;
+    }
+    if (start==null || end==null) return null;
+    while (start<end && /\s/u.test(full[start])) start++;
+    while (end>start && /\s/u.test(full[end-1])) end--;
+    let word;
+    for (const token of full.matchAll(WORD)) {
+      if (token.index > start) break;
+      if (token.index === start && token.index + token[0].length === end) {word=token[0];break;}
+    }
+    if (!word || word.length>maxWord) return null;
+    const range=r.cloneRange();
+    if (!range.getClientRects().length) return null;
+    return {word:word.normalize('NFC'), lang, range, owner:expanded?.open ? expanded : document.fullscreenElement || surface};
+  }
+  function place(node, anchor, panel=false) {
+    if (node.hidden) return;
+    const vv=window.visualViewport;
+    const left=vv?.offsetLeft || 0, top=vv?.offsetTop || 0;
+    const width=vv?.width || innerWidth, height=vv?.height || innerHeight;
+    const pad=8, gap=panel ? 10 : 13;
+    if (panel) {
+      node.style.width = Math.min(370,width-pad*2)+'px';
+      node.style.maxHeight = Math.min(350,Math.max(100,height-pad*2))+'px';
+    }
+    const below=top+height-anchor.bottom-gap-pad;
+    const above=anchor.top-top-gap-pad;
+    const useBelow=below>=node.offsetHeight || below>=above;
+    const y=useBelow ? anchor.bottom+gap : anchor.top-gap-node.offsetHeight;
+    node.style.top=Math.max(top+pad,Math.min(y,top+height-pad-node.offsetHeight))+'px';
+    node.style.left=Math.max(left+pad,Math.min(anchor.left, left+width-pad-node.offsetWidth))+'px';
+  }
+  function position() {
+    if (!box.hidden && current) {
+      const anchor=current.range.startContainer.isConnected ? current.range.getBoundingClientRect() : current.rect;
+      place(box,anchor,true);
+    }
+    if (!define.hidden && candidate) {
+      const r=candidate.range.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > innerHeight || r.right < 0 || r.left > innerWidth) {define.hidden=true;return;}
+      place(define,r);
+    }
+  }
+  function queuePosition() {
+    if (positionFrame) return;
+    positionFrame=requestAnimationFrame(()=>{positionFrame=0;position();});
+  }
+  function syncSelection() {
+    selectionFrame=0;
+    if (!box.hidden) return;
+    candidate=selectedWord();
+    define.hidden=!candidate;
+    if (!candidate) return;
+    if (define.parentElement !== candidate.owner) candidate.owner.append(define);
+    position();
+  }
+  function queueSelection() {
+    if (!selectionFrame) selectionFrame=requestAnimationFrame(syncSelection);
+  }
+  function clear(restore=false) {
+    if (box.hidden) return;
+    revision++;
+    controller?.abort();
+    controller=null;
+    current=null;
+    box.hidden=true;
+    define.setAttribute('aria-expanded','false');
+    syncSelection();
+    if (restore && returnFocus && !define.hidden) define.focus({preventScroll:true});
+  }
+  function formatText(node) {
+    const copy=node.cloneNode(true);
+    copy.querySelectorAll('script,style,link,meta,img,picture,audio,video,iframe,object,svg,math,noscript,template,ol,ul,dl,table,figure,.mw-editsection,.reference,.mw-empty-elt,.nyms,.defdate,.cita,.cita-referencia,.mw-ref,.printonly').forEach(x=>x.remove());
+    return copy.textContent.replace(/\s+/gu,' ').trim();
+  }
+  const flat = x => x.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'');
+  const remote = lang => 'https://'+lang+'.wiktionary.org';
+  function validWord(s) {
+    return typeof s==='string' && s.length>0 && s.length<=maxWord && [...s.matchAll(WORD)].some(x=>x.index===0 && x[0]===s);
+  }
+  function lexical(html,lang) {
+    const settings=editions[lang];
+    const inert=document.createElement('template');
+    // Template contents are inert: don't import, connect or display any of
+    // the remote nodes. After parsing only plain strings and verified titles
+    // (not attributes/URLs supplied by MediaWiki) are returned to the UI.
+    inert.innerHTML=html;
+    const parsed=inert.content.querySelector('.mw-parser-output');
+    if (!parsed) return {definitions:[],reference:''};
+    const levelForLanguage = lang==='pt' && !parsed.querySelector('h1') ? 2 : settings.level;
+    let local=false, pos='', posLevel=0, reference='';
+    const definitions=[], seen=new Set();
+    function collect(node,label) {
+      let text=formatText(node);
+      if (!text || text.length>760) return;
+      if (/^(?:vide|veja|ver)\s+\S+\s*[.!]?$/iu.test(text) && lang==='pt') {
+        const linked=node.querySelector('a');
+        if (linked && /^\/wiki\//u.test(linked.getAttribute('href') || '')) {
+          const word=linked.textContent.trim().normalize('NFC');
+          if (validWord(word)) {reference=word;return;}
+        }
+      }
+      if (label) text='('+label+') '+text;
+      if (seen.has(text)) return;
+      seen.add(text);
+      definitions.push({text,pos});
+    }
+    for (const node of parsed.children) {
+      const head=node.matches('h1,h2,h3,h4,h5,h6') ? node :
+        node.classList.contains('mw-heading') ? node.querySelector('h1,h2,h3,h4,h5,h6') : null;
+      if (head) {
+        const level=Number(head.tagName[1]);
+        if (level<=levelForLanguage) {
+          local=level===levelForLanguage && flat((head.id||'').replace(/_/gu,' '))===settings.language;
+          pos='';posLevel=0;
+          continue;
+        }
+        if (!local) continue;
+        const name=formatText(head).replace(/\[\s*editar\s*\]/giu,'').trim();
+        if (settings.parts.test(name.toLowerCase())) {pos=name;posLevel=level;}
+        else if (pos && level<=posLevel+1) {pos='';posLevel=0;}
+        continue;
+      }
+      if (!local || !pos) continue;
+      if (node.tagName==='OL') {
+        for (const li of node.children) {
+          if (li.tagName!=='LI') continue;
+          // Some Italian entries (e.g. «casa») place the lemma and
+          // inflection in the OL item and its actual senses in a direct UL.
+          // A normal definition has no leading bold headword/grammar pair.
+          const lemma=lang==='it' && li.firstElementChild?.matches('b,strong');
+          const gram=lemma && [...li.children].find(x=>x.matches('i') &&
+            /^(?:(?:f|m)\s+)?(?:sing|plur|inv)\.?$/iu.test(x.textContent.trim()));
+          const nested=gram && [...li.children].find(x=>x.matches('ul,ol'));
+          if(nested){
+            for(const sense of nested.children){
+              if(sense.tagName==='LI')collect(sense,'');
+              if(definitions.length>=3)break;
+            }
+          }else if(!gram) collect(li,'');
+          if (definitions.length>=3) break;
+        }
+      }
+      if (node.tagName==='DL' && lang==='es') {
+        let marker=null;
+        for (const item of node.children) {
+          if (item.tagName==='DT') marker=item;
+          else if (item.tagName==='DD' && marker) {
+            const label=formatText(marker).replace(/^\d+[a-z]?[.:]?\s*/iu,'').trim();
+            collect(item,label);
+            marker=null;
+          }
+          if (definitions.length>=3) break;
+        }
+      }
+      if (definitions.length>=3) break;
+    }
+    return {definitions,reference};
+  }
+  function memo(key,value) {
+    if (cache.size>=maxCache) cache.delete(cache.keys().next().value);
+    cache.set(key,value);
+    return value;
+  }
+  async function limitedJSON(response) {
+    if (Number(response.headers.get('content-length'))>maxResponse) throw Error('size');
+    if (!response.body?.getReader) {
+      const text=await response.text();
+      if(text.length>maxResponse) throw Error('size');
+      return JSON.parse(text);
+    }
+    const reader=response.body.getReader(), decoder=new TextDecoder();
+    let size=0, text='';
+    try {
+      while (true) {
+        const {value,done}=await reader.read();
+        if (done) break;
+        size+=value.byteLength;
+        if(size>maxResponse) {await reader.cancel();throw Error('size');}
+        text+=decoder.decode(value,{stream:true});
+      }
+    } finally {reader.releaseLock();}
+    return JSON.parse(text+decoder.decode());
+  }
+  async function request(lang,word,signal) {
+    const key=lang+':'+word;
+    if (cache.has(key)) return cache.get(key);
+    const url=new URL('/w/api.php',remote(lang));
+    url.search=new URLSearchParams({origin:'*',action:'parse',prop:'text|revid',redirects:'1',format:'json',formatversion:'2',page:word}).toString();
+    const response=await fetch(url,{
+      credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',signal,
+      headers:{'Api-User-Agent':'BibliotecaUniversal/1.0 (https://www.prazeresinterrompidos.pt/Biblioteca-Universal)'}
+    });
+    if(response.status===429) throw Error('busy');
+    if(!response.ok) throw Error('http');
+    const data=await limitedJSON(response);
+    if(data.error) {
+      if(['missingtitle','invalidtitle','nosuchpage'].includes(data.error.code))
+        return memo(key,{state:'missing',title:word});
+      if(['ratelimited','maxlag'].includes(data.error.code)) throw Error('busy');
+      throw Error('api');
+    }
+    if(typeof data.parse?.text!=='string') throw Error('format');
+    const entry=lexical(data.parse.text,lang);
+    const title=validWord(data.parse.title) ? data.parse.title : word;
+    const rev=Number.isSafeInteger(data.parse.revid) && data.parse.revid>0 ? data.parse.revid : 0;
+    return memo(key,{state:entry.definitions.length?'found':entry.reference?'reference':'none',title,rev,...entry});
+  }
+  function link(label,url) {
+    const a=el('a','',label);
+    a.href=url;
+    a.target='_blank';
+    a.rel='noopener noreferrer';
+    return a;
+  }
+  function source(lang,entry) {
+    const info=el('p','pi-dicionario-fonte');
+    const page=link('Wikcionário e contribuidores',remote(lang)+'/wiki/'+encodeURIComponent(entry.title));
+    info.append(page);
+    if(entry.rev) info.append(' · ',link('Revisão',remote(lang)+'/w/index.php?oldid='+entry.rev));
+    info.append(' · ',link('CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'));
+    if(entry.state==='found') info.append(' · exemplos omitidos');
+    return info;
+  }
+  function render(entry,lang,searched) {
+    contents.replaceChildren();
+    if(entry.state==='found') {
+      status.textContent=entry.title===searched ? '' : 'Entrada encontrada: '+entry.title+'.';
+      const list=el('ol','pi-dicionario-acecoes');
+      list.lang=lang;
+      for(const item of entry.definitions) {
+        const li=el('li');
+        if(item.pos) li.append(el('span','pi-dicionario-classe',item.pos),' ');
+        li.append(item.text);
+        list.append(li);
+      }
+      contents.append(list,source(lang,entry));
+    } else if (entry.state==='reference') {
+      status.textContent='O Wikcionário remete esta forma para outro verbete.';
+      contents.append(el('p','pi-dicionario-remissao'),source(lang,entry));
+      contents.firstChild.append(link('Ver «'+entry.reference+'» no Wikcionário',remote(lang)+'/wiki/'+encodeURIComponent(entry.reference)));
+    } else {
+      status.textContent=entry.state==='missing' ? 'Não encontrei esta palavra no Wikcionário desta língua.' :
+        'Não encontrei uma definição nesta língua para esta entrada.';
+      if(entry.state==='none') contents.append(source(lang,entry));
+    }
+    queuePosition();
+  }
+  async function show(event) {
+    const pick=selectedWord();
+    if(!pick || !box.hidden) return;
+    candidate=pick;
+    const seq=++revision;
+    current={...pick,rect:pick.range.getBoundingClientRect()};
+    const {lang,word}=pick;
+    returnFocus=event.detail===0;
+    if(box.parentElement!==pick.owner) pick.owner.append(box);
+    heading.textContent=word;
+    heading.lang=lang;
+    contents.replaceChildren();
+    status.textContent='A procurar no Wikcionário…';
+    box.hidden=false;
+    define.setAttribute('aria-expanded','true');
+    position();
+    // Interaction with the panel should not cancel or re-create the user's
+    // selection. Only transfer focus for deliberate keyboard activation.
+    if(returnFocus) closeButton.focus({preventScroll:true});
+    const aborter=new AbortController();
+    controller=aborter;
+    let timedOut=false;
+    const timer=setTimeout(()=>{timedOut=true;aborter.abort();},requestMs);
+    try {
+      let entry=await request(lang,word,aborter.signal);
+      const lower=word.toLocaleLowerCase(lang).normalize('NFC');
+      if(['missing','none'].includes(entry.state) && lower!==word && validWord(lower)) {
+        const other=await request(lang,lower,aborter.signal);
+        if(['found','reference'].includes(other.state)) entry=other;
+      }
+      if(seq===revision) render(entry,lang,word);
+    } catch (error) {
+      if(seq!==revision) return;
+      status.textContent=timedOut ? 'O Wikcionário demorou demasiado a responder. Tenta novamente.' :
+        error.message==='busy' ? 'O Wikcionário está temporariamente ocupado. Tenta mais tarde.' :
+        'Não foi possível consultar o Wikcionário agora. Tenta novamente.';
+      queuePosition();
+    } finally {
+      clearTimeout(timer);
+      if(seq===revision) controller=null;
+    }
+  }
+
+  define.addEventListener('pointerdown',event=>event.preventDefault());
+  define.addEventListener('click',show);
+  box.addEventListener('pointerdown',event=>{if(event.target.closest('button,a'))event.preventDefault();});
+  closeButton.addEventListener('click',()=>clear(true));
+  document.addEventListener('selectionchange',queueSelection);
+  window.addEventListener('keydown',event=>{
+    if(box.hidden || event.key!=='Escape' || event.isComposing) return;
+    event.preventDefault();
+    event.stopPropagation();
+    clear(true);
+  },true);
+  document.addEventListener('pointerdown',event=>{
+    if(!box.hidden && !box.contains(event.target) && !define.contains(event.target)) clear(false);
+  },true);
+  expanded?.addEventListener('close',()=>{clear(false);queueSelection();});
+  document.addEventListener('fullscreenchange',()=>{clear(false);queueSelection();});
+  document.addEventListener('scroll',queuePosition,{capture:true,passive:true});
+  window.addEventListener('resize',queuePosition);
+  window.visualViewport?.addEventListener('resize',queuePosition);
+  window.visualViewport?.addEventListener('scroll',queuePosition);
+  const announcement=document.querySelector('#page-announcement');
+  if(announcement) new MutationObserver(()=>{clear(false);queueSelection();}).observe(announcement,{childList:true});
+})();
+

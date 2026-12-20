@@ -242,3 +242,25 @@
   .pi-voz--integrado .pi-pesquisa-controlos .pi-player-gear,.pi-pesquisa-toggle{width:32px}
 }
 
+
+/* Dicionário contextual. Não altera tipografia nem seleção do leitor. */
+.pi-dicionario-definir[hidden],.pi-dicionario-painel[hidden]{display:none!important}
+.pi-dicionario-definir,.pi-dicionario-painel{position:fixed;z-index:2147483640;font:15px/1.4 system-ui;text-align:left;box-sizing:border-box}
+.pi-dicionario-definir{min-height:44px;padding:5px 13px;border:1px solid #416b5e;border-radius:8px;background:#285549;color:#fff;font-weight:650;cursor:pointer;box-shadow:0 4px 14px #1c302c35}
+.pi-dicionario-definir[aria-expanded=true]{visibility:hidden}
+.pi-dicionario-painel{padding:10px 13px 12px;border:1px solid #c8d0c4;border-radius:13px;background:#fcfbf7;color:#23372e;box-shadow:0 12px 32px #1c302c35;overflow:auto;overscroll-behavior:contain}
+.pi-dicionario-cabecalho{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.pi-dicionario-cabecalho h2{margin:0;color:#203a31;font:650 19px/1.25 system-ui;overflow-wrap:anywhere}
+.pi-dicionario-fechar{flex:none;display:grid;place-items:center;min-width:42px;min-height:42px;background:transparent;color:#496459;border:0;border-radius:8px;padding:0;cursor:pointer;font:24px/1 system-ui}
+.pi-dicionario-definir:hover{background:#36715f}
+.pi-dicionario-fechar:hover{background:#e8eee5}
+.pi-dicionario-definir:focus-visible,.pi-dicionario-painel :focus-visible{outline:2px solid #479580;outline-offset:2px}
+.pi-dicionario-estado{margin:4px 0;color:#324d43;font-size:13px}
+.pi-dicionario-estado:empty{display:none}
+.pi-dicionario-acecoes{margin:6px 0 8px;padding-inline-start:24px}
+.pi-dicionario-acecoes li{margin:4px 0;overflow-wrap:anywhere}
+.pi-dicionario-classe{display:block;color:#426156;font-weight:650;font-size:12px}
+.pi-dicionario-fonte{padding-top:7px;border-top:1px solid #dfe5dc;color:#426156;font-size:11px;margin:8px 0 0}
+.pi-dicionario-painel a{color:#295847;text-decoration:underline}
+.pi-dicionario-remissao{margin:7px 0}
+
