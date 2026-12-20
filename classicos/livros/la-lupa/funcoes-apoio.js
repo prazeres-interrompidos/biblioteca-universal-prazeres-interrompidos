@@ -1374,9 +1374,17 @@ const glyphs={
     const starts = [], ends = [];
     // Associate trailing combining marks with the preceding character, so a
     // searched match also highlights the accent when the source uses NFD.
-    for (const found of text.matchAll(/\s+|[^\s\p{M}]\p{M}*|\p{M}+/gu)) {
-      const part = /^\s/u.test(found[0]) ? ' ' :
+    for (const found of text.matchAll(/[\s\p{P}\p{S}]+|[^\s\p{P}\p{S}\p{M}]\p{M}*|\p{M}+/gu)) {
+      // Punctuation behaves like spacing, not deletion: «sim,senhor»,
+      // «sim, senhor» and «sim senhor» match; «simsenhor» does not.
+      // Same for in-word punctuation: «d’água» matches «d água».
+      const separator = /^[\s\p{P}\p{S}]/u.test(found[0]);
+      const part = separator ? ' ' :
         found[0].normalize('NFD').toLowerCase().replace(/\p{M}/gu, '');
+      if (separator && value.endsWith(' ')) {
+        if (map) ends[ends.length - 1] = found.index + found[0].length;
+        continue;
+      }
       value += part;
       if (map) for (let i = 0; i < part.length; i++) {
         starts.push(found.index);
@@ -1531,7 +1539,7 @@ const glyphs={
     results.replaceChildren();
     more.hidden = true;
     results.scrollTop = 0;
-    status.textContent = input.value.trim() ? 'A pesquisar…' : 'Escreve um termo ou uma frase.';
+    status.textContent = fold(input.value).value.trim() ? 'A pesquisar…' : 'Escreve um termo ou uma frase.';
     delay = setTimeout(() => search(version), 130);
   }
   function position() {
