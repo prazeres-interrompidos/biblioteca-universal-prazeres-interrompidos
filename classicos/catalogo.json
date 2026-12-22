@@ -22546,13 +22546,13 @@
     "downloads": {
       "pdf": {
         "filename": "the-song-of-songs.pdf",
-        "bytes": 1714377,
-        "sha256": "cbf616a3b06931f0d4e9e27640b4f91ba99e727d1af5e09425c9c746a889a806"
+        "bytes": 2150384,
+        "sha256": "293776cd1d396fe3a12ccc7d531e7d993c279f4ad054f87dd091b8ba3b4eb0b6"
       },
       "epub": {
         "filename": "the-song-of-songs.epub",
-        "bytes": 906445,
-        "sha256": "82146122f3cc649edf8a5898a1a654669819214cb82408b0c97b77f93fe72ae0"
+        "bytes": 906093,
+        "sha256": "4c24b1422be32b0dcf1eb7232f33fdd0963eb61e63fe49bf4cf4e1d8e518c5fd"
       }
     },
     "hosting": "cloudflare",
