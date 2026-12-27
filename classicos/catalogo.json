@@ -9035,13 +9035,13 @@
     "downloads": {
       "pdf": {
         "filename": "27-les-etoiles.pdf",
-        "bytes": 564577,
-        "sha256": "6778ce81650012ec54bc37ba62eb83400b056b97dc224a14519fa17cab7abb66"
+        "bytes": 567121,
+        "sha256": "eedd2d06195c72a3a7b7209971bb6bd27d68614e0ab86d3814ed7cb39e83c723"
       },
       "epub": {
         "filename": "27-les-etoiles.epub",
-        "bytes": 509906,
-        "sha256": "6d33d6f6d2053d1679c421606f6d4b574508340381ebc608559af6137710090e"
+        "bytes": 512460,
+        "sha256": "34590ca4d7911a8467f1a5dca4ec6d3dd581bfad923366ab0bbdc7a0e0dbdefa"
       }
     },
     "releaseBase": "https://github.com/prazeres-interrompidos/biblioteca-universal-prazeres-interrompidos/releases/download/biblioteca-universal-50-edicoes-20261211/",
